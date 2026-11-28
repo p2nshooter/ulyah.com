@@ -15,36 +15,205 @@
   "email": "contacto@dawo.es",
   "author": "Redacción DAWO",
   "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap",
-  "paths": { "article": "/articulos/", "category": "/seccion/" },
+  "paths": {
+    "article": "/articulos/",
+    "category": "/seccion/"
+  },
   "categories": [
-    { "slug": "correr", "name": "Correr", "icon": "correr", "description": "Empezar a correr, mejorar la técnica, ganar distancia y llegar a la meta sin lesiones." },
-    { "slug": "padel-y-raqueta", "name": "Pádel y raqueta", "icon": "raqueta", "description": "Pádel, tenis y bádminton para aficionados: reglas, golpes, material y prevención." },
-    { "slug": "futbol", "name": "Fútbol", "icon": "balon", "description": "Fútbol amateur, fútbol 7 y fútbol sala: técnica, preparación física y juego de equipo." },
-    { "slug": "fuerza-y-movilidad", "name": "Fuerza y movilidad", "icon": "fuerza", "description": "Entrenamiento de fuerza, movilidad y core para cualquier edad, en el gimnasio o en casa." },
-    { "slug": "descanso-y-nutricion", "name": "Descanso y nutrición", "icon": "descanso", "description": "Sueño, alimentación, hidratación y recuperación: lo que sostiene todo el entrenamiento." },
-    { "slug": "ocio-activo", "name": "Ocio activo", "icon": "montana", "description": "Senderismo, bicicleta, natación y deporte en familia para moverse disfrutando." }
+    {
+      "slug": "correr",
+      "name": "Correr",
+      "icon": "correr",
+      "description": "Empezar a correr, mejorar la técnica, ganar distancia y llegar a la meta sin lesiones."
+    },
+    {
+      "slug": "padel-y-raqueta",
+      "name": "Pádel y raqueta",
+      "icon": "raqueta",
+      "description": "Pádel, tenis y bádminton para aficionados: reglas, golpes, material y prevención."
+    },
+    {
+      "slug": "futbol",
+      "name": "Fútbol",
+      "icon": "balon",
+      "description": "Fútbol amateur, fútbol 7 y fútbol sala: técnica, preparación física y juego de equipo."
+    },
+    {
+      "slug": "fuerza-y-movilidad",
+      "name": "Fuerza y movilidad",
+      "icon": "fuerza",
+      "description": "Entrenamiento de fuerza, movilidad y core para cualquier edad, en el gimnasio o en casa."
+    },
+    {
+      "slug": "descanso-y-nutricion",
+      "name": "Descanso y nutrición",
+      "icon": "descanso",
+      "description": "Sueño, alimentación, hidratación y recuperación: lo que sostiene todo el entrenamiento."
+    },
+    {
+      "slug": "ocio-activo",
+      "name": "Ocio activo",
+      "icon": "montana",
+      "description": "Senderismo, bicicleta, natación y deporte en familia para moverse disfrutando."
+    }
   ],
-  "promo": { "slug": "deporte-y-tecnologia", "label": "✦ Deporte y tecnología" },
+  "promo": {
+    "slug": "deporte-y-tecnologia",
+    "label": "✦ Deporte y tecnología"
+  },
   "sources": "required",
   "calculators": {
-    "correr": ["calculadora-ritmo-carrera", "zonas-frecuencia-cardiaca"],
-    "padel-y-raqueta": ["gasto-energetico-por-actividad", "zonas-frecuencia-cardiaca"],
-    "futbol": ["zonas-frecuencia-cardiaca", "calculadora-sudoracion"],
-    "fuerza-y-movilidad": ["gasto-energetico-por-actividad", "zonas-frecuencia-cardiaca"],
-    "descanso-y-nutricion": ["calculadora-sudoracion", "gasto-energetico-por-actividad"],
-    "ocio-activo": ["gasto-energetico-por-actividad", "zonas-frecuencia-cardiaca"]
+    "correr": [
+      "calculadora-ritmo-carrera",
+      "zonas-frecuencia-cardiaca"
+    ],
+    "padel-y-raqueta": [
+      "gasto-energetico-por-actividad",
+      "zonas-frecuencia-cardiaca"
+    ],
+    "futbol": [
+      "zonas-frecuencia-cardiaca",
+      "calculadora-sudoracion"
+    ],
+    "fuerza-y-movilidad": [
+      "gasto-energetico-por-actividad",
+      "zonas-frecuencia-cardiaca"
+    ],
+    "descanso-y-nutricion": [
+      "calculadora-sudoracion",
+      "gasto-energetico-por-actividad"
+    ],
+    "ocio-activo": [
+      "gasto-energetico-por-actividad",
+      "zonas-frecuencia-cardiaca"
+    ]
   },
   "menu": [
-    { "label": "Calculadoras", "href": "/herramientas/" },
-    { "label": "Sobre DAWO", "href": "/sobre-nosotros/" },
-    { "label": "Contacto", "href": "/contacto/" }
+    {
+      "label": "Calculadoras",
+      "href": "/herramientas/"
+    },
+    {
+      "label": "Sobre DAWO",
+      "href": "/sobre-nosotros/"
+    },
+    {
+      "label": "Contacto",
+      "href": "/contacto/"
+    }
   ],
   "legal": [
-    { "label": "Aviso legal", "href": "/aviso-legal/" },
-    { "label": "Privacidad", "href": "/politica-de-privacidad/" },
-    { "label": "Cookies", "href": "/politica-de-cookies/" },
-    { "label": "Términos y condiciones", "href": "/terminos-y-condiciones/" },
-    { "label": "Descargo de responsabilidad", "href": "/descargo-de-responsabilidad/" },
-    { "label": "Política editorial", "href": "/politica-editorial/" }
-  ]
+    {
+      "label": "Aviso legal",
+      "href": "/aviso-legal/"
+    },
+    {
+      "label": "Privacidad",
+      "href": "/politica-de-privacidad/"
+    },
+    {
+      "label": "Cookies",
+      "href": "/politica-de-cookies/"
+    },
+    {
+      "label": "Términos y condiciones",
+      "href": "/terminos-y-condiciones/"
+    },
+    {
+      "label": "Descargo de responsabilidad",
+      "href": "/descargo-de-responsabilidad/"
+    },
+    {
+      "label": "Política editorial",
+      "href": "/politica-editorial/"
+    }
+  ],
+  "en": {
+    "since": "2026-11-24",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Sports, Activity, Wellness and Leisure",
+    "tagline": "The sport that is enjoyed, explained calmly",
+    "description": "DAWO is an independent magazine about amateur sports and active life: running, paddle tennis, soccer, strength, rest and outdoor leisure, explained with rigor and without miracle promises.",
+    "author": "DAWO Editorial",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "correr": {
+        "slug": "run",
+        "name": "run",
+        "description": "Start running, improve technique, gain distance and reach the finish line without injuries."
+      },
+      "padel-y-raqueta": {
+        "slug": "paddle-and-racket",
+        "name": "Paddle and racket",
+        "description": "Paddle, tennis and badminton for amateurs: rules, strokes, equipment and prevention."
+      },
+      "futbol": {
+        "slug": "soccer",
+        "name": "Soccer",
+        "description": "Amateur football, 7-a-side football and futsal: technique, physical preparation and team play."
+      },
+      "fuerza-y-movilidad": {
+        "slug": "strength-and-mobility",
+        "name": "Strength and mobility",
+        "description": "Strength, mobility and core training for any age, in the gym or at home."
+      },
+      "descanso-y-nutricion": {
+        "slug": "rest-and-nutrition",
+        "name": "Rest and nutrition",
+        "description": "Sleep, nutrition, hydration and recovery: what sustains the entire training."
+      },
+      "ocio-activo": {
+        "slug": "active-leisure",
+        "name": "Active leisure",
+        "description": "Hiking, cycling, swimming and family sports to move around and enjoy."
+      }
+    },
+    "promo": {
+      "label": "✦ Sports and technology"
+    },
+    "menu": [
+      {
+        "label": "Calculators",
+        "href": "/herramientas/"
+      },
+      {
+        "label": "About DAWO",
+        "href": "/sobre-nosotros/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contacto/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Legal notice",
+        "href": "/aviso-legal/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/politica-de-privacidad/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/politica-de-cookies/"
+      },
+      {
+        "label": "Terms and conditions",
+        "href": "/terminos-y-condiciones/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/descargo-de-responsabilidad/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/politica-editorial/"
+      }
+    ]
+  }
 }
