@@ -1,7 +1,19 @@
 AdSense odaily.xyz — 5 akun (adsense-stack.json, docs/ADSENSE-BLUEPRINT.md §23)
 
-Cuplikan adsense (di <head> setiap halaman — satu loader saja, akun utama)
+Cuplikan adsense (di <head> setiap halaman — 5 cuplikan, satu per akun, akun utama dulu; persis cuplikan pemilik 27 Nov 2026)
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4906992051458194"
+     crossorigin="anonymous"></script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6560360898389273"
+     crossorigin="anonymous"></script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5928074389292014"
+     crossorigin="anonymous"></script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6701063918838796"
+     crossorigin="anonymous"></script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5092800160376210"
      crossorigin="anonymous"></script>
 
 Cuplikan ads.txt (https://odaily.xyz/ads.txt)

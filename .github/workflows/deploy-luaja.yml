@@ -136,9 +136,11 @@ jobs:
           n=0
           for c in $(node -e 'const s=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));console.log([...new Set([s.primary["luaja.com"],...s.stack])].join(" "))' "$STACK"); do
             grep -q "name=\"google-adsense-account\" content=\"$c\"" home.html || { echo "::error::tag meta AdSense $c hilang"; exit 1; }
+            grep -q "adsbygoogle.js?client=$c\"" home.html || { echo "::error::cuplikan AdSense $c hilang"; exit 1; }
             n=$((n + 1))
           done
-          [ "$(grep -o 'adsbygoogle.js?client=' home.html | wc -l)" = "1" ] || { echo "::error::harus tepat satu loader AdSense"; exit 1; }
+          # 27 Nov 2026 (pemilik: „bikinin cuplikanya manual“): satu cuplikan kode per akun, sama banyak dengan tag meta.
+          [ "$(grep -o 'adsbygoogle.js?client=' home.html | wc -l)" = "$(grep -o 'name="google-adsense-account"' home.html | wc -l)" ] || { echo "::error::harus satu cuplikan AdSense per akun"; exit 1; }
           grep -q "adsbygoogle.js?client=${PRIMARY}" home.html || { echo "::error::loader AdSense ${PRIMARY} hilang"; exit 1; }
           grep -q '<html lang="id"' home.html || { echo "::error::beranda tidak tampil"; exit 1; }
           node scripts/robots-check.mjs "$URL/robots.txt" || { echo "::error::robots.txt menutup crawler Google"; exit 1; }

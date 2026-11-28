@@ -46,14 +46,15 @@ test('AdSense: akun utama dan tumpukan persis adsense-stack.json', () => {
   assert.equal(ADS_TXT.split('\n')[0], `google.com, ${ADSENSE_CLIENT.replace('ca-', '')}, DIRECT, f08c47fec0942fa0`);
 });
 
-test('setiap halaman publik: satu tag meta per akun, tepat satu loader (akun utama), tanpa unit manual', async () => {
+test('setiap halaman publik: satu tag meta per akun, satu cuplikan kode per akun (akun utama), tanpa unit manual', async () => {
   const e = env();
   for (const p of ['/', '/profil', '/lembaga', '/lembaga/mi-al-huda', '/donasi', '/kontak', '/h/kebijakan-privasi', '/h/syarat-penggunaan', '/ibadah', '/jadwal-sholat', '/kiblat', '/kalender-hijriah', '/radio-quran']) {
     const r = await get(e, p);
     assert.equal(r.status, 200, p);
     const h = await r.text();
     for (const a of ADSENSE_ACCOUNTS) assert.ok(h.includes(`<meta name="google-adsense-account" content="${a}">`), `${p}: meta ${a}`);
-    assert.equal((h.match(/adsbygoogle\.js\?client=/g) ?? []).length, 1, `${p}: satu loader`);
+    assert.equal((h.match(/adsbygoogle\.js\?client=/g) ?? []).length, ADSENSE_ACCOUNTS.length, `${p}: satu cuplikan per akun`);
+    assert.ok(h.indexOf(`adsbygoogle.js?client=${ADSENSE_CLIENT}"`) === h.indexOf('adsbygoogle.js?client='), `${p}: akun utama dulu`);
     assert.ok(h.includes(`adsbygoogle.js?client=${ADSENSE_CLIENT}`), `${p}: loader akun utama`);
     assert.ok(!/<ins\b[^>]*adsbygoogle|data-ad-slot=/.test(h), `${p}: tanpa unit manual`);
     assert.equal((h.match(/<h1[\s>]/g) ?? []).length, 1, `${p}: tepat satu h1`);

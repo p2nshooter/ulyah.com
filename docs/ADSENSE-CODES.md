@@ -10,7 +10,37 @@ Situs di `sites/` juga punya salinan di `sites/<domain>/ADSENSE.txt`.
 karakter saja dari file itu. Situs lain diperiksa di browser oleh
 `.github/workflows/site-audit.yml`.
 
-> **24 Nov 2026 — BERLAKU SEKARANG: 5 AKUN.** Pemilik: „setiap domain pasang 5 kode adsense ini aja + bikinin tag meta nya,
+> **27 Nov 2026 — BERLAKU SEKARANG: 5 AKUN, 5 CUPLIKAN KODE DI SETIAP HALAMAN.** Pemilik: „Website masih blm di otorisasi jg,
+> coba pasang cuplikan adsensenya, krn check box nya bergeser ke cuplikan adsense … adsense buatin meta tag, ads.txt dan
+> cuplikan adsense … bikinin cuplikanya manual“, dengan lima cuplikan ini ditempel manual:
+>
+> ```
+> <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5928074389292014"
+>      crossorigin="anonymous"></script>
+>
+> <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6560360898389273"
+>      crossorigin="anonymous"></script>
+>
+> <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4906992051458194"
+>      crossorigin="anonymous"></script>
+>
+> <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6701063918838796"
+>      crossorigin="anonymous"></script>
+>
+> <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5092800160376210"
+>      crossorigin="anonymous"></script>
+>
+> ```
+>
+> - `adsense-stack.json` → `"loaders": "all"`: setiap halaman setiap domain kini memuat **5 cuplikan kode** (satu per akun,
+>   akun utama domain itu lebih dulu), **5 tag meta** dan **5 baris ads.txt** — jadi setiap akun bisa memverifikasi situs
+>   dengan metode mana pun yang dicentang di AdSense (cuplikan kode, tag meta, atau ads.txt).
+> - Auto ads berjalan lewat cuplikan pertama (akun utama); cuplikan berikutnya ada untuk verifikasi.
+> - Diperiksa: `sites/_engine/check.mjs` (5 cuplikan, akun utama dulu, cocok dengan `sites/<domain>/ADSENSE.txt`),
+>   `scripts/check-ads.ts` (apps/web `AD_LOADERS`), uji jenius/luaja/yapida/xscan, langkah cek live di setiap workflow deploy,
+>   dan `scripts/site-audit.mjs` (WRONG bila ada cuplikan yang hilang atau akun utama tidak di depan).
+
+> **24 Nov 2026 — digantikan 27 Nov 2026 (cuplikan): 5 AKUN.** Pemilik: „setiap domain pasang 5 kode adsense ini aja + bikinin tag meta nya,
 > hapus kode adsense yg lain … pastikan sampai live“:
 >
 > ```

@@ -78,13 +78,13 @@ test('ads.txt, robots.txt (tidak memblokir crawler Google), sitemap dengan hrefl
 const metasOk = (body: string) => ADSENSE_ACCOUNTS.every((a) => body.includes(`<meta name="google-adsense-account" content="${a}">`));
 const loaders = (body: string) => (body.match(/adsbygoogle\.js\?client=/g) ?? []).length;
 
-test('beranda ID & EN: tag meta semua akun, tepat satu loader, kanonik & hreflang, JSON-LD', async () => {
+test('beranda ID & EN: tag meta semua akun, satu cuplikan kode per akun, kanonik & hreflang, JSON-LD', async () => {
   for (const [path, lang] of [['/', 'id'], ['/en', 'en']] as const) {
     const { status, body } = await page(path, { 'user-agent': 'Googlebot' });
     assert.equal(status, 200);
     assert.ok(body.includes(`<html lang="${lang}"`));
     assert.ok(metasOk(body), `meta ${path}`);
-    assert.equal(loaders(body), 1, `loader ${path}`);
+    assert.equal(loaders(body), ADSENSE_ACCOUNTS.length, `satu cuplikan per akun ${path}`);
     assert.ok(body.includes(`adsbygoogle.js?client=${ADSENSE_CLIENT}`));
     assert.ok(body.includes(`<link rel="canonical" href="https://jenius.es${path}">`));
     assert.ok(body.includes('hreflang="en"') && body.includes('hreflang="id"'));
@@ -109,7 +109,7 @@ test('jalur: 9 jalur ID/EN; jalur anak tanpa loader iklan tetapi tetap ada tag m
       const { status, body } = await page(lanePath(L, l.slug));
       assert.equal(status, 200, lanePath(L, l.slug));
       assert.ok(metasOk(body));
-      assert.equal(loaders(body), l.kids ? 0 : 1, `${l.id} kids=${l.kids}`);
+      assert.equal(loaders(body), l.kids ? 0 : ADSENSE_ACCOUNTS.length, `${l.id} kids=${l.kids}`);
     }
   }
   const tunas = (await page(lanePath('id', LANES.find((l) => l.id === 'tunas')!.slug))).body;
@@ -177,7 +177,7 @@ test('artikel: dua bahasa lengkap, slug unik, daftar isi, JSON-LD, loader iklan'
     }
     const { status, body } = await page(articlePath('en', a.slug));
     assert.equal(status, 200);
-    assert.equal(loaders(body), 1);
+    assert.equal(loaders(body), ADSENSE_ACCOUNTS.length);
     assert.ok(body.includes('"@type":"Article"'));
     assert.ok(body.includes('data-listen-article'));
   }
@@ -322,11 +322,11 @@ test('buku pelajaran: unggah BSE berkunci, divalidasi ketat, tampil per jenjang 
   assert.ok(lane.body.includes('SD/MI · Kelas 4') && lane.body.includes('SMA/MA · Kelas 10'));
   assert.ok(lane.body.includes('?jenjang=smk'), 'pilihan jenjang SMK/MAK');
   assert.equal(loaders(lane.body), 0, 'jalur pelajaran (berisi buku SD) tanpa iklan');
-  assert.equal(loaders((await page('/jalur/buku-pelajaran?jenjang=sma')).body), 1, 'rak SMA/MA boleh beriklan');
+  assert.equal(loaders((await page('/jalur/buku-pelajaran?jenjang=sma')).body), ADSENSE_ACCOUNTS.length, 'rak SMA/MA boleh beriklan');
   const sd = await page(bookPath('id', 'bse-901'));
   assert.equal(sd.status, 200);
   assert.equal(loaders(sd.body), 0, 'buku SD tanpa iklan');
-  assert.equal(loaders((await page(bookPath('id', 'bse-902'))).body), 1, 'buku SMA beriklan');
+  assert.equal(loaders((await page(bookPath('id', 'bse-902'))).body), ADSENSE_ACCOUNTS.length, 'buku SMA beriklan');
   const ch = (await (await get('/api/book/bse-901/ch/1')).json()) as { pages: { t: string }[][] };
   assert.ok(ch.pages.length >= 1 && ch.pages[0]![0]!.t === 'h');
 });

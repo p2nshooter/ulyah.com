@@ -47,6 +47,8 @@ export const ADSENSE_STACK = [
   'ca-pub-5092800160376210',
 ];
 export const ADSENSE_ACCOUNTS: readonly string[] = [...new Set([ADSENSE_CLIENT, ...ADSENSE_STACK])];
+/** Cuplikan kode AdSense — satu per akun, akun utama dulu (pemilik, 27 Nov 2026: „bikinin cuplikanya manual“). */
+export const ADSENSE_LOADERS = ADSENSE_ACCOUNTS.map((a) => `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${a}" crossorigin="anonymous"></script>`).join('\n');
 export const ADS_TXT = `${ADSENSE_ACCOUNTS.map((a) => `google.com, ${a.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0`).join('\n')}\n`;
 const ADSENSE_METAS = ADSENSE_ACCOUNTS.map((a) => `<meta name="google-adsense-account" content="${a}">`).join('\n');
 
@@ -91,7 +93,7 @@ ${raw(ADSENSE_METAS)}
 <link rel="stylesheet" href="/assets/app.css?v=${ASSET_V}">${isAscan ? html`<link rel="stylesheet" href="${B.css}">` : ''}
 ${o.jsonld ? raw(`<script type="application/ld+json">${JSON.stringify(o.jsonld).replace(/</g, '\\u003c')}</script>`) : ''}
 <script src="/assets/app.js?v=${ASSET_V}" defer></script>
-${(o.area === 'public' && !o.noindex) || (o.area === 'app' && o.ads) ? raw(`<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>`) : ''}
+${(o.area === 'public' && !o.noindex) || (o.area === 'app' && o.ads) ? raw(ADSENSE_LOADERS) : ''}
 </head>`;
 }
 

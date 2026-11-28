@@ -234,7 +234,13 @@ for (const domain of domains) {
     const adsMiss = all.filter((p) => !(out.adsTxtLines || []).includes(`google.com, pub-${p}, DIRECT, f08c47fec0942fa0`));
     if (metaMiss.length) wrong.push(`meta missing ${metaMiss.length}/${all.length} (${metaMiss.slice(0, 3).join(",")}…)`);
     if (!(out.adsenseLoader || []).includes(`ca-pub-${pub}`)) wrong.push(`loader=${JSON.stringify(out.adsenseLoader)}`);
-    if ((out.rawLoader || []).length > 1) wrong.push(`${out.rawLoader.length} loaders — one per page`);
+    // 27 Nov 2026 (owner: "bikinin cuplikanya manual"; adsense-stack.json "loaders": "all"): one AdSense code snippet per
+    // account in the server HTML, the domain's primary first.
+    const wantLoaders = STACK.primary[domain] && STACK.loaders === "all" ? all : [pub];
+    const loaderMiss = wantLoaders.filter((p) => !(out.rawLoader || []).includes(`ca-pub-${p}`));
+    if (loaderMiss.length) wrong.push(`code snippet missing ${loaderMiss.length}/${wantLoaders.length} (${loaderMiss.slice(0, 3).join(",")})`);
+    if ((out.rawLoader || []).length > wantLoaders.length) wrong.push(`${out.rawLoader.length} code snippets — expected ${wantLoaders.length}`);
+    if ((out.rawLoader || []).length && out.rawLoader[0] !== `ca-pub-${pub}`) wrong.push(`first code snippet ${out.rawLoader[0]} — the primary ca-pub-${pub} must come first`);
     if (adsMiss.length) wrong.push(`ads.txt missing ${adsMiss.length}/${all.length}`);
     // 22 Nov 2026 (owner): "hapus seluruh kode adsense tumpuk dan meta tag nya … sisakan 3 adsense saja" — any account
     // outside the list (an old stacked meta tag, ads.txt line or loader) means the site is not clean yet.
@@ -252,7 +258,7 @@ for (const domain of domains) {
     if ((out.adsterraRequests || []).length || out.htmlAdsterra) wrong.push("adsterra");
     if (out.manualUnits) wrong.push(`${out.manualUnits} manual ad unit(s) — Auto ads only`);
     if ((out.robotsBlocks || []).length) wrong.push(`robots.txt blocks ${out.robotsBlocks.join(", ")} from the whole site`);
-    out.verdict = out.error ? `UNREACHABLE (${out.error.slice(0, 60)})` : wrong.length ? `WRONG: ${wrong.join(" · ")}` : `OK ca-pub-${pub} + ${all.length - 1} stacked`;
+    out.verdict = out.error ? `UNREACHABLE (${out.error.slice(0, 60)})` : wrong.length ? `WRONG: ${wrong.join(" · ")}` : `OK ca-pub-${pub} + ${all.length - 1} stacked (${(out.rawLoader || []).length} code snippets)`;
     if (host !== domain) out.verdict += ` (read on ${host}; the zone is not on Cloudflare yet)`;
     verdicts.push(`${domain.padEnd(12)} ${out.verdict}`);
   }

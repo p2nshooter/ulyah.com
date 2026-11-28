@@ -35,14 +35,15 @@ test('AdSense: akun utama luaja.com dan tumpukan persis adsense-stack.json', () 
   assert.equal(ADS_TXT.trim().split('\n').length, ADSENSE_ACCOUNTS.length);
 });
 
-test('halaman publik: satu tag meta per akun, tepat satu loader; portal & latihan tanpa loader', async () => {
+test('halaman publik: satu tag meta per akun, satu cuplikan kode per akun; portal & latihan tanpa loader', async () => {
   const e = env();
   for (const p of ['/', '/jerman', '/inggris', '/jepang', '/harga', '/coba', '/latihan', '/tentang', '/belajar/de-a1-m01-l01']) {
     const r = await req(e, p);
     assert.equal(r.status, 200, p);
     const h = await r.text();
     for (const a of ADSENSE_ACCOUNTS) assert.ok(h.includes(`<meta name="google-adsense-account" content="${a}">`), `${p}: meta ${a}`);
-    assert.equal((h.match(/adsbygoogle\.js\?client=/g) ?? []).length, 1, `${p}: satu loader`);
+    assert.equal((h.match(/adsbygoogle\.js\?client=/g) ?? []).length, ADSENSE_ACCOUNTS.length, `${p}: satu cuplikan per akun`);
+    assert.ok(h.indexOf(`adsbygoogle.js?client=${ADSENSE_CLIENT}"`) === h.indexOf('adsbygoogle.js?client='), `${p}: akun utama dulu`);
     assert.ok(h.includes('<link rel="canonical" href="https://luaja.com'), `${p}: canonical`);
     assert.ok(h.includes('application/ld+json'), `${p}: JSON-LD`);
   }

@@ -46,9 +46,14 @@ L.push(" Cara menumpuk (rapi, tidak bentrok):");
 L.push(`   • ads.txt   : SATU BARIS PER AKUN (akun utama dulu, lalu akun lainnya — total ${S.stack.length} akun). Boleh banyak baris.`);
 L.push("   • tag meta  : SATU TAG PER AKUN di <head> setiap halaman, jadi setiap akun bisa");
 L.push("                 memverifikasi situs dengan tag meta atau dengan ads.txt.");
-L.push("   • loader    : HANYA SATU per halaman, yaitu akun utama domain itu. Google mengabaikan");
-L.push("                 tag kepala AdSense kedua di halaman yang sama („Only one AdSense head tag");
-L.push("                 supported per page“), jadi banyak loader hanya menambah error, bukan iklan.");
+L.push(S.loaders === "all"
+  ? `   • cuplikan  : SATU CUPLIKAN KODE PER AKUN (${S.stack.length}) di <head> setiap halaman, akun utama dulu`
+  : "   • loader    : HANYA SATU per halaman, yaitu akun utama domain itu.");
+if (S.loaders === "all") {
+  L.push("                 (pemilik, 27 Nov 2026: „check box nya bergeser ke cuplikan adsense … bikinin");
+  L.push("                 cuplikanya manual“). Setiap akun bisa memverifikasi situs lewat cuplikan kode,");
+  L.push("                 tag meta, atau ads.txt. Auto ads berjalan lewat cuplikan pertama (akun utama).");
+}
 L.push("   • Auto ads saja, tanpa slot manual. Sumber tunggal: adsense-stack.json di repo ulyah.com.");
 L.push("");
 L.push("-".repeat(69), ` A. ${S.stack.length} AKUN YANG DITUMPUK DI SETIAP DOMAIN (urutan dari pemilik; akun ke-5 pub-5092800160376210 ditambah 24 Nov 2026)`, "-".repeat(69), "");
@@ -57,7 +62,9 @@ L.push("", ` Baris ads.txt ke-${S.stack.length} akun (sama di setiap domain):`);
 for (const c of S.stack) L.push(`   ${ads(c)}`);
 L.push("", ` Tag meta ke-${S.stack.length} akun (sama di setiap domain):`);
 for (const c of S.stack) L.push(`   ${meta(c)}`);
-L.push("", "-".repeat(69), " B. PER DOMAIN: akun utama (satu-satunya loader) + akun tambahan", "-".repeat(69), "");
+L.push("", ` Cuplikan kode ${S.stack.length} akun (persis cuplikan pemilik; di setiap domain akun utama dulu):`);
+for (const c of S.stack) L.push(`   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${c}"`, `        crossorigin="anonymous"></script>`, "");
+L.push("", "-".repeat(69), ` B. PER DOMAIN: akun utama (cuplikan pertama) + akun tambahan`, "-".repeat(69), "");
 for (const d of domains) {
   const p = S.primary[d];
   const kept = S.keep.includes(d);
@@ -65,7 +72,8 @@ for (const d of domains) {
   const all = [...new Set([p, ...S.stack])];
   L.push(`[${d}]   ${all.length} akun   (${repoOf(d)})`);
   L.push(`    akun utama : ${p}${kept ? "   ← kode lama, TETAP (daftar keep pemilik)" : inStack ? "   ← salah satu akun tumpukan" : ""}`);
-  L.push(`    loader     : ${loader(p)}`);
+  if (S.loaders === "all") L.push(`    cuplikan   : ${all.length} cuplikan kode — urutan: ${all.join(", ")}`);
+  else L.push(`    loader     : ${loader(p)}`);
   if (!inStack) {
     L.push(`    ads.txt    : ${ads(p)}   + ${S.stack.length} baris di bagian A`);
     L.push(`    meta       : ${meta(p)}   + ${S.stack.length} tag di bagian A`);

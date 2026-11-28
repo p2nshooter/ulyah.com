@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { SERVED_LOCALES, getLocale, isValidLocale, DEFAULT_LOCALE, LOCALE_SITE } from "@ulyah/shared/i18n";
 import { getDictionary } from "@/dictionaries";
-import { AD_ACCOUNTS, AD_CLIENT_ID } from "@/lib/ad-config";
+import { AD_ACCOUNTS, AD_LOADERS } from "@/lib/ad-config";
 import { TENANT, tenantTagline } from "@/lib/tenant";
 import { jsonLdHtml } from "@/lib/structured-data";
 import { ThemeProvider } from "@/components/ThemeProvider";
@@ -338,16 +338,20 @@ export default async function LocaleLayout({
             12 Oct: "Adslot manual jika itu milik adsense biarkan, dan biarkan
             otomatis"). The async loader never blocks rendering; the id is the
             one constant /ads.txt and the units read. Since 7 Nov 2026 every
-            stacked account has its own meta tag (AD_ACCOUNTS); the loader stays
-            one, the primary account. */}
+            stacked account has its own meta tag (AD_ACCOUNTS); since 27 Nov
+            2026 also its own code snippet (AD_LOADERS, the primary first —
+            owner: "bikinin cuplikanya manual"). */}
         {AD_ACCOUNTS.map((account) => (
           <meta key={account} name="google-adsense-account" content={account} />
         ))}
-        <script
-          async
-          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${AD_CLIENT_ID}`}
-          crossOrigin="anonymous"
-        />
+        {AD_LOADERS.map((account) => (
+          <script
+            key={`ads-${account}`}
+            async
+            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${account}`}
+            crossOrigin="anonymous"
+          />
+        ))}
       </head>
       <body className={localeDef.dir === "rtl" ? "font-arabic-ui" : ""}>
         <SwRegister />
