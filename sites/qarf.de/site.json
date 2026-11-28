@@ -15,27 +15,178 @@
   "email": "kontakt@qarf.de",
   "author": "QARF Redaktion",
   "fonts": "https://fonts.googleapis.com/css2?family=Gilda+Display&family=Jost:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
-  "paths": { "article": "/ratgeber/", "category": "/themen/" },
+  "paths": {
+    "article": "/ratgeber/",
+    "category": "/themen/"
+  },
   "categories": [
-    { "slug": "bohnen-und-roestung", "name": "Bohnen & Röstung", "icon": "bohne", "description": "Arabica und Robusta, Aufbereitung, Röstgrade, Röstdatum und Herkunftskaffees: was in der Bohne steckt, bevor du sie mahlst." },
-    { "slug": "kaffee-zubereiten", "name": "Kaffee zubereiten", "icon": "kanne", "description": "Handfilter, Filtermaschine, French Press, Espressokocher, Siebträger, Cold Brew und Mokka: jede Methode Schritt für Schritt." },
-    { "slug": "muehlen-und-wasser", "name": "Mühlen & Wasser", "icon": "muehle", "description": "Mahlwerke, Mahlgrad, Mühlenpflege, Wasserhärte, Entkalken und Extraktion: die stillen Hebel hinter jeder guten Tasse." },
-    { "slug": "teesorten", "name": "Teesorten", "icon": "blatt", "description": "Grüntee, Schwarztee, Oolong, weißer Tee, Matcha, Pu-Erh und Kräutertee: woher sie kommen, wie sie entstehen und schmecken." },
-    { "slug": "tee-zubereiten", "name": "Tee zubereiten", "icon": "teekanne", "description": "Ziehzeiten und Temperaturen, Zubehör, Gongfu Cha, Eistee, Chai und ostfriesische Teekultur: Tee ohne Bitterkeit aufgießen." },
-    { "slug": "genuss-und-wissen", "name": "Genuss & Wissen", "icon": "laterne", "description": "Koffein, Lagerung, Anbauländer, Siegel, entkoffeinierter Kaffee und Verkostung: Hintergrundwissen für bewussten Genuss." }
+    {
+      "slug": "bohnen-und-roestung",
+      "name": "Bohnen & Röstung",
+      "icon": "bohne",
+      "description": "Arabica und Robusta, Aufbereitung, Röstgrade, Röstdatum und Herkunftskaffees: was in der Bohne steckt, bevor du sie mahlst."
+    },
+    {
+      "slug": "kaffee-zubereiten",
+      "name": "Kaffee zubereiten",
+      "icon": "kanne",
+      "description": "Handfilter, Filtermaschine, French Press, Espressokocher, Siebträger, Cold Brew und Mokka: jede Methode Schritt für Schritt."
+    },
+    {
+      "slug": "muehlen-und-wasser",
+      "name": "Mühlen & Wasser",
+      "icon": "muehle",
+      "description": "Mahlwerke, Mahlgrad, Mühlenpflege, Wasserhärte, Entkalken und Extraktion: die stillen Hebel hinter jeder guten Tasse."
+    },
+    {
+      "slug": "teesorten",
+      "name": "Teesorten",
+      "icon": "blatt",
+      "description": "Grüntee, Schwarztee, Oolong, weißer Tee, Matcha, Pu-Erh und Kräutertee: woher sie kommen, wie sie entstehen und schmecken."
+    },
+    {
+      "slug": "tee-zubereiten",
+      "name": "Tee zubereiten",
+      "icon": "teekanne",
+      "description": "Ziehzeiten und Temperaturen, Zubehör, Gongfu Cha, Eistee, Chai und ostfriesische Teekultur: Tee ohne Bitterkeit aufgießen."
+    },
+    {
+      "slug": "genuss-und-wissen",
+      "name": "Genuss & Wissen",
+      "icon": "laterne",
+      "description": "Koffein, Lagerung, Anbauländer, Siegel, entkoffeinierter Kaffee und Verkostung: Hintergrundwissen für bewussten Genuss."
+    }
   ],
-  "promo": { "slug": "fuer-roestereien", "label": "✦ Für Röstereien" },
+  "promo": {
+    "slug": "fuer-roestereien",
+    "label": "✦ Für Röstereien"
+  },
   "menu": [
-    { "label": "Über uns", "href": "/ueber-uns/" },
-    { "label": "Brühtabelle", "href": "/bruehtabelle/" },
-    { "label": "Kontakt", "href": "/kontakt/" }
+    {
+      "label": "Über uns",
+      "href": "/ueber-uns/"
+    },
+    {
+      "label": "Brühtabelle",
+      "href": "/bruehtabelle/"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/kontakt/"
+    }
   ],
   "legal": [
-    { "label": "Impressum", "href": "/impressum/" },
-    { "label": "Datenschutz", "href": "/datenschutz/" },
-    { "label": "Cookie-Richtlinie", "href": "/cookie-richtlinie/" },
-    { "label": "Nutzungsbedingungen", "href": "/nutzungsbedingungen/" },
-    { "label": "Haftungsausschluss", "href": "/haftungsausschluss/" },
-    { "label": "Redaktionsgrundsätze", "href": "/redaktionsgrundsaetze/" }
-  ]
+    {
+      "label": "Impressum",
+      "href": "/impressum/"
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/datenschutz/"
+    },
+    {
+      "label": "Cookie-Richtlinie",
+      "href": "/cookie-richtlinie/"
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "/nutzungsbedingungen/"
+    },
+    {
+      "label": "Haftungsausschluss",
+      "href": "/haftungsausschluss/"
+    },
+    {
+      "label": "Redaktionsgrundsätze",
+      "href": "/redaktionsgrundsaetze/"
+    }
+  ],
+  "en": {
+    "since": "2026-11-24",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Source of aromatic roasts & fine teas",
+    "tagline": "The guide to coffee and tea at home: beans, leaves, water and time, explained thoroughly and calmly",
+    "description": "QARF explains coffee and tea for home: beans and roasting, hand filters, French press, espresso maker, portafilter and cold brew, grinders and water, types of tea, brewing times as well as caffeine, storage, origin and seals.",
+    "author": "QARF editorial team",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "bohnen-und-roestung": {
+        "slug": "beans-roasting",
+        "name": "Beans & Roasting",
+        "description": "Arabica and Robusta, preparation, roasting levels, roasting date and coffee origin: what is in the bean before you grind it."
+      },
+      "kaffee-zubereiten": {
+        "slug": "making-coffee",
+        "name": "Making coffee",
+        "description": "Hand filter, filter machine, French press, espresso maker, portafilter, cold brew and mocha: each method step by step."
+      },
+      "muehlen-und-wasser": {
+        "slug": "mills-water",
+        "name": "Mills & water",
+        "description": "Grinders, grinding degree, mill care, water hardness, descaling and extraction: the silent levers behind every good cup."
+      },
+      "teesorten": {
+        "slug": "types-of-tea",
+        "name": "Types of tea",
+        "description": "Green tea, black tea, oolong, white tea, matcha, pu-erh and herbal tea: where they come from, how they are created and how they taste."
+      },
+      "tee-zubereiten": {
+        "slug": "prepare-tea",
+        "name": "Prepare tea",
+        "description": "Brewing times and temperatures, accessories, Gongfu Cha, iced tea, chai and East Frisian tea culture: pour tea without bitterness."
+      },
+      "genuss-und-wissen": {
+        "slug": "enjoyment-knowledge",
+        "name": "Enjoyment & knowledge",
+        "description": "Caffeine, storage, growing countries, seals, decaffeinated coffee and tasting: background knowledge for conscious enjoyment."
+      }
+    },
+    "promo": {
+      "label": "✦ For roasters"
+    },
+    "menu": [
+      {
+        "label": "About us",
+        "href": "/ueber-uns/"
+      },
+      {
+        "label": "Brewing table",
+        "href": "/bruehtabelle/"
+      },
+      {
+        "label": "Contact",
+        "href": "/kontakt/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Imprint",
+        "href": "/impressum/"
+      },
+      {
+        "label": "Data protection",
+        "href": "/datenschutz/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookie-richtlinie/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/nutzungsbedingungen/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/haftungsausschluss/"
+      },
+      {
+        "label": "Editorial principles",
+        "href": "/redaktionsgrundsaetze/"
+      }
+    ]
+  }
 }
