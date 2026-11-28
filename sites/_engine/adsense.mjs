@@ -3,10 +3,12 @@
 // repository, adsense-stack.json, shared with apps/web, detektor-artikel and scripts/site-audit.mjs
 // (docs/ADSENSE-BLUEPRINT.md §23).
 //
-//   primary  — the one account whose loader script runs on the page. Google ignores a second AdSense head tag on the
-//              same page ("Only one AdSense head tag supported per page"), so there is never more than one loader.
+//   primary  — the domain's main account: its loader comes first on the page, so Auto ads run on it.
 //   accounts — every account the site authorises: the primary first, then the stack. Each gets its own
 //              google-adsense-account meta tag and its own ads.txt line, so each account can verify the site.
+//   loaders  — the AdSense code snippets in <head>. Since 27 Nov 2026 (owner: "check box nya bergeser ke cuplikan adsense
+//              … bikinin cuplikanya manual", adsense-stack.json "loaders": "all") one per account, primary first, so every
+//              account can also verify the site by the code-snippet method.
 //
 // A domain the stack does not list (zufiq.de) keeps the single account in its site.json.
 import { readFileSync } from "node:fs";
@@ -26,8 +28,9 @@ export function stack() {
 export function adsenseFor(domain, siteAdsense = "") {
   const s = stack();
   const primary = s.primary[domain];
-  if (!primary) return siteAdsense ? { primary: siteAdsense, accounts: [siteAdsense], stacked: false } : null;
-  return { primary, accounts: [...new Set([primary, ...s.stack])], stacked: true };
+  if (!primary) return siteAdsense ? { primary: siteAdsense, accounts: [siteAdsense], loaders: [siteAdsense], stacked: false } : null;
+  const accounts = [...new Set([primary, ...s.stack])];
+  return { primary, accounts, loaders: s.loaders === "all" ? accounts : [primary], stacked: true };
 }
 
 export const pubOf = (client) => client.replace(/^ca-/, "");
@@ -42,10 +45,14 @@ export function snippetsText(domain, ad) {
   const lines = [
     `AdSense ${domain} — ${ad.accounts.length} akun (adsense-stack.json, docs/ADSENSE-BLUEPRINT.md §23)`,
     "",
-    "Cuplikan adsense (di <head> setiap halaman — satu loader saja, akun utama)",
-    `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ad.primary}"`,
-    `     crossorigin="anonymous"></script>`,
-    "",
+    ad.loaders.length > 1
+      ? `Cuplikan adsense (di <head> setiap halaman — ${ad.loaders.length} cuplikan, satu per akun, akun utama dulu; persis cuplikan pemilik 27 Nov 2026)`
+      : "Cuplikan adsense (di <head> setiap halaman — satu loader, akun utama)",
+    ...ad.loaders.flatMap((c) => [
+      `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${c}"`,
+      `     crossorigin="anonymous"></script>`,
+      "",
+    ]),
     `Cuplikan ads.txt (https://${domain}/ads.txt)`,
     ...ad.accounts.map(adsTxtLine),
     "",

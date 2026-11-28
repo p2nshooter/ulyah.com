@@ -15,4 +15,6 @@ export const ADSENSE_STACK = [
 export const ADSENSE_ACCOUNTS: readonly string[] = [...new Set([ADSENSE_CLIENT, ...ADSENSE_STACK])];
 export const ADS_TXT = `${ADSENSE_ACCOUNTS.map((a) => `google.com, ${a.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0`).join('\n')}\n`;
 export const ADSENSE_METAS = ADSENSE_ACCOUNTS.map((a) => `<meta name="google-adsense-account" content="${a}">`).join('\n');
-export const ADSENSE_LOADER = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>`;
+// Cuplikan kode AdSense: satu per akun, akun utama dulu (pemilik, 27 Nov 2026: „check box nya bergeser ke cuplikan
+// adsense … bikinin cuplikanya manual“; adsense-stack.json "loaders": "all").
+export const ADSENSE_LOADER = ADSENSE_ACCOUNTS.map((a) => `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${a}" crossorigin="anonymous"></script>`).join('\n');

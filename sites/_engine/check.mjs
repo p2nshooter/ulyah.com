@@ -154,16 +154,14 @@ export async function check(domain) {
       const loaders = [...manual.matchAll(/<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=[^"]+"\s+crossorigin="anonymous"><\/script>/g)].map((m) => m[0].replace(/\s+/g, " "));
       manualSnippets = {
         metas: [...manual.matchAll(/<meta name="google-adsense-account" content="[^"]+">/g)].map((m) => m[0]),
-        loader: loaders[0] || "",
-        loaders: loaders.length,
+        loaders,
         adsTxt: [...manual.matchAll(/^google\.com, pub-\d{16}, DIRECT, f08c47fec0942fa0$/gm)].map((m) => m[0]),
       };
       ok(
         JSON.stringify(manualSnippets.metas) === JSON.stringify(ad.accounts.map(metaTag)) &&
-          manualSnippets.loaders === 1 &&
-          manualSnippets.loader === loaderTag(ad.primary) &&
+          JSON.stringify(manualSnippets.loaders) === JSON.stringify(ad.loaders.map(loaderTag)) &&
           JSON.stringify(manualSnippets.adsTxt) === JSON.stringify(ad.accounts.map(adsTxtLine)),
-        "ADSENSE.txt (one loader, a meta tag and an ads.txt line per account) matches adsense-stack.json",
+        `ADSENSE.txt (${ad.loaders.length} code snippet(s), a meta tag and an ads.txt line per account) matches adsense-stack.json`,
         JSON.stringify(manualSnippets),
       );
     }
@@ -189,9 +187,9 @@ export async function check(domain) {
   for (const file of html) {
     const s = readFileSync(file, "utf8");
     const rel = file.slice(out.length);
-    if (site.adsense && (!ad.accounts.every((a) => s.includes(metaTag(a))) || !s.includes(loaderTag(ad.primary)))) missingTag.push(rel);
-    // One loader per page: Google ignores a second AdSense head tag ("Only one AdSense head tag supported per page").
-    else if (site.adsense && (s.match(/adsbygoogle\.js\?client=/g) || []).length !== 1) missingTag.push(`${rel} (loaders: ${(s.match(/adsbygoogle\.js\?client=/g) || []).length})`);
+    if (site.adsense && (!ad.accounts.every((a) => s.includes(metaTag(a))) || !ad.loaders.every((a) => s.includes(loaderTag(a))))) missingTag.push(rel);
+    // The code snippets of adsense-stack.json and nothing else (27 Nov 2026: one per account, the primary first).
+    else if (site.adsense && ((s.match(/adsbygoogle\.js\?client=/g) || []).length !== ad.loaders.length || s.indexOf(loaderTag(ad.primary)) !== s.indexOf('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'))) missingTag.push(`${rel} (loaders: ${(s.match(/adsbygoogle\.js\?client=/g) || []).length}, expected ${ad.loaders.length}, primary first)`);
     if (BANNED.test(s)) banned.push(rel);
     // Auto ads only (owner, 4 Oct 2026: "cukup cuplikan AdSense, ads.txt & tag
     // meta"): a page carries the loader and the meta tag, never a manual unit.
@@ -207,7 +205,7 @@ export async function check(domain) {
       if (!exists) brokenLinks.add(`${target} (in ${rel})`);
     }
   }
-  if (site.adsense) ok(missingTag.length === 0, `all ${html.length} pages carry every AdSense meta tag and exactly one loader`, missingTag.slice(0, 5).join(", "));
+  if (site.adsense) ok(missingTag.length === 0, `all ${html.length} pages carry every AdSense meta tag and one code snippet per account (primary first)`, missingTag.slice(0, 5).join(", "));
   ok(banned.length === 0, "no other ad network and no placeholder text anywhere", banned.slice(0, 5).join(", "));
   ok(manualUnits.length === 0, "no manual ad unit anywhere — AdSense loader + meta + ads.txt only (Auto ads)", manualUnits.slice(0, 5).join(", "));
   ok(langWrong.length === 0, `every page declares its language (lang="${site.lang}"${english ? ', /en/ lang="en"' : ""})`, langWrong.slice(0, 5).join(", "));

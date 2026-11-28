@@ -571,10 +571,10 @@ export async function build(domain, { quiet = false } = {}) {
         `<meta property="og:image" content="${image || ogImage}">`,
         !image && has("og.png") ? `<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(site.name)}">` : "",
         `<meta name="twitter:card" content="summary_large_image">`,
-        // Google AdSense — every account the site authorises gets its meta tag (adsense-stack.json); one loader, the
-        // primary account (site.json "adsense"). /ads.txt lists the same accounts.
+        // Google AdSense — every account the site authorises gets its meta tag (adsense-stack.json) and, since 27 Nov
+        // 2026, its own code snippet (ad.loaders: the primary, site.json "adsense", first). /ads.txt lists the same accounts.
         ad ? ad.accounts.map((a) => metaTag(esc(a))).join("\n") : "",
-        ad ? loaderTag(esc(ad.primary)) : "",
+        ad ? ad.loaders.map((a) => loaderTag(esc(a))).join("\n") : "",
         site.fonts ? `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="${esc(site.fonts)}">` : "",
         `<link rel="stylesheet" href="${asset("palace.css")}">`,
         site.promo ? promoStyle(site.promo.href) : "",

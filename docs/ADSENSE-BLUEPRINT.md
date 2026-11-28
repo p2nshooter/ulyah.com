@@ -2061,3 +2061,18 @@ memang belum tercantum di mana pun, atau crawler AdSense belum membaca ulang ads
 apps/web `ad-config.ts`, detektor-artikel `ui.ts` (+ uji e2e 5 akun), jenius `adsense.ts`, 26 `sites/*/ADSENSE.txt`,
 `docs/ADSENSE-SEMUA-DOMAIN.txt`; luaja.com & yapida.sch.id membaca `adsense-stack.json` langsung; axto.io dan delapan
 repositori mitra (xaa, axtodev, oldco.in, profity.in, Jai, Lie, axto.us) mengikuti.
+
+### 23.11 — 27 Nov 2026: cuplikan kode setiap akun di setiap halaman
+
+Pemilik: „Website masih blm di otorisasi jg, coba pasang cuplikan adsensenya, krn check box nya bergeser ke cuplikan
+adsense“ dan „adsense buatin meta tag, ads.txt dan cuplikan adsense … bikinin cuplikanya manual“ (lima cuplikan kode
+ditempel: pub-5928074389292014, pub-6560360898389273, pub-4906992051458194, pub-6701063918838796, pub-5092800160376210).
+Di layar verifikasi AdSense metode yang tercentang kini „Cuplikan kode AdSense“; selama ini hanya akun utama tiap domain
+yang punya cuplikan kode di halaman, jadi keempat akun lain hanya bisa lolos lewat tag meta atau ads.txt.
+
+- `adsense-stack.json` → `"loaders": "all"`: setiap halaman memuat cuplikan kode **setiap** akun (5), akun utama domain
+  lebih dulu, persis format cuplikan Google. Tag meta dan ads.txt tetap satu per akun.
+- Auto ads berjalan lewat cuplikan pertama; cuplikan lain untuk verifikasi (Google memakai satu tag kepala per halaman).
+- Sumber: engine `sites/_engine/adsense.mjs` (`ad.loaders`), apps/web `AD_LOADERS`, detektor-artikel `ADSENSE_LOADERS`,
+  jenius/luaja/yapida `ADSENSE_LOADER`; axto.io dan repositori mitra mengikuti di repositorinya.
+- Penjaga: `check.mjs`, `check-ads.ts`, uji unit/e2e, cek live di workflow deploy, `site-audit.mjs`.

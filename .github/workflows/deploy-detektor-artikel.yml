@@ -141,8 +141,10 @@ jobs:
           home=$(curl -sfL "$URL/")
           for c in $(node -e 'const s=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));console.log([...new Set([s.primary["xscan.es"],...s.stack])].join(" "))' "$STACK"); do
             echo "$home" | grep -q "name=\"google-adsense-account\" content=\"$c\"" || { echo "::error::tag meta AdSense $c hilang"; exit 1; }
+            echo "$home" | grep -q "adsbygoogle.js?client=$c\"" || { echo "::error::cuplikan AdSense $c hilang"; exit 1; }
           done
-          [ "$(echo "$home" | grep -o 'adsbygoogle.js?client=' | wc -l)" = "1" ] || { echo "::error::harus tepat satu loader AdSense"; exit 1; }
+          # 27 Nov 2026 (pemilik: „bikinin cuplikanya manual“): satu cuplikan kode per akun, sama banyak dengan tag meta.
+          [ "$(echo "$home" | grep -o 'adsbygoogle.js?client=' | wc -l)" = "$(echo "$home" | grep -o 'name="google-adsense-account"' | wc -l)" ] || { echo "::error::harus satu cuplikan AdSense per akun"; exit 1; }
           echo "$home" | grep -q 'adsbygoogle.js?client=ca-pub-5928074389292014' || { echo "::error::loader AdSense hilang"; exit 1; }
           if curl -sf "$URL/robots.txt" | grep -qx 'Disallow: /'; then echo "::error::robots.txt menutup situs"; exit 1; fi
           {

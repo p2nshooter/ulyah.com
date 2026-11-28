@@ -57,16 +57,17 @@ check("a real publisher id is exported", Boolean(client), adConfig.slice(0, 200)
 
 const layout = read("apps/web/src/app/[locale]/layout.tsx");
 check(
-  "the loader snippet is in the layout, from that constant, async + crossorigin",
-  /adsbygoogle\.js\?client=\$\{AD_CLIENT_ID\}/.test(layout) && /\basync\b/.test(layout) && /crossOrigin="anonymous"/.test(layout),
-  "the layout must load pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${AD_CLIENT_ID}"
+  "the code snippets are in the layout, one per account from AD_LOADERS (primary first), async + crossorigin",
+  /AD_LOADERS\.map\(\(account\) =>/.test(layout) && /adsbygoogle\.js\?client=\$\{account\}/.test(layout) && /\basync\b/.test(layout) && /crossOrigin="anonymous"/.test(layout) &&
+    /export const AD_LOADERS: readonly string\[\] = AD_ACCOUNTS;/.test(adConfig),
+  "the layout must render AD_LOADERS.map(account => adsbygoogle.js?client=${account}) and AD_LOADERS must be AD_ACCOUNTS"
 );
 check(
   "a google-adsense-account meta tag per authorised account is in the layout (AD_ACCOUNTS)",
   /AD_ACCOUNTS\.map\(\(account\) => \(\s*<meta key=\{account\} name="google-adsense-account" content=\{account\} \/>/.test(layout)
 );
 check(
-  "exactly one loader script in the layout (Google ignores a second AdSense head tag)",
+  "one loader element in the layout source, mapped over AD_LOADERS (27 Nov 2026: a code snippet per account)",
   (layout.match(/adsbygoogle\.js\?client=/g) || []).length === 1
 );
 check(

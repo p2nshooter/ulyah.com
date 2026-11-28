@@ -97,6 +97,14 @@ export const AD_ACCOUNTS: readonly string[] =
   TENANT.id === "dawa" ? [AD_CLIENT_ID] : [...new Set([AD_CLIENT_ID, ...STACK])];
 
 /**
+ * The AdSense code snippets in <head>. Owner, 27 Nov 2026: "check box nya bergeser ke cuplikan adsense … bikinin
+ * cuplikanya manual" — one snippet per authorised account (adsense-stack.json "loaders": "all"), the primary first, so
+ * every account can verify the site by the code-snippet method as well. Auto ads run on the first one. dawa.es keeps its
+ * one original account.
+ */
+export const AD_LOADERS: readonly string[] = AD_ACCOUNTS;
+
+/**
  * Whether this build renders manual ad units at all: dawa.es, and nothing
  * else.
  *
