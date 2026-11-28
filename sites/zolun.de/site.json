@@ -15,27 +15,178 @@
   "email": "kontakt@zolun.de",
   "author": "ZOLUN Redaktion",
   "fonts": "https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Sora:wght@300;400;500;600;700&display=swap",
-  "paths": { "article": "/reisen/", "category": "/themen/" },
+  "paths": {
+    "article": "/reisen/",
+    "category": "/themen/"
+  },
   "categories": [
-    { "slug": "nordsee-und-ostsee", "name": "Nordsee & Ostsee", "icon": "leuchtturm", "description": "Watt und Gezeiten, Badeorte, Strandkorb, Seebrücken und Steilküsten: wie Urlaub an Nord- und Ostsee funktioniert und welche Küste zu dir passt." },
-    { "slug": "inseln", "name": "Inseln", "icon": "insel", "description": "Sylt, Föhr, Amrum, Rügen, Usedom, Fehmarn, die Ostfriesischen Inseln und die Halligen: Fähren, autofreie Inseln, Reisezeit und Inselalltag erklärt." },
-    { "slug": "seen-und-fluesse", "name": "Seen & Flüsse", "icon": "welle", "description": "Bodensee, Chiemsee, Mecklenburgische Seenplatte, Spreewald und Flusstäler: Baden, Bootfahren, Radeln am Ufer und ruhige Ferientage am Wasser." },
-    { "slug": "staedtereisen", "name": "Städtereisen", "icon": "tor", "description": "Berlin, Hamburg, München, Dresden, Köln und kleine Altstädte: Wochenenden klug planen, Museen, Weihnachtsmärkte, Stadtpässe und Unterkunft in guter Lage." },
-    { "slug": "anreise-und-unterkunft", "name": "Anreise & Unterkunft", "icon": "fahrkarte", "description": "Bahn und Deutschlandticket, Fernbus, Auto und Fähre, dazu Ferienwohnung, Hotel, Pension oder Camping: so kommst du entspannt an und wohnst passend." },
-    { "slug": "reiseplanung", "name": "Reiseplanung", "icon": "koffer", "description": "Beste Reisezeit, Packlisten, Urlaub mit Kindern oder Hund, Ideen für Regentage und ein ehrliches Budget: Planung, die deinen Urlaub spürbar entspannter macht." }
+    {
+      "slug": "nordsee-und-ostsee",
+      "name": "Nordsee & Ostsee",
+      "icon": "leuchtturm",
+      "description": "Watt und Gezeiten, Badeorte, Strandkorb, Seebrücken und Steilküsten: wie Urlaub an Nord- und Ostsee funktioniert und welche Küste zu dir passt."
+    },
+    {
+      "slug": "inseln",
+      "name": "Inseln",
+      "icon": "insel",
+      "description": "Sylt, Föhr, Amrum, Rügen, Usedom, Fehmarn, die Ostfriesischen Inseln und die Halligen: Fähren, autofreie Inseln, Reisezeit und Inselalltag erklärt."
+    },
+    {
+      "slug": "seen-und-fluesse",
+      "name": "Seen & Flüsse",
+      "icon": "welle",
+      "description": "Bodensee, Chiemsee, Mecklenburgische Seenplatte, Spreewald und Flusstäler: Baden, Bootfahren, Radeln am Ufer und ruhige Ferientage am Wasser."
+    },
+    {
+      "slug": "staedtereisen",
+      "name": "Städtereisen",
+      "icon": "tor",
+      "description": "Berlin, Hamburg, München, Dresden, Köln und kleine Altstädte: Wochenenden klug planen, Museen, Weihnachtsmärkte, Stadtpässe und Unterkunft in guter Lage."
+    },
+    {
+      "slug": "anreise-und-unterkunft",
+      "name": "Anreise & Unterkunft",
+      "icon": "fahrkarte",
+      "description": "Bahn und Deutschlandticket, Fernbus, Auto und Fähre, dazu Ferienwohnung, Hotel, Pension oder Camping: so kommst du entspannt an und wohnst passend."
+    },
+    {
+      "slug": "reiseplanung",
+      "name": "Reiseplanung",
+      "icon": "koffer",
+      "description": "Beste Reisezeit, Packlisten, Urlaub mit Kindern oder Hund, Ideen für Regentage und ein ehrliches Budget: Planung, die deinen Urlaub spürbar entspannter macht."
+    }
   ],
-  "promo": { "slug": "fuer-gastgeber", "label": "✦ Für Gastgeber" },
+  "promo": {
+    "slug": "fuer-gastgeber",
+    "label": "✦ Für Gastgeber"
+  },
   "menu": [
-    { "label": "Über uns", "href": "/ueber-uns/" },
-    { "label": "Reisecheck", "href": "/reisecheck/" },
-    { "label": "Kontakt", "href": "/kontakt/" }
+    {
+      "label": "Über uns",
+      "href": "/ueber-uns/"
+    },
+    {
+      "label": "Reisecheck",
+      "href": "/reisecheck/"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/kontakt/"
+    }
   ],
   "legal": [
-    { "label": "Impressum", "href": "/impressum/" },
-    { "label": "Datenschutz", "href": "/datenschutz/" },
-    { "label": "Cookie-Richtlinie", "href": "/cookie-richtlinie/" },
-    { "label": "Nutzungsbedingungen", "href": "/nutzungsbedingungen/" },
-    { "label": "Haftungsausschluss", "href": "/haftungsausschluss/" },
-    { "label": "Redaktionsgrundsätze", "href": "/redaktionsgrundsaetze/" }
-  ]
+    {
+      "label": "Impressum",
+      "href": "/impressum/"
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/datenschutz/"
+    },
+    {
+      "label": "Cookie-Richtlinie",
+      "href": "/cookie-richtlinie/"
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "/nutzungsbedingungen/"
+    },
+    {
+      "label": "Haftungsausschluss",
+      "href": "/haftungsausschluss/"
+    },
+    {
+      "label": "Redaktionsgrundsätze",
+      "href": "/redaktionsgrundsaetze/"
+    }
+  ],
+  "en": {
+    "since": "2026-11-26",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Between the Baltic Sea, land and North Sea",
+    "tagline": "Vacation in Germany planned with a steady hand: coast, islands, lakes and cities, explained honestly and thoroughly",
+    "description": "ZOLUN is a guide for holidays in Germany: North Sea and Baltic Sea, islands, lakes and city trips, as well as arrival by train and Germany ticket, accommodation, best travel time, packing lists and traveling with children or dogs.",
+    "author": "ZOLUN editorial team",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "nordsee-und-ostsee": {
+        "slug": "north-sea-baltic-sea",
+        "name": "North Sea & Baltic Sea",
+        "description": "Watts and tides, seaside resorts, beach chairs, piers and cliffs: how holidays on the North and Baltic Seas work and which coast is right for you."
+      },
+      "inseln": {
+        "slug": "islands",
+        "name": "Islands",
+        "description": "Sylt, Föhr, Amrum, Rügen, Usedom, Fehmarn, the East Frisian Islands and the Halligen: ferries, car-free islands, travel times and everyday life on the island explained."
+      },
+      "seen-und-fluesse": {
+        "slug": "lakes-rivers",
+        "name": "Lakes & Rivers",
+        "description": "Lake Constance, Lake Chiemsee, Mecklenburg Lake District, Spreewald and river valleys: swimming, boating, cycling on the shore and quiet holidays by the water."
+      },
+      "staedtereisen": {
+        "slug": "city-trips",
+        "name": "City trips",
+        "description": "Berlin, Hamburg, Munich, Dresden, Cologne and small old towns: plan weekends wisely, museums, Christmas markets, city passes and accommodation in a good location."
+      },
+      "anreise-und-unterkunft": {
+        "slug": "arrival-accommodation",
+        "name": "Arrival & accommodation",
+        "description": "Train and Germany ticket, long-distance bus, car and ferry, plus a holiday apartment, hotel, guesthouse or camping: so you arrive relaxed and live appropriately."
+      },
+      "reiseplanung": {
+        "slug": "travel-planning",
+        "name": "Travel planning",
+        "description": "Best travel time, packing lists, vacation with children or dogs, ideas for rainy days and an honest budget: planning that will make your vacation noticeably more relaxing."
+      }
+    },
+    "promo": {
+      "label": "✦ For hosts"
+    },
+    "menu": [
+      {
+        "label": "About us",
+        "href": "/ueber-uns/"
+      },
+      {
+        "label": "Traveler's check",
+        "href": "/reisecheck/"
+      },
+      {
+        "label": "Contact",
+        "href": "/kontakt/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Imprint",
+        "href": "/impressum/"
+      },
+      {
+        "label": "Data protection",
+        "href": "/datenschutz/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookie-richtlinie/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/nutzungsbedingungen/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/haftungsausschluss/"
+      },
+      {
+        "label": "Editorial principles",
+        "href": "/redaktionsgrundsaetze/"
+      }
+    ]
+  }
 }
