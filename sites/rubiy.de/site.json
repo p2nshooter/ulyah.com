@@ -15,27 +15,178 @@
   "email": "kontakt@rubiy.de",
   "author": "RUBIY Küchenredaktion",
   "fonts": "https://fonts.googleapis.com/css2?family=Prata&family=Lexend:wght@300;400;500;600;700&display=swap",
-  "paths": { "article": "/kueche/", "category": "/jahreszeiten/" },
+  "paths": {
+    "article": "/kueche/",
+    "category": "/jahreszeiten/"
+  },
   "categories": [
-    { "slug": "fruehling", "name": "Frühling", "icon": "spargel", "description": "Spargel, Bärlauch, Rhabarber, Radieschen und die ersten Erdbeeren: Rezepte und Wissen für die frische Jahreszeit." },
-    { "slug": "sommer", "name": "Sommer", "icon": "tomate", "description": "Tomaten, Zucchini, Beeren, Gurken und Zwetschgen: leichte Sommerküche und Ideen für die Erntefülle." },
-    { "slug": "herbst", "name": "Herbst", "icon": "kuerbis", "description": "Kürbis, Äpfel, Pilze, Rotkohl, Maronen und Quitten: wärmende Herbstküche mit regionalen Zutaten." },
-    { "slug": "winter", "name": "Winter", "icon": "kohl", "description": "Grünkohl, Rote Bete, Steckrübe, Feldsalat und Wurzelgemüse: kräftige Winterküche aus dem Lager." },
-    { "slug": "vorrat-und-konservieren", "name": "Vorrat & Konservieren", "icon": "glas", "description": "Einkochen, Marmelade, Fermentieren, Einfrieren und Trocknen: die Ernte sicher haltbar machen." },
-    { "slug": "kuechenwissen", "name": "Küchenwissen", "icon": "messer", "description": "Saisonkalender, Lagerung, Resteküche, Schneidetechniken und Einkaufen auf dem Wochenmarkt." }
+    {
+      "slug": "fruehling",
+      "name": "Frühling",
+      "icon": "spargel",
+      "description": "Spargel, Bärlauch, Rhabarber, Radieschen und die ersten Erdbeeren: Rezepte und Wissen für die frische Jahreszeit."
+    },
+    {
+      "slug": "sommer",
+      "name": "Sommer",
+      "icon": "tomate",
+      "description": "Tomaten, Zucchini, Beeren, Gurken und Zwetschgen: leichte Sommerküche und Ideen für die Erntefülle."
+    },
+    {
+      "slug": "herbst",
+      "name": "Herbst",
+      "icon": "kuerbis",
+      "description": "Kürbis, Äpfel, Pilze, Rotkohl, Maronen und Quitten: wärmende Herbstküche mit regionalen Zutaten."
+    },
+    {
+      "slug": "winter",
+      "name": "Winter",
+      "icon": "kohl",
+      "description": "Grünkohl, Rote Bete, Steckrübe, Feldsalat und Wurzelgemüse: kräftige Winterküche aus dem Lager."
+    },
+    {
+      "slug": "vorrat-und-konservieren",
+      "name": "Vorrat & Konservieren",
+      "icon": "glas",
+      "description": "Einkochen, Marmelade, Fermentieren, Einfrieren und Trocknen: die Ernte sicher haltbar machen."
+    },
+    {
+      "slug": "kuechenwissen",
+      "name": "Küchenwissen",
+      "icon": "messer",
+      "description": "Saisonkalender, Lagerung, Resteküche, Schneidetechniken und Einkaufen auf dem Wochenmarkt."
+    }
   ],
-  "promo": { "slug": "kueche-und-technik", "label": "✦ Küche & Technik" },
+  "promo": {
+    "slug": "kueche-und-technik",
+    "label": "✦ Küche & Technik"
+  },
   "menu": [
-    { "label": "Über uns", "href": "/ueber-uns/" },
-    { "label": "Saisonkalender", "href": "/saisonkalender/" },
-    { "label": "Kontakt", "href": "/kontakt/" }
+    {
+      "label": "Über uns",
+      "href": "/ueber-uns/"
+    },
+    {
+      "label": "Saisonkalender",
+      "href": "/saisonkalender/"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/kontakt/"
+    }
   ],
   "legal": [
-    { "label": "Impressum", "href": "/impressum/" },
-    { "label": "Datenschutz", "href": "/datenschutz/" },
-    { "label": "Cookie-Richtlinie", "href": "/cookie-richtlinie/" },
-    { "label": "Nutzungsbedingungen", "href": "/nutzungsbedingungen/" },
-    { "label": "Haftungsausschluss", "href": "/haftungsausschluss/" },
-    { "label": "Redaktionsgrundsätze", "href": "/redaktionsgrundsaetze/" }
-  ]
+    {
+      "label": "Impressum",
+      "href": "/impressum/"
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/datenschutz/"
+    },
+    {
+      "label": "Cookie-Richtlinie",
+      "href": "/cookie-richtlinie/"
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "/nutzungsbedingungen/"
+    },
+    {
+      "label": "Haftungsausschluss",
+      "href": "/haftungsausschluss/"
+    },
+    {
+      "label": "Redaktionsgrundsätze",
+      "href": "/redaktionsgrundsaetze/"
+    }
+  ],
+  "en": {
+    "since": "2026-11-26",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Turnip, Pear & Season",
+    "tagline": "Cook seasonally with what's growing: recipes, pantry knowledge and kitchen crafts",
+    "description": "RUBIY is a guide for seasonal cooking in Germany: What grows in spring, summer, autumn and winter, how to store it, preserve it and prepare it, with tried-and-tested recipes, seasonal calendars and kitchen knowledge for every day.",
+    "author": "RUBIY kitchen editorial team",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "fruehling": {
+        "slug": "spring",
+        "name": "Spring",
+        "description": "Asparagus, wild garlic, rhubarb, radishes and the first strawberries: recipes and knowledge for the fresh season."
+      },
+      "sommer": {
+        "slug": "summer",
+        "name": "Summer",
+        "description": "Tomatoes, zucchini, berries, cucumbers and plums: light summer cuisine and ideas for harvest abundance."
+      },
+      "herbst": {
+        "slug": "autumn",
+        "name": "Autumn",
+        "description": "Pumpkin, apples, mushrooms, red cabbage, chestnuts and quinces: warming autumn cuisine with regional ingredients."
+      },
+      "winter": {
+        "slug": "winter",
+        "name": "Winter",
+        "description": "Kale, beetroot, turnip, lamb's lettuce and root vegetables: hearty winter cuisine from the camp."
+      },
+      "vorrat-und-konservieren": {
+        "slug": "stock-preserve",
+        "name": "Stock & Preserve",
+        "description": "Preserving, jam, fermenting, freezing and drying: preserving the harvest safely."
+      },
+      "kuechenwissen": {
+        "slug": "kitchen-knowledge",
+        "name": "Kitchen knowledge",
+        "description": "Seasonal calendar, storage, cooking leftovers, cutting techniques and shopping at the weekly market."
+      }
+    },
+    "promo": {
+      "label": "✦ Kitchen & technology"
+    },
+    "menu": [
+      {
+        "label": "About us",
+        "href": "/ueber-uns/"
+      },
+      {
+        "label": "Seasonal calendar",
+        "href": "/saisonkalender/"
+      },
+      {
+        "label": "Contact",
+        "href": "/kontakt/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Imprint",
+        "href": "/impressum/"
+      },
+      {
+        "label": "Data protection",
+        "href": "/datenschutz/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookie-richtlinie/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/nutzungsbedingungen/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/haftungsausschluss/"
+      },
+      {
+        "label": "Editorial principles",
+        "href": "/redaktionsgrundsaetze/"
+      }
+    ]
+  }
 }

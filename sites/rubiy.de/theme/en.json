@@ -19,7 +19,11 @@
     "Frisch aus der Küche": "Fresh from the kitchen",
     "Ratgeber": "Guide",
     "Das ganze Regal": "The whole shelf",
-    "Alle Beiträge": "All posts"
+    "Alle Beiträge": "All posts",
+    "Mengen und Garzeiten sind Richtwerte und hängen von Zutaten, Herd und Geschmack ab.": "Amounts and cooking times are guidelines and depend on ingredients, stove and taste.",
+    "Bei Allergien und Unverträglichkeiten prüfe jede Zutat.": "If you have allergies or intolerances, check each ingredient.",
+    "Wildpflanzen und Pilze nur sammeln und essen, wenn du sie sicher bestimmen kannst.": "Only collect and eat wild plants and mushrooms if you can identify them with certainty.",
+    "Mehr in unserem": "More in ours"
   },
   "patterns": [],
   "keep": []
