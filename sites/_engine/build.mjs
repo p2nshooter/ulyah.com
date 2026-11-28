@@ -179,7 +179,10 @@ export async function build(domain, { quiet = false } = {}) {
           const orig = parseFrontmatter(readFileSync(join(origDir, file), "utf8")).data;
           if (!data.slug) throw new Error(`content/en/articles/${file}: an English slug is required`);
           const date = [orig.date, data.date || v.since].sort().at(-1);
-          data = { ...orig, updated: undefined, change: undefined, ...data, date, category: orig.category, original: orig.slug || file.replace(/\.md$/, "") };
+          // seoTitle is written in the original language: an English page that inherited it carried the German/Spanish
+          // search title (duplicate title → check.mjs refused the English edition). It is only kept when the English
+          // file names its own.
+          data = { ...orig, updated: undefined, change: undefined, seoTitle: undefined, ...data, date, category: orig.category, original: orig.slug || file.replace(/\.md$/, "") };
           if (data.updated && data.updated < date) delete data.updated;
         }
         const slug = data.slug || file.replace(/\.md$/, "");

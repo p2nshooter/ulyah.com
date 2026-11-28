@@ -348,9 +348,16 @@ async function themeStrings(tr: Translate, domain: string, lang: string): Promis
   const pieces = new Set<string>();
   for (const f of files) {
     for (const raw of themeText(readFileSync(f, "utf8")).split(/\s{2,}|\n/)) {
-      const p = raw.trim();
-      if (p.length < 2 || p.length > 200 || !/\p{L}{2}/u.test(p)) continue;
-      if ((p.toLowerCase().match(/\p{L}+/gu) ?? []).some((w: string) => set.has(w))) pieces.add(p);
+      // A long theme paragraph (the safety note in a footer, ~250 characters) used to be skipped whole, so its words
+      // stayed German/Spanish on every English page and check.mjs refused to switch the edition on — for weeks, on 21
+      // sites (owner, 28 Nov 2026: „g ada satu pun yg tampil … harusnya otomatis“). Long pieces go sentence by sentence;
+      // the theme translator replaces substrings, so each sentence is matched inside the paragraph.
+      const whole = raw.trim();
+      for (const part of whole.length > 200 ? whole.split(/(?<=[.!?;:])\s+/) : [whole]) {
+        const p = part.trim();
+        if (p.length < 2 || p.length > 400 || !/\p{L}{2}/u.test(p)) continue;
+        if ((p.toLowerCase().match(/\p{L}+/gu) ?? []).some((w: string) => set.has(w))) pieces.add(p);
+      }
     }
   }
   if (pieces.size === 0) return 0;
