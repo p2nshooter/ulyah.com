@@ -83,8 +83,12 @@ export const FOREIGN = {
 };
 
 /** The text of a rendered English page outside the article text: what its theme wrote. */
+/** Elements marked translate="no" (a brand's own-language name, e.g. QULEN = "Quelle des Lernens") stay as written. */
+const NO_TR = /<(\w+)\b[^>]*\btranslate="no"[^>]*>[\s\S]*?<\/\1>/gi;
+
 export function themeText(html) {
   return String(html)
+    .replace(NO_TR, " ")
     .replace(/<!--engine-content-->[\s\S]*?<!--\/engine-content-->/g, " ")
     .replace(/<script\b[\s\S]*?<\/script\b[^>]*>/gi, " ")
     .replace(/<style\b[\s\S]*?<\/style\b[^>]*>/gi, " ")
@@ -116,15 +120,54 @@ export function themeNodes(html) {
     .filter(Boolean);
 }
 
+/**
+ * Like themeNodes(), but keeps the text nodes of one block together: inline tags (span, em, strong, a …) do not end a
+ * group. A heading such as "Queso, kéfir <span>y</span> bollería" is three text nodes — each one alone may hold no
+ * tell-tale foreign word ("Queso, kéfir"), yet check.mjs reads the joined line and finds "y" (qkb.es, 29 Nov 2026).
+ * The translator works per text node, so each node of a foreign group must be in the list.
+ */
+const INLINE = /^<\/?(?:a|abbr|b|bdi|bdo|cite|code|data|dfn|em|i|kbd|mark|q|s|samp|small|span|strong|sub|sup|time|u|var|wbr)\b/i;
+export function themeGroups(html) {
+  return String(html)
+    .replace(NO_TR, "\u0000")
+    .replace(/<!--engine-content-->[\s\S]*?<!--\/engine-content-->/g, "\u0000")
+    .replace(/<script\b[\s\S]*?<\/script\b[^>]*>/gi, "\u0000")
+    .replace(/<style\b[\s\S]*?<\/style\b[^>]*>/gi, "\u0000")
+    .replace(/<head\b[\s\S]*?<\/head>/i, "\u0000")
+    .replace(/<[^>]*\b(?:aria-label|title|alt|placeholder)="([^"]*)"[^>]*>/g, "\u0000$1\u0000")
+    .replace(/<[^>]+>/g, (t) => (INLINE.test(t) ? "\u0001" : "\u0000"))
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&[a-z#0-9]+;/gi, " ")
+    .split(/\u0000|\n/)
+    .map((g) => g.split("\u0001").map((x) => x.replace(/\s+/g, " ").trim()).filter(Boolean))
+    .filter((g) => g.length);
+}
+
 /** Foreign words left in an English page's own (theme) text, with a little context each. */
+const ARTICLES = new Set(["el", "la", "los", "las"]);
+
 export function leftovers(html, lang, allow = []) {
   const words = new Set(FOREIGN[lang] || []);
   const keep = new Set(allow.map((w) => w.toLowerCase()));
   const text = themeText(html).replace(/\s+/g, " ");
   const hits = [];
-  for (const m of text.matchAll(/[\p{L}]+/gu)) {
+  const toks = [...text.matchAll(/[\p{L}]+/gu)];
+  const cap = (t) => Boolean(t) && /^\p{Lu}/u.test(t[0]);
+  const name = (t) => cap(t) && !words.has(t[0].toLowerCase());
+  const gap = (a, b) => text.slice(a.index + a[0].length, b.index);
+  toks.forEach((m, i) => {
     const w = m[0].toLowerCase();
-    if (words.has(w) && !keep.has(w)) hits.push(text.slice(Math.max(0, m.index - 30), m.index + 30).trim());
-  }
+    if (!words.has(w) || keep.has(w)) return;
+    const prev = toks[i - 1], next = toks[i + 1];
+    // Proper names are not leftovers (pab.lat, rough.lat, velnixo.de, 29 Nov 2026):
+    // "El Niño", "El Chepe", "La Paz" — an article glued to a capitalised name;
+    if (ARTICLES.has(w) && cap(m) && name(next) && gap(m, next) === " ") return;
+    // "Rosa del Inca" — a lowercase connective between two capitalised names;
+    if (!cap(m) && name(prev) && name(next) && gap(prev, m) === " " && gap(m, next) === " ") return;
+    // "pumps, Allen keys" — a capitalised word in the middle of a list is a name, not the German "allen".
+    if (cap(m) && prev && /^\p{Ll}/u.test(prev[0]) && gap(prev, m) === ", ") return;
+    hits.push(text.slice(Math.max(0, m.index - 30), m.index + 30).trim());
+  });
   return hits;
 }

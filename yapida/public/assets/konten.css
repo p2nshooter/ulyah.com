@@ -199,3 +199,9 @@ html.js .kartu-isi.muncul.tampak,html.js .kartu-album.muncul.tampak,html.js .kar
 .kh-panah{color:var(--e600);font-weight:800;transition:transform .3s}
 .kartu-halaman:hover .kh-panah{transform:translateX(4px)}
 .halaman-lain{margin:1.4rem auto 0;max-width:72rem;padding:0 1rem;align-items:center}
+/* butir video di album (pemilik, 29 Nov 2026) */
+.foto-video .foto-putar{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:rgba(2,22,15,.72);color:#fff9e3;font-style:normal;font-size:1.5rem;box-shadow:0 10px 30px -8px #000;transition:transform .3s}
+.foto-video .foto-putar small{position:absolute;bottom:-1.6rem;font-size:.72rem;padding:.1rem .45rem;border-radius:999px;background:rgba(2,22,15,.72)}
+.foto-video:hover .foto-putar{transform:translate(-50%,-50%) scale(1.1)}
+.lightbox video{max-width:100%;max-height:82vh;border-radius:10px;background:#000;box-shadow:0 30px 80px -20px #000}
+@media (prefers-reduced-motion:reduce){.foto-video .foto-putar{transition:none}}

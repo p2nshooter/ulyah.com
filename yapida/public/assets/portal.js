@@ -102,25 +102,104 @@
     hapus.addEventListener('click', function () { inp.value = ''; pra.innerHTML = ''; hapus.hidden = true; kotor = true; st.textContent = ''; });
   });
 
-  /* ── album foto: tambah banyak, keterangan, urutkan, hapus ── */
+  /* ── album foto & video: tambah banyak, ganti, sampul, keterangan, urutkan, hapus ── */
+  var MAKS_VIDEO = 95 * 1024 * 1024;
+  // Sampul video dari bingkai di detik ke-1 (atau sepertiga durasi untuk video pendek). Bila peramban tidak bisa membaca
+  // videonya (mis. HEVC di Chrome), dibuat sampul polos — mesin kompres tetap mengubah videonya ke H.264.
+  function posterVideo(file) {
+    var tipe = /webm/i.test(file.type) ? 'video/webm' : 'video/mp4';
+    // Isi berkas disalin ke Blob baru bertipe video (nama & tipe kiriman tidak ikut) → alamat blob: milik halaman ini.
+    return new Response(file.stream()).blob().then(function (isi) { return new Blob([isi], { type: tipe }); }).then(function (salinan) { return new Promise(function (ok) {
+      var url = URL.createObjectURL(salinan), v = d.createElement('video'), selesai = false;
+      v.muted = true; v.playsInline = true; v.preload = 'auto';
+      var beres = function (blob) { if (selesai) return; selesai = true; clearTimeout(t); var dur = isFinite(v.duration) ? v.duration : 0; v.removeAttribute('src'); v.load(); URL.revokeObjectURL(url); ok({ blob: blob, d: dur }); };
+      var polos = function () {
+        var cv = d.createElement('canvas'); cv.width = 1280; cv.height = 720; var cx = cv.getContext('2d');
+        var g = cx.createLinearGradient(0, 0, 1280, 720); g.addColorStop(0, '#0b3d2c'); g.addColorStop(1, '#14523c'); cx.fillStyle = g; cx.fillRect(0, 0, 1280, 720);
+        cx.fillStyle = 'rgba(255,249,227,.92)'; cx.beginPath(); cx.arc(640, 330, 90, 0, Math.PI * 2); cx.fill();
+        cx.fillStyle = '#0b3d2c'; cx.beginPath(); cx.moveTo(612, 280); cx.lineTo(612, 380); cx.lineTo(698, 330); cx.closePath(); cx.fill();
+        cx.fillStyle = '#ecd990'; cx.font = '600 34px system-ui,sans-serif'; cx.textAlign = 'center'; cx.fillText(String(file.name || 'Video').slice(0, 60), 640, 500);
+        cv.toBlob(function (b) { beres(b); }, 'image/jpeg', 0.88);
+      };
+      var t = setTimeout(polos, 20000);
+      v.addEventListener('error', polos);
+      v.addEventListener('loadedmetadata', function () { var dur = isFinite(v.duration) ? v.duration : 2; v.currentTime = Math.min(1, dur / 3); });
+      v.addEventListener('seeked', function () {
+        try {
+          if (!v.videoWidth) return polos();
+          var s = Math.min(1, 1920 / Math.max(v.videoWidth, v.videoHeight)), w = Math.round(v.videoWidth * s), h = Math.round(v.videoHeight * s);
+          var cv = d.createElement('canvas'); cv.width = w; cv.height = h; cv.getContext('2d').drawImage(v, 0, 0, w, h);
+          cv.toBlob(function (b) { b ? beres(b) : polos(); }, 'image/jpeg', 0.88);
+        } catch (e) { polos(); }
+      }, { once: true });
+      v.src = url;
+    }); });
+  }
+  function kirimVideo(file, unit, kemajuan) {
+    if (file.size > MAKS_VIDEO) return Promise.reject(new Error('Video ' + file.name + ' lebih dari 95 MB — potong menjadi beberapa bagian.'));
+    var jenis = /webm/i.test(file.type) || /\.webm$/i.test(file.name) ? 'webm' : 'mp4';
+    return new Promise(function (ok, gagal) {
+      var x = new XMLHttpRequest();
+      x.open('POST', '/portal/unggah-video?unit=' + encodeURIComponent(unit) + '&jenis=' + jenis);
+      x.setRequestHeader('content-type', 'application/octet-stream'); x.setRequestHeader('accept', 'application/json');
+      x.upload.onprogress = function (e) { if (e.lengthComputable && kemajuan) kemajuan(e.loaded / e.total); };
+      x.onload = function () { var j = {}; try { j = JSON.parse(x.responseText); } catch (e) { j = {}; } if (x.status >= 200 && x.status < 300 && j.v) ok(j); else gagal(new Error(j.error || 'Unggahan video gagal.')); };
+      x.onerror = function () { gagal(new Error('Jaringan terputus saat mengunggah video.')); };
+      x.send(file);
+    });
+  }
+  /** Satu berkas (foto atau video) → satu butir album. */
+  function butirDari(file, unit, lapor) {
+    if (/^video\//.test(file.type) || /\.(mp4|mov|m4v|webm)$/i.test(file.name)) {
+      lapor('Menyiapkan sampul video…');
+      return posterVideo(file).then(function (p) {
+        if (!p.blob) throw new Error('Sampul video ' + file.name + ' gagal dibuat.');
+        return kirimBerkas(new File([p.blob], 'sampul.jpg', { type: 'image/jpeg' }), 'gambar', unit).then(function (s) {
+          return kirimVideo(file, unit, function (r) { lapor('Mengunggah video ' + Math.round(r * 100) + '%…'); }).then(function (j) {
+            var b = { f: s.f, k: s.k, v: j.v }; if (p.d > 0) b.d = Math.round(p.d); return b;
+          });
+        });
+      });
+    }
+    return kirimBerkas(file, 'gambar', unit).then(function (j) { return { f: j.f, k: j.k }; });
+  }
+  var durasi = function (s) { s = Math.round(s || 0); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); };
   $$('[data-galeri]').forEach(function (g) {
-    var inp = $('input[type="hidden"]', g), kisi = $('[data-galeri-kisi]', g), st = $('[data-unggah-status]', g);
-    var BERKAS = /^\d{4}\/\d{2}\/[0-9a-z]{16,40}(_k)?\.(jpg|png|webp)$/;
-    var pratinjau = function (f) { var n = String(f || ''); return BERKAS.test(n) ? '/f/' + n.split('/').map(encodeURIComponent).join('/') : ''; };
+    var inp = $('input[type="hidden"]', g), kisi = $('[data-galeri-kisi]', g), st = $('[data-unggah-status]', g), hitung = $('[data-galeri-hitung]', g);
+    var BERKAS = /^\d{4}\/\d{2}\/[0-9a-z]{16,40}(_k)?\.(jpg|png|webp)$/, VIDEO = /^\d{4}\/\d{2}\/[0-9a-z]{16,40}\.(mp4|webm)$/;
+    var jalur = function (f, re) { var n = String(f || ''); return re.test(n) ? '/f/' + n.split('/').map(encodeURIComponent).join('/') : ''; };
     var foto = []; try { foto = JSON.parse(inp.value || '[]'); } catch (e) { foto = []; }
     var simpanNilai = function () { inp.value = JSON.stringify(foto); kotor = true; };
-    var tarik = null;
+    var gantiInp = d.createElement('input'); gantiInp.type = 'file'; gantiInp.hidden = true; gantiInp.accept = 'image/*,video/mp4,video/quicktime,video/webm,.mov,.m4v'; g.appendChild(gantiInp);
+    var ganti = -1, tarik = null;
+    var tulisHitung = function () {
+      if (!hitung) return;
+      var nv = foto.filter(function (p) { return p.v; }).length, nf = foto.length - nv;
+      hitung.textContent = foto.length ? nf + ' foto' + (nv ? ' · ' + nv + ' video' : '') + ' · butir pertama (★) menjadi sampul album.' : 'Belum ada foto atau video.';
+    };
     var lukis = function () {
       kisi.innerHTML = '';
       foto.forEach(function (p, i) {
-        var el = d.createElement('div'); el.className = 'p-galeri-butir'; el.draggable = true;
-        el.innerHTML = '<img alt=""><input type="text" maxlength="200" placeholder="Keterangan (opsional)"><div class="p-galeri-alat"><button type="button" data-a="kiri" aria-label="Geser ke kiri">‹</button><button type="button" data-a="kanan" aria-label="Geser ke kanan">›</button><button type="button" data-a="hapus" aria-label="Hapus foto">✕</button></div>';
-        el.querySelector('img').src = pratinjau(p.k || p.f);
+        var el = d.createElement('div'); el.className = 'p-galeri-butir' + (p.v ? ' p-galeri-video' : '') + (i === 0 ? ' p-galeri-sampul' : ''); el.draggable = true;
+        el.innerHTML = '<div class="p-galeri-pra"><img alt=""></div><input type="text" maxlength="200" placeholder="Keterangan (opsional)"><div class="p-galeri-alat"><button type="button" data-a="sampul" aria-label="Jadikan sampul album" title="Jadikan sampul">★</button><button type="button" data-a="kiri" aria-label="Geser ke kiri">‹</button><button type="button" data-a="kanan" aria-label="Geser ke kanan">›</button><button type="button" data-a="ganti" aria-label="Ganti berkas" title="Ganti dengan foto/video lain">⟳</button><button type="button" data-a="hapus" aria-label="Hapus">✕</button></div>';
+        el.querySelector('img').src = jalur(p.k || p.f, BERKAS);
+        if (p.v) {
+          var tanda = d.createElement('button'); tanda.type = 'button'; tanda.className = 'p-galeri-putar'; tanda.setAttribute('data-a', 'putar'); tanda.setAttribute('aria-label', 'Putar video');
+          tanda.textContent = '▶ ' + (p.d ? durasi(p.d) : 'video'); el.querySelector('.p-galeri-pra').appendChild(tanda);
+        }
         var ket = el.querySelector('input'); ket.value = p.ket || '';
         ket.addEventListener('input', function () { p.ket = ket.value; simpanNilai(); });
         el.addEventListener('click', function (e) {
           var a = e.target.getAttribute && e.target.getAttribute('data-a'); if (!a) return;
+          if (a === 'putar') {
+            var pra = el.querySelector('.p-galeri-pra'), vid = d.createElement('video');
+            vid.controls = true; vid.playsInline = true; vid.preload = 'metadata'; vid.poster = jalur(p.f, BERKAS); vid.src = jalur(p.v, VIDEO);
+            pra.innerHTML = ''; pra.appendChild(vid); vid.play().catch(function () {}); return;
+          }
+          if (a === 'ganti') { ganti = i; gantiInp.click(); return; }
+          if (a === 'hapus' && !window.confirm(p.v ? 'Hapus video ini dari album?' : 'Hapus foto ini dari album?')) return;
           if (a === 'hapus') foto.splice(i, 1);
+          if (a === 'sampul' && i > 0) foto.unshift(foto.splice(i, 1)[0]);
           if (a === 'kiri' && i > 0) foto.splice(i - 1, 0, foto.splice(i, 1)[0]);
           if (a === 'kanan' && i < foto.length - 1) foto.splice(i + 1, 0, foto.splice(i, 1)[0]);
           simpanNilai(); lukis();
@@ -131,17 +210,26 @@
         el.addEventListener('drop', function (e) { e.preventDefault(); if (tarik === null || tarik === i) return; foto.splice(i, 0, foto.splice(tarik, 1)[0]); tarik = null; simpanNilai(); lukis(); });
         kisi.appendChild(el);
       });
+      tulisHitung();
     };
     lukis();
-    $('input[type="file"]', g).addEventListener('change', function () {
-      var files = Array.prototype.slice.call(this.files || []); this.value = '';
-      var n = 0, gagal = 0;
+    var lapor = function (t) { st.textContent = t; };
+    var tambah = function (files) {
+      var n = 0, gagal = [], total = files.length;
       var berikut = function () {
-        if (!files.length) { st.textContent = n + ' foto ditambahkan' + (gagal ? ', ' + gagal + ' gagal' : '') + ' — tekan Simpan.'; return; }
-        var f = files.shift(); st.textContent = 'Mengunggah ' + (n + gagal + 1) + '…';
-        kirimBerkas(f, 'gambar', unitForm(g)).then(function (j) { foto.push({ f: j.f, k: j.k }); n++; simpanNilai(); lukis(); }, function () { gagal++; }).then(berikut);
+        if (!files.length) { st.textContent = n + ' butir ditambahkan' + (gagal.length ? ', ' + gagal.length + ' gagal (' + gagal.join('; ') + ')' : '') + ' — tekan Simpan.'; return; }
+        var f = files.shift(), ke = n + gagal.length + 1;
+        butirDari(f, unitForm(g), function (t) { lapor('[' + ke + '/' + total + '] ' + t); }).then(function (b) { foto.push(b); n++; simpanNilai(); lukis(); }, function (e) { gagal.push(e.message); }).then(berikut);
       };
       berikut();
+    };
+    $$('input[data-galeri-foto], input[data-galeri-video]', g).forEach(function (fi) {
+      fi.addEventListener('change', function () { var files = Array.prototype.slice.call(this.files || []); this.value = ''; if (files.length) tambah(files); });
+    });
+    gantiInp.addEventListener('change', function () {
+      var f = this.files && this.files[0], i = ganti; this.value = ''; ganti = -1;
+      if (!f || i < 0 || !foto[i]) return;
+      butirDari(f, unitForm(g), lapor).then(function (b) { if (foto[i].ket) b.ket = foto[i].ket; foto[i] = b; simpanNilai(); lukis(); st.textContent = 'Berkas diganti — tekan Simpan.'; }, function (e) { st.textContent = e.message; });
     });
   });
 

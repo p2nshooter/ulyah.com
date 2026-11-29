@@ -69,17 +69,23 @@ export function kartuAlbum(x: Ctx, it: IxItem): Raw {
 }
 
 export function galeriIndex(x: Ctx, items: IxItem[], pilih: string, ada: Set<string>): Raw {
-  return html`${kepalaHalaman('Galeri Kegiatan', 'Foto kegiatan santri, guru, dan jamaah dari setiap lembaga Yayasan Al-Huda Yapida.', [['Galeri', '/galeri']], 'Galeri foto')}
+  return html`${kepalaHalaman('Galeri Kegiatan', 'Foto dan video kegiatan santri, guru, dan jamaah dari setiap lembaga Yayasan Al-Huda Yapida.', [['Galeri', '/galeri']], 'Galeri foto & video')}
 <section class="bagian"><div class="wadah">${saringUnit(x, '/galeri', pilih, ada)}
-  ${items.length ? html`<div class="kisi-album">${items.map((it) => kartuAlbum(x, it))}</div>` : html`<p class="kosong-teks muncul">Belum ada album foto. Album diunggah admin setiap lembaga melalui portal.</p>`}
+  ${items.length ? html`<div class="kisi-album">${items.map((it) => kartuAlbum(x, it))}</div>` : html`<p class="kosong-teks muncul">Belum ada album. Foto dan video diunggah admin setiap lembaga melalui portal.</p>`}
 </div></section>`;
 }
 
+const durasi = (s: number) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+
 export function galeriDetail(x: Ctx, d: Dok): Raw {
   const foto = (Array.isArray(d.d.foto) ? d.d.foto : []) as FotoGaleri[];
-  return html`${kepalaHalaman(d.judul, String(d.d.ket ?? `${foto.length} foto kegiatan ${namaUnit(x, d.unit)}.`), [['Galeri', '/galeri'], [d.judul.slice(0, 40), `/galeri/${d.slug}`]], `${namaUnit(x, d.unit)} · ${tanggal(d.tanggal)}${d.d.tempat ? ` · ${String(d.d.tempat)}` : ''}`)}
+  const nv = foto.filter((p) => p.v).length;
+  const jumlah = `${foto.length - nv} foto${nv ? ` dan ${nv} video` : ''}`;
+  return html`${kepalaHalaman(d.judul, String(d.d.ket ?? `${jumlah} kegiatan ${namaUnit(x, d.unit)}.`), [['Galeri', '/galeri'], [d.judul.slice(0, 40), `/galeri/${d.slug}`]], `${namaUnit(x, d.unit)} · ${tanggal(d.tanggal)}${d.d.tempat ? ` · ${String(d.d.tempat)}` : ''} · ${jumlah}`)}
 <section class="bagian"><div class="wadah">
-  <div class="kisi-foto" data-lightbox>${foto.map((p, i) => html`<a class="foto-butir muncul" href="${x.media(p.f)}" data-indeks="${i}" data-ket="${p.ket ?? ''}"><img src="${x.media(p.k ?? x.kecil(p.f))}" alt="${p.ket ?? `${d.judul} — foto ${i + 1}`}" loading="lazy" decoding="async">${p.ket ? html`<span>${p.ket}</span>` : ''}</a>`)}</div>
+  <div class="kisi-foto" data-lightbox>${foto.map((p, i) => p.v
+    ? html`<a class="foto-butir foto-video muncul" href="${x.media(p.v)}" data-indeks="${i}" data-video="${x.media(p.v)}" data-poster="${x.media(p.f)}" data-ket="${p.ket ?? ''}"><img src="${x.media(p.k ?? x.kecil(p.f))}" alt="${p.ket ?? `${d.judul} — video ${i + 1}`}" loading="lazy" decoding="async"><i class="foto-putar" aria-hidden="true">▶${p.d ? html`<small>${durasi(p.d)}</small>` : ''}</i>${p.ket ? html`<span>${p.ket}</span>` : ''}</a>`
+    : html`<a class="foto-butir muncul" href="${x.media(p.f)}" data-indeks="${i}" data-ket="${p.ket ?? ''}"><img src="${x.media(p.k ?? x.kecil(p.f))}" alt="${p.ket ?? `${d.judul} — foto ${i + 1}`}" loading="lazy" decoding="async">${p.ket ? html`<span>${p.ket}</span>` : ''}</a>`)}</div>
   <p class="artikel-meta">${tautUnit(x, d.unit)} · <a href="/galeri">Semua album</a></p>
 </div></section>`;
 }

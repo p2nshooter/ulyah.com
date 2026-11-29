@@ -65,7 +65,11 @@ export interface Koleksi {
   menu?: 'isi' | 'dokumen' | 'siswa';
 }
 
-export interface FotoGaleri { f: string; k?: string; ket?: string }
+/**
+ * Satu butir album. Foto: f (+ k versi kecil). Video: v = berkas video, f/k = gambar sampulnya (poster), d = durasi detik —
+ * jadi semua tempat yang menampilkan sampul album tetap bekerja tanpa tahu butirnya video.
+ */
+export interface FotoGaleri { f: string; k?: string; ket?: string; v?: string; d?: number }
 
 export interface Dok {
   id: string;
@@ -104,6 +108,10 @@ const slugGuard = (kol: string, slug: string) => `u/slug/${kol}/${slug}`;
 const ID_RE = /^[a-z]{2,6}_[0-9A-Z]{20}$/;
 /** Kunci berkas di bucket media: 2026/11/<id>.<ext> (+ _k untuk versi kecil). */
 export const BERKAS_RE = /^\d{4}\/\d{2}\/[0-9a-z]{16,40}(_k)?\.(jpg|png|webp|pdf)$/;
+/** Kunci video di bucket media: 2026/11/<id>.mp4 | .webm (hanya butir album). */
+export const VIDEO_RE = /^\d{4}\/\d{2}\/[0-9a-z]{16,40}\.(mp4|webm)$/;
+/** Batas butir per album (foto + video). */
+export const MAKS_BUTIR = 400;
 
 function urutKey(def: Koleksi, d: Dok): string {
   if (def.urut === 'nomor') return `${String(Math.max(0, Math.min(99_999, Math.round(Number(d.d.urut) || 0)))).padStart(5, '0')}-${invTs(d.buat)}`;
@@ -185,14 +193,19 @@ export function bacaBidang(def: Koleksi, form: Record<string, unknown>, kelasUni
           const arr = JSON.parse(s) as unknown;
           if (!Array.isArray(arr)) throw new Error('bukan daftar');
           const foto: FotoGaleri[] = [];
-          for (const it of arr.slice(0, 120)) {
+          for (const it of arr.slice(0, MAKS_BUTIR)) {
             const o = it as FotoGaleri;
             if (!o || typeof o.f !== 'string' || !BERKAS_RE.test(o.f)) continue;
-            foto.push({ f: o.f, ...(typeof o.k === 'string' && BERKAS_RE.test(o.k) ? { k: o.k } : {}), ...(typeof o.ket === 'string' && o.ket.trim() ? { ket: o.ket.trim().slice(0, 200) } : {}) });
+            const video = typeof o.v === 'string' && VIDEO_RE.test(o.v);
+            const dur = Number(o.d);
+            foto.push({
+              f: o.f, ...(typeof o.k === 'string' && BERKAS_RE.test(o.k) ? { k: o.k } : {}), ...(typeof o.ket === 'string' && o.ket.trim() ? { ket: o.ket.trim().slice(0, 200) } : {}),
+              ...(video ? { v: o.v } : {}), ...(video && Number.isFinite(dur) && dur > 0 ? { d: Math.min(36_000, Math.round(dur)) } : {}),
+            });
           }
           if (foto.length) v = foto;
         } catch {
-          galat[b.k] = 'Daftar foto tidak terbaca — muat ulang halaman.';
+          galat[b.k] = 'Daftar foto & video tidak terbaca — muat ulang halaman.';
         }
         break;
       }

@@ -130,7 +130,7 @@ ${weltmeister()}
   <div class="hh-kopf__zeile">
     <a class="hh-marke" href="/" aria-label="${esc(site.name)}, ${esc(site.expansion)}: zur Startseite">
       ${rosette("hh-marke__rosette")}
-      <span class="hh-marke__texte"><span class="hh-marke__name">${esc(site.name)}</span><span class="hh-marke__lang"><b>Qu</b>elle des <b>Le</b>r<b>n</b>ens</span></span>
+      <span class="hh-marke__texte"><span class="hh-marke__name">${esc(site.name)}</span><span class="hh-marke__lang" lang="de" translate="no"><b>Qu</b>elle des <b>Le</b>r<b>n</b>ens</span></span>
     </a>
     <nav class="hh-oben" aria-label="Über ${esc(site.name)}">
       ${site.menu.map((m) => `<a href="${m.href}"${m.href === meta.path ? ' aria-current="page"' : ""}>${esc(m.label)}</a>`).join("\n      ")}
@@ -300,7 +300,7 @@ export function home(ctx) {
       <p class="hh-ueber__zeile">Über ${esc(site.name)}</p>
       <h2 id="hh-herz-t">Ein hörendes Herz für alle, die lernen</h2>
       <p>In einer alten Erzählung (1 Kön 3,9) wünscht sich der junge König Salomo kein Gold und keinen Ruhm, sondern ein <strong>hörendes Herz</strong>, um zu verstehen. Genau damit fängt gutes Lernen an: hinhören, was dich blockiert, was dir fehlt und was dir guttut.</p>
-      <p>${esc(site.name)} steht für <strong>Qu</strong>elle des <strong>Le</strong>r<strong>n</strong>ens. Wir schreiben für Schülerinnen und Schüler, Auszubildende, Studierende und alle, die sie begleiten. Unsere Geschichten sind Fiktion und als solche gekennzeichnet; unsere Tipps sind sorgfältig recherchiert, ohne Wunderversprechen und ohne Diagnosen.</p>
+      <p>${esc(site.name)} steht für <span lang="de" translate="no"><strong>Qu</strong>elle des <strong>Le</strong>r<strong>n</strong>ens</span>. Wir schreiben für Schülerinnen und Schüler, Auszubildende, Studierende und alle, die sie begleiten. Unsere Geschichten sind Fiktion und als solche gekennzeichnet; unsere Tipps sind sorgfältig recherchiert, ohne Wunderversprechen und ohne Diagnosen.</p>
       <p class="hh-herz__links"><a class="hh-taste hh-taste--gold" href="/ueber-uns/">Mehr über uns</a><a class="hh-taste hh-taste--hell" href="/redaktionsgrundsaetze/">So schreiben wir</a></p>
     </div>
   </div>

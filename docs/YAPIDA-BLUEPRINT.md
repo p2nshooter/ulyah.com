@@ -445,6 +445,28 @@ suara pembaca sesuai bahasa. Guru membuatnya di portal; paket contoh diberi tand
 - **Game** (anak sampai dewasa): tebak huruf, cocokkan Asmaul Husna, susun ayat, lanjutkan ayat, tebak surah, kuis Islami
   berjenjang — isi dari data yang sudah ada (Al-Qur'an, Asmaul Husna, doa) dan bank soal yang ditulis teliti.
 
+## 5f. Galeri foto & video — CRUD, impor Google Drive, kompres otomatis (perintah 27–29 Nov 2026)
+
+Pemilik: „upload foto & video Renovasi Masjid Jami' Alhuda … ambil langsung [folder Drive publik] … mesin kompres
+otomatis tanpa mengurangi kualitas … judul dari spanduk di foto“ dan „Di yapida.sch.id galeri yg sudah ter submit, bikin
+supaya bisa CRUD foto & video“.
+
+- **Butir album** `{ f, k?, ket?, v?, d? }`: foto = f (+ k versi kecil); video = v (MP4/WebM) + f/k sampul + d durasi —
+  sampul album & kisi tetap bekerja tanpa tahu butirnya video. Maks. 400 butir per album.
+- **Portal (CRUD)**: Tambah foto / Tambah video (banyak sekaligus), ✎ keterangan, ‹ › & seret untuk urutan, ★ sampul,
+  ⟳ ganti berkas (keterangan tetap), ✕ hapus, ▶ putar di tempat. Album yang sudah dikirim dibuka lagi dari daftar Galeri.
+- **Unggah video**: isi permintaan dialirkan langsung ke R2 (≤ 95 MB, tanpa ditampung di memori Worker), dicek dari byte
+  awalnya, sampul dibuat di peramban dari bingkai detik ke-1; diantrekan `q/kompres/<kunci>` di yapida-media.
+- **Mesin kompres** (`.github/workflows/yapida-impor-galeri.yml`, tiap jam): H.264 High CRF 22 slow, ≤ 1920 px, AAC,
+  faststart; ditulis ke kunci yang sama. Foto impor: JPEG lurus ≤ 2560 px → jpegtran tanpa rugi; lainnya diluruskan,
+  ≤ 2560 px, mutu 88; versi kecil 640 px.
+- **Impor Drive** (manual, tugas „impor“; pemilik 29 Nov: „Di dalam gdrive jg ada 3 folder, ini bikin galerinya“): SATU
+  ALBUM PER FOLDER (judul = nama folder, berkas lepas = album folder utama; lembaga dikenali dari judul, mis. „… MTs
+  Al-Huda“) → unduh → kompres → OCR spanduk (tesseract ind+eng) jadi keterangan foto & deskripsi album → R2; antrean `impor/galeri/<slug>.json` di yapida-data digabung detak tiap menit lewat simpan(). Album yang
+  sudah ada (judul sama tanpa memandang tanda baca) hanya ditambah butir baru; id berkas tetap dari id Drive (idempoten).
+- **Halaman publik**: butir video bertanda ▶ + durasi, diputar di lightbox; /f/ melayani Range (206) agar bisa digeser dan
+  langsung main di iPhone; service worker tidak menyimpan video/206.
+
 ## 6. Desain „Mihrab Zamrud“
 
 Zamrud tua, emas, gading, merah lambang. Pola bintang delapan (khatam), lengkung mihrab, lentera, bulan sabit. Huruf:

@@ -664,3 +664,10 @@ a.bs-peta-jj.aktif{border-color:var(--z600);box-shadow:inset 0 0 0 1px var(--z60
   .pd-nav button{padding:.45rem .7rem;font-size:.8rem}
 }
 @media (prefers-reduced-motion:reduce){.pd-panah,.pd-cincin-isi,.pd-kartu{transition:none}.pd-ol.pd-satu li.aktif,.pd-kartu.baru-paham{animation:none}}
+/* album foto & video (pemilik, 29 Nov 2026: „galeri yg sudah ter submit, bikin supaya bisa CRUD foto & video“) */
+.p-galeri-pra{position:relative}
+.p-galeri-pra video{width:100%;aspect-ratio:4/3;border-radius:8px;background:#000}
+.p-galeri-putar{position:absolute;left:.45rem;bottom:.45rem;padding:.2rem .55rem;border:0;border-radius:999px;background:rgba(2,22,15,.78);color:#fff9e3;font:600 .74rem/1.4 inherit;cursor:pointer}
+.p-galeri-sampul{outline:2px solid var(--emas,#c9a227);outline-offset:1px}
+.p-galeri-sampul .p-galeri-alat [data-a="sampul"]{background:var(--emas,#c9a227);color:#2a1a00}
+.p-galeri-alat{flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 1.2rem)}

@@ -10,7 +10,7 @@ import { kecil, media, origin, render, tidakAda } from '../lib/render.ts';
 import { getSitus, getUnit, listUnits } from '../data/site.ts';
 import { ambil, ambilSlug, bacaBidang, daftar, simpan, type Dok, type IxItem } from '../data/koleksi.ts';
 import { PENDAFTAR } from '../data/defs.ts';
-import { BERKAS_RE } from '../data/koleksi.ts';
+import { BERKAS_RE, VIDEO_RE } from '../data/koleksi.ts';
 import { videoKanal } from '../data/yt.ts';
 import { limit } from '../lib/ratelimit.ts';
 import { polos, ringkas } from '../lib/text.ts';
@@ -237,14 +237,35 @@ konten.post('/kontak', async (c) => {
 
 konten.get('/f/:y/:m/:nama', async (c) => {
   const kunci = `${c.req.param('y')}/${c.req.param('m')}/${c.req.param('nama')}`;
-  if (!BERKAS_RE.test(kunci)) return c.notFound();
-  const o = await c.env.MEDIA.get(`f/${kunci}`);
+  const video = VIDEO_RE.test(kunci);
+  if (!video && !BERKAS_RE.test(kunci)) return c.notFound();
+  // Video diputar sepotong-sepotong (Range → 206) agar bisa digeser dan langsung mulai, juga di Safari/iPhone.
+  const minta = video ? c.req.header('range') : undefined;
+  let o: R2Object | R2ObjectBody | null;
+  try {
+    o = await c.env.MEDIA.get(`f/${kunci}`, minta ? { range: c.req.raw.headers } : undefined);
+  } catch {
+    return c.body(null, 416, { 'content-range': 'bytes */*' });
+  }
   if (!o) return c.notFound();
   const h = new Headers();
   o.writeHttpMetadata(h);
   h.set('etag', o.httpEtag);
-  h.set('cache-control', 'public, max-age=31536000, immutable');
+  // Video bisa diganti mesin kompres dengan isi yang sama tetapi lebih kecil — tidak „immutable“.
+  h.set('cache-control', video ? 'public, max-age=86400' : 'public, max-age=31536000, immutable');
   h.set('x-content-type-options', 'nosniff');
   if (kunci.endsWith('.pdf')) h.set('content-disposition', 'inline');
-  return new Response(o.body, { headers: h });
+  const isi = 'body' in o ? o.body : null;
+  if (!video) return new Response(isi, { headers: h });
+  h.set('accept-ranges', 'bytes');
+  const r = minta ? (o.range as { offset?: number; length?: number; suffix?: number } | undefined) : undefined;
+  if (r && isi) {
+    const awal = r.suffix !== undefined ? Math.max(0, o.size - r.suffix) : r.offset ?? 0;
+    const pjg = r.suffix !== undefined ? o.size - awal : r.length ?? o.size - awal;
+    h.set('content-range', `bytes ${awal}-${awal + pjg - 1}/${o.size}`);
+    h.set('content-length', String(pjg));
+    return new Response(isi, { status: 206, headers: h });
+  }
+  h.set('content-length', String(o.size));
+  return new Response(isi, { headers: h });
 });

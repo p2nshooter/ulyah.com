@@ -21,7 +21,7 @@ import { getHalaman, getSitus, getUnit, hapusHalaman, listHalaman, listUnits, lu
 import { KELOMPOK, URUTAN_KELOMPOK, type Halaman, type Kelompok, type Situs, type Suara, type Unit, unitRingkas } from '../data/model.ts';
 import { ambil, bacaBidang, daftar, STATUS, type Dok, type Koleksi, type Status } from '../data/koleksi.ts';
 import { KOLEKSI, koleksi } from '../data/defs.ts';
-import { BerkasDitolak, unggah, urlBerkas } from '../data/media.ts';
+import { BerkasDitolak, unggah, unggahVideo, urlBerkas } from '../data/media.ts';
 import {
   bagian, centang, daftarDok, formDok, isian, kartuPin, masukPage, pasangPage, pilihan, portalPage, tabelAkun, unggahTunggal, type Kilat,
 } from '../pages/portal.ts';
@@ -736,6 +736,25 @@ portal.post('/portal/unggah', async (c) => {
   try {
     const hasil = await unggah(c.env, await berkas.arrayBuffer(), kecil, { oleh: u.id, unit: String(f.unit ?? ''), hanya: f.jenis === 'pdf' ? 'pdf' : 'gambar' });
     return c.json({ ...hasil, url: urlBerkas(c.env, hasil.f), urlKecil: hasil.k ? urlBerkas(c.env, hasil.k) : undefined });
+  } catch (err) {
+    if (err instanceof BerkasDitolak) return c.json({ error: err.message }, 400);
+    throw err;
+  }
+});
+
+/* Video album: isi permintaan = berkas video mentah (bukan formulir), dialirkan langsung ke R2. Sampulnya (gambar dari
+   bingkai video, dibuat di peramban) diunggah terpisah lewat /portal/unggah. */
+portal.post('/portal/unggah-video', async (c) => {
+  const u = c.get('user')!;
+  if (!(await limit(c.env, `unggah-video:${u.id}`, 60, 3600))) return c.json({ error: 'Terlalu banyak video dalam satu jam.' }, 429);
+  const body = c.req.raw.body;
+  if (!body) return c.json({ error: 'Tidak ada video.' }, 400);
+  const unit = c.req.query('unit') ?? '';
+  if (unit && unit !== 'yayasan' && !bolehUnit(u, unit)) return c.json({ error: 'Anda tidak mengelola lembaga ini.' }, 403);
+  try {
+    const hasil = await unggahVideo(c.env, body, Number(c.req.header('content-length')), { oleh: u.id, unit, jenis: c.req.query('jenis') === 'webm' ? 'webm' : 'mp4' });
+    await catat(c, 'video.unggah', `${hasil.v} (${Math.round(hasil.ukuran / 1024)} KB)`);
+    return c.json({ ...hasil, url: urlBerkas(c.env, hasil.v) });
   } catch (err) {
     if (err instanceof BerkasDitolak) return c.json({ error: err.message }, 400);
     throw err;
