@@ -29,7 +29,7 @@ import { join } from "node:path";
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 import { countWords, parseFrontmatter, slugify } from "../sites/_engine/lib/markdown.mjs";
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-import { FOREIGN, themeText } from "../sites/_engine/lib/i18n.mjs";
+import { FOREIGN, themeNodes } from "../sites/_engine/lib/i18n.mjs";
 import { translateBatchesParallel, type PoolKey } from "./ai-translate";
 import { loadKeyPool, translateBatch } from "./mesin-terjemah";
 import { R2S3 } from "./lib/r2-s3";
@@ -347,7 +347,7 @@ async function themeStrings(tr: Translate, domain: string, lang: string): Promis
   const set = new Set<string>(FOREIGN[lang] ?? []);
   const pieces = new Set<string>();
   for (const f of files) {
-    for (const raw of themeText(readFileSync(f, "utf8")).split(/\s{2,}|\n/)) {
+    for (const raw of themeNodes(readFileSync(f, "utf8"))) {
       // A long theme paragraph (the safety note in a footer, ~250 characters) used to be skipped whole, so its words
       // stayed German/Spanish on every English page and check.mjs refused to switch the edition on — for weeks, on 21
       // sites (owner, 28 Nov 2026: „g ada satu pun yg tampil … harusnya otomatis“). Long pieces go sentence by sentence;
