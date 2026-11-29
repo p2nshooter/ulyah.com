@@ -15,6 +15,7 @@
 import { GALERI } from './defs.ts';
 import { ambilSlug, ambil, BERKAS_RE, daftar, MAKS_BUTIR, simpan, VIDEO_RE, type Dok, type FotoGaleri } from './koleksi.ts';
 import type { Store } from '../lib/store.ts';
+import { listUnits, type UnitItem } from './site.ts';
 import { slugify } from '../lib/text.ts';
 
 export const ANTRE_IMPOR = 'impor/galeri/';
@@ -32,6 +33,26 @@ export interface AntreanAlbum {
 }
 
 const kunciSama = (s: string) => slugify(s, 120).replace(/-/g, '');
+
+/** Kata-kata nama untuk dicocokkan: „Al-Huda“/„Al Huda“ → alhuda, „Jami’“ → jami. */
+const kata = (s: string) => slugify(s, 200).replace(/(^|-)al-huda(?=-|$)/g, '$1alhuda').split('-').filter(Boolean);
+/**
+ * Lembaga dari judul album: nama atau nama singkat lembaga yang muncul utuh sebagai rangkaian kata di judul
+ * („Ujian Kitab Kuning MTs Al-Huda“ → mts-al-huda; „Renovasi Masjid Jami' Al-Huda“ → masjid-jami-al-huda). Yang
+ * terpanjang menang („Masjid Jami Al Huda“ mengalahkan „MI Al Huda“ yang tidak cocok sebagai kata utuh). Tidak ada → yayasan.
+ */
+export function unitDariJudul(judul: string, units: Pick<UnitItem, 'slug' | 'nama' | 'singkat'>[]): string {
+  const j = kata(judul);
+  let best = { slug: 'yayasan', n: 0 };
+  for (const u of units) {
+    for (const nama of [u.nama, u.singkat]) {
+      const k = kata(nama ?? '');
+      if (k.length < 2 || k.length <= best.n) continue;
+      for (let i = 0; i + k.length <= j.length; i += 1) if (k.every((w, x) => j[i + x] === w)) { best = { slug: u.slug, n: k.length }; break; }
+    }
+  }
+  return best.slug;
+}
 
 /** Butir yang sah saja (berkas yang dikenal), tanpa ganda. */
 export function bersihkanButir(arr: unknown): FotoGaleri[] {
@@ -89,7 +110,7 @@ export async function prosesSatu(store: Store, a: AntreanAlbum, now = Date.now()
     return `${lama.slug}: +${g.tambah} butir (total ${g.butir.length})`;
   }
   const dok = await simpan(store, GALERI, {
-    unit: a.unit && /^[a-z0-9-]{2,40}$/.test(a.unit) ? a.unit : 'yayasan', status: a.status === 'draf' ? 'draf' : 'tayang', judul,
+    unit: a.unit && a.unit !== 'otomatis' && /^[a-z0-9-]{2,40}$/.test(a.unit) ? a.unit : unitDariJudul(judul, await listUnits(store, true)), status: a.status === 'draf' ? 'draf' : 'tayang', judul,
     ...(a.tanggal && /^\d{4}-\d{2}-\d{2}$/.test(a.tanggal) ? { tanggal: a.tanggal } : {}),
     d: { foto: baru.slice(0, MAKS_BUTIR), ...(a.tempat ? { tempat: a.tempat.slice(0, 120) } : {}), ...(a.ket ? { ket: a.ket.slice(0, 600) } : {}) },
     penulis: 'sistem', penulisNama: 'Mesin impor',

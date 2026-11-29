@@ -29,7 +29,7 @@ import { join } from "node:path";
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 import { countWords, parseFrontmatter, slugify } from "../sites/_engine/lib/markdown.mjs";
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-import { FOREIGN, themeNodes } from "../sites/_engine/lib/i18n.mjs";
+import { FOREIGN, themeGroups } from "../sites/_engine/lib/i18n.mjs";
 import { translateBatchesParallel, type PoolKey } from "./ai-translate";
 import { loadKeyPool, translateBatch } from "./mesin-terjemah";
 import { R2S3 } from "./lib/r2-s3";
@@ -331,6 +331,12 @@ async function englishBlock(tr: Translate, site: SiteJson, domain: string): Prom
   };
 }
 
+/** Connectives that can stand alone between two inline tags; translated from this list, never by the model. */
+const SHORT: Record<string, Record<string, string>> = {
+  es: { y: "and", e: "and", o: "or", u: "or", ni: "nor", de: "of", con: "with", para: "for", por: "by", sin: "without" },
+  de: { und: "and", oder: "or", mit: "with", für: "for", von: "from", ohne: "without", aus: "from" },
+};
+
 /** The theme's own words still in the original language on the English pages → theme/en.json. */
 async function themeStrings(tr: Translate, domain: string, lang: string): Promise<number> {
   const { build } = (await import("../sites/_engine/build.mjs")) as { build: (d: string, o: { quiet: boolean }) => Promise<{ out: string }> };
@@ -346,27 +352,39 @@ async function themeStrings(tr: Translate, domain: string, lang: string): Promis
   walk(join(out, "en"));
   const set = new Set<string>(FOREIGN[lang] ?? []);
   const pieces = new Set<string>();
+  const short = new Map<string, string>();
+  const foreign = (t: string) => (t.toLowerCase().match(/\p{L}+/gu) ?? []).some((w: string) => set.has(w));
   for (const f of files) {
-    for (const raw of themeNodes(readFileSync(f, "utf8"))) {
-      // A long theme paragraph (the safety note in a footer, ~250 characters) used to be skipped whole, so its words
-      // stayed German/Spanish on every English page and check.mjs refused to switch the edition on — for weeks, on 21
-      // sites (owner, 28 Nov 2026: „g ada satu pun yg tampil … harusnya otomatis“). Long pieces go sentence by sentence;
-      // the theme translator replaces substrings, so each sentence is matched inside the paragraph.
-      const whole = raw.trim();
-      for (const part of whole.length > 200 ? whole.split(/(?<=[.!?;:])\s+/) : [whole]) {
-        const p = part.trim();
-        if (p.length < 2 || p.length > 400 || !/\p{L}{2}/u.test(p)) continue;
-        if ((p.toLowerCase().match(/\p{L}+/gu) ?? []).some((w: string) => set.has(w))) pieces.add(p);
+    for (const group of themeGroups(readFileSync(f, "utf8"))) {
+      // A block whose joined text holds a foreign word has ALL its text nodes collected — "Queso, kéfir <span>y</span>
+      // bollería" is three nodes and only the joined line shows the Spanish "y" (qkb.es stayed off, 29 Nov 2026).
+      const hit = foreign(group.join(" "));
+      for (const raw of group) {
+        // A long theme paragraph (the safety note in a footer, ~250 characters) used to be skipped whole, so its words
+        // stayed German/Spanish on every English page and check.mjs refused to switch the edition on — for weeks, on 21
+        // sites (owner, 28 Nov 2026: „g ada satu pun yg tampil … harusnya otomatis“). Long pieces go sentence by
+        // sentence; the theme translator replaces substrings, so each sentence is matched inside the paragraph.
+        const whole = raw.trim();
+        // A lone connective between two inline tags ("y", "und") is set from a tiny fixed list, not sent to the model.
+        const tiny = SHORT[lang]?.[whole.toLowerCase()];
+        if (hit && tiny) { short.set(whole, whole[0] === whole[0]!.toUpperCase() ? tiny[0]!.toUpperCase() + tiny.slice(1) : tiny); continue; }
+        for (const part of whole.length > 200 ? whole.split(/(?<=[.!?;:])\s+/) : [whole]) {
+          const p = part.trim();
+          if (p.length < 2 || p.length > 400 || !/\p{L}{2}/u.test(p)) continue;
+          if (hit || foreign(p)) pieces.add(p);
+        }
       }
     }
   }
-  if (pieces.size === 0) return 0;
-  const list = [...pieces];
-  const outs = await translatePieces(tr, list.map((p) => maskMd(p).text), lang);
-  if (!outs) return -1;
   const file = join(SITES, domain, "theme", "en.json");
   const cur = readJsonIfAny<{ strings?: Record<string, string>; patterns?: [string, string][]; keep?: string[] }>(file) ?? {};
-  const strings = { ...(cur.strings ?? {}) };
+  // Already translated pieces are not sent again.
+  for (const p of [...pieces]) if (cur.strings?.[p]) pieces.delete(p);
+  if (pieces.size === 0 && [...short].every(([k]) => cur.strings?.[k])) return 0;
+  const list = [...pieces];
+  const outs = list.length ? await translatePieces(tr, list.map((p) => maskMd(p).text), lang) : [];
+  if (!outs) return -1;
+  const strings = { ...(cur.strings ?? {}), ...Object.fromEntries(short) };
   list.forEach((p, i) => (strings[p] = unmaskMd(outs[i]!, maskMd(p).map)));
   // Counts ("12 Artikel", "3 guías") become patterns so every number reads in English.
   const patterns = [...(cur.patterns ?? [])];

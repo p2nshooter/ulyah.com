@@ -29,7 +29,7 @@ const UJI = process.argv.includes('--uji');
 const folderArg = arg('folder');
 const folderId = (/folders\/([\w-]{10,})/.exec(folderArg) ?? /[?&]id=([\w-]{10,})/.exec(folderArg) ?? [null, /^[\w-]{10,}$/.test(folderArg) ? folderArg : ''])[1];
 const judul = arg('judul', "Renovasi Masjid Jami' Al-Huda").trim();
-const unit = arg('unit', 'yayasan');
+const unit = arg('unit', 'otomatis');
 const tempat = arg('tempat');
 const tambahan = arg('tambahan');
 const UA = { 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36', 'accept-language': 'id,en;q=0.8' };
@@ -39,18 +39,22 @@ const entitas = (s) => s.replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").re
 
 /* ── Google Drive: daftar & unduh ──────────────────────────────────────────────────────────────────────────── */
 
-async function daftarFolder(id, jalur = '', kedalaman = 0) {
+/** Isi satu folder (dan subfoldernya): berkas beserta folder asalnya — tiap folder menjadi satu album. */
+async function daftarFolder(id, nama = '', kedalaman = 0) {
   const r = await fetch(`https://drive.google.com/embeddedfolderview?id=${id}`, { headers: UA });
   if (!r.ok) throw new Error(`folder ${id}: HTTP ${r.status}`);
   const h = await r.text();
+  const judul = nama || entitas((/<title>([^<]*)<\/title>/.exec(h)?.[1] ?? '').replace(/\s*[-–]\s*Google Drive\s*$/i, '').trim());
+  const folder = { id, nama: judul };
   const out = [];
   const re = /id="entry-([\w-]+)"[\s\S]*?href="([^"]+)"[\s\S]*?class="flip-entry-title">([^<]*)</g;
+  const sub = [];
   for (let m; (m = re.exec(h));) {
-    const [, fid, href, nama] = m;
-    if (/\/folders\//.test(href)) {
-      if (kedalaman < 3) out.push(...(await daftarFolder(fid, `${jalur}${entitas(nama)}/`, kedalaman + 1)));
-    } else out.push({ id: fid, nama: entitas(nama), jalur });
+    const [, fid, href, n] = m;
+    if (/\/folders\//.test(href)) sub.push({ fid, n: entitas(n).trim() });
+    else out.push({ id: fid, nama: entitas(n), folder });
   }
+  if (kedalaman < 3) for (const x of sub) out.push(...(await daftarFolder(x.fid, x.n, kedalaman + 1)));
   return out;
 }
 
@@ -94,7 +98,7 @@ function olah(file, nama, sumber, kerja, laporan, ketManual = '') {
     const ocr = ketManual ? { teks: ketManual, calon: [] } : teksSpanduk(f.besar);
     if (!UJI) { r2Put(`yapida-media/f/${kunci}.jpg`, f.besar, { type: 'image/jpeg', cache: TEMBOLOK }); r2Put(`yapida-media/f/${kunci}_k.jpg`, f.kecil, { type: 'image/jpeg', cache: TEMBOLOK }); }
     laporan.push({ nama, hasil: `foto ${f.w}×${f.h}, ${kb(f.asli)} → ${kb(f.jadi)}`, ket: ocr.teks, calon: ocr.calon });
-    return { tgl, nama, b: { f: `${kunci}.jpg`, k: `${kunci}_k.jpg`, ...(ocr.teks ? { ket: ocr.teks } : {}) } };
+    return { tgl, nama, spanduk: ketManual ? '' : ocr.teks, b: { f: `${kunci}.jpg`, k: `${kunci}_k.jpg`, ...(ocr.teks ? { ket: ocr.teks } : {}) } };
   }
   if (/^video\//.test(mime) || infoVideo(file)) {
     const v = kompresVideo(file, `${dasarLokal}.mp4`);
@@ -111,7 +115,7 @@ function olah(file, nama, sumber, kerja, laporan, ketManual = '') {
       r2Put(`yapida-media/f/${kunciSampul}_k.jpg`, p.kecil, { type: 'image/jpeg', cache: TEMBOLOK });
     }
     laporan.push({ nama, hasil: `video ${v.w}×${v.h} ${v.dur.toFixed(1)} dtk, ${kb(v.asli)} → ${kb(v.jadi)}${v.ganti ? '' : ' (asli dipertahankan, faststart)'}`, ket: ocr.teks, calon: ocr.calon });
-    return { tgl, nama, b: { f: `${kunciSampul}.jpg`, k: `${kunciSampul}_k.jpg`, v: `${kunci}.mp4`, ...(v.dur > 0 ? { d: Math.round(v.dur) } : {}), ...(ocr.teks ? { ket: ocr.teks } : {}) } };
+    return { tgl, nama, spanduk: ketManual ? '' : ocr.teks, b: { f: `${kunciSampul}.jpg`, k: `${kunciSampul}_k.jpg`, v: `${kunci}.mp4`, ...(v.dur > 0 ? { d: Math.round(v.dur) } : {}), ...(ocr.teks ? { ket: ocr.teks } : {}) } };
   }
   laporan.push({ nama, hasil: `dilewati (${mime})` });
   return null;
@@ -119,37 +123,64 @@ function olah(file, nama, sumber, kerja, laporan, ketManual = '') {
 
 /* ── utama ─────────────────────────────────────────────────────────────────────────────────────────────────── */
 
+/** Album → antrean impor/galeri/<slug>.json (Worker menggabungkannya tiap menit lewat simpan()). */
+function tulisAntrean(kerja, album, hasil, laporanAlbum) {
+  hasil.sort((a, b) => a.tgl.localeCompare(b.tgl) || a.nama.localeCompare(b.nama, 'id', { numeric: true }));
+  // Deskripsi album dari spanduk: baris yang paling sering terbaca di foto-foto album itu.
+  const hitung = new Map();
+  for (const x of hasil) if (x.spanduk) hitung.set(x.spanduk, (hitung.get(x.spanduk) ?? 0) + 1);
+  const [spanduk] = [...hitung.entries()].sort((a, b) => b[1] - a[1])[0] ?? [''];
+  // Keterangan butir yang sama persis dengan deskripsi album tidak diulang di setiap foto.
+  const butir = hasil.map((x) => (spanduk && x.b.ket === spanduk && (hitung.get(spanduk) ?? 0) > 1 ? (({ ket, ...r }) => r)(x.b) : x.b));
+  const slug = slugify(album.judul) || 'album';
+  const antrean = { judul: album.judul, unit: album.unit, ...(tempat ? { tempat } : {}), ...(spanduk ? { ket: spanduk } : {}), tanggal: hasil[0].tgl, butir, sumber: album.sumber, at: new Date().toISOString() };
+  laporanAlbum.push(`- **${album.judul}** — ${hasil.length} butir (${hasil.filter((x) => x.b.v).length} video), lembaga: ${album.unit === 'otomatis' ? 'dikenali dari judul' : album.unit}, deskripsi spanduk: ${spanduk ? `„${spanduk}“` : '-'}`);
+  if (UJI) return;
+  const f = path.join(kerja, `antrean-${slug}.json`);
+  fs.writeFileSync(f, JSON.stringify(antrean));
+  r2Put(`yapida-data/impor/galeri/${slug}.json`, f, { type: 'application/json' });
+}
+
 async function main() {
   if (!folderId && !tambahan) throw new Error('beri --folder <tautan Drive> atau --tambahan <folder>');
   const kerja = tempatKerja('impor-galeri');
-  const slug = slugify(judul) || 'album';
-  const manifesKey = `yapida-data/impor/selesai/${folderId || slug}.json`;
+  const manifesKey = `yapida-data/impor/selesai/${folderId || slugify(judul)}.json`;
   const manifesFile = path.join(kerja, 'manifes.json');
   const manifes = !UJI && r2Get(manifesKey, manifesFile) ? JSON.parse(fs.readFileSync(manifesFile, 'utf8')) : { butir: {} };
   const laporan = [];
-  const hasil = [];
+  const laporanAlbum = [];
   const namaDrive = new Set();
 
   if (folderId) {
+    // Satu album per folder (pemilik, 29 Nov 2026: „Di dalam gdrive jg ada 3 folder, ini bikin galerinya“): judul = nama
+    // folder; berkas lepas di folder utama = album bernama folder utama. Lembaga dikenali Worker dari judul („… MTs Al-Huda“).
     const berkas = await daftarFolder(folderId);
-    console.log(`Folder Drive ${folderId}: ${berkas.length} berkas`);
-    for (const [n, b] of berkas.entries()) {
-      namaDrive.add(b.nama.toLowerCase());
-      const sumber = `drive:${b.id}`;
-      if (manifes.butir[sumber]) { hasil.push(manifes.butir[sumber]); laporan.push({ nama: b.nama, hasil: 'sudah diimpor sebelumnya' }); continue; }
-      const lokal = path.join(kerja, `unduh-${n}${path.extname(b.nama).toLowerCase().replace(/[^.a-z0-9]/g, '')}`);
-      if (!(await unduh(b.id, lokal))) { laporan.push({ nama: b.nama, hasil: 'GAGAL diunduh' }); continue; }
-      try {
-        const r = olah(lokal, `${b.jalur}${b.nama}`, sumber, kerja, laporan);
-        if (r) { hasil.push(r); manifes.butir[sumber] = r; }
-      } catch (e) { laporan.push({ nama: b.nama, hasil: `GAGAL diolah: ${String(e.message).slice(0, 160)}` }); }
-      fs.rmSync(lokal, { force: true });
+    const album = new Map();
+    for (const b of berkas) { const a = album.get(b.folder.id) ?? { folder: b.folder, isi: [] }; a.isi.push(b); album.set(b.folder.id, a); }
+    console.log(`Folder Drive ${folderId}: ${berkas.length} berkas dalam ${album.size} folder → ${[...album.values()].map((a) => `${a.folder.nama || '(tanpa nama)'} (${a.isi.length})`).join(', ')}`);
+    for (const { folder, isi } of album.values()) {
+      const judulAlbum = rapikanJudul(folder.nama || judul);
+      const hasil = [];
+      for (const [n, b] of isi.entries()) {
+        namaDrive.add(b.nama.toLowerCase());
+        const sumber = `drive:${b.id}`;
+        if (manifes.butir[sumber]) { hasil.push(manifes.butir[sumber]); laporan.push({ nama: `${judulAlbum} / ${b.nama}`, hasil: 'sudah diimpor sebelumnya' }); continue; }
+        const lokal = path.join(kerja, `unduh-${n}${path.extname(b.nama).toLowerCase().replace(/[^.a-z0-9]/g, '')}`);
+        if (!(await unduh(b.id, lokal))) { laporan.push({ nama: `${judulAlbum} / ${b.nama}`, hasil: 'GAGAL diunduh' }); continue; }
+        try {
+          const r = olah(lokal, b.nama, sumber, kerja, laporan);
+          if (r) { hasil.push(r); manifes.butir[sumber] = r; }
+        } catch (e) { laporan.push({ nama: `${judulAlbum} / ${b.nama}`, hasil: `GAGAL diolah: ${String(e.message).slice(0, 160)}` }); }
+        fs.rmSync(lokal, { force: true });
+      }
+      if (hasil.length) tulisAntrean(kerja, { judul: judulAlbum, unit, sumber: `https://drive.google.com/drive/folders/${folder.id}` }, hasil, laporanAlbum);
     }
   }
   if (tambahan && fs.existsSync(tambahan)) {
-    // keterangan.json (opsional): { "<nama berkas>": "keterangan" } untuk berkas tanpa spanduk.
+    // keterangan.json (opsional): { "<nama berkas>": "keterangan" } untuk berkas tanpa spanduk. Album = --judul.
     const ketFile = path.join(tambahan, 'keterangan.json');
     const ketManual = fs.existsSync(ketFile) ? JSON.parse(fs.readFileSync(ketFile, 'utf8')) : {};
+    const hasil = [];
     for (const nama of fs.readdirSync(tambahan).sort()) {
       const file = path.join(tambahan, nama);
       if (!fs.statSync(file).isFile() || nama.startsWith('.') || /\.(md|json)$/i.test(nama)) continue;
@@ -162,28 +193,20 @@ async function main() {
         if (r) { hasil.push(r); manifes.butir[sumber] = r; }
       } catch (e) { laporan.push({ nama, hasil: `GAGAL diolah: ${String(e.message).slice(0, 160)}` }); }
     }
+    if (hasil.length) tulisAntrean(kerja, { judul, unit, sumber: 'berkas kiriman pemilik' }, hasil, laporanAlbum);
   }
 
-  hasil.sort((a, b) => a.tgl.localeCompare(b.tgl) || a.nama.localeCompare(b.nama, 'id', { numeric: true }));
-  // Usulan judul dari spanduk: baris yang paling sering terbaca di foto-foto album.
-  const hitung = new Map();
-  for (const l of laporan) if (l.ket) hitung.set(l.ket, (hitung.get(l.ket) ?? 0) + 1);
-  const usulan = [...hitung.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? '';
-
-  console.log('\nRingkasan:');
+  console.log('\nRingkasan berkas:');
   for (const l of laporan) console.log(`- ${l.nama}: ${l.hasil}${l.ket ? ` · keterangan: „${l.ket}“` : ''}${l.calon?.length ? ` · terbaca: ${l.calon.join(' | ')}` : ''}`);
-  console.log(`\nButir album: ${hasil.length} (${hasil.filter((x) => x.b.v).length} video) · usulan judul dari spanduk: ${usulan ? `„${rapikanJudul(usulan)}“` : '(tidak ada teks spanduk yang jelas)'}`);
+  console.log(`\nAlbum:\n${laporanAlbum.join('\n')}`);
   if (process.env.GITHUB_STEP_SUMMARY) {
-    fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, [`## Impor galeri: ${judul}${UJI ? ' (uji, tanpa menulis)' : ''}`, '', `${hasil.length} butir · usulan judul spanduk: ${usulan || '-'}`, '', '| Berkas | Hasil | Keterangan (spanduk) |', '|---|---|---|',
+    fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, [`## Impor galeri yapida.sch.id${UJI ? ' (uji, tanpa menulis)' : ''}`, '', ...laporanAlbum, '', '| Berkas | Hasil | Keterangan (spanduk) |', '|---|---|---|',
       ...laporan.map((l) => `| ${l.nama.replace(/\|/g, '/')} | ${l.hasil} | ${(l.ket ?? '').replace(/\|/g, '/')} |`), ''].join('\n'));
   }
-  if (UJI || !hasil.length) return;
-  const antrean = { judul, unit, ...(tempat ? { tempat } : {}), tanggal: hasil[0].tgl, butir: hasil.map((x) => x.b), sumber: folderId ? `https://drive.google.com/drive/folders/${folderId}` : 'berkas', at: new Date().toISOString() };
-  fs.writeFileSync(path.join(kerja, 'antrean.json'), JSON.stringify(antrean));
+  if (UJI) return;
   fs.writeFileSync(manifesFile, JSON.stringify(manifes));
   r2Put(manifesKey, manifesFile, { type: 'application/json' });
-  r2Put(`yapida-data/impor/galeri/${slug}.json`, path.join(kerja, 'antrean.json'), { type: 'application/json' });
-  console.log(`Antrean impor/galeri/${slug}.json ditulis — Worker menggabungkannya ke album dalam ±1 menit.`);
+  console.log('Antrean ditulis — Worker menggabungkannya ke album dalam ±1 menit (5 album per menit).');
 }
 
 main().catch((e) => { console.error(String(e.stack ?? e).slice(0, 600)); process.exit(1); });

@@ -460,8 +460,9 @@ supaya bisa CRUD foto & video“.
 - **Mesin kompres** (`.github/workflows/yapida-impor-galeri.yml`, tiap jam): H.264 High CRF 22 slow, ≤ 1920 px, AAC,
   faststart; ditulis ke kunci yang sama. Foto impor: JPEG lurus ≤ 2560 px → jpegtran tanpa rugi; lainnya diluruskan,
   ≤ 2560 px, mutu 88; versi kecil 640 px.
-- **Impor Drive** (manual, tugas „impor“): daftar folder publik → unduh → kompres → OCR spanduk (tesseract ind+eng) jadi
-  keterangan → R2; antrean `impor/galeri/<slug>.json` di yapida-data digabung detak tiap menit lewat simpan(). Album yang
+- **Impor Drive** (manual, tugas „impor“; pemilik 29 Nov: „Di dalam gdrive jg ada 3 folder, ini bikin galerinya“): SATU
+  ALBUM PER FOLDER (judul = nama folder, berkas lepas = album folder utama; lembaga dikenali dari judul, mis. „… MTs
+  Al-Huda“) → unduh → kompres → OCR spanduk (tesseract ind+eng) jadi keterangan foto & deskripsi album → R2; antrean `impor/galeri/<slug>.json` di yapida-data digabung detak tiap menit lewat simpan(). Album yang
   sudah ada (judul sama tanpa memandang tanda baca) hanya ditambah butir baru; id berkas tetap dari id Drive (idempoten).
 - **Halaman publik**: butir video bertanda ▶ + durasi, diputar di lightbox; /f/ melayani Range (206) agar bisa digeser dan
   langsung main di iPhone; service worker tidak menyimpan video/206.

@@ -4,7 +4,7 @@ name: yapida — impor galeri (Google Drive) & kompres video
 # („to link sudah siapa saja, ambil langsung“), dikompres otomatis tanpa mengurangi kualitas, keterangan dari spanduk di
 # foto, dan galeri bisa CRUD foto & video. Aturan tetap pemilik: semua berkas & data di R2 — tidak pernah D1.
 #
-# - impor (manual): unduh folder Drive → kompres (foto JPEG tanpa rugi/≤2560 px, video H.264 faststart + sampul) → OCR
+# - impor (manual): satu album per folder Drive (judul = nama folder) → unduh → kompres (foto JPEG tanpa rugi/≤2560 px, video H.264 faststart + sampul) → OCR
 #   spanduk → R2 yapida-media; antrean impor/galeri/<slug>.json di R2 yapida-data digabung Worker ke album tiap menit.
 # - kompres (tiap jam + manual): video yang diunggah lewat portal diubah ke H.264 + faststart di kunci yang sama.
 
@@ -20,11 +20,11 @@ on:
         description: 'Tautan folder Google Drive (akses: siapa saja yang memiliki link)'
         default: 'https://drive.google.com/drive/folders/1WB0zKVKHyLC7KyUlRiZvezzsQ2exOt5t'
       judul:
-        description: 'Judul album (album yang sudah ada dengan judul sama hanya ditambah butir baru)'
+        description: 'Judul album untuk berkas tambahan (folder Drive memakai nama foldernya sendiri: satu folder = satu album)'
         default: "Renovasi Masjid Jami' Al-Huda"
       unit:
-        description: 'Lembaga (slug) — yayasan untuk tingkat yayasan'
-        default: 'yayasan'
+        description: 'Lembaga (slug), atau otomatis = dikenali dari judul album (mis. „… MTs Al-Huda“), selain itu yayasan'
+        default: 'otomatis'
       tempat:
         description: 'Tempat (opsional)'
         default: "Masjid Jami' Al-Huda, Sukakarya"

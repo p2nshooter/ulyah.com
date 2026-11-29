@@ -10,7 +10,7 @@ import type { Env } from '../src/env.ts';
 import { ANTRE_KOMPRES, BerkasDitolak, kenali, unggahVideo } from '../src/data/media.ts';
 import { ambilSlug, bacaBidang, daftar, simpan, type FotoGaleri } from '../src/data/koleksi.ts';
 import { GALERI } from '../src/data/defs.ts';
-import { ANTRE_IMPOR, gabungButir, prosesImporGaleri } from '../src/data/impor-galeri.ts';
+import { ANTRE_IMPOR, gabungButir, prosesImporGaleri, unitDariJudul } from '../src/data/impor-galeri.ts';
 import { galeriDetail } from '../src/pages/konten.ts';
 
 /** R2 biner kecil: menyimpan byte apa adanya dan melayani range {offset,length} / {suffix} / Headers. */
@@ -133,4 +133,18 @@ test('halaman album: video tampil dengan tanda putar & durasi; berkas video dila
   assert.equal(penuh.headers.get('content-type'), 'video/mp4');
   const sw = await (await worker.fetch(new Request('https://yapida.sch.id/sw.js') as never, env, ctx)).text();
   assert.match(sw, /mp4\|webm/, 'service worker tidak menyimpan video / respons 206');
+});
+
+test('lembaga album dikenali dari judul folder Drive (satu album per folder)', () => {
+  const units = [
+    { slug: 'masjid-jami-al-huda', nama: 'Masjid Jami’ Al Huda', singkat: 'Masjid Jami’ Al Huda' },
+    { slug: 'mi-al-huda', nama: 'MIS Al Huda', singkat: 'MI Al Huda' },
+    { slug: 'mts-al-huda', nama: 'MTs Al Huda', singkat: 'MTs Al Huda' },
+    { slug: 'tpq-al-huda', nama: 'TPQ Al Huda', singkat: 'TPQ Al Huda' },
+  ];
+  assert.equal(unitDariJudul('Ujian Kitab Kuning MTs Al-Huda', units), 'mts-al-huda');
+  assert.equal(unitDariJudul("Renovasi Masjid Jami' Alhuda", units), 'masjid-jami-al-huda');
+  assert.equal(unitDariJudul("Renovasi Masjid Jami' Al-Huda", units), 'masjid-jami-al-huda');
+  assert.equal(unitDariJudul('Hari Guru 25 Nov 2026', units), 'yayasan');
+  assert.equal(unitDariJudul('Acara Maulid Nabi Besar Muhammad SAW', units), 'yayasan');
 });
