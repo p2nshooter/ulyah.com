@@ -35,7 +35,9 @@ const tambahan = arg('tambahan');
 const UA = { 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36', 'accept-language': 'id,en;q=0.8' };
 const slugify = (s) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’`]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 64);
 const kb = (n) => `${Math.round(n / 1024).toLocaleString('id-ID')} KB`;
-const entitas = (s) => s.replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+const ENTITAS = { '&amp;': '&', '&#39;': "'", '&#x27;': "'", '&quot;': '"', '&lt;': '<', '&gt;': '>' };
+/** Satu lintasan (bukan berantai) agar „&amp;lt;“ tidak terurai dua kali. */
+const entitas = (s) => s.replace(/&(?:amp|#39|#x27|quot|lt|gt);/g, (m) => ENTITAS[m]);
 
 /* ── Google Drive: daftar & unduh ──────────────────────────────────────────────────────────────────────────── */
 
@@ -58,14 +60,12 @@ async function daftarFolder(id, nama = '', kedalaman = 0) {
   return out;
 }
 
-async function unduh(id, tujuan) {
+/** Unduh lewat curl (berkas langsung ke disk, tanpa melewati memori skrip); halaman HTML (bukan berkas) ditolak. */
+function unduh(id, tujuan) {
   for (const u of [`https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`, `https://drive.google.com/uc?export=download&id=${id}&confirm=t`]) {
-    try {
-      const r = await fetch(u, { headers: UA, redirect: 'follow' });
-      if (!r.ok || (r.headers.get('content-type') ?? '').includes('text/html')) continue;
-      fs.writeFileSync(tujuan, Buffer.from(await r.arrayBuffer()));
-      if (fs.statSync(tujuan).size > 0) return true;
-    } catch { /* coba jalur berikutnya */ }
+    const r = spawnSync('curl', ['-fsSL', '--retry', '3', '--max-time', '900', '-A', UA['user-agent'], '-o', tujuan, '-w', '%{content_type}', u], { encoding: 'utf8' });
+    if (r.status === 0 && !/text\/html/i.test(r.stdout ?? '') && fs.existsSync(tujuan) && fs.statSync(tujuan).size > 0) return true;
+    fs.rmSync(tujuan, { force: true });
   }
   if (ada('gdown')) {
     spawnSync('gdown', ['--quiet', '--fuzzy', `https://drive.google.com/file/d/${id}/view`, '-O', tujuan], { stdio: 'inherit' });
@@ -166,7 +166,7 @@ async function main() {
         const sumber = `drive:${b.id}`;
         if (manifes.butir[sumber]) { hasil.push(manifes.butir[sumber]); laporan.push({ nama: `${judulAlbum} / ${b.nama}`, hasil: 'sudah diimpor sebelumnya' }); continue; }
         const lokal = path.join(kerja, `unduh-${n}${path.extname(b.nama).toLowerCase().replace(/[^.a-z0-9]/g, '')}`);
-        if (!(await unduh(b.id, lokal))) { laporan.push({ nama: `${judulAlbum} / ${b.nama}`, hasil: 'GAGAL diunduh' }); continue; }
+        if (!unduh(b.id, lokal)) { laporan.push({ nama: `${judulAlbum} / ${b.nama}`, hasil: 'GAGAL diunduh' }); continue; }
         try {
           const r = olah(lokal, b.nama, sumber, kerja, laporan);
           if (r) { hasil.push(r); manifes.butir[sumber] = r; }
@@ -183,10 +183,12 @@ async function main() {
     const hasil = [];
     for (const nama of fs.readdirSync(tambahan).sort()) {
       const file = path.join(tambahan, nama);
-      if (!fs.statSync(file).isFile() || nama.startsWith('.') || /\.(md|json)$/i.test(nama)) continue;
+      if (nama.startsWith('.') || /\.(md|json)$/i.test(nama)) continue;
       const bersih = nama.replace(/^[0-9a-f]{8}-/, '');
       if (namaDrive.has(bersih.toLowerCase())) { laporan.push({ nama, hasil: 'sudah ada di folder Drive' }); continue; }
-      const sumber = `berkas:${createHash('sha256').update(fs.readFileSync(file)).digest('hex').slice(0, 32)}`;
+      let isi;
+      try { isi = fs.readFileSync(file); } catch { continue; } // folder atau berkas yang hilang
+      const sumber = `berkas:${createHash('sha256').update(isi).digest('hex').slice(0, 32)}`;
       if (manifes.butir[sumber]) { hasil.push(manifes.butir[sumber]); continue; }
       try {
         const r = olah(file, bersih, sumber, kerja, laporan, String(ketManual[bersih] ?? ketManual[nama] ?? '').slice(0, 200));

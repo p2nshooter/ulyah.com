@@ -108,7 +108,9 @@
   // videonya (mis. HEVC di Chrome), dibuat sampul polos — mesin kompres tetap mengubah videonya ke H.264.
   function posterVideo(file) {
     return new Promise(function (ok) {
-      var url = URL.createObjectURL(file), v = d.createElement('video'), selesai = false;
+      // Salinan Blob bertipe video (tanpa nama berkas) → alamat blob: milik halaman ini saja.
+      var url = URL.createObjectURL(file.slice(0, file.size, /webm/i.test(file.type) ? 'video/webm' : 'video/mp4')), v = d.createElement('video'), selesai = false;
+      if (!/^blob:/.test(url)) { ok({ blob: null, d: 0 }); return; }
       v.muted = true; v.playsInline = true; v.preload = 'auto';
       var beres = function (blob) { if (selesai) return; selesai = true; clearTimeout(t); var dur = isFinite(v.duration) ? v.duration : 0; v.removeAttribute('src'); v.load(); URL.revokeObjectURL(url); ok({ blob: blob, d: dur }); };
       var polos = function () {
@@ -151,6 +153,7 @@
     if (/^video\//.test(file.type) || /\.(mp4|mov|m4v|webm)$/i.test(file.name)) {
       lapor('Menyiapkan sampul video…');
       return posterVideo(file).then(function (p) {
+        if (!p.blob) throw new Error('Sampul video ' + file.name + ' gagal dibuat.');
         return kirimBerkas(new File([p.blob], 'sampul.jpg', { type: 'image/jpeg' }), 'gambar', unit).then(function (s) {
           return kirimVideo(file, unit, function (r) { lapor('Mengunggah video ' + Math.round(r * 100) + '%…'); }).then(function (j) {
             var b = { f: s.f, k: s.k, v: j.v }; if (p.d > 0) b.d = Math.round(p.d); return b;
