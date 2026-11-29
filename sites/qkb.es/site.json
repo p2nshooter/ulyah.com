@@ -15,26 +15,170 @@
   "email": "hola@qkb.es",
   "author": "Obrador QKB",
   "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap",
-  "paths": { "article": "/recetas-y-guias/", "category": "/despensa/" },
+  "paths": {
+    "article": "/recetas-y-guias/",
+    "category": "/despensa/"
+  },
   "categories": [
-    { "slug": "quesos-caseros", "name": "Quesos caseros", "icon": "queso", "description": "Queso fresco, requesón, mozzarella y labneh en la cocina de casa, con leche segura y técnica sencilla." },
-    { "slug": "kefir-y-fermentados", "name": "Kéfir y fermentados", "icon": "tarro", "description": "Kéfir de leche y de agua, yogur, kombucha y verduras fermentadas, con higiene y paciencia." },
-    { "slug": "masa-madre-y-pan", "name": "Masa madre y pan", "icon": "pan", "description": "Crear y cuidar una masa madre, entender las harinas y hornear hogazas, chapatas y pan de molde." },
-    { "slug": "bolleria", "name": "Bollería española", "icon": "espiral", "description": "Croissants, ensaimadas, magdalenas, roscón, torrijas y churros hechos en casa." },
-    { "slug": "conservas", "name": "Conservas y encurtidos", "icon": "frasco", "description": "Mermeladas, encurtidos, aceitunas aliñadas y conservas caseras con criterios de seguridad." },
-    { "slug": "tecnica", "name": "Técnica del obrador", "icon": "balanza", "description": "Temperatura, sal, levaduras, utensilios e higiene: la base que hace que todo salga bien." }
+    {
+      "slug": "quesos-caseros",
+      "name": "Quesos caseros",
+      "icon": "queso",
+      "description": "Queso fresco, requesón, mozzarella y labneh en la cocina de casa, con leche segura y técnica sencilla."
+    },
+    {
+      "slug": "kefir-y-fermentados",
+      "name": "Kéfir y fermentados",
+      "icon": "tarro",
+      "description": "Kéfir de leche y de agua, yogur, kombucha y verduras fermentadas, con higiene y paciencia."
+    },
+    {
+      "slug": "masa-madre-y-pan",
+      "name": "Masa madre y pan",
+      "icon": "pan",
+      "description": "Crear y cuidar una masa madre, entender las harinas y hornear hogazas, chapatas y pan de molde."
+    },
+    {
+      "slug": "bolleria",
+      "name": "Bollería española",
+      "icon": "espiral",
+      "description": "Croissants, ensaimadas, magdalenas, roscón, torrijas y churros hechos en casa."
+    },
+    {
+      "slug": "conservas",
+      "name": "Conservas y encurtidos",
+      "icon": "frasco",
+      "description": "Mermeladas, encurtidos, aceitunas aliñadas y conservas caseras con criterios de seguridad."
+    },
+    {
+      "slug": "tecnica",
+      "name": "Técnica del obrador",
+      "icon": "balanza",
+      "description": "Temperatura, sal, levaduras, utensilios e higiene: la base que hace que todo salga bien."
+    }
   ],
-  "promo": { "slug": "para-obradores", "label": "✦ Para obradores" },
+  "promo": {
+    "slug": "para-obradores",
+    "label": "✦ Para obradores"
+  },
   "menu": [
-    { "label": "Sobre QKB", "href": "/sobre-nosotros/" },
-    { "label": "Contacto", "href": "/contacto/" }
+    {
+      "label": "Sobre QKB",
+      "href": "/sobre-nosotros/"
+    },
+    {
+      "label": "Contacto",
+      "href": "/contacto/"
+    }
   ],
   "legal": [
-    { "label": "Aviso legal", "href": "/aviso-legal/" },
-    { "label": "Privacidad", "href": "/politica-de-privacidad/" },
-    { "label": "Cookies", "href": "/politica-de-cookies/" },
-    { "label": "Términos y condiciones", "href": "/terminos-y-condiciones/" },
-    { "label": "Descargo de responsabilidad", "href": "/descargo-de-responsabilidad/" },
-    { "label": "Seguridad alimentaria", "href": "/seguridad-alimentaria/" }
-  ]
+    {
+      "label": "Aviso legal",
+      "href": "/aviso-legal/"
+    },
+    {
+      "label": "Privacidad",
+      "href": "/politica-de-privacidad/"
+    },
+    {
+      "label": "Cookies",
+      "href": "/politica-de-cookies/"
+    },
+    {
+      "label": "Términos y condiciones",
+      "href": "/terminos-y-condiciones/"
+    },
+    {
+      "label": "Descargo de responsabilidad",
+      "href": "/descargo-de-responsabilidad/"
+    },
+    {
+      "label": "Seguridad alimentaria",
+      "href": "/seguridad-alimentaria/"
+    }
+  ],
+  "en": {
+    "since": "2026-11-25",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Cheese, Kefir and Pastries",
+    "tagline": "The home bakery: cheeses, fermented products, bread and pastries explained step by step",
+    "description": "QKB is a home cooking magazine dedicated to the domestic kitchen: fresh cheeses, kefir and fermented cheeses, sourdough, bread, Spanish pastries and preserves, with proven recipes and food safety criteria.",
+    "author": "QKB Workshop",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "quesos-caseros": {
+        "slug": "homemade-cheeses",
+        "name": "Homemade cheeses",
+        "description": "Fresh cheese, cottage cheese, mozzarella and labneh in the kitchen at home, with safe milk and simple technique."
+      },
+      "kefir-y-fermentados": {
+        "slug": "kefir-and-fermented",
+        "name": "Kefir and fermented",
+        "description": "Milk and water kefir, yogurt, kombucha and fermented vegetables, with hygiene and patience."
+      },
+      "masa-madre-y-pan": {
+        "slug": "sourdough-and-bread",
+        "name": "sourdough and bread",
+        "description": "Create and care for sourdough, understand flours and bake loaves, ciabattas and sliced bread."
+      },
+      "bolleria": {
+        "slug": "spanish-pastries",
+        "name": "Spanish pastries",
+        "description": "Homemade croissants, ensaimadas, muffins, roscón, torrijas and churros."
+      },
+      "conservas": {
+        "slug": "preserves-and-pickles",
+        "name": "Preserves and pickles",
+        "description": "Jams, pickles, seasoned olives and homemade preserves with safety criteria."
+      },
+      "tecnica": {
+        "slug": "workshop-technique",
+        "name": "Workshop technique",
+        "description": "Temperature, salt, yeast, utensils and hygiene: the basis that makes everything turn out well."
+      }
+    },
+    "promo": {
+      "label": "✦ For workshops"
+    },
+    "menu": [
+      {
+        "label": "About QKB",
+        "href": "/sobre-nosotros/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contacto/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Legal notice",
+        "href": "/aviso-legal/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/politica-de-privacidad/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/politica-de-cookies/"
+      },
+      {
+        "label": "Terms and conditions",
+        "href": "/terminos-y-condiciones/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/descargo-de-responsabilidad/"
+      },
+      {
+        "label": "Food safety",
+        "href": "/seguridad-alimentaria/"
+      }
+    ]
+  }
 }
