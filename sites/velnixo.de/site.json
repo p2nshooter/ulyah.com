@@ -15,37 +15,208 @@
   "email": "kontakt@velnixo.de",
   "author": "VELNIXO Redaktion",
   "fonts": "https://fonts.googleapis.com/css2?family=Brygada+1918:ital,wght@0,500;0,700;1,500&family=Schibsted+Grotesk:ital,wght@0,400;0,600;0,700;1,400&display=swap",
-  "paths": { "article": "/ratgeber/", "category": "/rubrik/" },
+  "paths": {
+    "article": "/ratgeber/",
+    "category": "/rubrik/"
+  },
   "categories": [
-    { "slug": "kaufberatung", "name": "Kaufberatung", "icon": "frame", "description": "Welches Fahrrad passt zu mir? Rahmengröße, Fahrradtypen, Neu- oder Gebrauchtkauf, Budget und Probefahrt, Schritt für Schritt." },
-    { "slug": "wartung-und-reparatur", "name": "Wartung & Reparatur", "icon": "wrench", "description": "Kette, Bremsen, Schaltung, Reifen und Licht selbst pflegen und einstellen, mit Werkzeugliste und klaren Grenzen, wann die Werkstatt dran ist." },
-    { "slug": "e-bike", "name": "E-Bike & Pedelec", "icon": "bolt", "description": "Motor, Akku, Reichweite, Laden, Pflege und Recht rund um Pedelecs und S-Pedelecs, ehrlich erklärt und ohne Werbeversprechen." },
-    { "slug": "sicher-unterwegs", "name": "Sicher unterwegs", "icon": "shield", "description": "Verkehrsregeln, Sichtbarkeit, Helm, Diebstahlschutz und kluges Fahren in Stadt, Land und bei schlechtem Wetter." },
-    { "slug": "touren-und-reisen", "name": "Touren & Radreisen", "icon": "route", "description": "Radwege und Fernradwege in Deutschland, Touren planen, Radreisen mit Gepäck, Bahn und Rad kombinieren." },
-    { "slug": "ausruestung", "name": "Ausrüstung & Alltag", "icon": "bag", "description": "Taschen, Bekleidung, Kindersitz und Anhänger, Lastenrad und alles, was das Rad zum Alltagsfahrzeug macht." }
+    {
+      "slug": "kaufberatung",
+      "name": "Kaufberatung",
+      "icon": "frame",
+      "description": "Welches Fahrrad passt zu mir? Rahmengröße, Fahrradtypen, Neu- oder Gebrauchtkauf, Budget und Probefahrt, Schritt für Schritt."
+    },
+    {
+      "slug": "wartung-und-reparatur",
+      "name": "Wartung & Reparatur",
+      "icon": "wrench",
+      "description": "Kette, Bremsen, Schaltung, Reifen und Licht selbst pflegen und einstellen, mit Werkzeugliste und klaren Grenzen, wann die Werkstatt dran ist."
+    },
+    {
+      "slug": "e-bike",
+      "name": "E-Bike & Pedelec",
+      "icon": "bolt",
+      "description": "Motor, Akku, Reichweite, Laden, Pflege und Recht rund um Pedelecs und S-Pedelecs, ehrlich erklärt und ohne Werbeversprechen."
+    },
+    {
+      "slug": "sicher-unterwegs",
+      "name": "Sicher unterwegs",
+      "icon": "shield",
+      "description": "Verkehrsregeln, Sichtbarkeit, Helm, Diebstahlschutz und kluges Fahren in Stadt, Land und bei schlechtem Wetter."
+    },
+    {
+      "slug": "touren-und-reisen",
+      "name": "Touren & Radreisen",
+      "icon": "route",
+      "description": "Radwege und Fernradwege in Deutschland, Touren planen, Radreisen mit Gepäck, Bahn und Rad kombinieren."
+    },
+    {
+      "slug": "ausruestung",
+      "name": "Ausrüstung & Alltag",
+      "icon": "bag",
+      "description": "Taschen, Bekleidung, Kindersitz und Anhänger, Lastenrad und alles, was das Rad zum Alltagsfahrzeug macht."
+    }
   ],
-  "promo": { "slug": "digitale-begleiter", "label": "✦ Digitale Begleiter" },
+  "promo": {
+    "slug": "digitale-begleiter",
+    "label": "✦ Digitale Begleiter"
+  },
   "sources": "required",
-  "toolsBand": { "title": "Rechne mit deinen eigenen Zahlen", "lead": "Kostenlose Rechner, die in deinem Browser laufen: ohne Anmeldung, und nichts, was du eingibst, wird gesendet." },
+  "toolsBand": {
+    "title": "Rechne mit deinen eigenen Zahlen",
+    "lead": "Kostenlose Rechner, die in deinem Browser laufen: ohne Anmeldung, und nichts, was du eingibst, wird gesendet."
+  },
   "calculators": {
-    "kaufberatung": ["rahmengroessen-rechner", "uebersetzungsrechner"],
-    "wartung-und-reparatur": ["wartungsplaner", "uebersetzungsrechner"],
-    "e-bike": ["e-bike-reichweitenrechner", "wartungsplaner"],
-    "sicher-unterwegs": ["wartungsplaner"],
-    "touren-und-reisen": ["e-bike-reichweitenrechner", "uebersetzungsrechner"],
-    "ausruestung": ["e-bike-reichweitenrechner", "rahmengroessen-rechner"]
+    "kaufberatung": [
+      "rahmengroessen-rechner",
+      "uebersetzungsrechner"
+    ],
+    "wartung-und-reparatur": [
+      "wartungsplaner",
+      "uebersetzungsrechner"
+    ],
+    "e-bike": [
+      "e-bike-reichweitenrechner",
+      "wartungsplaner"
+    ],
+    "sicher-unterwegs": [
+      "wartungsplaner"
+    ],
+    "touren-und-reisen": [
+      "e-bike-reichweitenrechner",
+      "uebersetzungsrechner"
+    ],
+    "ausruestung": [
+      "e-bike-reichweitenrechner",
+      "rahmengroessen-rechner"
+    ]
   },
   "menu": [
-    { "label": "Rechner", "href": "/werkzeuge/" },
-    { "label": "Über uns", "href": "/ueber-uns/" },
-    { "label": "Kontakt", "href": "/kontakt/" }
+    {
+      "label": "Rechner",
+      "href": "/werkzeuge/"
+    },
+    {
+      "label": "Über uns",
+      "href": "/ueber-uns/"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/kontakt/"
+    }
   ],
   "legal": [
-    { "label": "Impressum", "href": "/impressum/" },
-    { "label": "Datenschutz", "href": "/datenschutz/" },
-    { "label": "Cookie-Richtlinie", "href": "/cookie-richtlinie/" },
-    { "label": "Nutzungsbedingungen", "href": "/nutzungsbedingungen/" },
-    { "label": "Haftungsausschluss", "href": "/haftungsausschluss/" },
-    { "label": "Redaktionsgrundsätze", "href": "/redaktionsgrundsaetze/" }
-  ]
+    {
+      "label": "Impressum",
+      "href": "/impressum/"
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/datenschutz/"
+    },
+    {
+      "label": "Cookie-Richtlinie",
+      "href": "/cookie-richtlinie/"
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "/nutzungsbedingungen/"
+    },
+    {
+      "label": "Haftungsausschluss",
+      "href": "/haftungsausschluss/"
+    },
+    {
+      "label": "Redaktionsgrundsätze",
+      "href": "/redaktionsgrundsaetze/"
+    }
+  ],
+  "en": {
+    "since": "2026-11-26",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Bicycle · Nature · Infrastructure · X-routes · Order",
+    "tagline": "Cycling in everyday life: the right bike, good care and safe routes, clearly explained",
+    "description": "VELNIXO is a guide for everyone who rides a bike in Germany: choose your bike and e-bike correctly, maintain and repair it yourself, get through town and country safely, plan tours and find the right equipment, thoroughly, independently and without technical jargon.",
+    "author": "VELNIXO editorial team",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "kaufberatung": {
+        "slug": "buying-advice",
+        "name": "Buying advice",
+        "description": "Which bike is right for me? Frame size, bike types, buying new or used, budget and test ride, step by step."
+      },
+      "wartung-und-reparatur": {
+        "slug": "maintenance-repair",
+        "name": "Maintenance & Repair",
+        "description": "Maintain and adjust the chain, brakes, gears, tires and lights yourself, with a tool list and clear boundaries as to when it's the workshop's turn."
+      },
+      "e-bike": {
+        "slug": "e-bikes-pedelecs",
+        "name": "E-bikes & Pedelecs",
+        "description": "Motor, battery, range, charging, care and law relating to Pedelecs and S-Pedelecs, explained honestly and without advertising promises."
+      },
+      "sicher-unterwegs": {
+        "slug": "travel-safely",
+        "name": "Travel safely",
+        "description": "Traffic rules, visibility, helmet, theft protection and smart driving in the city, country and in bad weather."
+      },
+      "touren-und-reisen": {
+        "slug": "tours-cycling-trips",
+        "name": "Tours & cycling trips",
+        "description": "Cycle paths and long-distance cycle paths in Germany, plan tours, combine cycle trips with luggage, train and bike."
+      },
+      "ausruestung": {
+        "slug": "equipment-everyday-life",
+        "name": "Equipment & everyday life",
+        "description": "Bags, clothing, child seats and trailers, cargo bikes and everything that makes the bike an everyday vehicle."
+      }
+    },
+    "promo": {
+      "label": "✦ Digital companions"
+    },
+    "menu": [
+      {
+        "label": "Calculator",
+        "href": "/werkzeuge/"
+      },
+      {
+        "label": "About us",
+        "href": "/ueber-uns/"
+      },
+      {
+        "label": "Contact",
+        "href": "/kontakt/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Imprint",
+        "href": "/impressum/"
+      },
+      {
+        "label": "Data protection",
+        "href": "/datenschutz/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookie-richtlinie/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/nutzungsbedingungen/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/haftungsausschluss/"
+      },
+      {
+        "label": "Editorial principles",
+        "href": "/redaktionsgrundsaetze/"
+      }
+    ]
+  }
 }
