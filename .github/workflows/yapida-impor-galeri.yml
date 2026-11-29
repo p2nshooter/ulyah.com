@@ -26,7 +26,7 @@ on:
         description: 'Lembaga (slug), atau otomatis = dikenali dari judul album (mis. „… MTs Al-Huda“), selain itu yayasan'
         default: 'otomatis'
       tempat:
-        description: 'Tempat (opsional)'
+        description: 'Tempat untuk album berkas tambahan (opsional; album folder Drive tanpa tempat)'
         default: "Masjid Jami' Al-Huda, Sukakarya"
       tambahan:
         description: 'Folder berkas tambahan di repo (opsional)'

@@ -133,7 +133,7 @@ function tulisAntrean(kerja, album, hasil, laporanAlbum) {
   // Keterangan butir yang sama persis dengan deskripsi album tidak diulang di setiap foto.
   const butir = hasil.map((x) => (spanduk && x.b.ket === spanduk && (hitung.get(spanduk) ?? 0) > 1 ? (({ ket, ...r }) => r)(x.b) : x.b));
   const slug = slugify(album.judul) || 'album';
-  const antrean = { judul: album.judul, unit: album.unit, ...(tempat ? { tempat } : {}), ...(spanduk ? { ket: spanduk } : {}), tanggal: hasil[0].tgl, butir, sumber: album.sumber, at: new Date().toISOString() };
+  const antrean = { judul: album.judul, unit: album.unit, ...(album.tempat ? { tempat: album.tempat } : {}), ...(spanduk ? { ket: spanduk } : {}), tanggal: hasil[0].tgl, butir, sumber: album.sumber, at: new Date().toISOString() };
   laporanAlbum.push(`- **${album.judul}** — ${hasil.length} butir (${hasil.filter((x) => x.b.v).length} video), lembaga: ${album.unit === 'otomatis' ? 'dikenali dari judul' : album.unit}, deskripsi spanduk: ${spanduk ? `„${spanduk}“` : '-'}`);
   if (UJI) return;
   const f = path.join(kerja, `antrean-${slug}.json`);
@@ -193,7 +193,7 @@ async function main() {
         if (r) { hasil.push(r); manifes.butir[sumber] = r; }
       } catch (e) { laporan.push({ nama, hasil: `GAGAL diolah: ${String(e.message).slice(0, 160)}` }); }
     }
-    if (hasil.length) tulisAntrean(kerja, { judul, unit, sumber: 'berkas kiriman pemilik' }, hasil, laporanAlbum);
+    if (hasil.length) tulisAntrean(kerja, { judul, unit, tempat, sumber: 'berkas kiriman pemilik' }, hasil, laporanAlbum);
   }
 
   console.log('\nRingkasan berkas:');
