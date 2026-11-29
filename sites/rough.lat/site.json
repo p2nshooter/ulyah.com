@@ -15,27 +15,168 @@
   "email": "contacto@rough.lat",
   "author": "Redacción ROUGH.LAT",
   "fonts": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
-  "paths": { "article": "/es/", "category": "/es/categoria/" },
+  "paths": {
+    "article": "/es/",
+    "category": "/es/categoria/"
+  },
   "sources": "required",
   "categories": [
-    { "slug": "gemas-en-bruto", "name": "Gemas en bruto", "icon": "geoda", "description": "Cómo nacen las gemas en la roca, cómo se reconocen sin tallar y qué revela un cristal antes de pasar por la rueda del lapidario." },
-    { "slug": "piedras-preciosas", "name": "Piedras preciosas", "icon": "brillante", "description": "Calidad, tratamientos, sintéticos, imitaciones e informes de laboratorio: lo que hay que saber antes de confiar en una piedra." },
-    { "slug": "joyeria-y-diseno", "name": "Joyería y diseño", "icon": "anillo", "description": "Metales, engastes, anillos de compromiso, diseño a medida y cuidado de las joyas para que duren generaciones." },
-    { "slug": "arte-tallado-y-artesania", "name": "Tallado y artesanía", "icon": "rueda", "description": "La rueda del lapidario, los tipos de talla, los talleres tradicionales y el camino de la piedra en bruto a la joya terminada." },
-    { "slug": "lujo-y-estilo-de-vida", "name": "Lujo y estilo de vida", "icon": "estuche", "description": "Cómo llevar, regalar y coleccionar joyas con criterio, y cómo comprar lujo de forma responsable." }
+    {
+      "slug": "gemas-en-bruto",
+      "name": "Gemas en bruto",
+      "icon": "geoda",
+      "description": "Cómo nacen las gemas en la roca, cómo se reconocen sin tallar y qué revela un cristal antes de pasar por la rueda del lapidario."
+    },
+    {
+      "slug": "piedras-preciosas",
+      "name": "Piedras preciosas",
+      "icon": "brillante",
+      "description": "Calidad, tratamientos, sintéticos, imitaciones e informes de laboratorio: lo que hay que saber antes de confiar en una piedra."
+    },
+    {
+      "slug": "joyeria-y-diseno",
+      "name": "Joyería y diseño",
+      "icon": "anillo",
+      "description": "Metales, engastes, anillos de compromiso, diseño a medida y cuidado de las joyas para que duren generaciones."
+    },
+    {
+      "slug": "arte-tallado-y-artesania",
+      "name": "Tallado y artesanía",
+      "icon": "rueda",
+      "description": "La rueda del lapidario, los tipos de talla, los talleres tradicionales y el camino de la piedra en bruto a la joya terminada."
+    },
+    {
+      "slug": "lujo-y-estilo-de-vida",
+      "name": "Lujo y estilo de vida",
+      "icon": "estuche",
+      "description": "Cómo llevar, regalar y coleccionar joyas con criterio, y cómo comprar lujo de forma responsable."
+    }
   ],
-  "promo": { "slug": "su-taller-en-linea", "label": "✦ Su taller, en línea" },
+  "promo": {
+    "slug": "su-taller-en-linea",
+    "label": "✦ Su taller, en línea"
+  },
   "menu": [
-    { "label": "Herramientas", "href": "/herramientas/" },
-    { "label": "Nosotros", "href": "/sobre-nosotros/" },
-    { "label": "Contacto", "href": "/contacto/" }
+    {
+      "label": "Herramientas",
+      "href": "/herramientas/"
+    },
+    {
+      "label": "Nosotros",
+      "href": "/sobre-nosotros/"
+    },
+    {
+      "label": "Contacto",
+      "href": "/contacto/"
+    }
   ],
   "legal": [
-    { "label": "Aviso legal", "href": "/aviso-legal/" },
-    { "label": "Privacidad", "href": "/politica-de-privacidad/" },
-    { "label": "Cookies", "href": "/politica-de-cookies/" },
-    { "label": "Términos de uso", "href": "/terminos-y-condiciones/" },
-    { "label": "Descargo de responsabilidad", "href": "/descargo-de-responsabilidad/" },
-    { "label": "Política editorial", "href": "/politica-editorial/" }
-  ]
+    {
+      "label": "Aviso legal",
+      "href": "/aviso-legal/"
+    },
+    {
+      "label": "Privacidad",
+      "href": "/politica-de-privacidad/"
+    },
+    {
+      "label": "Cookies",
+      "href": "/politica-de-cookies/"
+    },
+    {
+      "label": "Términos de uso",
+      "href": "/terminos-y-condiciones/"
+    },
+    {
+      "label": "Descargo de responsabilidad",
+      "href": "/descargo-de-responsabilidad/"
+    },
+    {
+      "label": "Política editorial",
+      "href": "/politica-editorial/"
+    }
+  ],
+  "en": {
+    "since": "2026-11-26",
+    "locale": "en-US",
+    "ogLocale": "en_US",
+    "expansion": "Gems, precious stones and jewelry from Latin America",
+    "tagline": "From Raw Beauty to Timeless Value — from raw beauty to value that lasts",
+    "description": "ROUGH.LAT is an editorial magazine about raw gems, precious stones, jewelry, artisanal carving and responsible luxury, designed for readers in Latin America: clear guides, verifiable sources and zero investment promises.",
+    "author": "ROUGH.LAT Editorial",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "gemas-en-bruto": {
+        "slug": "gems-in-the-rough",
+        "name": "Gems in the rough",
+        "description": "How gems are born in the rock, how they are recognized without cutting and what a crystal reveals before passing through the lapidary wheel."
+      },
+      "piedras-preciosas": {
+        "slug": "gemstones",
+        "name": "gemstones",
+        "description": "Quality, treatments, synthetics, imitations and laboratory reports: what you need to know before trusting a stone."
+      },
+      "joyeria-y-diseno": {
+        "slug": "jewelry-and-design",
+        "name": "Jewelry and design",
+        "description": "Metals, settings, engagement rings, custom design and care of the jewelry so that it lasts for generations."
+      },
+      "arte-tallado-y-artesania": {
+        "slug": "carving-and-crafts",
+        "name": "Carving and crafts",
+        "description": "The lapidary wheel, the types of carving, the traditional workshops and the path from the rough stone to the finished jewel."
+      },
+      "lujo-y-estilo-de-vida": {
+        "slug": "luxury-and-lifestyle",
+        "name": "Luxury and lifestyle",
+        "description": "How to wear, gift and collect jewelry judiciously, and how to buy luxury responsibly."
+      }
+    },
+    "promo": {
+      "label": "✦ Your workshop, online"
+    },
+    "menu": [
+      {
+        "label": "Tools",
+        "href": "/herramientas/"
+      },
+      {
+        "label": "Us",
+        "href": "/sobre-nosotros/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contacto/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Legal notice",
+        "href": "/aviso-legal/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/politica-de-privacidad/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/politica-de-cookies/"
+      },
+      {
+        "label": "Terms of use",
+        "href": "/terminos-y-condiciones/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/descargo-de-responsabilidad/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/politica-editorial/"
+      }
+    ]
+  }
 }
