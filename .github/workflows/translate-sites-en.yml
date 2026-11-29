@@ -105,3 +105,17 @@ jobs:
             if git push origin HEAD:main; then echo "pushed on attempt ${attempt}"; exit 0; fi
             sleep $(( (RANDOM % 8) + attempt * 3 ))
           done
+
+  # Commits pushed with the workflow token do not start other workflows, so the English editions switched on above
+  # stayed off the live sites until someone else pushed (owner, 29 Nov 2026: „Dmn terjemahan inggrisnya“ on velnixo.de).
+  # A workflow_dispatch from the same token does start a run: deploy every site from the new main.
+  deploy:
+    needs: translate
+    if: ${{ !cancelled() && needs.translate.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-sites.yml --repo "${{ github.repository }}" --ref main
