@@ -51,9 +51,9 @@ export const KABAR: Koleksi = {
 };
 
 export const GALERI: Koleksi = {
-  id: 'galeri', nama: 'Galeri foto', satu: 'album', labelJudul: 'Judul album', urut: 'baru', sampul: 'foto', ringkasDari: 'ket',
+  id: 'galeri', nama: 'Galeri foto & video', satu: 'album', labelJudul: 'Judul album', urut: 'baru', sampul: 'foto', ringkasDari: 'ket',
   bidang: [
-    { k: 'foto', label: 'Foto kegiatan', jenis: 'galeri', wajib: true, bantuan: 'Pilih banyak foto sekaligus. Seret untuk mengurutkan, ketuk untuk memberi keterangan.' },
+    { k: 'foto', label: 'Foto & video kegiatan', jenis: 'galeri', wajib: true, bantuan: 'Pilih banyak foto atau video sekaligus — dikompres otomatis tanpa mengurangi kualitas. Seret atau tombol ‹ › untuk mengurutkan, ★ untuk sampul, ✎ keterangan, ⟳ ganti berkas, ✕ hapus. Jangan lupa tekan Simpan.' },
     { k: 'tempat', label: 'Tempat', jenis: 'teks', maks: 120 },
     { k: 'ket', label: 'Keterangan', jenis: 'paragraf', maks: 600 },
   ],

@@ -1,0 +1,107 @@
+name: yapida — impor galeri (Google Drive) & kompres video
+
+# Pemilik, 27–29 Nov 2026: foto & video „Renovasi Masjid Jami' Alhuda“ diambil langsung dari folder Google Drive publik
+# („to link sudah siapa saja, ambil langsung“), dikompres otomatis tanpa mengurangi kualitas, keterangan dari spanduk di
+# foto, dan galeri bisa CRUD foto & video. Aturan tetap pemilik: semua berkas & data di R2 — tidak pernah D1.
+#
+# - impor (manual): unduh folder Drive → kompres (foto JPEG tanpa rugi/≤2560 px, video H.264 faststart + sampul) → OCR
+#   spanduk → R2 yapida-media; antrean impor/galeri/<slug>.json di R2 yapida-data digabung Worker ke album tiap menit.
+# - kompres (tiap jam + manual): video yang diunggah lewat portal diubah ke H.264 + faststart di kunci yang sama.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tugas:
+        description: 'impor = folder Drive → album; kompres = antrean video portal'
+        type: choice
+        options: [impor, kompres]
+        default: impor
+      folder:
+        description: 'Tautan folder Google Drive (akses: siapa saja yang memiliki link)'
+        default: 'https://drive.google.com/drive/folders/1WB0zKVKHyLC7KyUlRiZvezzsQ2exOt5t'
+      judul:
+        description: 'Judul album (album yang sudah ada dengan judul sama hanya ditambah butir baru)'
+        default: "Renovasi Masjid Jami' Al-Huda"
+      unit:
+        description: 'Lembaga (slug) — yayasan untuk tingkat yayasan'
+        default: 'yayasan'
+      tempat:
+        description: 'Tempat (opsional)'
+        default: "Masjid Jami' Al-Huda, Sukakarya"
+      tambahan:
+        description: 'Folder berkas tambahan di repo (opsional)'
+        default: 'yapida/impor/renovasi-masjid-alhuda'
+      uji:
+        description: 'Uji saja (unduh, kompres, OCR, ringkasan) tanpa menulis ke R2'
+        type: boolean
+        default: false
+  schedule:
+    - cron: '23 * * * *'
+
+concurrency:
+  group: yapida-media
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Cek antrean kompres (jadwal) — selesai cepat bila kosong
+        id: antre
+        run: |
+          set -eu
+          tugas="${{ github.event.inputs.tugas || 'kompres' }}"
+          echo "tugas=$tugas" >> "$GITHUB_OUTPUT"
+          if [ "$tugas" = "kompres" ]; then
+            n=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+              "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets/yapida-media/objects?prefix=q/kompres/&per_page=5" \
+              | jq -r '.result | length' 2>/dev/null || echo 0)
+            echo "Antrean kompres: $n"
+            echo "ada=$([ "${n:-0}" -gt 0 ] && echo 1 || echo 0)" >> "$GITHUB_OUTPUT"
+          else
+            echo "ada=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Pasang ffmpeg, ImageMagick, jpegtran, tesseract (OCR spanduk), heif
+        if: steps.antre.outputs.ada == '1'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg imagemagick libjpeg-turbo-progs tesseract-ocr tesseract-ocr-ind libheif-examples file >/dev/null
+          pip install --quiet gdown || true
+          ffmpeg -version | head -1; tesseract --version | head -1
+
+      - name: Impor folder Drive → album
+        if: steps.antre.outputs.tugas == 'impor'
+        working-directory: yapida
+        env:
+          FOLDER: ${{ github.event.inputs.folder }}
+          JUDUL: ${{ github.event.inputs.judul }}
+          UNIT: ${{ github.event.inputs.unit }}
+          TEMPAT: ${{ github.event.inputs.tempat }}
+          TAMBAHAN: ${{ github.event.inputs.tambahan }}
+          UJI: ${{ github.event.inputs.uji }}
+        run: |
+          set -eu
+          tambahan=""
+          if [ -n "$TAMBAHAN" ] && [ -d "../$TAMBAHAN" ]; then tambahan="--tambahan ../$TAMBAHAN"; fi
+          uji=""; [ "$UJI" = "true" ] && uji="--uji"
+          node scripts/impor-galeri.mjs --folder "$FOLDER" --judul "$JUDUL" --unit "$UNIT" --tempat "$TEMPAT" $tambahan $uji
+
+      - name: Kompres video unggahan portal
+        if: steps.antre.outputs.ada == '1'
+        working-directory: yapida
+        run: node scripts/kompres-video.mjs
