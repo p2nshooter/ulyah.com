@@ -15,27 +15,178 @@
   "email": "kontakt@qulen.de",
   "author": "QULEN Redaktion",
   "fonts": "https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap",
-  "paths": { "article": "/lerngeschichten/", "category": "/themen/" },
+  "paths": {
+    "article": "/lerngeschichten/",
+    "category": "/themen/"
+  },
   "categories": [
-    { "slug": "lernplan-und-hausaufgaben", "name": "Lernplan & Hausaufgaben", "icon": "kalender", "description": "Lernplan erstellen, Wochenroutine finden, Aufschieben überwinden und Hausaufgaben ohne Streit erledigen: Geschichten und Anleitungen für einen Lernalltag mit Struktur." },
-    { "slug": "pruefungen-und-pruefungsangst", "name": "Prüfungen & Prüfungsangst", "icon": "sanduhr", "description": "Klassenarbeiten, Klausuren, Abitur und Abschlussprüfungen in Ausbildung und Studium: gut vorbereiten, mit Prüfungsangst umgehen und einen Blackout auffangen." },
-    { "slug": "konzentration-und-motivation", "name": "Konzentration & Motivation", "icon": "lampe", "description": "Ablenkung durch das Handy, der passende Lernort, Durchhalten nach Rückschlägen und Fehler als Lernchance: Motivation, die nicht nach Kalenderspruch klingt." },
-    { "slug": "vokabeln-und-lernmethoden", "name": "Vokabeln & Lernmethoden", "icon": "karteikarten", "description": "Vokabeln dauerhaft behalten, Karteikarten, verteiltes Wiederholen, Zusammenfassungen und Mindmaps: Lernmethoden, die dein Gedächtnis unterstützen statt es zu überfordern." },
-    { "slug": "mathe-und-lernluecken", "name": "Mathe & Lernlücken", "icon": "zirkel", "description": "Mathe-Lücken finden und schließen, Textaufgaben verstehen, Grundlagen nachholen und sinnvoll üben: wie Lernende wieder festen Boden unter die Füße bekommen." },
-    { "slug": "referate-und-praesentieren", "name": "Referate & Präsentieren", "icon": "tafel", "description": "Referate vorbereiten, Folien gestalten, frei sprechen, Lampenfieber zähmen und mündlich mitarbeiten: Schritt für Schritt vom leeren Blatt bis zum sicheren Vortrag." }
+    {
+      "slug": "lernplan-und-hausaufgaben",
+      "name": "Lernplan & Hausaufgaben",
+      "icon": "kalender",
+      "description": "Lernplan erstellen, Wochenroutine finden, Aufschieben überwinden und Hausaufgaben ohne Streit erledigen: Geschichten und Anleitungen für einen Lernalltag mit Struktur."
+    },
+    {
+      "slug": "pruefungen-und-pruefungsangst",
+      "name": "Prüfungen & Prüfungsangst",
+      "icon": "sanduhr",
+      "description": "Klassenarbeiten, Klausuren, Abitur und Abschlussprüfungen in Ausbildung und Studium: gut vorbereiten, mit Prüfungsangst umgehen und einen Blackout auffangen."
+    },
+    {
+      "slug": "konzentration-und-motivation",
+      "name": "Konzentration & Motivation",
+      "icon": "lampe",
+      "description": "Ablenkung durch das Handy, der passende Lernort, Durchhalten nach Rückschlägen und Fehler als Lernchance: Motivation, die nicht nach Kalenderspruch klingt."
+    },
+    {
+      "slug": "vokabeln-und-lernmethoden",
+      "name": "Vokabeln & Lernmethoden",
+      "icon": "karteikarten",
+      "description": "Vokabeln dauerhaft behalten, Karteikarten, verteiltes Wiederholen, Zusammenfassungen und Mindmaps: Lernmethoden, die dein Gedächtnis unterstützen statt es zu überfordern."
+    },
+    {
+      "slug": "mathe-und-lernluecken",
+      "name": "Mathe & Lernlücken",
+      "icon": "zirkel",
+      "description": "Mathe-Lücken finden und schließen, Textaufgaben verstehen, Grundlagen nachholen und sinnvoll üben: wie Lernende wieder festen Boden unter die Füße bekommen."
+    },
+    {
+      "slug": "referate-und-praesentieren",
+      "name": "Referate & Präsentieren",
+      "icon": "tafel",
+      "description": "Referate vorbereiten, Folien gestalten, frei sprechen, Lampenfieber zähmen und mündlich mitarbeiten: Schritt für Schritt vom leeren Blatt bis zum sicheren Vortrag."
+    }
   ],
-  "promo": { "slug": "lernen-mit-ki", "label": "✦ Lernen mit KI" },
+  "promo": {
+    "slug": "lernen-mit-ki",
+    "label": "✦ Lernen mit KI"
+  },
   "menu": [
-    { "label": "Über uns", "href": "/ueber-uns/" },
-    { "label": "Hilfe & Beratung", "href": "/hilfe-und-beratung/" },
-    { "label": "Kontakt", "href": "/kontakt/" }
+    {
+      "label": "Über uns",
+      "href": "/ueber-uns/"
+    },
+    {
+      "label": "Hilfe & Beratung",
+      "href": "/hilfe-und-beratung/"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/kontakt/"
+    }
   ],
   "legal": [
-    { "label": "Impressum", "href": "/impressum/" },
-    { "label": "Datenschutz", "href": "/datenschutz/" },
-    { "label": "Cookie-Richtlinie", "href": "/cookie-richtlinie/" },
-    { "label": "Nutzungsbedingungen", "href": "/nutzungsbedingungen/" },
-    { "label": "Haftungsausschluss", "href": "/haftungsausschluss/" },
-    { "label": "Redaktionsgrundsätze", "href": "/redaktionsgrundsaetze/" }
-  ]
+    {
+      "label": "Impressum",
+      "href": "/impressum/"
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/datenschutz/"
+    },
+    {
+      "label": "Cookie-Richtlinie",
+      "href": "/cookie-richtlinie/"
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "/nutzungsbedingungen/"
+    },
+    {
+      "label": "Haftungsausschluss",
+      "href": "/haftungsausschluss/"
+    },
+    {
+      "label": "Redaktionsgrundsätze",
+      "href": "/redaktionsgrundsaetze/"
+    }
+  ],
+  "en": {
+    "since": "2026-11-24",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Source of learning",
+    "tagline": "Invented encouraging stories about learning and practical ways that will really help you in school, training and studies",
+    "description": "QULEN tells fictitious, encouraging stories from schoolchildren, trainees and students. Each story ends with a practical part: learning plan, test anxiety, concentration, vocabulary, math gaps, presentations and motivation.",
+    "author": "QULEN editorial team",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "lernplan-und-hausaufgaben": {
+        "slug": "study-plan-homework",
+        "name": "Study plan & homework",
+        "description": "Create a learning plan, find a weekly routine, overcome procrastination and do homework without arguments: stories and instructions for a structured everyday learning routine."
+      },
+      "pruefungen-und-pruefungsangst": {
+        "slug": "exams-test-anxiety",
+        "name": "Exams & test anxiety",
+        "description": "Class tests, exams, Abitur and final exams in training and studies: prepare well, deal with test anxiety and catch a blackout."
+      },
+      "konzentration-und-motivation": {
+        "slug": "concentration-motivation",
+        "name": "Concentration & motivation",
+        "description": "Distraction through the cell phone, the right place to learn, perseverance after setbacks and mistakes as a learning opportunity: motivation that doesn't sound like a calendar saying."
+      },
+      "vokabeln-und-lernmethoden": {
+        "slug": "vocabulary-learning-methods",
+        "name": "Vocabulary & learning methods",
+        "description": "Retaining vocabulary permanently, flashcards, spaced repetition, summaries and mind maps: learning methods that support your memory instead of overwhelming it."
+      },
+      "mathe-und-lernluecken": {
+        "slug": "math-learning-gap",
+        "name": "Math & Learning Gap",
+        "description": "Finding and closing math gaps, understanding word problems, catching up on the basics and practicing sensibly: how learners get back on solid ground."
+      },
+      "referate-und-praesentieren": {
+        "slug": "lectures-presentations",
+        "name": "Lectures & Presentations",
+        "description": "Prepare presentations, design slides, speak freely, tame stage fright and participate orally: step by step from a blank page to a confident presentation."
+      }
+    },
+    "promo": {
+      "label": "✦ Learning with AI"
+    },
+    "menu": [
+      {
+        "label": "About us",
+        "href": "/ueber-uns/"
+      },
+      {
+        "label": "Help & advice",
+        "href": "/hilfe-und-beratung/"
+      },
+      {
+        "label": "Contact",
+        "href": "/kontakt/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Imprint",
+        "href": "/impressum/"
+      },
+      {
+        "label": "Data protection",
+        "href": "/datenschutz/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookie-richtlinie/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/nutzungsbedingungen/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/haftungsausschluss/"
+      },
+      {
+        "label": "Editorial principles",
+        "href": "/redaktionsgrundsaetze/"
+      }
+    ]
+  }
 }
