@@ -107,10 +107,10 @@
   // Sampul video dari bingkai di detik ke-1 (atau sepertiga durasi untuk video pendek). Bila peramban tidak bisa membaca
   // videonya (mis. HEVC di Chrome), dibuat sampul polos — mesin kompres tetap mengubah videonya ke H.264.
   function posterVideo(file) {
-    return new Promise(function (ok) {
-      // Salinan Blob bertipe video (tanpa nama berkas) → alamat blob: milik halaman ini saja.
-      var url = URL.createObjectURL(file.slice(0, file.size, /webm/i.test(file.type) ? 'video/webm' : 'video/mp4')), v = d.createElement('video'), selesai = false;
-      if (!/^blob:/.test(url)) { ok({ blob: null, d: 0 }); return; }
+    var tipe = /webm/i.test(file.type) ? 'video/webm' : 'video/mp4';
+    // Isi berkas disalin ke Blob baru bertipe video (nama & tipe kiriman tidak ikut) → alamat blob: milik halaman ini.
+    return new Response(file.stream()).blob().then(function (isi) { return new Blob([isi], { type: tipe }); }).then(function (salinan) { return new Promise(function (ok) {
+      var url = URL.createObjectURL(salinan), v = d.createElement('video'), selesai = false;
       v.muted = true; v.playsInline = true; v.preload = 'auto';
       var beres = function (blob) { if (selesai) return; selesai = true; clearTimeout(t); var dur = isFinite(v.duration) ? v.duration : 0; v.removeAttribute('src'); v.load(); URL.revokeObjectURL(url); ok({ blob: blob, d: dur }); };
       var polos = function () {
@@ -133,7 +133,7 @@
         } catch (e) { polos(); }
       }, { once: true });
       v.src = url;
-    });
+    }); });
   }
   function kirimVideo(file, unit, kemajuan) {
     if (file.size > MAKS_VIDEO) return Promise.reject(new Error('Video ' + file.name + ' lebih dari 95 MB — potong menjadi beberapa bagian.'));
