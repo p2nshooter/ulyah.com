@@ -15,27 +15,178 @@
   "email": "kontakt@qurm.de",
   "author": "QURM Redaktion",
   "fonts": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Zilla+Slab:ital,wght@0,500;0,600;0,700;1,500&display=swap",
-  "paths": { "article": "/ratgeber/", "category": "/wegweiser/" },
+  "paths": {
+    "article": "/ratgeber/",
+    "category": "/wegweiser/"
+  },
   "categories": [
-    { "slug": "fernwanderwege", "name": "Fernwanderwege", "icon": "wegweiser", "description": "Rennsteig, Malerweg, Rheinsteig, Westweg, Eifelsteig und Harzer Hexenstieg: Verlauf, Etappen und Charakter der großen Wege, ehrlich beschrieben." },
-    { "slug": "berge-und-tagestouren", "name": "Berge & Tagestouren", "icon": "gipfel", "description": "Zugspitze, Allgäu, Berchtesgaden, Sächsische Schweiz, Bayerischer Wald und Pfälzerwald: Gipfel, Klammen und Touren für einen Tag." },
-    { "slug": "ausruestung", "name": "Ausrüstung", "icon": "rucksack", "description": "Wanderschuhe, Rucksack, Kleidung im Zwiebelprinzip, Stöcke, Erste Hilfe und Proviant: was du wirklich brauchst und worauf es ankommt." },
-    { "slug": "sicherheit-und-wetter", "name": "Sicherheit & Wetter", "icon": "wetter", "description": "Gewitter, Hitze, Kälte, Zecken, Notruf und Bergwetter: Gefahren früh erkennen, richtig reagieren und sicher wieder ankommen." },
-    { "slug": "planung-und-navigation", "name": "Planung & Navigation", "icon": "kompass", "description": "Tourenplanung, Gehzeit, Karte und Kompass, Apps und GPX, Wegzeichen sowie Übernachten auf Hütten und Trekkingplätzen." },
-    { "slug": "kinder-und-hund", "name": "Mit Kindern & Hund", "icon": "spuren", "description": "Mit Baby, Kleinkind und Schulkind unterwegs, die erste Hüttennacht als Familie und Touren mit Hund: Tipps für entspannte Wandertage." }
+    {
+      "slug": "fernwanderwege",
+      "name": "Fernwanderwege",
+      "icon": "wegweiser",
+      "description": "Rennsteig, Malerweg, Rheinsteig, Westweg, Eifelsteig und Harzer Hexenstieg: Verlauf, Etappen und Charakter der großen Wege, ehrlich beschrieben."
+    },
+    {
+      "slug": "berge-und-tagestouren",
+      "name": "Berge & Tagestouren",
+      "icon": "gipfel",
+      "description": "Zugspitze, Allgäu, Berchtesgaden, Sächsische Schweiz, Bayerischer Wald und Pfälzerwald: Gipfel, Klammen und Touren für einen Tag."
+    },
+    {
+      "slug": "ausruestung",
+      "name": "Ausrüstung",
+      "icon": "rucksack",
+      "description": "Wanderschuhe, Rucksack, Kleidung im Zwiebelprinzip, Stöcke, Erste Hilfe und Proviant: was du wirklich brauchst und worauf es ankommt."
+    },
+    {
+      "slug": "sicherheit-und-wetter",
+      "name": "Sicherheit & Wetter",
+      "icon": "wetter",
+      "description": "Gewitter, Hitze, Kälte, Zecken, Notruf und Bergwetter: Gefahren früh erkennen, richtig reagieren und sicher wieder ankommen."
+    },
+    {
+      "slug": "planung-und-navigation",
+      "name": "Planung & Navigation",
+      "icon": "kompass",
+      "description": "Tourenplanung, Gehzeit, Karte und Kompass, Apps und GPX, Wegzeichen sowie Übernachten auf Hütten und Trekkingplätzen."
+    },
+    {
+      "slug": "kinder-und-hund",
+      "name": "Mit Kindern & Hund",
+      "icon": "spuren",
+      "description": "Mit Baby, Kleinkind und Schulkind unterwegs, die erste Hüttennacht als Familie und Touren mit Hund: Tipps für entspannte Wandertage."
+    }
   ],
-  "promo": { "slug": "touren-digital", "label": "✦ Touren digital" },
+  "promo": {
+    "slug": "touren-digital",
+    "label": "✦ Touren digital"
+  },
   "menu": [
-    { "label": "Sicher unterwegs", "href": "/sicher-unterwegs/" },
-    { "label": "Über uns", "href": "/ueber-uns/" },
-    { "label": "Kontakt", "href": "/kontakt/" }
+    {
+      "label": "Sicher unterwegs",
+      "href": "/sicher-unterwegs/"
+    },
+    {
+      "label": "Über uns",
+      "href": "/ueber-uns/"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/kontakt/"
+    }
   ],
   "legal": [
-    { "label": "Impressum", "href": "/impressum/" },
-    { "label": "Datenschutz", "href": "/datenschutz/" },
-    { "label": "Cookie-Richtlinie", "href": "/cookie-richtlinie/" },
-    { "label": "Nutzungsbedingungen", "href": "/nutzungsbedingungen/" },
-    { "label": "Haftungsausschluss", "href": "/haftungsausschluss/" },
-    { "label": "Redaktionsgrundsätze", "href": "/redaktionsgrundsaetze/" }
-  ]
+    {
+      "label": "Impressum",
+      "href": "/impressum/"
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/datenschutz/"
+    },
+    {
+      "label": "Cookie-Richtlinie",
+      "href": "/cookie-richtlinie/"
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "/nutzungsbedingungen/"
+    },
+    {
+      "label": "Haftungsausschluss",
+      "href": "/haftungsausschluss/"
+    },
+    {
+      "label": "Redaktionsgrundsätze",
+      "href": "/redaktionsgrundsaetze/"
+    }
+  ],
+  "en": {
+    "since": "2026-11-25",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Springs, jungle, backpack, dawn",
+    "tagline": "Hiking in Germany: big trails, beautiful peaks and honest knowledge about equipment, weather and safety",
+    "description": "QURM is a hiking guide for Germany: long-distance hiking trails such as Rennsteig, Malerweg, Rheinsteig and Westweg, day tours from Saxon Switzerland to the Allgäu, plus equipment, safety and weather, planning and navigation as well as hiking with children and dogs.",
+    "author": "QURM editorial team",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "fernwanderwege": {
+        "slug": "long-distance-hiking-trails",
+        "name": "Long-distance hiking trails",
+        "description": "Rennsteig, Malerweg, Rheinsteig, Westweg, Eifelsteig and Harzer Hexenstieg: course, stages and character of the major paths, honestly described."
+      },
+      "berge-und-tagestouren": {
+        "slug": "mountains-day-tours",
+        "name": "Mountains & day tours",
+        "description": "Zugspitze, Allgäu, Berchtesgaden, Saxon Switzerland, Bavarian Forest and Palatinate Forest: peaks, gorges and tours for one day."
+      },
+      "ausruestung": {
+        "slug": "equipment",
+        "name": "Equipment",
+        "description": "Hiking boots, backpack, onion clothing, sticks, first aid and provisions: what you really need and what matters."
+      },
+      "sicherheit-und-wetter": {
+        "slug": "safety-weather",
+        "name": "Safety & Weather",
+        "description": "Thunderstorms, heat, cold, ticks, emergency calls and mountain weather: recognize dangers early, react correctly and arrive safely."
+      },
+      "planung-und-navigation": {
+        "slug": "planning-navigation",
+        "name": "Planning & Navigation",
+        "description": "Tour planning, walking time, map and compass, apps and GPX, waymarks and overnight stays in huts and trekking sites."
+      },
+      "kinder-und-hund": {
+        "slug": "with-children-dog",
+        "name": "With children & dog",
+        "description": "Traveling with babies, toddlers and schoolchildren, the first night in a hut as a family and tours with dogs: tips for relaxing hiking days."
+      }
+    },
+    "promo": {
+      "label": "✦ Tours digitally"
+    },
+    "menu": [
+      {
+        "label": "Travel safely",
+        "href": "/sicher-unterwegs/"
+      },
+      {
+        "label": "About us",
+        "href": "/ueber-uns/"
+      },
+      {
+        "label": "Contact",
+        "href": "/kontakt/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Imprint",
+        "href": "/impressum/"
+      },
+      {
+        "label": "Data protection",
+        "href": "/datenschutz/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookie-richtlinie/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/nutzungsbedingungen/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/haftungsausschluss/"
+      },
+      {
+        "label": "Editorial principles",
+        "href": "/redaktionsgrundsaetze/"
+      }
+    ]
+  }
 }

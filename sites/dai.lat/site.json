@@ -15,26 +15,170 @@
   "email": "contacto@dai.lat",
   "author": "Redacción DAI",
   "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter+Tight:wght@400;500;600;700&display=swap",
-  "paths": { "article": "/articulos/", "category": "/temas/" },
+  "paths": {
+    "article": "/articulos/",
+    "category": "/temas/"
+  },
   "categories": [
-    { "slug": "arquitectura-y-casas", "name": "Arquitectura y casas", "icon": "casa", "description": "Distribución, orientación, ventilación y estructura: cómo se piensa una casa que funciona en el clima donde se construye." },
-    { "slug": "interiores-y-decoracion", "name": "Interiores y decoración", "icon": "sillon", "description": "Color, mobiliario, textiles, iluminación y orden para espacios que se sienten amplios, cálidos y propios." },
-    { "slug": "cocinas-y-banos", "name": "Cocinas y baños", "icon": "grifo", "description": "Planificación, materiales, almacenamiento y mantenimiento de las dos habitaciones que más se usan y más cuestan de reformar." },
-    { "slug": "materiales-y-acabados", "name": "Materiales y acabados", "icon": "ladrillo", "description": "Ladrillo, concreto, madera, adobe, cerámica, piedra y pinturas: qué ofrece cada uno, cuánto dura y cómo se cuida." },
-    { "slug": "patios-y-exteriores", "name": "Patios y exteriores", "icon": "palmera", "description": "Patios, terrazas, balcones y jardines: sombra, plantas, pisos exteriores y espacios para vivir al aire libre." },
-    { "slug": "confort-y-sostenibilidad", "name": "Confort y sostenibilidad", "icon": "sol", "description": "Calor, humedad, ruido, agua y energía: soluciones pasivas y eficientes para vivir mejor gastando menos." }
+    {
+      "slug": "arquitectura-y-casas",
+      "name": "Arquitectura y casas",
+      "icon": "casa",
+      "description": "Distribución, orientación, ventilación y estructura: cómo se piensa una casa que funciona en el clima donde se construye."
+    },
+    {
+      "slug": "interiores-y-decoracion",
+      "name": "Interiores y decoración",
+      "icon": "sillon",
+      "description": "Color, mobiliario, textiles, iluminación y orden para espacios que se sienten amplios, cálidos y propios."
+    },
+    {
+      "slug": "cocinas-y-banos",
+      "name": "Cocinas y baños",
+      "icon": "grifo",
+      "description": "Planificación, materiales, almacenamiento y mantenimiento de las dos habitaciones que más se usan y más cuestan de reformar."
+    },
+    {
+      "slug": "materiales-y-acabados",
+      "name": "Materiales y acabados",
+      "icon": "ladrillo",
+      "description": "Ladrillo, concreto, madera, adobe, cerámica, piedra y pinturas: qué ofrece cada uno, cuánto dura y cómo se cuida."
+    },
+    {
+      "slug": "patios-y-exteriores",
+      "name": "Patios y exteriores",
+      "icon": "palmera",
+      "description": "Patios, terrazas, balcones y jardines: sombra, plantas, pisos exteriores y espacios para vivir al aire libre."
+    },
+    {
+      "slug": "confort-y-sostenibilidad",
+      "name": "Confort y sostenibilidad",
+      "icon": "sol",
+      "description": "Calor, humedad, ruido, agua y energía: soluciones pasivas y eficientes para vivir mejor gastando menos."
+    }
   ],
-  "promo": { "slug": "herramientas-para-proyectos", "label": "✦ Herramientas para su proyecto" },
+  "promo": {
+    "slug": "herramientas-para-proyectos",
+    "label": "✦ Herramientas para su proyecto"
+  },
   "menu": [
-    { "label": "Sobre DAI", "href": "/sobre-nosotros/" },
-    { "label": "Contacto", "href": "/contacto/" }
+    {
+      "label": "Sobre DAI",
+      "href": "/sobre-nosotros/"
+    },
+    {
+      "label": "Contacto",
+      "href": "/contacto/"
+    }
   ],
   "legal": [
-    { "label": "Aviso legal", "href": "/aviso-legal/" },
-    { "label": "Privacidad", "href": "/politica-de-privacidad/" },
-    { "label": "Cookies", "href": "/politica-de-cookies/" },
-    { "label": "Términos de uso", "href": "/terminos-y-condiciones/" },
-    { "label": "Descargo de responsabilidad", "href": "/descargo-de-responsabilidad/" },
-    { "label": "Política editorial", "href": "/politica-editorial/" }
-  ]
+    {
+      "label": "Aviso legal",
+      "href": "/aviso-legal/"
+    },
+    {
+      "label": "Privacidad",
+      "href": "/politica-de-privacidad/"
+    },
+    {
+      "label": "Cookies",
+      "href": "/politica-de-cookies/"
+    },
+    {
+      "label": "Términos de uso",
+      "href": "/terminos-y-condiciones/"
+    },
+    {
+      "label": "Descargo de responsabilidad",
+      "href": "/descargo-de-responsabilidad/"
+    },
+    {
+      "label": "Política editorial",
+      "href": "/politica-editorial/"
+    }
+  ],
+  "en": {
+    "since": "2026-11-24",
+    "locale": "en-US",
+    "ogLocale": "en_US",
+    "expansion": "Design, Architecture and Interiors",
+    "tagline": "Houses well thought out for the climate, light and life of Latin America",
+    "description": "DAI is a magazine about design, architecture and interiors for homes in Latin America: distribution, materials, natural light, thermal comfort, kitchens, bathrooms and patios explained with criteria and without fads.",
+    "author": "DAI Editorial",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "arquitectura-y-casas": {
+        "slug": "architecture-and-houses",
+        "name": "Architecture and houses",
+        "description": "Distribution, orientation, ventilation and structure: how to think of a house that works in the climate where it is built."
+      },
+      "interiores-y-decoracion": {
+        "slug": "interiors-and-decoration",
+        "name": "Interiors and decoration",
+        "description": "Color, furniture, textiles, lighting and order for spaces that feel spacious, warm and personal."
+      },
+      "cocinas-y-banos": {
+        "slug": "kitchens-and-bathrooms",
+        "name": "Kitchens and bathrooms",
+        "description": "Planning, materials, storage and maintenance of the two rooms that are most used and cost the most to renovate."
+      },
+      "materiales-y-acabados": {
+        "slug": "materials-and-finishes",
+        "name": "Materials and finishes",
+        "description": "Brick, concrete, wood, adobe, ceramic, stone and paints: what each one offers, how long it lasts and how it is cared for."
+      },
+      "patios-y-exteriores": {
+        "slug": "patios-and-exteriors",
+        "name": "Patios and exteriors",
+        "description": "Patios, terraces, balconies and gardens: shade, plants, exterior floors and outdoor living spaces."
+      },
+      "confort-y-sostenibilidad": {
+        "slug": "comfort-and-sustainability",
+        "name": "Comfort and sustainability",
+        "description": "Heat, humidity, noise, water and energy: passive and efficient solutions to live better while spending less."
+      }
+    },
+    "promo": {
+      "label": "✦ Tools for your project"
+    },
+    "menu": [
+      {
+        "label": "About DAI",
+        "href": "/sobre-nosotros/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contacto/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Legal notice",
+        "href": "/aviso-legal/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/politica-de-privacidad/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/politica-de-cookies/"
+      },
+      {
+        "label": "Terms of use",
+        "href": "/terminos-y-condiciones/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/descargo-de-responsabilidad/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/politica-editorial/"
+      }
+    ]
+  }
 }
