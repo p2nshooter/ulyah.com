@@ -95,6 +95,27 @@ export function themeText(html) {
     .replace(/&[a-z#0-9]+;/gi, " ");
 }
 
+/**
+ * The same theme text as themeText(), one entry per HTML text node (and per aria-label/title/alt/placeholder). The theme
+ * translator replaces text inside a node, so keys collected per node always match; pieces collected from themeText()
+ * could swallow punctuation from the next node ("Hinweise zur Pflanzensicherheit ." around a link) and never match.
+ */
+export function themeNodes(html) {
+  return String(html)
+    .replace(/<!--engine-content-->[\s\S]*?<!--\/engine-content-->/g, "\u0000")
+    .replace(/<script\b[\s\S]*?<\/script\b[^>]*>/gi, "\u0000")
+    .replace(/<style\b[\s\S]*?<\/style\b[^>]*>/gi, "\u0000")
+    .replace(/<head\b[\s\S]*?<\/head>/i, "\u0000")
+    .replace(/<[^>]*\b(?:aria-label|title|alt|placeholder)="([^"]*)"[^>]*>/g, "\u0000$1\u0000")
+    .replace(/<[^>]+>/g, "\u0000")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&[a-z#0-9]+;/gi, " ")
+    .split(/\u0000|\n/)
+    .map((x) => x.replace(/\s+/g, " ").trim())
+    .filter(Boolean);
+}
+
 /** Foreign words left in an English page's own (theme) text, with a little context each. */
 export function leftovers(html, lang, allow = []) {
   const words = new Set(FOREIGN[lang] || []);
