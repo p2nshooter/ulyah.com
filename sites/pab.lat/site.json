@@ -15,26 +15,170 @@
   "email": "contacto@pab.lat",
   "author": "Redacción PAB",
   "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Albert+Sans:wght@400;500;600;700&display=swap",
-  "paths": { "article": "/bitacora/", "category": "/destinos/" },
+  "paths": {
+    "article": "/bitacora/",
+    "category": "/destinos/"
+  },
   "categories": [
-    { "slug": "playas-y-costas", "name": "Playas y costas", "icon": "ola", "description": "Caribe, Pacífico y Atlántico: cuándo ir, cómo moverse, dónde bañarse con seguridad y cómo cuidar el mar que visitas." },
-    { "slug": "ciudades-y-cultura", "name": "Ciudades y cultura", "icon": "arco", "description": "Centros históricos, museos, barrios, fiestas y arquitectura: cómo recorrer las ciudades latinoamericanas sin prisa." },
-    { "slug": "montanas-y-naturaleza", "name": "Montañas y naturaleza", "icon": "montana", "description": "Andes, selvas, desiertos y parques nacionales: altura, clima, equipo y senderos para disfrutar con seguridad." },
-    { "slug": "rutas-por-carretera", "name": "Rutas por carretera", "icon": "camino", "description": "Viajes en auto, bus y tren: itinerarios, distancias realistas, documentos, combustible y paradas que valen la pena." },
-    { "slug": "planificacion-y-presupuesto", "name": "Planificación y presupuesto", "icon": "maleta", "description": "Documentos, seguros, dinero, salud del viajero y equipaje: lo que conviene resolver antes de salir de casa." },
-    { "slug": "sabores-del-viaje", "name": "Sabores del viaje", "icon": "plato", "description": "Mercados, cocinas regionales y bebidas tradicionales: comer bien y con respeto en cada destino." }
+    {
+      "slug": "playas-y-costas",
+      "name": "Playas y costas",
+      "icon": "ola",
+      "description": "Caribe, Pacífico y Atlántico: cuándo ir, cómo moverse, dónde bañarse con seguridad y cómo cuidar el mar que visitas."
+    },
+    {
+      "slug": "ciudades-y-cultura",
+      "name": "Ciudades y cultura",
+      "icon": "arco",
+      "description": "Centros históricos, museos, barrios, fiestas y arquitectura: cómo recorrer las ciudades latinoamericanas sin prisa."
+    },
+    {
+      "slug": "montanas-y-naturaleza",
+      "name": "Montañas y naturaleza",
+      "icon": "montana",
+      "description": "Andes, selvas, desiertos y parques nacionales: altura, clima, equipo y senderos para disfrutar con seguridad."
+    },
+    {
+      "slug": "rutas-por-carretera",
+      "name": "Rutas por carretera",
+      "icon": "camino",
+      "description": "Viajes en auto, bus y tren: itinerarios, distancias realistas, documentos, combustible y paradas que valen la pena."
+    },
+    {
+      "slug": "planificacion-y-presupuesto",
+      "name": "Planificación y presupuesto",
+      "icon": "maleta",
+      "description": "Documentos, seguros, dinero, salud del viajero y equipaje: lo que conviene resolver antes de salir de casa."
+    },
+    {
+      "slug": "sabores-del-viaje",
+      "name": "Sabores del viaje",
+      "icon": "plato",
+      "description": "Mercados, cocinas regionales y bebidas tradicionales: comer bien y con respeto en cada destino."
+    }
   ],
-  "promo": { "slug": "para-viajeros-y-agencias", "label": "✦ Viajeros y agencias" },
+  "promo": {
+    "slug": "para-viajeros-y-agencias",
+    "label": "✦ Viajeros y agencias"
+  },
   "menu": [
-    { "label": "Sobre PAB", "href": "/sobre-nosotros/" },
-    { "label": "Contacto", "href": "/contacto/" }
+    {
+      "label": "Sobre PAB",
+      "href": "/sobre-nosotros/"
+    },
+    {
+      "label": "Contacto",
+      "href": "/contacto/"
+    }
   ],
   "legal": [
-    { "label": "Aviso legal", "href": "/aviso-legal/" },
-    { "label": "Privacidad", "href": "/politica-de-privacidad/" },
-    { "label": "Cookies", "href": "/politica-de-cookies/" },
-    { "label": "Términos de uso", "href": "/terminos-y-condiciones/" },
-    { "label": "Descargo de responsabilidad", "href": "/descargo-de-responsabilidad/" },
-    { "label": "Política editorial", "href": "/politica-editorial/" }
-  ]
+    {
+      "label": "Aviso legal",
+      "href": "/aviso-legal/"
+    },
+    {
+      "label": "Privacidad",
+      "href": "/politica-de-privacidad/"
+    },
+    {
+      "label": "Cookies",
+      "href": "/politica-de-cookies/"
+    },
+    {
+      "label": "Términos de uso",
+      "href": "/terminos-y-condiciones/"
+    },
+    {
+      "label": "Descargo de responsabilidad",
+      "href": "/descargo-de-responsabilidad/"
+    },
+    {
+      "label": "Política editorial",
+      "href": "/politica-editorial/"
+    }
+  ],
+  "en": {
+    "since": "2026-11-24",
+    "locale": "en-US",
+    "ogLocale": "en_US",
+    "expansion": "Landscapes, Adventures and Logs",
+    "tagline": "Travel through Latin America with calm, discretion and eyes wide open",
+    "description": "PAB is a travel magazine for Latin America: beaches, cities, mountains, jungles, road trips and local cuisine, with practical guides to plan, spend wisely and travel respectfully.",
+    "author": "PAB Editorial",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "playas-y-costas": {
+        "slug": "beaches-and-coasts",
+        "name": "Beaches and coasts",
+        "description": "Caribbean, Pacific and Atlantic: when to go, how to get around, where to swim safely and how to take care of the sea you visit."
+      },
+      "ciudades-y-cultura": {
+        "slug": "cities-and-culture",
+        "name": "Cities and culture",
+        "description": "Historic centers, museums, neighborhoods, festivals and architecture: how to explore Latin American cities without rushing."
+      },
+      "montanas-y-naturaleza": {
+        "slug": "mountains-and-nature",
+        "name": "Mountains and nature",
+        "description": "Andes, jungles, deserts and national parks: altitude, climate, equipment and trails to enjoy safely."
+      },
+      "rutas-por-carretera": {
+        "slug": "road-routes",
+        "name": "Road routes",
+        "description": "Travel by car, bus and train: itineraries, realistic distances, documents, fuel and worthwhile stops."
+      },
+      "planificacion-y-presupuesto": {
+        "slug": "planning-and-budget",
+        "name": "Planning and budget",
+        "description": "Documents, insurance, money, traveler's health and luggage: what should be resolved before leaving home."
+      },
+      "sabores-del-viaje": {
+        "slug": "flavors-of-travel",
+        "name": "Flavors of travel",
+        "description": "Markets, regional cuisines and traditional drinks: eat well and with respect in each destination."
+      }
+    },
+    "promo": {
+      "label": "✦ Travelers and agencies"
+    },
+    "menu": [
+      {
+        "label": "About PAB",
+        "href": "/sobre-nosotros/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contacto/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Legal notice",
+        "href": "/aviso-legal/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/politica-de-privacidad/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/politica-de-cookies/"
+      },
+      {
+        "label": "Terms of use",
+        "href": "/terminos-y-condiciones/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/descargo-de-responsabilidad/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/politica-editorial/"
+      }
+    ]
+  }
 }
