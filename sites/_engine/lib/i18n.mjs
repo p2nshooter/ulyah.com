@@ -30,7 +30,13 @@ export function translator(list = {}) {
   const tr = (text) => {
     let t = String(text ?? "");
     if (!t || !/\p{L}/u.test(t)) return t;
-    if (re) t = t.replace(re, (m) => pairs.get(m) ?? m);
+    if (re) {
+      // Two passes: a key collected from a half-translated page ("More in unseren", byoxy.de 29 Nov 2026) only exists
+      // after a shorter key ("Mehr") has been replaced, so a second pass finishes the line.
+      const once = (x) => x.replace(re, (m) => pairs.get(m) ?? m);
+      const a = once(t);
+      t = a !== t ? once(a) : a;
+    }
     for (const [p, r] of patterns) t = t.replace(p, r);
     return t;
   };
