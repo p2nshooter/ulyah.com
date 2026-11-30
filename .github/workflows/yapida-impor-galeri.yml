@@ -32,8 +32,8 @@ on:
         description: 'Tempat untuk album berkas tambahan (opsional; album folder Drive tanpa tempat)'
         default: "Masjid Jami' Al-Huda, Sukakarya"
       tambahan:
-        description: 'Folder berkas tambahan di repo (opsional)'
-        default: 'yapida/impor/renovasi-masjid-alhuda'
+        description: 'Folder berkas tambahan di repo (opsional; kosong = tidak ada). Renovasi masjid: yapida/impor/renovasi-masjid-alhuda'
+        default: ''
       uji:
         description: 'Uji saja (unduh, kompres, OCR, ringkasan) tanpa menulis ke R2'
         type: boolean
