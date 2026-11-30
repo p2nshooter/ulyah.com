@@ -19,6 +19,9 @@ on:
       folder:
         description: 'Tautan folder Google Drive (akses: siapa saja yang memiliki link)'
         default: 'https://drive.google.com/drive/folders/1WB0zKVKHyLC7KyUlRiZvezzsQ2exOt5t'
+      album:
+        description: 'Judul album untuk folder Drive (kosong = nama folder Drive; subfolder → „<judul> — <subfolder>“)'
+        default: ''
       judul:
         description: 'Judul album untuk berkas tambahan (folder Drive memakai nama foldernya sendiri: satu folder = satu album)'
         default: "Renovasi Masjid Jami' Al-Huda"
@@ -90,6 +93,7 @@ jobs:
         env:
           FOLDER: ${{ github.event.inputs.folder }}
           JUDUL: ${{ github.event.inputs.judul }}
+          ALBUM: ${{ github.event.inputs.album }}
           UNIT: ${{ github.event.inputs.unit }}
           TEMPAT: ${{ github.event.inputs.tempat }}
           TAMBAHAN: ${{ github.event.inputs.tambahan }}
@@ -99,7 +103,7 @@ jobs:
           tambahan=""
           if [ -n "$TAMBAHAN" ] && [ -d "../$TAMBAHAN" ]; then tambahan="--tambahan ../$TAMBAHAN"; fi
           uji=""; [ "$UJI" = "true" ] && uji="--uji"
-          node scripts/impor-galeri.mjs --folder "$FOLDER" --judul "$JUDUL" --unit "$UNIT" --tempat "$TEMPAT" $tambahan $uji
+          node scripts/impor-galeri.mjs --folder "$FOLDER" --album "$ALBUM" --judul "$JUDUL" --unit "$UNIT" --tempat "$TEMPAT" $tambahan $uji
 
       - name: Kompres video unggahan portal
         if: steps.antre.outputs.ada == '1'
