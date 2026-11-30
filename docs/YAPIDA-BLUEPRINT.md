@@ -505,3 +505,12 @@ terpasang; muncul lagi bila aplikasinya dihapus. Di iPhone (Safari) spanduk memb
 | Y8 | Al-Qur'an mushaf Utsmani 604 halaman + terjemah + tafsir Kemenag + murottal per ayat | ✅ 15 Nov (PR #432) |
 | Y8b | Radio Qur'an LIVE 24 jam: mesin di server, qari acak sedunia, hitung khatam (§5c) | ✅ 15 Nov (PR #433) |
 | Y9 | Permainan ala Wordwall untuk setiap bahan ajar (§5b) | ⏳ |
+| Y10 | (30 Nov 2026) „Tolong masukin foto2 ini ke galeri RA di yapida.sch.id, nama acaranya \"Puncak Tema Semester Ganjil 2026 RA Al-Huda\" Ambil fotonya dari Link GD ini … Jgn lupa aktifin mesin kompresnya tanpa merubah bentuk dan tetep tajam“ (folder Drive `1ezLa_b2LWlcU8eaK8RDvX3GNzX7zb2Qo`) | 🔄 30 Nov: workflow `yapida-impor-galeri.yml` mendapat input **album** (judul acara untuk folder Drive). Uji-coba: 64 foto terbaca, kompres tanpa rugi (resolusi & rasio asli, mis. 1600×1200 tetap), album dikenali Worker sebagai **RA Al Huda** dari judulnya. Bawaan „berkas tambahan“ dikosongkan (uji-coba sempat membawa 2 video renovasi masjid). Impor sungguhan dijalankan; antrean R2 digabung Worker ke album tiap menit |
+
+### Posisi pekerjaan yapida.sch.id per 30 Nov 2026
+
+Sudah live: beranda & profil yayasan, 15 lembaga, portal (6 peran), kabar, galeri + video, agenda, PPDB, perpustakaan buku 3D
+bersuara, bank soal & buku pelajaran MI/MTs, panduan interaktif, Al-Qur'an 604 halaman + murottal, radio Qur'an 24 jam, AdSense
+5 akun (audit live 29 Nov: OK). Belum: buku BSE interaktif (Y5b), katalog sumber terbuka & audit (Y7), permainan ala Wordwall
+untuk setiap bahan ajar (Y9). Status AdSense di akun pemilik: „Sedang disiapkan“, ads.txt „Tidak ditemukan“ — tidak ada
+penghalang teknis (ADSENSE-BLUEPRINT §23.12), menunggu crawler AdSense.
