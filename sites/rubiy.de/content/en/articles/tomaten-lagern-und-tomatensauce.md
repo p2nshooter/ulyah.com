@@ -2,6 +2,8 @@
 slug: summer-tomatoes-store-them-correctly-peel-them-and-cook-them-into
 title: "Summer tomatoes: store them correctly, peel them and cook them into tomato sauce"
 description: "Why tomatoes don't belong in the fridge, which variety is good for what and how you can make a sauce that tastes like summer from ripe outdoor tomatoes."
+image: /img/tomaten-lagern-und-tomatensauce.webp
+imageAlt: "Summer tomatoes: store them correctly, peel them and cook them into tomato sauce"
 ---
 A tomato that has ripened in the sun has little in common with the pale, hard fruit on the winter shelf. It is fragrant right from the base of the stem, is juicy, sweet and at the same time has a fresh acidity. Such tomatoes are available from German open-air cultivation from around July to October, and even earlier from heated or unheated greenhouses. The peak is in August and September, when gardens and market stalls are overflowing and tomatoes are often available for cheap by the crate.
 

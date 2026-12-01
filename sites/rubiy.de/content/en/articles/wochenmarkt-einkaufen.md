@@ -2,6 +2,8 @@
 slug: shopping-at-the-weekly-market-recognize-freshness-find-producers-plan
 title: "Shopping at the weekly market: recognize freshness, find producers, plan wisely"
 description: How to distinguish producers from traders at the weekly market, check freshness, read seals correctly and plan your shopping so that nothing goes bad.
+image: /img/wochenmarkt-einkaufen.webp
+imageAlt: "Shopping at the weekly market: recognize freshness, find producers, plan wisely"
 ---
 The weekly market is the most beautiful seasonal calendar there is. What's in the boxes shows you pretty much what's currently growing. In May there are piles of asparagus and rhubarb, in July currants and cherries shine, in October there are piles of pumpkins, cabbages and apples. If you go to the market regularly, you get to know the seasons with all your senses and discover seasonal cuisine almost automatically.
 

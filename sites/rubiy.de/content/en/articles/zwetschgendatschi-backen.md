@@ -2,6 +2,8 @@
 slug: plum-datschi-from-the-tray-yeast-dough-dense-plums-and-a-juicy-base
 title: "Plum datschi from the tray: yeast dough, dense plums and a juicy base"
 description: "Plum cake like in Bavaria and Swabia: plums or plums, the right yeast dough, how to plant the fruit, why the sugar comes later and what helps against wet soil."
+image: /img/zwetschgendatschi-backen.webp
+imageAlt: "Plum datschi from the tray: yeast dough, dense plums and a juicy base"
 ---
 When the first plums are on the market in August, the Datschi season begins in Bavaria and Swabia. That's what the plum cake on the tin is called there, and Augsburg even calls itself "Datschiburg" with a wink. The principle is very simple: a thin yeast dough, on top of which are halved plums, cinnamon and sugar after baking, and a dollop of whipped cream. Precisely because the recipe is so simple, it's all about the details: the right fruits, the way you place them, and a few tricks to avoid a soggy base.
 

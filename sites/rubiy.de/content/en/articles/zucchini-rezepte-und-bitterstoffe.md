@@ -2,6 +2,8 @@
 slug: zucchini-glut-buffers-stuffed-zucchini-and-why-bitter-fruits-belong
 title: "Zucchini glut: buffers, stuffed zucchini and why bitter fruits belong in the trash"
 description: What to do with lots of zucchini, how to make pancakes and stuffed zucchini, how to use large fruits and why you should never eat bitter zucchini.
+image: /img/zucchini-rezepte-und-bitterstoffe.webp
+imageAlt: "Zucchini glut: buffers, stuffed zucchini and why bitter fruits belong in the trash"
 ---
 Anyone who plants zucchini in the garden knows this phenomenon. In June you are happy about the first small fruit, in July you harvest every other day, and in August suddenly a specimen the size of your forearm is hidden under the large leaves. Neighbors, colleagues and relatives receive presents until no one can see zucchini anymore. Zucchini are also cheaper on the market in midsummer than almost any other vegetable.
 
