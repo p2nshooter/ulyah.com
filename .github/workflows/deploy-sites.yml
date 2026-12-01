@@ -99,6 +99,12 @@ jobs:
       - name: Build + AdSense readiness check
         run: node sites/_engine/check.mjs "$DOMAIN"
 
+      - name: Subdomain workers.dev akun baru (sekali, gratis — syarat wrangler)
+        if: github.event_name != 'pull_request'
+        run: |
+          api() { curl -s -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" -H "Content-Type: application/json" "$@"; }
+          s=$(api "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" | jq -r '.result.subdomain // empty')
+          if [ -z "$s" ]; then api -X PUT "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" -d "{\"subdomain\":\"axto-${CLOUDFLARE_ACCOUNT_ID:0:8}\"}" | jq -c '{success,errors}'; else echo "subdomain: $s"; fi
       - name: Deploy to Cloudflare Workers (static assets)
         if: github.event_name != 'pull_request'
         id: deploy
