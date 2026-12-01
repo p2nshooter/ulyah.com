@@ -2,6 +2,8 @@
 slug: roast-chestnuts-in-the-oven-in-the-pan-and-glazed-with-red-cabbage
 title: "Roast chestnuts: in the oven, in the pan and glazed with red cabbage"
 description: Buy chestnuts, cut them, roast them in the oven or in the pan and peel them lightly, plus glazed chestnuts, chestnut soup and the difference to horse chestnuts.
+image: /img/maronen-roesten.webp
+imageAlt: "Roast chestnuts: in the oven, in the pan and glazed with red cabbage"
 ---
 When it gets dark early outside and the smell of roasted chestnuts wafts over the Christmas market, the coziest time of the year begins for many people. You don't have to buy chestnuts in a bag from the stand: they are just as good in the oven, and as a glazed accompaniment to red cabbage, goose or game, they are one of the most beautiful autumn ingredients of all. The only thing that's nerve-wracking the first time is peeling. With the right cut and a little steam, it's surprisingly easy.
 

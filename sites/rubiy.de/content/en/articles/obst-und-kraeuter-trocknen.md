@@ -2,6 +2,8 @@
 slug: dry-fruit-mushrooms-and-herbs-apple-rings-dried-plums-and-tea-from
 title: "Dry fruit, mushrooms and herbs: apple rings, dried plums and tea from the garden"
 description: "How to dry apples, plums, mushrooms and herbs in the air, in the oven or in the dehydrator: temperatures, times, residual moisture and safe storage."
+image: /img/obst-und-kraeuter-trocknen.webp
+imageAlt: "Dry fruit, mushrooms and herbs: apple rings, dried plums and tea from the garden"
 ---
 Drying is the oldest way of stockpiling and perhaps the simplest. It doesn't need sugar, vinegar or jars with rubber rings, just warmth, air and patience. Dried apple rings make a snack that lasts for weeks, dried plums make winter cakes moist, dried porcini mushrooms add depth to any sauce, and a bunch of summer peppermint becomes tea in January. Because the water is removed from the food, bacteria and mold can no longer grow. In order for this to work reliably, they have to be really dry, and that is the point at which many beginners stop too early.
 

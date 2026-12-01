@@ -2,6 +2,8 @@
 slug: parsnips-and-parsley-roots-differentiate-roast-in-the-oven-and-as-a
 title: "Parsnips and parsley roots: differentiate, roast in the oven and as a puree"
 description: "Parsnip or parsley root? This is how you distinguish the light winter carrots, store them correctly and prepare them: roasted with honey, as a puree, in soup and stew."
+image: /img/pastinaken-und-petersilienwurzeln.webp
+imageAlt: "Parsnips and parsley roots: differentiate, roast in the oven and as a puree"
 ---
 They were almost forgotten for a long time, but today they can be found again at every weekly market: parsnips and parsley roots. Both look like pale, creamy-white carrots, and both are a win-win in the kitchen during the cold season. Before the potato became native to Central Europe in the 18th century, the parsnip was an important staple food. Today we appreciate them for their subtle sweetness and their nutty, spicy taste. The parsley root is stronger and spicier. Anyone who can tell the two apart can use them specifically: the parsnip for sweetness and creaminess, the parsley root for flavor in soups and broths.
 

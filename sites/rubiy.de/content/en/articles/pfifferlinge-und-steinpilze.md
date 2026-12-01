@@ -2,6 +2,8 @@
 slug: chanterelles-and-porcini-mushrooms-clean-fry-and-cream-mushrooms-with
 title: "Chanterelles and porcini mushrooms: clean, fry and cream mushrooms with bread dumplings"
 description: How to clean, store and fry chanterelles and porcini mushrooms, what is allowed when collecting, whether you can warm up mushroom dishes, with a recipe for creamed chanterelles and bread dumplings.
+image: /img/pfifferlinge-und-steinpilze.webp
+imageAlt: "Chanterelles and porcini mushrooms: clean, fry and cream mushrooms with bread dumplings"
 ---
 For many, mushrooms from the forest are the epitome of autumn. The first chanterelles appear in the markets as early as July, golden yellow and smelling of apricot. Porcini mushrooms, chestnut boletes and redcaps follow in August and September. A pan with fried wild mushrooms, a little butter, onions and parsley is one of the simplest and at the same time finest dishes of the season.
 

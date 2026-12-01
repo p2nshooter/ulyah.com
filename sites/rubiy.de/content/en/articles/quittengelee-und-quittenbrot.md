@@ -2,6 +2,8 @@
 slug: process-quinces-quince-jelly-and-quince-bread-from-one-pot
 title: "Process quinces: quince jelly and quince bread from one pot"
 description: "Preparing quinces correctly, extracting juice for quince jelly and making quince bread from the pulp: varieties, gelling test, drying and storage."
+image: /img/quittengelee-und-quittenbrot.webp
+imageAlt: "Process quinces: quince jelly and quince bread from one pot"
 ---
 Quinces are the diva among autumn fruits. Raw, they are rock hard, furry and so bitter that no one willingly bites into them. When cooked, they transform: the flesh turns rosy to amber, and a scent of honey, rose and citrus wafts through the apartment. Because quinces also contain a lot of pectin, they gel almost on their own. A basket of quinces makes two classics at once: clear quince jelly from the juice and quince bread from the leftover pulp. Both are a nice tradition for stockpiling and as a gift during Advent.
 

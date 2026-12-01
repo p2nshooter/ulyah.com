@@ -2,6 +2,8 @@
 slug: store-fruit-and-vegetables-correctly-refrigerator-cellar-or-kitchen
 title: "Store fruit and vegetables correctly: refrigerator, cellar or kitchen table?"
 description: "Which varieties belong in the fridge and which don't, what damage ethylene does, how potatoes, onions and carrots stay fresh for a long time, with a table for reference."
+image: /img/obst-und-gemuese-lagern.webp
+imageAlt: "Store fruit and vegetables correctly: refrigerator, cellar or kitchen table?"
 ---
 Those who shop seasonally often buy in larger quantities: a box of apples from the farm, a sack of potatoes, the vegetable box with cabbage, carrots and leeks. To ensure that none of it spoils, proper storage is crucial. There is no uniform rule. Some varieties love the cold, others get brown spots from it. Some give off ripening gases to which others are sensitive.
 

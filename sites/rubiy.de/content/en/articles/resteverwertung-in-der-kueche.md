@@ -2,6 +2,8 @@
 slug: leftover-kitchen-with-a-plan-safely-reuse-bread-vegetables-and-cooked
 title: "Leftover kitchen with a plan: Safely reuse bread, vegetables and cooked leftovers"
 description: How to make new dishes from old bread, vegetable trimmings and cooked leftovers, how long leftovers last, what applies when reheating rice and how to make vegetable stock from peels.
+image: /img/resteverwertung-in-der-kueche.webp
+imageAlt: "Leftover kitchen with a plan: Safely reuse bread, vegetables and cooked leftovers"
 ---
 In German households, a large amount of food ends up in the trash every year, a significant portion of which would still have been edible. Above all, fruit, vegetables, bread and cooked leftovers are thrown away. Leftover cooking used to be a given: stale bread was used to make dumplings and poor knights, potatoes from the previous day were made into fried potatoes, and vegetable trimmings were made into broth.
 

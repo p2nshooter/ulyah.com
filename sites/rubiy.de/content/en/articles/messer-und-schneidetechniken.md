@@ -2,6 +2,8 @@
 slug: knives-and-cutting-techniques-dice-onions-chop-herbs-sharpen-blades
 title: "Knives and cutting techniques: Dice onions, chop herbs, sharpen blades"
 description: Which kitchen knives you really need, how the claw handle and cradle cut work, how to cut onions, carrots and herbs and how to sharpen and care for knives.
+image: /img/messer-und-schneidetechniken.webp
+imageAlt: "Knives and cutting techniques: Dice onions, chop herbs, sharpen blades"
 ---
 Cooking seasonally means, above all, cutting vegetables. A basket from the weekly market means onions, carrots, leeks, cabbage, pumpkin and herbs that need to be cleaned, peeled and chopped. With a blunt knife and an awkward posture, this becomes torture and the risk of cutting yourself increases. With a sharp knife and a few safe techniques, however, it is quick, relaxed and almost meditative.
 
