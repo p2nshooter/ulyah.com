@@ -2,6 +2,8 @@
 slug: latin-american-silversmithing-and-filigree-taxco-catacaos-mompox
 title: "Latin American silversmithing and filigree: Taxco, Catacaos, Mompox, Chordeleg, Mapuche silversmithing and more"
 description: "The silver tradition of the region: Potosí and Taxco, the filigree technique, the workshops of Catacaos, Mompox, Chordeleg and Luque, Mapuche and Creole silversmithing and how to choose and care…"
+image: /img/plateria-y-filigrana-latinoamericana.webp
+imageAlt: "Latin American silversmithing and filigree: Taxco, Catacaos, Mompox, Chordeleg, Mapuche silversmithing and more"
 ---
 Silver is at the origin of the modern history of Latin America. From the mines of Potosí, in present-day Bolivia, and Zacatecas, Guanajuato or Taxco, in Mexico, enormous quantities of silver came out for centuries that transformed the world economy. Along with this wealth, a tradition of goldsmiths and silversmiths was born that mixed European techniques, indigenous knowledge and, over time, African influences, and which continues today in workshops in towns and cities throughout the region.
 

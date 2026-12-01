@@ -2,6 +2,8 @@
 slug: pre-columbian-goldsmithing-techniques-cultures-meanings-and-where-to
 title: "Pre-Columbian goldsmithing: techniques, cultures, meanings and where to see it today"
 description: "The ancient metallurgy of America, from the Andes to Mesoamerica: tumbaga, oxidation gilding, lost wax, platinum from La Tolita, emblematic works, museums and why not buy archaeological pieces."
+image: /img/orfebreria-precolombina.webp
+imageAlt: "Pre-Columbian goldsmithing: techniques, cultures, meanings and where to see it today"
 ---
 Long before European ships reached their shores, the people of America were already working gold, silver and copper with astonishing mastery. Pectorals that shone like the sun, nose rings that transformed the face of a ruler, tiny figures of frogs, birds and jaguars cast with a detail that is difficult to imitate today, alloys capable of changing color on the surface and even platinum objects, a metal that in Europe would not be known to work until centuries later.
 

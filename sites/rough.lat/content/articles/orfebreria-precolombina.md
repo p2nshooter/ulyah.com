@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Banco de la República, Museo del Oro: Exposición permanente | https://www.banrepcultural.org/exposiciones/exposicion-permanente-del-museo-del-oro
   - Boletín Museo del Oro: Cronología de la metalurgia colombiana | https://publicaciones.banrepcultural.org/index.php/bmo/article/view/6894
+image: /img/orfebreria-precolombina.webp
+imageAlt: "Orfebrería precolombina: técnicas, culturas, significados y dónde verla hoy"
 ---
 Mucho antes de que los barcos europeos llegaran a sus costas, los pueblos de América ya trabajaban el oro, la plata y el cobre con una maestría asombrosa. Pectorales que brillaban como el sol, narigueras que transformaban el rostro de un gobernante, diminutas figuras de ranas, aves y jaguares fundidas con un detalle que hoy cuesta imitar, aleaciones capaces de cambiar de color en la superficie y hasta objetos de platino, un metal que en Europa no se sabría trabajar hasta siglos después.
 

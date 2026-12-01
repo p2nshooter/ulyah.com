@@ -2,6 +2,8 @@
 slug: copper-stones-turquoise-chrysocolla-malachite-azurite-and-atacamite
 title: "Copper stones: turquoise, chrysocolla, malachite, azurite and Atacamite in the mining land of America"
 description: Why the copper deposits of Chile, Peru and Mexico produce blue and green stones, how to recognize each one, what treatments and imitations abound and how to care for them.
+image: /img/piedras-del-cobre.webp
+imageAlt: "Copper stones: turquoise, chrysocolla, malachite, azurite and Atacamite in the mining land of America"
 ---
 Latin America is a land of copper. Chile, Peru and Mexico are among the world's largest producers, and the mountains and deserts where this metal is extracted also hide a family of intensely colored stones: sky blues, forest greens, sea turquoises. They are copper stones, minerals that are born when water and air slowly alter rocks rich in this metal. Some have been used in jewelry for centuries, others are primarily collector's items, and almost all of them have something in common: they are more delicate than their color suggests.
 

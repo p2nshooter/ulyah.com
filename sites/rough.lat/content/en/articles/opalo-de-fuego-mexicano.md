@@ -2,6 +2,8 @@
 slug: mexican-fire-opal-varieties-training-valuation-and-care
 title: "Mexican fire opal: varieties, training, valuation and care"
 description: "The fire opal of Querétaro and Jalisco: what is opal, varieties such as water opal, backlight opal and quarry opal, how it is formed, the risk of cracking, how it is valued and how to care for it."
+image: /img/opalo-de-fuego-mexicano.webp
+imageAlt: "Mexican fire opal: varieties, training, valuation and care"
 ---
 Few gems have such a well-placed name. The Mexican fire opal shines with yellow, orange and red tones that are reminiscent of a flame, and some specimens also ignite green, blue or violet flashes inside when they move under the light. It is extracted from volcanic rocks in the states of Querétaro, Jalisco and Nayarit, and in towns in the region it has been carved and sold for generations.
 

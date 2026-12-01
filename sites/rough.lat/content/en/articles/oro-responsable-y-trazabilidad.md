@@ -2,6 +2,8 @@
 slug: responsible-gold-and-traceability-artisanal-mining-mercury
 title: "Responsible gold and traceability: artisanal mining, mercury, certifications and how to buy with conscience"
 description: "Why the origin of gold and gems matters: artisanal mining, mercury, illegal mining in the Amazon, certifications such as Fairmined, recycled gold, traceability and greenwashing."
+image: /img/oro-responsable-y-trazabilidad.webp
+imageAlt: "Responsible gold and traceability: artisanal mining, mercury, certifications and how to buy with conscience"
 ---
 A gold ring seems like a simple object, but its history can be very long and not always clean. The metal could have come from a large industrial mine with strict environmental controls, from an artisanal cooperative that works with fair trade standards or from an illegal exploitation in the heart of the Amazon that contaminates rivers with mercury and destroys the jungle. At first glance, the three rings would be identical. The same goes for many gems.
 

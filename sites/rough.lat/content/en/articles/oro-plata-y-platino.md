@@ -2,6 +2,8 @@
 slug: gold-silver-and-platinum-laws-colors-brands-and-how-to-choose-the
 title: "Gold, silver and platinum: laws, colors, brands and how to choose the metal for a jewel"
 description: What gold carats, colors and rhodium mean, 925 and 950 silver versus nickel silver, platinum and palladium, plating and laminates, how to read the markings and which metal to choose.
+image: /img/oro-plata-y-platino.webp
+imageAlt: "Gold, silver and platinum: laws, colors, brands and how to choose the metal for a jewel"
 ---
 When talking about a piece of jewelry, the conversation usually revolves around the stone: its color, its shine, its size. But the metal is half the piece. It holds the gem, defines the color of the set, determines how much it will hold up to daily wear, and in many jewelry without stones, it's all there is. Choosing the wrong metal can mean a ring that is deformed, a chain that darkens the skin, an annoying allergy or paying a premium for a simple bath.
 

@@ -9,6 +9,8 @@ sources:
   - GIA: May birthstone, emerald | https://www.gia.edu/birthstones/may-birthstones
   - GIA: July birthstone, ruby | https://www.gia.edu/birthstones/july-birthstones
   - GIA: December birthstones | https://www.gia.edu/birthstones/december-birthstones
+image: /img/piedras-de-nacimiento.webp
+imageAlt: "Piedras de nacimiento: la lista mes a mes, su origen, sus alternativas y cómo elegirlas"
 ---
 Regalar a alguien la piedra de su mes de nacimiento es una de las formas más personales de elegir una joya. Un anillo con un granate para alguien nacido en enero, un colgante con una esmeralda para mayo o unos aretes con zafiros para septiembre convierten la pieza en algo propio, ligado a la persona. La tradición es popular en todo el mundo y también en América Latina, donde además se encuentran muchas de estas gemas.
 

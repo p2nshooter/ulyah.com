@@ -2,6 +2,8 @@
 slug: birthstones-the-list-month-by-month-their-origin-their-alternatives
 title: "Birthstones: the list month by month, their origin, their alternatives and how to choose them"
 description: The modern list of birthstones month by month, where the tradition comes from, which ones are found in Latin America, which alternatives hold up best to daily wear, and how to buy them judiciously.
+image: /img/piedras-de-nacimiento.webp
+imageAlt: "Birthstones: the list month by month, their origin, their alternatives and how to choose them"
 ---
 Giving someone the stone of their birth month is one of the most personal ways to choose a piece of jewelry. A ring with a garnet for someone born in January, a pendant with an emerald for May or earrings with sapphires for September turn the piece into something of its own, linked to the person. The tradition is popular throughout the world and also in Latin America, where many of these gems are also found.
 

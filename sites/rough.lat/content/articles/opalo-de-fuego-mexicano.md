@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA: Opal | https://www.gia.edu/opal/gem-research
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
+image: /img/opalo-de-fuego-mexicano.webp
+imageAlt: "Ópalo de fuego mexicano: variedades, formación, valoración y cuidados"
 ---
 Pocas gemas tienen un nombre tan bien puesto. El ópalo de fuego mexicano brilla con tonos amarillos, naranjas y rojos que recuerdan a una llama, y algunos ejemplares, además, encienden en su interior destellos verdes, azules o violetas cuando se mueven bajo la luz. Se extrae de rocas volcánicas en los estados de Querétaro, Jalisco y Nayarit, y en pueblos de la región se talla y se vende desde hace generaciones.
 

@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - Banco de la República, Museo del Oro: Exposición permanente | https://www.banrepcultural.org/exposiciones/exposicion-permanente-del-museo-del-oro
+image: /img/plateria-y-filigrana-latinoamericana.webp
+imageAlt: "Platería y filigrana latinoamericana: Taxco, Catacaos, Mompox, Chordeleg, la platería mapuche y más"
 ---
 La plata está en el origen de la historia moderna de América Latina. De las minas de Potosí, en la actual Bolivia, y de Zacatecas, Guanajuato o Taxco, en México, salieron durante siglos enormes cantidades de plata que transformaron la economía mundial. Junto a esa riqueza nació una tradición de orfebres y plateros que mezcló técnicas europeas, saberes indígenas y, con el tiempo, influencias africanas, y que hoy sigue viva en talleres de pueblos y ciudades de toda la región.
 

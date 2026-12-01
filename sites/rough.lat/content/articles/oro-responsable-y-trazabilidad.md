@@ -9,6 +9,8 @@ sources:
   - OCDE: Due diligence guidance for responsible supply chains of minerals (PDF) | https://legalinstruments.oecd.org/public/doc/268/268.en.pdf
   - OCDE: Responsible supply chains in artisanal and small-scale gold mining, FAQ (PDF) | https://www.oecd.org/investment/FAQ_Sourcing-Gold-from-ASM-Miners.pdf
   - Responsible Jewellery Council: Code of Practices 2024 (PDF) | https://www.responsiblejewellery.com/wp-content/uploads/RJC-2024-COP-Standard.pdf
+image: /img/oro-responsable-y-trazabilidad.webp
+imageAlt: "Oro responsable y trazabilidad: minería artesanal, mercurio, certificaciones y cómo comprar con conciencia"
 ---
 Un anillo de oro parece un objeto sencillo, pero su historia puede ser muy larga y no siempre limpia. El metal pudo salir de una gran mina industrial con controles ambientales estrictos, de una cooperativa artesanal que trabaja con estándares de comercio justo o de una explotación ilegal en plena Amazonía que contamina los ríos con mercurio y destruye la selva. A simple vista, los tres anillos serían idénticos. Lo mismo ocurre con muchas gemas.
 

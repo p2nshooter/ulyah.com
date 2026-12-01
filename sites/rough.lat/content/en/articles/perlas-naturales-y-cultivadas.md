@@ -2,6 +2,8 @@
 slug: natural-and-cultured-pearls-types-american-history-value-factors-and
 title: "Natural and cultured pearls: types, American history, value factors and care"
 description: How a pearl is formed, natural or cultured, the pearl history of Cubagua, Panama and the Gulf of California, the types of pearls, how they are valued, treatments, imitations and care.
+image: /img/perlas-naturales-y-cultivadas.webp
+imageAlt: "Natural and cultured pearls: types, American history, value factors and care"
 ---
 Pearls are the only gems that are born inside a living being and come out of the water ready to shine, without the need for cutting. For centuries they were the supreme luxury: rarer than diamonds, reserved for kings and nobles, sought after by divers who risked their lives at the bottom of the sea. Latin America occupies a central place in that history, because some of the most famous pearls in the world came from its shores.
 
