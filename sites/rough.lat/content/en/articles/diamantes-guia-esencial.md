@@ -2,6 +2,8 @@
 slug: diamonds-essential-guide-to-color-clarity-cut-weight-treatments-and
 title: "Diamonds: Essential Guide to Color, Clarity, Cut, Weight, Treatments and Lab Diamonds"
 description: What is a diamond, where does it come from, how are they classified by color, purity, cut and weight, fluorescence, treatments, laboratory and imitation diamonds and how to choose on a budget.
+image: /img/diamantes-guia-esencial.webp
+imageAlt: "Diamonds: Essential Guide to Color, Clarity, Cut, Weight, Treatments and Lab Diamonds"
 ---
 The diamond is the most well-known gem in the world and, at the same time, one of the most misunderstood. Many buyers know that there are the famous "four Cs," but they don't always understand what they mean in practice, which of them matters most for the beauty of the stone, or why two diamonds of the same weight can have very different prices. Added to this is the massive arrival of laboratory diamonds, which has changed the market in a few years.
 

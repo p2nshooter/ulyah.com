@@ -2,6 +2,8 @@
 slug: how-gems-are-formed-magma-pegmatites-hot-water-and-millions-of-years
 title: "How gems are formed: magma, pegmatites, hot water and millions of years"
 description: The geological environments where gems are born, from deep magma to pegmatites, hydrothermal veins and alluvium, with examples from Latin America, the origin of color and inclusions.
+image: /img/como-se-forman-las-gemas.webp
+imageAlt: "How gems are formed: magma, pegmatites, hot water and millions of years"
 ---
 Before shining in a ring, an emerald spent millions of years locked in a vein of black rock in the Colombian Andes. An aquamarine grew slowly in a pocket of hot liquids inside a granite from Minas Gerais. A diamond formed more than a hundred and fifty kilometers deep and rose to the surface in a violent volcanic eruption. Each gem is the result of a very rare combination of chemical elements, temperature, pressure, space and time.
 

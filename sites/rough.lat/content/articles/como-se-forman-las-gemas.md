@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones (PDF) | https://pubs.usgs.gov/gip/7000029/report.pdf
+image: /img/como-se-forman-las-gemas.webp
+imageAlt: "Cómo se forman las gemas: magma, pegmatitas, agua caliente y millones de años"
 ---
 Antes de brillar en un anillo, una esmeralda pasó millones de años encerrada en una veta de roca negra en los Andes colombianos. Una aguamarina creció lentamente en una bolsa de líquidos calientes dentro de un granito de Minas Gerais. Un diamante se formó a más de ciento cincuenta kilómetros de profundidad y subió a la superficie en una erupción volcánica violenta. Cada gema es el resultado de una combinación rarísima de elementos químicos, temperatura, presión, espacio y tiempo.
 

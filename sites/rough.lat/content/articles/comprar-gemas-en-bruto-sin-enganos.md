@@ -9,6 +9,8 @@ sources:
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - GIA 4Cs: Ten tips for buying jewelry | https://4cs.gia.edu/en-us/blog/ten-tips-buying-jewelry/
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
+image: /img/comprar-gemas-en-bruto-sin-enganos.webp
+imageAlt: "Comprar gemas en bruto sin engaños: guía práctica para América Latina"
 ---
 Comprar una gema en bruto tiene algo de aventura. Frente a un cristal sin tallar, el comprador intenta adivinar qué piedra saldrá de él: cuánto color tendrá, cuánta luz, cuántas inclusiones esconde y cuánto peso perderá en la rueda del lapidario. En América Latina hay mercados donde esa escena se repite cada día, de los comerciantes de esmeraldas del centro de Bogotá a las ferias de piedras de Minas Gerais o los talleres de ópalo de Querétaro.
 

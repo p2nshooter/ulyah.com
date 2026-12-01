@@ -9,6 +9,8 @@ sources:
   - Federal Trade Commission: Online shopping | https://consumer.ftc.gov/articles/online-shopping
   - GIA 4Cs: Ten tips for buying jewelry | https://4cs.gia.edu/en-us/blog/ten-tips-buying-jewelry/
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
+image: /img/comprar-joyas-en-linea.webp
+imageAlt: "Comprar joyas y gemas en línea: cómo evaluar al vendedor, las fotos, los certificados, el pago, el envío y las devoluciones"
 ---
 Comprar joyas por internet ya es algo cotidiano. Hay joyerías con tienda en línea, talleres que venden por redes sociales, plataformas de comercio electrónico, subastas digitales y vendedores de gemas en bruto que envían a cualquier país. Las ventajas son evidentes: más variedad, precios comparables y acceso a piezas que no existen en la tienda del barrio. Pero también hay riesgos: fotos que no muestran la realidad, descripciones engañosas, certificados falsos, envíos que no llegan y devoluciones imposibles.
 

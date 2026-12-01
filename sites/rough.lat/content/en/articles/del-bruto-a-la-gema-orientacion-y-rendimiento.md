@@ -2,6 +2,8 @@
 slug: from-rough-to-gem-how-a-cutter-plans-orientation-color-and-performance
 title: "From rough to gem: how a cutter plans orientation, color and performance"
 description: "How to decide which stone comes out of a raw crystal: inclusions and fissures, color zones, pleochroism, optical phenomena, performance, stages of cutting, recutting and how to order the cut."
+image: /img/del-bruto-a-la-gema-orientacion-y-rendimiento.webp
+imageAlt: "From rough to gem: how a cutter plans orientation, color and performance"
 ---
 Faced with raw glass, the carver has to make decisions that cannot be turned back. Every millimeter that the wheel removes is lost forever, and poor orientation can turn a precious colored crystal into a dull stone, or leave an inclusion right under the table, where it will be seen for a lifetime. That's why good carvers often spend more time looking at the stone than cutting it.
 

@@ -2,6 +2,8 @@
 slug: stone-beads-and-spheres-how-they-are-made-drilled-threaded-and
 title: "Stone beads and spheres: how they are made, drilled, threaded and quality recognized"
 description: How stone beads and spheres are made, drilled, polished, and threaded, American traditions, and how to spot dyes, reconstituted stone, and imitations.
+image: /img/cuentas-y-esferas-de-piedra.webp
+imageAlt: "Stone beads and spheres: how they are made, drilled, threaded and quality recognized"
 ---
 Beads are probably the oldest form of jewelry. Long before rings and settings, humans drilled shells, teeth, seeds and stones to hang around their necks or wrists. In America, the Andean people appreciated *Spondylus* shell beads, brought from the warm coasts of the Pacific, and the Mayans and Olmecs carved jade beads that accompanied their rulers. Today, stone beads continue to fill workshops, fairs and stores, and the polished spheres have become collector's and decorative objects.
 

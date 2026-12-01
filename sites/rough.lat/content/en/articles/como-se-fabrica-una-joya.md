@@ -2,6 +2,8 @@
 slug: how-a-jewel-is-made-from-sketch-to-modeling-lost-wax-bench-work
 title: "How a jewel is made: from sketch to modeling, lost wax, bench work, setting and finishing"
 description: "The complete journey of a jewel in the workshop: hand and 3D design, lost wax casting, forging, soldering, setting, polishing and bathing, and what to ask to recognize a well-made piece."
+image: /img/como-se-fabrica-una-joya.webp
+imageAlt: "How a jewel is made: from sketch to modeling, lost wax, bench work, setting and finishing"
 ---
 Behind a simple ring there are more steps than we imagine. Metal is cast, shaped, filed, soldered, set and polished, and each stage leaves traces that a trained eye can read. Understanding how a piece of jewelry is made helps to better value the craftsmanship, to talk to a jeweler when ordering a piece, and to recognize, with a magnifying glass and some practice, whether a piece of jewelry is well made or if it hides shortcuts that will shorten its life.
 

@@ -2,6 +2,8 @@
 slug: buy-jewelry-and-gems-online-how-to-rate-the-seller-photos
 title: "Buy Jewelry and Gems Online: How to Rate the Seller, Photos, Certificates, Payment, Shipping and Returns"
 description: "How to buy jewelry and stones online without surprises: serious seller, descriptions, photos, verifiable reports, protected payments, insured shipping and returns."
+image: /img/comprar-joyas-en-linea.webp
+imageAlt: "Buy Jewelry and Gems Online: How to Rate the Seller, Photos, Certificates, Payment, Shipping and Returns"
 ---
 Buying jewelry online is now an everyday thing. There are jewelry stores with online stores, workshops that sell through social networks, e-commerce platforms, digital auctions and sellers of raw gems that ship to any country. The advantages are obvious: more variety, comparable prices and access to pieces that do not exist in the neighborhood store. But there are also risks: photos that do not show reality, misleading descriptions, false certificates, shipments that do not arrive and impossible returns.
 

@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
+image: /img/cuarzos-de-america-latina.webp
+imageAlt: "Cuarzos de América Latina: citrino, ametrino boliviano, cuarzo ahumado, rosa, ágatas y calcedonias"
 ---
 El cuarzo es el mineral que casi todos hemos tenido en la mano sin saberlo. Está en la arena de la playa, en el granito de una encimera y en buena parte de las piedras que se venden en ferias, tiendas de minerales y joyerías. Precisamente por ser tan común, a menudo se subestima. Sin embargo, la familia del cuarzo reúne algunas de las gemas más bonitas y versátiles que existen, y América Latina, con Brasil, Uruguay, Bolivia, México y Argentina a la cabeza, es una de sus grandes despensas.
 

@@ -2,6 +2,8 @@
 slug: latin-american-quartz-citrine-bolivian-ametrine-smoky-quartz-rose
 title: "Latin American quartz: citrine, Bolivian ametrine, smoky quartz, rose, agates and chalcedonies"
 description: "The quartz family explained: crystalline and chalcedony varieties, where they come from in the region, what colors are natural, which ones are treated and how to buy each one without confusion."
+image: /img/cuarzos-de-america-latina.webp
+imageAlt: "Latin American quartz: citrine, Bolivian ametrine, smoky quartz, rose, agates and chalcedonies"
 ---
 Quartz is the mineral that almost all of us have had in our hands without knowing it. It is in the sand on the beach, in the granite of a countertop and in many of the stones sold at fairs, mineral stores and jewelry stores. Precisely because it is so common, it is often underestimated. However, the quartz family brings together some of the most beautiful and versatile gems that exist, and Latin America, with Brazil, Uruguay, Bolivia, Mexico and Argentina at the head, is one of its great pantries.
 

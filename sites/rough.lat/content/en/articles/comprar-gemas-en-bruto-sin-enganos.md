@@ -2,6 +2,8 @@
 slug: buying-rough-gems-without-deception-practical-guide-for-latin-america
 title: "Buying rough gems without deception: practical guide for Latin America"
 description: Where to buy raw material in the region, the most common scams, tools to check it, how to look inside a stone, carving performance, batches, payments, export and security.
+image: /img/comprar-gemas-en-bruto-sin-enganos.webp
+imageAlt: "Buying rough gems without deception: practical guide for Latin America"
 ---
 Buying a rough gem is somewhat of an adventure. Faced with an uncut crystal, the buyer tries to guess what stone will come out of it: how much color it will have, how much light, how many inclusions it hides and how much weight it will lose on the lapidary's wheel. In Latin America there are markets where this scene is repeated every day, from the emerald merchants in the center of Bogotá to the stone fairs of Minas Gerais or the opal workshops of Querétaro.
 
