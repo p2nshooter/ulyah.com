@@ -2,6 +2,8 @@
 slug: cook-kale-like-in-the-north-with-pinkel-kassler-or-without-meat-at-all
 title: "Cook kale like in the north: with Pinkel, Kassler or without meat at all"
 description: When kale tastes best, what the frost is all about, how to clean it and braise it in North German style, plus a vegetarian version and ideas for leftovers.
+image: /img/gruenkohl-kochen.webp
+imageAlt: "Cook kale like in the north: with Pinkel, Kassler or without meat at all"
 ---
 Kale is the winter vegetable of the north. In Bremen, Oldenburg, East Frisia and large parts of Lower Saxony it is as much a part of winter as snow, which is rare there. Clubs, colleagues and groups of friends go on a kale trip, hike through the cold in a handcart and then stop at an inn where they serve kale with pee, smoked pork and fried potatoes. At the end, a cabbage king is crowned, usually the one who has eaten the most.
 

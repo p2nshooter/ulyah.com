@@ -2,6 +2,8 @@
 slug: cooking-jam-and-preserves-preserving-sugar-preserving-test-and-shelf
 title: "Cooking jam and preserves: preserving sugar, preserving test and shelf life"
 description: "What 1:1, 2:1 and 3:1 mean for preserving sugar, how the preserving test works, how to fill jars correctly and what to do if there is mold, with a recipe for raspberry jam."
+image: /img/konfituere-und-marmelade-kochen.webp
+imageAlt: "Cooking jam and preserves: preserving sugar, preserving test and shelf life"
 ---
 Homemade jam is one of the most beautiful ways to bring summer into a glass. In June the kitchen smells of strawberries, in July of raspberries and currants, in August of apricots and mirabelle plums, in autumn of plums and quinces. Opening a jar of it in February is a small celebration.
 

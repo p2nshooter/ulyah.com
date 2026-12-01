@@ -2,6 +2,8 @@
 slug: make-elderflower-syrup-collect-flowers-safely-recipe-and-elderberry
 title: "Make elderflower syrup: collect flowers safely, recipe and elderberry cakes"
 description: Correctly identify and harvest elderflowers in May and June, prepare elderflower syrup with lemon and bottle it for a long time, as well as baked elderberry cakes and dangers of confusion.
+image: /img/holunderbluetensirup-ansetzen.webp
+imageAlt: "Make elderflower syrup: collect flowers safely, recipe and elderberry cakes"
 ---
 At the end of May, when the days become long, the elder bushes bloom on the edges of forests, railway embankments and in old gardens. Their plate-sized, creamy-white umbels smell sweet, a little like nutmeg and honey, and in many families this is the start of a ritual: collecting flowers, adding sugar and lemon, waiting a few days and then bottling syrup that lasts from early summer to winter. With cold sparkling water it makes one of the best lemonades there is. And if you dip the cones in dough and bake them, you have a dish called elderberry cakes that is only available a few weeks a year.
 

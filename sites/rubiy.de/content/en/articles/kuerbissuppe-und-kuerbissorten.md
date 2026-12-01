@@ -2,6 +2,8 @@
 slug: pumpkin-overview-of-varieties-and-a-velvety-pumpkin-soup-with-ginger
 title: "Pumpkin: Overview of varieties and a velvety pumpkin soup with ginger"
 description: Hokkaido, butternut, nutmeg and spaghetti squash in comparison, how to safely cut up, store and process pumpkin into soup, oven-baked vegetables and roasted seeds.
+image: /img/kuerbissuppe-und-kuerbissorten.webp
+imageAlt: "Pumpkin: Overview of varieties and a velvety pumpkin soup with ginger"
 ---
 When the first orange, green and beige pumpkins are lined up at the farm shops in September, the actual cooking season begins for many. Pumpkin is versatile, inexpensive and can be stored for months. It goes well in soups and curries, on trays of baked vegetables, in risotto, cakes and even bread. Nevertheless, many people are faced with the big, hard thing and don't really know how to start.
 

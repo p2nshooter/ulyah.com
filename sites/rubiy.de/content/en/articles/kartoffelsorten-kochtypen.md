@@ -2,6 +2,8 @@
 slug: types-of-potatoes-and-types-of-cooking-waxy-predominantly-waxy-or
 title: "Types of potatoes and types of cooking: waxy, predominantly waxy or floury?"
 description: Which potato for salad, fried potatoes, puree or dumplings? The three types of cooking explained, plus new potatoes, proper storage, green spots and cooking times.
+image: /img/kartoffelsorten-kochtypen.webp
+imageAlt: "Types of potatoes and types of cooking: waxy, predominantly waxy or floury?"
 ---
 A potato salad that turns into mush or dumplings that don't hold together when cooked: Most of the time it's not the recipe, but the wrong potato. More than 200 types of potatoes are permitted in Germany, and they differ significantly in how they behave when cooked. Luckily, you don't have to memorize variety names. The type of cook is written on every package and it tells you almost everything you need to know in the kitchen.
 

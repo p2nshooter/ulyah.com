@@ -2,6 +2,8 @@
 slug: cherries-sweet-and-sour-cherries-quickly-pitted-and-a-cherry-michel
 title: "Cherries: Sweet and sour cherries, quickly pitted and a cherry michel"
 description: "Cherry season in Germany: Storing heart and cartilage cherries, morello cherries, cherries and pitting them without special equipment, plus a cherry michel made from stale bread."
+image: /img/kirschen-entsteinen-und-kirschenmichel.webp
+imageAlt: "Cherries: Sweet and sour cherries, quickly pitted and a cherry michel"
 ---
 The cherry season is short and intense. From the beginning of June to the end of July, the trees in the Altes Land near Hamburg, in Franconia, on the Kaiserstuhl and around Lake Constance are full of fruit, and there are stands with freshly picked cherries on the roadsides. If you want to take advantage of the season, you should know the differences between the varieties, know how to keep cherries fresh, and know a trick for pitting them, because that's the real work with cakes, compotes and jam. As a reward at the end there is a Kirschenmichel, a juicy casserole made from stale bread, milk and cherries that generations of children have loved.
 

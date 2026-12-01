@@ -2,6 +2,8 @@
 slug: cucumbers-in-summer-cucumber-salad-with-dill-and-braised-cucumbers-in
 title: "Cucumbers in summer: cucumber salad with dill and braised cucumbers in mustard sauce"
 description: "A comparison of cucumbers, braised cucumbers and pickled cucumbers, how cucumber salad doesn't get watery, why bitter cucumbers have to go and how braised cucumbers work in a mustard-dill sauce."
+image: /img/gurkensalat-und-schmorgurken.webp
+imageAlt: "Cucumbers in summer: cucumber salad with dill and braised cucumbers in mustard sauce"
 ---
 Cucumbers are the vegetable for hot days. They consist of around 95 percent water, taste cool and fresh and can be made into a salad in just a few minutes without cooking. In Germany, cucumbers grow primarily in greenhouses and are therefore available almost all year round. However, the best time for domestic cultivation, including outdoors, is the summer from June to September. Then the other types of cucumbers that are hard to find outside of these months also come onto the market: thick stewed cucumbers and small, warty pickling cucumbers.
 

@@ -2,6 +2,8 @@
 slug: preparing-kohlrabi-peel-enjoy-raw-creamed-vegetables-and-kohlrabi
 title: "Preparing kohlrabi: peel, enjoy raw, creamed vegetables and kohlrabi schnitzel"
 description: Choosing, peeling and storing kohlrabi correctly, why the leaves belong in the pot, plus classic kohlrabi vegetables in a light sauce, raw vegetables and crispy kohlrabi schnitzels.
+image: /img/kohlrabi-zubereiten.webp
+imageAlt: "Preparing kohlrabi: peel, enjoy raw, creamed vegetables and kohlrabi schnitzel"
 ---
 Kohlrabi is so German that even English and Americans call it by its German name. The tuberous relative of cabbage and broccoli grows in our country from spring to autumn; the first tubers from the field arrive in May. This is precisely when kohlrabi is tender, juicy and mildly sweet, with a light cabbage aroma that children also like. It tastes good raw as a snack, grated in a salad or traditionally in a light cream sauce with meatballs and boiled potatoes. If you also use the leaves, which many people throw away carelessly, you get significantly more out of each tuber.
 
