@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA 4Cs: More than the Mohs scale, gem durability | https://4cs.gia.edu/en-us/blog/more-than-mohs-scale-gem-durability/
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
+image: /img/incrustacion-de-piedra-en-joyeria.webp
+imageAlt: "Incrustación de piedra en joyería: mosaico, canal, intarsia y piedra dura, de los mosaicos antiguos a la platería actual"
 ---
 Algunas de las joyas más llamativas de la región no llevan una gran piedra facetada en el centro, sino decenas de pequeñas piezas de piedra encajadas como un rompecabezas: turquesa junto a coral, lapislázuli junto a nácar, malaquita junto a ónix. Es el arte de la **incrustación**, una de las técnicas más antiguas de la orfebrería y de la talla de piedra, que exige precisión milimétrica, paciencia y un buen ojo para el color.
 

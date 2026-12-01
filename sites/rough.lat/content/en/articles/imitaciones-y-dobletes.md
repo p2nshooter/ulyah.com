@@ -2,6 +2,8 @@
 slug: imitations-doublets-and-triplets-how-to-recognize-a-gem-that-is-not
 title: "Imitations, doublets and triplets: how to recognize a gem that is not what it seems"
 description: Glass, plastics, zirconia and other imitations, doublets and triplets, misleading trade names, the limits of diamond testers and what to do if you are suspicious of a piece.
+image: /img/imitaciones-y-dobletes.webp
+imageAlt: "Imitations, doublets and triplets: how to recognize a gem that is not what it seems"
 ---
 Since jewelry has existed, imitations have existed. In the eighteenth century, a Paris jeweler became famous by making glass so brilliant that his surname, Strass, became synonymous with rhinestone. Today, the repertoire is much broader: glass of all colors, plastics, cubic zirconia, synthetic gems used to imitate other species and composite stones, made up of several layers glued together, which can deceive even buyers with some experience.
 

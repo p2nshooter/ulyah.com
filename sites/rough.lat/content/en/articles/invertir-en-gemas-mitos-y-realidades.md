@@ -2,6 +2,8 @@
 slug: investing-in-gems-myths-and-realities-before-putting-your-money-in
 title: "Investing in gems: myths and realities before putting your money in precious stones"
 description: "Why gems are a difficult investment: low liquidity, difference between buying and selling, hidden costs, the diamond market, signs of fraud and how to sell with realistic expectations."
+image: /img/invertir-en-gemas-mitos-y-realidades.webp
+imageAlt: "Investing in gems: myths and realities before putting your money in precious stones"
 ---
 "Diamonds are forever", "gems never lose value", "an emerald is a safe haven". Phrases like these have been circulating for decades and lead many people to think that buying precious stones is a sure way to protect or multiply their money. The reality is much more complex, and those who buy gems with an investment in mind often get an unpleasant surprise when they try to sell them.
 

@@ -2,6 +2,8 @@
 slug: how-to-identify-minerals-in-the-field-streak-luster-hardness
 title: "How to Identify Minerals in the Field: Streak, Luster, Hardness, Exfoliation, Density and Safe Testing"
 description: "A step-by-step method for recognizing rough minerals and potential gems outside the laboratory: what to take, what to look for, what tests to do without damaging the piece, and what mistakes to avoid."
+image: /img/identificar-minerales-en-el-campo.webp
+imageAlt: "How to Identify Minerals in the Field: Streak, Luster, Hardness, Exfoliation, Density and Safe Testing"
 ---
 Whoever goes out to an abandoned quarry, a mountain river or a mineral fair with the desire to learn always ends up asking themselves the same question: what is this thing I have in my hand? The color is deceiving, the size too, and the names that circulate in the stands are not always reliable. The good news is that, with a few cheap tools and a neat method, you can recognize many of the common minerals and rule out many confusions before you ever get to a lab.
 

@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
+image: /img/geodas-de-amatista-de-uruguay-y-brasil.webp
+imageAlt: "Geodas de amatista de Uruguay y Brasil: cómo nacieron, cómo elegirlas y cómo cuidarlas"
 ---
 Abrir una geoda es como asomarse a una catedral en miniatura. Por fuera parece una piedra gris y rugosa; por dentro, cientos de cristales violetas brillan como si alguien los hubiera ordenado a mano. Algunas de las geodas de amatista más espectaculares del mundo proceden de un territorio compartido por el norte de Uruguay y el sur de Brasil, donde hace más de cien millones de años se derramaron enormes coladas de lava. Hoy, esas geodas decoran casas, hoteles y museos de todo el planeta, y algunas son tan grandes que una persona cabe dentro.
 

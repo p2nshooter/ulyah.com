@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA 4Cs: Understanding carat weight on GIA reports | https://4cs.gia.edu/en-us/blog/gia-diamond-grading-reports-understanding-carat-weight/
   - GIA 4Cs: Ten tips for buying jewelry | https://4cs.gia.edu/en-us/blog/ten-tips-buying-jewelry/
+image: /img/informes-de-laboratorio-gemologico.webp
+imageAlt: "Informes de laboratorio gemológico: qué dicen, cómo leerlos y cómo verificar que son auténticos"
 ---
 Cuando una gema cuesta lo suficiente como para que equivocarse duela, un informe de laboratorio deja de ser un trámite y se convierte en la pieza central de la compra. Es el documento que confirma qué es la piedra, si es natural o sintética, si ha recibido tratamientos y, en algunos casos, de qué región del mundo podría proceder. Para los diamantes, además, recoge la clasificación de color, pureza y talla que determina buena parte de su precio.
 

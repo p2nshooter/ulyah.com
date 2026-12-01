@@ -2,6 +2,8 @@
 slug: gem-engraving-cameos-engravings-and-seals-from-antiquity-to-today-s
 title: "Gem engraving: cameos, engravings and seals, from Antiquity to today's workshops"
 description: What are the glyptic, the engraving and the cameo, what stones are they engraved with, how the engraver works, how to distinguish a hand-carved piece from a molded or mechanical carving, and how…
+image: /img/grabado-de-gemas-camafeos-y-entalles.webp
+imageAlt: "Gem engraving: cameos, engravings and seals, from Antiquity to today's workshops"
 ---
 Long before faceted cutting existed, gems were works of art. Antique engravers carved tiny figures in hard stones to use as seals, amulets or ornaments, and some of these pieces, just a few centimeters in size, are today among the treasures of great museums. This art is called **glyptic**, and it is still alive in workshops that engrave cameos, signet rings and portraits in stone with techniques that mix ancient and modern tools.
 

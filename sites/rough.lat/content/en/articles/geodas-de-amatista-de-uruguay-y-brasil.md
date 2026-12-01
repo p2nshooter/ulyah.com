@@ -2,6 +2,8 @@
 slug: amethyst-geodes-from-uruguay-and-brazil-how-they-were-born-how-to
 title: "Amethyst geodes from Uruguay and Brazil: how they were born, how to choose them and how to care for them"
 description: "The great geodes of Artigas and Rio Grande do Sul: their origin in ancient lava flows, differences between Uruguay and Brazil, amethyst as a gem, heated citrine, how to buy and display."
+image: /img/geodas-de-amatista-de-uruguay-y-brasil.webp
+imageAlt: "Amethyst geodes from Uruguay and Brazil: how they were born, how to choose them and how to care for them"
 ---
 Opening a geode is like looking into a miniature cathedral. On the outside it looks like a gray and rough stone; Inside, hundreds of violet crystals shine as if someone had arranged them by hand. Some of the most spectacular amethyst geodes in the world come from a territory shared by northern Uruguay and southern Brazil, where enormous lava flows poured out more than one hundred million years ago. Today, these geodes decorate homes, hotels and museums all over the planet, and some are so large that a person can fit inside.
 

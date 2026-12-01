@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones (PDF) | https://pubs.usgs.gov/gip/7000029/report.pdf
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
+image: /img/identificar-minerales-en-el-campo.webp
+imageAlt: "Cómo identificar minerales en el campo: raya, brillo, dureza, exfoliación, densidad y pruebas seguras"
 ---
 Quien sale a una cantera abandonada, a un río de montaña o a una feria de minerales con ganas de aprender acaba haciéndose siempre la misma pregunta: ¿qué es esto que tengo en la mano? El color engaña, el tamaño también, y los nombres que circulan en los puestos no siempre son fiables. La buena noticia es que, con unas pocas herramientas baratas y un método ordenado, se puede reconocer una gran parte de los minerales comunes y descartar muchas confusiones antes de llegar a un laboratorio.
 

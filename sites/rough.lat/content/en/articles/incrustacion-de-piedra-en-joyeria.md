@@ -2,6 +2,8 @@
 slug: stone-inlay-in-jewelry-mosaic-channel-intarsia-and-hard-stone-from
 title: "Stone inlay in jewelry: mosaic, channel, intarsia and hard stone, from ancient mosaics to current silverware"
 description: "Mosaic, channel inlay, intarsia and hard stone: how stones are inlaid in jewelry, what materials are used, how to recognize stone with resin and how to care for them."
+image: /img/incrustacion-de-piedra-en-joyeria.webp
+imageAlt: "Stone inlay in jewelry: mosaic, channel, intarsia and hard stone, from ancient mosaics to current silverware"
 ---
 Some of the most striking jewels in the region do not have a large faceted stone in the center, but rather dozens of small stone pieces fitted together like a puzzle: turquoise next to coral, lapis lazuli next to mother-of-pearl, malachite next to onyx. It is the art of **inlay**, one of the oldest techniques in goldsmithing and stone carving, which requires millimeter precision, patience and a good eye for color.
 

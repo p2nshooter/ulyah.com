@@ -2,6 +2,8 @@
 slug: how-to-store-your-jewelry-and-travel-with-it-jewelry-boxes-humidity
 title: "How to store your jewelry and travel with it: jewelry boxes, humidity, safety at home, luggage, hotels and customs"
 description: "Practical guide to store jewelry at home without getting scratched, tangled or oxidized, protect it from theft and take it safely on trips: carry-on luggage, cases, safes and documents."
+image: /img/guardar-y-viajar-con-joyas.webp
+imageAlt: "How to store your jewelry and travel with it: jewelry boxes, humidity, safety at home, luggage, hotels and customs"
 ---
 Most damage to jewelry occurs not while it is being worn, but rather when it is being stored. Necklaces that get tangled in the bottom of a drawer, pearls that lose shine in a plastic bag, rings that scratch against each other, silver that blackens in the bathroom. And when we travel, the risk changes: losses at the airport, forgetfulness in the hotel room, theft in crowded places. With a few simple habits, almost all of these problems can be avoided.
 

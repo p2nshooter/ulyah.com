@@ -2,6 +2,8 @@
 slug: gemological-laboratory-reports-what-they-say-how-to-read-them-and-how
 title: "Gemological laboratory reports: what they say, how to read them and how to verify that they are authentic"
 description: What a gemological report contains, types of report, recognized laboratories, how to verify it, signs of dubious reports, how to read treatments and origin and how it differs from an appraisal.
+image: /img/informes-de-laboratorio-gemologico.webp
+imageAlt: "Gemological laboratory reports: what they say, how to read them and how to verify that they are authentic"
 ---
 When a gem costs enough that making a mistake hurts, a lab report stops being a formality and becomes the centerpiece of the purchase. It is the document that confirms what the stone is, whether it is natural or synthetic, whether it has received treatments and, in some cases, what region of the world it might come from. For diamonds, it also includes the color, purity and cut classification that determines a good part of their price.
 

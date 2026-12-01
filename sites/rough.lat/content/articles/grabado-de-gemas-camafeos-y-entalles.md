@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
+image: /img/grabado-de-gemas-camafeos-y-entalles.webp
+imageAlt: "Grabado de gemas: camafeos, entalles y sellos, de la Antigüedad a los talleres de hoy"
 ---
 Mucho antes de que existiera la talla facetada, las gemas ya eran obras de arte. Los grabadores de la Antigüedad tallaban figuras diminutas en piedras duras para usarlas como sellos, amuletos o adornos, y algunas de esas piezas, de apenas unos centímetros, se cuentan hoy entre los tesoros de los grandes museos. Este arte se llama **glíptica**, y sigue vivo en talleres que graban camafeos, anillos de sello y retratos en piedra con técnicas que mezclan herramientas antiguas y modernas.
 
