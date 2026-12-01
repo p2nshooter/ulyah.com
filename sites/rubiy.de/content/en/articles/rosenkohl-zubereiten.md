@@ -2,6 +2,8 @@
 slug: brussels-sprouts-without-bitterness-clean-cook-properly-and-roast-in
 title: "Brussels sprouts without bitterness: clean, cook properly and roast in the oven"
 description: "Brussels sprouts from October to February: identify fresh florets, clean them, cook them without the smell of cabbage, roast them in the oven, fry them in a pan and refine them with bacon or…"
+image: /img/rosenkohl-zubereiten.webp
+imageAlt: "Brussels sprouts without bitterness: clean, cook properly and roast in the oven"
 ---
 Hardly any other vegetable has as many opponents as Brussels sprouts. Anyone who had to eat gray, mushy florets with the smell of sulfur as a child often avoids them for the rest of their lives. The problem almost always lies in the preparation. Properly cooked, Brussels sprouts are bright green, nutty and slightly sweet, and when roasted in the oven they have caramelized edges that convince even skeptics. From October to February it is one of the few fresh vegetables left in the field in Germany, and frost makes it even better.
 

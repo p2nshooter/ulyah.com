@@ -2,6 +2,8 @@
 slug: preparing-beets-boil-cook-in-the-oven-eat-raw-and-pickle
 title: "Preparing beets: boil, cook in the oven, eat raw and pickle"
 description: How to cook beets, oven-cook them, use them raw, avoid stains, and make a classic beetroot salad with apple and horseradish.
+image: /img/rote-bete-zubereiten.webp
+imageAlt: "Preparing beets: boil, cook in the oven, eat raw and pickle"
 ---
 Beetroot has long suffered from a dusty reputation. Many people only know them from the jar, pickled in sweet and sour, as an accompaniment to labskaus or herring. The tuber is one of the most versatile winter vegetables. It tastes earthy and sweet, its color is spectacular, and it can be boiled, roasted, grated raw, pickled and even baked into cakes.
 

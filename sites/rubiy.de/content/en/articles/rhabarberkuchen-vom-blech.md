@@ -2,6 +2,8 @@
 slug: rhubarb-crumble-cake-from-the-tray-compote-and-what-oxalic-acid-is
 title: "Rhubarb: crumble cake from the tray, compote and what oxalic acid is all about"
 description: When rhubarb is in season, whether you have to peel it, why the leaves are not edible and how to make a juicy rhubarb cake with crumbles straight from the tray.
+image: /img/rhabarberkuchen-vom-blech.webp
+imageAlt: "Rhubarb: crumble cake from the tray, compote and what oxalic acid is all about"
 ---
 Rhubarb is the first fruit of the year, although botanically it is a vegetable. When the red and green sticks come onto the market in April, there is no stopping many people: finally something fresh and sour after the long winter with apples and preserved compote. Whether as a cake, compote, groats or syrup, rhubarb brings a distinctive acidity to spring cuisine.
 

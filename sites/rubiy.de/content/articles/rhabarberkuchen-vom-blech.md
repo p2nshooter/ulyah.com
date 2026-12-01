@@ -3,6 +3,8 @@ title: "Rhabarber: Streuselkuchen vom Blech, Kompott und was es mit der Oxalsäu
 description: Wann Rhabarber Saison hat, ob du ihn schälen musst, warum die Blätter nicht essbar sind und wie ein saftiger Rhabarberkuchen mit Streuseln vom Blech gelingt.
 category: fruehling
 date: 2026-10-06
+image: /img/rhabarberkuchen-vom-blech.webp
+imageAlt: "Rhabarber: Streuselkuchen vom Blech, Kompott und was es mit der Oxalsäure auf sich hat"
 ---
 Rhabarber ist das erste Obst des Jahres, obwohl er botanisch ein Gemüse ist. Wenn im April die roten und grünen Stangen auf den Markt kommen, gibt es für viele kein Halten mehr: Endlich wieder etwas Frisches, Saures, nach dem langen Winter mit Äpfeln und eingemachtem Kompott. Ob als Kuchen, Kompott, Grütze oder Sirup, Rhabarber bringt eine unverwechselbare Säure in die Frühlingsküche.
 

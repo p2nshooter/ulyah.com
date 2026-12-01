@@ -2,6 +2,8 @@
 slug: peel-and-cook-asparagus-correctly-white-and-green-asparagus-with
 title: "Peel and cook asparagus correctly: white and green asparagus with hollandaise sauce"
 description: How to recognize fresh asparagus, how to peel, cook, fry and store it, and how to make hollandaise sauce without curdling.
+image: /img/spargel-schaelen-kochen.webp
+imageAlt: "Peel and cook asparagus correctly: white and green asparagus with hollandaise sauce"
 ---
 Hardly any other vegetable is as celebrated in Germany as asparagus. When the first spears come out of the dams in April, there are asparagus stalls on the side of the road in many cities, inns print their own asparagus cards, and queues form in front of the asparagus farmers' stands at the weekly market. The season is short: traditionally it ends on June 24th, St. John's Day. The plant then needs its strength to form new shoots and create reserves for the next year.
 

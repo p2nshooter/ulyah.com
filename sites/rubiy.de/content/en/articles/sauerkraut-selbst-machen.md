@@ -2,6 +2,8 @@
 slug: ferment-your-own-sauerkraut-identify-the-amount-of-salt-fermentation
 title: "Ferment your own sauerkraut: identify the amount of salt, fermentation time and yeast"
 description: How to ferment sauerkraut from white cabbage and salt in a glass or fermentation pot, what temperature is right and how to distinguish kahm yeast from mold.
+image: /img/sauerkraut-selbst-machen.webp
+imageAlt: "Ferment your own sauerkraut: identify the amount of salt, fermentation time and yeast"
 ---
 Sauerkraut is one of the oldest long-life foods in Central Europe. Long before refrigerators and cans existed, basements had large earthenware pots full of herbs that provided vitamins throughout the winter. Sailors took it with them on long voyages because it helped against scurvy. Today, fermentation is experiencing a renaissance, and homemade sauerkraut is the best way to get started: all you need is cabbage, salt and a few weeks of patience.
 

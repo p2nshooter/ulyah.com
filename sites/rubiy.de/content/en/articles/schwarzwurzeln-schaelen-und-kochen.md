@@ -2,6 +2,8 @@
 slug: peel-salsify-without-brown-fingers-winter-asparagus-in-cream-sauce
 title: "Peel salsify without brown fingers: winter asparagus in cream sauce and soup"
 description: "Salsify from October to March: identify fresh roots, peel them cleanly or cook unpeeled, creamed salsify with ham, baked salsify and a velvety soup."
+image: /img/schwarzwurzeln-schaelen-und-kochen.webp
+imageAlt: "Peel salsify without brown fingers: winter asparagus in cream sauce and soup"
 ---
 Salsify doesn't look very inviting: long, thin, earthy stalks with dark, almost black bark. Anyone who peels them for the first time will have sticky, brown hands and wonder whether the effort is worth it. It's worth it. Under the rind there is white, tender flesh with a fine, slightly nutty taste that is reminiscent of asparagus and artichoke. It is not without reason that salsify is called “winter asparagus” or “poor man's asparagus”. From October to March it brings variety to the winter months, which are otherwise dominated by cabbage and turnips.
 

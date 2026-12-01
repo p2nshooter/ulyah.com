@@ -2,6 +2,8 @@
 slug: turnip-stew-and-turnip-mash-rediscover-an-underrated-winter-vegetable
 title: "Turnip stew and turnip mash: rediscover an underrated winter vegetable"
 description: Where the turnip gets its bad reputation, how to peel and store it, with recipes for North German turnip stew, mash and oven fries.
+image: /img/steckrueben-eintopf.webp
+imageAlt: "Turnip stew and turnip mash: rediscover an underrated winter vegetable"
 ---
 The turnip doesn't have it easy. For many older people it brings back memories of hunger and hardship, for younger people none at all because they have never eaten one. It is an excellent winter vegetable: mild, slightly sweet, somewhat reminiscent of kohlrabi and carrots, inexpensive and can be stored for months. In northern Germany, where it is also called wruke, turnip or butter turnip, it has never completely lost its place in the kitchen. A steaming turnip stew with potatoes and smoked pork is one of the dishes that people look forward to when it gets wet and gray outside.
 

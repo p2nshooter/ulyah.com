@@ -2,6 +2,8 @@
 slug: red-jelly-with-vanilla-sauce-and-everything-about-currants-and
 title: Red jelly with vanilla sauce and everything about currants and gooseberries
 description: Harvest, strip and store currants and gooseberries correctly, as well as the North German recipe for Rote Grütze with home-made vanilla sauce.
+image: /img/rote-gruetze-und-johannisbeeren.webp
+imageAlt: "Red jelly with vanilla sauce and everything about currants and gooseberries"
 ---
 Currants are one of the shrubs that are found in almost every old cottage garden. They get their name from St. John's Day on June 24th, around which the first berries ripen. Depending on the variety, the season lasts until August. Red currants are the most common, but there are white currants, which taste milder and sweeter, and black currants, which have their own unique, tart-spicy aroma and are known by the French name cassis.
 
