@@ -101,7 +101,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - id: cache
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: ~/mesin-model
           key: ${{ env.MODEL_KEY }}
@@ -142,7 +142,7 @@ jobs:
           PY
           du -sh ~/mesin-model
       - if: steps.cache.outputs.cache-hit != 'true'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: ~/mesin-model
           key: ${{ env.MODEL_KEY }}
@@ -164,7 +164,7 @@ jobs:
       - name: Install wrangler
         working-directory: luaja
         run: npm ci
-      - uses: actions/cache/restore@v4
+      - uses: actions/cache/restore@v6
         with:
           path: ~/mesin-model
           key: ${{ env.MODEL_KEY }}
@@ -173,7 +173,7 @@ jobs:
         run: |
           python3 -m venv ~/venv
           ~/venv/bin/pip install -q 'ctranslate2>=4.4,<5' 'transformers>=4.44,<5' 'sentencepiece>=0.2' 'protobuf>=4' 'huggingface_hub>=0.26,<1'
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: status-awal
           path: ${{ runner.temp }}/awal
@@ -255,11 +255,11 @@ jobs:
       - name: Install wrangler
         working-directory: luaja
         run: npm ci
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: status-awal
           path: ${{ runner.temp }}/awal
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           pattern: laporan-*
           path: ${{ runner.temp }}/laporan
