@@ -45,7 +45,7 @@ May is the month with the most bird species and activity.
 
 - **What you see:** At the beginning of May the **Swifts** come back, followed shortly afterwards by the Oriole, Red-backed Shrike and Marsh Warbler. The first branches of blackbirds and titmice are sitting in the bushes.
 - **What you hear:** The morning concert is the busiest. If you open your window at five in the morning in May, you can sometimes hear ten or more species at the same time.
-- **What you can do:** Take part in the “Hour of the Garden Birds” on the second weekend in May. Leave young birds alone on the ground, see [Young bird found: what to do?](/vogelwissen/jungvogel-gefunden-was-tun/). Leave parts of the lawn unmowed so that insects and food for the young birds grow back.
+- **What you can do:** Take part in the “Hour of the Garden Birds” on the second weekend in May. Leave young birds alone on the ground, see [Young bird found: what to do?](/vogelwissen/katzen-und-voegel-im-garten/). Leave parts of the lawn unmowed so that insects and food for the young birds grow back.
 
 ## June: Second broods and lots of hunger
 
@@ -53,7 +53,7 @@ Many couples have raised their first brood and are starting the second.
 
 - **What you see:** Family groups of tits and sparrows, begging young birds, starlings migrating in flocks across meadows.
 - **What you hear:** The singing slowly fades away. The boys' begging calls are particularly loud now.
-- **What you can do:** If it is hot, provide **fresh water** and change it daily. How to keep a waterer hygienic can be found in the guide [Birdbath and Birdbath](/vogelwissen/vogeltraenke-vogelbad/).
+- **What you can do:** If it is hot, provide **fresh water** and change it daily. How to keep a waterer hygienic can be found in the guide [Birdbath and Birdbath](/vogelwissen/jungvogel-gefunden-was-tun/).
 
 ## July: moult and retreat
 
@@ -77,7 +77,7 @@ September is the big migration month.
 
 - **What you see:** Barn and House Martins gather on pipes and leave. Chiffchaffs and blackcaps feast on elderberry reserves. Birds of prey fly over the land.
 - **What you hear:** At night, especially on clear nights, the calls of migrating birds can be heard.
-- **What you can do:** Leave berries hanging on bushes. From **1. In October**, more severe pruning is permitted again. The guide [Native Shrubs for Birds](/vogelwissen/heimische-straeucher-fuer-voegel/) tells you which bushes have a particularly large number of berries.
+- **What you can do:** Leave berries hanging on bushes. From **1. In October**, more severe pruning is permitted again. The guide [Native Shrubs for Birds](/vogelwissen/vogeltraenke-vogelbad/) tells you which bushes have a particularly large number of berries.
 
 ## October: cranes and winter guests
 
@@ -93,7 +93,7 @@ Many people start winter feeding in November at the latest.
 
 - **What you see:** Tits, finches and sparrows in mixed groups. Robins and blackbirds defend feeding areas.
 - **What you hear:** Robins sing, tits grumble, sparrows chatter in the hedges.
-- **What you can do:** Set up a feeding station and pay attention to hygiene right from the start. The guides [Feeding birds correctly](/vogelwissen/voegel-fuettern-grundlagen/) and [Mistakes when feeding birds](/vogelwissen/fehler-beim-vogelfuettern/) explain which types of food make sense and which mistakes you should avoid. Autumn is also a good time to plant hedges and shrubs.
+- **What you can do:** Set up a feeding station and pay attention to hygiene right from the start. The guides [Feeding birds correctly](/vogelwissen/heimische-straeucher-fuer-voegel/) and [Mistakes when feeding birds](/vogelwissen/nistkasten-reinigen/) explain which types of food make sense and which mistakes you should avoid. Autumn is also a good time to plant hedges and shrubs.
 
 ## December: surviving the winter
 

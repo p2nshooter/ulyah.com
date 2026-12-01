@@ -123,7 +123,7 @@ It helps a lot. When you sip, air enters your mouth along with the coffee, aroma
 
 ### Can I also taste tea like this?
 
-Yes. Tea tasters work according to a similar principle with fixed quantities and steeping times. You can find the basics for tea in [Tea: Brewing Times and Temperatures](/ratgeber/tee-ziehzeiten-und-temperaturen/).
+Yes. Tea tasters work according to a similar principle with fixed quantities and steeping times. You can find the basics for tea in [Tea: Brewing Times and Temperatures](/ratgeber/mahlgrad-richtig-einstellen/).
 
 ### Why can't I taste the notes on the pack?
 

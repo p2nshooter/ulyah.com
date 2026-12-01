@@ -109,7 +109,7 @@ For very good espresso, you need a good grinder, fresh beans and clean workmansh
 
 ### How much caffeine does an espresso have?
 
-An espresso has less caffeine than a large cup of filter coffee because the amount is small, but significantly more per milliliter. More about this in [Caffeine in Coffee and Tea](/ratgeber/koffein-in-kaffee-und-tee/).
+An espresso has less caffeine than a large cup of filter coffee because the amount is small, but significantly more per milliliter. More about this in [Caffeine in Coffee and Tea](/ratgeber/entkalken-kaffeemaschine-wasserkocher/).
 
 ## Conclusion
 

@@ -76,7 +76,7 @@ Whether grown yourself or bought: Heat-loving plants such as tomatoes, peppers, 
 
 **Sow directly into the bed instead of preferring:**
 
-- Carrots, parsnips, radishes, beets, spinach, peas and beans. Most root vegetables tolerate transplanting poorly. More about this in the guide [Direct sowing in the bed](/gartenwissen/direktsaat-im-beet/).
+- Carrots, parsnips, radishes, beets, spinach, peas and beans. Most root vegetables tolerate transplanting poorly. More about this in the guide [Direct sowing in the bed](/gartenwissen/saatgut-selbst-gewinnen/).
 
 ## A middle ground
 

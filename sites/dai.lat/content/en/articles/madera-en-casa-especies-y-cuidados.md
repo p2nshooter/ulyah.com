@@ -137,7 +137,7 @@ The most reliable is a moisture meter for wood. Without it, be wary of heavy pie
 
 Not by itself. A finish protects the surface, but insect prevention requires treated wood, good design and periodic checks.
 
-More guides on materials in the [Materials and finishes](/temas/materiales-y-acabados/) section, such as [kitchen countertops](/articulos/cubiertas-de-cocina-materiales/).
+More guides on materials in the [Materials and finishes](/articulos/adobe-y-construccion-con-tierra/) section, such as [kitchen countertops](/articulos/pergolas-toldos-y-sombra/).
 
 ## In summary
 

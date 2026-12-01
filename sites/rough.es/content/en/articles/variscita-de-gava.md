@@ -86,7 +86,7 @@ The variscite found on the jewelry market today comes from deposits in different
 | What is its origin? | a serious seller knows it and indicates it |
 | How is it mounted? | a soft stone needs a setting to protect it from impacts |
 
-Stabilization is a common and accepted practice if declared, but it changes the value of the piece compared to an untreated natural variscite. We explain it when talking about treatments in the guide on [basic gemological instruments](/es/instrumentos-gemologicos-basicos/).
+Stabilization is a common and accepted practice if declared, but it changes the value of the piece compared to an untreated natural variscite. We explain it when talking about treatments in the guide on [basic gemological instruments](/es/recoleccion-responsable-de-minerales/).
 
 ## Care of variscite
 
@@ -125,7 +125,7 @@ A term archaeologists used for prehistoric green beads. It is not a specific min
 
 It can be altered by heat, chemicals, oils and sweat, especially if it is porous. With simple care it retains its color for a long time.
 
-More guides on minerals and raw materials in the [Rough Gems](/es/seccion/gemas-en-bruto/) section, such as the one dedicated to [minerals from Spain](/es/minerales-de-espana/).
+More guides on minerals and raw materials in the [Rough Gems](/es/instrumentos-gemologicos-basicos/) section, such as the one dedicated to [minerals from Spain](/es/seccion/gemas-en-bruto/).
 
 ## In summary
 

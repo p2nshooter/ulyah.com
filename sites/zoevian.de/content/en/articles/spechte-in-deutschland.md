@@ -145,7 +145,7 @@ If a cave is already occupied, it must not be closed during the breeding season.
 
 ## Watching woodpeckers
 
-The best time for woodpecker viewing is **late winter and early spring**, when the trees are still bare and the woodpeckers are drumming and calling. Follow the drumming, look for chop marks on trunks and cones in bark cracks and pay attention to the wave-like flight. Binoculars are very helpful, see [Binoculars for bird watching](/vogelwissen/fernglas-vogelbeobachtung-kaufen/).
+The best time for woodpecker viewing is **late winter and early spring**, when the trees are still bare and the woodpeckers are drumming and calling. Follow the drumming, look for chop marks on trunks and cones in bark cracks and pay attention to the wave-like flight. Binoculars are very helpful, see [Binoculars for bird watching](/vogelwissen/fettfutter-meisenknoedel-selber-machen/).
 
 ## Frequently asked questions
 

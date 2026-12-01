@@ -74,7 +74,7 @@ A layout is tested by furnishing it. Before accepting a plan:
 
 ## The orientation decides where each zone goes
 
-Once the zones are defined, they are distributed according to the sun and the wind. In general terms, the social area takes advantage of the best orientation and views, the bedrooms look for the cooler or sunnier side depending on the climate, and the service area can occupy less favorable orientations, such as the west façade in hot climates. The guide on [home solar orientation](/articulos/orientacion-solar-de-la-casa/) explains how to decide.
+Once the zones are defined, they are distributed according to the sun and the wind. In general terms, the social area takes advantage of the best orientation and views, the bedrooms look for the cooler or sunnier side depending on the climate, and the service area can occupy less favorable orientations, such as the west façade in hot climates. The guide on [home solar orientation](/articulos/aislamiento-acustico-en-casa/) explains how to decide.
 
 ## Very Latin American spaces
 
@@ -95,7 +95,7 @@ In Latin America it is very common to build in stages: first the ground floor, y
 - **Provisions for water, drainage and electricity outlets** for the bathrooms and kitchen of the future.
 - **Think flexible environments:** a studio that can be a bedroom or a ground floor bedroom for an elderly person.
 
-The guide on [extending the house with a second floor](/articulos/ampliar-la-casa-segundo-piso/) explains the technical and legal aspects.
+The guide on [extending the house with a second floor](/articulos/bano-pequeno-medidas-y-distribucion/) explains the technical and legal aspects.
 
 ## How to plan step by step
 
@@ -119,7 +119,7 @@ The guide on [extending the house with a second floor](/articulos/ampliar-la-cas
 
 ### Is an open or closed kitchen better?
 
-It depends on how you cook. The open kitchen integrates the family and gives space, but spreads odors and noise. If you cook a lot with frying, consider a semi-open kitchen or good extraction. We see it in the [kitchen layout](/articulos/distribucion-de-la-cocina/) guide.
+It depends on how you cook. The open kitchen integrates the family and gives space, but spreads odors and noise. If you cook a lot with frying, consider a semi-open kitchen or good extraction. We see it in the [kitchen layout](/articulos/ventilacion-cruzada/) guide.
 
 ### Where do I put my studio or home office?
 

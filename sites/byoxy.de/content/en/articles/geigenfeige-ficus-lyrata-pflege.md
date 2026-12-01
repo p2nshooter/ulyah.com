@@ -77,10 +77,10 @@ Young plants are repotted every one to two years in spring, large specimens ever
 | Light, dry, papery spots | Sunburn | Get used to the sun slowly, filter midday sun |
 | Small red dots on young leaves | Often water fluctuations during leaf growth | Mostly harmless, water evenly |
 | Leaves hang limply | Lack of water or root rot | Check the soil, water or pot up depending on the findings |
-| Fine webs, speckled leaves | Spider mites | See [Fighting spider mites](/ratgeber/spinnmilben-bekaempfen/) |
+| Fine webs, speckled leaves | Spider mites | See [Fighting spider mites](/ratgeber/umtopfen-anleitung/) |
 | Brown, hard bumps on the trunk | Scale insects | Scrape off and treat with oil preparation |
 
-When it comes to spots, it's worth differentiating: brown, spreading spots with a dark edge indicate problems in the root area, while light, dry spots on the sunny side are more likely to indicate sunburn. More information in [Yellow Leaves: Causes](/ratgeber/gelbe-blaetter-ursachen/) and [Detect and Save Root Rot](/ratgeber/wurzelfaeule-erkennen-und-retten/).
+When it comes to spots, it's worth differentiating: brown, spreading spots with a dark edge indicate problems in the root area, while light, dry spots on the sunny side are more likely to indicate sunburn. More information in [Yellow Leaves: Causes](/ratgeber/spinnmilben-bekaempfen/) and [Detect and Save Root Rot](/ratgeber/gelbe-blaetter-ursachen/).
 
 ## Fiddle fig throughout the year
 
@@ -117,7 +117,7 @@ Buy a fiddle leaf fig in spring or summer if possible. In winter, it easily suff
 
 ### Is the fiddle leaf poisonous?
 
-Their milky sap can irritate skin and mucous membranes and cause vomiting in pets. Wear gloves when cutting. See [Plant Safety](/pflanzensicherheit/).
+Their milky sap can irritate skin and mucous membranes and cause vomiting in pets. Wear gloves when cutting. See [Plant Safety](/ratgeber/wurzelfaeule-erkennen-und-retten/).
 
 ### Can the fiddle leaf fig go outside in summer?
 

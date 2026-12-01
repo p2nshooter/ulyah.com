@@ -130,7 +130,7 @@ It used to be a popular trick, but today it is no longer necessary. Printer's in
 
 ### What do I do about fogged up windows from the inside?
 
-Foggy windows are a sign of high humidity. Ventilate briefly and vigorously several times a day, especially after cooking and showering. More on the topic of moisture and mold in the guide [Preventing and removing mold in the bathroom] (/ratgeber/schimmel-im-bad/). You can find further instructions in the [Systematic Cleaning](/themen/putzen-mit-system/) section.
+Foggy windows are a sign of high humidity. Ventilate briefly and vigorously several times a day, especially after cooking and showering. More on the topic of moisture and mold in the guide [Preventing and removing mold in the bathroom] (/ratgeber/schimmel-im-bad/). You can find further instructions in the [Systematic Cleaning](/ratgeber/schimmel-im-bad/) section.
 
 ## Briefly summarized
 

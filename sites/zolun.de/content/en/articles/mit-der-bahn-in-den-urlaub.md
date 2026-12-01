@@ -71,7 +71,7 @@ If you want to cycle on holiday, you can take your bike on the train, but there 
 - **On local transport** you usually need your own bike card; the Germany ticket is not valid for bikes in most regions. At rush hour, you may be restricted in taking your bike with you.
 - **Alternatives:** Many holiday resorts have good rental bikes and e-bikes. This is often easier than taking your own bike.
 
-More about this in the guide [Bicycle on Vacation](/reisen/fahrrad-im-urlaub/).
+More about this in the guide [Bicycle on Vacation](/reisen/deutschlandticket-im-urlaub/).
 
 ## With a dog on the train
 
@@ -103,7 +103,7 @@ The biggest challenge is often the last stretch: from the train station to the h
 - **Dial buses and taxis:** In rural areas, some buses only run on request. Register on time.
 - **Rental bike or car sharing:** In many holiday resorts you can rent bikes, e-bikes or cars on site.
 
-When booking accommodation, it is worth checking whether it is accessible by bus and train. What else you should pay attention to can be found in the guide [Hotel, guesthouse, holiday apartment or farm?](/reisen/hotel-pension-ferienwohnung/).
+When booking accommodation, it is worth checking whether it is accessible by bus and train. What else you should pay attention to can be found in the guide [Hotel, guesthouse, holiday apartment or farm?](/reisen/urlaub-mit-kindern/).
 
 ## Barrier-free rail travel
 
@@ -115,7 +115,7 @@ Some holiday destinations are even easier to reach without a car than with:
 
 - **Big cities** like Berlin, Hamburg or Munich, where parking is expensive and local transport is good.
 - **Baltic Sea resorts** like Binz on Rügen or the seaside resorts in the Bay of Lübeck.
-- **Lakes in the foothills of the Alps**, which can be reached from Munich in one to two hours. More in the guide [Bavarian Lakes](/reisen/bayerische-seen/).
+- **Lakes in the foothills of the Alps**, which can be reached from Munich in one to two hours. More in the guide [Bavarian Lakes](/reisen/fahrrad-im-urlaub/).
 - **Car-free islands** like Juist or Spiekeroog, where the car stays on the mainland anyway. More in the guide [Ferry and everyday life on the island] (/reisen/faehre-und-inselalltag/).
 
 ## Typical mistakes and how to avoid them
@@ -138,4 +138,4 @@ Saver prices are usually available a few months in advance. It is worth booking 
 
 ### What happens if a train is canceled?
 
-If there is a cancellation, you can usually take another train, even with a cheaper price. Find out about alternatives in the app or at the counter and keep receipts for additional costs. You can find further topics about arrival under [Arrival & Accommodation](/themen/anreise-und-unterkunft/).
+If there is a cancellation, you can usually take another train, even with a cheaper price. Find out about alternatives in the app or at the counter and keep receipts for additional costs. You can find further topics about arrival under [Arrival & Accommodation](/reisen/urlaub-mit-hund/).

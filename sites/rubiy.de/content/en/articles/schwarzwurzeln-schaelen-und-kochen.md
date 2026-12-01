@@ -134,7 +134,7 @@ Yes. Finely grated or thinly sliced, young salsify tastes nutty and crunchy when
 
 ### Why are they called winter asparagus?
 
-Because the appearance of the peeled stalks and taste are reminiscent of white asparagus and they are in season in winter when asparagus is not available. The preparation is also similar. You can read how asparagus is cooked in our [asparagus article](/kueche/spargel-schaelen-kochen/).
+Because the appearance of the peeled stalks and taste are reminiscent of white asparagus and they are in season in winter when asparagus is not available. The preparation is also similar. You can read how asparagus is cooked in our [asparagus article](/kueche/gemuesebruehe-selbst-kochen/).
 
 ### Are salsify healthy?
 

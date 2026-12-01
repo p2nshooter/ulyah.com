@@ -60,7 +60,7 @@ When steaming, vegetables are cooked in a little liquid, often just their own ju
 
 ## Braising
 
-Braising combines roasted flavors with a long, gentle cooking time. First, the food is fried vigorously, then it is deglazed with a little liquid and cooked, covered, at a low temperature on the stove or in the oven until it is completely soft. Vegetables such as [apple red cabbage](/kueche/apfelrotkohl/), fennel, chicory, leeks and root vegetables benefit enormously. Braised cucumbers also owe their name to this method.
+Braising combines roasted flavors with a long, gentle cooking time. First, the food is fried vigorously, then it is deglazed with a little liquid and cooked, covered, at a low temperature on the stove or in the oven until it is completely soft. Vegetables such as [apple red cabbage](/kueche/gemuesebruehe-selbst-kochen/), fennel, chicory, leeks and root vegetables benefit enormously. Braised cucumbers also owe their name to this method.
 
 Patience is more important than heat when braising. The liquid should only simmer gently. Overcooking makes meat tough and vegetables fall apart.
 
@@ -72,7 +72,7 @@ Vegetables brown in a little fat in the pan. To achieve this, you need three thi
 2. **Dry food.** Wet vegetables are steamed instead of frying. After washing, pat it dry well.
 3. **Space.** If there is too much in the pan, the temperature drops, water comes out and nothing browns. It's better to fry in two batches.
 
-Mushrooms are the best example: in a full pan they swim in their own juice, in small portions they turn golden brown. More about this in our article about [chanterelles and porcini mushrooms](/kueche/pfifferlinge-und-steinpilze/).
+Mushrooms are the best example: in a full pan they swim in their own juice, in small portions they turn golden brown. More about this in our article about [chanterelles and porcini mushrooms](/kueche/apfelrotkohl/).
 
 ## Roasting in the oven
 
@@ -84,7 +84,7 @@ For root vegetables, squash, cabbages and onions, oven roasting is often the mos
 - Turn it halfway through the cooking time.
 - Place vegetables that have different cooking times on the tray one after the other: potatoes and beetroot first, zucchini and peppers later.
 
-Our articles about [Brussels sprouts](/kueche/rosenkohl-zubereiten/) and [parsnips](/kueche/pastinaken-und-petersilienwurzeln/) show what this looks like with specific vegetables.
+Our articles about [Brussels sprouts](/kueche/pfifferlinge-und-steinpilze/) and [parsnips](/kueche/rosenkohl-zubereiten/) show what this looks like with specific vegetables.
 
 ## Under pressure: the pressure cooker
 

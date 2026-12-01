@@ -89,7 +89,7 @@ Turkish coffee goes with a glass of water. Many people drink it beforehand to cl
 
 ## Is Turkish coffee stronger?
 
-Turkish coffee tastes very intense because the coffee is not filtered and fine particles and oils remain in the cup. But the cups are small. The caffeine content of a cup is similar to that of an espresso, depending on the quantity and bean. More about this in [Caffeine in Coffee and Tea](/ratgeber/koffein-in-kaffee-und-tee/). The [French Press](/ratgeber/french-press-anleitung/) also shows how unfiltered coffee differs from filtered coffee.
+Turkish coffee tastes very intense because the coffee is not filtered and fine particles and oils remain in the cup. But the cups are small. The caffeine content of a cup is similar to that of an espresso, depending on the quantity and bean. More about this in [Caffeine in Coffee and Tea](/ratgeber/mahlgrad-richtig-einstellen/). The [French Press](/ratgeber/koffein-in-kaffee-und-tee/) also shows how unfiltered coffee differs from filtered coffee.
 
 ## Unfiltered coffee and cholesterol
 
@@ -107,7 +107,7 @@ Not traditionally. The coffee is drunk straight, sweetened or unsweetened. If yo
 
 ### How do I store ground Turkish coffee?
 
-Finely ground coffee loses its aroma very quickly. Put it in an airtight, light-protected container and buy small quantities, see [Store coffee and tea properly](/ratgeber/kaffee-und-tee-lagern/).
+Finely ground coffee loses its aroma very quickly. Put it in an airtight, light-protected container and buy small quantities, see [Store coffee and tea properly](/ratgeber/french-press-anleitung/).
 
 ## Conclusion
 

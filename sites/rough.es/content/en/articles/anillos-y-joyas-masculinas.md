@@ -119,7 +119,7 @@ Yes, but in moderation: two or three well-chosen rings, on different hands or on
 
 Gold and platinum, because they can be adjusted, engraved and repaired for a lifetime.
 
-More guides on clothing, footwear and accessories in the [Men's style](/es/seccion/estilo-masculino/) section, such as [mechanical watches](/es/relojes-mecanicos/).
+More guides on clothing, footwear and accessories in the [Men's style](/es/manos-y-unas/) section, such as [mechanical watches](/es/seccion/estilo-masculino/).
 
 ## In summary
 

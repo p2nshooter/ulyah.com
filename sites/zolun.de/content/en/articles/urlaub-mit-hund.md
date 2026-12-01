@@ -60,9 +60,9 @@ Even if it is not mandatory, the leash is useful if your dog is chasing game. A 
 
 ## Arrival by train
 
-Dogs are allowed to travel on German trains. Small dogs in a transport box usually travel free of charge. Larger dogs usually need their own ticket, often half price, and must be on a leash and wear a muzzle. Practice wearing the muzzle before traveling so it's not new to the dog. More about train travel in the guide [Go on vacation by train](/reisen/mit-der-bahn-in-den-urlaub/).
+Dogs are allowed to travel on German trains. Small dogs in a transport box usually travel free of charge. Larger dogs usually need their own ticket, often half price, and must be on a leash and wear a muzzle. Practice wearing the muzzle before traveling so it's not new to the dog. More about train travel in the guide [Go on vacation by train](/reisen/hotel-pension-ferienwohnung/).
 
-Dogs are usually allowed on ferries to the islands, often for a small fee. Find out beforehand whether there are any restrictions. More about this in the guide [Ferry and everyday life on the island](/reisen/faehre-und-inselalltag/).
+Dogs are usually allowed on ferries to the islands, often for a small fee. Find out beforehand whether there are any restrictions. More about this in the guide [Ferry and everyday life on the island](/reisen/strandkorb-und-kurtaxe/).
 
 ## On the way: restaurants, museums and excursions
 
@@ -120,8 +120,8 @@ The North Sea coast with many dog ​​beaches, low mountain ranges with long h
 
 ### Can my dog ​​come to the islands?
 
-On most islands, yes. You often pay a fee on ferries, and the same rules apply on the beach as on the coast. More about the islands in the guides [East Frisian Islands](/reisen/ostfriesische-inseln/) and [North Frisian Islands](/reisen/nordfriesische-inseln/).
+On most islands, yes. You often pay a fee on ferries, and the same rules apply on the beach as on the coast. More about the islands in the guides [East Frisian Islands](/reisen/seehunde-und-zugvoegel/) and [North Frisian Islands](/reisen/mit-der-bahn-in-den-urlaub/).
 
 ### When is the best time to travel with a dog?
 
-Spring and autumn are ideal: pleasant temperatures, less crowds and more free beach areas on the coast. In midsummer, heat and beach bans make vacationing with dogs more difficult. More in the guide [Best travel time for a vacation in Germany] (/reisen/beste-reisezeit/). For more planning topics, see [Travel Planning](/themen/reiseplanung/).
+Spring and autumn are ideal: pleasant temperatures, less crowds and more free beach areas on the coast. In midsummer, heat and beach bans make vacationing with dogs more difficult. More in the guide [Best travel time for a vacation in Germany] (/reisen/beste-reisezeit/). For more planning topics, see [Travel Planning](/reisen/faehre-und-inselalltag/).

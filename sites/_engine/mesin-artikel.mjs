@@ -238,11 +238,16 @@ async function terjemah(s, a, asli) {
   const blok = fm.body.split(/\n(?=## )/);
   const potong = [];
   for (const b of blok) { if (potong.length && kata(potong.at(-1)) + kata(b) < 650) potong[potong.length - 1] += `\n${b}`; else potong.push(b); }
+  // alamat tautan dilindungi (1 Des 2026: model sempat menerjemahkan slug di dalam URL → tautan internal rusak)
+  const url = [];
+  const lindungi = (s) => s.replace(/\]\(([^)\s]+)\)/g, (m, u) => `](§${url.push(u) - 1}§)`);
+  const pulihkan = (s) => s.replace(/\]\(\s*§(\d+)§\s*\)/g, (m, i) => `](${url[Number(i)]})`);
   const hasil = [];
-  for (const p of potong) {
+  for (const p0 of potong) {
+    const p = lindungi(p0);
     let t = (await tanya(a, MODEL, [sys, { role: "user", content: p }], 2400)).teks.trim();
     if (kata(t) < kata(p) * 0.8) t = (await tanya(a, MODEL, [sys, { role: "user", content: `${p}\n\n(Translate the WHOLE text above — every paragraph and every list item.)` }], 2400)).teks.trim();
-    hasil.push(t.replace(/^```(?:markdown)?\n?|```$/g, "").trim());
+    hasil.push(pulihkan(t.replace(/^```(?:markdown)?\n?|```$/g, "").trim()));
   }
   const body = hasil.join("\n\n").replace(/\n{3,}/g, "\n\n");
   if (kata(body) < kata(fm.body) * LANTAI_EN(s.site.lang)) throw new Error(`terjemahan terlalu pendek (${kata(body)}/${kata(fm.body)} kata)`);

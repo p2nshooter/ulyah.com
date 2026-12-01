@@ -94,7 +94,7 @@ One A6 index card per week, seven columns, two or three lines. On the back you w
 | read a page | ✓ | ✓ | – | ✓ | ✓✓ | ✓ | ✓ |
 | Cell phone in the hallway at 10 p.m | ✓ | ✓ | ✓ | – | ✓ | P | ✓ |
 
-The weekly menu combines well with a fixed weekly review. On Sunday you look at the card, answer the two questions and create a new one. How you can embed this review into a short weekly plan can be found in [Weekly Planning and Weekly Review](/ratgeber/wochenplanung-und-wochenrueckblick/).
+The weekly menu combines well with a fixed weekly review. On Sunday you look at the card, answer the two questions and create a new one. How you can embed this review into a short weekly plan can be found in [Weekly Planning and Weekly Review](/ratgeber/neue-gewohnheiten-aufbauen/).
 
 ## Missed days and the pressure of the series
 
@@ -118,7 +118,7 @@ Once a week, take two to three minutes to look at your entries neutrally, as if 
 - Does the trigger still fit into your daily routine?
 - Is there a habit that now runs on its own?
 
-The answers usually result in a small change: making the habit smaller, changing the timing or a new if-then plan for the day when there is always a problem. If you want to get rid of an unloved habit, the best thing to do is to track the replacement behavior, i.e. what you do instead. More on this in [Breaking Bad Habits](/ratgeber/schlechte-gewohnheiten-ablegen/).
+The answers usually result in a small change: making the habit smaller, changing the timing or a new if-then plan for the day when there is always a problem. If you want to get rid of an unloved habit, the best thing to do is to track the replacement behavior, i.e. what you do instead. More on this in [Breaking Bad Habits](/ratgeber/wochenplanung-und-wochenrueckblick/).
 
 ## When do you leave the tracker away again?
 
@@ -130,7 +130,7 @@ A tracker is like scaffolding: it helps as long as something new is being create
 
 Then take it off the list and check after a month to see if it is still running. If so, it has arrived.
 
-Sometimes the tracker does more harm than good: you feel worse every time you look at it or compare your crosses with those of others. Then put it away for a few weeks or reduce it to a single line. If there is more behind the pressure, such as a constant inner critic or the feeling of having to control everything, you can find support on the [Help & Contact Points](/hilfe-und-anlaufstellen/) page.
+Sometimes the tracker does more harm than good: you feel worse every time you look at it or compare your crosses with those of others. Then put it away for a few weeks or reduce it to a single line. If there is more behind the pressure, such as a constant inner critic or the feeling of having to control everything, you can find support on the [Help & Contact Points](/ratgeber/schlechte-gewohnheiten-ablegen/) page.
 
 ## Typical mistakes and how to avoid them
 
@@ -150,4 +150,4 @@ Yes, a shared wall calendar with one color per person can motivate. Each person 
 
 ## Briefly summarized
 
-A habit tracker visualizes what you do, corrects your memory and shows you patterns. But it neither replaces triggers nor motivation. Choose paper or app based on what you actually use in everyday life and only enter one to three habits, formulated as a clear minimum version. Monthly grids, calendar crosses and weekly cards can be recreated in minutes. Count hits instead of series, plan breaks and record honestly. If a habit runs on its own, it can be taken off the list. For more ideas, see the [Habits & Routines](/themen/gewohnheiten-und-routinen/) room.
+A habit tracker visualizes what you do, corrects your memory and shows you patterns. But it neither replaces triggers nor motivation. Choose paper or app based on what you actually use in everyday life and only enter one to three habits, formulated as a clear minimum version. Monthly grids, calendar crosses and weekly cards can be recreated in minutes. Count hits instead of series, plan breaks and record honestly. If a habit runs on its own, it can be taken off the list. For more ideas, see the [Habits & Routines](/hilfe-und-anlaufstellen/) room.

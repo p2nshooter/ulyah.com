@@ -140,7 +140,7 @@ A rubber glove that you rub slightly damp over the upholstery collects hair into
 
 ### How often should I dust?
 
-In most households once a week. If you have allergies, pets or are on busy roads, twice a week is better. The guide [Create a cleaning plan](/ratgeber/putzplan-erstellen/) shows you how you can incorporate this into your everyday life. You can find further instructions in the [Systematic Cleaning](/themen/putzen-mit-system/) section.
+In most households once a week. If you have allergies, pets or are on busy roads, twice a week is better. The guide [Create a cleaning plan](/ratgeber/putzen-reihenfolge/) shows you how you can incorporate this into your everyday life. You can find further instructions in the [Systematic Cleaning](/ratgeber/boden-wischen/) section.
 
 ## Briefly summarized
 

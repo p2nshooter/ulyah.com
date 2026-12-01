@@ -97,7 +97,7 @@ Both combine different settings, such as claws for the central stone and pavé o
 - **If you are wearing gloves or delicate fabrics,** avoid high claws, which can get caught.
 - **If you want to be able to adjust the ring size in the future,** avoid pavé around the entire band and tension.
 
-If you're choosing an engagement ring, the guide on [engagement rings](/es/anillos-de-compromiso/) expands on these ideas.
+If you're choosing an engagement ring, the guide on [engagement rings](/es/dureza-tenacidad-y-estabilidad/) expands on these ideas.
 
 ## Check and maintain the settings
 
@@ -113,10 +113,10 @@ A setting can become loose due to knocks, wear, or simple use. Some simple check
 
 - **Reinforce claws:** metal is added to the worn tips, a common job.
 - **Resetting:** the stone is adjusted again or a small loss is replaced.
-- **Be careful with heat:** many repairs use a blowtorch, and some gems or treatments do not tolerate it. Always tell the jeweler what stone it is and if it is treated, so they can decide if they should disassemble it before working. We explain it in the guide on [gem treatments](/es/tratamientos-de-gemas/).
+- **Be careful with heat:** many repairs use a blowtorch, and some gems or treatments do not tolerate it. Always tell the jeweler what stone it is and if it is treated, so they can decide if they should disassemble it before working. We explain it in the guide on [gem treatments](/es/anillos-de-compromiso/).
 - **Ask for a receipt** describing the jewelry and stones when dropping it off at the shop.
 
-More tips in the guide on [jewelry maintenance and cleaning](/es/mantenimiento-y-limpieza-de-joyas/).
+More tips in the guide on [jewelry maintenance and cleaning](/es/tratamientos-de-gemas/).
 
 ## Frequent errors
 

@@ -107,7 +107,7 @@ Fluorite is sometimes cut as a collector's gem, with beautiful colors. But its l
 
 ## Where to see Asturian fluorite
 
-The Geomining Museum in Madrid preserves top-level Asturian specimens, and in Asturias the Museum of Mining and Industry, in El Entrego, helps to understand the mining context of the region, although it focuses above all on coal. The mineral fairs in northern Spain are also a good place to see many specimens together and compare qualities. If you are interested in other classics from the country, consult the guide on [minerals from Spain](/es/minerales-de-espana/), and, on another Asturian mineral treasure, that of [Asturian jet](/es/azabache-de-asturias/).
+The Geomining Museum in Madrid preserves top-level Asturian specimens, and in Asturias the Museum of Mining and Industry, in El Entrego, helps to understand the mining context of the region, although it focuses above all on coal. The mineral fairs in northern Spain are also a good place to see many specimens together and compare qualities. If you are interested in other classics from the country, consult the guide on [minerals from Spain](/es/instrumentos-gemologicos-basicos/), and, on another Asturian mineral treasure, that of [Asturian jet](/es/minerales-de-espana/).
 
 ## Frequent errors
 
@@ -136,7 +136,7 @@ Yes, with water at room temperature and a soft brush, drying it immediately. Avo
 
 Most of those sold loose are obtained by breaking the fluorite along its cleavage planes. Natural octahedra exist, but are less common.
 
-More guides on minerals and deposits in the [Rough Gems](/es/seccion/gemas-en-bruto/) section.
+More guides on minerals and deposits in the [Rough Gems](/es/azabache-de-asturias/) section.
 
 ## In summary
 

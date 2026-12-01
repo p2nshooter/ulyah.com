@@ -131,7 +131,7 @@ More about similar species in the guide [Mixed-up pairs in garden birds] (/vogel
 ## Exercise ideas
 
 - **Voice Diary:** Write down what types you hear every morning. After a month you will see how the concert grows in the spring.
-- **Five Minute Count:** Stand in one place for five minutes and count all the species you hear. This is also the basis of many scientific bird counts, see [Participating bird counts](/vogelwissen/vogelzaehlung-mitmachen/).
+- **Five Minute Count:** Stand in one place for five minutes and count all the species you hear. This is also the basis of many scientific bird counts, see [Participating bird counts](/vogelwissen/verwechslungspaare-gartenvoegel/).
 - **Close your eyes:** Sit in the garden, close your eyes and try to determine the direction and style of each singer.
 - **Calls in Fall:** Watch for migratory calls at night in October, such as the thin “pull” of the redwing. More about this in the guide [Migratory birds and winter guests] (/vogelwissen/zugvoegel-und-wintergaeste/).
 

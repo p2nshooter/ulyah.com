@@ -63,7 +63,7 @@ Oven cleaners are highly alkaline and often carry the danger sign of being corro
 - **Wipe thoroughly:** Remove residue several times with clear water and a fresh cloth. Whatever is left in the oven smells and smokes the next time it is baked.
 - **Never mix:** Do not use a second product in the same session without first wiping everything thoroughly with water.
 
-Some manufacturers recommend heating up the empty oven briefly after cleaning so that it dries and any remaining odors disappear. Follow the oven and cleaner instructions and ventilate. What you should do if something gets into your eyes or on your skin is explained on our page [Safety when brushing](/sicherheit-beim-putzen/).
+Some manufacturers recommend heating up the empty oven briefly after cleaning so that it dries and any remaining odors disappear. Follow the oven and cleaner instructions and ventilate. What you should do if something gets into your eyes or on your skin is explained on our page [Safety when brushing](/ratgeber/natron-soda-backpulver/).
 
 ## The glass door inside and outside
 
@@ -110,7 +110,7 @@ That depends on how much you bake and fry. If it smokes or smells when heating u
 
 ### Does vinegar help against burnt food?
 
-Barely. Vinegar is an acid and works against limescale, not against grease and burnt-on substances. Mild alkalis such as baking soda are the better choice in the oven. Where vinegar really helps is in [Vinegar in the Household](/ratgeber/essig-im-haushalt/).
+Barely. Vinegar is an acid and works against limescale, not against grease and burnt-on substances. Mild alkalis such as baking soda are the better choice in the oven. Where vinegar really helps is in [Vinegar in the Household](/sicherheit-beim-putzen/).
 
 ## Briefly summarized
 

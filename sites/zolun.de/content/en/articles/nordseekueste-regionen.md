@@ -23,7 +23,7 @@ Bathing beaches on the mainland are often green beaches, i.e. meadows on the dik
 
 ## East Frisia: mills, tea and cutter harbors
 
-East Frisia lies in the northwest of Lower Saxony between the mouth of the Ems and the Jade Bay. The region is known for its tea culture, red brick houses, windmills and inland fen canals. Off the coast lie the seven inhabited East Frisian Islands, which are presented in the guide [The East Frisian Islands in comparison](/reisen/ostfriesische-inseln/).
+East Frisia lies in the northwest of Lower Saxony between the mouth of the Ems and the Jade Bay. The region is known for its tea culture, red brick houses, windmills and inland fen canals. Off the coast lie the seven inhabited East Frisian Islands, which are presented in the guide [The East Frisian Islands in comparison](/reisen/ebbe-und-flut/).
 
 Well-known places on the coast:
 
@@ -90,9 +90,9 @@ Many farm shops behind the dike also sell lamb from dike sheep, cheese, potatoes
 
 ## Arrival and mobility
 
-Many coastal towns can be reached by train, such as Norddeich Mole, Wilhelmshaven, Bremerhaven, Cuxhaven, Büsum, Husum, Dagebüll Mole and St. Peter-Ording. For smaller towns you often need the bus, which doesn't always run frequently. Check the connections beforehand. The guide [On vacation with the Germany ticket](/reisen/deutschlandticket-im-urlaub/) explains how you can get to the coast with the Germany ticket, and general tips for traveling by train can be found in [On vacation by train](/reisen/mit-der-bahn-in-den-urlaub/).
+Many coastal towns can be reached by train, such as Norddeich Mole, Wilhelmshaven, Bremerhaven, Cuxhaven, Büsum, Husum, Dagebüll Mole and St. Peter-Ording. For smaller towns you often need the bus, which doesn't always run frequently. Check the connections beforehand. The guide [On vacation with the Germany ticket](/reisen/ostfriesische-inseln/) explains how you can get to the coast with the Germany ticket, and general tips for traveling by train can be found in [On vacation by train](/reisen/nordfriesische-inseln/).
 
-The bicycle is the ideal means of transport locally. The coast is flat, there are many cycle paths on and behind the dike, and the North Sea Coast Cycle Path runs along the entire coast. But pay attention to the wind, which often blows strongly along the coast. More about this in the guide [Bicycle on Vacation](/reisen/fahrrad-im-urlaub/).
+The bicycle is the ideal means of transport locally. The coast is flat, there are many cycle paths on and behind the dike, and the North Sea Coast Cycle Path runs along the entire coast. But pay attention to the wind, which often blows strongly along the coast. More about this in the guide [Bicycle on Vacation](/reisen/deutschlandticket-im-urlaub/).
 
 ## Typical mistakes and how to avoid them
 
@@ -100,7 +100,7 @@ The bicycle is the ideal means of transport locally. The coast is flat, there ar
 2. **Plan without a tide calendar.** Swimming, mudflat hiking and some ferries depend on the tides.
 3. **Do not check bus connections.** Small towns are often harder to reach without a car.
 4. **Only want to come when the sun is shining.** The North Sea is beautiful even when it is windy and cloudy. Pack weatherproof clothing.
-5. **Forget the tourist tax.** Many places charge it. More about this in [Beach chair, tourist tax and beach sections](/reisen/strandkorb-und-kurtaxe/).
+5. **Forget the tourist tax.** Many places charge it. More about this in [Beach chair, tourist tax and beach sections](/reisen/mit-der-bahn-in-den-urlaub/).
 
 ## Frequently asked questions
 
@@ -114,4 +114,4 @@ Yes. Spring and fall are quieter, often cheaper and ideal for walks, bike rides 
 
 ### Which region is cheapest?
 
-This depends heavily on the season and accommodation. Places on the mainland, such as in Dithmarschen, Butjadingen or on the Wurster Coast, are often cheaper than popular island locations. You can find the direct comparison between the seas in the guide [North Sea or Baltic Sea?](/reisen/nordsee-oder-ostsee/) and other coastal topics under [North Sea & Baltic Sea](/themen/nordsee-und-ostsee/).
+This depends heavily on the season and accommodation. Places on the mainland, such as in Dithmarschen, Butjadingen or on the Wurster Coast, are often cheaper than popular island locations. You can find the direct comparison between the seas in the guide [North Sea or Baltic Sea?](/reisen/fahrrad-im-urlaub/) and other coastal topics under [North Sea & Baltic Sea](/reisen/strandkorb-und-kurtaxe/).

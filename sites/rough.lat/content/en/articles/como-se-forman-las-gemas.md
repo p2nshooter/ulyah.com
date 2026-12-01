@@ -139,7 +139,7 @@ It has the same composition and structure, but grows in a laboratory in days, we
 
 No. Determining geographic origin requires laboratory analysis of the inclusions and chemistry of the stone, and even then it is not always possible.
 
-More guides on minerals and crystals in the [Rough Gems](/es/categoria/gemas-en-bruto/) section, such as [collecting gems and minerals](/es/coleccionar-gemas-y-minerales/).
+More guides on minerals and crystals in the [Rough Gems](/es/dureza-tenacidad-y-estabilidad/) section, such as [collecting gems and minerals](/es/categoria/gemas-en-bruto/).
 
 ## In summary
 

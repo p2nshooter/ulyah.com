@@ -79,7 +79,7 @@ The **plug**, often as a drain fitting with a lever or push button, can be remov
 3. **Cleaning the siphon:** Place a bucket under the basin, unscrew the siphon, empty and clean it and screw it back on tightly.
 4. **Add hot but not boiling water**.
 
-**Chemical drain cleaners** are very aggressive. They can damage pipes, seals and skin and react violently with other agents. Use them only as a last resort, exactly according to the instructions, and never use two different ones in a row. Do not use a suction cup after using a chemical drain cleaner because the caustic liquid may spray out. More about this on the page [Safety when cleaning](/sicherheit-beim-putzen/).
+**Chemical drain cleaners** are very aggressive. They can damage pipes, seals and skin and react violently with other agents. Use them only as a last resort, exactly according to the instructions, and never use two different ones in a row. Do not use a suction cup after using a chemical drain cleaner because the caustic liquid may spray out. More about this on the page [Safety when cleaning](/ratgeber/bad-putzen/).
 
 The popular mixture of baking soda and vinegar is not a miracle weapon either: it fizzes impressively, but largely neutralizes itself. The guide [Home Remedies Myths Checked] (/ratgeber/hausmittel-mythen/) explains why.
 
@@ -95,7 +95,7 @@ The popular mixture of baking soda and vinegar is not a miracle weapon either: i
 
 ## Silicone joints on tub and basin
 
-The elastic joint between the tub and the wall prevents water from getting behind the paneling. Keep them dry and clean to prevent mold from forming. If it is dark discolored, cracked or peeling off, it should be replaced. You can find out more about this in the guides [Cleaning tile grout lines](/ratgeber/fliesenfugen-reinigen/) and [Preventing and removing mold in the bathroom](/ratgeber/schimmel-im-bad/).
+The elastic joint between the tub and the wall prevents water from getting behind the paneling. Keep them dry and clean to prevent mold from forming. If it is dark discolored, cracked or peeling off, it should be replaced. You can find out more about this in the guides [Cleaning tile grout lines](/sicherheit-beim-putzen/) and [Preventing and removing mold in the bathroom](/ratgeber/hausmittel-mythen/).
 
 ## Small habits, big impact
 
@@ -143,7 +143,7 @@ You clean glass basins like you would a shower wall: with a mild or slightly aci
 
 Mucus usually sits in the overflow or siphon. Clean both thoroughly. If it still smells, the siphon may have dried out because the basin hasn't been used for a long time. Then all you have to do is let the water run.
 
-You can find further instructions in the [Bath & Toilet](/themen/bad-und-wc/) section.
+You can find further instructions in the [Bath & Toilet](/ratgeber/kalk-in-der-dusche/) section.
 
 ## Briefly summarized
 

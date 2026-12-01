@@ -49,13 +49,13 @@ The peace lily wants to be evenly, slightly moist. The soil should dry on the su
 
 If the peace lily leaves all its leaves hanging limply, it is usually thirsty. Then water thoroughly or submerge the pot in a bucket of water for a few minutes. After a few hours the leaves will stand again. But don't make this a habit: If the plant often dries out to the point of wilting, it will develop brown leaf edges and bloom more poorly.
 
-Important: Drooping leaves can also be a sign of too much water. If the soil is wet and the leaves still hang, the roots may be damaged. Then no further watering will help, just a look at the roots. More about this in [Detect and save root rot](/ratgeber/wurzelfaeule-erkennen-und-retten/).
+Important: Drooping leaves can also be a sign of too much water. If the soil is wet and the leaves still hang, the roots may be damaged. Then no further watering will help, just a look at the roots. More about this in [Detect and save root rot](/ratgeber/licht-fuer-zimmerpflanzen/).
 
 ## Humidity
 
 As a plant of the tropical forest floor, the peace lily appreciates rather high humidity. It copes well in normally heated apartments, but reacts in very dry heated air with brown leaf tips and becomes more susceptible to spider mites.
 
-Simple measures help: do not place them directly above a radiator, group them with other plants, and use a humidifier during the heating season if necessary. Bathrooms and kitchens with windows are often good locations. You can find more options in the guide [Humidity for Houseplants](/ratgeber/luftfeuchtigkeit-fuer-zimmerpflanzen/).
+Simple measures help: do not place them directly above a radiator, group them with other plants, and use a humidifier during the heating season if necessary. Bathrooms and kitchens with windows are often good locations. You can find more options in the guide [Humidity for Houseplants](/ratgeber/wurzelfaeule-erkennen-und-retten/).
 
 ## Soil and pot
 
@@ -79,7 +79,7 @@ Approximately every one to two years in spring it is time for fresh soil, at the
 4. Each section should have several leaves and a strong root package.
 5. Place the parts in suitable pots with fresh soil, water them and put them in a little shade for a few weeks.
 
-After dividing, it may take a while for the new plants to bloom again. You can find step-by-step instructions with pictures for this method in the guide [Dividing houseplants](/ratgeber/pflanzen-teilen/).
+After dividing, it may take a while for the new plants to bloom again. You can find step-by-step instructions with pictures for this method in the guide [Dividing houseplants](/ratgeber/luftfeuchtigkeit-fuer-zimmerpflanzen/).
 
 ## Flowering: This is how the peace lily blooms again
 
@@ -99,14 +99,14 @@ Cut off faded, green inflorescences as far down the stem as possible. This way t
 
 - **Hanging leaves:** mostly thirsty. If the soil is wet, however, there are root problems due to waterlogging.
 - **Brown leaf tips:** dry air, hard water, too much fertilizer or irregular watering with long dry periods.
-- **Yellow leaves:** Individual old leaves may turn yellow. If many of them turn yellow, it is usually due to too much water, rarely too much sun or a lack of nutrients. See [Yellow Leaves on Houseplants](/ratgeber/gelbe-blaetter-ursachen/).
+- **Yellow leaves:** Individual old leaves may turn yellow. If many of them turn yellow, it is usually due to too much water, rarely too much sun or a lack of nutrients. See [Yellow Leaves on Houseplants](/ratgeber/zimmerpflanzen-duengen/).
 - **Brown or black spots:** Cold, drafts or waterlogging; sunburn in light, dry patches.
 - **Green flowers:** normal spathe aging. Cut them off when they are no longer beautiful.
 - **No flowers:** too dark, too young, too big a pot or too few nutrients.
 
 ## Pests
 
-Healthy peace lilies are quite robust. However, [spider mites](/ratgeber/spinnmilben-bekaempfen/) can settle in dry heating air, recognizable by finely speckled leaves and webs. [Mealybugs](/ratgeber/wollaeuse-und-schmierlaeuse/) in the leaf axils and [sick gnats](/ratgeber/trauermuecken-loswerden/) in soil that is too moist also occur. Wipe the leaves regularly, check the undersides and occasionally give the plant a lukewarm shower. This removes dust and keeps many pests away.
+Healthy peace lilies are quite robust. However, [spider mites](/ratgeber/pflanzen-teilen/) can settle in dry heating air, recognizable by finely speckled leaves and webs. [Mealybugs](/ratgeber/gelbe-blaetter-ursachen/) in the leaf axils and [sick gnats](/ratgeber/spinnmilben-bekaempfen/) in soil that is too moist also occur. Wipe the leaves regularly, check the undersides and occasionally give the plant a lukewarm shower. This removes dust and keeps many pests away.
 
 ## Does the peace lily purify the air?
 

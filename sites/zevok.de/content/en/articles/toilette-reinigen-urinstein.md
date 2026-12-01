@@ -72,7 +72,7 @@ The water in the bowl will dilute any cleaner. So that the acid can work directl
 | Vinegar essence | good, smells strong | only diluted on sensitive surfaces, gloves |
 | Chlorine cleaner | Hardly dissolves urine stone | bleaches and disinfects, but does not replace acid |
 
-How to dose citric acid can be found in the guide [Citric acid in the household] (/ratgeber/zitronensaeure/). You can read more about vinegar and vinegar essence in [Vinegar in the Household](/ratgeber/essig-im-haushalt/).
+How to dose citric acid can be found in the guide [Citric acid in the household] (/ratgeber/zitronensaeure/). You can read more about vinegar and vinegar essence in [Vinegar in the Household](/ratgeber/zitronensaeure/).
 
 ### Let it take effect
 
@@ -136,7 +136,7 @@ Disinfection is usually not necessary in a normal household. Thorough cleaning w
 
 ### Does Cola help against urine stone?
 
-Cola contains some phosphoric acid, but far too little for solid urine stone. In addition, sugar remains. You can read what's behind such tips in the guide [Home Remedies Myths Checked](/ratgeber/hausmittel-mythen/).
+Cola contains some phosphoric acid, but far too little for solid urine stone. In addition, sugar remains. You can read what's behind such tips in the guide [Home Remedies Myths Checked](/ratgeber/essig-im-haushalt/).
 
 ### Why does the toilet smell even though it looks clean?
 
@@ -146,7 +146,7 @@ Urine stone often sits under the flush rim where it cannot be seen, or urine spl
 
 Just like urine stone: lower the water level, apply acid, let it take effect and brush. You can find out more about limescale in the bathroom in the guide [Removing limescale in the shower] (/ratgeber/kalk-in-der-dusche/).
 
-You can find further instructions in the [Bathroom & Toilet](/themen/bad-und-wc/) and the [Cleaning the bathroom](/ratgeber/bad-putzen/) guide.
+You can find further instructions in the [Bathroom & Toilet](/ratgeber/hausmittel-mythen/) and the [Cleaning the bathroom](/ratgeber/kalk-in-der-dusche/) guide.
 
 ## Briefly summarized
 

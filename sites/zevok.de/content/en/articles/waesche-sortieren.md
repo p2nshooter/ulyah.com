@@ -91,7 +91,7 @@ A drum that is too full washes poorly: the laundry cannot move, the detergent is
 
 You have already completed the most important steps by sorting. These points are added:
 
-- **Do not leave wet laundry lying around.** If damp items sit on top of each other in the drum or laundry basket for hours, color can migrate from one item to the other. Take out the laundry immediately after the end of the program and hang it up. You can read the best way to dry them in the guide [Drying laundry](/ratgeber/waesche-trocknen/).
+- **Do not leave wet laundry lying around.** If damp items sit on top of each other in the drum or laundry basket for hours, color can migrate from one item to the other. Take out the laundry immediately after the end of the program and hang it up. You can read the best way to dry them in the guide [Drying laundry](/ratgeber/pflegesymbole/).
 - **Color detergent for colorful things.** It contains no bleach and is gentle on the colors.
 - **Dye catcher cloths as a supplement.** They absorb dissolved dye from the washing water. They provide protection for mixed loads, but do not replace sorting.
 - **Low temperature and not overloaded.** Both reduce color output.

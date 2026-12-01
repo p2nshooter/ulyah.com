@@ -168,7 +168,7 @@ Immediately after purchase with your cell phone, as long as the writing is still
 
 ### What do I do with old photos and letters?
 
-Personal memoir is its own project, less about deadlines and more about meaning. The guide [Clearing out memorabilia](/ratgeber/erinnerungsstuecke-ausmisten/) describes how to do this carefully.
+Personal memoir is its own project, less about deadlines and more about meaning. The guide [Clearing out memorabilia](/ratgeber/unterlagen-aufbewahren/) describes how to do this carefully.
 
 ### How long do digital files last?
 

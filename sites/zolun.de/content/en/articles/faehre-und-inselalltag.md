@@ -123,4 +123,4 @@ Generally yes, usually for a small fee and with a leash requirement. On some shi
 
 ### Can I get on the ferry with the Germany ticket?
 
-Most island ferries are private connections and are not included in the Germany ticket. Individual ferry and bus connections may be included depending on the region. Check this in advance, for example in the guide [Go on vacation with the Germany ticket] (/reisen/deutschlandticket-im-urlaub/). For more island themes, see [Islands](/themen/inseln/).
+Most island ferries are private connections and are not included in the Germany ticket. Individual ferry and bus connections may be included depending on the region. Check this in advance, for example in the guide [Go on vacation with the Germany ticket] (/reisen/deutschlandticket-im-urlaub/). For more island themes, see [Islands](/reisen/ebbe-und-flut/).

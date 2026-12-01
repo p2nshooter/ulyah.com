@@ -55,14 +55,14 @@ The usual division includes around 20 daily stages between 10 and 23 kilometers.
 
 **Accommodation:** There are plenty of hotels, guesthouses, wineries and holiday apartments. During the grape harvest in September and October and on holiday weekends, accommodation in popular locations sells out quickly. Then book early.
 
-**Luggage:** Several providers organize luggage transport from accommodation to accommodation. Then you hike with a light daypack, which is a great relief given the many climbs. More about planning a multi-day tour can be found in [Plan your first long-distance hike](/ratgeber/erste-fernwanderung-planen/).
+**Luggage:** Several providers organize luggage transport from accommodation to accommodation. Then you hike with a light daypack, which is a great relief given the many climbs. More about planning a multi-day tour can be found in [Plan your first long-distance hike](/ratgeber/wanderschuhe-kaufen/).
 
-**In sections:** Many people hike the Rheinsteig in weekend sections over several years. This is convenient thanks to the good rail connections: park your car at your destination or travel entirely by train, walk the stage, return by train. Tips for this can be found in [Hiking without a car](/ratgeber/wandern-ohne-auto/).
+**In sections:** Many people hike the Rheinsteig in weekend sections over several years. This is convenient thanks to the good rail connections: park your car at your destination or travel entirely by train, walk the stage, return by train. Tips for this can be found in [Hiking without a car](/ratgeber/erste-fernwanderung-planen/).
 
 ## Best season
 
 - **Spring (April to June):** fresh greenery, flowering slopes, pleasant temperatures. Ideal for the steep sections.
-- **Summer:** possible, but it gets very hot in the south-facing vineyards. Start early, take plenty of water with you and read our guide about [heat while hiking](/ratgeber/hitze-beim-wandern/).
+- **Summer:** possible, but it gets very hot in the south-facing vineyards. Start early, take plenty of water with you and read our guide about [heat while hiking](/ratgeber/wandern-ohne-auto/).
 - **Autumn (September to October):** Grape harvest, Federweißer, colorful forests and often clear visibility. The best time, but also the fullest.
 - **Winter:** Individual stages are attractive on dry days. Many restaurants will then be closed and slate paths may be icy.
 
@@ -98,7 +98,7 @@ The section around the Loreley between St. Goarshausen and Kaub is very popular.
 
 ### Can I walk the Rheinsteig with my dog?
 
-Yes, in most sections. You may need to carry small dogs on ladders and very steep steps, and leashes are required in the vineyards. More about this in [Hiking with a dog](/ratgeber/wandern-mit-hund/).
+Yes, in most sections. You may need to carry small dogs on ladders and very steep steps, and leashes are required in the vineyards. More about this in [Hiking with a dog](/ratgeber/hitze-beim-wandern/).
 
 ### Is the Rheinsteig suitable for families with children?
 

@@ -33,7 +33,7 @@ The washing tub is the most important symbol because it reveals three things: wh
 
 On clothing from other countries you sometimes see dots instead of a number in the vat. The same applies here: more points allow for warmer water. If you are unsure about the level, wash in cool water.
 
-By the way, the fact that it only says 30 on a cotton shirt, even though cotton can tolerate hot water, is not a mistake. The label applies to the entire item with color, print, sewing thread, lining and applications. We explain in [Sort laundry correctly](/ratgeber/waesche-sortieren/) which temperature you should choose within the permitted limit and how you sort laundry accordingly.
+By the way, the fact that it only says 30 on a cotton shirt, even though cotton can tolerate hot water, is not a mistake. The label applies to the entire item with color, print, sewing thread, lining and applications. We explain in [Sort laundry correctly](/ratgeber/wolle-und-seide-waschen/) which temperature you should choose within the permitted limit and how you sort laundry accordingly.
 
 ## Bleach: the triangle
 
@@ -43,7 +43,7 @@ The triangle tells you whether and which bleaching agents can be used. This not 
 - **Triangle with two slanted lines:** only oxygen bleach, no chlorine bleach. Oxygen-based stain removers and heavy-duty detergents with bleach are fine.
 - **Crossed out triangle:** no bleach. Then avoid stain removers with oxygen bleach and use a color or mild detergent, as many powdered heavy-duty detergents contain bleach.
 
-On older labels you will sometimes find a triangle with the letters “Cl”. It means chlorine bleach is allowed, crossed out means it is banned. In a normal household, you hardly need chlorine bleach for textiles anyway. It attacks many fibers and agents containing chlorine must never be mixed with acids or cleaners containing ammonia. Find out more on our page [Safety when cleaning](/sicherheit-beim-putzen/).
+On older labels you will sometimes find a triangle with the letters “Cl”. It means chlorine bleach is allowed, crossed out means it is banned. In a normal household, you hardly need chlorine bleach for textiles anyway. It attacks many fibers and agents containing chlorine must never be mixed with acids or cleaners containing ammonia. Find out more on our page [Safety when cleaning](/ratgeber/waesche-sortieren/).
 
 ## Drying: the square
 
@@ -79,7 +79,7 @@ In an iron, dots indicate the highest sole temperature. Most irons have the same
 | Crossed out iron | do not iron | such as parts with coatings, prints or sequins | It's better to leave the creases hanging out |
 | Iron with crossed out lines underneath | iron without steam | sensitive fibers and surfaces | Turn off the steam boost |
 
-With mixed fabrics, you choose the most sensitive fiber, so you iron a shirt made of cotton and polyester with two points. It is best to iron dark and shiny fabrics from the left side to avoid shiny spots. How to iron shirts in a sensible order and which parts don't need ironing can be found in our guide [Ironing made easy](/ratgeber/buegeln/).
+With mixed fabrics, you choose the most sensitive fiber, so you iron a shirt made of cotton and polyester with two points. It is best to iron dark and shiny fabrics from the left side to avoid shiny spots. How to iron shirts in a sensible order and which parts don't need ironing can be found in our guide [Ironing made easy](/sicherheit-beim-putzen/).
 
 ## Professional care: the circle
 
@@ -129,7 +129,7 @@ Many people cut out labels because they scratch. That's understandable, but it m
 - **Overlook lines:** A line under the tub is not decoration. The normal program spins too vigorously and easy-care items crease or warp.
 - ** Heavy-duty detergent if bleaching is prohibited:** The bleach in the powder bleaches colors over time.
 - **Despite the ban on putting it in the dryer:** Shrunken wool is practically impossible to save.
-- **Stain remover without looking at the label:** Before treating a stain, check the bleach and wash symbol. You can find the basic rules in [Remove stains](/ratgeber/flecken-entfernen-grundregeln/).
+- **Stain remover without looking at the label:** Before treating a stain, check the bleach and wash symbol. You can find the basic rules in [Remove stains](/ratgeber/waesche-trocknen/).
 
 ## Frequently asked questions
 

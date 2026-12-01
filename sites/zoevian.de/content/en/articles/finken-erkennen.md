@@ -106,7 +106,7 @@ The most natural finch food grows in the garden: seeds of sunflowers, thistles, 
 
 ### Trees and bushes
 
-Alders and birches attract siskins and redpolls, and beech trees attract bramblings in mast years. Hedges with hawthorn, viburnum and wild roses provide food and nesting places for bullfinches. You can find a list of plants in the guide [Native Shrubs for Birds](/vogelwissen/heimische-straeucher-fuer-voegel/).
+Alders and birches attract siskins and redpolls, and beech trees attract bramblings in mast years. Hedges with hawthorn, viburnum and wild roses provide food and nesting places for bullfinches. You can find a list of plants in the guide [Native Shrubs for Birds](/vogelwissen/futterstelle-hygiene-krankheiten/).
 
 ### Hygiene
 
@@ -116,7 +116,7 @@ Because finches sit at feeding stations for long periods of time and are sociabl
 
 **Why do I see more female chaffinches in winter?** Female chaffinches migrate south more often than males, but birds come to us from the north. The relationship can vary greatly regionally.
 
-**Is the canary a finch?** Yes, the Canary Finch, the wild form of the canary, is a close relative of our Finch. More about this in the guide [Keeping a canary](/vogelwissen/kanarienvogel-halten/).
+**Is the canary a finch?** Yes, the Canary Finch, the wild form of the canary, is a close relative of our Finch. More about this in the guide [Keeping a canary](/vogelwissen/vogelfutter-sorten-welcher-vogel/).
 
 **How ​​do I distinguish greenfinches from greenfinches?** The greenfinch is much larger, stronger and has a thick, light-colored beak. The Girlitz is tiny, dashed and has a short, stubby beak. The guide [Confusion pairs in garden birds] (/vogelwissen/verwechslungspaare-gartenvoegel/) describes other difficult pairs.
 

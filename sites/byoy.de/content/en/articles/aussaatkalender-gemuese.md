@@ -149,7 +149,7 @@ Many vegetables can still be sown a few weeks later, with slightly lower yields.
 
 ### Does the calendar also apply to raised beds?
 
-Yes, raised beds warm up faster in the spring. You can often start there one or two weeks earlier, see [Creating a raised bed](/gartenwissen/hochbeet-anlegen/).
+Yes, raised beds warm up faster in the spring. You can often start there one or two weeks earlier, see [Creating a raised bed](/gartenwissen/keimprobe-und-saatgut-lagern/).
 
 ### Can I sow earlier if spring is mild?
 

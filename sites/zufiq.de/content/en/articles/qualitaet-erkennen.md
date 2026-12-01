@@ -69,7 +69,7 @@ In the kitchen, quality is particularly evident in everyday use:
 
 - **Pots and Pans:** A thick base distributes heat more evenly. Handles should be firmly riveted or welded. Stainless steel and cast iron last a very long time if cared for properly; Coated pans are practical, but the coating wears off over time.
 - **Knives:** A good knife feels balanced in the hand, the blade is firmly connected to the handle, and it can be sharpened.
-- **Little helpers:** It's better to have a few sturdy tools made of metal or wood than a lot of plastic parts that break quickly. How to clear out the kitchen can be found in the guide [Clear out the kitchen](/ratgeber/kueche-ausmisten/).
+- **Little helpers:** It's better to have a few sturdy tools made of metal or wood than a lot of plastic parts that break quickly. How to clear out the kitchen can be found in the guide [Clear out the kitchen](/ratgeber/kleiderschrank-ausmisten/).
 
 ## Electrical appliances: repairability and updates
 
@@ -124,7 +124,7 @@ Even the best product only lasts as long as it is treated well. Wool sweaters ne
 
 **Trust online reviews blindly.** Reviews can be helpful, but are sometimes bought-in or based on the first few weeks of use. Independent tests from consumer organizations are more reliable.
 
-**Buy immediately.** Sleeping on it for a night protects against bad purchases. More about this in the guide [Avoid impulse purchases](/ratgeber/spontankaeufe-vermeiden/).
+**Buy immediately.** Sleeping on it for a night protects against bad purchases. More about this in the guide [Avoid impulse purchases](/ratgeber/reparieren-lassen-statt-neu-kaufen/).
 
 ## Frequently asked questions
 

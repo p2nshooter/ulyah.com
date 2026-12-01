@@ -107,7 +107,7 @@ Similar rules apply to upholstery and mattresses. More about this in the guide [
 | Chlorine bleach on colored items | bleaches the fabric instead of just the stain |
 | Mix several remedies | can be dangerous and damages the fiber |
 
-The guide [Home Remedies Myths Checked](/ratgeber/hausmittel-mythen/) explains which home remedies really help and which don't.
+The guide [Home Remedies Myths Checked](/ratgeber/gallseife/) explains which home remedies really help and which don't.
 
 ## Typical mistakes and how to avoid them
 
@@ -134,7 +134,7 @@ Yes, but only after you have brushed out and rinsed out the coarse dirt. Otherwi
 
 ### What helps with stains on leaves and flowers?
 
-Leaf and flower spots behave similarly to grass spots. Treat them with gall soap and, for colorfast fabrics, with a little alcohol. You should not wipe pollen from lilies wet, but rather carefully dab it with adhesive tape. You can find further instructions in the [Remove stains](/themen/flecken-entfernen/) section.
+Leaf and flower spots behave similarly to grass spots. Treat them with gall soap and, for colorfast fabrics, with a little alcohol. You should not wipe pollen from lilies wet, but rather carefully dab it with adhesive tape. You can find further instructions in the [Remove stains](/ratgeber/waschmittel-dosieren/) section.
 
 ## Briefly summarized
 

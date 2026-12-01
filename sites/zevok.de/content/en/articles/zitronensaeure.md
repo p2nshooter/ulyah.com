@@ -74,7 +74,7 @@ You can find the step-by-step instructions for the kettle and coffee machine in 
 
 ### Around the house
 
-- **Windows:** A little citric acid in window water helps with limescale stains on glass. More technology on this in the guide [Cleaning windows](/ratgeber/fenster-putzen/).
+- **Windows:** A little citric acid in window water helps with limescale stains on glass. More technology on this in the guide [Cleaning windows](/ratgeber/entkalken-wasserkocher-kaffeemaschine/).
 - **Watering cans and flower pot saucers:** White limescale edges can be removed with solution.
 
 ## Where citric acid is harmful
@@ -87,7 +87,7 @@ You can find the step-by-step instructions for the kettle and coffee machine in 
 | Enamel | becomes dull with frequent use | mild cleaners, acid only briefly |
 | Coated or specially refined fittings | Surface can suffer | Manufacturer information |
 
-Also be careful with **steam irons**: Many manufacturers advise against filling acid into the water tank and instead recommend a built-in self-cleaning or anti-limescale function. More about this in the [Ironing](/ratgeber/buegeln/) guide.
+Also be careful with **steam irons**: Many manufacturers advise against filling acid into the water tank and instead recommend a built-in self-cleaning or anti-limescale function. More about this in the [Ironing](/ratgeber/kalk-in-der-dusche/) guide.
 
 ## Citric acid in finished cleaners
 
@@ -95,11 +95,11 @@ Many commercial bathroom and limescale cleaners contain citric acid, often toget
 
 ## Never mix with chlorine
 
-Citric acid is an acid. If it comes into contact with cleaners containing chlorine, such as some toilet cleaners, bleach or mold cleaners, toxic chlorine gas can be produced. Only use one product at a time and rinse thoroughly with water between two products. The most important rules are on our page [Safety when cleaning](/sicherheit-beim-putzen/).
+Citric acid is an acid. If it comes into contact with cleaners containing chlorine, such as some toilet cleaners, bleach or mold cleaners, toxic chlorine gas can be produced. Only use one product at a time and rinse thoroughly with water between two products. The most important rules are on our page [Safety when cleaning](/ratgeber/toilette-reinigen-urinstein/).
 
 ## Lemon juice is not a substitute
 
-Many tips recommend removing limescale with a halved lemon or lemon juice. This only works with very light surfaces. Lemon juice contains significantly less acid than a powder solution, plus sugar, pulp and flavorings. These residues can stick, attract insects and leave stains. Lemon is the better choice for cooking and powder for cleaning. You can find more popular fact-checking tips in the guide [Home Remedy Myths Checked](/ratgeber/hausmittel-mythen/).
+Many tips recommend removing limescale with a halved lemon or lemon juice. This only works with very light surfaces. Lemon juice contains significantly less acid than a powder solution, plus sugar, pulp and flavorings. These residues can stick, attract insects and leave stains. Lemon is the better choice for cooking and powder for cleaning. You can find more popular fact-checking tips in the guide [Home Remedy Myths Checked](/ratgeber/fenster-putzen/).
 
 ## Citric acid or vinegar?
 
@@ -111,7 +111,7 @@ Many tips recommend removing limescale with a halved lemon or lemon juice. This 
 | Storage | Powder dry and long lasting | liquid, long lasting |
 | Material limits | Natural stone, cement joints, aluminum | the same, plus seals in devices |
 
-Both acids dissolve limescale. Citric acid scores points for its smell, vinegar for its availability. A mixture of both brings no advantage. You can read more about vinegar in the guide [Vinegar in the Household](/ratgeber/essig-im-haushalt/).
+Both acids dissolve limescale. Citric acid scores points for its smell, vinegar for its availability. A mixture of both brings no advantage. You can read more about vinegar in the guide [Vinegar in the Household](/ratgeber/buegeln/).
 
 ## Store properly
 
@@ -147,7 +147,7 @@ Short contact usually does not harm silicone. Then rinse the joints thoroughly, 
 
 For light limescale, a few minutes are enough, for shower heads and kettles 30 to 60 minutes, and for urine scale several hours. It is better to repeat the treatment rather than prolong it.
 
-You can find more home remedies and their limitations in the [Home Remedies](/themen/hausmittel/) and in the guide [Soda, Soda and Baking Powder](/ratgeber/natron-soda-backpulver/).
+You can find more home remedies and their limitations in the [Home Remedies](/sicherheit-beim-putzen/) and in the guide [Soda, Soda and Baking Powder](/ratgeber/hausmittel-mythen/).
 
 ## Briefly summarized
 

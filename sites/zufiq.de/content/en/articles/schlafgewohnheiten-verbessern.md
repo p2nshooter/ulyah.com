@@ -73,14 +73,14 @@ Your bedroom should signal one thing above all: this is where you sleep. The les
 | bed | matching mattress and pillows, comfortable bed linen |
 | Okay | little stuff, no workplace in sight |
 
-The last point in particular is often underestimated. A chair full of clothes, piles of unread documents or the clothes horse in view remind the brain of unfinished tasks. A few minutes of tidying up in the evening is worth it. The guide [Fixed Places and Labeling](/ratgeber/feste-plaetze-und-beschriften/) helps prevent the stuff from ending up in the bedroom.
+The last point in particular is often underestimated. A chair full of clothes, piles of unread documents or the clothes horse in view remind the brain of unfinished tasks. A few minutes of tidying up in the evening is worth it. The guide [Fixed Places and Labeling](/ratgeber/handyfreie-zeiten/) helps prevent the stuff from ending up in the bedroom.
 
 ## Calm your head
 
 Many people lie awake not because their body is tired, but because their head cannot switch off. Thoughts about tomorrow's tasks, conversations of the day or worries keep circling and cannot simply be turned off. These methods help many:
 
 - **Write down thoughts.** Before you go to sleep, write down what is bothering you and write down the next small step for each open task. What is written on paper does not have to be recorded in your head.
-- **Plan the next day briefly.** A look at the calendar and a short list of the three most important tasks provide security. The guide [Plan your day realistically](/ratgeber/tag-realistisch-planen/) shows you how to do this.
+- **Plan the next day briefly.** A look at the calendar and a short list of the three most important tasks provide security. The guide [Plan your day realistically](/ratgeber/feste-plaetze-und-beschriften/) shows you how to do this.
 - **Relaxation exercises.** Calm, slow breathing, progressive muscle relaxation or a body scan help many people to switch off. It's important to practice regularly, not just on bad nights.
 - **A fixed evening ritual.** Over time, the same routine, such as making tea, brushing your teeth, reading a few pages, becomes a signal: now it's time to sleep.
 
@@ -96,7 +96,7 @@ A short nap during the day can help, but it shouldn't be too long or too late in
 
 Regular exercise promotes deeper sleep. This doesn't have to be competitive sport: walks, cycling, gardening or climbing stairs count. However, intensive training right before bed is too stimulating for some. Try out what suits you.
 
-The rest of the day also affects the night. If you're under pressure all day, don't take breaks, and take your work into your living room in the evening, it's hard to relax. Clear boundaries after work, a realistic daily plan and the occasional [saying no](/ratgeber/nein-sagen-lernen/) to additional obligations are therefore also sleep hygiene.
+The rest of the day also affects the night. If you're under pressure all day, don't take breaks, and take your work into your living room in the evening, it's hard to relax. Clear boundaries after work, a realistic daily plan and the occasional [saying no](/ratgeber/tag-realistisch-planen/) to additional obligations are therefore also sleep hygiene.
 
 ## A four-week plan for better nights
 
@@ -107,7 +107,7 @@ Changing everything at once is overwhelming. Make one change per week:
 3. **Week three: Caffeine and dinner.** Avoid caffeine starting in the early afternoon and eat lighter in the evening.
 4. **Week four: Bedroom and ritual.** Tidy up the bedroom, provide darkness and cool air, and establish a short, consistent evening ritual.
 
-During this time, keep a simple sleep diary: when did you go to bed, when did you get up, how rested do you feel on a scale of one to five? After four weeks you will see which changes have had the most effect on you. A [habit tracker](/ratgeber/gewohnheits-tracker/) can help you stick with it.
+During this time, keep a simple sleep diary: when did you go to bed, when did you get up, how rested do you feel on a scale of one to five? After four weeks you will see which changes have had the most effect on you. A [habit tracker](/ratgeber/nein-sagen-lernen/) can help you stick with it.
 
 ## When you should seek medical advice
 

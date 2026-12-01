@@ -92,7 +92,7 @@ Even outside of your own kitchen, you don't have to go without good tea. **Tea b
 
 - **Gaiwan and fairness pot** for Gongfu Cha.
 - **Kyusu**, a Japanese side handle jug with a fine sieve, ideal for Sencha.
-- **Chasen** and **Chawan** for Matcha, see [Preparing Matcha](/ratgeber/matcha-zubereiten/).
+- **Chasen** and **Chawan** for Matcha, see [Preparing Matcha](/ratgeber/entkalken-kaffeemaschine-wasserkocher/).
 - **Samovar** for Russian tea, with a concentrate that is diluted with hot water.
 - **Turkish double pot**, Çaydanlık, with water at the bottom and strong tea at the top.
 - **Tea cards or notebook** to record teas, quantities and impressions.
@@ -113,7 +113,7 @@ Only with unglazed clay. Porcelain and glass are neutral and can be used for all
 
 ### Are tea bags worse than loose tea?
 
-Tea bags usually contain finely broken tea that steeps quickly and powerfully. They are practical for milk tea and on the go. For fine teas with large leaves, loose tea is usually the better choice. How to store tea can be found in [Store coffee and tea properly](/ratgeber/kaffee-und-tee-lagern/).
+Tea bags usually contain finely broken tea that steeps quickly and powerfully. They are practical for milk tea and on the go. For fine teas with large leaves, loose tea is usually the better choice. How to store tea can be found in [Store coffee and tea properly](/ratgeber/matcha-zubereiten/).
 
 ### What is a tea cozy and does it harm the tea?
 

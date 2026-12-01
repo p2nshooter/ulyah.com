@@ -57,7 +57,7 @@ This is how you read it:
 
 On many North Sea beaches, swimming is most pleasant around high water. Then the water reaches the beach and you don't have to walk far. When the tide is low, the sea is so far out in some places that swimming is hardly possible. On the western beaches of the islands such as Sylt, Amrum or Borkum, the water is often still accessible even at low tide, but there is more surf and current there.
 
-It becomes dangerous if you swim far out when the water is receding or stand on a sandbank when the water is coming up. The guide [Swimming safely in the North and Baltic Seas] (/reisen/sicher-baden-am-meer/) explains how you can recognize currents and behave correctly. And what you should know about beach sections, beach chairs and tourist tax can be found in [Beach chair, tourist tax and beach sections](/reisen/strandkorb-und-kurtaxe/).
+It becomes dangerous if you swim far out when the water is receding or stand on a sandbank when the water is coming up. The guide [Swimming safely in the North and Baltic Seas] (/reisen/sicher-baden-am-meer/) explains how you can recognize currents and behave correctly. And what you should know about beach sections, beach chairs and tourist tax can be found in [Beach chair, tourist tax and beach sections](/reisen/sicher-baden-am-meer/).
 
 ## The Wadden Sea: World natural heritage on your doorstep
 
@@ -88,13 +88,13 @@ For many people, a mudflat hike is part of their North Sea holiday. Walking bare
 
 ## The tides and ferry traffic
 
-For some islands the tides determine the timetable. The ferries to islands like Juist, Baltrum or Spiekeroog run depending on the tide, i.e. only at certain times around high water. The departure times change daily. Therefore, plan your arrival according to the shipping company's timetable, not according to your desired time. Other islands such as Norderney or Borkum have more tidal connections. The guide [Taking the ferry to the island](/reisen/faehre-und-inselalltag/) explains more about this.
+For some islands the tides determine the timetable. The ferries to islands like Juist, Baltrum or Spiekeroog run depending on the tide, i.e. only at certain times around high water. The departure times change daily. Therefore, plan your arrival according to the shipping company's timetable, not according to your desired time. Other islands such as Norderney or Borkum have more tidal connections. The guide [Taking the ferry to the island](/reisen/strandkorb-und-kurtaxe/) explains more about this.
 
 ## And the Baltic Sea?
 
 On the Baltic Sea, tides play practically no role in everyday life. The Baltic Sea is an almost closed sea with a narrow connection to the North Sea, the tidal waves hardly get in. The tidal range on the German Baltic Sea coast is only a few centimeters.
 
-Nevertheless, the water level on the Baltic Sea can change significantly due to wind. If it blows strongly from one direction for a long time, it pushes the water towards or away from a coast. Strong north-easterly or easterly storms can cause storm flooding on the German Baltic Sea coast. If you are looking for a comparison between the two seas, you will find it in the guide [North Sea or Baltic Sea?](/reisen/nordsee-oder-ostsee/).
+Nevertheless, the water level on the Baltic Sea can change significantly due to wind. If it blows strongly from one direction for a long time, it pushes the water towards or away from a coast. Strong north-easterly or easterly storms can cause storm flooding on the German Baltic Sea coast. If you are looking for a comparison between the two seas, you will find it in the guide [North Sea or Baltic Sea?](/reisen/seehunde-und-zugvoegel/).
 
 ## Typical mistakes and how to avoid them
 
@@ -116,4 +116,4 @@ Yes, guided family mudflat hikes are very popular and an experience for children
 
 ### Are there also mudflat hikes on the Baltic Sea?
 
-No, there is no Wadden Sea with regularly dry areas on the Baltic Sea. Steep coasts, bays and long sandy beaches are typical there. You can find out more about both coasts at [North Sea & Baltic Sea](/themen/nordsee-und-ostsee/).
+No, there is no Wadden Sea with regularly dry areas on the Baltic Sea. Steep coasts, bays and long sandy beaches are typical there. You can find out more about both coasts at [North Sea & Baltic Sea](/reisen/faehre-und-inselalltag/).

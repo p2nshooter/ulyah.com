@@ -71,7 +71,7 @@ Nematodes, microscopic roundworms that are spread with the irrigation water, can
 
 ### Renew earth
 
-Because many thrips pupate in the soil, it can help to remove the top layer of soil and replace it with fresh soil or repot the plant entirely. That alone is not enough, but it supports the other measures. The guide [repotting houseplants](/ratgeber/umtopfen-anleitung/) shows how to repot.
+Because many thrips pupate in the soil, it can help to remove the top layer of soil and replace it with fresh soil or repot the plant entirely. That alone is not enough, but it supports the other measures. The guide [repotting houseplants](/ratgeber/spinnmilben-bekaempfen/) shows how to repot.
 
 ## A treatment plan for four to six weeks
 
@@ -88,7 +88,7 @@ Old, silvery spots no longer disappear, even if the thrips are long gone. It is 
 - **Quarantine for new additions:** Place new plants separately for two to three weeks and check them several times with a magnifying glass.
 - **Cut flowers note:** Bouquets can bring thrips. Do not place them directly next to sensitive houseplants.
 - **Check regularly:** A quick look at the undersides of leaves and new shoots when watering is often enough to detect an infestation early.
-- **Humidity:** Thrips reproduce particularly well in warm, dry air. A slightly higher humidity helps preventatively. See [Humidity for Houseplants](/ratgeber/luftfeuchtigkeit-fuer-zimmerpflanzen/).
+- **Humidity:** Thrips reproduce particularly well in warm, dry air. A slightly higher humidity helps preventatively. See [Humidity for Houseplants](/ratgeber/umtopfen-anleitung/).
 - **Shower occasionally:** A lukewarm shower every few months removes dust and many pests before they spread.
 - **Summer Outdoors:** Thoroughly inspect plants that were outside in the summer before putting them away in the fall.
 

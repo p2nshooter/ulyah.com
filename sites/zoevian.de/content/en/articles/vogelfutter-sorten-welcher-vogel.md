@@ -120,7 +120,7 @@ If you want to specifically attract certain birds, these preferences will help:
 - **Autumn:** Start with sunflower seeds and soft food, leave fallen fruit lying around, do not harvest berry bushes.
 - **Winter:** Energy-rich food such as fatty food, sunflower seeds and peanuts in the dispenser. Offer a little more on frosty days.
 - **Spring:** If you continue to feed, avoid whole nuts and large pieces and instead offer peeled kernels and insect food.
-- **Summer:** If at all, small amounts of no fatty food, but fresh water every day. You can find the arguments for summer feeding in the guide [All-season feeding: pros and cons](/vogelwissen/ganzjahresfuetterung-pro-und-contra/).
+- **Summer:** If at all, small amounts of no fatty food, but fresh water every day. You can find the arguments for summer feeding in the guide [All-season feeding: pros and cons](/vogelwissen/fettfutter-meisenknoedel-selber-machen/).
 
 ## What doesn't belong in the food
 
@@ -158,7 +158,7 @@ The guide [mistakes when feeding birds] (/vogelwissen/fehler-beim-vogelfuettern/
 | Feeding table or floor bowl | Soft food, oatmeal, fruit, raisins |
 | Bird feeder | Grains and mixed feed, only in daily quantities |
 
-The guides [Feeding birds correctly](/vogelwissen/voegel-fuettern-grundlagen/) and [Keeping the feeding place clean](/vogelwissen/futterstelle-hygiene-krankheiten/) describe how to set up the feeding place and keep it clean.
+The guides [Feeding birds correctly](/vogelwissen/heimische-straeucher-fuer-voegel/) and [Keeping the feeding place clean](/vogelwissen/ganzjahresfuetterung-pro-und-contra/) describe how to set up the feeding place and keep it clean.
 
 ## How much does good food cost?
 

@@ -94,9 +94,9 @@ Usedom from Peenemünde to Ahlbeck is about as long as an hour's drive without t
 
 **By train:** The Usedomer Bäderbahn runs from the mainland via Wolgast to the island and connects the seaside resorts to Świnoujście. There is a connection to the long-distance transport network in Züssow, among others. The Deutschlandticket is valid for regional transport. How you can plan your vacation can be found in the guide [Go on vacation with the Germany ticket] (/reisen/deutschlandticket-im-urlaub/).
 
-**By bike:** The Baltic Sea coastal cycle path leads across the island, as well as cycle paths through the Achterland and around the Achterwasser. Many paths are flat, but there are also hills in the hinterland. You can rent bikes and e-bikes in all major towns. More about this in the guide [Bicycle on Vacation](/reisen/fahrrad-im-urlaub/).
+**By bike:** The Baltic Sea coastal cycle path leads across the island, as well as cycle paths through the Achterland and around the Achterwasser. Many paths are flat, but there are also hills in the hinterland. You can rent bikes and e-bikes in all major towns. More about this in the guide [Bicycle on Vacation](/reisen/ferienwohnung-buchen/).
 
-**On site:** A spa tax is charged in the seaside resorts, which you usually pay through your accommodation. The spa card often offers discounts at events or on local transport. The guide [beach chair and tourist tax](/reisen/strandkorb-und-kurtaxe/) explains what the tourist tax and beach chair are all about.
+**On site:** A spa tax is charged in the seaside resorts, which you usually pay through your accommodation. The spa card often offers discounts at events or on local transport. The guide [beach chair and tourist tax](/reisen/deutschlandticket-im-urlaub/) explains what the tourist tax and beach chair are all about.
 
 ## Travel time and weather
 
@@ -106,11 +106,11 @@ Usedom is considered one of the sunniest regions in Germany. That doesn't change
 - **May and September** are often the most pleasant months: long days, less busy, good conditions for cycling.
 - **Autumn and winter** belong to walkers. The promenade during storms, amber searches after storms and empty beaches have their own charm. Many hotels in the Imperial Baths are open all year round.
 
-You can find out more about seasons, holiday times and weather throughout Germany in the guide [Best travel time for vacation in Germany](/reisen/beste-reisezeit/).
+You can find out more about seasons, holiday times and weather throughout Germany in the guide [Best travel time for vacation in Germany](/reisen/fahrrad-im-urlaub/).
 
 ## Bathe safely
 
-The beaches on the outer coast are mostly flat, but there are still currents, especially in onshore winds and near the groynes. Swim in patrolled areas, pay attention to the lifeguard flags and get out of the water immediately in the event of a thunderstorm. Children should always stay within reach of an adult in the water. The most important rules are summarized in the guide [Swimming safely by the sea](/reisen/sicher-baden-am-meer/).
+The beaches on the outer coast are mostly flat, but there are still currents, especially in onshore winds and near the groynes. Swim in patrolled areas, pay attention to the lifeguard flags and get out of the water immediately in the event of a thunderstorm. Children should always stay within reach of an adult in the water. The most important rules are summarized in the guide [Swimming safely by the sea](/reisen/strandkorb-und-kurtaxe/).
 
 ## Typical mistakes and how to avoid them
 
@@ -124,7 +124,7 @@ The beaches on the outer coast are mostly flat, but there are still currents, es
 
 ### Is Usedom or Rügen nicer?
 
-That depends on what you're looking for. Usedom has the longer, continuous sandy beach and the famous promenade of the Imperial Baths. Rügen is larger, has more diverse landscapes and has a unique natural experience with the chalk cliffs. The guide [Plan a Rügen vacation](/reisen/ruegen/) gives an overview of Rügen.
+That depends on what you're looking for. Usedom has the longer, continuous sandy beach and the famous promenade of the Imperial Baths. Rügen is larger, has more diverse landscapes and has a unique natural experience with the chalk cliffs. The guide [Plan a Rügen vacation](/reisen/beste-reisezeit/) gives an overview of Rügen.
 
 ### Do you need a car on Usedom?
 
@@ -132,4 +132,4 @@ Not necessarily. The Bäderbahn connects most seaside resorts, as well as buses 
 
 ### Is Usedom suitable for families with children?
 
-Yes. Flat, wide sandy beaches, many holiday apartments and campsites as well as excursion destinations for rainy days make the island family-friendly. The amber baths are particularly relaxing. Further tips can be found in the guide [Holiday in Germany with children] (/reisen/urlaub-mit-kindern/). You can find more islands under [Islands](/themen/inseln/).
+Yes. Flat, wide sandy beaches, many holiday apartments and campsites as well as excursion destinations for rainy days make the island family-friendly. The amber baths are particularly relaxing. Further tips can be found in the guide [Holiday in Germany with children] (/reisen/urlaub-mit-kindern/). You can find more islands under [Islands](/reisen/sicher-baden-am-meer/).

@@ -100,7 +100,7 @@ Early light is best for photographing stones and reliefs. Tripods, large stabili
 
 ## Sacred places and living towns
 
-Many of these sites are not just ruins: they remain sacred places for indigenous peoples today. The Lost City, for example, is in the territory of towns in the Sierra Nevada de Santa Marta, which close it to visitors at certain times of the year. Respect the ceremonies, community instructions and access restrictions. The guide on [community tourism and cultural respect](/bitacora/turismo-comunitario-y-respeto-cultural/) expands on these ideas.
+Many of these sites are not just ruins: they remain sacred places for indigenous peoples today. The Lost City, for example, is in the territory of towns in the Sierra Nevada de Santa Marta, which close it to visitors at certain times of the year. Respect the ceremonies, community instructions and access restrictions. The guide on [community tourism and cultural respect](/bitacora/mal-de-altura-soroche/) expands on these ideas.
 
 ## Astronomical phenomena and crowds
 
@@ -137,7 +137,7 @@ The dry season offers firmer trails and clearer skies, but also more visitors. T
 
 For the largest ones, like Tikal or Teotihuacan, at least half a day; many people dedicate a full day. For smaller sites, two or three hours may be enough.
 
-More urban and cultural guides in the [Cities and culture](/destinos/ciudades-y-cultura/) section, such as [architecture for travelers](/bitacora/arquitectura-para-viajeros/).
+More urban and cultural guides in the [Cities and culture](/bitacora/turismo-comunitario-y-respeto-cultural/) section, such as [architecture for travelers](/destinos/ciudades-y-cultura/).
 
 ## In summary
 

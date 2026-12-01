@@ -58,7 +58,7 @@ Fehmarn is also a destination for sailors: there are harbors in Burgtiefe, Orth 
 
 ## Nature, birds and lighthouses
 
-On the west coast is the **Wallnau Water Bird Reserve**, a protected area with ponds, meadows and observation stands. Thousands of migratory birds rest here in spring and autumn, and numerous species breed in summer. A visitor center explains what you see. Binoculars are worth it. If you are interested in bird migration on the coast, also read the guide [Seals and Migratory Birds](/reisen/seehunde-und-zugvoegel/).
+On the west coast is the **Wallnau Water Bird Reserve**, a protected area with ponds, meadows and observation stands. Thousands of migratory birds rest here in spring and autumn, and numerous species breed in summer. A visitor center explains what you see. Binoculars are worth it. If you are interested in bird migration on the coast, also read the guide [Seals and Migratory Birds](/reisen/sicher-baden-am-meer/).
 
 Fehmarn has several **lighthouses** that are among the most beautiful photo motifs on the island: Flügge in the southwest, Marienleuchte in the north, Westermarkelsdorf in the northwest and Staberhuk in the southeast. The Flügge lighthouse can be climbed at certain times and offers a wide view over the island and the sound. A bike ride from lighthouse to lighthouse is a nice day plan.
 
@@ -93,7 +93,7 @@ On Fehmarn there are many holiday apartments on farms, campsites right on the wa
 
 **By train:** Regional trains run from Lübeck towards Fehmarn. Due to the construction work in connection with the Fehmarnbelt crossing, there are frequent closures and replacement bus services on the route. Therefore, check the current connection shortly before your trip. The Germany ticket is valid for regional transport, more information can be found in the guide [Go on vacation with the Germany ticket] (/reisen/deutschlandticket-im-urlaub/).
 
-**By bike:** The island is flat and has a good network of cycle paths and quiet country roads. The headwind is the only real climb. Plan tours so that you drive home with a tailwind. On the mainland opposite, the Baltic Sea cycle path continues towards Heiligenhafen and the Bay of Lübeck. Tips on rental bikes and luggage can be found in the guide [Bicycle on Vacation](/reisen/fahrrad-im-urlaub/).
+**By bike:** The island is flat and has a good network of cycle paths and quiet country roads. The headwind is the only real climb. Plan tours so that you drive home with a tailwind. On the mainland opposite, the Baltic Sea cycle path continues towards Heiligenhafen and the Bay of Lübeck. Tips on rental bikes and luggage can be found in the guide [Bicycle on Vacation](/reisen/seehunde-und-zugvoegel/).
 
 **On site:** A spa tax is charged for the beach and promenade, usually through the accommodation. You can rent beach chairs on the managed beaches on a daily or weekly basis. Background information in the guide [beach chair and tourist tax] (/reisen/strandkorb-und-kurtaxe/).
 
@@ -115,7 +115,7 @@ More about this in the guide [Best travel time for a vacation in Germany] (/reis
 - **Explore the castle.** Cafes, small museums and shops fill a rainy day well.
 - **Drive to the mainland.** Heiligenhafen with its pier and harbor is right behind the bridge.
 
-You can find more ideas in the guide [Rainy days on vacation](/reisen/regentage-im-urlaub/).
+You can find more ideas in the guide [Rainy days on vacation](/reisen/hotel-pension-ferienwohnung/).
 
 ## Typical mistakes and how to avoid them
 
@@ -137,4 +137,4 @@ Three to four days are enough for a first impression. If you want to learn to su
 
 ### Can you go on holiday on Fehmarn without a car?
 
-Yes, if you live in Burg or on the south beach. You can get around easily by bike, bus and occasional taxi rides. If you're traveling by train, you should check the current connections due to the construction work. You can find more islands under [Islands](/themen/inseln/).
+Yes, if you live in Burg or on the south beach. You can get around easily by bike, bus and occasional taxi rides. If you're traveling by train, you should check the current connections due to the construction work. You can find more islands under [Islands](/reisen/deutschlandticket-im-urlaub/).

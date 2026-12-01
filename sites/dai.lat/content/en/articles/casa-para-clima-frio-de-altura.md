@@ -48,7 +48,7 @@ The hot air rises, and a large part of the heat is lost through the ceiling. An 
 - **Double hermetic glass**, known in different countries as thermopanel or DVH, greatly reduces losses and condensation on the glass.
 - **Frames with good closure:** Aluminum frames without thermal bridge break cool down a lot and condense water.
 - **Seals** on doors and windows to cut off cold air currents.
-- **Thick curtains** that close at dusk and open on sunny mornings. More ideas in the [curtains, textiles and rugs](/articulos/cortinas-textiles-y-alfombras/) guide.
+- **Thick curtains** that close at dusk and open on sunny mornings. More ideas in the [curtains, textiles and rugs](/articulos/adobe-y-construccion-con-tierra/) guide.
 
 ### Walls and floors
 
@@ -69,7 +69,7 @@ Cold, closed houses accumulate moisture: from people, the kitchen, showers, and 
 - **Do not dry clothes inside** without ventilation.
 - **Maintain a stable temperature,** even if it is moderate, so that the walls do not get so cold.
 
-The guide on [damp in walls](/articulos/humedad-en-paredes-causas-y-soluciones/) explains how to distinguish condensation from other causes.
+The guide on [damp in walls](/articulos/aislamiento-termico-del-techo/) explains how to distinguish condensation from other causes.
 
 ## 6. Warm up safely
 
@@ -114,7 +114,7 @@ In cold climates, yes: it reduces heat loss, condensation on the glass and noise
 
 Electrical ones in good condition, such as heat pumps or electric radiators, and combustion appliances with gas outlet to the outside, installed by authorized personnel and with carbon monoxide detectors.
 
-If you live in the opposite climate, check out the guide on the [hot and humid climate house](/articulos/casa-para-clima-calido-humedo/). More guides in the [Architecture and houses] section (/temas/arquitectura-y-casas/).
+If you live in the opposite climate, check out the guide on the [hot and humid climate house](/articulos/cortinas-textiles-y-alfombras/). More guides in the [Architecture and houses] section (/temas/arquitectura-y-casas/).
 
 ## In summary
 

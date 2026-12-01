@@ -94,7 +94,7 @@ None is better in all cases. A ring cast with good technique and good finish can
 - **Assess the weight:** a piece that is very light for its size may have walls that are too thin.
 - **Look for the contrast** with the metal law and the manufacturer's mark.
 
-The guarantees and rights you have when purchasing are explained in the guide on [buying jewelry in Spain](/es/comprar-joyas-en-espana/).
+The guarantees and rights you have when purchasing are explained in the guide on [buying jewelry in Spain](/es/contrastes-y-marcas-de-garantia/).
 
 ## Safety for fans
 
@@ -126,7 +126,7 @@ Yes. The usual thing is to print the model in castable resin and cast it later. 
 
 Due to trapped gases, inadequate temperatures or poorly controlled contraction during metal solidification.
 
-More guides on jewelry techniques in the section [Carving and jewelry](/es/seccion/talla-y-joyeria/), such as the one dedicated to [Spanish filigree](/es/filigrana-espanola/).
+More guides on jewelry techniques in the section [Carving and jewelry](/es/comprar-joyas-en-espana/), such as the one dedicated to [Spanish filigree](/es/seccion/talla-y-joyeria/).
 
 ## In summary
 

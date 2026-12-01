@@ -144,4 +144,4 @@ When you arrive, ask if there is a drying room, clothes rack or dryer. Shoes dry
 
 ### Does a rainy day cost a lot of money?
 
-Thermal baths and large leisure pools are not cheap, but museums, churches, walks and games days are hardly. There are often discounts with guest cards. Tips for cost planning in the guide [Plan your holiday budget honestly] (/reisen/urlaubsbudget-planen/). For more planning topics, see [Travel Planning](/themen/reiseplanung/).
+Thermal baths and large leisure pools are not cheap, but museums, churches, walks and games days are hardly. There are often discounts with guest cards. Tips for cost planning in the guide [Plan your holiday budget honestly] (/reisen/urlaubsbudget-planen/). For more planning topics, see [Travel Planning](/reisen/urlaub-mit-kindern/).

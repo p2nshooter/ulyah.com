@@ -61,7 +61,7 @@ When wet, joints look darker than they actually are. Only assess the result when
 
 **Limescale edges on joints in the shower:** An acidic cleaner helps here, but only for a short time. Moisten the joints with water beforehand so that they absorb less acid, and then rinse thoroughly. More about this in the guide [Removing limescale in the shower] (/ratgeber/kalk-in-der-dusche/).
 
-**Commercially available joint cleaner:** There are special cleaners for cement joints. Read the label carefully as some contain acid and others contain chlorine. Products containing chlorine bleach strongly, can lighten colored joints and should never be mixed with acidic cleaners. The rules for this can be found on our page [Safety when cleaning](/sicherheit-beim-putzen/).
+**Commercially available joint cleaner:** There are special cleaners for cement joints. Read the label carefully as some contain acid and others contain chlorine. Products containing chlorine bleach strongly, can lighten colored joints and should never be mixed with acidic cleaners. The rules for this can be found on our page [Safety when cleaning](/ratgeber/natron-soda-backpulver/).
 
 ## Maintain silicone joints
 
@@ -83,7 +83,7 @@ If the mold comes back after a short time or affects larger areas, the cause lie
 
 - **Peel off after showering:** Water that runs off tiles and grout cannot form edges.
 - **Ventilate well:** The faster the bathroom dries, the less chance there is of mold and dirt.
-- **Use a little water when mopping:** Dirty mopping water ends up in the joints on the floor. Wring out the mop well and change the water in a timely manner. More about this in the guide [Mopping the floor](/ratgeber/boden-wischen/).
+- **Use a little water when mopping:** Dirty mopping water ends up in the joints on the floor. Wring out the mop well and change the water in a timely manner. More about this in the guide [Mopping the floor](/ratgeber/kalk-in-der-dusche/).
 - **Impregnate joints:** After thorough cleaning and complete drying, you can apply joint waterproofing. It makes the surface less absorbent. Depending on the product, it must be renewed regularly.
 - **Wipe away splashes immediately:** Grease, coffee and toothpaste are less likely to penetrate fresh stains.
 
@@ -119,17 +119,17 @@ If you wipe the joints regularly, a single round of baking soda paste is often e
 
 ### Does toothpaste help against gray joints?
 
-Toothpaste contains fine cleaning agents and can loosen slight discoloration. However, it is more expensive and no more effective than a simple baking soda paste. You can find out more about popular home remedies and what they really do in the guide [Home Remedies Myths Checked](/ratgeber/hausmittel-mythen/).
+Toothpaste contains fine cleaning agents and can loosen slight discoloration. However, it is more expensive and no more effective than a simple baking soda paste. You can find out more about popular home remedies and what they really do in the guide [Home Remedies Myths Checked](/sicherheit-beim-putzen/).
 
 ### How often should I thoroughly clean grout lines?
 
-In the shower every one to two months, on the floor and on kitchen walls about every three months. When cleaning the bathroom once a week, it is sufficient to wipe the joints. The guide [Cleaning the bathroom](/ratgeber/bad-putzen/) explains how to clean the entire bathroom in a sensible order.
+In the shower every one to two months, on the floor and on kitchen walls about every three months. When cleaning the bathroom once a week, it is sufficient to wipe the joints. The guide [Cleaning the bathroom](/ratgeber/schimmel-im-bad/) explains how to clean the entire bathroom in a sensible order.
 
 ### Why do my grout lines quickly turn gray again after cleaning?
 
 Most of the time the surface has become rough, for example due to scrubbing too hard or frequent acid, or too much dirty water remains on the floor when mopping. Impregnation after cleaning and less water when wiping will help.
 
-You can find further instructions in the [Bath & Toilet](/themen/bad-und-wc/) section.
+You can find further instructions in the [Bath & Toilet](/ratgeber/boden-wischen/) section.
 
 ## Briefly summarized
 

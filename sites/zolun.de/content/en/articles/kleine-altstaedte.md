@@ -78,7 +78,7 @@ The three cities are close to each other and can easily be combined to form a to
 
 ## Arrival and parking
 
-Many small old towns have a train station or are on a regional train line. From there it is usually a short walk to the center. With the Germany ticket you can visit several cities one after the other. More about this in the guide [Go on vacation with the Germany ticket](/reisen/deutschlandticket-im-urlaub/).
+Many small old towns have a train station or are on a regional train line. From there it is usually a short walk to the center. With the Germany ticket you can visit several cities one after the other. More about this in the guide [Go on vacation with the Germany ticket](/reisen/ostseekueste-regionen/).
 
 If you come by car, you usually park in signposted parking spaces in front of the city wall. You are often only allowed to go into the old town itself for loading and unloading if your hotel is there. Ask beforehand where you can park.
 
@@ -90,7 +90,7 @@ A room in an old half-timbered house or an inn on the market square is part of t
 - **Bells ringing.** Nearby churches may ring early in the morning.
 - **Small rooms.** Historic homes have low ceilings and sloping floors, which is part of the charm.
 
-The guide compares which type of accommodation suits your trip [hotel, guesthouse, holiday apartment or farm?](/reisen/hotel-pension-ferienwohnung/).
+The guide compares which type of accommodation suits your trip [hotel, guesthouse, holiday apartment or farm?](/reisen/deutschlandticket-im-urlaub/).
 
 ## Small old towns with children
 
@@ -127,4 +127,4 @@ Two to three hours are enough for a tour. If you want to visit museums, eat well
 
 ### Can several cities be combined into one tour?
 
-Yes. The Romantic Road with Rothenburg and Dinkelsbühl, a Harz tour with Quedlinburg, Wernigerode and Goslar or the Baltic Sea coast with Wismar and Stralsund are popular. How to plan such trips can be found in the guide [Plan a city weekend] (/reisen/staedtewochenende-planen/). You can find more cities under [City Trips](/themen/staedtereisen/).
+Yes. The Romantic Road with Rothenburg and Dinkelsbühl, a Harz tour with Quedlinburg, Wernigerode and Goslar or the Baltic Sea coast with Wismar and Stralsund are popular. How to plan such trips can be found in the guide [Plan a city weekend] (/reisen/staedtewochenende-planen/). You can find more cities under [City Trips](/reisen/hotel-pension-ferienwohnung/).

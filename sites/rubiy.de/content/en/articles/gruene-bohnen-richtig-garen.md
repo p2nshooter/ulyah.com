@@ -79,7 +79,7 @@ Bacon beans look festive and are still quick to make. Cook 400 grams of princess
 
 ## Pears, beans and bacon
 
-The North German summer dish combines sweetness, salt and acidity. A piece of streaky bacon is cooked in water for about 30 minutes. Then add runner beans in pieces and whole, small cooking pears, seasoned with savory, salt and pepper. Everything cooks together for another 20 minutes until the beans and pears are soft. There are also boiled potatoes. At the end, the broth is lightly thickened with a little flour butter. If you don't eat bacon, use smoked tofu and a strong [vegetable broth](/kueche/gemuesebruehe-selbst-kochen/).
+The North German summer dish combines sweetness, salt and acidity. A piece of streaky bacon is cooked in water for about 30 minutes. Then add runner beans in pieces and whole, small cooking pears, seasoned with savory, salt and pepper. Everything cooks together for another 20 minutes until the beans and pears are soft. There are also boiled potatoes. At the end, the broth is lightly thickened with a little flour butter. If you don't eat bacon, use smoked tofu and a strong [vegetable broth](/kueche/gemuese-einfrieren-und-blanchieren/).
 
 ## Sour beans: stock the Baden way
 

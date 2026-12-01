@@ -105,9 +105,9 @@ Observation recording platforms allow anyone to contribute their bird lists to d
 ## Health and safety
 
 - **Altitude:** in places like the Colca Canyon or the highland lagoons, acclimatize beforehand, as we explain in the guide on [altitude sickness] (/bitacora/mal-de-altura-soroche/).
-- **Jungle:** use repellent, long clothing and closed shoes, as we explain in the guide on [traveling to the Amazon](/bitacora/viajar-a-la-amazonia/).
+- **Jungle:** use repellent, long clothing and closed shoes, as we explain in the guide on [traveling to the Amazon](/bitacora/mal-de-altura-soroche/).
 - **Departures at dawn:** bring a headlamp and notify your accommodation of your route.
-- **Trails:** Follow the guidelines in the guide on [safe hiking in parks](/bitacora/senderismo-seguro-en-parques/).
+- **Trails:** Follow the guidelines in the guide on [safe hiking in parks](/bitacora/viajar-a-la-amazonia/).
 
 ## Frequent errors
 
@@ -136,7 +136,7 @@ Yes, especially the common species. But a local guide will help you find difficu
 
 Yes. With suitable binoculars and short outings, children usually have a lot of fun looking for hummingbirds, parrots or toucans.
 
-More nature guides in the section [Mountains and nature](/destinos/montanas-y-naturaleza/), and for the birds of shade coffee plantations, the guide on [coffee routes](/bitacora/rutas-del-cafe/).
+More nature guides in the section [Mountains and nature](/bitacora/senderismo-seguro-en-parques/), and for the birds of shade coffee plantations, the guide on [coffee routes](/destinos/montanas-y-naturaleza/).
 
 ## In summary
 

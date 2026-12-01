@@ -95,9 +95,9 @@ Discard a jar if the lid is bulging, the brew foams, becomes slimy, or the cucum
 
 ## Variants: Salted cucumbers and mustard cucumbers
 
-**Salted cucumbers** do not become sour with vinegar, but rather through lactic acid fermentation, similar to [sauerkraut](/kueche/sauerkraut-selbst-machen/). The cucumbers lie in a brine with dill, garlic and horseradish with around 40 to 60 grams of salt per liter of water and ferment at room temperature for one to two weeks. They taste fresher and milder, but only last a few weeks in the refrigerator.
+**Salted cucumbers** do not become sour with vinegar, but rather through lactic acid fermentation, similar to [sauerkraut](/kueche/einkochen-grundlagen/). The cucumbers lie in a brine with dill, garlic and horseradish with around 40 to 60 grams of salt per liter of water and ferment at room temperature for one to two weeks. They taste fresher and milder, but only last a few weeks in the refrigerator.
 
-**Mustard cucumbers** are made from large braised cucumbers: peel them, halve them lengthwise, remove the seeds, cut them into pieces, salt them overnight and pickle them with a sweet and sour broth containing lots of mustard seeds. What else you can cook with fresh braised cucumbers can be found in our article about [cucumber salad and braised cucumbers](/kueche/gurkensalat-und-schmorgurken/).
+**Mustard cucumbers** are made from large braised cucumbers: peel them, halve them lengthwise, remove the seeds, cut them into pieces, salt them overnight and pickle them with a sweet and sour broth containing lots of mustard seeds. What else you can cook with fresh braised cucumbers can be found in our article about [cucumber salad and braised cucumbers](/kueche/sauerkraut-selbst-machen/).
 
 ## What pickles are used for in the kitchen
 

@@ -39,7 +39,7 @@ Facades suffer from sun, rain, dust and temperature changes. Choose:
 - **Paints formulated for exteriors,** with resistance to ultraviolet radiation.
 - **Elastomeric** if there are fine cracks or a lot of rain.
 - **Light colors** in hot climates: they reflect more sun and the façade heats up less.
-- **Lime or silicate mineral paints** on adobe, stone walls or old buildings that need to breathe. A waterproof plastic paint on an earthen wall can trap moisture, as we explain in the guide on [adobe and earthen construction](/articulos/adobe-y-construccion-con-tierra/).
+- **Lime or silicate mineral paints** on adobe, stone walls or old buildings that need to breathe. A waterproof plastic paint on an earthen wall can trap moisture, as we explain in the guide on [adobe and earthen construction](/articulos/colores-para-interiores/).
 
 Cheap exterior paints tend to **caking**: a white powder forms on the surface that stains your hand. It is a sign that the binder degraded in the sun.
 
@@ -49,17 +49,17 @@ No paint adheres well to a dirty, wet or loose surface.
 
 ### Walls
 
-1. **Resolve the humidity first.** If the wall has humidity or salt stains, the paint will swell. The guide on [damp in walls](/articulos/humedad-en-paredes-causas-y-soluciones/) helps find the cause.
+1. **Resolve the humidity first.** If the wall has humidity or salt stains, the paint will swell. The guide on [damp in walls](/articulos/adobe-y-construccion-con-tierra/) helps find the cause.
 2. **Remove loose paint** with a spatula and brush.
 3. **Cleans** dust, grease and mold. Mold must be removed with a suitable product and the surface must be dried.
 4. **Repair cracks and holes** with putty or patching paste, let dry and sand.
 5. **Apply a sealer or primer,** especially on new walls, large repairs or highly absorbent surfaces.
 
-**New plaster or concrete walls:** they need time to dry and lose alkalinity before painting. Respect the waiting time indicated by the manufacturer and use alkalinity-resistant sealants. More about concrete in the [apparent concrete](/articulos/concreto-aparente-cuidados/) guide.
+**New plaster or concrete walls:** they need time to dry and lose alkalinity before painting. Respect the waiting time indicated by the manufacturer and use alkalinity-resistant sealants. More about concrete in the [apparent concrete](/articulos/humedad-en-paredes-causas-y-soluciones/) guide.
 
 ### Wood
 
-Sand to open the pore and remove the previous shine, wipe off any dust, and apply a primer or wood sealer before glazing. Outdoors, use products with sunscreen, as we explain in the guide on [wood at home](/articulos/madera-en-casa-especies-y-cuidados/).
+Sand to open the pore and remove the previous shine, wipe off any dust, and apply a primer or wood sealer before glazing. Outdoors, use products with sunscreen, as we explain in the guide on [wood at home](/articulos/concreto-aparente-cuidados/).
 
 ### metal
 
@@ -134,7 +134,7 @@ Yes, but the surface must be sanded to remove the shine and, in many cases, a bo
 
 ### Do thermal paints work on ceilings?
 
-Clear or reflective coatings reduce roof surface temperatures and help keep your home cooler. We explain it in the guide on [roof thermal insulation](/articulos/aislamiento-termico-del-techo/).
+Clear or reflective coatings reduce roof surface temperatures and help keep your home cooler. We explain it in the guide on [roof thermal insulation](/articulos/madera-en-casa-especies-y-cuidados/).
 
 More guides on materials in the [Materials and finishes] section (/temas/materiales-y-acabados/).
 

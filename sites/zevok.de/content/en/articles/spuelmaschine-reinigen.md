@@ -131,7 +131,7 @@ A tablespoon of baking soda at the bottom of the empty machine, followed by a sh
 
 Do the vinegar test. If the veil remains, it is glass corrosion and the glass can no longer be made clear. Wash new glasses on a gentler program. If it disappears, check the hardness setting and whether the softening system is working properly. You can find out more about limescale in the guide [Descale kettle and coffee machine] (/ratgeber/entkalken-wasserkocher-kaffeemaschine/).
 
-You can find further instructions in the [Cleaning the kitchen](/themen/kueche-reinigen/) section. Similar rules apply to the washing machine, which can be found in the guide [Cleaning the washing machine] (/ratgeber/waschmaschine-reinigen/).
+You can find further instructions in the [Cleaning the kitchen](/ratgeber/natron-soda-backpulver/) section. Similar rules apply to the washing machine, which can be found in the guide [Cleaning the washing machine] (/ratgeber/waschmaschine-reinigen/).
 
 ## Briefly summarized
 

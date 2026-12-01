@@ -61,7 +61,7 @@ Which treatment is best depends on the cat's health, its character, other illnes
 
 The most common treatment is medication that inhibits the production of thyroid hormones. They are usually given once or twice a day, as a tablet, as a liquid or as a gel that is applied to the inside of the ear and works through the skin. The effects begin after a few days to weeks. Treatment must be continued for life because it does not cure the disease but controls it.
 
-Possible side effects include loss of appetite, vomiting, tiredness, itching of the face and rarely changes in blood counts or liver values. Report such observations to the practice immediately. [Enter medication](/katzenwissen/medikamente-eingeben/) explains how best to enter tablets. Wear gloves when applying the gel so that you do not absorb the active ingredient through your skin, and wash your hands afterwards.
+Possible side effects include loss of appetite, vomiting, tiredness, itching of the face and rarely changes in blood counts or liver values. Report such observations to the practice immediately. [Enter medication](/katzenwissen/krankheitsanzeichen-erkennen/) explains how best to enter tablets. Wear gloves when applying the gel so that you do not absorb the active ingredient through your skin, and wash your hands afterwards.
 
 ### Low iodine diet
 
@@ -77,7 +77,7 @@ During the operation, the changed thyroid tissue is removed. The method can cure
 
 ## Thyroid and kidneys
 
-Many older cats have hyperthyroidism and early kidney disease at the same time. Hyperfunction increases blood flow to the kidneys and can therefore mask kidney weakness. If thyroid levels drop during treatment, it sometimes only becomes apparent how severely the kidneys are actually impaired. That's why, after starting therapy, the veterinarian carefully checks not only the thyroid but also the kidney values ​​and coordinates the treatment of both diseases. More information can be found in [Renal Insufficiency in Cats](/katzenwissen/niereninsuffizienz-bei-katzen/).
+Many older cats have hyperthyroidism and early kidney disease at the same time. Hyperfunction increases blood flow to the kidneys and can therefore mask kidney weakness. If thyroid levels drop during treatment, it sometimes only becomes apparent how severely the kidneys are actually impaired. That's why, after starting therapy, the veterinarian carefully checks not only the thyroid but also the kidney values ​​and coordinates the treatment of both diseases. More information can be found in [Renal Insufficiency in Cats](/katzenwissen/medikamente-eingeben/).
 
 ## Controls and everyday life
 
@@ -88,7 +88,7 @@ You can contribute a lot at home:
 - Weigh your cat regularly and record the weight.
 - Reliably give medications at the same time and record missed doses.
 - Observe appetite, drinking quantity, vomiting, behavior and coat condition.
-- During the period of weight gain, offer a high-quality food so that the cat can rebuild lost muscles. [Nutrition of older cats](/katzenwissen/ernaehrung-aelterer-katzen/) describes how senior women are well fed.
+- During the period of weight gain, offer a high-quality food so that the cat can rebuild lost muscles. [Nutrition of older cats](/katzenwissen/niereninsuffizienz-bei-katzen/) describes how senior women are well fed.
 
 Many owners report that after a few weeks of treatment their cat is calmer, more balanced, has a nicer coat and is gaining weight.
 

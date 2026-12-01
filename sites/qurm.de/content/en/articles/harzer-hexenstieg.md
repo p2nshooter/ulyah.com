@@ -78,7 +78,7 @@ A 30 to 35 liter backpack is sufficient for a week with accommodation, and a day
 - Rain jacket and a warm layer, even in summer because of the Brocken climate
 - Hat and light gloves from September to May
 - 1.5 to 2 liters of water, because there are sometimes no refreshments between places
-- First aid kit with blister plaster, see [Hiking First Aid Kit](/ratgeber/erste-hilfe-set-wandern/)
+- First aid kit with blister plaster, see [Hiking First Aid Kit](/ratgeber/rucksack-packen-und-einstellen/)
 - Mobile phone with offline map in case fog makes the signposts difficult to see
 
 ## Nature in the Harz National Park

@@ -138,4 +138,4 @@ Hotels in the city center are not cheap, especially during trade fairs and large
 
 ### Can you travel to the North Sea or Baltic Sea from Hamburg?
 
-Yes. Baltic Sea resorts on the Bay of Lübeck and North Sea towns such as Cuxhaven can be reached by train in one to two hours. The guide [North Sea or Baltic Sea] (/reisen/nordsee-oder-ostsee/) explains which sea suits you. You can find more cities under [City Trips](/themen/staedtereisen/).
+Yes. Baltic Sea resorts on the Bay of Lübeck and North Sea towns such as Cuxhaven can be reached by train in one to two hours. The guide [North Sea or Baltic Sea] (/reisen/nordsee-oder-ostsee/) explains which sea suits you. You can find more cities under [City Trips](/reisen/staedtewochenende-planen/).

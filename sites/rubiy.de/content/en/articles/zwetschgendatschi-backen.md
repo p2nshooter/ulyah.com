@@ -123,7 +123,7 @@ It tastes best on the day of baking. Covered and kept at room temperature until 
 
 ### Where to put the remaining plums?
 
-Cooked in a light syrup, as plum jam or dried, they last until winter. You can find instructions in [Preserving for beginners](/kueche/einkochen-grundlagen/) and [Drying fruits and herbs](/kueche/obst-und-kraeuter-trocknen/).
+Cooked in a light syrup, as plum jam or dried, they last until winter. You can find instructions in [Preserving for beginners](/kueche/gemuese-einfrieren-und-blanchieren/) and [Drying fruits and herbs](/kueche/einkochen-grundlagen/).
 
 ### Why did the edge of the dough become hard?
 

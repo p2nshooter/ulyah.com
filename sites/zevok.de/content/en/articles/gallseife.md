@@ -50,17 +50,17 @@ Gall soap works less reliably on types of stains that consist primarily of dyes,
 7. **Washing:** Wash the garment as usual according to the care label.
 8. **Check the result before putting it in the dryer:** If the stain is still visible, repeat the treatment. Heat in the dryer can permanently fix leftovers.
 
-You can find basic rules that apply to every stain in the guide [Removing stains: the basic rules](/ratgeber/flecken-entfernen-grundregeln/).
+You can find basic rules that apply to every stain in the guide [Removing stains: the basic rules](/ratgeber/pflegesymbole/).
 
 ## Typical everyday uses
 
 **Collar and cuffs:** Gray edges on shirts and blouses are caused by skin oil and sweat. Moisten the area, rub in gall soap, brush gently with a soft brush and let it soak in briefly before washing. Used regularly, the edges don't even stick.
 
-**Children's Clothing:** Grass, soil, food and chocolate are ideal candidates. If possible, treat the stains on the same day. The guide [Removing Grass Stains](/ratgeber/grasflecken-entfernen/) explains how to specifically remove grass stains.
+**Children's Clothing:** Grass, soil, food and chocolate are ideal candidates. If possible, treat the stains on the same day. The guide [Removing Grass Stains](/ratgeber/flecken-entfernen-grundregeln/) explains how to specifically remove grass stains.
 
 **Grease splashes:** Oil and butter on clothes can be easily removed with gall soap, especially if you don't let them dry for too long. You can find out more about grease stains on various fabrics in the guide [Removing grease stains] (/ratgeber/fettflecken-entfernen/).
 
-**Blood:** First rinse fresh blood with plenty of cold water, then treat with gall soap. Warm water is taboo here. You can find the complete instructions in the guide [Removing blood stains](/ratgeber/blutflecken-entfernen/).
+**Blood:** First rinse fresh blood with plenty of cold water, then treat with gall soap. Warm water is taboo here. You can find the complete instructions in the guide [Removing blood stains](/ratgeber/grasflecken-entfernen/).
 
 **Sportswear:** Functional fabrics retain skin oil and odors. Gall soap on the armpits and collar can help. But check the care label, because some functional materials only tolerate special detergents.
 
@@ -83,7 +83,7 @@ The rule of thumb is: **Grease with bile soap, dyes with oxygen bleach, egg whit
 
 Gall soap is a soap and therefore **basic**. This is not a problem for robust fabrics such as cotton, linen and many blended fabrics. Sensitive materials, on the other hand, react faster.
 
-- **Wool and silk:** These fibers are made of protein and do not like alkaline substances. Use gall soap only sparingly, selectively and briefly, rinse thoroughly and then wash with a wool or mild detergent. If you have valuable items, you're better off having them cleaned. More about this in the guide [Washing wool and silk](/ratgeber/wolle-und-seide-waschen/).
+- **Wool and silk:** These fibers are made of protein and do not like alkaline substances. Use gall soap only sparingly, selectively and briefly, rinse thoroughly and then wash with a wool or mild detergent. If you have valuable items, you're better off having them cleaned. More about this in the guide [Washing wool and silk](/ratgeber/fettflecken-entfernen/).
 - **Colorful and dark fabrics:** First test whether the color holds in a hidden area, such as an inside seam. Vigorous rubbing can also create light spots.
 - **Leather, suede and faux leather:** Gall soap is not intended for this. Special leather care products can help here.
 - **Non-washable textiles:** Items that can only be dry-cleaned according to the label should be cleaned.
@@ -114,7 +114,7 @@ That doesn't make sense. Gall soap is intended for pre-treatment. A complete det
 
 ### Is gall soap the same as curd soap?
 
-Not quite. Gall soap is usually based on curd soap, but also contains beef bile or a vegetable substitute that dissolves fat particularly well. The guide [Curd Soap and Soft Soap](/ratgeber/kernseife-schmierseife/) explains what else curd soap and soft soap do in the household.
+Not quite. Gall soap is usually based on curd soap, but also contains beef bile or a vegetable substitute that dissolves fat particularly well. The guide [Curd Soap and Soft Soap](/ratgeber/blutflecken-entfernen/) explains what else curd soap and soft soap do in the household.
 
 ### Does laundry smell like gall soap?
 
@@ -128,7 +128,7 @@ When used selectively, it often lasts for many months. It is crucial that the pi
 
 Sometimes. Old stains that have already been washed or fixed in the dryer are much more stubborn. Several applications with a longer exposure time can lighten them. But there is no guarantee for this.
 
-You can find more home remedies and their limitations in the [Home Remedies](/themen/hausmittel/) section.
+You can find more home remedies and their limitations in the [Home Remedies](/ratgeber/wolle-und-seide-waschen/) section.
 
 ## Briefly summarized
 

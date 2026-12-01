@@ -36,7 +36,7 @@ The dates are indicative: the styles overlap, change depending on the country an
 
 In Spain, mid-19th century jewelry is often associated with the reign of Elizabeth II, and Elizabethan jewelry is used to refer to gold earrings, brooches and accessories, often with pearls, seed pearls and colored stones. Modernism had one of its brightest centers in Barcelona, ​​with jewelers such as Lluís Masriera, whose translucent enamel pieces are explained in the guide on [enamels in jewelry] (/es/esmaltes-en-joyeria/).
 
-Added to all this is the delicious popular jewelry: silver and gold pieces with filigree, coral and pearls, linked to the traditional costumes of regions such as Salamanca, Extremadura or the Toledo region of Lagartera. Many of them are explained in the guide on [Spanish filigree](/es/filigrana-espanola/).
+Added to all this is the delicious popular jewelry: silver and gold pieces with filigree, coral and pearls, linked to the traditional costumes of regions such as Salamanca, Extremadura or the Toledo region of Lagartera. Many of them are explained in the guide on [Spanish filigree](/es/esmaltes-en-joyeria/).
 
 ## Clues to date a piece
 
@@ -95,7 +95,7 @@ Many of these interventions are legitimate if declared. The problem arises when 
 5. **The origin of the seller:** experienced antique dealers, specialized jewelers and auction houses.
 6. **The return policy,** in case a specialist contradicts the description.
 
-If you buy at auction, read the guide on [jewelry auctions](/es/subastas-de-joyas/).
+If you buy at auction, read the guide on [jewelry auctions](/es/filigrana-espanola/).
 
 ## Preserve an old jewel
 

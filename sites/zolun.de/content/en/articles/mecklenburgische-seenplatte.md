@@ -135,7 +135,7 @@ The sun is often underestimated on the water. Sunscreen, a hat and enough drinki
 
 ### How big is the Müritz?
 
-At over one hundred square kilometers, the Müritz is the largest lake that lies entirely in Germany. Only Lake Constance is larger, but it is divided into three countries. More about this in the guide [Lake Constance](/reisen/bodensee/).
+At over one hundred square kilometers, the Müritz is the largest lake that lies entirely in Germany. Only Lake Constance is larger, but it is divided into three countries. More about this in the guide [Lake Constance](/reisen/beste-reisezeit/).
 
 ### Is the Lake District suitable for families?
 
@@ -143,4 +143,4 @@ Very. Shallow swimming areas, holiday homes with gardens, canoe tours with short
 
 ### Do I need a license to own a houseboat?
 
-Not for many charter boats on designated waterways in Mecklenburg and Brandenburg. After an instruction you will receive a charter certificate. Larger or more powerful boats and other areas may require a recreational boat license. For more waterfront destinations, see [Lakes & Rivers](/themen/seen-und-fluesse/).
+Not for many charter boats on designated waterways in Mecklenburg and Brandenburg. After an instruction you will receive a charter certificate. Larger or more powerful boats and other areas may require a recreational boat license. For more waterfront destinations, see [Lakes & Rivers](/reisen/bodensee/).

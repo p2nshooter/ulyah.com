@@ -75,11 +75,11 @@ Many cats eat less than usual on moving day and the day after. This is normal. O
 
 ## Several cats and other animals
 
-If several cats move together, tensions can arise between them after the move because they are unsettled and smell different than usual. Give them enough resources in different places, i.e. several toilets, feeding areas and places to retreat, and let them explore the new territory at their own pace. If serious arguments occur, separate them for a few days and gently bring them back together as described in [Reunite a second cat](/katzenwissen/zweitkatze-vergesellschaften/).
+If several cats move together, tensions can arise between them after the move because they are unsettled and smell different than usual. Give them enough resources in different places, i.e. several toilets, feeding areas and places to retreat, and let them explore the new territory at their own pace. If serious arguments occur, separate them for a few days and gently bring them back together as described in [Reunite a second cat](/katzenwissen/katze-pinkelt-in-die-wohnung/).
 
 ## Release after the move
 
-Outdoor animals are particularly at risk after moving. They don't know the area, don't know where their home is, and sometimes even try to find their way back to their old territory if it's not far away. The following applies: An outdoor cat stays indoors for at least four to six weeks after moving, or longer if cats are insecure. Only when the cat is completely relaxed in the new apartment and knows its home as a safe place does the first excursion begin, briefly, in daylight and shortly before a meal. How the first excursions are successful is described in [Begin your release safely](/katzenwissen/freigang-sicher-beginnen/).
+Outdoor animals are particularly at risk after moving. They don't know the area, don't know where their home is, and sometimes even try to find their way back to their old territory if it's not far away. The following applies: An outdoor cat stays indoors for at least four to six weeks after moving, or longer if cats are insecure. Only when the cat is completely relaxed in the new apartment and knows its home as a safe place does the first excursion begin, briefly, in daylight and shortly before a meal. How the first excursions are successful is described in [Begin your release safely](/katzenwissen/zweitkatze-vergesellschaften/).
 
 If the old home is only a few streets away, your cat may run back there. Inform the new residents and the neighbors of the old apartment, give them your phone number and ask them not to feed the cat. Sometimes it helps to significantly extend the acclimatization period indoors.
 
@@ -113,4 +113,4 @@ Only after consulting the vet. There are medications that can help very anxious 
 
 ### What if my cat calls at night in the new apartment?
 
-Nighttime calling is common in the first few nights because the cat feels insecure. A game and a small snack before bed will help, as will a place to sleep near you. If it lasts for weeks, you can find more tips in [Nighttime Rage](/katzenwissen/naechtliches-toben/).
+Nighttime calling is common in the first few nights because the cat feels insecure. A game and a small snack before bed will help, as will a place to sleep near you. If it lasts for weeks, you can find more tips in [Nighttime Rage](/katzenwissen/freigang-sicher-beginnen/).

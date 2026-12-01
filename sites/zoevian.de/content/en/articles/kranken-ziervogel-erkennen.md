@@ -148,7 +148,7 @@ Not every veterinary practice specializes in birds. Find a practice with experie
 - **Daily free flight** and activities to combat obesity and stress.
 - **Hygiene:** Clean bowls daily, change substrate and perching branches regularly.
 - **Safe environment:** no poisonous plants, no overheating non-stick pans near the birds, no drafts.
-- **Partners of your own kind:** Keeping animals alone is a stress factor that can make you sick. More about this in the guides [Keeping budgies appropriately](/vogelwissen/wellensittiche-artgerecht-halten/), [Keeping cockatiels](/vogelwissen/nymphensittiche-halten/) and [Keeping canaries](/vogelwissen/kanarienvogel-halten/).
+- **Partners of your own kind:** Keeping animals alone is a stress factor that can make you sick. More about this in the guides [Keeping budgies appropriately](/vogelwissen/ziervoegel-ernaehrung/), [Keeping cockatiels](/vogelwissen/wellensittiche-artgerecht-halten/) and [Keeping canaries](/vogelwissen/nymphensittiche-halten/).
 
 ## Frequently asked questions
 

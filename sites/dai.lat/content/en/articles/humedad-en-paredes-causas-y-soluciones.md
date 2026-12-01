@@ -78,12 +78,12 @@ It is very common in cold or temperate climates with humid winters, such as the 
 
 **What works:**
 
-- **Ventilate daily,** even if it is cold, with short and intense periods. We explain it in the [cross ventilation](/articulos/ventilacion-cruzada/) guide.
+- **Ventilate daily,** even if it is cold, with short and intense periods. We explain it in the [cross ventilation](/articulos/aislamiento-termico-del-techo/) guide.
 - **Extract the steam where it is produced:** extractor in the bathroom and hood in the kitchen, with exit to the outside.
 - **Do not dry clothes inside the house** without ventilation.
 - **Avoid gas or kerosene stoves with no outlet to the outside:** in addition to the risk of carbon monoxide, they release a lot of water vapor into the environment.
 - **Separate the furniture** a few centimeters from the exterior walls.
-- **Insulate cold walls** and improve windows, especially in cold climates, as we explain in the guide on the [house for high altitude cold climate](/articulos/casa-para-clima-frio-de-altura/).
+- **Insulate cold walls** and improve windows, especially in cold climates, as we explain in the guide on the [house for high altitude cold climate](/articulos/ventilacion-cruzada/).
 - **Use a dehumidifier** in rooms with persistent problems.
 
 Painting with an anti-mold paint can help prevent stains from returning, but if the humidity in the air is not reduced, the mold will return.
@@ -98,7 +98,7 @@ On small surfaces:
 4. **Use a specific mold cleaner** following the instructions, without mixing it with other products.
 5. **Dry the surface well**.
 
-If the mold covers a large surface, returns again and again, or there are people with asthma, allergies, or respiratory problems at home, it is advisable to turn to professionals. In the bathroom, the guide on [ventilation and mold in the bathroom](/articulos/ventilacion-y-moho-en-el-bano/) gives more details. In closets, the guide on [closet and moisture-free storage](/articulos/closet-y-guardado-sin-humedad/) explains how to protect clothing.
+If the mold covers a large surface, returns again and again, or there are people with asthma, allergies, or respiratory problems at home, it is advisable to turn to professionals. In the bathroom, the guide on [ventilation and mold in the bathroom](/articulos/casa-para-clima-frio-de-altura/) gives more details. In closets, the guide on [closet and moisture-free storage](/articulos/ventilacion-y-moho-en-el-bano/) explains how to protect clothing.
 
 ## Repair after drying
 
@@ -107,7 +107,7 @@ Once the cause has been eliminated:
 1. **Let the wall dry** as long as necessary.
 2. **Remove damaged plaster** and salts with a dry brush.
 3. **Repair with compatible,** breathable materials on walls with a history of humidity.
-4. **Paint with appropriate paints** that allow the wall to breathe. The [interior and exterior paints](/articulos/pinturas-interior-y-exterior/) guide helps you choose.
+4. **Paint with appropriate paints** that allow the wall to breathe. The [interior and exterior paints](/articulos/closet-y-guardado-sin-humedad/) guide helps you choose.
 
 ## Prevention is cheaper
 

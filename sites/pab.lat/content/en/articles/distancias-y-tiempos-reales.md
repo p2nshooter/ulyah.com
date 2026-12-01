@@ -82,7 +82,7 @@ To decide how to get around, compare the total door-to-door time, not just the l
 | Bus | arrival at the terminal, stops en route and transfer from the arrival terminal |
 | Train | few frequencies and connections with other transport; We see it in the guide about [tourist trains] (/bitacora/trenes-turisticos/) |
 
-As a general rule, for journeys longer than ten or twelve hours by land, an internal flight usually saves a day of travel. For shorter journeys, the bus allows you to see the landscape and avoids transfers to airports. The guide on [long distance buses](/bitacora/buses-de-larga-distancia/) explains how to choose a company and category.
+As a general rule, for journeys longer than ten or twelve hours by land, an internal flight usually saves a day of travel. For shorter journeys, the bus allows you to see the landscape and avoids transfers to airports. The guide on [long distance buses](/bitacora/trenes-turisticos/) explains how to choose a company and category.
 
 ## Night buses: advantages and limits
 
@@ -97,7 +97,7 @@ If you arrive early in the morning, book your accommodation the night before so 
 ## Daylight and time zones
 
 - **Near the equator,** the days last approximately twelve hours all year round and it gets dark early, around six or seven in the afternoon. Plan your journeys by land to arrive with light.
-- **In Patagonia,** in summer, the days are very long, and in winter, very short. We see it in the guide on [Patagonia: climate and wind](/bitacora/patagonia-clima-y-viento/).
+- **In Patagonia,** in summer, the days are very long, and in winter, very short. We see it in the guide on [Patagonia: climate and wind](/bitacora/buses-de-larga-distancia/).
 - **Time zones:** some border crossings involve a time change, and large countries like Brazil or Mexico have several time zones. Not all countries apply daylight saving time, so check the local time when crossing.
 
 ## How to plan with margin
@@ -109,11 +109,11 @@ If you arrive early in the morning, book your accommodation the night before so 
 5. **Leave at least one day of margin** before an international flight if you are coming from a remote area or a route at risk of interruptions.
 6. **Have a plan B:** an alternative bus, a flight or an extra night on the road.
 
-Remember that traveling slower is not only more relaxed: it is also usually cheaper, as we explain in the guide on [realistic travel budget](/bitacora/presupuesto-de-viaje-realista/).
+Remember that traveling slower is not only more relaxed: it is also usually cheaper, as we explain in the guide on [realistic travel budget](/bitacora/patagonia-clima-y-viento/).
 
 ## If you drive
 
-If you go by car, the calculation is even more important, because in addition to time, fatigue counts. Drive during the day, take breaks every two hours, do not plan too long days and consider that on gravel or mountains your average speed will be very low. More tips in the guides on [driving in Latin America](/bitacora/conducir-en-america-latina/) and [scenic road routes](/bitacora/rutas-escenicas-por-carretera/).
+If you go by car, the calculation is even more important, because in addition to time, fatigue counts. Drive during the day, take breaks every two hours, do not plan too long days and consider that on gravel or mountains your average speed will be very low. More tips in the guides on [driving in Latin America](/bitacora/presupuesto-de-viaje-realista/) and [scenic road routes](/bitacora/conducir-en-america-latina/).
 
 ## Frequent errors
 
@@ -142,7 +142,7 @@ Stay calm, follow the transport company's instructions, look for local informati
 
 There is no road between the two countries, and the Darién jungle is a dangerous area that is not recommended to cross. The usual way to travel between them is by plane or by sea.
 
-More guides for traveling by land in the section [Road Routes](/destinos/rutas-por-carretera/).
+More guides for traveling by land in the section [Road Routes](/bitacora/rutas-escenicas-por-carretera/).
 
 ## In summary
 

@@ -68,7 +68,7 @@ Two-factor registration, also known as two-factor authentication, requires a sec
 - Cloud storage with photos and documents
 - social networks and messengers
 
-Save the recovery codes that many services display during setup in a safe place, such as your password manager or printed out in the [Emergency Folder](/ratgeber/notfallordner-anlegen/).
+Save the recovery codes that many services display during setup in a safe place, such as your password manager or printed out in the [Emergency Folder](/ratgeber/abos-pruefen-und-kuendigen/).
 
 ### Passkeys
 
@@ -98,7 +98,7 @@ There are reputable services you can use to check whether your email address has
 ## Keep track
 
 - **Create new accounts consciously:** Before registering, ask yourself whether guest access is enough.
-- **Having your own email address for shops and newsletters** keeps your main inbox quieter. How to clear up your inbox can be found in the guide [clean up your email inbox](/ratgeber/e-mail-postfach-aufraeumen/).
+- **Having your own email address for shops and newsletters** keeps your main inbox quieter. How to clear up your inbox can be found in the guide [clean up your email inbox](/ratgeber/notfallordner-anlegen/).
 - **Annual check:** Once a year, go through the list in the password manager and delete what you no longer need.
 - **Regulate digital inheritance:** Determine who has access in an emergency. Many password managers offer an emergency function for this.
 

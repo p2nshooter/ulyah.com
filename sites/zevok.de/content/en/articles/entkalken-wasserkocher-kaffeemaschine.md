@@ -37,7 +37,7 @@ Limescale can only be dissolved by **acid**. Alkaline products such as baking so
 
 **Citric acid** is the classic home remedy and is well suited for the kettle. It is important not to use them in boiling water: At high heat, poorly soluble calcium citrate can form and settle as a new layer. This is particularly unfavorable in narrow lines in a coffee machine. More about this in the guide [Citric acid in the household] (/ratgeber/zitronensaeure/).
 
-**Vinegar** also dissolves limescale, but smells strongly when heated, and many manufacturers advise against using it in coffee machines because the acid can permanently attack rubber seals and hoses and leave a taste. You can read about where vinegar is useful and where it isn't in [Vinegar in the Household](/ratgeber/essig-im-haushalt/).
+**Vinegar** also dissolves limescale, but smells strongly when heated, and many manufacturers advise against using it in coffee machines because the acid can permanently attack rubber seals and hoses and leave a taste. You can read about where vinegar is useful and where it isn't in [Vinegar in the Household](/ratgeber/zitronensaeure/).
 
 **Ready-made descalers** for coffee machines usually contain lactic acid, amidosulfonic acid or combinations thereof. They are tailored to materials and dosage. For expensive fully automatic machines, a ready-made descaler is the safe choice, also because some manufacturers exclude damage caused by unsuitable products from the guarantee.
 
@@ -106,7 +106,7 @@ You can't completely avoid limescale in hard water, but you can significantly re
 
 - **Only heat as much water as you need.** Every liter that is boiled unnecessarily leaves behind limescale and costs electricity.
 - **Pour out any remaining water.** Water that is left in the cooker or tank will evaporate and leave edges. Leave the lid open briefly after pouring to allow the interior to dry.
-- **Fill the tank regularly** and occasionally wash out the water tank of the coffee machine with rinse water. This is also a question of hygiene, more about this in the guide [kitchen hygiene](/ratgeber/kuechenhygiene/).
+- **Fill the tank regularly** and occasionally wash out the water tank of the coffee machine with rinse water. This is also a question of hygiene, more about this in the guide [kitchen hygiene](/ratgeber/essig-im-haushalt/).
 - **Use a table water filter or filter cartridge** if you drink a lot of tea or coffee and change the cartridges on time.
 - **Descale in a timely manner.** Thin layers come off in minutes, thick layers take hours and several passes.
 
@@ -115,7 +115,7 @@ You can't completely avoid limescale in hard water, but you can significantly re
 - **Boil citric acid:** At high heat, new, difficult-to-dissolve deposits can form. Warm water is enough.
 - **Vinegar in a fully automatic machine:** Many manufacturers advise against using it because seals suffer and the taste remains. Take the recommended remedy.
 - **Rinse too little:** Acid residue tastes unpleasant. Better rinse again.
-- **Mix descaler with other cleaners:** Acids must never come together with products containing chlorine. The rules for this can be found on our page [Safety when cleaning](/sicherheit-beim-putzen/).
+- **Mix descaler with other cleaners:** Acids must never come together with products containing chlorine. The rules for this can be found on our page [Safety when cleaning](/ratgeber/kuechenhygiene/).
 - **Dip the stove into the sink:** Water in contacts and electronics can destroy the device and become dangerous.
 - **Splashes on natural stone:** Acid attacks marble and limestone. Wipe away drips on such countertops immediately with clean water.
 
@@ -135,9 +135,9 @@ With hard water, lime and the ingredients in the tea combine to form a thin skin
 
 ### Can I use descaler in the dishwasher?
 
-Descalers for coffee machines do not belong in the dishwasher. Correctly adjusted regenerating salt and rinse aid help against limescale in the dishwasher. We explain how this works in the guide [Cleaning the dishwasher] (/ratgeber/spuelmaschine-reinigen/). Treat limescale on fittings and shower walls as described in [Remove limescale in the shower](/ratgeber/kalk-in-der-dusche/).
+Descalers for coffee machines do not belong in the dishwasher. Correctly adjusted regenerating salt and rinse aid help against limescale in the dishwasher. We explain how this works in the guide [Cleaning the dishwasher] (/ratgeber/spuelmaschine-reinigen/). Treat limescale on fittings and shower walls as described in [Remove limescale in the shower](/sicherheit-beim-putzen/).
 
-You can find further instructions for appliances and surfaces in the [Cleaning the kitchen](/themen/kueche-reinigen/) section.
+You can find further instructions for appliances and surfaces in the [Cleaning the kitchen](/ratgeber/natron-soda-backpulver/) section.
 
 ## Briefly summarized
 

@@ -83,7 +83,7 @@ Baking powder contains baking soda, but also acidulants and starch. When moisten
 
 Baking soda and vinegar fizz impressively when mixed. This looks like cleaning power, but it is above all a neutralization: the acid and the base cancel each other out. What's left is essentially water with some salt and carbon dioxide. The bubbling can loosen loose deposits somewhat, but it will not loosen a clogged pipe or stubborn limescale. The gas also builds up pressure in a sealed bottle.
 
-If you want to remove limescale, use an acid such as vinegar or citric acid. If you want to remove grease, use dish soap, baking soda or soda. Both at the same time don't help. More about such tips can be found in the guide [Home Remedies Myths Checked](/ratgeber/hausmittel-mythen/). The acids are presented in the guides [Vinegar in the household](/ratgeber/essig-im-haushalt/) and [Citric acid in the household](/ratgeber/zitronensaeure/).
+If you want to remove limescale, use an acid such as vinegar or citric acid. If you want to remove grease, use dish soap, baking soda or soda. Both at the same time don't help. More about such tips can be found in the guide [Home Remedies Myths Checked](/sicherheit-beim-putzen/). The acids are presented in the guides [Vinegar in the household](/ratgeber/fliesenfugen-reinigen/) and [Citric acid in the household](/ratgeber/backofen-reinigen/).
 
 ## Which powder for which task?
 
@@ -136,7 +136,7 @@ Both powders last a long time if stored dry and well sealed. Baking soda gradual
 
 For most ovens, baking soda as an overnight paste is sufficient. Soda dissolves thicker fatty crusts more quickly, but requires gloves and more caution. Both are suitable for enamel, but neither is suitable for aluminum parts.
 
-You can find more home remedies and their limitations in the [Home Remedies](/themen/hausmittel/) section.
+You can find more home remedies and their limitations in the [Home Remedies](/ratgeber/flecken-teppich-polster/) section.
 
 ## Briefly summarized
 

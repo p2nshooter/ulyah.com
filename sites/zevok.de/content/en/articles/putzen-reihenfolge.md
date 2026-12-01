@@ -67,7 +67,7 @@ It is standard in cleaning companies, clinics and hotels, but unfortunately rare
 | Blue | Furniture, doors, surfaces in the living area |
 | Green | Kitchen, work surfaces, dining table |
 
-The colors themselves are not important, what is important is that everyone in the household knows the system. Wash cleaning cloths at 60 degrees without fabric softener and then let them dry completely. Damp cloths are an ideal breeding ground for germs. More about hygiene in the kitchen in the guide [Kitchen Hygiene](/ratgeber/kuechenhygiene/).
+The colors themselves are not important, what is important is that everyone in the household knows the system. Wash cleaning cloths at 60 degrees without fabric softener and then let them dry completely. Damp cloths are an ideal breeding ground for germs. More about hygiene in the kitchen in the guide [Kitchen Hygiene](/ratgeber/putzmittel-grundausstattung/).
 
 ## Use exposure time cleverly
 
@@ -78,7 +78,7 @@ Many people scrub too soon. Cleaners usually need a few minutes to remove limesc
 - **Toilet:** Pour toilet cleaner under the edge and let it work while you clean the rest of the bathroom.
 - **Stove and extractor hood:** Apply a degreasing cleaner, then wipe the other surfaces first.
 
-Always remember: Never mix different cleaners, even one after the other on the same surface, without rinsing thoroughly. Chlorine-containing and acidic agents combine to form toxic chlorine gas. The rules are on the page [Safety when cleaning](/sicherheit-beim-putzen/).
+Always remember: Never mix different cleaners, even one after the other on the same surface, without rinsing thoroughly. Chlorine-containing and acidic agents combine to form toxic chlorine gas. The rules are on the page [Safety when cleaning](/ratgeber/boden-wischen/).
 
 ## The order in the bathroom and kitchen
 
@@ -88,7 +88,7 @@ Always remember: Never mix different cleaners, even one after the other on the s
 
 ## Save time in everyday life
 
-- **Small portions instead of a cleaning marathon:** Ten to fifteen minutes a day keeps the apartment cleaner than a long day of cleaning on the weekend. A solid plan helps. More about this in the guide [Create a cleaning plan](/ratgeber/putzplan-erstellen/).
+- **Small portions instead of a cleaning marathon:** Ten to fifteen minutes a day keeps the apartment cleaner than a long day of cleaning on the weekend. A solid plan helps. More about this in the guide [Create a cleaning plan](/ratgeber/kuechenhygiene/).
 - **Wipe away immediately:** Spilled coffee, toothpaste in the sink and splashes on the stove are wiped away in seconds, dried up takes minutes.
 - **Work with a timer:** Set an alarm for 15 minutes and see how far you get. This motivates you and prevents you from getting lost in details.
 - **Music or Podcast:** Cleaning is easier when you have something going on at the same time.
@@ -131,7 +131,7 @@ In most apartments, once a week is enough. If you have allergies, pets or are on
 
 ### Is a robot vacuum worth it?
 
-A robot vacuum relieves you of the daily task of vacuuming crumbs and hair, especially with pets. You still have to take over corners, stairs and vacuuming under furniture with little clearance yourself from time to time. You can find further instructions in the [Systematic Cleaning](/themen/putzen-mit-system/) section.
+A robot vacuum relieves you of the daily task of vacuuming crumbs and hair, especially with pets. You still have to take over corners, stairs and vacuuming under furniture with little clearance yourself from time to time. You can find further instructions in the [Systematic Cleaning](/ratgeber/kalk-in-der-dusche/) section.
 
 ## Briefly summarized
 

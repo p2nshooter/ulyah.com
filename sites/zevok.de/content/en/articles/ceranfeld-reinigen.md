@@ -126,7 +126,7 @@ Detergent residues or limescale from the water are usually the cause. Wipe with 
 
 ### How often should I thoroughly clean the hob?
 
-Wipe briefly after each cooking, thoroughly once a week with glass ceramic cleaner. You can find further instructions for the kitchen in the [Cleaning the kitchen](/themen/kueche-reinigen/) section, such as the [Oven](/ratgeber/backofen-reinigen/) and the [Extractor hood](/ratgeber/dunstabzugshaube-reinigen/).
+Wipe briefly after each cooking, thoroughly once a week with glass ceramic cleaner. You can find further instructions for the kitchen in the [Cleaning the kitchen](/ratgeber/natron-soda-backpulver/) section, such as the [Oven](/themen/kueche-reinigen/) and the [Extractor hood](/ratgeber/backofen-reinigen/).
 
 ## Briefly summarized
 

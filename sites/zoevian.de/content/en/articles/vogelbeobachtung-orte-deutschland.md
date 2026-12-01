@@ -91,7 +91,7 @@ The Lower Oder Valley National Park on the border with Poland is one of the last
 
 ### Old beech forests
 
-Old beech forests such as those in the **Jasmund**, **Kellerwald-Edersee** or **Hainich** national parks, some of which are UNESCO World Heritage Sites, are habitats for black woodpeckers, middle spotted woodpeckers, stock doves and little flycatchers. The guide [Woodpeckers in Germany](/vogelwissen/spechte-in-deutschland/) explains how you can recognize woodpeckers.
+Old beech forests such as those in the **Jasmund**, **Kellerwald-Edersee** or **Hainich** national parks, some of which are UNESCO World Heritage Sites, are habitats for black woodpeckers, middle spotted woodpeckers, stock doves and little flycatchers. The guide [Woodpeckers in Germany](/vogelwissen/vogelbeobachtung-fuer-einsteiger/) explains how you can recognize woodpeckers.
 
 ### Heathland landscapes
 
@@ -143,7 +143,7 @@ If you're visiting a well-known bird area for the first time, you'll get a lot m
 
 ## Equipment for excursions
 
-- **Binoculars**, see [Bird Watching Binoculars](/vogelwissen/fernglas-vogelbeobachtung-kaufen/)
+- **Binoculars**, see [Bird Watching Binoculars](/vogelwissen/spechte-in-deutschland/)
 - **Spotting scope with tripod** for waterfowl and wading birds at long distances
 - **Weatherproof clothing**, windproof on the coast
 - **Tide calendar** for the Wadden Sea

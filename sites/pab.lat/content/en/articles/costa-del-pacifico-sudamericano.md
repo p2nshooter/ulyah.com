@@ -92,18 +92,18 @@ The South American Pacific coast is one of the great surf destinations in the wo
 
 ## Marine fauna
 
-The richness of the Humboldt Sea and the warm waters of the north translates into extraordinary fauna: humpback whales in season, dolphins, sea lions, Humboldt penguins, pelicans, boobies and a multitude of seabirds. Choose operators who respect distances and do not chase the animals; We explain it in the guide on [whale and turtle watching](/bitacora/avistamiento-de-ballenas-y-tortugas/).
+The richness of the Humboldt Sea and the warm waters of the north translates into extraordinary fauna: humpback whales in season, dolphins, sea lions, Humboldt penguins, pelicans, boobies and a multitude of seabirds. Choose operators who respect distances and do not chase the animals; We explain it in the guide on [whale and turtle watching](/bitacora/desierto-de-atacama-y-desiertos/).
 
 ## Bathe safely
 
-- **Waves and currents:** Many Pacific beaches have strong waves and back currents. Swim only where there are lifeguards and respect the flags, as we explain in the guide on [rip currents and flags](/bitacora/corrientes-de-resaca-y-banderas/).
+- **Waves and currents:** Many Pacific beaches have strong waves and back currents. Swim only where there are lifeguards and respect the flags, as we explain in the guide on [rip currents and flags](/bitacora/avistamiento-de-ballenas-y-tortugas/).
 - **Cold water:** Cold is tiring and reduces the ability to react. Enter little by little and do not go far from the shore.
 - **Tsunamis:** the coast of Chile and Peru is a seismic zone. Pay attention to evacuation route signs and, if you feel a strong and prolonged earthquake near the sea, go immediately to higher ground, without waiting for an official alert.
 - **Sun:** ultraviolet radiation is intense even if there are clouds or fog. Wear sunscreen, a hat, and glasses.
 
 ## Flavors of the coast
 
-Pacific cuisine revolves around the sea: ceviches and tiraditos in Peru, encocados with coconut milk on the coast of Ecuador and Colombia, seafood and caldillos in Chile. He eats in busy and cool places, especially raw fish, and prefers ceviche at midday, as is customary in many areas of Peru. More ideas in the guide on [regional dishes by country](/bitacora/platos-regionales-por-pais/).
+Pacific cuisine revolves around the sea: ceviches and tiraditos in Peru, encocados with coconut milk on the coast of Ecuador and Colombia, seafood and caldillos in Chile. He eats in busy and cool places, especially raw fish, and prefers ceviche at midday, as is customary in many areas of Peru. More ideas in the guide on [regional dishes by country](/bitacora/corrientes-de-resaca-y-banderas/).
 
 ## Frequent errors
 

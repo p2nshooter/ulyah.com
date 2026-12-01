@@ -89,7 +89,7 @@ Many of the region's best-known gems are on the market with common treatments th
 | Opal | impregnation in some cases |
 | Rhodochrosite | resin stabilization in porous material |
 
-None of them are a problem if declared and the price corresponds. We see it in detail in the guides on [Mexican fire opal](/es/opalo-de-fuego-mexicano/) and [Argentine rhodochrosite](/es/rodocrosita-argentina/).
+None of them are a problem if declared and the price corresponds. We see it in detail in the guides on [Mexican fire opal](/es/lapislazuli-chileno/) and [Argentine rhodochrosite](/es/opalo-de-fuego-mexicano/).
 
 ## Declare treatment: a duty
 
@@ -100,11 +100,11 @@ International organizations in the sector and consumer protection regulations in
 - **Value:** An untreated natural gem is usually worth more than a similar treated one. Some treatments, such as heating sapphires, are so common that the market assumes them; others, such as filling with lead glass, reduce the value dramatically.
 - **Caution:** many treatments require precautions. Filled or coated stones should not be ultrasonic or steamed, and some will not tolerate the heat of a blowtorch during a repair. Always notify the jeweler of known treatments before any repairs.
 
-More ideas in the guide on [jewelry maintenance and cleaning](/es/mantenimiento-y-limpieza-de-joyas/).
+More ideas in the guide on [jewelry maintenance and cleaning](/es/rodocrosita-argentina/).
 
 ## What a laboratory can detect
 
-Gemological laboratories combine the microscope, which reveals heat-altered inclusions, fillers or residues, with spectroscopy and chemical analysis techniques capable of detecting resins, dyes or diffused elements. Still, not all treatments can be demonstrated in all cases: in some gems, not even a laboratory can say with certainty whether they were heated. We explain it in the guide on [gemology laboratory reports](/es/informes-de-laboratorio-gemologico/).
+Gemological laboratories combine the microscope, which reveals heat-altered inclusions, fillers or residues, with spectroscopy and chemical analysis techniques capable of detecting resins, dyes or diffused elements. Still, not all treatments can be demonstrated in all cases: in some gems, not even a laboratory can say with certainty whether they were heated. We explain it in the guide on [gemology laboratory reports](/es/mantenimiento-y-limpieza-de-joyas/).
 
 ## Questions for the seller
 
@@ -140,7 +140,7 @@ Some do, like the warm-up; others do not, such as oils, waxes, dyes or coatings,
 
 At first glance, almost never with certainty. A gemologist or laboratory can detect many treatments with the right equipment.
 
-More guides on gems and their valuation in the [Gemstones](/es/categoria/piedras-preciosas/) section, such as [quality of colored gems](/es/calidad-de-las-gemas-de-color/).
+More guides on gems and their valuation in the [Gemstones](/es/informes-de-laboratorio-gemologico/) section, such as [quality of colored gems](/es/categoria/piedras-preciosas/).
 
 ## In summary
 

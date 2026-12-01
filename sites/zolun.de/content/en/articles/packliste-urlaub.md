@@ -128,7 +128,7 @@ When booking, ask what is available at the property. Often missing:
 - A sharp knife if you like cooking.
 - Detergent if there is a washing machine.
 
-There are separate lists for camping, for example with headlamps, CEE adapters and long pegs. More in the guide [Camping in Germany](/reisen/camping-in-deutschland/).
+There are separate lists for camping, for example with headlamps, CEE adapters and long pegs. More in the guide [Camping in Germany](/reisen/strandkorb-und-kurtaxe/).
 
 ## Pack according to the season
 
@@ -187,4 +187,4 @@ A suitcase is convenient for traveling by car and at a fixed location. If you tr
 
 ### What do I do if I have forgotten something?
 
-In Germany you can get almost everything in local drugstores, supermarkets and pharmacies. Only in small towns and islands are the selection and opening times limited, and most shops are closed on Sundays. For more planning topics, see [Travel Planning](/themen/reiseplanung/).
+In Germany you can get almost everything in local drugstores, supermarkets and pharmacies. Only in small towns and islands are the selection and opening times limited, and most shops are closed on Sundays. For more planning topics, see [Travel Planning](/reisen/urlaub-mit-kindern/).

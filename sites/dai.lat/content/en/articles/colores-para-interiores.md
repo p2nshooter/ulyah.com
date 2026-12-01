@@ -59,7 +59,7 @@ Houses look more organized when colors relate to each other. They don't have to 
 3. **Use accents with intention:** a front door, the wall behind the bed, or a painted piece of furniture.
 4. **Keep in mind what is not painted:** floors, wood, countertops, exposed brick or stone. A reddish ceramic floor or orange parquet influences everything around it.
 
-In small houses or apartments, using the same base color in all rooms gives a feeling of continuity and spaciousness. We also explain it in the guide to [gain space in a small apartment](/articulos/departamento-pequeno-ganar-espacio/).
+In small houses or apartments, using the same base color in all rooms gives a feeling of continuity and spaciousness. We also explain it in the guide to [gain space in a small apartment](/articulos/iluminacion-de-la-casa/).
 
 ## Colors for each environment
 

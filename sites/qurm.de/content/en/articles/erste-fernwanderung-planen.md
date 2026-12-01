@@ -69,9 +69,9 @@ Pack according to the principle: as little as possible, as much as necessary. Yo
 - two to three sets of functional underwear and hiking socks
 - hiking pants, shorts or zip-offs
 - a warming layer of fleece or wool
-- Rain jacket and, depending on the season, rain pants, see [Rain jacket for hiking](/ratgeber/regenjacke-wandern/)
+- Rain jacket and, depending on the season, rain pants, see [Rain jacket for hiking](/ratgeber/rucksack-packen-und-einstellen/)
 - Cap, sun hat, sunglasses, sunscreen
-- First aid kit with blister plaster, see [Hiking First Aid Kit](/ratgeber/erste-hilfe-set-wandern/)
+- First aid kit with blister plaster, see [Hiking First Aid Kit](/ratgeber/regenjacke-wandern/)
 - Drinking bottles for at least 1.5 liters
 - Mobile phone with offline map, charging cable, small power bank
 - ID, health insurance card, cash, copies of bookings
@@ -79,7 +79,7 @@ Pack according to the principle: as little as possible, as much as necessary. Yo
 
 ## Step 6: Prepare and train
 
-In the weeks leading up to the trip, go on two or three long day hikes with the shoes and backpack you plan to take with you, ideally on two consecutive days. This way you can see whether shoes are pinching, belts are rubbing or whether the planned stage length is right. You must break in new hiking boots first, as described in [Buy hiking boots](/ratgeber/wanderschuhe-kaufen/).
+In the weeks leading up to the trip, go on two or three long day hikes with the shoes and backpack you plan to take with you, ideally on two consecutive days. This way you can see whether shoes are pinching, belts are rubbing or whether the planned stage length is right. You must break in new hiking boots first, as described in [Buy hiking boots](/ratgeber/erste-hilfe-set-wandern/).
 
 ## On the go: small rules, big impact
 
@@ -129,7 +129,7 @@ In high season and on popular routes, yes, especially on weekends and in places 
 
 ### Which paths are suitable for your first long-distance hike?
 
-Well-marked paths with moderate stages, plenty of accommodation and good bus and train connections are ideal. In Germany, for example, there are sections of the Rheinsteig, the Rennsteig or the Malerweg. You can find more ideas in our route descriptions such as [Rennsteig hiking](/ratgeber/rennsteig-wandern/) or [Malerweg in Saxon Switzerland](/ratgeber/malerweg-saechsische-schweiz/).
+Well-marked paths with moderate stages, plenty of accommodation and good bus and train connections are ideal. In Germany, for example, there are sections of the Rheinsteig, the Rennsteig or the Malerweg. You can find more ideas in our route descriptions such as [Rennsteig hiking](/ratgeber/wanderschuhe-kaufen/) or [Malerweg in Saxon Switzerland](/ratgeber/rennsteig-wandern/).
 
 ### What should definitely be in your first aid kit?
 

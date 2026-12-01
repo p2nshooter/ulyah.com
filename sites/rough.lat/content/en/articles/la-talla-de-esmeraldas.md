@@ -30,7 +30,7 @@ Before cutting, the cutter studies the rough emerald very carefully:
 
 ## Color and orientation
 
-The emerald shows a somewhat bluish or more yellowish green depending on the direction in which it is looked. The carver looks for the orientation that gives the most appreciated green without sacrificing too much weight, and ensures that the color is distributed evenly when viewed from the front. If the crystal has areas of more intense color, try to place them so that they color the entire stone. We explain it in detail in the guide on [from raw to gem: guidance and performance](/es/del-bruto-a-la-gema-orientacion-y-rendimiento/).
+The emerald shows a somewhat bluish or more yellowish green depending on the direction in which it is looked. The carver looks for the orientation that gives the most appreciated green without sacrificing too much weight, and ensures that the color is distributed evenly when viewed from the front. If the crystal has areas of more intense color, try to place them so that they color the entire stone. We explain it in detail in the guide on [from raw to gem: guidance and performance](/es/dureza-tenacidad-y-estabilidad/).
 
 ## The emerald cut
 
@@ -84,12 +84,12 @@ At each stage, the carver observes the stone frequently: if a crack progresses, 
 
 ## After carving: cleaning and filling
 
-Once cut, most emeralds are filled with oils or resins that penetrate the cracks that reach the surface and make them less visible. It is a traditional and common practice in commerce, but it must be declared, and its intensity greatly influences the value. Gemological laboratories describe the degree of filling, from negligible to significant. We see it in the guides on [gem treatments](/es/tratamientos-de-gemas/) and [gemological laboratory reports](/es/informes-de-laboratorio-gemologico/).
+Once cut, most emeralds are filled with oils or resins that penetrate the cracks that reach the surface and make them less visible. It is a traditional and common practice in commerce, but it must be declared, and its intensity greatly influences the value. Gemological laboratories describe the degree of filling, from negligible to significant. We see it in the guides on [gem treatments](/es/del-bruto-a-la-gema-orientacion-y-rendimiento/) and [gemological laboratory reports](/es/tratamientos-de-gemas/).
 
 ## How to judge the cut of an emerald
 
 - **Front color:** Even green, without pale or too dark areas.
-- **Windows:** As the emerald has a low refractive index, a cut that is too flat allows the background to be seen through the center. We explain it in the guide on [brightness, windows and extinction](/es/brillo-ventanas-y-extincion/).
+- **Windows:** As the emerald has a low refractive index, a cut that is too flat allows the background to be seen through the center. We explain it in the guide on [brightness, windows and extinction](/es/informes-de-laboratorio-gemologico/).
 - **Proportions:** Neither so deep that it looks small and dark, nor so flat that it loses color.
 - **Symmetry:** regular contour and well-cut corners.
 - **Corners and fillet:** without splinters, which are points of weakness.
@@ -101,7 +101,7 @@ Many antique emeralds have deep native carvings or damaged corners. Recarving ca
 
 ## The workshops of Bogotá
 
-In the center of Bogotá, near the places where emeralds are traded, numerous cutting workshops operate, many of them family-owned, along with merchants and specialized laboratories. The craft is often learned through years of practice alongside experienced carvers. If you visit the city, read first the guide on [Colombian emeralds](/es/esmeraldas-colombianas-de-la-mina-a-la-mesa/) and [lapidary workshops of Latin America](/es/talleres-lapidarios-de-america-latina/).
+In the center of Bogotá, near the places where emeralds are traded, numerous cutting workshops operate, many of them family-owned, along with merchants and specialized laboratories. The craft is often learned through years of practice alongside experienced carvers. If you visit the city, read first the guide on [Colombian emeralds](/es/brillo-ventanas-y-extincion/) and [lapidary workshops of Latin America](/es/esmeraldas-colombianas-de-la-mina-a-la-mesa/).
 
 ## Frequent errors
 

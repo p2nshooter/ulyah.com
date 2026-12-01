@@ -62,7 +62,7 @@ Ventilation is a powerful tool, but it is used differently depending on the type
 2. **Look for openings on opposite sides** of the house to allow air to pass through the rooms.
 3. **Use mosquito nets** on windows and beds so you can sleep with the windows open and protect yourself from mosquito-borne diseases.
 
-The [cross ventilation](/articulos/ventilacion-cruzada/) guide explains how to locate the openings so that air can truly circulate.
+The [cross ventilation](/articulos/aislamiento-termico-del-techo/) guide explains how to locate the openings so that air can truly circulate.
 
 ## 4. Take advantage of the chimney effect
 
@@ -91,7 +91,7 @@ Evaporative coolers, known in some regions as coolers, pass air through a wet pa
 
 ## 8. Light colors and vegetation around
 
-Dark surfaces, such as concrete floors, asphalt, or dark walls, absorb heat and radiate it into the home. An environment with plants, grass or light floors heats up much less. A well-placed tree to the west can protect an entire facade in the afternoons. More ideas in the guide about [pergolas, awnings and shade](/articulos/pergolas-toldos-y-sombra/).
+Dark surfaces, such as concrete floors, asphalt, or dark walls, absorb heat and radiate it into the home. An environment with plants, grass or light floors heats up much less. A well-placed tree to the west can protect an entire facade in the afternoons. More ideas in the guide about [pergolas, awnings and shade](/articulos/ventilacion-cruzada/).
 
 ## 9. Sleep cooler
 
@@ -101,7 +101,7 @@ Dark surfaces, such as concrete floors, asphalt, or dark walls, absorb heat and 
 
 ## When is air conditioning appropriate?
 
-In extreme heat waves, or if there are elderly people, babies, people with chronic illnesses or health problems at home, air conditioning may be necessary for health. If you use it, apply the previous strategies first: a shaded house with a protected roof needs smaller equipment and spends less. Set a moderate temperature, around 24 to 26 degrees, keep doors and windows closed while it works, and clean the filters regularly. More tips in the [energy saving at home](/articulos/ahorro-de-energia-en-casa/) guide.
+In extreme heat waves, or if there are elderly people, babies, people with chronic illnesses or health problems at home, air conditioning may be necessary for health. If you use it, apply the previous strategies first: a shaded house with a protected roof needs smaller equipment and spends less. Set a moderate temperature, around 24 to 26 degrees, keep doors and windows closed while it works, and clean the filters regularly. More tips in the [energy saving at home](/articulos/patio-interior-microclima/) guide.
 
 ## Frequent errors
 

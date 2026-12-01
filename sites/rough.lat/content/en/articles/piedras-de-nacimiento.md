@@ -51,7 +51,7 @@ Alternatives have been added over time, in part to offer more affordable or more
 
 ## Combine stone with metal
 
-Metal changes the look of a birthstone a lot. Warm colors, such as garnet, citrine, imperial topaz or peridot, look great in yellow gold. Cold ones, such as aquamarine, sapphire or tanzanite, stand out in white gold, silver or platinum. Emerald and ruby ​​combine with almost any metal. We explain it in the guide on [gold, silver and platinum](/es/oro-plata-y-platino/).
+Metal changes the look of a birthstone a lot. Warm colors, such as garnet, citrine, imperial topaz or peridot, look great in yellow gold. Cold ones, such as aquamarine, sapphire or tanzanite, stand out in white gold, silver or platinum. Emerald and ruby ​​combine with almost any metal. We explain it in the guide on [gold, silver and platinum](/es/dureza-tenacidad-y-estabilidad/).
 
 ## Birthstones with a Latin American accent
 
@@ -79,7 +79,7 @@ Some calendar stones are delicate for a ring worn every day. Some ideas:
 - **October, opal:** beautiful in pendants; Tourmaline is a stronger alternative for rings.
 - **December, turquoise or tanzanite:** delicate for intense use; zircon or blue topaz resist better, with care.
 
-We see this in the guide on [types of setting](/es/tipos-de-engaste/), where we explain how to protect the most fragile gems.
+We see this in the guide on [types of setting](/es/oro-plata-y-platino/), where we explain how to protect the most fragile gems.
 
 ## Jewelry with stones for the whole family
 
@@ -89,7 +89,7 @@ A highly appreciated idea is to combine the birthstones of several people in a s
 - **Please note the colors:** some combinations look better in a certain order.
 - **Plan for family growth:** some designs allow stones to be added later.
 
-A jeweler can help you design it, as we explain in the guide on [custom jewelry](/es/joyas-a-medida/).
+A jeweler can help you design it, as we explain in the guide on [custom jewelry](/es/geodas-de-amatista-de-uruguay-y-brasil/).
 
 ## Other lists and variants
 
@@ -101,7 +101,7 @@ Many stones are traditionally attributed protective or healing properties. They 
 
 ## Buy wisely
 
-- **Ask about treatments:** Blue topaz is usually irradiated, citrine is often heated amethyst, turquoise is usually stabilized, and tanzanite is almost always heated. We explain it in the guide on [gem treatments](/es/tratamientos-de-gemas/).
+- **Ask about treatments:** Blue topaz is usually irradiated, citrine is often heated amethyst, turquoise is usually stabilized, and tanzanite is almost always heated. We explain it in the guide on [gem treatments](/es/esmeraldas-colombianas-de-la-mina-a-la-mesa/).
 - **Distinguish natural, synthetic and imitation:** laboratory versions of many stones exist, and glass imitations sold as birthstones circulate.
 - **Ask for a written description** of the stone and metal.
 - **Choose quality over size:** a small stone with a good color looks better than a large, dull one.
@@ -132,7 +132,7 @@ It is not mandatory, but if it is sold as a natural gem it must be. Synthetic or
 
 Wear one of the more resistant alternatives of your month or wear your stone in a pendant or earrings.
 
-More guides for wearing, gifting and collecting jewelry in the [Luxury and lifestyle](/es/categoria/lujo-y-estilo-de-vida/) section, such as [gifting jewelry](/es/regalar-joyas/).
+More guides for wearing, gifting and collecting jewelry in the [Luxury and lifestyle](/es/tipos-de-engaste/) section, such as [gifting jewelry](/es/joyas-a-medida/).
 
 ## In summary
 

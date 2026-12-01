@@ -87,7 +87,7 @@ Resin is not a fraud if sold as such, and allows for affordable colors and price
 
 ## Enamel on other objects
 
-Vitreous enamel is not limited to jewelry. It is used in high-quality watch faces, whose kiln-fired enamel retains color and shine for generations, in medals, decorations and insignia, and in art objects such as boxes and miniatures. In watchmaking, enamel dials are highly appreciated, as we discussed in the guide on [mechanical watches](/es/relojes-mecanicos/).
+Vitreous enamel is not limited to jewelry. It is used in high-quality watch faces, whose kiln-fired enamel retains color and shine for generations, in medals, decorations and insignia, and in art objects such as boxes and miniatures. In watchmaking, enamel dials are highly appreciated, as we discussed in the guide on [mechanical watches](/es/contrastes-y-marcas-de-garantia/).
 
 ## Frequent errors
 
@@ -115,7 +115,7 @@ Yes, but it is a specialized job. Oven repair is the most durable; Cold repairs 
 
 A technique in which translucent enamel fills bottomless cells, so that light passes through it like a stained glass window.
 
-More guides on jewelry techniques in the section [Cutting and jewelry](/es/seccion/talla-y-joyeria/).
+More guides on jewelry techniques in the section [Cutting and jewelry](/es/relojes-mecanicos/).
 
 ## In summary
 

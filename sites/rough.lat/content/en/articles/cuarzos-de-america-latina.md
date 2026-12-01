@@ -86,7 +86,7 @@ A practical warning: many agates sold in colored sheets **electric blue, fuchsia
 - **Chrysoprase:** apple green chalcedony colored by nickel, one of the most sought after in the family.
 - **Jasper:** opaque, of many colors, loaded with other minerals. It is used in cabochons, mosaics and carvings.
 
-If you are interested in carved ornamental stones, the guide on [ornamental stone carvings](/es/tallas-en-piedras-ornamentales/) tours the workshops in the region.
+If you are interested in carved ornamental stones, the guide on [ornamental stone carvings](/es/geodas-de-amatista-de-uruguay-y-brasil/) tours the workshops in the region.
 
 ## Treatments and synthetics: what to ask
 
@@ -100,7 +100,7 @@ Quartz is cheap to process and manufacture, so the market is full of modified pa
 | synthetic quartz | citrine, amethyst, ametrine, rock crystal | It is manufactured in an autoclave; a laboratory can detect it |
 | Coatings | "aura" quartz with metallic reflections | surface layer that can wear away |
 
-The [gem treatments](/es/tratamientos-de-gemas/) guide explains each technique, and the [synthetic and laboratory gems](/es/gemas-sinteticas-y-de-laboratorio/) guide explains how they are made and recognized.
+The [gem treatments](/es/tallas-en-piedras-ornamentales/) guide explains each technique, and the [synthetic and laboratory gems](/es/tratamientos-de-gemas/) guide explains how they are made and recognized.
 
 ## How to buy quartz judiciously
 
@@ -134,9 +134,9 @@ Quartz has a hexagonal shape with horizontal striations on its faces, it feels c
 
 ### Can I collect agates myself?
 
-It depends on the place. In many countries, collecting on public lands, reserves or private property is regulated or prohibited. Our guide to [collecting gems and minerals](/es/coleccionar-gemas-y-minerales/) explains how to do it legally.
+It depends on the place. In many countries, collecting on public lands, reserves or private property is regulated or prohibited. Our guide to [collecting gems and minerals](/es/gemas-sinteticas-y-de-laboratorio/) explains how to do it legally.
 
-More mineral guides in the [Rough Gems](/es/categoria/gemas-en-bruto/) section.
+More mineral guides in the [Rough Gems](/es/mantenimiento-y-limpieza-de-joyas/) section.
 
 ## In summary
 

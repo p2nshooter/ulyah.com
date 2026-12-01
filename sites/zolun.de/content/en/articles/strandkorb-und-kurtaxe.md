@@ -75,7 +75,7 @@ Many beaches are divided into sections. The classification is stated on signs at
 
 ### Dogs on the beach
 
-During the bathing season, dogs are not allowed on most beaches, except on designated dog beaches. Outside of the season, the rules are often more relaxed, and dogs are sometimes allowed on the beach in all parts of the beach. Check the rules on site, as violations can result in a fine. The guide [Holidays with Dogs in Germany](/reisen/urlaub-mit-hund/) explains what else you should know about vacationing with your four-legged friend.
+During the bathing season, dogs are not allowed on most beaches, except on designated dog beaches. Outside of the season, the rules are often more relaxed, and dogs are sometimes allowed on the beach in all parts of the beach. Check the rules on site, as violations can result in a fine. The guide [Holidays with Dogs in Germany](/reisen/ferienwohnung-buchen/) explains what else you should know about vacationing with your four-legged friend.
 
 ### Sand castles, holes and windbreaks
 
@@ -89,12 +89,12 @@ Fires and barbecues are prohibited on most beaches, except in specifically desig
 
 The bathing season with lifeguards, fully occupied rows of beach chairs and open kiosks lasts from May or June to September in most places. Before and after the beach changes. Many beach chairs are dismantled in autumn and stored over the winter, lifeguard services end and some snack bars close. But you have the space almost to yourself.
 
-The low season is ideal for walks, kite flying, shell searching and long conversations in the wind. The tourist tax is then often lower and accommodation is cheaper. Please note, however, that without a lifeguard there is no one watching over you in the water, and that autumn and winter storms increase the surf significantly. In many places, dogs are allowed on more areas out of season, and riders are allowed on some beaches at certain times. The guide [Best travel time for a vacation in Germany](/reisen/beste-reisezeit/) shows when which season is suitable for your coastal vacation.
+The low season is ideal for walks, kite flying, shell searching and long conversations in the wind. The tourist tax is then often lower and accommodation is cheaper. Please note, however, that without a lifeguard there is no one watching over you in the water, and that autumn and winter storms increase the surf significantly. In many places, dogs are allowed on more areas out of season, and riders are allowed on some beaches at certain times. The guide [Best travel time for a vacation in Germany](/reisen/urlaub-mit-hund/) shows when which season is suitable for your coastal vacation.
 
 ## Plan beach days cleverly
 
-- **On the North Sea, follow the tide.** Swimming is most pleasant around high water. More about this in the guide [Understanding ebb and flow](/reisen/ebbe-und-flut/).
-- **Swim in patrolled areas**, especially with children. [Swim safely in the North and Baltic Seas](/reisen/sicher-baden-am-meer/) explains what the flags mean.
+- **On the North Sea, follow the tide.** Swimming is most pleasant around high water. More about this in the guide [Understanding ebb and flow](/reisen/beste-reisezeit/).
+- **Swim in patrolled areas**, especially with children. [Swim safely in the North and Baltic Seas](/reisen/ebbe-und-flut/) explains what the flags mean.
 - **Come early** if you're looking for a good spot without a beach chair.
 - **Be aware of wind.** An offshore wind makes the beach warmer but can blow air mattresses out to sea.
 - **Don't underestimate sun protection.** Wind and water make the sun seem more harmless than it is.
@@ -119,4 +119,4 @@ Yes, of course. A towel, a beach shelter or a windbreak are sufficient. The beac
 
 ### Where can I find out the rules for a specific beach?
 
-At the beach entrance, in the tourist information center and on the town website. The times of lifeguards and the location of dog and nudist beaches are also listed there. You can find more information about the coast at [North Sea & Baltic Sea](/themen/nordsee-und-ostsee/).
+At the beach entrance, in the tourist information center and on the town website. The times of lifeguards and the location of dog and nudist beaches are also listed there. You can find more information about the coast at [North Sea & Baltic Sea](/reisen/sicher-baden-am-meer/).

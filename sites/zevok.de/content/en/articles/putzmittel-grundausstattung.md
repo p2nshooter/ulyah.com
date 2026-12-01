@@ -93,7 +93,7 @@ A musty cloth spreads odors and germs instead of removing them. With a few habit
 
 Cleaners are chemicals, even the mild ones. Always keep it in the original bottle to preserve the label, instructions and warnings. Place them where children and pets cannot get to them: high up or behind a child-proof door. Close each bottle immediately after use and do not store cleaning products next to food. Never pour them into drink bottles, as mix-ups are a known cause of accidents.
 
-If possible, do not store chlorine-containing products and acidic cleaners right next to each other so that a leaky bottle does not come into contact with another product. Dispose of leftovers as directed on the packaging or ask your municipality's waste advisory service. You can find all the rules for mixing, ventilation and warning signs on the label on our page [Brushing Safety](/sicherheit-beim-putzen/).
+If possible, do not store chlorine-containing products and acidic cleaners right next to each other so that a leaky bottle does not come into contact with another product. Dispose of leftovers as directed on the packaging or ask your municipality's waste advisory service. You can find all the rules for mixing, ventilation and warning signs on the label on our page [Brushing Safety](/ratgeber/fenster-putzen/).
 
 ## Typical mistakes and how to avoid them
 

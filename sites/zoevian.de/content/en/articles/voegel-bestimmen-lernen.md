@@ -82,7 +82,7 @@ The guide [Migratory Birds and Winter Visitors] (/vogelwissen/zugvoegel-und-wint
 
 ## Step 5: The voice
 
-Many birds can be heard before they are seen, and some species can only be distinguished by their voice, for example chiffchaff and fitis or marsh and willow tit. Start with the most common voices in your garden: great tit, blackbird, chaffinch, robin, wren, house sparrow. The guide [Learn Bird Sounds](/vogelwissen/vogelstimmen-lernen/) explains how you can learn bird sounds step by step.
+Many birds can be heard before they are seen, and some species can only be distinguished by their voice, for example chiffchaff and fitis or marsh and willow tit. Start with the most common voices in your garden: great tit, blackbird, chaffinch, robin, wren, house sparrow. The guide [Learn Bird Sounds](/vogelwissen/zugvoegel-und-wintergaeste/) explains how you can learn bird sounds step by step.
 
 ## Aids
 
@@ -107,7 +107,7 @@ Without binoculars, many details remain invisible. For beginners, a model with 8
 
 ### Notebook and camera
 
-A small notebook in which you record the date, location, weather and features is worth its weight in gold. A quick sketch with arrows pointing to noticeable features is more helpful when looking later than long descriptions. A photo, even a blurry cell phone photo taken through binoculars, can help with the determination. The guide [Photographing Birds](/vogelwissen/voegel-fotografieren/) gives tips on bird photography.
+A small notebook in which you record the date, location, weather and features is worth its weight in gold. A quick sketch with arrows pointing to noticeable features is more helpful when looking later than long descriptions. A photo, even a blurry cell phone photo taken through binoculars, can help with the determination. The guide [Photographing Birds](/vogelwissen/vogelstimmen-lernen/) gives tips on bird photography.
 
 ## An example: Who is sitting in the bushes?
 
@@ -138,7 +138,7 @@ Result: a **Dunnock**, one of the most overlooked garden birds. Many people mist
 - **Week 4:** Learning the first voices: great tit, blackbird, chaffinch.
 - **Afterwards:** Take a walk in the park or along the edge of the forest and apply the new knowledge. Keep notes.
 
-Over time, more difficult groups emerge: thrushes, finches, tits and birds of prey. There are separate guides for this, such as [Confusing pairs of garden birds](/vogelwissen/verwechslungspaare-gartenvoegel/), [Distinguishing thrushes](/vogelwissen/drosseln-unterscheiden/) and [Identifying finches](/vogelwissen/finken-erkennen/).
+Over time, more difficult groups emerge: thrushes, finches, tits and birds of prey. There are separate guides for this, such as [Confusing pairs of garden birds](/vogelwissen/fernglas-vogelbeobachtung-kaufen/), [Distinguishing thrushes](/vogelwissen/voegel-fotografieren/) and [Identifying finches](/vogelwissen/haeufigste-gartenvoegel-erkennen/).
 
 ## Frequently asked questions
 

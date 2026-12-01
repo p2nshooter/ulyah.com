@@ -71,7 +71,7 @@ Dense, thorny bushes such as hawthorn, blackthorn, wild roses and barberry are d
 
 ### Set up drinking troughs safely
 
-Bathing birds are particularly vulnerable. Place bird baths with a **clear view all around**, preferably elevated on a base and not next to dense vegetation. More about this in the guide [bird bath and bird bath](/vogelwissen/vogeltraenke-vogelbad/).
+Bathing birds are particularly vulnerable. Place bird baths with a **clear view all around**, preferably elevated on a base and not next to dense vegetation. More about this in the guide [bird bath and bird bath](/vogelwissen/nistkasten-richtig-aufhaengen/).
 
 ### Keep strange cats away
 

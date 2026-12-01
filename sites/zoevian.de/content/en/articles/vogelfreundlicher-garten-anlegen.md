@@ -79,7 +79,7 @@ Water is just as important to birds as food. A simple shallow bowl is enough, a 
 
 In addition to dense hedges for outdoor breeders, cave and niche breeders need suitable places.
 
-- **Nesting boxes** for tits, nuthatches and sparrows. The guide [Build your own nesting box](/vogelwissen/nistkasten-bauen-anleitung/) provides instructions and explains the right place [Hang the nesting box correctly](/vogelwissen/nistkasten-richtig-aufhaengen/).
+- **Nesting boxes** for tits, nuthatches and sparrows. The guide [Build your own nesting box](/vogelwissen/heimische-straeucher-fuer-voegel/) provides instructions and explains the right place [Hang the nesting box correctly](/vogelwissen/vogeltraenke-vogelbad/).
 - **Half caves** for robins, black redstarts and spotted flycatchers.
 - **Ivy and Virginia creeper** on walls and facades provide nesting places and cover in winter. Ivy blooms late in the year and bears berries in the winter.
 - **Old trees with caves** should be preserved if possible, as long as they are secure.

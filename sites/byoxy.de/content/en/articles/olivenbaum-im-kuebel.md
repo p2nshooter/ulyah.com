@@ -43,7 +43,7 @@ Olive trees are naturally adapted to drought, but in the pot they need regular w
 - **Spring and autumn:** Water significantly less because less water evaporates.
 - **Winter:** only enough so that the bale does not dry out completely. In cool winter quarters, a small amount of water every two to four weeks is often enough.
 
-Both drought stress and waterlogging lead to leaf fall. When it is dry, the leaves first curl up and become dull; when they are waterlogged, they turn yellow and fall off, even though the soil is wet. You can find general tips in the guide [Balcony irrigation](/ratgeber/balkon-bewaesserung/).
+Both drought stress and waterlogging lead to leaf fall. When it is dry, the leaves first curl up and become dull; when they are waterlogged, they turn yellow and fall off, even though the soil is wet. You can find general tips in the guide [Balcony irrigation](/ratgeber/blumenerde-und-substrat/).
 
 ## Fertilize
 
@@ -99,7 +99,7 @@ Clear out the olive tree in spring when severe night frosts are no longer expect
 - **Yellow leaves:** often waterlogged, rarely nutrient deficiency. Check the vent hole and coaster.
 - **Rolled, dull leaves:** Lack of water. Water thoroughly.
 - **Round, dark spots with a yellowish area:** This so-called peacock eye disease is a fungal disease that occurs in damp weather. Remove affected leaves, place the tree in an airy place and avoid watering over the foliage.
-- **Pests:** Scale insects, mealy bugs and spider mites often appear in winter quarters. Check the undersides of leaves and shoots regularly. See [Combat Mealybugs and Mealybugs](/ratgeber/wollaeuse-und-schmierlaeuse/) and [Combat Spider Mites](/ratgeber/spinnmilben-bekaempfen/).
+- **Pests:** Scale insects, mealy bugs and spider mites often appear in winter quarters. Check the undersides of leaves and shoots regularly. See [Combat Mealybugs and Mealybugs](/ratgeber/balkon-bewaesserung/) and [Combat Spider Mites](/ratgeber/kuebelpflanzen-ueberwintern/).
 
 ## What you should pay attention to when buying
 

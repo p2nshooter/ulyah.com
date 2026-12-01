@@ -139,7 +139,7 @@ You can, but it will lose shine and accumulate streaks. It is better suited for 
 
 It probably absorbed skin oils, creams, or sweat. The change is usually permanent, so it is advisable to protect it from the beginning.
 
-More guides on minerals and crystals in the [Rough Gems](/es/categoria/gemas-en-bruto/) section.
+More guides on minerals and crystals in the [Rough Gems](/es/mantenimiento-y-limpieza-de-joyas/) section.
 
 ## In summary
 

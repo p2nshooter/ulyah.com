@@ -110,7 +110,7 @@ Smooth leather absorbs grease quickly. Immediately blot fresh stains with kitche
 - **In the dryer before the stain is gone:** Heat sets grease stains and turns them yellow.
 - **Too much detergent on upholstery:** Soap residue attracts dirt. Always blot clearly.
 - **Naphtha near flames:** It is highly flammable.
-- **Mixing agents:** Different cleaners never belong together. The rules are on the page [Safety when cleaning](/sicherheit-beim-putzen/).
+- **Mixing agents:** Different cleaners never belong together. The rules are on the page [Safety when cleaning](/ratgeber/flecken-entfernen-grundregeln/).
 
 ## Frequently asked questions
 
@@ -124,7 +124,7 @@ Yes, similar to cornstarch, powder absorbs some of the fat. Afterwards, you stil
 
 ### What helps with grease stains on wood?
 
-On painted wood, a damp cloth with a little detergent is usually sufficient. Grease absorbs into oiled or untreated wood. Sprinkle on cornstarch, let it work and then treat the area with the care oil intended for the wood. You can find further instructions in the [Remove stains](/themen/flecken-entfernen/) section.
+On painted wood, a damp cloth with a little detergent is usually sufficient. Grease absorbs into oiled or untreated wood. Sprinkle on cornstarch, let it work and then treat the area with the care oil intended for the wood. You can find further instructions in the [Remove stains](/ratgeber/gallseife/) section.
 
 ## Briefly summarized
 

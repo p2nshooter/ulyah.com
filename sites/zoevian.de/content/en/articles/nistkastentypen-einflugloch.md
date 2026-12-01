@@ -65,7 +65,7 @@ Half caves have a front wall that only reaches about half the height. The upper 
 - **Black Redstart:** likes to breed on buildings, under eaves, on carports or in barns.
 - **Spotted Flycatcher:** likes semi-caves on house walls with ivy or wild vine.
 - **Pair Wagtail:** breeds in niches on buildings, often near water.
-- **Robins and Wrens:** prefer semi-caves very deep and well hidden, for example in thick ivy or in a hedge. More about this in the guide [Robins in the Garden](/vogelwissen/rotkehlchen-im-garten/).
+- **Robins and Wrens:** prefer semi-caves very deep and well hidden, for example in thick ivy or in a hedge. More about this in the guide [Robins in the Garden](/vogelwissen/nistkasten-bauen-anleitung/).
 
 ### What to pay attention to?
 
@@ -73,7 +73,7 @@ Half caves are more easily accessible to magpies, jays and cats. They should the
 
 ## Colony house for sparrows
 
-House sparrows breed socially. A **colony house** with three or more chambers next to each other, each with its own entrance hole, is ideal for them. It is hung on buildings, at least three meters high and, if possible, under an eaves. You can read why sparrows need help and what else they need in the guide [House Sparrow: How to Help Sparrows](/vogelwissen/haussperling-spatzen-helfen/).
+House sparrows breed socially. A **colony house** with three or more chambers next to each other, each with its own entrance hole, is ideal for them. It is hung on buildings, at least three meters high and, if possible, under an eaves. You can read why sparrows need help and what else they need in the guide [House Sparrow: How to Help Sparrows](/vogelwissen/rotkehlchen-im-garten/).
 
 ## Starling box
 

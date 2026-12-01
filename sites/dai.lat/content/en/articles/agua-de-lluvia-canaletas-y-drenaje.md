@@ -122,7 +122,7 @@ In houses with wide eaves and a lot that directs water away from the walls, some
 
 Check the slope of the patio, add a linear grate in front of the door and, if possible, raise the threshold slightly. Also check that the patio drain is not clogged.
 
-More ideas in the section [Patios and exteriors](/temas/patios-y-exteriores/) and in the guide on [safe balconies and terraces](/articulos/balcones-y-terrazas-seguras/).
+More ideas in the section [Patios and exteriors](/articulos/techos-y-cubiertas/) and in the guide on [safe balconies and terraces](/temas/patios-y-exteriores/).
 
 ## In summary
 

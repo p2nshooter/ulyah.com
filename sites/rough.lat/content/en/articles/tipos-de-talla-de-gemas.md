@@ -55,7 +55,7 @@ Shapes with points, such as pear, marquise or heart, require settings that prote
 
 ## The round brilliant
 
-The modern round brilliant, with 57 or 58 facets, is the most studied cut in the world. At the beginning of the twentieth century, calculations were published on the proportions that best used light in a diamond, and since then the cut has been perfected with increasingly precise measuring instruments. Its goal is to balance three effects: the white glow, the colorful flashes, called fire, and the twinkling when the stone moves. We see it in the guide on [diamonds: essential guide](/es/diamantes-guia-esencial/).
+The modern round brilliant, with 57 or 58 facets, is the most studied cut in the world. At the beginning of the twentieth century, calculations were published on the proportions that best used light in a diamond, and since then the cut has been perfected with increasingly precise measuring instruments. Its goal is to balance three effects: the white glow, the colorful flashes, called fire, and the twinkling when the stone moves. We see it in the guide on [diamonds: essential guide](/es/tipos-de-engaste/).
 
 ## ancient carvings
 
@@ -64,7 +64,7 @@ Before modern tools, carvers worked with other shapes that are back in fashion t
 - **Pink size:** Flat base and domed top covered with triangular facets; widely used in jewelry from past centuries.
 - **Old Mine and Antique European Carving:** Hand-carved brilliants, with small table, high crown and open butt, giving wide flares and warm appearance.
 
-These carvings have a loyal following today and appear on antique jewelry and vintage-inspired pieces. We discuss it in the guide about [inherited and second-hand jewelry](/es/joyas-heredadas-y-de-segunda-mano/).
+These carvings have a loyal following today and appear on antique jewelry and vintage-inspired pieces. We discuss it in the guide about [inherited and second-hand jewelry](/es/diamantes-guia-esencial/).
 
 ## The cabochon
 
@@ -74,7 +74,7 @@ The cabochon is a facetless cut, with a domed and polished top. It is the oldest
 - **Optical phenomena:** the star of sapphires and star rubies or the luminous line of the cat's eye only appear in a well-oriented cabochon.
 - **Stones with many inclusions,** that faceted would look cloudy but in cabochon they show off their color.
 
-There are high and low cabochons, with a flat or domed base, and even double ones, with both sides curved. We see this in more detail in the guide on [Colombian emeralds](/es/esmeraldas-colombianas-de-la-mina-a-la-mesa/), where the cabochon is common for the most included material.
+There are high and low cabochons, with a flat or domed base, and even double ones, with both sides curved. We see this in more detail in the guide on [Colombian emeralds](/es/joyas-heredadas-y-de-segunda-mano/), where the cabochon is common for the most included material.
 
 ## Briolette, beads and fancy carvings
 
@@ -100,7 +100,7 @@ There are high and low cabochons, with a flat or domed base, and even double one
 - **Calibrated size:** standard measurements, in exact millimeters, that fit standard frames. You usually sacrifice some weight to achieve those measurements.
 - **Native or original size:** made to retain the maximum weight of the rough, often with irregular proportions or a very deep pavilion.
 
-Recarving a native stone can greatly improve its beauty, but reduces its weight. It is a decision that should be made with an experienced cutter, as we explain in the guide on [from rough to gem: guidance and performance](/es/del-bruto-a-la-gema-orientacion-y-rendimiento/).
+Recarving a native stone can greatly improve its beauty, but reduces its weight. It is a decision that should be made with an experienced cutter, as we explain in the guide on [from rough to gem: guidance and performance](/es/esmeraldas-colombianas-de-la-mina-a-la-mesa/).
 
 ## How to judge the quality of a size
 

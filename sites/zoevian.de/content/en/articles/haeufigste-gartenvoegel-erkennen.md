@@ -30,7 +30,7 @@ The house sparrow is regularly the most frequently reported garden bird in the l
 
 ### Field sparrow
 
-The tree sparrow is somewhat smaller and more delicate. Males and females look the same. The safest feature is the **black cheek patch on white cheek**, plus a **chocolate brown parting**. He tends to live on the outskirts of town, in allotments and fields. You can read why sparrows have become rarer in many cities and how you can help them in the guide about the [House Sparrow](/vogelwissen/haussperling-spatzen-helfen/).
+The tree sparrow is somewhat smaller and more delicate. Males and females look the same. The safest feature is the **black cheek patch on white cheek**, plus a **chocolate brown parting**. He tends to live on the outskirts of town, in allotments and fields. You can read why sparrows have become rarer in many cities and how you can help them in the guide about the [House Sparrow](/vogelwissen/voegel-bestimmen-lernen/).
 
 ## The tits
 
@@ -40,7 +40,7 @@ The great tit is the largest and most common of our tits. It has a **black head 
 
 ### Blue tit
 
-Smaller, more colorful and more agile: the blue tit has a **sky blue crown**, a white cheek with a black eye stripe, blue wings and a yellow underside without a wide central stripe. She likes to do gymnastics upside down on thin twigs and suet balls. Our guide about [Great Tit and Blue Tit](/vogelwissen/kohlmeise-und-blaumeise/) compares both species in detail.
+Smaller, more colorful and more agile: the blue tit has a **sky blue crown**, a white cheek with a black eye stripe, blue wings and a yellow underside without a wide central stripe. She likes to do gymnastics upside down on thin twigs and suet balls. Our guide about [Great Tit and Blue Tit](/vogelwissen/haussperling-spatzen-helfen/) compares both species in detail.
 
 ### More tits
 
@@ -50,7 +50,7 @@ The **coal tit** (small, black head with white neck patch, no yellow breast), th
 
 ### Blackbird
 
-Almost everyone knows the blackbird. The **male is jet black with a bright orange-yellow beak** and yellow eye ring. The **female is dark brown**, often with a slightly spotted chest area, and has a brownish beak. Young blackbirds are reddish brown and spotted and are therefore often mistaken for thrushes. The song of the blackbird is a melodic, fluting song that is performed in spring at dusk by roof ridges and antennae. More about her life can be found in the guide [The Blackbird in the Garden](/vogelwissen/amsel-im-garten/).
+Almost everyone knows the blackbird. The **male is jet black with a bright orange-yellow beak** and yellow eye ring. The **female is dark brown**, often with a slightly spotted chest area, and has a brownish beak. Young blackbirds are reddish brown and spotted and are therefore often mistaken for thrushes. The song of the blackbird is a melodic, fluting song that is performed in spring at dusk by roof ridges and antennae. More about her life can be found in the guide [The Blackbird in the Garden](/vogelwissen/kohlmeise-und-blaumeise/).
 
 ### Song Thrush
 
@@ -60,7 +60,7 @@ The song thrush is slightly smaller than the blackbird, warm brown above and **l
 
 ### Robin
 
-Small, plump, with **orange-red chest and forehead** framed by a gray border. The robin is surprisingly trusting and follows people when they are gardening because digging reveals insects and worms. It even sings in winter because both sexes then defend their own territory. More about this in the guide about the [Robin](/vogelwissen/rotkehlchen-im-garten/).
+Small, plump, with **orange-red chest and forehead** framed by a gray border. The robin is surprisingly trusting and follows people when they are gardening because digging reveals insects and worms. It even sings in winter because both sexes then defend their own territory. More about this in the guide about the [Robin](/vogelwissen/amsel-im-garten/).
 
 ### wren
 
@@ -78,7 +78,7 @@ The chaffinch is one of the most common breeding birds in Germany. The **male** 
 
 ### Greenfinch
 
-Strongly built, with a thick, light beak, **olive green plumage** and **bright yellow markings** on the edge of the wings and tail. In spring you can hear his drawled, nasal “dschuuii”. Greenfinches have become rarer in many places in recent years due to a parasitic disease, trichomoniasis. Clean feeding places help, see [Keeping feeding places clean](/vogelwissen/futterstelle-hygiene-krankheiten/).
+Strongly built, with a thick, light beak, **olive green plumage** and **bright yellow markings** on the edge of the wings and tail. In spring you can hear his drawled, nasal “dschuuii”. Greenfinches have become rarer in many places in recent years due to a parasitic disease, trichomoniasis. Clean feeding places help, see [Keeping feeding places clean](/vogelwissen/rotkehlchen-im-garten/).
 
 ### goldfinch
 
@@ -100,7 +100,7 @@ You can recognize our largest pigeon by its **white neck patch** and **white win
 
 ### Magpie, carrion crow and jay
 
-The **Magpie** is black and white with a long, shimmering green tail. The **Carrion Crow** is completely black with a strong beak. The **Jay** is pink-brown with bright **blue-black banded wing feathers** and a white rump that stands out in flight. Our guide to [Corvids in the Garden](/vogelwissen/rabenvoegel-im-garten/) explains what the bad reputation of these birds is all about.
+The **Magpie** is black and white with a long, shimmering green tail. The **Carrion Crow** is completely black with a strong beak. The **Jay** is pink-brown with bright **blue-black banded wing feathers** and a white rump that stands out in flight. Our guide to [Corvids in the Garden](/vogelwissen/futterstelle-hygiene-krankheiten/) explains what the bad reputation of these birds is all about.
 
 ## Other frequent guests
 
@@ -114,11 +114,11 @@ The nuthatch is the only native bird that can climb **upside down down the tree 
 
 ### Great spotted woodpecker
 
-Black and white patterned with **red undertail coverts**. The male also has a red spot on his neck. Great spotted woodpeckers like to visit suet balls and peanut dispensers. How to distinguish it from its relatives can be found in the guide about [woodpeckers in Germany](/vogelwissen/spechte-in-deutschland/).
+Black and white patterned with **red undertail coverts**. The male also has a red spot on his neck. Great spotted woodpeckers like to visit suet balls and peanut dispensers. How to distinguish it from its relatives can be found in the guide about [woodpeckers in Germany](/vogelwissen/rabenvoegel-im-garten/).
 
 ### Swifts
 
-Swifts are almost only seen in the air: **crescent-shaped, long wings**, dark plumage, shrill “srieh” calls. They are only with us from the beginning of May to the beginning of August and breed in crevices in buildings. Many people confuse them with swallows; What the difference is and how to help both can be found in the guide about [swallows and swifts](/vogelwissen/schwalben-mauersegler-helfen/).
+Swifts are almost only seen in the air: **crescent-shaped, long wings**, dark plumage, shrill “srieh” calls. They are only with us from the beginning of May to the beginning of August and breed in crevices in buildings. Many people confuse them with swallows; What the difference is and how to help both can be found in the guide about [swallows and swifts](/vogelwissen/spechte-in-deutschland/).
 
 ## The most common mix-ups at a glance
 
@@ -132,19 +132,19 @@ Swifts are almost only seen in the air: **crescent-shaped, long wings**, dark pl
 
 ## When you see which birds
 
-Not all species are in the garden all year round. Most of the titmice, sparrows, blackbirds, robins, nuthatches, great spotted woodpeckers, magpies and wood pigeons are here all year round, although some species are joined by birds from Northern and Eastern Europe in winter. **Summer guests** such as swifts, house and barn swallows, redstarts and blackcaps spend the winter in southern Europe or Africa. **Winter guests** such as bramblings, redwings and waxwings only appear in the cold season, in large numbers in some years and not at all in others. Our [Bird Year in the Garden](/vogelwissen/vogeljahr-im-garten/) gives you an overview of the year.
+Not all species are in the garden all year round. Most of the titmice, sparrows, blackbirds, robins, nuthatches, great spotted woodpeckers, magpies and wood pigeons are here all year round, although some species are joined by birds from Northern and Eastern Europe in winter. **Summer guests** such as swifts, house and barn swallows, redstarts and blackcaps spend the winter in southern Europe or Africa. **Winter guests** such as bramblings, redwings and waxwings only appear in the cold season, in large numbers in some years and not at all in others. Our [Bird Year in the Garden](/vogelwissen/schwalben-mauersegler-helfen/) gives you an overview of the year.
 
 ## Tips for getting started
 
 - **First observe just one feeding area.** This is where the birds come close and you can compare features at your leisure.
 - **Learn the common ones thoroughly.** Anyone who knows house sparrows, great tits, blackbirds and chaffinches will recognize deviations immediately.
 - **Note what you see.** Date, time, type and number. After a year you will have a little diary of your garden.
-- **Listen.** Many birds are heard before you see them. With the first five to ten voices, the garden suddenly comes to life. Our guide [Learn bird sounds](/vogelwissen/vogelstimmen-lernen/) shows how to do this.
+- **Listen.** Many birds are heard before you see them. With the first five to ten voices, the garden suddenly comes to life. Our guide [Learn bird sounds](/vogelwissen/vogeljahr-im-garten/) shows how to do this.
 - **Take a pair of binoculars.** Even a simple pair of 8×42 binoculars will reveal details hidden from the naked eye. Which model is suitable can be found in the guide [binoculars for bird watching] (/vogelwissen/fernglas-vogelbeobachtung-kaufen/).
 
 ## Why it's worth knowing your garden birds
 
-Anyone who recognizes birds sees their garden with different eyes. You will notice which plants are particularly popular, when the first young birds will fly out and whether the new nesting box has proven itself. Many garden bird species have lost populations in recent decades because of a lack of insects, nesting places and natural corners. Any garden with native shrubs, some wild growth and a clean water source helps. And anyone who reports their observations in one of the large participatory censuses helps experts understand how our birds are doing. The guide on [participating bird counts](/vogelwissen/vogelzaehlung-mitmachen/) explains how this works.
+Anyone who recognizes birds sees their garden with different eyes. You will notice which plants are particularly popular, when the first young birds will fly out and whether the new nesting box has proven itself. Many garden bird species have lost populations in recent decades because of a lack of insects, nesting places and natural corners. Any garden with native shrubs, some wild growth and a clean water source helps. And anyone who reports their observations in one of the large participatory censuses helps experts understand how our birds are doing. The guide on [participating bird counts](/vogelwissen/vogelstimmen-lernen/) explains how this works.
 
 ## Conclusion
 

@@ -25,7 +25,7 @@ Heat-loving crops with a long development time such as tomatoes and peppers need
 
 A good seedbed is finely crumbly on the surface and loose underneath, but not hollow. Fine seeds need close contact with moist soil.
 
-1. **Loosening:** Loosen the soil with the digging fork or sow tooth without turning it over, as described in [Gardening Without Digging](/gartenwissen/gaertnern-ohne-umgraben/).
+1. **Loosening:** Loosen the soil with the digging fork or sow tooth without turning it over, as described in [Gardening Without Digging](/gartenwissen/jungpflanzen-abhaerten-und-auspflanzen/).
 2. **Remove leftover mulch:** Pull leaves, mulch or leftover green manure aside. For fine seeds the surface must be free.
 3. **Compost:** Work mature, fine compost flat into the top layer. Coarse compost interferes with germination.
 4. **Rake:** Scrape the surface in several directions until there are no large lumps left.
@@ -44,7 +44,7 @@ It's not the calendar date that decides, but the temperature in the ground. A si
 | Salad, kohlrabi | around 5 to 8 °C, germinates more poorly at over 20 °C |
 | Beans, zucchini, pumpkin, cucumbers | around 10 to 12 °C, better 15 °C |
 
-Beans in cold, wet soil will rot before they germinate. Therefore, only place them after the Ice Saints when the ground is warm. You can find the correct dates for each vegetable in the [Sowing Calendar for Vegetables](/gartenwissen/aussaatkalender-gemuese/).
+Beans in cold, wet soil will rot before they germinate. Therefore, only place them after the Ice Saints when the ground is warm. You can find the correct dates for each vegetable in the [Sowing Calendar for Vegetables](/gartenwissen/gaertnern-ohne-umgraben/).
 
 ## Sow correctly
 
@@ -84,7 +84,7 @@ Most failures with no-till occur in the first two weeks. Keep the seeds evenly m
 
 ## Birds and snails
 
-Blackbirds scratch in freshly sown beds, pigeons and pheasants peck at peas and bean seedlings. A fleece or net over arches protects the seeds until the plants are strong. Snails eat young seedlings overnight. Check fresh seeds in the evening and morning and collect snails. For more methods, see [Slugs Without Poison](/gartenwissen/schnecken-ohne-gift/).
+Blackbirds scratch in freshly sown beds, pigeons and pheasants peck at peas and bean seedlings. A fleece or net over arches protects the seeds until the plants are strong. Snails eat young seedlings overnight. Check fresh seeds in the evening and morning and collect snails. For more methods, see [Slugs Without Poison](/gartenwissen/aussaatkalender-gemuese/).
 
 ## Isolate
 
@@ -103,7 +103,7 @@ It is best to separate when the soil is moist and then press the remaining plant
 
 ## Follow-up seeds
 
-Do not sow fast-growing crops such as radishes, lettuce, spinach and French beans all at once, but in small quantities every two to four weeks. This means you have a consistent harvest throughout the entire season. [Pre-crop, main crop, post-crop](/gartenwissen/vor-und-nachkultur/) describes how you can use free areas again immediately after the harvest.
+Do not sow fast-growing crops such as radishes, lettuce, spinach and French beans all at once, but in small quantities every two to four weeks. This means you have a consistent harvest throughout the entire season. [Pre-crop, main crop, post-crop](/gartenwissen/schnecken-ohne-gift/) describes how you can use free areas again immediately after the harvest.
 
 ## Direct seeding and mulch
 
@@ -121,7 +121,7 @@ Give each child their own small row or square and label it with a wooden sign. T
 
 ### Why aren't my carrots sprouting?
 
-Common reasons include dryness in the first few weeks, a crusty surface, sowing too deep, cold soil or old seeds. Do a germination test as described in [Germination test and storing seeds](/gartenwissen/keimprobe-und-saatgut-lagern/) and keep the seeds consistently moist.
+Common reasons include dryness in the first few weeks, a crusty surface, sowing too deep, cold soil or old seeds. Do a germination test as described in [Germination test and storing seeds](/gartenwissen/vor-und-nachkultur/) and keep the seeds consistently moist.
 
 ### Are seed tapes worth it?
 

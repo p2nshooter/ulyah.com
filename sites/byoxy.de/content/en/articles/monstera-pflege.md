@@ -135,7 +135,7 @@ Yellow leaves with brown, soft spots also indicate root problems. On the other h
 
 ### Is the Monstera poisonous?
 
-It contains calcium oxalate crystals, which irritate the mouth and throat when chewed. Keep out of reach of children and pets. See [Plant Safety](/pflanzensicherheit/).
+It contains calcium oxalate crystals, which irritate the mouth and throat when chewed. Keep out of reach of children and pets. See [Plant Safety](/ratgeber/gelbe-blaetter-ursachen/).
 
 ### How big does a Monstera get?
 

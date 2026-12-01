@@ -110,9 +110,9 @@ Yes, there are reinforcement techniques with meshes, collar beams and other elem
 
 ### Do earthen houses attract moisture?
 
-The soil absorbs and releases moisture, but a well-protected house with good boots, a good hat and breathable plaster stays dry. Problems appear when water reaches the walls continuously. More information in the guide on [humidity in walls](/articulos/humedad-en-paredes-causas-y-soluciones/).
+The soil absorbs and releases moisture, but a well-protected house with good boots, a good hat and breathable plaster stays dry. Problems appear when water reaches the walls continuously. More information in the guide on [humidity in walls](/articulos/pinturas-interior-y-exterior/).
 
-More guides on materials in the [Materials and finishes](/temas/materiales-y-acabados/) section, such as [brick and block](/articulos/ladrillo-y-bloque-tipos-y-usos/).
+More guides on materials in the [Materials and finishes](/articulos/madera-en-casa-especies-y-cuidados/) section, such as [brick and block](/articulos/humedad-en-paredes-causas-y-soluciones/).
 
 ## In summary
 

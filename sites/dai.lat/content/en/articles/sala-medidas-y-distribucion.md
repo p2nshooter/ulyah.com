@@ -66,7 +66,7 @@ A rug of the right size helps tie the whole thing together. We explain it in the
 - **Tall, shallow shelves** instead of low, wide furniture.
 - **A large mirror** that multiplies the light.
 
-More ideas in the guide to [gain space in a small apartment](/articulos/departamento-pequeno-ganar-espacio/).
+More ideas in the guide to [gain space in a small apartment](/articulos/cortinas-textiles-y-alfombras/).
 
 ## Integrated living room and dining room
 
@@ -75,7 +75,7 @@ In many current homes, the living room and dining room share a single room. So t
 - **Define each area with a rug** and your own lighting: a hanging lamp over the table and floor or table lamps in the room.
 - **Use the back of the sofa as a divider,** with a low console behind it.
 - **Leave a clear passage** between both areas, of at least 75 to 90 centimeters.
-- **Keep a common color palette** so everything looks like a set. The [interior colors](/articulos/colores-para-interiores/) guide helps you choose it.
+- **Keep a common color palette** so everything looks like a set. The [interior colors](/articulos/departamento-pequeno-ganar-espacio/) guide helps you choose it.
 
 ## Try before you buy
 
@@ -83,7 +83,7 @@ Before buying a sofa or table, mark its outline on the floor with paper tape or 
 
 ## Light in the room
 
-The room needs several layers of light: soft general lighting, reading lamps next to the seats and some ambient lighting at night. Avoid depending on a single central focus. The [house lighting](/articulos/iluminacion-de-la-casa/) guide explains how to combine them.
+The room needs several layers of light: soft general lighting, reading lamps next to the seats and some ambient lighting at night. Avoid depending on a single central focus. The [house lighting](/articulos/colores-para-interiores/) guide explains how to combine them.
 
 ## Comfort depending on the weather
 
@@ -93,7 +93,7 @@ The room needs several layers of light: soft general lighting, reading lamps nex
 
 ## Acoustics: less echo, better conversation
 
-Rooms with hard floors, smooth walls, and little furniture produce an echo. A rug, curtains, cushions, a bookcase with books and some large plants absorb sound and make conversation more pleasant. If the problem is noise coming from outside, the [sound insulation at home](/articulos/aislamiento-acustico-en-casa/) guide offers solutions.
+Rooms with hard floors, smooth walls, and little furniture produce an echo. A rug, curtains, cushions, a bookcase with books and some large plants absorb sound and make conversation more pleasant. If the problem is noise coming from outside, the [sound insulation at home](/articulos/iluminacion-de-la-casa/) guide offers solutions.
 
 ## Children, pets and seniors
 
@@ -125,7 +125,7 @@ Yes, in large rooms or integrated with the dining room. Its backrest can be used
 
 Measure the wall or available space and subtract the circulation steps. A sofa that leaves at least 60 to 90 centimeters free on the sides for movement is usually a good reference.
 
-More ideas in the section [Interiors and decoration](/temas/interiores-y-decoracion/) and in the guide on [distribution of the house by zones](/articulos/distribucion-de-la-casa-por-zonas/).
+More ideas in the section [Interiors and decoration](/articulos/aislamiento-acustico-en-casa/) and in the guide on [distribution of the house by zones](/temas/interiores-y-decoracion/).
 
 ## In summary
 

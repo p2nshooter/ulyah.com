@@ -24,7 +24,7 @@ Its hardness makes it resistant to scratches, but not indestructible: a strong b
 
 ## How it is formed and where it comes from
 
-Natural diamonds are formed in the Earth's mantle, at great depth, and reach the surface in eruptions of special magmas that form kimberlite chimneys. We tell it in the guide on [how gems are formed](/es/como-se-forman-las-gemas/).
+Natural diamonds are formed in the Earth's mantle, at great depth, and reach the surface in eruptions of special magmas that form kimberlite chimneys. We tell it in the guide on [how gems are formed](/es/dureza-tenacidad-y-estabilidad/).
 
 For centuries, India was practically the only known source. In the eighteenth century, the mines of Minas Gerais turned Brazil into the world's largest producer, and in the nineteenth century it was South Africa's turn. Today, most of the production comes from countries in Africa, Russia, Canada and Australia. In Latin America there is production, especially alluvial, but it is small compared to those countries.
 
@@ -72,7 +72,7 @@ The cut is the factor that most influences the beauty of a diamond, because it d
 - **One that is too deep** loses light on the sides and looks smaller from the front.
 - **A good cut** can make a diamond of average color or clarity look better than a better graded but poorly cut one.
 
-In addition to the round brilliant, there are shapes such as the princess, the oval, the cushion, the emerald, the pear, the marquise or the heart, each one with its own character. We see it in the guide on [types of gem cutting](/es/tipos-de-talla-de-gemas/).
+In addition to the round brilliant, there are shapes such as the princess, the oval, the cushion, the emerald, the pear, the marquise or the heart, each one with its own character. We see it in the guide on [types of gem cutting](/es/como-se-forman-las-gemas/).
 
 ## The weight
 
@@ -94,7 +94,7 @@ Outside the colorless scale are fancy diamonds, with intense colors such as yell
 - **Irradiation and annealing:** create fantasy colors.
 - **Coatings:** thin layers that modify the color.
 
-All must be declared, and the laboratory reports indicate them. We explain it in the guide on [gem treatments](/es/tratamientos-de-gemas/).
+All must be declared, and the laboratory reports indicate them. We explain it in the guide on [gem treatments](/es/tipos-de-talla-de-gemas/).
 
 ## Natural, laboratory and imitations
 
@@ -106,11 +106,11 @@ All must be declared, and the laboratory reports indicate them. We explain it in
 | cubic zirconia | zirconium oxide, imitation | heavier, less hard, with very marked flashes of color |
 | Colorless sapphire, glass | other materials | properties other than diamond |
 
-Lab diamonds are real diamonds, but their price is much lower and their resale value is low. We see it in the guide on [synthetic and laboratory gems](/es/gemas-sinteticas-y-de-laboratorio/), and in the guide on [imitations and doublets](/es/imitaciones-y-dobletes/) we explain the limits of diamond testers.
+Lab diamonds are real diamonds, but their price is much lower and their resale value is low. We see it in the guide on [synthetic and laboratory gems](/es/tratamientos-de-gemas/), and in the guide on [imitations and doublets](/es/gemas-sinteticas-y-de-laboratorio/) we explain the limits of diamond testers.
 
 ## The Kimberley Process and the origin
 
-The Kimberley Process is an international certification system created at the beginning of this century to prevent the trade in rough diamonds that finance armed conflicts. It has reduced that trade, but it has limitations: it applies to rough diamonds, it certifies countries and not specific mines, and its definition of a conflict diamond is narrow. If the origin matters to you, ask the seller about the traceability of the stone and their sourcing policies. The guide on [responsible gold and traceability](/es/oro-responsable-y-trazabilidad/) expands on these ideas.
+The Kimberley Process is an international certification system created at the beginning of this century to prevent the trade in rough diamonds that finance armed conflicts. It has reduced that trade, but it has limitations: it applies to rough diamonds, it certifies countries and not specific mines, and its definition of a conflict diamond is narrow. If the origin matters to you, ask the seller about the traceability of the stone and their sourcing policies. The guide on [responsible gold and traceability](/es/imitaciones-y-dobletes/) expands on these ideas.
 
 ## How to choose on a budget
 
@@ -121,7 +121,7 @@ The Kimberley Process is an international certification system created at the be
 5. **Request a report from a recognized laboratory** and compare stones with reports from the same laboratory.
 6. **See the stone in person** or on high quality video, not just the numbers.
 
-If it is for an engagement ring, also see the guide on [engagement rings](/es/anillos-de-compromiso/).
+If it is for an engagement ring, also see the guide on [engagement rings](/es/oro-responsable-y-trazabilidad/).
 
 ## Diamond care
 
@@ -131,7 +131,7 @@ If it is for an engagement ring, also see the guide on [engagement rings](/es/an
 - **Avoid sharp blows,** which can chip it.
 - **Do not use ultrasound** on diamonds with filled fissures or many inclusions.
 
-More tips in the guide on [jewelry maintenance and cleaning](/es/mantenimiento-y-limpieza-de-joyas/).
+More tips in the guide on [jewelry maintenance and cleaning](/es/anillos-de-compromiso/).
 
 ## Frequent errors
 
@@ -157,9 +157,9 @@ No. They are real diamonds created in a laboratory, with the same composition an
 
 ### Is a report needed?
 
-For diamonds of a certain size, it is highly recommended, from a recognized laboratory. We explain it in the guide on [gemology laboratory reports](/es/informes-de-laboratorio-gemologico/).
+For diamonds of a certain size, it is highly recommended, from a recognized laboratory. We explain it in the guide on [gemology laboratory reports](/es/mantenimiento-y-limpieza-de-joyas/).
 
-More guides on gems and their valuation in the [Gemstones](/es/categoria/piedras-preciosas/) section.
+More guides on gems and their valuation in the [Gemstones](/es/informes-de-laboratorio-gemologico/) section.
 
 ## In summary
 

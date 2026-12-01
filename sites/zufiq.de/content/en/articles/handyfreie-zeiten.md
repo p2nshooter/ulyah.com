@@ -50,7 +50,7 @@ Modern smartphones have functions that support cell phone-free times:
 - **Exceptions for important contacts:** Family or care facility comes through, everything else waits
 - **App Limits:** certain apps are blocked after a set time
 - **Grayscale mode:** a colorless screen looks significantly less attractive
-- **Reduce notifications:** How to do this can be found in the guide [Taming notifications](/ratgeber/benachrichtigungen-zaehmen/).
+- **Reduce notifications:** How to do this can be found in the guide [Taming notifications](/ratgeber/bildschirmzeit-reduzieren/).
 
 ### 5. Have a replacement ready
 

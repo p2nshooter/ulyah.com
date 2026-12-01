@@ -106,7 +106,7 @@ The feeding area in your own garden is an ideal training area. A tip for natural
 
 ### At the trough
 
-Birds at a watering trough or bathing are wonderful motifs. A shallow bowl with a stone in the middle provides a natural stage. More about this in the guide [bird bath and bird bath](/vogelwissen/vogeltraenke-vogelbad/).
+Birds at a watering trough or bathing are wonderful motifs. A shallow bowl with a stone in the middle provides a natural stage. More about this in the guide [bird bath and bird bath](/vogelwissen/voegel-fuettern-grundlagen/).
 
 ### Out of hiding
 

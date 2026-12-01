@@ -33,13 +33,13 @@ Most home remedy tips can be classified with a few simple questions:
 
 **What's wrong:** Cola contains phosphoric acid, but in far too small an amount to dissolve solid urine scale or rust. In addition, sugar and dyes are left behind, which can stick, attract insects and cause new stains. Cola has no advantage over cold water on blood stains.
 
-**Better:** To combat urine scale, use an acidic toilet cleaner or citric acid with a long exposure time, see [Cleaning the toilet and removing urine scale] (/ratgeber/toilette-reinigen-urinstein/). To combat blood, use cold water, gall soap and detergent containing enzymes, see [Removing blood stains](/ratgeber/blutflecken-entfernen/).
+**Better:** To combat urine scale, use an acidic toilet cleaner or citric acid with a long exposure time, see [Cleaning the toilet and removing urine scale] (/ratgeber/toilette-reinigen-urinstein/). To combat blood, use cold water, gall soap and detergent containing enzymes, see [Removing blood stains](/ratgeber/waschbecken-badewanne-reinigen/).
 
 ## 4. Vinegar disinfects
 
 **Here's the thing:** Vinegar can reduce the number of some germs, but is not a reliable disinfectant. It is not very suitable for mold on plaster containing lime because the lime neutralizes the acid.
 
-**Better:** In the household, thorough cleaning and drying is usually sufficient. The guide [Kitchen Hygiene](/ratgeber/kuechenhygiene/) explains how to work hygienically in the kitchen. Special rules apply when it comes to mold, which can be found in the guide [Preventing and removing mold in the bathroom] (/ratgeber/schimmel-im-bad/).
+**Better:** In the household, thorough cleaning and drying is usually sufficient. The guide [Kitchen Hygiene](/ratgeber/rotweinflecken-entfernen/) explains how to work hygienically in the kitchen. Special rules apply when it comes to mold, which can be found in the guide [Preventing and removing mold in the bathroom] (/ratgeber/schimmel-im-bad/).
 
 ## 5. Hairspray vs. ballpoint pen
 
@@ -51,7 +51,7 @@ Most home remedy tips can be classified with a few simple questions:
 
 **What's wrong:** Toothpaste contains fine cleaning agents and can loosen slight discoloration. However, it is more expensive and no more effective than baking soda paste. On the contrary, it can cause fine scratches on glass, displays, ceramic hobs or painted surfaces. Deep scratches will not disappear with toothpaste.
 
-**Better:** Use a baking soda paste for joints, see [Cleaning tile joints](/ratgeber/fliesenfugen-reinigen/). For silver, the method with baking soda and aluminum foil, described in the guide [Baking soda, soda and baking powder] (/ratgeber/natron-soda-backpulver/).
+**Better:** Use a baking soda paste for joints, see [Cleaning tile joints](/ratgeber/toilette-reinigen-urinstein/). For silver, the method with baking soda and aluminum foil, described in the guide [Baking soda, soda and baking powder] (/ratgeber/natron-soda-backpulver/).
 
 ## 7. Baking powder is the same as baking soda
 
@@ -81,13 +81,13 @@ Most home remedy tips can be classified with a few simple questions:
 
 **What's wrong with it:** Cleaners containing chlorine bleach and disinfect. They hardly help against limescale, urine scale and grease. Because stains disappear, everything appears clean, even though deposits remain. But they are especially dangerous when they come into contact with acidic cleaners because this creates chlorine gas.
 
-**Better:** For lime acid, for fat surfactants or soda, and chlorine products only in exceptional cases according to the instructions. The rules for this can be found on our page [Safety when cleaning](/sicherheit-beim-putzen/).
+**Better:** For lime acid, for fat surfactants or soda, and chlorine products only in exceptional cases according to the instructions. The rules for this can be found on our page [Safety when cleaning](/ratgeber/blutflecken-entfernen/).
 
 ## 12. Lemon juice is as good as citric acid
 
 **What's wrong:** Lemon juice contains significantly less acid than a solution made from powder, but contains sugar and pulp. It helps a little with very light limescale, but leaves behind sticky residue.
 
-**Better:** Citric acid powder in warm water, see [Citric acid in the home](/ratgeber/zitronensaeure/).
+**Better:** Citric acid powder in warm water, see [Citric acid in the home](/ratgeber/kuechenhygiene/).
 
 ## All myths at a glance
 
@@ -142,7 +142,7 @@ Stop immediately and rinse the area thoroughly with clean water. For textiles, w
 
 He explains why it works, names the material on which it works and points out limitations and risks. Tips that promise a cure for everything are usually too good to be true.
 
-You can find more home remedies and their limitations in the [Home Remedies](/themen/hausmittel/) and in the guide [Vinegar in the Household](/ratgeber/essig-im-haushalt/).
+You can find more home remedies and their limitations in the [Home Remedies](/ratgeber/schimmel-im-bad/) and in the guide [Vinegar in the Household](/ratgeber/kugelschreiber-wachs-kaugummi/).
 
 ## Briefly summarized
 

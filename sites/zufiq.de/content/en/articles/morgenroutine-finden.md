@@ -107,16 +107,16 @@ Sometimes it's not the big building blocks that make a morning routine valuable,
 - **Make the bed.** A task that can be completed in two minutes and creates an initial feeling of order.
 - **A conscious first sip.** Don't drink the coffee or tea casually, but enjoy it for a moment by the window.
 - **Three breaths before getting up.** A brief moment of calm before the day begins.
-- **A look at the day.** Take a quick look at the three most important tasks so you can start with clarity. The guide [Plan your day realistically](/ratgeber/tag-realistisch-planen/) shows how to do this.
+- **A look at the day.** Take a quick look at the three most important tasks so you can start with clarity. The guide [Plan your day realistically](/ratgeber/schlafgewohnheiten-verbessern/) shows how to do this.
 - **A kind word.** If you live with others, you can start the day with a quick conversation over breakfast instead of texting on your cell phone.
 
 These rituals hardly take any time, but they noticeably change how the morning feels.
 
 ## For people who can't get going in the morning
 
-Not everyone is a morning person, and that's okay. People have different internal clocks. Some people wake up straight away in the morning, others need an hour to really arrive. If you're the late type, don't schedule demanding tasks in the first hour after getting up, but keep your morning simple and mechanical. You can find out more about your own energy curve in [Divide energy throughout the day](/ratgeber/energie-einteilen/).
+Not everyone is a morning person, and that's okay. People have different internal clocks. Some people wake up straight away in the morning, others need an hour to really arrive. If you're the late type, don't schedule demanding tasks in the first hour after getting up, but keep your morning simple and mechanical. You can find out more about your own energy curve in [Divide energy throughout the day](/ratgeber/tag-realistisch-planen/).
 
-Anyone who wakes up feeling constantly exhausted despite getting enough sleep should have it checked by a doctor. You can find information about contact points on the [Help & Contact Points](/hilfe-und-anlaufstellen/) page.
+Anyone who wakes up feeling constantly exhausted despite getting enough sleep should have it checked by a doctor. You can find information about contact points on the [Help & Contact Points](/ratgeber/energie-einteilen/) page.
 
 ## Frequently asked questions
 
@@ -134,4 +134,4 @@ Then a routine for yourself is often only a few minutes long, and that's okay. M
 
 ## Briefly summarized
 
-A good morning routine is short, reliable and fits your life. It starts in the evening with a realistic bedtime and a prepared morning. Choose two to four building blocks, set a fixed order, initially keep the cell phone at a distance and plan a minimum version for difficult days. After two weeks you check what remains. For more ideas, see the [Habits & Routines](/themen/gewohnheiten-und-routinen/) room.
+A good morning routine is short, reliable and fits your life. It starts in the evening with a realistic bedtime and a prepared morning. Choose two to four building blocks, set a fixed order, initially keep the cell phone at a distance and plan a minimum version for difficult days. After two weeks you check what remains. For more ideas, see the [Habits & Routines](/hilfe-und-anlaufstellen/) room.

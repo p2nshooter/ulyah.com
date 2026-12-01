@@ -129,4 +129,4 @@ Yes. Paddle steamer rides, the mountain railways in Loschwitz, Moritzburg with t
 
 ### Can Dresden be combined with Berlin?
 
-Good. The two cities are around two hours apart by train. Tips for the capital in the guide [Berlin on your first visit](/reisen/berlin-erster-besuch/). You can find more cities under [City Trips](/themen/staedtereisen/).
+Good. The two cities are around two hours apart by train. Tips for the capital in the guide [Berlin on your first visit](/reisen/staedtewochenende-planen/). You can find more cities under [City Trips](/reisen/weihnachtsmaerkte/).

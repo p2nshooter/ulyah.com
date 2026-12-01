@@ -54,28 +54,28 @@ In German tenancy law the following applies roughly:
 ## Degradable ideas for floors
 
 - **Large rugs** are the biggest and easiest way to transform a room.
-- **Floating click vinyl or laminate** over an existing floor, by arrangement. Remove again when moving out. See [Laying laminate flooring](/anleitungen/laminat-verlegen/) and [Vinyl flooring](/anleitungen/vinylboden-klicken-oder-kleben/).
+- **Floating click vinyl or laminate** over an existing floor, by arrangement. Remove again when moving out. See [Laying laminate flooring](/anleitungen/bilder-aufhaengen-ohne-bohren/) and [Vinyl flooring](/anleitungen/laminat-verlegen/).
 - **Loosely layable vinyl planks** with non-slip backing (without glue).
 
 ## kitchen and bathroom
 
-- **Tile stickers** for the kitchen back wall (by arrangement). See [Painting or sticking tiles](/anleitungen/fliesen-streichen-oder-bekleben/).
+- **Tile stickers** for the kitchen back wall (by arrangement). See [Painting or sticking tiles](/anleitungen/vinylboden-klicken-oder-kleben/).
 - **New handles** on kitchen cabinets; save old handles.
 - **Furniture film** for cabinet fronts (choose a quality that can be removed without leaving any residue).
 - **Mirror cabinet, shelves and towel holder** with adhesive systems instead of drilling holes in tiles or in the joints.
 - **Shower curtain, bathroom textiles and plants** for a quick effect.
-- **Renewing silicone joints** is maintenance and usually welcome. See [Renewing silicone joints](/anleitungen/silikonfugen-erneuern/).
+- **Renewing silicone joints** is maintenance and usually welcome. See [Renewing silicone joints](/anleitungen/fliesen-streichen-oder-bekleben/).
 
 ## Light
 
 - **Plug lights** and battery-powered lamps.
 - **Smart bulbs** in existing sockets.
 - **Own ceiling lights** to existing connections (keep originals).
-- See [Planning light in the apartment](/anleitungen/licht-planen-in-der-wohnung/).
+- See [Planning light in the apartment](/anleitungen/silikonfugen-erneuern/).
 
 ## window
 
-- **Clamp pleats and clamp rods** without drilling. See [Assemble the curtain rod](/anleitungen/vorhangstange-montieren/).
+- **Clamp pleats and clamp rods** without drilling. See [Assemble the curtain rod](/anleitungen/licht-planen-in-der-wohnung/).
 - **Window film** as privacy protection (can be removed without leaving any residue, statically adhesive).
 
 ## Balcony power plant in the rental apartment
@@ -103,7 +103,7 @@ A **handover protocol** with photos protects you when you move out:
 
 1. **Check contract:** What renovation obligations really apply? If you are unsure, seek advice.
 2. **Dismantling:** Remove things you have installed yourself unless otherwise agreed.
-3. **Close dowel holes** if required. See [Filling holes in the wall](/anleitungen/loecher-in-der-wand-spachteln/).
+3. **Close dowel holes** if required. See [Filling holes in the wall](/anleitungen/vorhangstange-montieren/).
 4. **Strong colors** paint over lightly if necessary.
 5. **Reinstall original parts** (lights, shower head, handles).
 6. **Clean thoroughly.**
