@@ -31,6 +31,8 @@ const TARIF = {
   "@cf/meta/llama-3.3-70b-instruct-fp8-fast": [29_300, 225_300],
   "@cf/google/gemma-3-12b-it": [34_500, 55_600],
   "@cf/meta/llama-3.1-8b-instruct-fast": [4_500, 38_400],
+  "@cf/openai/gpt-oss-120b": [35_000, 75_000],
+  "@cf/openai/gpt-oss-20b": [20_000, 30_000],
 };
 const AKUN = [
   ["baru", process.env.AI_BARU_ACCOUNT_ID, process.env.AI_BARU_API_KEY, process.env.AI_BARU_EMAIL],
@@ -66,7 +68,7 @@ function akunBebas(butuh) {
 async function tanya(a, model, messages, max_tokens) {
   const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${a.acc}/ai/run/${model}`, {
     method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" },
-    body: JSON.stringify({ messages, max_tokens, temperature: 0.7 }), signal: AbortSignal.timeout(240_000),
+    body: JSON.stringify(/gpt-oss/.test(model) ? { input: messages, max_output_tokens: max_tokens, reasoning: { effort: "low" } } : { messages, max_tokens, temperature: 0.7 }), signal: AbortSignal.timeout(240_000),
   });
   const j = await r.json().catch(() => ({}));
   if (!j.success) {
@@ -74,10 +76,14 @@ async function tanya(a, model, messages, max_tokens) {
     if (/4006|daily free allocation|neurons/i.test(m)) a.habis = true;
     throw new Error(`${model} (${a.nama}): ${m.slice(0, 200)}`);
   }
-  const teks = String(j.result?.response ?? j.result?.choices?.[0]?.message?.content ?? "");
-  const u = j.result?.usage ?? {};
-  const masuk = Number(u.prompt_tokens ?? 0) || Math.ceil(JSON.stringify(messages).length / 3.2);
-  const keluar = Number(u.completion_tokens ?? 0) || Math.ceil(teks.length / 3.2);
+  // bentuk jawaban berbeda per model: teks, objek JSON (llama), atau format Responses (gpt-oss)
+  const res = j.result ?? {};
+  let teks = res.response ?? res.choices?.[0]?.message?.content ?? (Array.isArray(res.output) ? res.output.flatMap((o) => (o.content ?? []).map((c) => c.text ?? "")).join("") : "");
+  if (teks && typeof teks === "object") teks = JSON.stringify(teks);
+  teks = String(teks ?? "");
+  const u = res.usage ?? {};
+  const masuk = Number(u.prompt_tokens ?? u.input_tokens ?? 0) || Math.ceil(JSON.stringify(messages).length / 3.2);
+  const keluar = Number(u.completion_tokens ?? u.output_tokens ?? 0) || Math.ceil(teks.length / 3.2);
   a.kini += perkiraan(model, masuk, keluar);
   return { teks, masuk, keluar };
 }
@@ -177,7 +183,7 @@ async function satuArtikel(s, a, model, ukur = false) {
 }
 
 async function ukur() {
-  const a = AKUN[0];
+  const a = AKUN.find((x) => x.nama === (process.env.AKUN_UKUR || "baru")) ?? AKUN[0];
   if (!a) throw new Error("kredensial Workers AI tidak ada");
   const model = (process.env.MODEL_UKUR || "@cf/mistralai/mistral-small-3.1-24b-instruct,@cf/meta/llama-3.3-70b-instruct-fp8-fast,@cf/google/gemma-3-12b-it").split(",");
   a.nyata = await neuronHariIni(a);

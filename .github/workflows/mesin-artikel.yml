@@ -39,6 +39,9 @@ jobs:
       AI_LAMA_API_KEY: ${{ secrets.CF_LAMA_API_KEY }}
       AI_LAMA_EMAIL: ${{ secrets.CF_LAMA_EMAIL }}
       SITUS: ${{ inputs.situs || '' }}
+      # uji model di akun lama (AI berbayar diizinkan pemilik 1 Des 2026 untuk artikel; biaya uji ±$0,06)
+      AKUN_UKUR: lama
+      MODEL_UKUR: '@cf/meta/llama-3.3-70b-instruct-fp8-fast,@cf/openai/gpt-oss-120b,@cf/mistralai/mistral-small-3.1-24b-instruct'
       MENIT: '170'
     steps:
       - uses: actions/checkout@v4
