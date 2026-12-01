@@ -75,10 +75,13 @@ jobs:
       matrix:
         domain: ${{ fromJson(needs.list.outputs.sites) }}
     name: ${{ matrix.domain }}
+    # Situs artikel = aset statis murni (tanpa skrip worker): di akun Cloudflare BARU permintaannya gratis & tanpa batas, tidak
+    # memakai kuota 100 rb/hari dan tidak ikut mati saat kuota jembatan habis (1 Des 2026: galat 1027). Foto tetap dari R2
+    # lama (R2_* di langkah foto).
     env:
-      CLOUDFLARE_API_KEY: ${{ secrets.CF_LAMA_API_KEY || secrets.CLOUDFLARE_API_KEY }}
-      CLOUDFLARE_EMAIL: ${{ secrets.CF_LAMA_EMAIL || secrets.CLOUDFLARE_EMAIL }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       DOMAIN: ${{ matrix.domain }}
     steps:
       - uses: actions/checkout@v7
@@ -134,6 +137,10 @@ jobs:
           fi
           failed=0
           for host in "$DOMAIN" "www.$DOMAIN"; do
+            # lepas custom domain worker lain (jembatan) untuk host ini — situs statis melayaninya langsung
+            for id in $(api "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains?hostname=$host" | jq -r --arg w "$WORKER" '.result[]? | select(.service != $w) | .id'); do
+              api -X DELETE "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains/$id" >/dev/null && echo "Lepas domain lama $host ($id)"
+            done
             # A stale A / AAAA / CNAME (registrar parking) would shadow the
             # Worker; MX and TXT records are left alone.
             for type in A AAAA CNAME; do
