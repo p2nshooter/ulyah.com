@@ -37,7 +37,7 @@
  * under the limit, and the only number worth checking here.
  *
  * Usage: npx tsx scripts/d1-ceiling.ts [--target-mb=5000] [--ceiling-mb=10000]
- *   Requires CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN and D1_DATABASE_ID —
+ *   Requires CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL) and D1_DATABASE_ID —
  *   the same three the maintenance workflow already resolves.
  */
 
@@ -63,11 +63,12 @@ function parseArgs() {
 
 async function fileSizeMb(): Promise<number | null> {
   const acct = process.env.CLOUDFLARE_ACCOUNT_ID;
-  const token = process.env.CLOUDFLARE_API_TOKEN;
+  const token = process.env.CLOUDFLARE_API_KEY;
+  const email = process.env.CLOUDFLARE_EMAIL ?? "";
   const dbId = process.env.D1_DATABASE_ID;
   if (!acct || !token || !dbId) return null;
   const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${acct}/d1/database/${dbId}`, {
-    headers: { Authorization: `Bearer ${token}` },
+    headers: { "X-Auth-Email": email, "X-Auth-Key": token },
   });
   if (!res.ok) return null;
   const j = (await res.json()) as { result?: { file_size?: number } };

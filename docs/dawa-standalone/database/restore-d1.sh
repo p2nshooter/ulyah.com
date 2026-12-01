@@ -14,7 +14,7 @@
 #   ./restore-d1.sh --remote                 # database dawa-db di Cloudflare
 #   PROJECT=/path/ke/dawa-es ./restore-d1.sh --remote
 #
-# Syarat --remote: `npx wrangler login` ATAU env CLOUDFLARE_API_TOKEN +
+# Syarat --remote: `npx wrangler login` ATAU env CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL) +
 # CLOUDFLARE_ACCOUNT_ID (token butuh izin D1:Edit). Database `dawa-db` dibuat
 # otomatis kalau belum ada.
 #

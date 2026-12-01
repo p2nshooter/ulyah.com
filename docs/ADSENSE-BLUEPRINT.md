@@ -2076,3 +2076,31 @@ yang punya cuplikan kode di halaman, jadi keempat akun lain hanya bisa lolos lew
 - Sumber: engine `sites/_engine/adsense.mjs` (`ad.loaders`), apps/web `AD_LOADERS`, detektor-artikel `ADSENSE_LOADERS`,
   jenius/luaja/yapida `ADSENSE_LOADER`; axto.io dan repositori mitra mengikuti di repositorinya.
 - Penjaga: `check.mjs`, `check-ads.ts`, uji unit/e2e, cek live di workflow deploy, `site-audit.mjs`.
+
+### 23.12 — 29–30 Nov 2026: „belum ada satu pun yang berubah, semua masih tidak ditemukan“
+
+Pemilik: „Belum ada perubahan satu pun otorisasi adsense, semuanya masih blm di temukan, coba cek lg adsense tumpuknya,
+pelajari cara numpuk kode adsense lihat yg sudah di otorisasi, anda sudah api key CF untuk setting semuanya, cek apakah ada
+yg menghalangi crawler adsense“ · „Sepertinya ada yg menghalangi crawler Google, mangkanya masih tidak d temukan, coba cek
+keseluruhan“.
+
+Pemeriksaan 30 Nov 2026 (semua dari runner GitHub, bukan dari ingatan):
+
+| Pemeriksaan | Hasil |
+|---|---|
+| `site-audit.yml` (browser sungguhan, 44 domain) | **44/44 OK**: 5 tag meta, 5 cuplikan kode (akun utama dulu), ads.txt 5 baris, tanpa unit manual, robots.txt tidak menutup Google/Bing/`*` |
+| `adsense-diagnose.yml` — ads.txt seperti crawler | `https://` apex & `www`: **200 text/plain** untuk `Mediapartners-Google` dan `Googlebot`; `http://` → 301 ke `https://` domain yang sama (diizinkan Google) |
+| Pengaturan zona Cloudflare (GET saja) | semua zona: `fight_mode` mati, `ai_bots_protection`/`crawler_protection`/`content_bots_protection` mati, `is_robots_txt_managed` mati, `bot_preference_sync_enabled` mati, security level *medium*, SSL *full* |
+| Domain „Diotorisasi“ vs „Tidak ditemukan“ | zuvik.de, crone.skin, axto.us, luaja.com memakai engine, letak kode, ads.txt dan pengaturan zona yang **persis sama** dengan domain yang masih „Tidak ditemukan“ |
+| CI repo axto „harus tepat satu loader“ | tes lama (sebelum §23.11) — diganti: wajib 5 cuplikan, akun utama dulu, + 5 tag meta (PR axto #25). Situs live sudah benar |
+
+Kesimpulan: **tidak ada yang menghalangi crawler AdSense** di sisi situs maupun Cloudflare. Kolom ads.txt di AdSense
+diperbarui oleh crawler AdSense sendiri, per akun: akun ke-5 (`pub-5092800160376210`) baru tercantum 24 Nov dan cuplikan
+kode kelima akun baru 27 Nov, sehingga status lama („Tidak ditemukan“) masih tampil sampai crawler membaca ulang (Google:
+bisa beberapa hari hingga beberapa minggu; situs berkunjungan rendah lebih jarang dibaca). Domain yang sudah diotorisasi
+membuktikan susunan tumpuk ini diterima. Tidak ada tombol untuk memaksa baca ulang; yang bisa dilakukan pemilik: di AdSense
+→ Situs → pilih situs → „Saya sudah memasang kode“/„Minta peninjauan“ setelah status ads.txt berubah.
+
+qkb.es berbeda: „Perlu diperhatikan — Konten tanpa manfaat“ (*low value content*) adalah penilaian isi, bukan ads.txt —
+ditangani mesin artikel (artikel ≥ 1.500 kata dengan gambar tutorial, versi Inggris buatan manusia/engine terjemahan,
+bukan terjemahan otomatis), lihat blueprint situs artikel.

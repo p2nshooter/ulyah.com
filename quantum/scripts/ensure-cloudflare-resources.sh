@@ -5,7 +5,7 @@
 #
 # Dipakai dua tempat:
 #   - scripts/setup-cloudflare.sh  → bootstrap dari laptop (setelah `wrangler login`)
-#   - .github/workflows/deploy.yml → bootstrap di CI (pakai CLOUDFLARE_API_TOKEN)
+#   - .github/workflows/deploy.yml → bootstrap di CI (pakai CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL))
 #
 # Aman dijalankan berulang: kalau resource sudah ada, id-nya cuma dibaca ulang.
 # Kalau wrangler.jsonc sudah berisi id sungguhan, berkasnya tidak disentuh.
@@ -20,11 +20,11 @@ KV_BINDING="QUANTUM_KV"
 # Tanpa kredensial, wrangler gagal dengan pesan panjang lalu perintah berikutnya
 # menerima keluaran kosong — dulu itu muncul sebagai "Unexpected end of JSON
 # input" yang tidak memberi petunjuk apa pun. Dicek di depan supaya jelas.
-if [ -z "${CLOUDFLARE_API_TOKEN:-}" ] && ! npx wrangler whoami >/dev/null 2>&1; then
+if [ -z "${CLOUDFLARE_API_KEY:-}" ] && ! npx wrangler whoami >/dev/null 2>&1; then
   cat >&2 <<'MSG'
 Belum ada kredensial Cloudflare.
 
-  - Di GitHub Actions : isi secret CLOUDFLARE_API_TOKEN dan CLOUDFLARE_ACCOUNT_ID.
+  - Di GitHub Actions : isi secret CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL) dan CLOUDFLARE_ACCOUNT_ID.
   - Di komputer sendiri: jalankan `npx wrangler login` lebih dulu.
 
 Akun sementara `wrangler --temporary` TIDAK bisa dipakai untuk proyek ini:
@@ -54,9 +54,8 @@ if grep -q '__D1_DATABASE_ID__' "$CONFIG"; then
   echo "==> Menyiapkan database D1 '$D1_NAME'"
   # Database baru: id-nya sudah tercetak di keluaran `d1 create`, jadi dipungut
   # dari situ dan `d1 list` tidak perlu dipanggil sama sekali.
-  D1_OUTPUT="$(npx wrangler d1 create "$D1_NAME" 2>&1 || true)"
-  echo "$D1_OUTPUT"
-  DB_ID="$(uuid_from "$D1_OUTPUT")"
+  # Aturan pemilik (20 Okt 2026): wajib R2, JANGAN PERNAH membuat D1 — hanya mencari database yang sudah ada.
+  DB_ID=""
 
   # Database yang sudah ada: `d1 create` menolak, jadi id-nya dicari di daftar.
   if [ -z "$DB_ID" ]; then

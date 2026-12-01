@@ -7,7 +7,7 @@
  * mengubahnya ke H.264 + faststart (scripts/media-runner.mjs kompresVideo), lalu menaruh hasilnya di KUNCI YANG SAMA —
  * album tidak perlu diubah. Hasil dipakai hanya bila lebih kecil atau bila aslinya tidak bisa diputar semua peramban
  * (HEVC dari iPhone, MOV…); bila tidak, aslinya tetap. WebM dibiarkan (sudah efisien). Penanda dihapus setelahnya.
- * ENV: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID
+ * ENV: CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL), CLOUDFLARE_ACCOUNT_ID
  */
 import fs from 'node:fs';
 import path from 'node:path';

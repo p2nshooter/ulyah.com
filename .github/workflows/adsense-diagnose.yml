@@ -23,7 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
       - name: Fetch ads.txt the way the crawler does
@@ -47,7 +48,7 @@ jobs:
       - name: Cloudflare zone settings (GET only)
         run: |
           set -uo pipefail
-          api() { curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/$1"; }
+          api() { curl -s -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" "https://api.cloudflare.com/client/v4/$1"; }
           for d in byoxy.de xko.es qkb.es byodd.de dawo.es byoy.de qarf.de qurm.de rubiy.de zavik.de zuvik.de zufiq.de zevok.de zolun.de qulen.de; do
             z=$(api "zones?name=$d&account.id=$CLOUDFLARE_ACCOUNT_ID")
             id=$(jq -r '.result[0].id // empty' <<<"$z")

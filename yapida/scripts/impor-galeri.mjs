@@ -14,7 +14,7 @@
  * 3. Satu antrean `impor/galeri/<slug>.json` ditulis ke R2 yapida-data; Worker (detak tiap menit) menggabungkannya ke
  *    album lewat simpan() — album yang sudah dikirim admin hanya ditambah butir yang belum ada.
  * --uji: hanya unduh + kompres + OCR + ringkasan, tanpa menulis apa pun ke R2.
- * ENV: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID
+ * ENV: CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL), CLOUDFLARE_ACCOUNT_ID
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -31,6 +31,9 @@ const folderId = (/folders\/([\w-]{10,})/.exec(folderArg) ?? /[?&]id=([\w-]{10,}
 const judul = arg('judul', "Renovasi Masjid Jami' Al-Huda").trim();
 const unit = arg('unit', 'otomatis');
 const tempat = arg('tempat');
+// Judul album untuk folder Drive (pemilik, 30 Nov 2026: „nama acaranya "Puncak Tema Semester Ganjil 2026 RA Al-Huda"“): kosong =
+// nama folder Drive. Subfolder menjadi album „<judul> — <nama subfolder>“ sehingga lembaga tetap dikenali dari judul.
+const albumArg = arg('album').trim();
 const tambahan = arg('tambahan');
 const UA = { 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36', 'accept-language': 'id,en;q=0.8' };
 const slugify = (s) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’`]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 64);
@@ -159,7 +162,7 @@ async function main() {
     for (const b of berkas) { const a = album.get(b.folder.id) ?? { folder: b.folder, isi: [] }; a.isi.push(b); album.set(b.folder.id, a); }
     console.log(`Folder Drive ${folderId}: ${berkas.length} berkas dalam ${album.size} folder → ${[...album.values()].map((a) => `${a.folder.nama || '(tanpa nama)'} (${a.isi.length})`).join(', ')}`);
     for (const { folder, isi } of album.values()) {
-      const judulAlbum = rapikanJudul(folder.nama || judul);
+      const judulAlbum = rapikanJudul(albumArg ? (folder.id === folderId ? albumArg : `${albumArg} — ${folder.nama}`) : folder.nama || judul);
       const hasil = [];
       for (const [n, b] of isi.entries()) {
         namaDrive.add(b.nama.toLowerCase());

@@ -69,7 +69,8 @@ jobs:
         domain: ${{ fromJson(needs.list.outputs.sites) }}
     name: ${{ matrix.domain }}
     env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       DOMAIN: ${{ matrix.domain }}
     steps:
@@ -105,7 +106,7 @@ jobs:
           WORKER: ${{ steps.deploy.outputs.worker }}
         run: |
           set -uo pipefail
-          api() { curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" "$@"; }
+          api() { curl -s -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" -H "Content-Type: application/json" "$@"; }
           zone_json=$(api "https://api.cloudflare.com/client/v4/zones?name=$DOMAIN&account.id=$CLOUDFLARE_ACCOUNT_ID")
           zone=$(jq -r '.result[0].id // empty' <<<"$zone_json")
           status=$(jq -r '.result[0].status // empty' <<<"$zone_json")

@@ -98,12 +98,13 @@ function bulkInD1(): { mb: number; rows: number } {
  *  not the thing being controlled. */
 async function fileSizeMb(): Promise<number | null> {
   const acct = process.env.CLOUDFLARE_ACCOUNT_ID;
-  const token = process.env.CLOUDFLARE_API_TOKEN;
+  const token = process.env.CLOUDFLARE_API_KEY;
+  const email = process.env.CLOUDFLARE_EMAIL ?? "";
   const dbId = process.env.D1_DATABASE_ID;
   if (!acct || !token || !dbId) return null;
   try {
     const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${acct}/d1/database/${dbId}`, {
-      headers: { Authorization: `Bearer ${token}` },
+      headers: { "X-Auth-Email": email, "X-Auth-Key": token },
     });
     if (!res.ok) return null;
     const j = (await res.json()) as { result?: { file_size?: number } };

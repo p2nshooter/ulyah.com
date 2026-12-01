@@ -9,16 +9,17 @@
 #
 # Pemakaian: cf-attach.sh            → langkah 1–3, menulis ATTACHED/ROUTED/PUBLIC_URL ke $GITHUB_ENV
 #            cf-attach.sh routes     → hanya memastikan route (dipanggil lagi setelah deploy ulang)
-# Butuh: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, DOMAIN. Tidak pernah mencetak token.
+# Butuh: CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL), CLOUDFLARE_ACCOUNT_ID, DOMAIN. Tidak pernah mencetak token.
 set -eu
 MODE="${1:-all}"
 SCRIPT="luaja-com"
 CF="https://api.cloudflare.com/client/v4"
-AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
+AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
+AUTH_EMAIL="X-Auth-Email: ${CLOUDFLARE_EMAIL}"
 JSON="Content-Type: application/json"
 ENV_OUT="${GITHUB_ENV:-/dev/null}"
 SUMMARY="${GITHUB_STEP_SUMMARY:-/dev/null}"
-api() { curl -s --max-time 30 -H "$AUTH" "$@"; }
+api() { curl -s --max-time 30 -H "$AUTH" -H "$AUTH_EMAIL" "$@"; }
 
 ZONE_RESP=$(api "$CF/zones?name=${DOMAIN}")
 if [ "$(echo "$ZONE_RESP" | jq -r '.success')" != "true" ]; then

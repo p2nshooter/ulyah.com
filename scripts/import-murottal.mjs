@@ -21,7 +21,7 @@
  *
  * Requires (GitHub Actions secrets):
  *   CLOUDFLARE_ACCOUNT_ID          — for the R2 S3 endpoint + wrangler
- *   CLOUDFLARE_API_TOKEN           — for wrangler d1 (read ayah list, write audio_cache)
+ *   CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL)           — for wrangler d1 (read ayah list, write audio_cache)
  *   R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY — R2 S3 API token (Cloudflare → R2 → Manage API Tokens)
  *
  * Usage: node scripts/import-murottal.mjs --qori=alafasy,sudais [--limit=6236] [--concurrency=12]

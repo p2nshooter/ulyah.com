@@ -96,9 +96,9 @@ jobs:
             echo "::endgroup::"
             # An invalid/expired token (9109 / 10000 / "Invalid access token")
             # can never self-heal — fail fast instead of burning ~5 min of
-            # retries. Update the CLOUDFLARE_API_TOKEN secret and re-run.
+            # retries. Update the CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL) secret and re-run.
             if grep -qiE "Invalid access token|code: ?9109|code: ?10000|Authentication error" /tmp/deploy.log; then
-              echo "::error::Cloudflare rejected the API token (invalid/expired). Update the CLOUDFLARE_API_TOKEN secret with a valid token that has Workers Scripts:Edit. Not retrying."
+              echo "::error::Cloudflare rejected the API token (invalid/expired). Update the CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL) secret with a valid token that has Workers Scripts:Edit. Not retrying."
               exit 1
             fi
             wait=$((attempt * 30))
@@ -108,7 +108,8 @@ jobs:
           echo "All deploy attempts failed." >&2
           exit 1
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+          CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
       # Attaches the apex + www custom domains to the Worker, creating DNS
@@ -120,7 +121,7 @@ jobs:
         continue-on-error: true
         run: |
           set -e
-          zone=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+          zone=$(curl -s -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" \
             "https://api.cloudflare.com/client/v4/zones?name=${{ matrix.domain }}" \
             | node -e "try{const d=JSON.parse(require('fs').readFileSync(0,'utf8'));process.stdout.write((d.result&&d.result[0]&&d.result[0].id)||'')}catch(e){}")
           if [ -z "$zone" ]; then
@@ -134,32 +135,33 @@ jobs:
           # Safe: only records whose content or name mentions "sedo" are removed
           # (Cloudflare's own records never do). Owner: "hapus nameserver Sedo
           # yang masih ngikut di DNS CF biar aman, nggak muncul lagi."
-          sedo_ids=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+          sedo_ids=$(curl -s -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" \
             "https://api.cloudflare.com/client/v4/zones/$zone/dns_records?per_page=1000" \
             | node -e "try{const d=JSON.parse(require('fs').readFileSync(0,'utf8'));(d.result||[]).filter(r=>/sedo/i.test(((r.content||'')+' '+(r.name||''))) ).forEach(r=>console.log(r.id+':'+r.type))}catch(e){}")
           for entry in $sedo_ids; do
             id="${entry%%:*}"; typ="${entry##*:}"
             echo "Deleting Sedo parking $typ record ($id)..."
-            curl -s -X DELETE -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            curl -s -X DELETE -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" \
               "https://api.cloudflare.com/client/v4/zones/$zone/dns_records/$id" > /dev/null
           done
           for host in ${{ matrix.domain }} www.${{ matrix.domain }}; do
             for type in A AAAA CNAME; do
-              ids=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+              ids=$(curl -s -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" \
                 "https://api.cloudflare.com/client/v4/zones/$zone/dns_records?type=$type&name=$host" \
                 | node -e "try{const d=JSON.parse(require('fs').readFileSync(0,'utf8'));(d.result||[]).forEach(r=>console.log(r.id))}catch(e){}")
               for id in $ids; do
                 echo "Deleting conflicting $type record for $host ($id)..."
-                curl -s -X DELETE -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+                curl -s -X DELETE -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" \
                   "https://api.cloudflare.com/client/v4/zones/$zone/dns_records/$id" > /dev/null
               done
             done
             echo "Attaching $host ..."
-            curl -s -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" \
+            curl -s -X PUT -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" -H "Content-Type: application/json" \
               -d "{\"hostname\":\"$host\",\"zone_id\":\"$zone\",\"service\":\"${{ matrix.worker }}\",\"environment\":\"production\"}" \
               "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains"
             echo
           done
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+          CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

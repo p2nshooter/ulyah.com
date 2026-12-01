@@ -28,7 +28,7 @@ export const ada = (cmd) => spawnSync('sh', ['-c', `command -v ${cmd}`], { stdio
 const jalan = (cmd, args, opt = {}) => execFileSync(cmd, args, { stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 64 * 1024 * 1024, ...opt });
 const ukuran = (f) => fs.statSync(f).size;
 
-/* ── R2 lewat wrangler (token CLOUDFLARE_API_TOKEN) & REST API Cloudflare ─────────────────────────────────────── */
+/* ── R2 lewat wrangler (token CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL)) & REST API Cloudflare ─────────────────────────────────────── */
 
 const WRANGLER = ['--yes', 'wrangler@4.156.1'];
 export function r2Put(bucketKey, file, { type, cache } = {}) {
@@ -50,7 +50,7 @@ export async function r2List(bucket, prefix) {
   let cursor = '';
   for (let hal = 0; hal < 20; hal += 1) {
     const u = `https://api.cloudflare.com/client/v4/accounts/${process.env.CLOUDFLARE_ACCOUNT_ID}/r2/buckets/${bucket}/objects?per_page=1000&prefix=${encodeURIComponent(prefix)}${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ''}`;
-    const r = await fetch(u, { headers: { authorization: `Bearer ${process.env.CLOUDFLARE_API_TOKEN}` } });
+    const r = await fetch(u, { headers: { 'X-Auth-Email': process.env.CLOUDFLARE_EMAIL ?? '', 'X-Auth-Key': process.env.CLOUDFLARE_API_KEY ?? '' } });
     const j = await r.json().catch(() => ({}));
     if (!j.success) throw new Error(`r2 list ${bucket}/${prefix}: ${JSON.stringify(j.errors ?? r.status).slice(0, 200)}`);
     for (const o of j.result ?? []) out.push({ key: o.key, size: o.size });

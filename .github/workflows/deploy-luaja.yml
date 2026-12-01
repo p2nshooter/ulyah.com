@@ -30,7 +30,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+  CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
   CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
   DOMAIN: luaja.com
 
@@ -52,7 +53,7 @@ jobs:
         run: |
           set -eu
           missing=""
-          for name in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID; do
+          for name in CLOUDFLARE_API_KEY CLOUDFLARE_EMAIL CLOUDFLARE_ACCOUNT_ID; do
             if [ -z "${!name:-}" ]; then missing="$missing $name"; fi
           done
           if [ -n "$missing" ]; then echo "::error::Secret GitHub yang belum diisi:$missing"; exit 1; fi
@@ -69,20 +70,21 @@ jobs:
         run: |
           set -eu
           CF="https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}"
-          AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
+          AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
+          AUTH_EMAIL="X-Auth-Email: ${CLOUDFLARE_EMAIL}"
           JSON="Content-Type: application/json"
           show_err() { echo "$1" | jq -r '.errors[]? | "  CF error \(.code): \(.message)"' 2>/dev/null || true; }
           for b in luaja-data luaja-media luaja-backups; do
-            have=$(curl -s -H "$AUTH" "$CF/r2/buckets/$b" | jq -r '.success' 2>/dev/null || echo false)
+            have=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/r2/buckets/$b" | jq -r '.success' 2>/dev/null || echo false)
             if [ "$have" = "true" ]; then echo "R2 $b: ada"; continue; fi
-            resp=$(curl -s -X POST -H "$AUTH" -H "$JSON" -d "{\"name\":\"$b\"}" "$CF/r2/buckets")
+            resp=$(curl -s -X POST -H "$AUTH" -H "$AUTH_EMAIL" -H "$JSON" -d "{\"name\":\"$b\"}" "$CF/r2/buckets")
             if [ "$(echo "$resp" | jq -r '.success')" = "true" ]; then echo "R2 $b: dibuat"; else
               show_err "$resp"; echo "::error::Tidak bisa membuat bucket R2 $b (token perlu 'Account > Workers R2 Storage : Edit')"; exit 1; fi
           done
-          KV_RESP=$(curl -s -H "$AUTH" "$CF/storage/kv/namespaces?per_page=100")
+          KV_RESP=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/storage/kv/namespaces?per_page=100")
           KV_ID=$(echo "$KV_RESP" | jq -r '.result[]? | select(.title=="luaja-rl") | .id' | head -n1)
           if [ -z "$KV_ID" ]; then
-            KV_CREATE=$(curl -s -X POST -H "$AUTH" -H "$JSON" -d '{"title":"luaja-rl"}' "$CF/storage/kv/namespaces")
+            KV_CREATE=$(curl -s -X POST -H "$AUTH" -H "$AUTH_EMAIL" -H "$JSON" -d '{"title":"luaja-rl"}' "$CF/storage/kv/namespaces")
             KV_ID=$(echo "$KV_CREATE" | jq -r '.result.id // empty')
             [ -z "$KV_ID" ] && { show_err "$KV_CREATE"; echo "::error::Tidak bisa membuat KV luaja-rl"; exit 1; }
           fi
