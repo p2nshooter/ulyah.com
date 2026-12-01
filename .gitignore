@@ -22,3 +22,6 @@ scripts/.ui-i18n-cache.json
 
 # Kitab library as static JSON, rebuilt by every web build (scripts/build-kitab-static.ts)
 apps/web/public/kitab-data/
+
+# gambar artikel: disinkron dari R2 saat build (tidak masuk git)
+sites/*/public/img/

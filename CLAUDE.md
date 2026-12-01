@@ -41,3 +41,7 @@ CF yang gratisan“ · „jgn sampe ada tagihan di akun CF yang baru“.
 - New Cloudflare account: no bill at all — stay inside the free tiers (Workers 100k requests/day, R2 10 GB + 1M class A +
   10M class B per month, KV 1k writes/day, D1 never).
 - State the free-tier time cost (how long it takes) instead of buying speed.
+- Pengecualian (pemilik, 1 Des 2026, sesudah kunci di atas): „pakai AI berbayar saja di akun lama“ untuk mesin artikel
+  (`sites/_engine/mesin-artikel.mjs`: 500 artikel/situs, foto, edisi Inggris) dan mutu AdSense. Hanya Workers AI akun
+  LAMA, dengan batas harian `BATAS_LAMA` yang dicek dari pemakaian NYATA (GraphQL) sebelum setiap artikel; akun baru
+  tetap jatah gratis saja. Biaya dan waktunya dilaporkan ke pemilik.

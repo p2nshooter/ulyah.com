@@ -22,14 +22,19 @@ on:
     paths:
       - 'sites/**'
       - '.github/workflows/deploy-sites.yml'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      sites:
+        description: "Only these sites (comma separated); blank = every site"
+        required: false
+        default: ""
   # Scheduled articles (owner, 2 Nov 2026, docs/ADSENSE-BLUEPRINT.md §22): an article dated in the future is written
   # but not built until its day. Every morning this run deploys only the sites that publish an article that day.
   schedule:
     - cron: '23 4 * * *'
 
 concurrency:
-  group: deploy-sites-${{ github.ref }}
+  group: deploy-sites-${{ github.ref }}-${{ inputs.sites || 'semua' }}
   cancel-in-progress: false
 
 jobs:
@@ -47,8 +52,10 @@ jobs:
         # gates until the flag is removed.
         run: |
           today=$(date -u +%F)
+          only=",${{ inputs.sites }},"
           sites=$(for f in $(find sites -mindepth 2 -maxdepth 2 -name site.json | sort); do
             d=$(dirname "$f")
+            if [ "$only" != ",," ] && [[ "$only" != *",${d#sites/},"* ]]; then continue; fi
             # The daily run only publishes what is due today; every other run deploys every site.
             if [ "${{ github.event_name }}" = "schedule" ] && ! grep -lqs "^date: *\"\?$today" "$d"/content/articles/*.md; then continue; fi
             if [ "$(jq -r '.draft // false' "$f")" = "true" ]; then echo "Draft (noindex): $f" >&2; fi
@@ -64,7 +71,7 @@ jobs:
     strategy:
       fail-fast: false
       # One at a time: parallel deploys trip the Cloudflare API rate limit.
-      max-parallel: 1
+      max-parallel: 4
       matrix:
         domain: ${{ fromJson(needs.list.outputs.sites) }}
     name: ${{ matrix.domain }}
@@ -78,6 +85,13 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
+
+      - name: Foto artikel dari R2 (aturan R2-only; berkasnya tidak disimpan di git)
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+          R2_API_KEY: ${{ secrets.CF_LAMA_API_KEY || secrets.CLOUDFLARE_API_KEY }}
+          R2_EMAIL: ${{ secrets.CF_LAMA_EMAIL || secrets.CLOUDFLARE_EMAIL }}
+        run: node sites/_engine/r2-gambar.mjs ambil "$DOMAIN" || echo "::warning::foto R2 $DOMAIN tidak terunduh — artikel tampil dengan gambar animasi saja"
 
       - name: Build + AdSense readiness check
         run: node sites/_engine/check.mjs "$DOMAIN"

@@ -394,6 +394,14 @@ export async function build(domain, { quiet = false } = {}) {
       const next = a.next && a.next !== a ? ` data-next="${esc(a.next.url)}" data-next-title="${esc(a.next.title)}"` : "";
       const voice = ` data-voice-lang="${esc(ed.locale)}"`;
       a.illustration = illustration(a, { site: ed.site, lang: ed.site.lang, themeColor: site0.themeColor });
+      // Pemilik, 1 Des 2026: „setiap artikel punya gambar agar adsense tidak menganggap artikel tidak bermanfaat“ — artikel
+      // dengan `image:` mendapat fotonya sesudah paragraf pertama (gambar animasi §29 tetap membuka artikel). Foto hanya
+      // ditampilkan bila berkasnya benar-benar ada di public/img (diunduh dari R2 oleh r2-gambar.mjs sebelum build).
+      if (a.image && existsSync(join(dir, "public", a.image.replace(/^\/+/, "")))) {
+        const foto = `<figure class="engine-foto" style="margin:1.5rem 0"><img src="${esc(a.image)}" alt="${esc(a.imageAlt || a.title)}" width="1200" height="675" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px"></figure>`;
+        const akhir = body.indexOf("</p>");
+        body = akhir > -1 ? `${body.slice(0, akhir + 4)}\n${foto}${body.slice(akhir + 4)}` : `${foto}\n${body}`;
+      } else if (a.image) a.image = "";
       // The way on is a real link written here, so the reader follows it with a click and never builds a URL itself.
       const nextLink = next ? `<a data-engine-next href="${esc(a.next.url)}" tabindex="-1"></a>` : "";
       a.html = `<!--engine-content-->\n${a.illustration}\n<div data-engine-reader${next}${voice} hidden>${nextLink}</div>\n${body}\n<!--/engine-content-->`;
@@ -536,7 +544,9 @@ export async function build(domain, { quiet = false } = {}) {
       ].join("\n");
     }
 
+    const fotoArtikel = new Map(articles.filter((x) => x.image).map((x) => [x.url, x.image]));
     function head({ title, description, path, type = "website", jsonld = [], image, noindex = false }) {
+      if (!image && fotoArtikel.has(path)) image = `${base}${fotoArtikel.get(path)}`;
       path = mapPath(path);
       title = tr(title);
       description = tr(description);

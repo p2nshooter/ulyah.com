@@ -1,35 +1,44 @@
 #!/usr/bin/env node
 /**
- * Mesin artikel — HANYA jatah gratis Cloudflare Workers AI (pemilik, 1 Des 2026: „jalankan engine pembuat artikel yang
- * sempat tertunda“ · „jangan make engine yang make biaya, inget dan kunci perintah ini, cari yang gratisan aja, pake
- * layanan CF yang gratisan, ukur berapa lama klo make yang gratisan“).
+ * Mesin artikel v2 — situs `sites/<domain>`.
+ * Pemilik, 1 Des 2026: „500 artikel berkualitas tinggi di setiap website nya dan bukan artikel sampah dengan setiap artikel
+ * punya gambar agar adsense tidak menganggap artikel tidak bermanfaat, dan gunakan 2 bahasa, bahasa website nya + translate
+ * bhs inggris, pakai AI berbayar saja di akun lama dan pastikan langsung terupload ke setiap website nya ketika setiap
+ * artikel selesai di buat dan artikel di pindahkan ke R2 CF yang baru secara otomatis“ · „minta worker AI yang ada di akun
+ * lama agar seluruh website artikel memiliki kualitas yang di harapkan adsense“.
  *
- * - Menambah artikel ke situs `sites/<domain>` yang belum punya TARGET_ARTIKEL (bawaan 60) artikel.
- * - Rem biaya: setiap akun dipakai hanya sampai BATAS_NEURON (bawaan 9.000 dari 10.000 neuron gratis per hari, reset
- *   00.00 UTC). Pemakaian NYATA hari ini dibaca lebih dulu dari GraphQL `aiInferenceAdaptiveGroups` (termasuk pemakaian
- *   worker lain di akun itu), lalu ditambah perkiraan putaran ini; berhenti sebelum batas. Akun baru dipakai dulu.
- * - Artikel: ≥ 1.500 kata (Jerman ≥ 1.350, faktor check.mjs), judul unik di situsnya, kategori situs, sumber NYATA
- *   (diambil dari artikel situs itu sendiri pada kategori yang sama — mesin tidak mengarang URL), tautan internal ke
- *   artikel sekategori, tanpa angka statistik/harga/kutipan/studi karangan, terjadwal satu per hari per situs.
- * - Tanpa D1, tanpa layanan berbayar. `--ukur`: satu artikel uji per model (tidak disimpan) → kata, token, detik, neuron.
+ * - Akun BARU: hanya jatah gratis (BATAS_NEURON, bawaan 9.000 dari 10.000/hari) — tidak pernah ada tagihan di akun baru.
+ *   Akun LAMA: Workers AI berbayar atas perintah pemilik di atas, dengan batas harian BATAS_LAMA neuron (pemakaian NYATA
+ *   seluruh akun hari ini dari GraphQL `aiInferenceAdaptiveGroups` + perkiraan putaran ini); 0 = akun lama tidak dipakai.
+ * - Per artikel: rencana → isi panjang (≥ 1.500 kata, Jerman ≥ 1.350) → edisi Inggris lengkap (situs berbahasa lain) →
+ *   foto FLUX (webp 1200×675) → tulis berkas + salinan di R2 (`ulyah-media/situs/<domain>/…`) → dikirim ke main per
+ *   KIRIM_TIAP artikel dan deploy-sites.yml dipicu untuk situs itu, jadi artikel tayang tanpa menunggu.
+ * - Melengkapi artikel lama: foto untuk yang belum punya, edisi Inggris untuk yang belum punya.
+ * - Tanggal = hari artikel benar-benar tayang (aturan tanggal jujur check.mjs). Tanpa D1.
+ * - `--uji`: satu artikel lengkap (tidak disimpan ke git) → kata, detik, neuron NYATA (GraphQL), cek baca-ulang R2.
  */
-import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { r2Get, r2Put, kunciArtikel, kunciGambar } from "./r2-gambar.mjs";
 
 const SITES = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ARG = new Set(process.argv.slice(2));
-const TARGET = Number(process.env.TARGET_ARTIKEL || 60);
-const BATAS = Number(process.env.BATAS_NEURON || 9000);
-const MAKS = Number(process.env.MAKS_ARTIKEL || 400);
+const TARGET = Number(process.env.TARGET_ARTIKEL || 500);
+const BATAS = { baru: Number(process.env.BATAS_NEURON || 9000), lama: Number(process.env.BATAS_LAMA || 0) };
+const MAKS = Number(process.env.MAKS_ARTIKEL || 100_000);
 const MENIT = Number(process.env.MENIT || 150);
+const KIRIM_TIAP = Number(process.env.KIRIM_TIAP || 8);
 const MODEL = process.env.MODEL_ARTIKEL || "@cf/mistralai/mistral-small-3.1-24b-instruct";
+const MODEL_FOTO = "@cf/black-forest-labs/flux-1-schnell";
+const NEURON_FOTO = 300; // nyata ±221/gambar (tagihan Nov 2026), dibulatkan ke atas
 const HANYA = (process.env.SITUS || "").split(",").map((s) => s.trim()).filter(Boolean);
 /** Neuron per 1 juta token (harga Workers AI / $0,011 per 1.000 neuron), dibulatkan ke atas ±10 % agar rem aman. */
 const TARIF = {
   "@cf/mistralai/mistral-small-3.1-24b-instruct": [35_100, 55_500],
   "@cf/meta/llama-3.3-70b-instruct-fp8-fast": [29_300, 225_300],
-  "@cf/google/gemma-3-12b-it": [34_500, 55_600],
   "@cf/meta/llama-3.1-8b-instruct-fast": [4_500, 38_400],
   "@cf/openai/gpt-oss-120b": [35_000, 75_000],
   "@cf/openai/gpt-oss-20b": [20_000, 30_000],
@@ -37,38 +46,42 @@ const TARIF = {
 const AKUN = [
   ["baru", process.env.AI_BARU_ACCOUNT_ID, process.env.AI_BARU_API_KEY, process.env.AI_BARU_EMAIL],
   ["lama", process.env.AI_LAMA_ACCOUNT_ID, process.env.AI_LAMA_API_KEY, process.env.AI_LAMA_EMAIL],
-].filter((a) => a[1] && a[2] && a[3]).map(([nama, acc, key, email]) => ({ nama, acc, key, email, nyata: 0, kini: 0, habis: false }));
+].filter((a) => a[1] && a[2] && a[3] && BATAS[a[0]] > 0).map(([nama, acc, key, email]) => ({ nama, acc, key, email, batas: BATAS[nama], nyata: 0, kini: 0, habis: false }));
 const BAHASA = { de: "German", es: "Spanish (Spain)", en: "English", fr: "French" };
 const LANJUT = { de: "Passend dazu", es: "También te puede interesar", en: "Keep reading", fr: "À lire aussi" };
 const MIN_KATA = (lang) => (lang === "de" ? 1350 : 1500);
+const LANTAI_EN = (lang) => (lang === "de" ? 0.95 : 0.85); // check.mjs: ≥ 90 % (de) / 78 % (es) — dengan cadangan
 const LARANGAN = /\d+(?:[.,]\d+)?\s?%|€|\$|£|laut (?:einer|neuer|aktueller) Studie|Studien (?:zeigen|belegen)|según (?:un|varios) estudios?|los estudios (?:demuestran|muestran)|studies (?:show|have shown)|according to (?:a|one) (?:study|survey)/i;
 const t0 = Date.now();
 const log = (s) => console.log(s);
+const jeda = (ms) => new Promise((r) => setTimeout(r, ms));
+const hariIni = () => new Date().toISOString().slice(0, 10);
 
-// ───────────────────────────── jatah gratis (GraphQL pemakaian nyata) ─────────────────────────────
+// ───────────────────────────── rem biaya (GraphQL pemakaian nyata) ─────────────────────────────
 async function neuronHariIni(a) {
-  const hari = new Date().toISOString().slice(0, 10);
-  const q = "query($acc:String!,$d:Date!){viewer{accounts(filter:{accountTag:$acc}){aiInferenceAdaptiveGroups(limit:100,filter:{date:$d}){sum{totalNeurons}}}}}";
-  const r = await fetch("https://api.cloudflare.com/client/v4/graphql", { method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" }, body: JSON.stringify({ query: q, variables: { acc: a.acc, d: hari } }) });
+  const q = "query($acc:String!,$d:Date!){viewer{accounts(filter:{accountTag:$acc}){aiInferenceAdaptiveGroups(limit:1000,filter:{date:$d}){sum{totalNeurons}}}}}";
+  const r = await fetch("https://api.cloudflare.com/client/v4/graphql", { method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" }, body: JSON.stringify({ query: q, variables: { acc: a.acc, d: hariIni() } }), signal: AbortSignal.timeout(30_000) });
   const j = await r.json().catch(() => ({}));
-  if (j.errors?.length) throw new Error(`GraphQL ${a.nama}: ${j.errors[0].message}`);
-  const g = j.data?.viewer?.accounts?.[0]?.aiInferenceAdaptiveGroups ?? [];
+  if (!r.ok || j.errors?.length || !j.data) throw new Error(`GraphQL ${a.nama}: ${r.status} ${j.errors?.[0]?.message ?? ""}`);
+  const g = j.data.viewer?.accounts?.[0]?.aiInferenceAdaptiveGroups ?? [];
   return g.reduce((n, x) => n + Number(x.sum?.totalNeurons ?? 0), 0);
 }
 const perkiraan = (model, masuk, keluar) => { const [i, o] = TARIF[model] ?? [60_000, 250_000]; return (masuk * i + keluar * o) / 1e6; };
 function akunBebas(butuh) {
-  for (const a of AKUN) {
-    if (a.habis) continue;
-    if (a.nyata + a.kini + butuh <= BATAS) return a;
-  }
+  for (const a of AKUN) if (!a.habis && a.nyata + a.kini + butuh <= a.batas) return a;
   return null;
+}
+async function segarkan() {
+  for (const a of AKUN) {
+    try { const n = await neuronHariIni(a); a.nyata = Math.max(n, a.nyata + a.kini); a.kini = 0; } catch (e) { a.habis = true; log(`- akun ${a.nama}: pemakaian tidak terbaca (${String(e.message).slice(0, 120)}) — tidak dipakai demi aman`); }
+  }
 }
 
 // ───────────────────────────── Workers AI ─────────────────────────────
 async function tanya(a, model, messages, max_tokens) {
   const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${a.acc}/ai/run/${model}`, {
     method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" },
-    body: JSON.stringify(/gpt-oss/.test(model) ? { input: messages, max_output_tokens: max_tokens, reasoning: { effort: "low" } } : { messages, max_tokens, temperature: 0.7 }), signal: AbortSignal.timeout(240_000),
+    body: JSON.stringify(/gpt-oss/.test(model) ? { input: messages, max_output_tokens: max_tokens, reasoning: { effort: "low" } } : { messages, max_tokens, temperature: 0.6 }), signal: AbortSignal.timeout(240_000),
   });
   const j = await r.json().catch(() => ({}));
   if (!j.success) {
@@ -76,9 +89,10 @@ async function tanya(a, model, messages, max_tokens) {
     if (/4006|daily free allocation|neurons/i.test(m)) a.habis = true;
     throw new Error(`${model} (${a.nama}): ${m.slice(0, 200)}`);
   }
-  // bentuk jawaban berbeda per model: teks, objek JSON (llama), atau format Responses (gpt-oss)
+  // bentuk jawaban berbeda per model: teks, objek JSON (llama), atau format Responses (gpt-oss: hanya item "message",
+  // bukan penalaran)
   const res = j.result ?? {};
-  let teks = res.response ?? res.choices?.[0]?.message?.content ?? (Array.isArray(res.output) ? res.output.flatMap((o) => (o.content ?? []).map((c) => c.text ?? "")).join("") : "");
+  let teks = res.response ?? res.choices?.[0]?.message?.content ?? (Array.isArray(res.output) ? res.output.filter((o) => o.type === "message").flatMap((o) => (o.content ?? []).map((c) => c.text ?? "")).join("") : "");
   if (teks && typeof teks === "object") teks = JSON.stringify(teks);
   teks = String(teks ?? "");
   const u = res.usage ?? {};
@@ -86,6 +100,34 @@ async function tanya(a, model, messages, max_tokens) {
   const keluar = Number(u.completion_tokens ?? u.output_tokens ?? 0) || Math.ceil(teks.length / 3.2);
   a.kini += perkiraan(model, masuk, keluar);
   return { teks, masuk, keluar };
+}
+
+let sharp = null;
+async function muatSharp() {
+  if (sharp) return sharp;
+  try { sharp = (await import("sharp")).default; } catch {
+    sharp = createRequire(join(process.env.SHARP_DIR || "/tmp/sharp", "x.js"))("sharp");
+  }
+  return sharp;
+}
+/** Foto FLUX → webp 1200×675. Gambar hitam/kosong ditolak dan diulang sekali. */
+async function foto(a, prompt) {
+  let galat = "";
+  for (let i = 0; i < 2; i += 1) {
+    const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${a.acc}/ai/run/${MODEL_FOTO}`, {
+      method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" },
+      body: JSON.stringify({ prompt, steps: 8 }), signal: AbortSignal.timeout(120_000),
+    }).catch((e) => ({ json: async () => ({ errors: [{ message: e.message }] }) }));
+    const j = await r.json().catch(() => ({}));
+    a.kini += NEURON_FOTO;
+    const b64 = j.result?.image;
+    if (!b64) { galat = (j.errors ?? []).map((e) => `${e.code ?? ""} ${e.message}`).join("; "); if (/4006|daily free allocation/i.test(galat)) { a.habis = true; break; } continue; }
+    const mentah = Buffer.from(b64, "base64");
+    if (mentah.length < 30_000) { galat = `gambar kosong (${mentah.length} B)`; continue; }
+    const s = await muatSharp();
+    return await s(mentah).resize(1200, 675, { fit: "cover", position: "attention" }).webp({ quality: 72 }).toBuffer();
+  }
+  throw new Error(`foto gagal: ${galat.slice(0, 160)}`);
 }
 
 // ───────────────────────────── situs & artikel ─────────────────────────────
@@ -103,26 +145,31 @@ function frontmatter(md) {
   return { data, body: m[2] };
 }
 const kata = (s) => (s.replace(/[#*_>`|[\]()-]/g, " ").match(/[\p{L}\p{N}]+/gu) ?? []).length;
+const q = (v) => `"${String(v).replace(/"/g, "'").replace(/\s+/g, " ").trim()}"`;
+function bacaDir(dir) {
+  return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => ({ file: f, slug: f.replace(/\.md$/, ""), ...frontmatter(readFileSync(join(dir, f), "utf8")) })) : [];
+}
 function situs() {
   return readdirSync(SITES).filter((d) => d !== "_engine" && existsSync(join(SITES, d, "site.json"))).map((d) => {
     const site = JSON.parse(readFileSync(join(SITES, d, "site.json"), "utf8"));
     const dir = join(SITES, d, "content", "articles");
-    const artikel = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => ({ file: f, slug: f.replace(/\.md$/, ""), ...frontmatter(readFileSync(join(dir, f), "utf8")) })) : [];
-    return { d, site, dir, artikel };
+    const enDir = join(SITES, d, "content", "en", "articles");
+    const dwi = Boolean(site.en) && site.lang !== "en";
+    return { d, site, dir, enDir, dwi, artikel: bacaDir(dir), en: dwi ? bacaDir(enDir) : [] };
   });
 }
 const slugify = (s) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").split("-").slice(0, 8).join("-");
-function tanggalBerikut(s) {
-  const hari = new Date().toISOString().slice(0, 10);
-  const maks = s.artikel.map((a) => a.data.date).filter(Boolean).sort().at(-1) ?? hari;
-  const d = new Date(`${maks > hari ? maks : hari}T00:00:00Z`);
-  d.setUTCDate(d.getUTCDate() + 1);
-  return d.toISOString().slice(0, 10);
-}
 function jsonDari(teks) {
   const m = /\{[\s\S]*\}/.exec(teks.replace(/```(?:json)?/g, ""));
-  if (!m) throw new Error("rencana bukan JSON");
+  if (!m) throw new Error("jawaban bukan JSON");
   return JSON.parse(m[0]);
+}
+/** Sisipkan / ganti baris frontmatter (kunci sederhana) tanpa menyentuh isi. */
+function setFM(md, kunci, nilai) {
+  const [, kepala, isi] = /^---\n([\s\S]*?)\n---\n?([\s\S]*)$/.exec(md) ?? [null, "", md];
+  const baris = kepala.split("\n").filter((l) => !new RegExp(`^${kunci}:`).test(l));
+  baris.push(`${kunci}: ${nilai}`);
+  return `---\n${baris.join("\n")}\n---\n${isi}`;
 }
 
 function sistem(s) {
@@ -132,116 +179,239 @@ function sistem(s) {
     `You are the senior editor of ${s.site.name} (${s.site.domain}), "${s.site.tagline ?? ""}": ${s.site.description ?? ""}`,
     `Write ONLY in ${lang}, in a natural, warm, expert human magazine style that matches this sample from the site (same form of address, tone and rhythm):\n<<<\n${contoh}\n>>>`,
     "Rules you must always follow:",
-    "- Original, accurate, genuinely useful, practical content for real readers; explain the why and the how with concrete steps and examples.",
+    "- Original, accurate, genuinely useful, practical content for real readers; explain the why and the how with concrete steps, examples, common mistakes and what to do instead.",
+    "- Every paragraph must add new information. Never restate the title, never repeat an idea in other words, never pad.",
     "- NEVER invent statistics, percentages, prices, dates, quotes, named studies, named experts, brands or product claims. No first-person stories presented as real.",
     "- No medical, legal or financial promises; for health or safety topics recommend asking a qualified professional.",
-    "- No clickbait, no filler, no repeated sentences, no lists of more than 7 bullets, no emoji, no HTML.",
+    "- No clickbait, no filler, no lists of more than 7 bullets, no emoji, no HTML.",
     "- Markdown only: paragraphs, '## ' headings exactly as given, optional '### ' sub-headings, short bullet lists.",
   ].join("\n");
 }
 
-async function satuArtikel(s, a, model, ukur = false) {
+async function satuArtikel(s, a) {
   const lang = s.site.lang;
   const kategori = (s.site.categories ?? []).map((c) => `${c.slug}: ${c.name} — ${c.description ?? ""}`).join("\n");
-  const judul = s.artikel.map((x) => `- ${x.data.title}`).join("\n");
+  const judul = s.artikel.map((x) => `- ${x.data.title}`).slice(-400).join("\n");
   const sys = { role: "system", content: sistem(s) };
   // 1) rencana
-  const r1 = await tanya(a, model, [sys, { role: "user", content: `Plan ONE new long-form article for ${s.site.domain} on a topic the site has NOT covered yet. Existing titles (do not repeat or closely paraphrase any):\n${judul}\n\nCategories:\n${kategori}\n\nReturn ONLY JSON: {"title": "...", "description": "one sentence, 140-160 characters", "category": "<one category slug>", "sections": [{"heading": "...", "notes": "what this section must cover"}]} with exactly 8 sections; the last one is a practical conclusion. Title and headings in ${BAHASA[lang] ?? lang}.` }], 900);
+  const r1 = await tanya(a, MODEL, [sys, { role: "user", content: `Plan ONE new long-form article for ${s.site.domain} on a specific, useful topic the site has NOT covered yet. Existing titles (do not repeat or closely paraphrase any; pick a clearly different subject or angle):\n${judul}\n\nCategories:\n${kategori}\n\nReturn ONLY JSON: {"title": "...", "description": "one sentence, 140-160 characters", "category": "<one category slug>", "sections": [{"heading": "...", "notes": "what this section must cover"}]} with exactly 8 sections; the last one is a practical conclusion. Title and headings in ${BAHASA[lang] ?? lang}.` }], 900);
   const rencana = jsonDari(r1.teks);
   if (!rencana.title || !Array.isArray(rencana.sections) || rencana.sections.length < 6) throw new Error("rencana tidak lengkap");
+  const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  if (s.artikel.some((x) => norm(x.data.title) === norm(rencana.title))) throw new Error(`judul sudah ada: ${rencana.title}`);
   const kat = (s.site.categories ?? []).find((c) => c.slug === rencana.category)?.slug ?? s.site.categories?.[0]?.slug;
   const garis = rencana.sections.map((x, i) => `${i + 1}. ${x.heading} — ${x.notes ?? ""}`).join("\n");
   // 2) isi: tiga bagian (pengantar + bagian 1–3, 4–6, 7–8)
-  const potong = [[0, 3, true], [3, 6, false], [6, rencana.sections.length, false]];
   const isi = [];
-  for (const [dari, sampai, pengantar] of potong) {
+  for (const [dari, sampai, pengantar] of [[0, 3, true], [3, 6, false], [6, rencana.sections.length, false]]) {
     const bagian = rencana.sections.slice(dari, sampai);
     if (!bagian.length) continue;
-    const minta = `${pengantar ? `Write the introduction (two paragraphs, about 180 words, NO heading) and then ` : "Write "}these sections of the article "${rencana.title}" — about 260 words each, starting each with its heading line exactly as given:\n${bagian.map((x) => `## ${x.heading}\n(${x.notes ?? ""})`).join("\n")}\n\nFull outline for context:\n${garis}\n\nDo not write any other section, title or conclusion.`;
-    let teks = (await tanya(a, model, [sys, { role: "user", content: minta }], 2200)).teks.trim();
-    if (LARANGAN.test(teks)) teks = (await tanya(a, model, [sys, { role: "user", content: `${minta}\n\nIMPORTANT: no percentages, prices, currency amounts, statistics or references to studies.` }], 2200)).teks.trim();
+    const minta = `${pengantar ? "Write the introduction (two paragraphs, about 180 words, NO heading) and then " : "Write "}these sections of the article "${rencana.title}" — about 260 words each, starting each with its heading line exactly as given:\n${bagian.map((x) => `## ${x.heading}\n(${x.notes ?? ""})`).join("\n")}\n\nFull outline for context:\n${garis}\n\nDo not write any other section, title or conclusion.`;
+    let teks = (await tanya(a, MODEL, [sys, { role: "user", content: minta }], 2200)).teks.trim();
+    if (LARANGAN.test(teks)) teks = (await tanya(a, MODEL, [sys, { role: "user", content: `${minta}\n\nIMPORTANT: no percentages, prices, currency amounts, statistics or references to studies.` }], 2200)).teks.trim();
     isi.push(teks.replace(/^#\s.*\n/m, ""));
   }
   let body = isi.join("\n\n").replace(/\n{3,}/g, "\n\n");
-  // kalimat yang tetap melanggar dibuang (bukan dikarang ulang)
   body = body.split("\n").map((ln) => (LARANGAN.test(ln) ? ln.split(/(?<=[.!?])\s+/).filter((k) => !LARANGAN.test(k)).join(" ") : ln)).join("\n");
-  // tautan internal ke artikel sekategori (alamat nyata situs)
-  const teman = s.artikel.filter((x) => x.data.category === kat && x.data.title).slice(0, 3);
+  const teman = s.artikel.filter((x) => x.data.category === kat && x.data.title).slice(-3);
   if (teman.length) body += `\n\n**${LANJUT[lang] ?? "Keep reading"}:** ${teman.map((x) => `[${x.data.title}](${s.site.paths?.article ?? "/"}${x.slug}/)`).join(" · ")}`;
   const n = kata(body);
-  if (!ukur && n < MIN_KATA(lang)) throw new Error(`terlalu pendek (${n} kata)`);
-  // sumber nyata dari artikel situs ini (kategori sama dulu)
+  if (n < MIN_KATA(lang)) throw new Error(`terlalu pendek (${n} kata)`);
+  // sumber nyata dari artikel situs ini (kategori sama dulu) — mesin tidak mengarang URL
   const hit = new Map();
   for (const x of s.artikel) for (const src of Array.isArray(x.data.sources) ? x.data.sources : []) hit.set(src, (hit.get(src) ?? 0) + (x.data.category === kat ? 10 : 1));
-  const sumber = [...hit.entries()].sort((p, q) => q[1] - p[1]).slice(0, 3).map(([src]) => src);
+  const sumber = [...hit.entries()].sort((p, r) => r[1] - p[1]).slice(0, 3).map(([src]) => src);
   let slug = slugify(rencana.title);
   const ada = new Set(s.artikel.map((x) => x.slug));
   for (let i = 2; ada.has(slug); i += 1) slug = `${slugify(rencana.title)}-${i}`;
-  const q = (v) => `"${String(v).replace(/"/g, "'")}"`;
-  const md = `---\ntitle: ${q(rencana.title)}\ndescription: ${q(rencana.description ?? "")}\ncategory: ${kat}\ndate: ${tanggalBerikut(s)}\n${sumber.length ? `sources:\n${sumber.map((x) => `  - ${x}`).join("\n")}\n` : ""}---\n${body.trim()}\n`;
-  return { slug, md, kata: n, judul: rencana.title };
+  const md = `---\ntitle: ${q(rencana.title)}\ndescription: ${q(rencana.description ?? "")}\ncategory: ${kat}\ndate: ${hariIni()}\n${sumber.length ? `sources:\n${sumber.map((x) => `  - ${x}`).join("\n")}\n` : ""}---\n${body.trim()}\n`;
+  return { slug, md, kata: n, judul: rencana.title, deskripsi: rencana.description ?? "", body: body.trim() };
 }
 
-async function ukur() {
-  const a = AKUN.find((x) => x.nama === (process.env.AKUN_UKUR || "baru")) ?? AKUN[0];
-  if (!a) throw new Error("kredensial Workers AI tidak ada");
-  const model = (process.env.MODEL_UKUR || "@cf/mistralai/mistral-small-3.1-24b-instruct,@cf/meta/llama-3.3-70b-instruct-fp8-fast,@cf/google/gemma-3-12b-it").split(",");
-  a.nyata = await neuronHariIni(a);
-  log(`# Ukur mesin artikel (akun ${a.nama}, jatah gratis 10.000 neuron/hari; terpakai hari ini sebelum uji: ${Math.round(a.nyata)})`);
-  const semua = situs();
-  const uji = ["zevok.de", "dawo.es"].map((d) => semua.find((s) => s.d === d)).filter(Boolean);
-  for (const m of model) {
-    for (const s of uji) {
-      const sebelum = a.kini;
-      const w0 = Date.now();
+/** Edisi Inggris lengkap (bukan ringkasan): judul + deskripsi (JSON), isi per potongan bagian. */
+async function terjemah(s, a, asli) {
+  const dari = BAHASA[s.site.lang] ?? s.site.lang;
+  const fm = frontmatter(asli.md ?? readFileSync(join(s.dir, asli.file), "utf8"));
+  const sys = { role: "system", content: `You are a professional translator for ${s.site.name}. Translate from ${dari} into natural, fluent, idiomatic English for international readers. Translate EVERYTHING in full — never summarise, shorten, skip or add content. Keep the Markdown exactly: '## ' and '### ' headings, bullet lists, **bold**, *italics*, and links [text](url) with the URL unchanged (translate only the link text). Output only the translation.` };
+  const kepala = jsonDari((await tanya(a, MODEL, [sys, { role: "user", content: `Translate and return ONLY JSON {"title": "...", "description": "..."} (description 120-180 characters):\n${JSON.stringify({ title: fm.data.title, description: fm.data.description })}` }], 400)).teks);
+  // potong per judul bagian, ±600 kata per potongan
+  const blok = fm.body.split(/\n(?=## )/);
+  const potong = [];
+  for (const b of blok) { if (potong.length && kata(potong.at(-1)) + kata(b) < 650) potong[potong.length - 1] += `\n${b}`; else potong.push(b); }
+  const hasil = [];
+  for (const p of potong) {
+    let t = (await tanya(a, MODEL, [sys, { role: "user", content: p }], 2400)).teks.trim();
+    if (kata(t) < kata(p) * 0.8) t = (await tanya(a, MODEL, [sys, { role: "user", content: `${p}\n\n(Translate the WHOLE text above — every paragraph and every list item.)` }], 2400)).teks.trim();
+    hasil.push(t.replace(/^```(?:markdown)?\n?|```$/g, "").trim());
+  }
+  const body = hasil.join("\n\n").replace(/\n{3,}/g, "\n\n");
+  if (kata(body) < kata(fm.body) * LANTAI_EN(s.site.lang)) throw new Error(`terjemahan terlalu pendek (${kata(body)}/${kata(fm.body)} kata)`);
+  let desk = String(kepala.description ?? "").trim();
+  if (desk.length < 70 || desk.length > 200) desk = `${desk.slice(0, 196).replace(/\s+\S*$/, "")}…`;
+  if (desk.length < 70) throw new Error("deskripsi Inggris terlalu pendek");
+  const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  if (s.en.some((x) => norm(x.data.title) === norm(kepala.title))) kepala.title = `${kepala.title} (${s.site.name})`;
+  let slug = slugify(kepala.title);
+  const ada = new Set(s.en.map((x) => x.data.slug));
+  for (let i = 2; ada.has(slug); i += 1) slug = `${slugify(kepala.title)}-${i}`;
+  return { slug, title: String(kepala.title).trim(), description: desk, body };
+}
+
+/** Foto artikel: dibuat sekali, disimpan di R2 (kunci per situs) + public/img untuk build di runner ini. */
+async function fotoArtikel(s, a, slug, judulEn, deskEn) {
+  const bytes = await foto(a, `Editorial magazine photograph illustrating an article titled "${judulEn}". ${deskEn} Realistic, natural light, sharp focus, rich detail, tasteful composition, no text, no letters, no words, no logos, no watermark.`);
+  const berkas = `${slug}.webp`;
+  await r2Put(kunciGambar(s.d, berkas), bytes, "image/webp");
+  const pub = join(SITES, s.d, "public", "img");
+  mkdirSync(pub, { recursive: true });
+  writeFileSync(join(pub, berkas), bytes);
+  return { image: `/img/${berkas}`, alt: judulEn };
+}
+
+// ───────────────────────────── kirim ke main + deploy ─────────────────────────────
+let antreKirim = new Set();
+let sejakKirim = Date.now();
+function git(...args) { return execFileSync("git", args, { stdio: "pipe" }).toString(); }
+function kirim(alasan) {
+  if (ARG.has("--uji") || !antreKirim.size) return;
+  const daftar = [...antreKirim];
+  try {
+    git("add", ...daftar.map((d) => `sites/${d}/content`));
+    if (!git("status", "--porcelain", ...daftar.map((d) => `sites/${d}/content`)).trim()) { antreKirim = new Set(); return; }
+    git("-c", "user.name=axto-mesin-artikel", "-c", "user.email=mesin-artikel@users.noreply.github.com", "commit", "-qm", `Mesin artikel: ${alasan} (${daftar.join(", ")})`);
+    let ok = false;
+    for (let i = 1; i <= 8 && !ok; i += 1) {
+      try { git("fetch", "-q", "origin", "main"); git("rebase", "-q", "FETCH_HEAD"); git("push", "-q", "origin", "HEAD:main"); ok = true; } catch (e) {
+        try { git("rebase", "--abort"); } catch { /* */ }
+        execFileSync("sleep", [String(3 * i + Math.floor(Math.random() * 6))]);
+      }
+    }
+    if (!ok) { log(`  ! kirim gagal — dicoba lagi pada kiriman berikutnya`); return; }
+    log(`  → terkirim ke main: ${alasan}`);
+    antreKirim = new Set(); sejakKirim = Date.now();
+    try { execFileSync("gh", ["workflow", "run", "deploy-sites.yml", "--ref", "main", "-f", `sites=${daftar.join(",")}`], { stdio: "pipe" }); log(`  → deploy dipicu: ${daftar.join(", ")}`); } catch (e) { log(`  ! deploy tidak terpicu: ${String(e.stderr ?? e.message).slice(0, 160)}`); }
+  } catch (e) { log(`  ! kirim: ${String(e.stderr ?? e.message).slice(0, 200)}`); }
+}
+const mungkinKirim = (n) => { if (n % KIRIM_TIAP === 0 || Date.now() - sejakKirim > 12 * 60_000) kirim(`${n} perubahan`); };
+
+// ───────────────────────────── jalan ─────────────────────────────
+const waktuHabis = () => Date.now() - t0 > MENIT * 60_000;
+async function lengkapi(s, hitung) {
+  // edisi Inggris untuk artikel yang belum punya
+  if (s.dwi) {
+    const sudah = new Set(s.en.map((x) => x.file));
+    for (const x of s.artikel.filter((y) => !sudah.has(y.file))) {
+      if (waktuHabis()) return;
+      const a = akunBebas(500);
+      if (!a) return;
       try {
-        const r = await satuArtikel(s, a, m, true);
-        const nr = a.kini - sebelum;
-        log(`- ${m} · ${s.d}: ${r.kata} kata · ${Math.round((Date.now() - w0) / 1000)} detik · ±${Math.round(nr)} neuron → ±${Math.floor(BATAS / nr)} artikel/hari/akun · "${r.judul}"`);
-        log(`  CUPLIKAN: ${r.md.split("---\n")[2]?.slice(0, 700).replace(/\n/g, " ⏎ ")}`);
-      } catch (e) { log(`- ${m} · ${s.d}: GAGAL ${String(e.message).slice(0, 200)}`); }
+        const en = await terjemah(s, a, x);
+        const md = `---\nslug: ${en.slug}\ntitle: ${q(en.title)}\ndescription: ${q(en.description)}\n${x.data.image ? `image: ${x.data.image}\nimageAlt: ${q(en.title)}\n` : ""}---\n${en.body}\n`;
+        mkdirSync(s.enDir, { recursive: true });
+        writeFileSync(join(s.enDir, x.file), md);
+        await r2Put(kunciArtikel(s.d, "en", x.file), md, "text/markdown; charset=utf-8");
+        s.en.push({ file: x.file, slug: x.file.replace(/\.md$/, ""), ...frontmatter(md) });
+        antreKirim.add(s.d); hitung.en += 1; mungkinKirim(hitung.en + hitung.foto + hitung.baru);
+        log(`  + EN ${s.d}/${x.file} (akun ${a.nama})`);
+      } catch (e) { hitung.gagal += 1; log(`  ✗ EN ${s.d}/${x.file}: ${String(e.message).slice(0, 160)}`); }
     }
   }
-  await new Promise((s) => setTimeout(s, 240_000));
-  const sesudah = await neuronHariIni(a).catch(() => null);
-  if (sesudah !== null) log(`- neuron NYATA terpakai uji ini (GraphQL, ±4 menit kemudian): ${Math.round(sesudah - a.nyata)} (perkiraan mesin ${Math.round(a.kini)})`);
+  // foto untuk artikel yang belum punya
+  for (const x of s.artikel.filter((y) => !y.data.image)) {
+    if (waktuHabis()) return;
+    const a = akunBebas(NEURON_FOTO + 50);
+    if (!a) return;
+    try {
+      const enx = s.en.find((y) => y.file === x.file);
+      const f = await fotoArtikel(s, a, x.slug, enx?.data.title ?? x.data.title, enx?.data.description ?? x.data.description ?? "");
+      const p = join(s.dir, x.file);
+      writeFileSync(p, setFM(setFM(readFileSync(p, "utf8"), "image", f.image), "imageAlt", q(x.data.title)));
+      x.data.image = f.image;
+      if (enx) { const pe = join(s.enDir, x.file); writeFileSync(pe, setFM(setFM(readFileSync(pe, "utf8"), "image", f.image), "imageAlt", q(enx.data.title))); enx.data.image = f.image; }
+      antreKirim.add(s.d); hitung.foto += 1; mungkinKirim(hitung.en + hitung.foto + hitung.baru);
+      log(`  + foto ${s.d}/${x.slug} (akun ${a.nama})`);
+    } catch (e) { hitung.gagal += 1; log(`  ✗ foto ${s.d}/${x.slug}: ${String(e.message).slice(0, 160)}`); }
+  }
+}
+
+async function artikelBaru(s, a, uji = false) {
+  const w0 = Date.now();
+  const r = await satuArtikel(s, a);
+  let md = r.md;
+  let en = null;
+  if (s.dwi) en = await terjemah(s, a, { md, file: `${r.slug}.md` });
+  const judulEn = en?.title ?? r.judul;
+  const f = await fotoArtikel(s, a, uji ? `_uji-${r.slug}` : r.slug, judulEn, en?.description ?? r.deskripsi);
+  md = setFM(setFM(md, "image", f.image), "imageAlt", q(r.judul));
+  const mdEn = en ? `---\nslug: ${en.slug}\ntitle: ${q(en.title)}\ndescription: ${q(en.description)}\nimage: ${f.image}\nimageAlt: ${q(en.title)}\n---\n${en.body}\n` : null;
+  return { ...r, md, mdEn, en, foto: f, detik: Math.round((Date.now() - w0) / 1000) };
+}
+
+async function uji() {
+  await segarkan();
+  const a = AKUN.find((x) => x.nama === (process.env.AKUN_UJI || "lama")) ?? AKUN[0];
+  if (!a) throw new Error("kredensial / batas Workers AI tidak ada");
+  const awal = await neuronHariIni(a);
+  log(`# Uji mesin artikel v2 (akun ${a.nama}, batas ${a.batas} neuron/hari; terpakai hari ini sebelum uji: ${Math.round(awal)})`);
+  const semua = situs();
+  for (const d of (process.env.SITUS_UJI || "zevok.de,dawo.es").split(",")) {
+    const s = semua.find((x) => x.d === d);
+    if (!s) continue;
+    try {
+      const r = await artikelBaru(s, a, true);
+      const balik = await r2Get(kunciGambar(s.d, r.foto.image.replace("/img/", "")));
+      log(`- ${d}: ${r.kata} kata (${s.site.lang}) · EN ${r.en ? `${kata(r.en.body)} kata "${r.en.title}"` : "-"} · foto ${r.foto.image} (R2 baca-ulang ${balik?.length ?? 0} B) · ${r.detik} dtk · "${r.judul}"`);
+      log(`  CUPLIKAN: ${r.body.slice(0, 600).replace(/\n/g, " ⏎ ")}`);
+      if (r.en) log(`  CUPLIKAN EN: ${r.en.body.slice(0, 400).replace(/\n/g, " ⏎ ")}`);
+    } catch (e) { log(`- ${d}: GAGAL ${String(e.message).slice(0, 240)}`); }
+  }
+  await jeda(240_000);
+  const akhir = await neuronHariIni(a).catch(() => null);
+  if (akhir !== null) log(`- neuron NYATA uji ini (GraphQL, ±4 menit kemudian): ${Math.round(akhir - awal)} (perkiraan mesin ${Math.round(a.kini)}) ≈ $${((akhir - awal) * 0.011 / 1000).toFixed(3)}`);
 }
 
 async function jalan() {
-  if (!AKUN.length) { log("Kredensial Workers AI tidak ada — tidak ada yang dibuat."); return; }
-  for (const a of AKUN) {
-    try { a.nyata = await neuronHariIni(a); } catch (e) { a.habis = true; log(`- akun ${a.nama}: pemakaian tidak terbaca (${e.message}) — DILEWATI demi aman`); }
-    log(`- akun ${a.nama}: terpakai hari ini ${Math.round(a.nyata)} / batas ${BATAS} neuron gratis`);
-  }
-  const daftar = situs().filter((s) => (!HANYA.length || HANYA.includes(s.d)) && s.artikel.length < TARGET).sort((p, q) => p.artikel.length - q.artikel.length);
-  log(`- situs yang kurang dari ${TARGET} artikel: ${daftar.map((s) => `${s.d} (${s.artikel.length})`).join(", ") || "tidak ada"}`);
-  const butuh = perkiraan(MODEL, 9000, 4200);
-  let dibuat = 0;
-  let gagal = 0;
-  for (let putar = 0; dibuat < MAKS && Date.now() - t0 < MENIT * 60_000; putar += 1) {
+  if (!AKUN.length) { log("Kredensial / batas Workers AI tidak ada — tidak ada yang dibuat."); return; }
+  await segarkan();
+  for (const a of AKUN) log(`- akun ${a.nama}: terpakai hari ini ${Math.round(a.nyata)} / batas ${a.batas} neuron${a.nama === "lama" ? " (berbayar, perintah pemilik 1 Des 2026)" : " (gratis)"}`);
+  const daftar = situs().filter((s) => !HANYA.length || HANYA.includes(s.d));
+  const hitung = { baru: 0, en: 0, foto: 0, gagal: 0 };
+  for (const s of daftar) { if (waktuHabis()) break; await lengkapi(s, hitung); await segarkan(); }
+  kirim("melengkapi foto & edisi Inggris");
+  const butuh = 1300; // isi ±370 + Inggris ±400 + foto ±300 neuron, dengan cadangan
+  for (let putar = 0; hitung.baru < MAKS && !waktuHabis(); putar += 1) {
     const sisa = daftar.filter((s) => s.artikel.length < TARGET);
     if (!sisa.length) break;
     let maju = false;
-    for (const s of sisa) {
-      if (dibuat >= MAKS || Date.now() - t0 > MENIT * 60_000) break;
+    for (const s of sisa.sort((p, r) => p.artikel.length - r.artikel.length)) {
+      if (hitung.baru >= MAKS || waktuHabis()) break;
       const a = akunBebas(butuh);
-      if (!a) { log("- jatah gratis hari ini habis di semua akun — berhenti (lanjut besok setelah 00.00 UTC)"); return selesai(dibuat, gagal); }
+      if (!a) { log("- batas neuron hari ini tercapai di semua akun — berhenti (lanjut setelah 00.00 UTC)"); kirim("artikel baru"); return selesai(hitung); }
       try {
-        const r = await satuArtikel(s, a, MODEL);
+        const r = await artikelBaru(s, a);
         writeFileSync(join(s.dir, `${r.slug}.md`), r.md);
+        await r2Put(kunciArtikel(s.d, s.site.lang, `${r.slug}.md`), r.md, "text/markdown; charset=utf-8");
         s.artikel.push({ file: `${r.slug}.md`, slug: r.slug, ...frontmatter(r.md) });
-        dibuat += 1; maju = true;
-        log(`  + ${s.d}/${r.slug} (${r.kata} kata, akun ${a.nama}, terjadwal ${frontmatter(r.md).data.date})`);
-      } catch (e) { gagal += 1; log(`  ✗ ${s.d}: ${String(e.message).slice(0, 160)}`); }
-      // GraphQL tertinggal beberapa menit: pakai yang LEBIH BESAR antara angka nyata dan (nyata awal + perkiraan putaran ini)
-      if (dibuat % 5 === 0) for (const x of AKUN) { try { const n = await neuronHariIni(x); x.nyata = Math.max(n, x.nyata + x.kini); x.kini = 0; } catch { /* pakai perkiraan */ } }
+        if (r.mdEn) {
+          mkdirSync(s.enDir, { recursive: true });
+          writeFileSync(join(s.enDir, `${r.slug}.md`), r.mdEn);
+          await r2Put(kunciArtikel(s.d, "en", `${r.slug}.md`), r.mdEn, "text/markdown; charset=utf-8");
+          s.en.push({ file: `${r.slug}.md`, slug: r.slug, ...frontmatter(r.mdEn) });
+        }
+        hitung.baru += 1; maju = true; antreKirim.add(s.d);
+        log(`  + ${s.d}/${r.slug} (${r.kata} kata${r.en ? ` + EN ${kata(r.en.body)}` : ""}, foto, ${r.detik} dtk, akun ${a.nama}) — situs kini ${s.artikel.length}`);
+        mungkinKirim(hitung.en + hitung.foto + hitung.baru);
+      } catch (e) { hitung.gagal += 1; log(`  ✗ ${s.d}: ${String(e.message).slice(0, 200)}`); }
+      if (hitung.baru % 5 === 0) await segarkan();
     }
     if (!maju) break;
   }
-  return selesai(dibuat, gagal);
+  kirim("artikel baru");
+  return selesai(hitung);
 }
-function selesai(dibuat, gagal) {
-  log(`Selesai: ${dibuat} artikel baru · ${gagal} gagal · neuron: ${AKUN.map((a) => `${a.nama} ±${Math.round(a.nyata + a.kini)}`).join(", ")} (batas ${BATAS}/akun/hari, gratis)`);
+function selesai(h) {
+  kirim("penutup");
+  log(`Selesai: ${h.baru} artikel baru · ${h.en} edisi Inggris dilengkapi · ${h.foto} foto · ${h.gagal} gagal · neuron: ${AKUN.map((a) => `${a.nama} ±${Math.round(a.nyata + a.kini)}/${a.batas}`).join(", ")} · ${Math.round((Date.now() - t0) / 60000)} menit`);
 }
 
-await (ARG.has("--ukur") ? ukur() : jalan());
+await (ARG.has("--uji") ? uji() : jalan());
