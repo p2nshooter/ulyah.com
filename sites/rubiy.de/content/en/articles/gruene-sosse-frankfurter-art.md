@@ -2,6 +2,8 @@
 slug: frankfurt-green-sauce-the-seven-herbs-and-the-recipe-with-jacket
 title: "Frankfurt Green Sauce: the seven herbs and the recipe with jacket potatoes"
 description: "What belongs in the Frankfurt green sauce: borage, chervil, cress, parsley, pimpinelle, sorrel and chives, plus quantities, preparation and variations."
+image: /img/gruene-sosse-frankfurter-art.webp
+imageAlt: "Frankfurt Green Sauce: the seven herbs and the recipe with jacket potatoes"
 ---
 In Frankfurt am Main it is more than just a sauce: the “Grie Soß” is as much a part of the city as apple wine. As soon as the first herbs come from the nurseries in the Oberrad district in spring, there are packages wrapped in white paper with exactly seven herbs on the markets. Traditionally, the sauce is served for the first time on Maundy Thursday, with jacket potatoes and hard-boiled eggs. The sauce is cold, fresh, slightly sour and tastes as green as it looks. And it is a wonderful example of how good regional, seasonal cuisine can be without much effort.
 

@@ -2,6 +2,8 @@
 slug: clean-the-lamb-s-lettuce-properly-and-dress-it-with-swabian-potato
 title: "Clean the lamb's lettuce properly and dress it with Swabian potato dressing"
 description: "Lamb's lettuce is the most important winter salad. This is how you clean it without sand, keep it fresh and dress it with warm potato dressing or bacon and onion vinaigrette."
+image: /img/feldsalat-mit-kartoffeldressing.webp
+imageAlt: "Clean the lamb's lettuce properly and dress it with Swabian potato dressing"
 ---
 When almost nothing grows outside in winter, there is a leafy vegetable that is unaffected by frost: lamb's lettuce. Its small, dark green rosettes survive temperatures well below zero and are harvested outdoors from October to March. This makes it the most important fresh salad of the cold season.
 

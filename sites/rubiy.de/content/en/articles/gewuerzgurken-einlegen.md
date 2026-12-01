@@ -2,6 +2,8 @@
 slug: pickling-gherkins-crunchy-safe-and-with-the-right-vinegar-stock
 title: "Pickling gherkins: crunchy, safe and with the right vinegar stock"
 description: "Pickling gherkins yourself: which gherkins are suitable, how strong the vinegar broth has to be, why gherkins become soft and how long they stay in the water bath."
+image: /img/gewuerzgurken-einlegen.webp
+imageAlt: "Pickling gherkins: crunchy, safe and with the right vinegar stock"
 ---
 Homemade pickles are crunchier, spicier and less sweet than most jars from the supermarket. The season for this is short: small pickling cucumbers are available from July to September, most of them in August. If you buy a few kilos and put them in one afternoon, you will have supplies for snacks, potato salad and roulades until next summer.
 

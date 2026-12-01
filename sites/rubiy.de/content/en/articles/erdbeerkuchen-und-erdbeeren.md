@@ -2,6 +2,8 @@
 slug: german-grown-strawberries-varieties-storage-and-a-strawberry-cake
 title: "German-grown strawberries: varieties, storage and a strawberry cake with a sponge base"
 description: When outdoor strawberries are in season, how to wash them without them becoming watery, how long they last and how to make a strawberry cake with sponge cake, vanilla cream and icing.
+image: /img/erdbeerkuchen-und-erdbeeren.webp
+imageAlt: "German-grown strawberries: varieties, storage and a strawberry cake with a sponge base"
 ---
 For many people, the first strawberries from the region are the real sign that summer is coming. When the strawberry-shaped sales houses are set up on the roadsides in May and the fields open for self-picking, a short, intensive season begins. Outdoor strawberries from Germany are usually available from the end of May to July. The first fruits come from polytunnels and greenhouses in April, and so-called remontant or everbearing varieties deliver smaller quantities until autumn.
 

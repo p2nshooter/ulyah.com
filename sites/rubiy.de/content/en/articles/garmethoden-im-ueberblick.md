@@ -2,6 +2,8 @@
 slug: cooking-methods-at-a-glance-boiling-steaming-stewing-stewing-and
 title: "Cooking methods at a glance: boiling, steaming, stewing, stewing and roasting"
 description: Which cooking method suits which vegetables? Blanching, steaming, stewing, braising, roasting and roasting in the oven explained, with temperatures, typical errors and tips for more taste.
+image: /img/garmethoden-im-ueberblick.webp
+imageAlt: "Cooking methods at a glance: boiling, steaming, stewing, stewing and roasting"
 ---
 The same vegetable can taste bland or great depending on how it's cooked. A carrot that has been boiled in a lot of water for 20 minutes has little taste. The same carrot, roasted in the oven with a little oil, becomes sweet and caramelly. If you understand the most important cooking methods, you can prepare seasonal vegetables well without a recipe and avoid mistakes that cost you color, bite and vitamins. This overview explains what happens with each method and what it is suitable for.
 

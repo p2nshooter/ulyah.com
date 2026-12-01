@@ -2,6 +2,8 @@
 slug: freeze-vegetables-and-fruit-blanch-package-and-avoid-freezer-burn
 title: "Freeze vegetables and fruit: blanch, package and avoid freezer burn"
 description: Why vegetables are blanched before freezing, how long each type has to be in the boiling water, what is not suitable for freezing and how long stocks last at minus 18 degrees.
+image: /img/gemuese-einfrieren-und-blanchieren.webp
+imageAlt: "Freeze vegetables and fruit: blanch, package and avoid freezer burn"
 ---
 Freezing is the easiest way to stock up on seasonal supplies. It requires no special equipment other than a freezer, it preserves color, flavor, and nutrients better than most other methods, and it is safer than canning low-acid vegetables. Whether it's peas in June, beans in August or kale in December, what's in abundance can be saved for the lean months.
 

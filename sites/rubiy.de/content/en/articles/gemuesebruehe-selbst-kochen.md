@@ -2,6 +2,8 @@
 slug: cook-your-own-broth-vegetable-broth-from-leftovers-bone-broth-and
 title: "Cook your own broth: vegetable broth from leftovers, bone broth and soup seasoning in a jar"
 description: This is how you cook a clear, strong vegetable broth from leftover vegetables, a beef broth from roasted bones and a salt-vegetable paste in stock, with quantities, times and safe storage.
+image: /img/gemuesebruehe-selbst-kochen.webp
+imageAlt: "Cook your own broth: vegetable broth from leftovers, bone broth and soup seasoning in a jar"
 ---
 A good broth is the silent foundation of the kitchen. It adds flavor to soups, stews, risottos and sauces, it makes bean salads round and kohlrabi vegetables aromatic. Store-bought bouillon cubes are convenient, but often taste mainly of salt and yeast extract. Homemade broth, on the other hand, is almost free: it is made from peels, ends and leftovers that would otherwise end up in organic waste, and from a few hours of patience. Here you will find out how to make a clear vegetable broth, how to make a strong bone broth and how to always have broth in the fridge with a salt-vegetable paste.
 

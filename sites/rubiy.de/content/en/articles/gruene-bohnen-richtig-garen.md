@@ -2,6 +2,8 @@
 slug: cooking-green-beans-properly-why-raw-is-taboo-bean-salad-and-bacon
 title: "Cooking green beans properly: why raw is taboo, bean salad and bacon beans"
 description: "Clean, cook and season green beans safely: varieties from princess to wax beans, why Phasin requires cooking, bean salad with savory and bacon beans."
+image: /img/gruene-bohnen-richtig-garen.webp
+imageAlt: "Cooking green beans properly: why raw is taboo, bean salad and bacon beans"
 ---
 Green beans come from the field from July to September, and then they are cheap, tender and full of flavor. Hardly any other vegetable goes so well with German summer cuisine: as a lukewarm bean salad with meatballs, as bacon beans for a Sunday roast or in northern Germany as “pears, beans and bacon”. However, there is one special feature that distinguishes beans from almost all other vegetables: raw, they are not only indigestible, but poisonous. If you know this and choose the cooking time correctly, you will have an uncomplicated and very versatile summer vegetable.
 
