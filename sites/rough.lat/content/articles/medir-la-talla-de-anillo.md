@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - ISO 8653:2016, Jewellery, ring-sizes: definition, measurement and designation | https://www.iso.org/standard/65408.html
   - GIA 4Cs: Ten tips for buying jewelry | https://4cs.gia.edu/en-us/blog/ten-tips-buying-jewelry/
+image: /img/medir-la-talla-de-anillo.webp
+imageAlt: "Cómo medir la talla de anillo: diámetro, sistemas de tallas, factores que la cambian y ajustes"
 ---
 Un anillo precioso que se cae del dedo al lavarse las manos, o que no pasa del nudillo, es una pequeña tragedia doméstica. Acertar con la talla parece sencillo, pero no lo es: los dedos cambian de tamaño a lo largo del día y con la temperatura, los nudillos pueden ser más anchos que la base del dedo, una banda ancha aprieta más que una fina y, para complicarlo todo, cada país usa su propio sistema de numeración.
 

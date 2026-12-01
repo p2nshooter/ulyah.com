@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA 4Cs: How to sell your gemstones and jewelry | https://4cs.gia.edu/en-us/blog/sell-gemstones-jewelry/
   - GIA 4Cs: Jewelry appraisal guide | https://4cs.gia.edu/en-us/blog/appraisal-tips/
+image: /img/joyas-heredadas-y-de-segunda-mano.webp
+imageAlt: "Joyas heredadas y de segunda mano: identificar, valorar, restaurar, repartir, vender y comprar"
 ---
 Una caja de joyas heredada puede contener un poco de todo: el anillo de compromiso de una abuela, unos aretes de oro de una tía, una medalla de bautizo, piezas de bisutería de otras décadas y, quizá, alguna joya de verdadero valor que nadie sabe identificar. Detrás de cada pieza hay recuerdos, pero también preguntas prácticas: ¿qué es exactamente?, ¿cuánto vale?, ¿conviene arreglarla, transformarla o venderla?, ¿cómo repartirla de forma justa?
 

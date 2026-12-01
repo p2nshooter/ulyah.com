@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Mayo Clinic: Alergia al níquel, síntomas y causas | https://www.mayoclinic.org/es/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
+image: /img/joyeria-masculina.webp
+imageAlt: "Joyería masculina: anillos de sello, cadenas, pulseras, gemelos y gemas para hombre con estilo y criterio"
 ---
 Durante buena parte del siglo XX, la joyería masculina en muchos países se redujo a tres piezas: la alianza, el reloj y, en ocasiones formales, unos gemelos. Sin embargo, la historia cuenta otra cosa. Reyes, guerreros, sacerdotes y comerciantes de todas las culturas han llevado anillos, collares, brazaletes y adornos de oro, plata y piedras. En las culturas precolombinas, los hombres de alto rango lucían pectorales, narigueras y orejeras de oro. Hoy, la joyería para hombre vuelve con fuerza, y con ella las dudas: qué piezas elegir, cómo combinarlas y cómo evitar que el conjunto resulte excesivo.
 

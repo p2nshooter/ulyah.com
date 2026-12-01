@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA 4Cs: Ten tips for buying jewelry | https://4cs.gia.edu/en-us/blog/ten-tips-buying-jewelry/
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
+image: /img/joyas-a-medida.webp
+imageAlt: "Joyas a medida: cómo encargar una pieza única, del boceto a la entrega"
 ---
 Una joya a medida es mucho más que un capricho. Permite convertir una idea, un recuerdo o una piedra especial en una pieza que no existe en ningún escaparate: el anillo de compromiso que combina la esmeralda de una abuela con un diseño actual, el colgante que recoge un símbolo familiar, la alianza que encaja perfectamente con otro anillo o la pieza que reutiliza el oro de joyas que ya nadie usa.
 

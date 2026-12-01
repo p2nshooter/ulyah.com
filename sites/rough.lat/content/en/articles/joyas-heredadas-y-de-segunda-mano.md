@@ -2,6 +2,8 @@
 slug: inherited-and-second-hand-jewelry-identify-value-restore-distribute
 title: "Inherited and second-hand jewelry: identify, value, restore, distribute, sell and buy"
 description: "What to do with inherited jewelry: identify metals and stones, types of valuation, restore or redesign, distribute among heirs and sell well, and how to buy used jewelry with guarantees."
+image: /img/joyas-heredadas-y-de-segunda-mano.webp
+imageAlt: "Inherited and second-hand jewelry: identify, value, restore, distribute, sell and buy"
 ---
 An inherited jewelry box can contain a little of everything: a grandmother's engagement ring, an aunt's gold earrings, a baptismal medal, pieces of jewelry from other decades and, perhaps, some truly valuable jewelry that no one can identify. Behind each piece there are memories, but also practical questions: what exactly is it? How much is it worth? Should it be fixed, transformed or sold? How can it be distributed fairly?
 

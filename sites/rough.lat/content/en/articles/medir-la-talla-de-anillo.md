@@ -2,6 +2,8 @@
 slug: how-to-measure-ring-size-diameter-sizing-systems-factors-that-change
 title: "How to measure ring size: diameter, sizing systems, factors that change it and adjustments"
 description: "How to measure a ring size: diameter and circumference, equivalences between systems, gauges, the thread method, temperature, knuckles, wide bands and when it can be adjusted."
+image: /img/medir-la-talla-de-anillo.webp
+imageAlt: "How to measure ring size: diameter, sizing systems, factors that change it and adjustments"
 ---
 A precious ring that falls off your finger when washing your hands, or that doesn't fit past your knuckle, is a small domestic tragedy. Getting the size right seems simple, but it is not: the fingers change size throughout the day and with the temperature, the knuckles can be wider than the base of the finger, a wide band is tighter than a thin one and, to complicate everything, each country uses its own numbering system.
 

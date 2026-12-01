@@ -2,6 +2,8 @@
 slug: chilean-lapis-lazuli-the-blue-stone-of-the-andes-from-mine-to-jewel
 title: "Chilean lapis lazuli: the blue stone of the Andes, from mine to jewel"
 description: What is lapis lazuli, why Chile has one of its few large deposits, how does it compare with Afghan lapis lazuli, how is it valued, what treatments and imitations exist and how to care for it.
+image: /img/lapislazuli-chileno.webp
+imageAlt: "Chilean lapis lazuli: the blue stone of the Andes, from mine to jewel"
 ---
 The deep blue of lapis lazuli has fascinated humanity for millennia. The ancient Egyptians embedded it in jewelry and funerary masks, Renaissance painters ground it to obtain the ultramarine pigment, more expensive than gold, and in the Andes it has been worked into ornaments for centuries. Today, when someone walks through the shops in the Bellavista neighborhood in Santiago, they find it turned into rings, pendants, carved figures and decorative objects, and it is easy to forget that it is one of the rarest ornamental stones on the planet.
 

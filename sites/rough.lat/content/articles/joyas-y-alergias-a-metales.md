@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Mayo Clinic: Alergia al níquel, síntomas y causas | https://www.mayoclinic.org/es/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529
   - Mayo Clinic: Alergia al níquel, diagnóstico y tratamiento | https://www.mayoclinic.org/es/diseases-conditions/nickel-allergy/diagnosis-treatment/drc-20351534
+image: /img/joyas-y-alergias-a-metales.webp
+imageAlt: "Joyas y alergias a los metales: el níquel, los metales más tolerados, los dedos verdes y cómo elegir piezas para piel sensible"
 ---
 Pocas cosas desaniman tanto como estrenar unos aretes preciosos y, al día siguiente, tener el lóbulo rojo, hinchado y con picor. O descubrir una marca verdosa en el dedo después de un fin de semana con un anillo nuevo. Las reacciones de la piel a las joyas son muy frecuentes, y casi siempre tienen una explicación sencilla. Conocerla ayuda a elegir mejor, a evitar molestias y a saber cuándo conviene consultar a un médico.
 

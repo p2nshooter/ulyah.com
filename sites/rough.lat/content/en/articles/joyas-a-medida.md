@@ -2,6 +2,8 @@
 slug: bespoke-jewelry-how-to-order-a-unique-piece-from-sketch-to-delivery
 title: "Bespoke jewelry: how to order a unique piece, from sketch to delivery"
 description: "How commissioning a custom piece of jewelry works: preparation, sketch, digital design and model, casting or handwork, stones, reusing family gold, budget, deadlines and how to choose a workshop."
+image: /img/joyas-a-medida.webp
+imageAlt: "Bespoke jewelry: how to order a unique piece, from sketch to delivery"
 ---
 A custom piece of jewelry is much more than a whim. It allows you to turn an idea, a memory or a special stone into a piece that does not exist in any shop window: the engagement ring that combines a grandmother's emerald with a current design, the pendant that includes a family symbol, the wedding ring that fits perfectly with another ring or the piece that reuses gold from jewelry that no one uses anymore.
 

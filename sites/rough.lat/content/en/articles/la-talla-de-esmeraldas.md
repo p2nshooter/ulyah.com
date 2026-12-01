@@ -2,6 +2,8 @@
 slug: emerald-carving-a-craft-of-precision-between-fissures-color-and-oil
 title: "Emerald carving: a craft of precision between fissures, color and oil"
 description: Why cutting emeralds is so delicate, the study of crystal, color orientation, cutting emerald and other shapes, work in the workshop, subsequent filling and how to judge the cut.
+image: /img/la-talla-de-esmeraldas.webp
+imageAlt: "Emerald carving: a craft of precision between fissures, color and oil"
 ---
 Of all the precious gems, the emerald is perhaps the one that inspires the most respect in a cutting workshop. Its color can be extraordinary, but it is almost always accompanied by inclusions and cracks that make it fragile. One too many blows, careless heating, or excessive pressure on a crack can break a valuable glass in two. That is why emerald cutters work with a mixture of patience, prudence and experience that is often passed down from generation to generation.
 

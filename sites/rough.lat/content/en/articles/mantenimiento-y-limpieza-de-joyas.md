@@ -2,6 +2,8 @@
 slug: jewelry-maintenance-and-cleaning-how-to-care-for-every-gem-and-metal
 title: "Jewelry Maintenance and Cleaning: How to Care for Every Gem and Metal So It Lasts for Generations"
 description: Daily habits, cleaning at home depending on the gem and metal, when to use or avoid ultrasound and steam, how to store and travel with jewelry, the annual professional check-up and warning signs.
+image: /img/mantenimiento-y-limpieza-de-joyas.webp
+imageAlt: "Jewelry Maintenance and Cleaning: How to Care for Every Gem and Metal So It Lasts for Generations"
 ---
 A well-cared for piece of jewelry can last for several generations and reach the grandchildren almost as shiny as the day it was purchased. A neglected jewel, on the other hand, loses its shine in a few weeks, becomes scratched, tangled or, in the worst case, loses a stone that will never be found again. The difference is rarely in great care: it is almost always in small daily habits and a timely review.
 

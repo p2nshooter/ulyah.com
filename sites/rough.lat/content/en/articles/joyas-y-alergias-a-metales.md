@@ -2,6 +2,8 @@
 slug: jewelry-and-metal-allergies-nickel-the-most-tolerated-metals-green
 title: "Jewelry and metal allergies: nickel, the most tolerated metals, green fingers and how to choose pieces for sensitive skin"
 description: Why some jewelry irritates the skin, the role of nickel, the best tolerated metals, what hypoallergenic means, green fingers and what to know about piercings.
+image: /img/joyas-y-alergias-a-metales.webp
+imageAlt: "Jewelry and metal allergies: nickel, the most tolerated metals, green fingers and how to choose pieces for sensitive skin"
 ---
 Few things are as discouraging as wearing beautiful earrings for the first time and, the next day, having a red, swollen and itchy earlobe. Or discovering a greenish mark on your finger after a weekend with a new ring. Skin reactions to jewelry are very common, and almost always have a simple explanation. Knowing it helps you make better choices, avoid discomfort, and know when it is best to consult a doctor.
 

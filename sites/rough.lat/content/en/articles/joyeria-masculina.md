@@ -2,6 +2,8 @@
 slug: men-s-jewelry-signet-rings-chains-bracelets-cufflinks-and-gems-for
 title: "Men's jewelry: signet rings, chains, bracelets, cufflinks and gems for men with style and discretion"
 description: "How to choose and wear men's jewelry: signet rings and alliances, chains and pendants, bracelets, cufflinks and barrettes, resistant metals and gems, proportions, occasions and care."
+image: /img/joyeria-masculina.webp
+imageAlt: "Men's jewelry: signet rings, chains, bracelets, cufflinks and gems for men with style and discretion"
 ---
 For much of the 20th century, men's jewelry in many countries was reduced to three pieces: the wedding ring, the watch and, on formal occasions, cufflinks. However, history tells otherwise. Kings, warriors, priests and merchants of all cultures have worn rings, necklaces, bracelets and ornaments made of gold, silver and stones. In pre-Columbian cultures, high-ranking men wore gold pectorals, nose rings, and earflaps. Today, men's jewelry is back with a vengeance, and with it the doubts: what pieces to choose, how to combine them and how to avoid the set being excessive.
 
