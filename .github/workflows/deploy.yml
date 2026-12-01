@@ -23,9 +23,12 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
-  CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
-  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+  CLOUDFLARE_API_KEY: ${{ secrets.CF_LAMA_API_KEY || secrets.CLOUDFLARE_API_KEY }}
+  CLOUDFLARE_EMAIL: ${{ secrets.CF_LAMA_EMAIL || secrets.CLOUDFLARE_EMAIL }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+  # Masa pindah akun Cloudflare (pemilik, 1 Des 2026): selama secret akun lama ada, worker tetap di akun lama (data D1/R2
+  # lama) dan domain yang sudah pindah dilayani worker `jembatan` di akun baru — zona & domain tidak diubah dari sini.
+  MASA_PINDAH: ${{ secrets.CF_LAMA_API_KEY != '' }}
 
 jobs:
   deploy:
@@ -1360,6 +1363,7 @@ jobs:
       - name: Ensure xad.es zone exists in Cloudflare (create if missing)
         continue-on-error: true
         run: |
+          if [ "${MASA_PINDAH:-}" = true ]; then echo "masa pindah akun: zona & domain diurus jembatan akun baru — dilewati"; exit 0; fi
           set -eu
           CF="https://api.cloudflare.com/client/v4"
           AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
@@ -1405,6 +1409,7 @@ jobs:
         # re-checks every hour so nothing waits for the next push.
         continue-on-error: true
         run: |
+          if [ "${MASA_PINDAH:-}" = true ]; then echo "masa pindah akun: zona & domain diurus jembatan akun baru — dilewati"; exit 0; fi
           set -eu
           CF="https://api.cloudflare.com/client/v4"
           AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
@@ -1448,6 +1453,7 @@ jobs:
 
       - name: Clean stale DNS records so Custom Domains can attach (all zones)
         run: |
+          if [ "${MASA_PINDAH:-}" = true ]; then echo "masa pindah akun: zona & domain diurus jembatan akun baru — dilewati"; exit 0; fi
           set -eu
           CF="https://api.cloudflare.com/client/v4"
           AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
@@ -1538,7 +1544,9 @@ jobs:
 
       - name: Deploy worker-api
         working-directory: apps/worker-api
-        run: npx wrangler deploy
+        run: |
+          if [ "${MASA_PINDAH:-}" = true ]; then python3 -c "import re,pathlib;p=pathlib.Path('wrangler.toml');p.write_text(re.sub(r'routes = \\[[\\s\\S]*?\\]\\n','',p.read_text(),count=1))"; fi
+          npx wrangler deploy
 
       # Each site's admin portal needs an API host of its OWN site (docs/ADSENSE-BLUEPRINT.md
       # §18): the admin session cookie is SameSite=Strict, so a browser on 1fr.fr never
@@ -1549,6 +1557,7 @@ jobs:
       - name: Attach the sites' admin API hosts (api.1fr.fr, api.tilawa.de, api.dawa.im, api.xad.es)
         continue-on-error: true
         run: |
+          if [ "${MASA_PINDAH:-}" = true ]; then echo "masa pindah akun: zona & domain diurus jembatan akun baru — dilewati"; exit 0; fi
           set -u
           CF="https://api.cloudflare.com/client/v4"
           AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
@@ -1683,6 +1692,7 @@ jobs:
 
       - name: Attach ulyah.com custom domains to web worker (overrides stale DNS)
         run: |
+          if [ "${MASA_PINDAH:-}" = true ]; then echo "masa pindah akun: zona & domain diurus jembatan akun baru — dilewati"; exit 0; fi
           set -eu
           CF="https://api.cloudflare.com/client/v4"
           AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
@@ -1748,6 +1758,7 @@ jobs:
 
       - name: Attach 1fr.fr custom domains to onefaith-web
         run: |
+          if [ "${MASA_PINDAH:-}" = true ]; then echo "masa pindah akun: zona & domain diurus jembatan akun baru — dilewati"; exit 0; fi
           set -eu
           CF="https://api.cloudflare.com/client/v4"
           AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
@@ -1785,6 +1796,7 @@ jobs:
 
       - name: Attach tilawa.de custom domains to tilawa-web
         run: |
+          if [ "${MASA_PINDAH:-}" = true ]; then echo "masa pindah akun: zona & domain diurus jembatan akun baru — dilewati"; exit 0; fi
           set -eu
           CF="https://api.cloudflare.com/client/v4"
           AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
@@ -1822,6 +1834,7 @@ jobs:
 
       - name: Attach xad.es custom domains to xad-web
         run: |
+          if [ "${MASA_PINDAH:-}" = true ]; then echo "masa pindah akun: zona & domain diurus jembatan akun baru — dilewati"; exit 0; fi
           set -eu
           CF="https://api.cloudflare.com/client/v4"
           AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
@@ -1858,6 +1871,7 @@ jobs:
 
       - name: Attach dawa.im custom domains to dawaim-web
         run: |
+          if [ "${MASA_PINDAH:-}" = true ]; then echo "masa pindah akun: zona & domain diurus jembatan akun baru — dilewati"; exit 0; fi
           set -eu
           CF="https://api.cloudflare.com/client/v4"
           AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
