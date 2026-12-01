@@ -13,17 +13,9 @@ name: Deploy yapida.sch.id (Yayasan Al-Huda Yapida)
 # - AdSense: akun utama + tumpukan dari adsense-stack.json; uji asap menolak deploy yang ads.txt, tag meta, atau loadernya
 #   berbeda dari file itu.
 
+# PENSIUN 1 Des 2026: yapida.sch.id pindah ke repo p2nshooter/alhuda & akun Cloudflare milik yapida (pemilik:
+# „migrasikan scriptnya ke repo alhuda … CF nya milik yapida.sch.id sendiri“). Folder yapida/ di sini hanya arsip.
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'yapida/**'
-      - 'adsense-stack.json'
-      - 'packages/db-schema/seed/**'
-      - 'scripts/data/**'
-      - '.github/workflows/deploy-yapida.yml'
-  schedule:
-    - cron: '41 4 * * *'
   workflow_dispatch: {}
 
 concurrency:
