@@ -39,7 +39,8 @@ jobs:
   hosts:
     runs-on: ubuntu-latest
     env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       # Owner domains outside sites/ (portals and partner repos). sites/* are added below.
       EXTRA: >-
@@ -51,7 +52,7 @@ jobs:
       - name: Force HTTPS and redirect www to the apex
         run: |
           set -uo pipefail
-          api() { curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" "$@"; }
+          api() { curl -s -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" -H "Content-Type: application/json" "$@"; }
           domains="$EXTRA $(for f in sites/*/site.json; do jq -r '.domain' "$f"; done)"
           echo "### Canonical hosts" >> "$GITHUB_STEP_SUMMARY"
           perm=0
@@ -89,7 +90,7 @@ jobs:
             echo "$d: https=$https www=$www"
           done
           if [ "$perm" = 1 ]; then
-            echo "::warning title=Cloudflare token permissions::Some zones could not be changed. Give the CLOUDFLARE_API_TOKEN 'Zone → Zone Settings → Edit' and 'Zone → Single Redirect → Edit' (or 'Dynamic Redirect'), or set Always Use HTTPS and a www → apex redirect rule by hand in each zone."
+            echo "::warning title=Cloudflare token permissions::Some zones could not be changed. Give the CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL) 'Zone → Zone Settings → Edit' and 'Zone → Single Redirect → Edit' (or 'Dynamic Redirect'), or set Always Use HTTPS and a www → apex redirect rule by hand in each zone."
           fi
 
       # Owner, 1 Nov 2026: "jgn ada satupun yg memblokir google dan SEO" and "Pastikan web artikel yg lain
@@ -100,7 +101,7 @@ jobs:
       - name: Cloudflare managed robots.txt off (never block Google)
         run: |
           set -uo pipefail
-          api() { curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" "$@"; }
+          api() { curl -s -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" -H "Content-Type: application/json" "$@"; }
           domains="$EXTRA $(for f in sites/*/site.json; do jq -r '.domain' "$f"; done)"
           echo "### Cloudflare managed robots.txt" >> "$GITHUB_STEP_SUMMARY"
           failed=0
@@ -130,7 +131,7 @@ jobs:
             echo "$d: managed robots.txt $state"
           done
           if [ "$failed" = 1 ]; then
-            echo "::warning title=Managed robots.txt::Some zones could not be read or changed. Give the CLOUDFLARE_API_TOKEN 'Zone → Bot Management → Edit', or switch off 'Enable Bot Preference Sync' (Security → Settings → Configure AI bot policies) by hand in those zones."
+            echo "::warning title=Managed robots.txt::Some zones could not be read or changed. Give the CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL) 'Zone → Bot Management → Edit', or switch off 'Enable Bot Preference Sync' (Security → Settings → Configure AI bot policies) by hand in those zones."
           fi
 
       - name: What Googlebot sees (robots.txt, redirects, canonical)

@@ -113,12 +113,13 @@ function remaining(): { rows: number; mb: number } {
 /** The whole-file figure, so the headroom against the 500 MB cap is visible. */
 async function fileSizeMb(): Promise<number | null> {
   const acct = process.env.CLOUDFLARE_ACCOUNT_ID;
-  const token = process.env.CLOUDFLARE_API_TOKEN;
+  const token = process.env.CLOUDFLARE_API_KEY;
+  const email = process.env.CLOUDFLARE_EMAIL ?? "";
   const dbId = process.env.D1_DATABASE_ID;
   if (!acct || !token || !dbId) return null;
   try {
     const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${acct}/d1/database/${dbId}`, {
-      headers: { Authorization: `Bearer ${token}` },
+      headers: { "X-Auth-Email": email, "X-Auth-Key": token },
     });
     if (!res.ok) return null;
     const j = (await res.json()) as { result?: { file_size?: number } };

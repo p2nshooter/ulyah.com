@@ -145,7 +145,7 @@ domainnya ke yang Cloudflare berikan.
 
 Tab **Actions** → **Deploy Quantum** → **Run workflow**. Deploy juga jalan otomatis saat ada
 perubahan di `quantum/**` yang masuk `main`. Workflow-nya memakai dua secret yang memang sudah
-dipakai ulyah.com — `CLOUDFLARE_API_TOKEN` dan `CLOUDFLARE_ACCOUNT_ID` — dan membuat sendiri
+dipakai ulyah.com — `CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL)` dan `CLOUDFLARE_ACCOUNT_ID` — dan membuat sendiri
 `quantum-db` serta `quantum-kv` bila belum ada. Alamat publiknya muncul di ringkasan run.
 
 Secret opsional khusus Quantum:

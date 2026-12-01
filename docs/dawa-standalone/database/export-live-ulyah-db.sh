@@ -19,7 +19,7 @@
 #   * Selama ekspor berjalan database bisa tidak melayani query lain sebentar.
 #
 # Pakai:
-#   npx wrangler login                          # atau set CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID
+#   npx wrangler login                          # atau set CLOUDFLARE_API_KEY + CLOUDFLARE_EMAIL + CLOUDFLARE_ACCOUNT_ID
 #   ./export-live-ulyah-db.sh                    # semua tabel  -> ulyah-db-full-<tgl>.sql
 #   ./export-live-ulyah-db.sh --dawa-only        # tabel relevan -> ulyah-db-dawa-<tgl>.sql
 #   SOURCE_DB=nama-lain ./export-live-ulyah-db.sh

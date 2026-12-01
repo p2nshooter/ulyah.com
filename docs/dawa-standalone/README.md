@@ -41,7 +41,7 @@ Tanpa bagian 2 dan 3, kode tetap lengkap tetapi database tidak bisa dibangun.
 ## Tiga langkah tercepat
 
 1. Buat repo GitHub baru dari isi `dawa-es/` (branch `main`).
-2. Isi 4 secret: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`,
+2. Isi 4 secret: `CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL)`, `CLOUDFLARE_ACCOUNT_ID`,
    `ADMIN_BOOTSTRAP_EMAIL`, `ADMIN_BOOTSTRAP_PASSWORD`.
 3. Jalankan workflow **Deploy to Cloudflare**. Database, KV, R2, API, web, dan
    domain dibuat semuanya otomatis.

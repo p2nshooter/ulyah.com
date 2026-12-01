@@ -34,7 +34,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+  CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
   CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
 jobs:
@@ -54,7 +55,7 @@ jobs:
         run: |
           set -eu
           missing=""
-          for name in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID; do
+          for name in CLOUDFLARE_API_KEY CLOUDFLARE_EMAIL CLOUDFLARE_ACCOUNT_ID; do
             if [ -z "${!name:-}" ]; then missing="$missing $name"; fi
           done
           if [ -n "$missing" ]; then
@@ -80,36 +81,36 @@ jobs:
         run: |
           set -eu
           CF="https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}"
-          AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
+          AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
+          AUTH_EMAIL="X-Auth-Email: ${CLOUDFLARE_EMAIL}"
           JSON="Content-Type: application/json"
           show_err() { echo "$1" | jq -r '.errors[]? | "  CF error \(.code): \(.message)"' 2>/dev/null || true; }
 
           echo "--- D1 database 'quantum-db' ---"
-          D1_RESP=$(curl -s -H "$AUTH" "$CF/d1/database?name=quantum-db&per_page=100" || true)
+          D1_RESP=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/d1/database?name=quantum-db&per_page=100" || true)
           D1_ID=$(echo "$D1_RESP" | jq -r '.result[]? | select(.name=="quantum-db") | .uuid' 2>/dev/null | head -n1 || true)
           if [ -z "$D1_ID" ] && [ -n "${VAR_D1_ID:-}" ]; then D1_ID="$VAR_D1_ID"; fi
+          # Aturan pemilik (20 Okt 2026): penyimpanan wajib R2, JANGAN PERNAH membuat D1 — termasuk di akun Cloudflare baru.
           if [ -z "$D1_ID" ]; then
             show_err "$D1_RESP"
-            echo "Membuat database quantum-db..."
-            D1_CREATE=$(curl -s -X POST -H "$AUTH" -H "$JSON" -d '{"name":"quantum-db"}' "$CF/d1/database" || true)
-            D1_ID=$(echo "$D1_CREATE" | jq -r '.result.uuid // empty' 2>/dev/null || true)
-            [ -z "$D1_ID" ] && show_err "$D1_CREATE"
+            echo "::error::D1 'quantum-db' tidak ada di akun ini dan sengaja TIDAK dibuat (wajib R2, jangan pernah D1). Pindahkan modul yang masih memakai D1 ke R2 dulu (docs/R2-DATA-BLUEPRINT.md §5)."
+            exit 1
           fi
           if [ -z "$D1_ID" ] || [ "$D1_ID" = "null" ]; then
-            echo "::error::Tidak bisa menyiapkan D1. Tambahkan izin 'Account > D1 : Edit' pada CLOUDFLARE_API_TOKEN, atau isi repo Variable QUANTUM_D1_DATABASE_ID."
+            echo "::error::Tidak bisa menyiapkan D1. Tambahkan izin 'Account > D1 : Edit' pada CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL), atau isi repo Variable QUANTUM_D1_DATABASE_ID."
             exit 1
           fi
           echo "D1 id: $D1_ID"
           echo "QUANTUM_D1_ID=$D1_ID" >> "$GITHUB_ENV"
 
           echo "--- KV namespace 'quantum-kv' ---"
-          KV_RESP=$(curl -s -H "$AUTH" "$CF/storage/kv/namespaces?per_page=100" || true)
+          KV_RESP=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/storage/kv/namespaces?per_page=100" || true)
           KV_ID=$(echo "$KV_RESP" | jq -r '.result[]? | select(.title=="quantum-kv") | .id' 2>/dev/null | head -n1 || true)
           if [ -z "$KV_ID" ] && [ -n "${VAR_KV_ID:-}" ]; then KV_ID="$VAR_KV_ID"; fi
           if [ -z "$KV_ID" ]; then
             show_err "$KV_RESP"
             echo "Membuat namespace quantum-kv..."
-            KV_CREATE=$(curl -s -X POST -H "$AUTH" -H "$JSON" -d '{"title":"quantum-kv"}' "$CF/storage/kv/namespaces" || true)
+            KV_CREATE=$(curl -s -X POST -H "$AUTH" -H "$AUTH_EMAIL" -H "$JSON" -d '{"title":"quantum-kv"}' "$CF/storage/kv/namespaces" || true)
             KV_ID=$(echo "$KV_CREATE" | jq -r '.result.id // empty' 2>/dev/null || true)
             [ -z "$KV_ID" ] && show_err "$KV_CREATE"
           fi
@@ -139,8 +140,10 @@ jobs:
               exit 0 ;;
           esac
 
-          AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
-          ZONE_RESP=$(curl -s -H "$AUTH" \
+          AUTH="X-Auth-Key: ${CLOUDFLARE_API_KEY}"
+
+          AUTH_EMAIL="X-Auth-Email: ${CLOUDFLARE_EMAIL}"
+          ZONE_RESP=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" \
             "https://api.cloudflare.com/client/v4/zones?name=${QUANTUM_DOMAIN}&account.id=${CLOUDFLARE_ACCOUNT_ID}" || true)
           ZONE_ID=$(echo "$ZONE_RESP" | jq -r '.result[0]?.id // empty' 2>/dev/null || true)
           ZONE_STATUS=$(echo "$ZONE_RESP" | jq -r '.result[0]?.status // empty' 2>/dev/null || true)

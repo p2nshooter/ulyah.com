@@ -21,7 +21,7 @@
 | Durable Object | `KeyPoolCoordinator` (binding `KEY_POOL`, SQLite-backed — boleh di paket gratis) |
 | Workers AI | binding `AI` (tidak perlu kunci; akun harus mengizinkan Workers AI) |
 | Deploy | Otomatis: **push ke `main`** → `.github/workflows/deploy.yml` membuat D1/KV/R2 bila belum ada, migrasi, seed, secret, deploy API + web, pasang domain. |
-| Secret wajib | `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `ADMIN_BOOTSTRAP_EMAIL`, `ADMIN_BOOTSTRAP_PASSWORD` (GitHub → Settings → Secrets → Actions) |
+| Secret wajib | `CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL)`, `CLOUDFLARE_ACCOUNT_ID`, `ADMIN_BOOTSTRAP_EMAIL`, `ADMIN_BOOTSTRAP_PASSWORD` (GitHub → Settings → Secrets → Actions) |
 | Audio | **Tidak disimpan.** Murottal diputar langsung dari CDN qari — lihat `AUDIO-CDN.md`. |
 | Database | Skema + seed lengkap ada di `dawa-es/packages/db-schema`. Deploy pertama membangunnya otomatis. Data live lama (terjemahan Spanyol, statistik, admin) bisa dibawa dengan `database/export-live-ulyah-db.sh` + `database/import-to-dawa-db.sh` (§8). |
 | Admin | Klik logo **5× cepat (dalam 3 detik)** → login email/password bootstrap → pemilik wajib TOTP (Google Authenticator). |
@@ -217,7 +217,7 @@ Repo baru → **Settings → Secrets and variables → Actions**.
 
 | Secret | Isi |
 |---|---|
-| `CLOUDFLARE_API_TOKEN` | token dari §5 |
+| `CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL)` | token dari §5 |
 | `CLOUDFLARE_ACCOUNT_ID` | ID akun (Dashboard → sidebar kanan halaman Overview mana pun) |
 | `ADMIN_BOOTSTRAP_EMAIL` | email admin pertama (dipakai **sekali** untuk membuat baris `admin_users`) |
 | `ADMIN_BOOTSTRAP_PASSWORD` | password admin pertama — ganti dari portal admin setelah login |
@@ -302,7 +302,7 @@ token tidak bisa **membaca daftar** D1/KV; deploy lalu memakai ID ini langsung.
 ```bash
 cd dawa-es
 corepack enable && pnpm install --frozen-lockfile
-npx wrangler login                                   # atau export CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID
+npx wrangler login                                   # atau export CLOUDFLARE_API_KEY + CLOUDFLARE_EMAIL + CLOUDFLARE_ACCOUNT_ID
 
 # Sumber daya
 npx wrangler d1 create dawa-db                       # catat database_id

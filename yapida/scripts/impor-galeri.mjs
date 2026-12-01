@@ -14,7 +14,7 @@
  * 3. Satu antrean `impor/galeri/<slug>.json` ditulis ke R2 yapida-data; Worker (detak tiap menit) menggabungkannya ke
  *    album lewat simpan() — album yang sudah dikirim admin hanya ditambah butir yang belum ada.
  * --uji: hanya unduh + kompres + OCR + ringkasan, tanpa menulis apa pun ke R2.
- * ENV: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID
+ * ENV: CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL), CLOUDFLARE_ACCOUNT_ID
  */
 import fs from 'node:fs';
 import path from 'node:path';

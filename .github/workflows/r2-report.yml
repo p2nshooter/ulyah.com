@@ -24,7 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
       - uses: actions/checkout@v7
@@ -36,7 +37,7 @@ jobs:
           set -u
           npm i -g wrangler@4.156.0 >/dev/null 2>&1
           CF="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID"
-          AUTH="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          AUTH="Authorization: Bearer $CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL)"
           buckets=$(curl -s -H "$AUTH" "$CF/r2/buckets?per_page=100" | jq -r '.result.buckets[]?.name')
           echo "### R2 buckets" >> "$GITHUB_STEP_SUMMARY"
           echo "| Bucket | Size | Objects | Lifecycle rules |" >> "$GITHUB_STEP_SUMMARY"
