@@ -2,6 +2,8 @@
 slug: gem-cut-types-brilliant-stepped-mixed-cabochon-and-how-to-choose-the
 title: "Gem Cut Types: Brilliant, Stepped, Mixed, Cabochon and How to Choose the Right One"
 description: The difference between shape and cut, the anatomy of a cut gem, the brilliant, stepped and mixed families, common shapes, antique cuts, cabochon, briolette and what cut suits each gem.
+image: /img/tipos-de-talla-de-gemas.webp
+imageAlt: "Gem Cut Types: Brilliant, Stepped, Mixed, Cabochon and How to Choose the Right One"
 ---
 The same gem can look radically different depending on how it is cut. A round diamond with dozens of facets sparkles like a small firework; a rectangular emerald with stepped facets shows its color like a window to a green garden; a dome-cut star sapphire reveals a six-armed star that no facet would show. Carving doesn't just shape the stone: it decides how much of its beauty is seen.
 

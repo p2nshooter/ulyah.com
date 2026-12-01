@@ -2,6 +2,8 @@
 slug: canning-for-beginners-jars-temperatures-and-safe-rules
 title: "Canning for beginners: jars, temperatures and safe rules"
 description: How preserving works, which jars you need, how long fruit and vegetables have to be in the water bath and why low-acid vegetables require special care.
+image: /img/einkochen-grundlagen.webp
+imageAlt: "Canning for beginners: jars, temperatures and safe rules"
 ---
 Preserving is one of the oldest methods of preserving the harvest and is a fixture in late summer in many families. When cherries, plums, pears and beans ripen at the same time, there are large pots on the stove with glasses clattering in the hot water and the kitchen smells of cinnamon and cloves. In winter there is a shelf full of jars that just need to be opened.
 

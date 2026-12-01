@@ -2,6 +2,8 @@
 slug: tourmalines-from-brazil-rubellite-indicolite-watermelon-paraiba-and
 title: "Tourmalines from Brazil: rubellite, indicolite, watermelon, Paraíba and how to choose the gem of a thousand colors"
 description: What is tourmaline, why does it have so many colors, where do the Brazilian ones come from, how is it oriented when cut, what treatments does it receive and how to buy it raw or cut with discretion.
+image: /img/turmalinas-de-brasil.webp
+imageAlt: "Tourmalines from Brazil: rubellite, indicolite, watermelon, Paraíba and how to choose the gem of a thousand colors"
 ---
 If a single gem had to be chosen to explain Brazil's mineral wealth, tourmaline would be a serious candidate. It appears in almost every color imaginable, sometimes several in the same crystal, and the sites in Minas Gerais, Bahia, Paraíba and Rio Grande do Norte have been feeding workshops and collectors around the world for decades. For those who begin to look at raw gems, tourmaline is also a great teacher: it teaches how to read a crystal, to understand why the color changes depending on where you look from and to distrust commercial names that promise more than they demonstrate.
 

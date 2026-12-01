@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA: Tourmaline | https://www.gia.edu/tourmaline
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
+image: /img/turmalinas-de-brasil.webp
+imageAlt: "Turmalinas de Brasil: rubelita, indicolita, sandía, Paraíba y cómo elegir la gema de mil colores"
 ---
 Si hubiera que elegir una sola gema para explicar la riqueza mineral de Brasil, la turmalina sería una candidata seria. Aparece en casi todos los colores imaginables, a veces varios en un mismo cristal, y los yacimientos de Minas Gerais, Bahía, Paraíba y Rio Grande do Norte llevan décadas alimentando a talleres y coleccionistas de todo el mundo. Para quien empieza a mirar gemas en bruto, la turmalina es también una gran maestra: enseña a leer un cristal, a entender por qué el color cambia según desde dónde se mire y a desconfiar de los nombres comerciales que prometen más de lo que demuestran.
 

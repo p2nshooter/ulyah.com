@@ -2,6 +2,8 @@
 slug: cook-apple-red-cabbage-yourself-red-cabbage-or-red-cabbage-like
 title: "Cook apple red cabbage yourself: red cabbage or red cabbage like grandma's"
 description: Why red cabbage is sometimes red and sometimes blue, how to slice it, braise it with apples, spices and acid, freeze it and prepare it raw, with exact quantities for six people.
+image: /img/apfelrotkohl.webp
+imageAlt: "Cook apple red cabbage yourself: red cabbage or red cabbage like grandma's"
 ---
 Hardly any other side dish is as closely linked to the German Sunday roast as red cabbage. It is on the table with goose at St. Martin's Day, roast beef, roulades, game and at Christmas, often with dumplings and dark sauce. In northern Germany it is called red cabbage, in Bavaria and parts of Swabia it is called red cabbage, and elsewhere it is called red cabbage. It is harvested fresh from late summer to winter and lasts as storage cabbage until spring.
 

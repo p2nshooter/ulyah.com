@@ -2,6 +2,8 @@
 slug: identify-wild-garlic-safely-collect-it-and-process-it-into-pesto-and
 title: Identify wild garlic safely, collect it and process it into pesto and butter
 description: How to distinguish wild garlic from lily of the valley, autumn crocus and arum, what is allowed when collecting and how to make pesto, butter and salt from it.
+image: /img/baerlauch-sammeln-verarbeiten.webp
+imageAlt: "Identify wild garlic safely, collect it and process it into pesto and butter"
 ---
 In March and April, when the first green carpets emerge from the ground in damp deciduous forests and floodplains, there is a subtle scent of garlic in the air. Wild garlic is one of the first fresh herbs of the year and has had an amazing career in the last few decades: from an almost forgotten wild herb to a spring star at markets and restaurants.
 

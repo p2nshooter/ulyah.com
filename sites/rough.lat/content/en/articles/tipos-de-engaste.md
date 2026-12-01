@@ -2,6 +2,8 @@
 slug: setting-types-claws-bezel-rail-pave-tension-and-how-to-choose-the
 title: "Setting Types: Claws, Bezel, Rail, Pavé, Tension and How to Choose the Right One"
 description: How prong, bezel, rail, pavé, grain, tension, invisible and flush settings hold the stone, their advantages and disadvantages, which one suits each gem and lifestyle and how to check them.
+image: /img/tipos-de-engaste.webp
+imageAlt: "Setting Types: Claws, Bezel, Rail, Pavé, Tension and How to Choose the Right One"
 ---
 The setting is the part of the jewelry that holds the stone. It seems like a technical detail, but it decides many things at once: how much light enters the gem, how much it is visible, how much it protects it from impacts, what the piece looks like, and how much maintenance it will need. The same diamond can appear larger and brighter in thin prongs or more modern and protected in a bezel; A delicate emerald can survive years of wear with a proper setting or chip within a few months with an inappropriate one.
 

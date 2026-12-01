@@ -2,6 +2,8 @@
 slug: which-apple-for-what-apple-varieties-for-cakes-puree-and-fruit-bowls
 title: Which apple for what? Apple varieties for cakes, puree and fruit bowls and a covered apple cake
 description: Boskoop, Elstar, Braeburn, Topaz and Co. in comparison, how to store apples correctly and how to make a classic covered apple cake with icing.
+image: /img/apfelsorten-und-gedeckter-apfelkuchen.webp
+imageAlt: "Which apple for what? Apple varieties for cakes, puree and fruit bowls and a covered apple cake"
 ---
 The apple is the Germans' favorite fruit, and not without reason. It grows almost everywhere in the country, is available from local harvests from August to spring and goes well with both sweet and savory dishes. There are still hundreds of varieties in old orchards, many of which are only known regionally. You can usually find around a dozen in the supermarket.
 

@@ -2,6 +2,8 @@
 slug: gem-treatments-heating-filling-diffusion-irradiation-dyes-and-how
 title: "Gem Treatments: Heating, Filling, Diffusion, Irradiation, Dyes and How They Affect Value"
 description: "What treatments gems receive: heating, oils and resins, lead glass, diffusion, irradiation, dyes and coatings, how they affect value and care and what a laboratory detects."
+image: /img/tratamientos-de-gemas.webp
+imageAlt: "Gem Treatments: Heating, Filling, Diffusion, Irradiation, Dyes and How They Affect Value"
 ---
 Most colored gemstones sold in the world today have received some treatment. It is neither a secret nor, in itself, a hoax: the heating of rubies and sapphires has been practiced for centuries, and the oil in emeralds has a long tradition. The problem appears when the treatment is not declared, when it is unstable and the buyer does not know it, or when a heavily treated stone is sold at the price of an untreated natural stone.
 
