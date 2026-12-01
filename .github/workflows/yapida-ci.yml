@@ -4,19 +4,11 @@ name: yapida.sch.id CI
 # isi awal, Markdown aman) dan ujung-ke-ujung di Chromium sungguhan (desktop + ponsel, interaksi, PWA) terhadap
 # `wrangler dev`.
 
+# PENSIUN 1 Des 2026: yapida.sch.id pindah ke repo p2nshooter/alhuda & akun Cloudflare milik yapida (pemilik:
+# „migrasikan scriptnya ke repo alhuda … CF nya milik yapida.sch.id sendiri“). Folder yapida/ di sini hanya arsip.
 on:
-  pull_request:
-    paths:
-      - 'yapida/**'
-      - 'adsense-stack.json'
-      - 'packages/db-schema/seed/**'
-      - 'scripts/data/**'
-      - '.github/workflows/yapida-ci.yml'
-      - '.github/workflows/deploy-yapida.yml'
-  push:
-    branches: [main]
-    paths:
-      - 'yapida/**'
+  workflow_dispatch: {}
+
 
 concurrency:
   group: yapida-ci-${{ github.ref }}
