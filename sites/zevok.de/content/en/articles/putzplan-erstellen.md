@@ -107,7 +107,7 @@ Some work depends on the season. If you enter them straight away in the appropri
 - **Autumn:** Thoroughly dust radiators before the heating season, prepare floor mats for the wet season, wash and put away summer clothes.
 - **Winter:** Wipe road salt and dirt edges in the hallway more often, clean the oven and extractor hood after the cookie season.
 
-If you have a major project coming up, such as spring cleaning or handing over an apartment, our [Checklist for basic cleaning](/ratgeber/grundreinigung-wohnung/) will help you.
+If you have a major project coming up, such as spring cleaning or handing over an apartment, our [Checklist for basic cleaning](/ratgeber/putzmittel-grundausstattung/) will help you.
 
 ## If the plan doesn't work
 

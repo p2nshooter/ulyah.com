@@ -130,7 +130,7 @@ If it is very old, it can consume much more than a new efficient one. A consumpt
 
 It works with less performance. That is why it is usually combined with a backup gas or electric heater for days without sun.
 
-More ideas to save water in the guide on [rainwater harvesting](/articulos/captacion-de-agua-de-lluvia/) and in the [Comfort and sustainability] section (/temas/confort-y-sostenibilidad/).
+More ideas to save water in the guide on [rainwater harvesting](/articulos/techos-y-cubiertas/) and in the [Comfort and sustainability] section (/temas/confort-y-sostenibilidad/).
 
 ## In summary
 

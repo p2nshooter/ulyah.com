@@ -83,7 +83,7 @@ Poorly planned insulation can create moisture problems:
 - **Leaks:** If the roof leaks, the water soaks into the insulation. Wet mineral wool loses much of its insulating capacity and can encourage mold. Resolve leaks first.
 - **Condensation in cold climates:** Water vapor from the interior can condense inside the roof. In these cases, a vapor barrier is usually placed on the interior side, according to the manufacturer's instructions. In hot, humid climates, poorly placed vapor barriers can trap moisture, so get advice.
 
-If you already have stains on your ceiling or walls, the guide on [damp in walls](/articulos/humedad-en-paredes-causas-y-soluciones/) helps identify the cause.
+If you already have stains on your ceiling or walls, the guide on [damp in walls](/articulos/techos-y-cubiertas/) helps identify the cause.
 
 ## Which solution to choose according to your situation
 
@@ -125,7 +125,7 @@ It helps somewhat, because it creates an air chamber, but it improves a lot if y
 
 In homes with unprotected slab or sheet roofs, the change is usually very noticeable, especially in rooms on the top floor and at night.
 
-More strategies in the guide to [cool the house without air conditioning](/articulos/enfriar-la-casa-sin-aire-acondicionado/) and in the [Comfort and sustainability] section (/temas/confort-y-sostenibilidad/).
+More strategies in the guide to [cool the house without air conditioning](/articulos/humedad-en-paredes-causas-y-soluciones/) and in the [Comfort and sustainability] section (/temas/confort-y-sostenibilidad/).
 
 ## In summary
 

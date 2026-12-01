@@ -117,7 +117,7 @@ Digital order lasts when it happens incidentally. A short routine is enough:
 3. **Once a month:** check whether the automatic backup is running.
 4. **Once a year:** Look through the archive and delete anything unnecessary.
 
-This routine fits well with the weekly planning described in the guide [Weekly Planning and Weekly Review](/ratgeber/wochenplanung-und-wochenrueckblick/).
+This routine fits well with the weekly planning described in the guide [Weekly Planning and Weekly Review](/ratgeber/digitale-fotos-ordnen/).
 
 ## Typical mistakes
 
@@ -163,7 +163,7 @@ Sift through the content, transfer what you want to keep into your structure and
 
 ### How do I handle email attachments?
 
-Save important attachments directly into your structure and name them meaningfully. How you can relieve the load on your inbox yourself can be found in the guide [Cleaning up your email inbox](/ratgeber/e-mail-postfach-aufraeumen/).
+Save important attachments directly into your structure and name them meaningfully. How you can relieve the load on your inbox yourself can be found in the guide [Cleaning up your email inbox](/ratgeber/wochenplanung-und-wochenrueckblick/).
 
 ### How often should I really delete old files?
 

@@ -68,7 +68,7 @@ In a studio apartment or in a living room-dining room-kitchen, dividing with wal
 
 ## Visual tricks that work
 
-- **Light and continuous colors** on walls and ceilings make the limits appear further away. The [interior colors](/articulos/colores-para-interiores/) guide helps you choose them.
+- **Light and continuous colors** on walls and ceilings make the limits appear further away. The [interior colors](/articulos/iluminacion-de-la-casa/) guide helps you choose them.
 - **The same floor throughout the apartment** avoids visual cuts.
 - **Large mirrors** in front of or next to the windows multiply light and depth.
 - **Curtains hung close to the ceiling** and reaching the floor make the ceiling appear higher.
@@ -96,7 +96,7 @@ In many apartments the kitchen is a hallway or a wall within the living room. So
 - **A folding table** fixed to the wall can serve as a work and dining surface for two people.
 - **Compact or combination appliances,** such as an oven with a microwave, replace two appliances.
 
-The [kitchen layout](/articulos/distribucion-de-la-cocina/) guide explains the measures that should be respected even if the space is minimal.
+The [kitchen layout](/articulos/colores-para-interiores/) guide explains the measures that should be respected even if the space is minimal.
 
 ## Children and pets
 
@@ -111,11 +111,11 @@ With children, low drawers and boxes with wheels under the bed allow them to org
 
 ## Clothes, washing and humidity
 
-In small apartments it is tempting to dry clothes inside, but that increases humidity and encourages mold. If there is no other option, use a folding clothesline near an open window and ventilate well. More ideas in the [cross ventilation](/articulos/ventilacion-cruzada/) guide.
+In small apartments it is tempting to dry clothes inside, but that increases humidity and encourages mold. If there is no other option, use a folding clothesline near an open window and ventilate well. More ideas in the [cross ventilation](/articulos/distribucion-de-la-cocina/) guide.
 
 ## The balcony as another room
 
-A balcony, no matter how small, can expand the useful space: a folding table for breakfast, plants, a chair for reading. Always respect the building regulations and the weight it can support, as we explain in the guide on [safe balconies and terraces](/articulos/balcones-y-terrazas-seguras/).
+A balcony, no matter how small, can expand the useful space: a folding table for breakfast, plants, a chair for reading. Always respect the building regulations and the weight it can support, as we explain in the guide on [safe balconies and terraces](/articulos/ventilacion-cruzada/).
 
 ## Solutions for rented apartments
 
@@ -142,13 +142,13 @@ It can be an excellent solution in studio apartments, because it frees up space 
 
 ### What size sofa should I choose for a small living room?
 
-One that leaves at least 60 to 80 centimeters free for circulation and that does not block windows or doors. A two-seater sofa with thin arms takes up less space than a three-seater with wide arms. More ideas in the [room: measurements and distribution](/articulos/sala-medidas-y-distribucion/) guide.
+One that leaves at least 60 to 80 centimeters free for circulation and that does not block windows or doors. A two-seater sofa with thin arms takes up less space than a three-seater with wide arms. More ideas in the [room: measurements and distribution](/articulos/balcones-y-terrazas-seguras/) guide.
 
 ### Are dark colors prohibited in small spaces?
 
 No. A dark color on a single wall or in a corner can add depth and character. The important thing is to balance it with good lighting and clear surfaces.
 
-Find more ideas in the section [Interiors and decoration](/temas/interiores-y-decoracion/).
+Find more ideas in the section [Interiors and decoration](/articulos/sala-medidas-y-distribucion/).
 
 ## In summary
 

@@ -88,7 +88,7 @@ This is how you attach them:
 2. **Orientation:** to the east or southeast, not in the blazing sun and not on the weather side.
 3. **Cat Safe:** not directly over a fence, ledge or area from which a cat can jump.
 
-You can find construction instructions in the guide [Building a nest box](/vogelwissen/nistkasten-bauen-anleitung/), and the guide [Nest box types and entry hole](/vogelwissen/nistkastentypen-einflugloch/) shows which box types are available.
+You can find construction instructions in the guide [Building a nest box](/vogelwissen/vogelschlag-glasscheiben-verhindern/), and the guide [Nest box types and entry hole](/vogelwissen/vogelstimmen-lernen/) shows which box types are available.
 
 ## Do robins move away in winter?
 
@@ -104,7 +104,7 @@ Robins love gardens with a bit of clutter. In autumn, leave leaves lying under b
 
 ### Dense, native shrubs
 
-Hedgerows of hawthorn, hazel, privet, dogwood and wild roses provide food, cover and nesting sites. Ivy on walls or trees is a particularly valuable habitat because it provides cover in winter and berries late in the year. You can find a list of plants in the guide [Native Shrubs for Birds](/vogelwissen/heimische-straeucher-fuer-voegel/).
+Hedgerows of hawthorn, hazel, privet, dogwood and wild roses provide food, cover and nesting sites. Ivy on walls or trees is a particularly valuable habitat because it provides cover in winter and berries late in the year. You can find a list of plants in the guide [Native Shrubs for Birds](/vogelwissen/vogelfutter-sorten-welcher-vogel/).
 
 ### No poisons
 
@@ -116,7 +116,7 @@ Robins like to use a shallow trough with clean water for drinking and bathing, e
 
 ### Keep an eye on cats
 
-Because robins forage on the ground and nest deeply, they are particularly at risk. Feeders should provide a clear view, and thorny bushes around nesting areas keep cats away. More about this in the guide [Cats and birds in the garden](/vogelwissen/katzen-und-voegel-im-garten/).
+Because robins forage on the ground and nest deeply, they are particularly at risk. Feeders should provide a clear view, and thorny bushes around nesting areas keep cats away. More about this in the guide [Cats and birds in the garden](/vogelwissen/nistkasten-bauen-anleitung/).
 
 ## Frequently asked questions
 

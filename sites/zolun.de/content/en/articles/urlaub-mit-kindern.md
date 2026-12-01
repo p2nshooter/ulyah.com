@@ -37,8 +37,8 @@ Now the time of great discoveries begins. Animals, sand, water and playgrounds a
 
 School children want to experience something and have a say. Include them in the planning.
 
-- **Active vacation** with bike tours, canoe trips, climbing gardens and hikes with a destination. More ideas in the guide [Mecklenburg Lake District](/reisen/mecklenburgische-seenplatte/).
-- **Islands** with ferry ride, seals and lighthouses. More in the guide [East Frisian Islands](/reisen/ostfriesische-inseln/).
+- **Active vacation** with bike tours, canoe trips, climbing gardens and hikes with a destination. More ideas in the guide [Mecklenburg Lake District](/reisen/nordsee-oder-ostsee/).
+- **Islands** with ferry ride, seals and lighthouses. More in the guide [East Frisian Islands](/reisen/mecklenburgische-seenplatte/).
 - **Cities with participatory museums** such as technology and natural history museums, zoos and castles.
 
 **Young people**
@@ -72,7 +72,7 @@ The guide [Hotel, guesthouse, holiday apartment or farm?] (/reisen/hotel-pension
 - Reserve seats in the family area.
 - Children can move around on the train and no one has to concentrate on the traffic.
 
-More about this in the guide [Going on vacation by train](/reisen/mit-der-bahn-in-den-urlaub/).
+More about this in the guide [Going on vacation by train](/reisen/ostfriesische-inseln/).
 
 ## The daily rhythm
 
@@ -99,7 +99,7 @@ Have older children pack their own backpack, with a short list to help them. Thi
 
 ## City trips with children
 
-Cities can also be fun with children if the program is right. Choose one big destination per day, such as an interactive museum, a zoo or a castle, and plan playgrounds, parks and ice cream in between. Ferry, tram or elevator rides up a tower are often highlights for children. Many cities offer children's tours and city rallies. More tips in the guides [Discover Hamburg](/reisen/hamburg-entdecken/) and [Munich](/reisen/muenchen-staedtereise/).
+Cities can also be fun with children if the program is right. Choose one big destination per day, such as an interactive museum, a zoo or a castle, and plan playgrounds, parks and ice cream in between. Ferry, tram or elevator rides up a tower are often highlights for children. Many cities offer children's tours and city rallies. More tips in the guides [Discover Hamburg](/reisen/hotel-pension-ferienwohnung/) and [Munich](/reisen/mit-der-bahn-in-den-urlaub/).
 
 ## Safety on the water
 
@@ -111,7 +111,7 @@ Water is the greatest fun on a family vacation and at the same time the greatest
 - **Agree on clear rules:** Only go into the water with an adult, arrange a meeting point on the beach.
 - **Swimming course before vacation:** Children who can swim safely are better protected.
 
-Detailed rules can be found in the guides [Swimming safely by the sea](/reisen/sicher-baden-am-meer/) and [Swimming in lakes and rivers](/reisen/baden-in-seen-und-fluessen/).
+Detailed rules can be found in the guides [Swimming safely by the sea](/reisen/hamburg-entdecken/) and [Swimming in lakes and rivers](/reisen/muenchen-staedtereise/).
 
 ## Sun, ticks and small emergencies
 
@@ -130,7 +130,7 @@ Rain is part of a vacation in Germany. With a few ideas it can still be a nice d
 - **Mud pants on and off:** With weatherproof clothing, puddles and mudflat walks in drizzle are an adventure.
 - **Game day in the holiday apartment** with board games, crafts and pancakes.
 
-More ideas in the guide [Rainy days on vacation](/reisen/regentage-im-urlaub/).
+More ideas in the guide [Rainy days on vacation](/reisen/sicher-baden-am-meer/).
 
 ## Keep an eye on the budget
 
@@ -142,7 +142,7 @@ Family vacations can be expensive: accommodation for several people, entrance fe
 - Plan free experiences such as beaches, forests, playgrounds and hikes.
 - A fixed holiday pocket money for school children ends the daily discussion about ice cream, souvenirs and carousels. The children decide for themselves how they spend it and learn how to handle money at the same time.
 
-More about this in the guide [Plan your vacation budget honestly](/reisen/urlaubsbudget-planen/).
+More about this in the guide [Plan your vacation budget honestly](/reisen/baden-in-seen-und-fluessen/).
 
 ## Typical mistakes and how to avoid them
 
@@ -168,4 +168,4 @@ If you have mild symptoms, just a quiet day in your accommodation often helps. O
 
 ### How long should a family vacation last?
 
-Children take a few days to arrive. One week is the minimum for real recovery, two weeks is ideal. For more planning topics, see [Travel Planning](/themen/reiseplanung/).
+Children take a few days to arrive. One week is the minimum for real recovery, two weeks is ideal. For more planning topics, see [Travel Planning](/reisen/regentage-im-urlaub/).

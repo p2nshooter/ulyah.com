@@ -103,7 +103,7 @@ Seasonal blankets, curtains and rugs follow the same rules, as we explain in the
 - **Chipboard or MDF furniture with melamine** swells if it gets wet. Avoid placing them directly on floors that are cleaned with a lot of water.
 - **Solid wood** breathes better, but it also needs ventilation. We see it in the guide on [wood at home] (/articulos/madera-en-casa-especies-y-cuidados/).
 - **A bottom with small openings** or a separation from the wall improves air circulation.
-- **An LED interior light** with sensor helps you see everything without leaving the doors open for too long. More ideas in the [house lighting](/articulos/iluminacion-de-la-casa/) guide.
+- **An LED interior light** with sensor helps you see everything without leaving the doors open for too long. More ideas in the [house lighting](/articulos/madera-en-casa-especies-y-cuidados/) guide.
 
 ## The entrance closet and the children's closet
 

@@ -75,7 +75,7 @@ Breeding is closely coordinated with the time when there are the most caterpilla
 
 ### Fly out
 
-The young leave the nest at around 18 to 21 days, often all within a few hours. They can then flap, but cannot yet fly well, and are fed by their parents for about two weeks. If you see a young tit sitting in the bushes during this time, that is normal. You can read about when a young bird really needs help in the guide [Young bird found](/vogelwissen/jungvogel-gefunden-was-tun/).
+The young leave the nest at around 18 to 21 days, often all within a few hours. They can then flap, but cannot yet fly well, and are fed by their parents for about two weeks. If you see a young tit sitting in the bushes during this time, that is normal. You can read about when a young bird really needs help in the guide [Young bird found](/vogelwissen/vogelstimmen-lernen/).
 
 Great tits breed a second time in good years, blue tits usually only breed once.
 
@@ -87,7 +87,7 @@ The life of a titmouse is dangerous. Many young birds do not survive their first
 
 ### Lack of food during breeding season
 
-When cold, wet weather lasts for weeks in spring, the parents find too few caterpillars. Then some or all of the nestlings often die. There's nothing you can do about the weather, but a garden with native shrubs and trees offers more insects than lawns and thuja. The guide to [native shrubs for birds](/vogelwissen/heimische-straeucher-fuer-voegel/) shows which trees are particularly valuable.
+When cold, wet weather lasts for weeks in spring, the parents find too few caterpillars. Then some or all of the nestlings often die. There's nothing you can do about the weather, but a garden with native shrubs and trees offers more insects than lawns and thuja. The guide to [native shrubs for birds](/vogelwissen/nistkastentypen-einflugloch/) shows which trees are particularly valuable.
 
 ### Blue tit death
 
@@ -95,13 +95,13 @@ In spring 2020, people in several regions of Germany found a noticeable number o
 
 ### Cats and panes of glass
 
-Domestic cats and glass surfaces are among the most common causes of death for garden birds. Hang nesting boxes where cats can't reach them, and make large windows visible to birds. You can find information about this in the guides [Cats and birds in the garden](/vogelwissen/katzen-und-voegel-im-garten/) and [Preventing bird strikes on glass panes](/vogelwissen/vogelschlag-glasscheiben-verhindern/).
+Domestic cats and glass surfaces are among the most common causes of death for garden birds. Hang nesting boxes where cats can't reach them, and make large windows visible to birds. You can find information about this in the guides [Cats and birds in the garden](/vogelwissen/jungvogel-gefunden-was-tun/) and [Preventing bird strikes on glass panes](/vogelwissen/heimische-straeucher-fuer-voegel/).
 
 ## How to help great and blue tits
 
 ### nesting boxes
 
-Tits are very fond of nesting boxes. An entry hole of 26 to 28 millimeters is suitable for the blue tit and 32 millimeters for the great tit. Blue tits can also use a 32-millimeter hole, but then they compete with the stronger great tit. If you want to help both species, hang two boxes with different holes some distance apart. Our [construction instructions](/vogelwissen/nistkasten-bauen-anleitung/) shows you how to build a nesting box yourself, and the guide [How to hang the nesting box correctly](/vogelwissen/nistkasten-richtig-aufhaengen/) explains where it should be hung.
+Tits are very fond of nesting boxes. An entry hole of 26 to 28 millimeters is suitable for the blue tit and 32 millimeters for the great tit. Blue tits can also use a 32-millimeter hole, but then they compete with the stronger great tit. If you want to help both species, hang two boxes with different holes some distance apart. Our [construction instructions](/vogelwissen/futterstelle-hygiene-krankheiten/) shows you how to build a nesting box yourself, and the guide [How to hang the nesting box correctly](/vogelwissen/katzen-und-voegel-im-garten/) explains where it should be hung.
 
 ### feed
 
@@ -132,7 +132,7 @@ In addition to the great and blue tits, other species of tits live in Germany an
 - **Crested Tit:** unmistakably with a pointed, black and white speckled hood. Lives mainly in coniferous forests.
 - **Tailed Tit:** strictly speaking belongs to its own family. Tiny, with a very long tail, moves in family groups.
 
-The guide about [confusing pairs in garden birds](/vogelwissen/verwechslungspaare-gartenvoegel/) explains how you can tell the difficult pairs such as marsh and willow tits apart.
+The guide about [confusing pairs in garden birds](/vogelwissen/vogelschlag-glasscheiben-verhindern/) explains how you can tell the difficult pairs such as marsh and willow tits apart.
 
 ## Conclusion
 

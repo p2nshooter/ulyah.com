@@ -105,7 +105,7 @@ Many home grinders today are designed for **single dosage**: you weigh the beans
 
 ## Know the zero point
 
-The zero point is the setting at which the grinding media just touch each other. Many scales refer to it, and anyone who knows it can compare settings with other users of the same grinder or quickly find them again after cleaning. Only determine it when the grinder is empty and turn carefully until you hear or feel a slight grinding noise. Do not let the grinder run in this position, otherwise the blades will become dull. How to find your grinding level from there is explained in [Setting the grinding level correctly](/ratgeber/mahlgrad-richtig-einstellen/).
+The zero point is the setting at which the grinding media just touch each other. Many scales refer to it, and anyone who knows it can compare settings with other users of the same grinder or quickly find them again after cleaning. Only determine it when the grinder is empty and turn carefully until you hear or feel a slight grinding noise. Do not let the grinder run in this position, otherwise the blades will become dull. How to find your grinding level from there is explained in [Setting the grinding level correctly](/ratgeber/handmuehle-oder-elektrische-muehle/).
 
 ## Buy used
 

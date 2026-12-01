@@ -73,7 +73,7 @@ A short vacation depends on arriving quickly. As a rule of thumb, the journey sh
 - **City trip:** Two to three days are enough to get a good impression of cities like Hamburg, Munich or Dresden. More in the guides [Discover Hamburg](/reisen/hamburg-entdecken/), [Munich](/reisen/muenchen-staedtereise/) and [Dresden](/reisen/dresden-staedtereise/).
 - **Small old towns:** A long weekend in a half-timbered town with excursions into the surrounding area. Ideas in the guide [Small old towns in Germany] (/reisen/kleine-altstaedte/).
 - **Baltic Sea:** Baltic Sea resorts can be quickly reached from many large cities in the north and east. More in the guide [The Baltic Sea coast from west to east] (/reisen/ostseekueste-regionen/).
-- **Lakes and rivers:** A few days in the Spreewald, on the Mecklenburg Lake District or on the Middle Rhine. More in the guides [Spreewald](/reisen/spreewald/) and [Middle Rhine](/reisen/mittelrhein/).
+- **Lakes and rivers:** A few days in the Spreewald, on the Mecklenburg Lake District or on the Middle Rhine. More in the guides [Spreewald](/reisen/kleine-altstaedte/) and [Middle Rhine](/reisen/ostseekueste-regionen/).
 - **Hiking in the low mountain ranges:** Harz, Eifel, Sauerland, Thuringian Forest or Saxon Switzerland are well suited for a few days at a fixed location.
 
 ## Make good use of your short vacation
@@ -82,7 +82,7 @@ A short vacation depends on arriving quickly. As a rule of thumb, the journey sh
 - **Less program.** Two highlights per day are enough. The rest is time to recover.
 - **Book in advance:** Book restaurants, tours and admissions with time slots on long weekends in advance.
 - **Pack light.** A small suitcase or backpack is enough for a few days. Tips in the guide [packing list for vacation in Germany] (/reisen/packliste-urlaub/).
-- **Use the weather flexibly.** Plan for a rainy day. Ideas in the guide [Rainy days on vacation](/reisen/regentage-im-urlaub/).
+- **Use the weather flexibly.** Plan for a rainy day. Ideas in the guide [Rainy days on vacation](/reisen/spreewald/).
 
 ## Three examples for a long weekend
 
@@ -132,4 +132,4 @@ The national holidays apply everywhere. Each federal state determines which regi
 
 ### Is a short vacation even worth it?
 
-Yes, if the journey is short and the program is not too busy. Just three days away from everyday life can be noticeably relaxing, especially as a complement to a longer vacation during the year. For more planning topics, see [Travel Planning](/themen/reiseplanung/).
+Yes, if the journey is short and the program is not too busy. Just three days away from everyday life can be noticeably relaxing, especially as a complement to a longer vacation during the year. For more planning topics, see [Travel Planning](/reisen/mittelrhein/).

@@ -103,7 +103,7 @@ Older toilets often flush at 9 liters or more. Modern cisterns require around 6 
 
 ## What doesn't belong in the toilet
 
-Many clogs and defects start with things that should never have gone into the toilet. Wet wipes do not break down like toilet paper, even if the package promises otherwise, and they become matted in pipes and pumps. Hygiene products, cotton swabs, cat litter, leftover food and frying fat belong in the trash. In many municipalities, old medications are disposed of with residual waste and never through the toilet because sewage treatment plants do not completely break down many active ingredients. What helps with a blockage can be found in [Drain clogged: what to do?](/anleitungen/abfluss-verstopft-was-tun/).
+Many clogs and defects start with things that should never have gone into the toilet. Wet wipes do not break down like toilet paper, even if the package promises otherwise, and they become matted in pipes and pumps. Hygiene products, cotton swabs, cat litter, leftover food and frying fat belong in the trash. In many municipalities, old medications are disposed of with residual waste and never through the toilet because sewage treatment plants do not completely break down many active ingredients. What helps with a blockage can be found in [Drain clogged: what to do?](/anleitungen/duschkopf-und-perlator-entkalken/).
 
 ## The cistern is sweating
 

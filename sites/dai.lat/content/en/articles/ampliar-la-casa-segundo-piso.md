@@ -93,7 +93,7 @@ When the existing foundations have little capacity, a lightweight system can mak
 
 - **Orient the windows** according to the sun and wind, as we explain in the [solar orientation] guide (/articulos/orientacion-solar-de-la-casa/).
 - **Think about the privacy** of your neighbors and yours.
-- **Take advantage of the terrace** that can be left free, but with safe railings and drains. We see it in the guide on [safe balconies and terraces](/articulos/balcones-y-terrazas-seguras/).
+- **Take advantage of the terrace** that can be left free, but with safe railings and drains. We see it in the guide on [safe balconies and terraces](/articulos/orientacion-solar-de-la-casa/).
 - **Order the zones** so that the extension works with the rest of the house, following the [zoning] guide (/articulos/distribucion-de-la-casa-por-zonas/).
 
 ## Budget and stages

@@ -69,9 +69,9 @@ For the vast majority of everyday stains, just a few things are enough. A separa
 | Alcohol (methylated spirits or isopropanol) | Ballpoint pen, grass, some dyes | highly flammable, only with the window open and away from flames; Test color fastness |
 | White cloths, kitchen paper, soft brush | Dab, underlay, brush out | only white cloths so that no color transfers to the stain |
 
-The guide [How to use gall soap correctly](/ratgeber/gallseife/) shows you how to dose gall soap correctly and where it reaches its limits. We have deliberately not included bleaches containing chlorine in our toolbox: they attack many fibers, bleach colors and must never be mixed with acids or cleaners containing ammonia.
+The guide [How to use gall soap correctly](/ratgeber/pflegesymbole/) shows you how to dose gall soap correctly and where it reaches its limits. We have deliberately not included bleaches containing chlorine in our toolbox: they attack many fibers, bleach colors and must never be mixed with acids or cleaners containing ammonia.
 
-Three rules apply to all remedies. Firstly: only use one product at a time and rinse thoroughly with water before using the next one. Mixtures have no advantage and can be dangerous. Secondly: little resources, but several rounds. A large amount will spread the stain and leave residue that will later attract new dirt. Third: All products remain in their original packaging and out of the reach of children and pets. You can find out more about this on our page [Safety when cleaning](/sicherheit-beim-putzen/).
+Three rules apply to all remedies. Firstly: only use one product at a time and rinse thoroughly with water before using the next one. Mixtures have no advantage and can be dangerous. Secondly: little resources, but several rounds. A large amount will spread the stain and leave residue that will later attract new dirt. Third: All products remain in their original packaging and out of the reach of children and pets. You can find out more about this on our page [Safety when cleaning](/ratgeber/gallseife/).
 
 ## Typical mistakes and how to avoid them
 
@@ -81,7 +81,7 @@ Three rules apply to all remedies. Firstly: only use one product at a time and r
 - **Too much medium:** Residue forms edges and quickly turns gray again. It's better to use a little and rinse several times.
 - **Put it in the dryer:** Heat makes residual stains permanent. First check, then dry.
 - **Water marks on sensitive fabrics:** If only the stain area gets wet, loosened dirt will dry on the edge. Lightly moisten the area and pat from the outside in so that the moisture drains out gently.
-- **Adopt tips from the Internet without checking:** Salt on red wine, hairspray on a ballpoint pen or mixtures of several home remedies often do not deliver what they promise. We check which classics are suitable in [Home Remedies Myths in Check](/ratgeber/hausmittel-mythen/).
+- **Adopt tips from the Internet without checking:** Salt on red wine, hairspray on a ballpoint pen or mixtures of several home remedies often do not deliver what they promise. We check which classics are suitable in [Home Remedies Myths in Check](/sicherheit-beim-putzen/).
 
 ## When textile cleaning is the better choice
 
@@ -99,12 +99,12 @@ Bring the item there as soon as possible and say what caused the stain and wheth
 
 We have written instructions for the most common stains that will guide you through the treatment step by step:
 
-- **Red wine, coffee and tea:** Dissolve tannins instead of fixing them with heat in [Remove red wine, coffee and tea stains](/ratgeber/rotweinflecken-entfernen/).
-- **Oil, butter, sauces and make-up:** Dissolve fat without leaving edges in [Remove grease stains](/ratgeber/fettflecken-entfernen/).
-- **Blood, egg, milk and sweat:** Treat egg white cold, even if the stain is older, in [Remove blood stains](/ratgeber/blutflecken-entfernen/).
-- **Grass, Earth and Mud:** for children's trousers, jerseys and jeans, in [Remove Grass, Earth and Mud Stains](/ratgeber/grasflecken-entfernen/).
-- **Ballpoint pen, candle wax and chewing gum:** Special cases with their own tricks, in [Remove ballpoint pen, wax and chewing gum](/ratgeber/kugelschreiber-wachs-kaugummi/).
-- **Carpet, sofa and mattress:** for everything that does not fit in the washing machine, in [Remove stains from carpet and upholstery](/ratgeber/flecken-teppich-polster/).
+- **Red wine, coffee and tea:** Dissolve tannins instead of fixing them with heat in [Remove red wine, coffee and tea stains](/ratgeber/hausmittel-mythen/).
+- **Oil, butter, sauces and make-up:** Dissolve fat without leaving edges in [Remove grease stains](/ratgeber/rotweinflecken-entfernen/).
+- **Blood, egg, milk and sweat:** Treat egg white cold, even if the stain is older, in [Remove blood stains](/ratgeber/fettflecken-entfernen/).
+- **Grass, Earth and Mud:** for children's trousers, jerseys and jeans, in [Remove Grass, Earth and Mud Stains](/ratgeber/blutflecken-entfernen/).
+- **Ballpoint pen, candle wax and chewing gum:** Special cases with their own tricks, in [Remove ballpoint pen, wax and chewing gum](/ratgeber/grasflecken-entfernen/).
+- **Carpet, sofa and mattress:** for everything that does not fit in the washing machine, in [Remove stains from carpet and upholstery](/ratgeber/kugelschreiber-wachs-kaugummi/).
 
 ## Frequently asked questions
 

@@ -138,7 +138,7 @@ Usually yes. Landlords are usually not allowed to completely prohibit drying in 
 
 ### How do I get wrinkles out of laundry without ironing?
 
-Shake out vigorously, pull straight, hang shirts on hangers and do not spin too high. Many parts hang almost smoothly. Tips for the rest in the guide [Ironing made easy] (/ratgeber/buegeln/). You can find further instructions in the [Laundry & Care](/themen/waesche-und-pflege/) section.
+Shake out vigorously, pull straight, hang shirts on hangers and do not spin too high. Many parts hang almost smoothly. Tips for the rest in the guide [Ironing made easy] (/ratgeber/buegeln/). You can find further instructions in the [Laundry & Care](/ratgeber/schimmel-im-bad/) section.
 
 ## Briefly summarized
 

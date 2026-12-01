@@ -88,7 +88,7 @@ The following applies to natural stone:
 - Clean up spilled juices, wine and vinegar immediately.
 - Granite and slate are less sensitive to acid, but should still be treated gently.
 
-The guide [Vinegar in the Household](/ratgeber/essig-im-haushalt/) explains which home remedies can cause harm and where.
+The guide [Vinegar in the Household](/ratgeber/fliesenfugen-reinigen/) explains which home remedies can cause harm and where.
 
 ## Less dirt right from the start
 
@@ -110,7 +110,7 @@ The best floor is the one that doesn't get that much dirt in the first place. A 
 | Living and sleeping rooms | every one to two weeks |
 | Basic cleaning with furniture backing | two to four times a year |
 
-The guide [Create a cleaning plan](/ratgeber/putzplan-erstellen/) shows you how to put such tasks into a plan.
+The guide [Create a cleaning plan](/ratgeber/essig-im-haushalt/) shows you how to put such tasks into a plan.
 
 ## Typical mistakes and how to avoid them
 
@@ -129,7 +129,7 @@ There was usually too much cleaner in the water or the cover was dirty. Wipe wit
 
 ### Can I add different cleaners to the mopping water?
 
-No. Mixtures have no advantage and can be dangerous, for example when chlorine-containing and acidic agents come together. The most important rules are on the page [Safety when cleaning](/sicherheit-beim-putzen/).
+No. Mixtures have no advantage and can be dangerous, for example when chlorine-containing and acidic agents come together. The most important rules are on the page [Safety when cleaning](/ratgeber/putzplan-erstellen/).
 
 ### Is a steam cleaner more thorough than regular mopping?
 
@@ -137,7 +137,7 @@ On tiles and porcelain stoneware, hot steam dissolves stuck-on dirt well and doe
 
 ### How do I get rid of stains on the carpet?
 
-Different rules apply to carpets than to smooth floors. The guide [Removing stains from carpet, sofa and mattress] (/ratgeber/flecken-teppich-polster/) explains how to treat stains on carpet and upholstery. You can find further instructions in the [Systematic Cleaning](/themen/putzen-mit-system/) section.
+Different rules apply to carpets than to smooth floors. The guide [Removing stains from carpet, sofa and mattress] (/ratgeber/flecken-teppich-polster/) explains how to treat stains on carpet and upholstery. You can find further instructions in the [Systematic Cleaning](/sicherheit-beim-putzen/) section.
 
 ## Briefly summarized
 

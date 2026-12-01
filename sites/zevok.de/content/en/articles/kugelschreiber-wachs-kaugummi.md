@@ -65,7 +65,7 @@ Chewing gum is soft and sticky when warm. When it gets cold it becomes hard and 
 
 1. **Freeze.** Place the garment in a freezer bag so that the gum is on the outside and not stuck to the bag, and place it in the freezer for one to two hours.
 2. **Cancel.** Remove the part and immediately break off the hard gum. Bend the fabric slightly and the chewing gum will splinter off. Carefully scrape off any residue with a dull knife.
-3. **Dissolve residues.** Small residues can be removed from robust fabrics with a little cooking oil. Massage in a few drops and scrape off the softened gum. Then you have to remove the oil with dishwashing liquid, otherwise a greasy stain will remain. How to do this can be found in the guide [Removing grease stains](/ratgeber/fettflecken-entfernen/).
+3. **Dissolve residues.** Small residues can be removed from robust fabrics with a little cooking oil. Massage in a few drops and scrape off the softened gum. Then you have to remove the oil with dishwashing liquid, otherwise a greasy stain will remain. How to do this can be found in the guide [Removing grease stains](/ratgeber/waschmaschine-reinigen/).
 4. **Wash** according to care label.
 
 **On carpet, sofa and car seat:** Place an ice pack or ice cubes in a freezer bag on the gum for a few minutes until it is hard. Then carefully break off and scrape off. Dab the residue with a cloth and a little detergent solution, then dab with clean water and let it dry.
@@ -118,7 +118,7 @@ Dyes from colorful candles can often be dissolved with alcohol if the fabric is 
 
 ### Can I remove gum from hair without cutting?
 
-Yes, often. Massage some cooking oil or greasy cream into the gum until it comes out of the hair, then wash the hair with shampoo. Cold helps here too. You can find further instructions in the [Remove stains](/themen/flecken-entfernen/) section.
+Yes, often. Massage some cooking oil or greasy cream into the gum until it comes out of the hair, then wash the hair with shampoo. Cold helps here too. You can find further instructions in the [Remove stains](/ratgeber/fettflecken-entfernen/) section.
 
 ## Briefly summarized
 

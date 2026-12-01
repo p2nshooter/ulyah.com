@@ -120,4 +120,4 @@ Most cranes rest on the Bodden coast from around mid-September to mid-October. T
 
 ### Are seal trips suitable for children?
 
-Yes, they are a popular family outing. Pack warm clothing as it is often cool and windy on the water. You can find out more about the tides that determine seal trips in [Understanding ebb and flow](/reisen/ebbe-und-flut/) and other coastal topics under [North Sea & Baltic Sea](/themen/nordsee-und-ostsee/).
+Yes, they are a popular family outing. Pack warm clothing as it is often cool and windy on the water. You can find out more about the tides that determine seal trips in [Understanding ebb and flow](/reisen/ostseekueste-regionen/) and other coastal topics under [North Sea & Baltic Sea](/reisen/ebbe-und-flut/).

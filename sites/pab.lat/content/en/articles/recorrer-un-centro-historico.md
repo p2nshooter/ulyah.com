@@ -48,7 +48,7 @@ More keys to observe buildings in the [architecture for travelers] guide (/bitac
 
 - **Official accredited guides:** Many cities have guides registered by the tourism authority. They usually identify themselves with a credential. Ask to see it and agree on the price and duration before you start.
 - **Voluntary paid walking tours:** are a good introduction on the first day. If you liked it, leave a tip according to the time and quality.
-- **City museums:** Many historic centers have a museum that explains their history. Visiting it at the beginning gives context for the rest of the days. We see it in the guide on [essential museums and how to visit them](/bitacora/museos-imprescindibles-y-como-visitarlos/).
+- **City museums:** Many historic centers have a museum that explains their history. Visiting it at the beginning gives context for the rest of the days. We see it in the guide on [essential museums and how to visit them](/bitacora/arquitectura-para-viajeros/).
 - **Times:** Churches and museums may close at noon or one day of the week. Confirm them before.
 
 ## Churches: visit with respect
@@ -65,13 +65,13 @@ The churches in historic centers are monuments, but also active places of worshi
 - **Cobblestones and cobblestones:** Almost all historic centers have irregular stone streets. Wear comfortable shoes with good soles.
 - **Steep streets:** in cities like Guanajuato, Valparaíso or Salvador, be prepared to go up and down stairs.
 - **Heat:** in Cartagena, Mérida or Havana, organize walks during cool hours, bring water and look for the shade of doorways.
-- **Height:** in Cusco, Quito, Potosí or La Paz, walk slowly the first few days. More information in the guide on [altitude sickness](/bitacora/mal-de-altura-soroche/).
+- **Height:** in Cusco, Quito, Potosí or La Paz, walk slowly the first few days. More information in the guide on [altitude sickness](/bitacora/museos-imprescindibles-y-como-visitarlos/).
 
 ## A living neighborhood, not a decoration
 
 The historic centers are also home to families, long-standing businesses and traditional trades. So that tourism keeps them alive and does not empty them:
 
-- **Shop at local businesses,** markets and workshops. We see it in the guide on [traditional markets](/bitacora/mercados-tradicionales/).
+- **Shop at local businesses,** markets and workshops. We see it in the guide on [traditional markets](/bitacora/mal-de-altura-soroche/).
 - **Do not climb monuments, walls or fountains,** or touch paintings or carvings.
 - **Respect the rest of the neighbors** at night.
 - **Ask permission before photographing people.**
@@ -90,7 +90,7 @@ The historic centers can be enjoyed with the family if the pace adapts. Alternat
 
 ## Security at the center
 
-Historic centers tend to be areas with a lot of police and tourist presence, but they also attract pickpockets. Carry just enough, keep your backpack in front of you, be careful with your phone in busy areas and find out which streets should be avoided at night. More tips in the guide on [safety in large cities](/bitacora/seguridad-en-grandes-ciudades/).
+Historic centers tend to be areas with a lot of police and tourist presence, but they also attract pickpockets. Carry just enough, keep your backpack in front of you, be careful with your phone in busy areas and find out which streets should be avoided at night. More tips in the guide on [safety in large cities](/bitacora/mercados-tradicionales/).
 
 ## A plan for the first day
 

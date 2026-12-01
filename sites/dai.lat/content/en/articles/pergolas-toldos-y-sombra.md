@@ -48,7 +48,7 @@ A pergola covered with plants provides one of the most pleasant shades, because 
 
 - **Choose species appropriate to your climate** and the weight that the structure can support. Some woody climbers become very heavy over the years.
 - **In climates with winter**, deciduous leaves, such as grapevines, provide shade in summer and let the sun shine in winter.
-- **In tropical climates**, there are fast-growing climbers that cover a pergola in a few months. Prefer native or well-adapted species, as we suggest in the guide on [garden with native plants](/articulos/jardin-con-plantas-nativas/).
+- **In tropical climates**, there are fast-growing climbers that cover a pergola in a few months. Prefer native or well-adapted species, as we suggest in the guide on [garden with native plants](/articulos/madera-en-casa-especies-y-cuidados/).
 - **Be aware of thorns, falling flowers, fruit and bees** if the space is used for eating or if there are children.
 
 ## Awnings and shade nets
@@ -74,7 +74,7 @@ Covering a terrace with polycarbonate or sheeting protects against rain, but can
 - **Transparent polycarbonate** allows light and heat to pass through, with an effect similar to that of a greenhouse. Opaline or sun protection versions transmit less heat.
 - **Uninsulated sheet metal** gets very hot in the sun, radiates heat downwards, and is noisy in the rain.
 - **Leave air vents** at the top and avoid closing all sides.
-- **Predict the fall of water:** sufficient slope, gutters and downspouts that do not discharge on the wall of the house or on the neighbor. We explain it in the guide on [rainwater, gutters and drainage](/articulos/agua-de-lluvia-canaletas-y-drenaje/).
+- **Predict the fall of water:** sufficient slope, gutters and downspouts that do not discharge on the wall of the house or on the neighbor. We explain it in the guide on [rainwater, gutters and drainage](/articulos/jardin-con-plantas-nativas/).
 
 ## Traditional materials
 
@@ -84,7 +84,7 @@ Palm, reed, cane or bamboo bowers, such as the palapas on the Mexican coast or t
 
 - **Appropriate foundations and anchors** for posts and structures, especially in areas with strong winds or seismic activity.
 - **Distance from grills and stoves** to fabrics, palms and light roofs.
-- **Permits:** in buildings, condominiums and some municipalities, pergolas and roofs on terraces or facades require authorization. Consult before building. On balconies, also check the allowable weight, as we explain in the guide on [safe balconies and terraces](/articulos/balcones-y-terrazas-seguras/).
+- **Permits:** in buildings, condominiums and some municipalities, pergolas and roofs on terraces or facades require authorization. Consult before building. On balconies, also check the allowable weight, as we explain in the guide on [safe balconies and terraces](/articulos/agua-de-lluvia-canaletas-y-drenaje/).
 
 ## Seasonal maintenance
 
@@ -116,7 +116,7 @@ A dark fabric blocks more light, but gets hotter. A light fabric reflects more r
 
 It depends on the building regulations, local regulations and the structure of the balcony. A simpler and more reversible solution is vertical awnings or exterior curtains.
 
-More ideas for outdoor spaces in the section [Patios and exteriors](/temas/patios-y-exteriores/) and in the guide on [the interior patio and its microclimate](/articulos/patio-interior-microclima/).
+More ideas for outdoor spaces in the section [Patios and exteriors](/articulos/balcones-y-terrazas-seguras/) and in the guide on [the interior patio and its microclimate](/temas/patios-y-exteriores/).
 
 ## In summary
 

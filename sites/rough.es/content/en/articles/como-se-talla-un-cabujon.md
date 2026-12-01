@@ -88,7 +88,7 @@ The most common shapes are oval, circle, drop, navette and free shapes. For comm
 
 The first cabochons usually come out with flat areas, stripes and asymmetries, and this is normal. What helps the most is to practice with cheap and grateful materials, such as agate or jasper, before moving on to expensive or delicate stones. A course in a workshop or in a school of applied arts greatly accelerates learning, because it corrects posture and pressure vices from the beginning that are later difficult to lose.
 
-When you master the cabochon, the natural next step is faceting, which we explain in the guide on [machine faceting and diagrams](/es/facetado-maquina-y-diagramas/).
+When you master the cabochon, the natural next step is faceting, which we explain in the guide on [machine faceting and diagrams](/es/azabache-de-asturias/).
 
 ## Frequent errors
 

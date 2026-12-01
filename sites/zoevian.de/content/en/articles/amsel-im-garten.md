@@ -100,7 +100,7 @@ The blackbird is a so-called **partial migrant**. Many blackbirds in Germany sta
 
 ### Dense hedges and bushes
 
-Blackbirds need cover to breed. The best options are **native, dense shrubs** such as hawthorn, privet, hornbeam, wild roses or an ivy-covered wall. Do not cut back hedges radically during the breeding season. Between March 1st and September 30th, heavy pruning of hedges and bushes is prohibited under the Federal Nature Conservation Act; Only gentle shaping and care cuts are permitted, and no nest may be disturbed. The guide [Native Shrubs for Birds](/vogelwissen/heimische-straeucher-fuer-voegel/) shows which shrubs are particularly valuable.
+Blackbirds need cover to breed. The best options are **native, dense shrubs** such as hawthorn, privet, hornbeam, wild roses or an ivy-covered wall. Do not cut back hedges radically during the breeding season. Between March 1st and September 30th, heavy pruning of hedges and bushes is prohibited under the Federal Nature Conservation Act; Only gentle shaping and care cuts are permitted, and no nest may be disturbed. The guide [Native Shrubs for Birds](/vogelwissen/vogelfutter-sorten-welcher-vogel/) shows which shrubs are particularly valuable.
 
 ### leaves and soil
 
@@ -116,7 +116,7 @@ Blackbirds bathe extensively, even in winter. A shallow bowl of clean water is a
 
 ### Cats and glass
 
-Cats particularly often prey on birds that live close to the ground, such as blackbirds. Bells on the collar only help so much. It makes more sense to make feeding areas and nesting areas cat-safe. You can find tips on this in the guide [Cats and birds in the garden](/vogelwissen/katzen-und-voegel-im-garten/).
+Cats particularly often prey on birds that live close to the ground, such as blackbirds. Bells on the collar only help so much. It makes more sense to make feeding areas and nesting areas cat-safe. You can find tips on this in the guide [Cats and birds in the garden](/vogelwissen/nistkastentypen-einflugloch/).
 
 ## Conclusion
 

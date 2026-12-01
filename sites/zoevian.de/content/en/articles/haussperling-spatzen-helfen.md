@@ -87,7 +87,7 @@ A sunny spot with fine, dry sand or loose soil, about half a square meter in siz
 
 ### 5. A grain offering all year round
 
-Sparrows benefit from a mixed grain diet, such as sunflower seeds, millet, oats and wheat. The guide [All-Season Feeding: Pros and Cons](/vogelwissen/ganzjahresfuetterung-pro-und-contra/) discusses whether and how you should feed in summer. In any case, it is important that the feeding area remains clean, because sparrows come in groups and diseases spread quickly in dirty feeding areas. Information on this can be found in the guide [Keep feeding area clean] (/vogelwissen/futterstelle-hygiene-krankheiten/).
+Sparrows benefit from a mixed grain diet, such as sunflower seeds, millet, oats and wheat. The guide [All-Season Feeding: Pros and Cons](/vogelwissen/nistkasten-richtig-aufhaengen/) discusses whether and how you should feed in summer. In any case, it is important that the feeding area remains clean, because sparrows come in groups and diseases spread quickly in dirty feeding areas. Information on this can be found in the guide [Keep feeding area clean] (/vogelwissen/futterstelle-hygiene-krankheiten/).
 
 ### 6. Leave wild herbs standing
 

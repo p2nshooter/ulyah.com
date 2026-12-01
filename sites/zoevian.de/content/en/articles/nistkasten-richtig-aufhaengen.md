@@ -137,7 +137,7 @@ Try another location. It is often enough to move the box to a quieter, partially
 
 ## During the breeding season
 
-When birds have moved in, the most important thing is: **Quiet.** Don't open the box to look and don't stand directly in front of it. Breeding birds may abandon a clutch of eggs if disturbed. It is better to observe from a distance, for example from the window with binoculars. If you want to take a look inside without disturbing, you can install a small camera before the breeding season, see [Setting up a nesting box camera](/vogelwissen/nistkastenkamera-einrichten/).
+When birds have moved in, the most important thing is: **Quiet.** Don't open the box to look and don't stand directly in front of it. Breeding birds may abandon a clutch of eggs if disturbed. It is better to observe from a distance, for example from the window with binoculars. If you want to take a look inside without disturbing, you can install a small camera before the breeding season, see [Setting up a nesting box camera](/vogelwissen/nistkastentypen-einflugloch/).
 
 ## After the breeding season
 

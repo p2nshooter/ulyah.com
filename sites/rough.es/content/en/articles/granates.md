@@ -57,7 +57,7 @@ Cabo de Gata-Níjar is also a natural park and UNESCO world geopark, so collecti
 
 Red garnets have been used since ancient times in rings, pendants and engraved pieces. In the Iberian Peninsula, one of the most brilliant chapters is that of goldsmithing from the Visigothic period: the eagle-shaped fibulae, which are preserved in museums such as the National Archaeological Museum of Madrid, combine metal cells filled with red stones, often garnets carved into thin sheets, with colored glass. It is the technique known as tipping, which made the red of the stones shine on metal sheets.
 
-Centuries later, in the 19th century, the small Bohemian compliments, set in tight clusters, were the protagonists of a fashion that spread throughout Europe. In ancient inventories, furthermore, cabochon-cut red garnets often appear under the generic name of carbuncles, and very dark almandines had their backs hollowed out to allow more light to pass through. If you are attracted to antique jewelry, you will find more in the guide on [vintage jewelry and styles](/es/joyeria-de-epoca-estilos/).
+Centuries later, in the 19th century, the small Bohemian compliments, set in tight clusters, were the protagonists of a fashion that spread throughout Europe. In ancient inventories, furthermore, cabochon-cut red garnets often appear under the generic name of carbuncles, and very dark almandines had their backs hollowed out to allow more light to pass through. If you are attracted to antique jewelry, you will find more in the guide on [vintage jewelry and styles](/es/recoleccion-responsable-de-minerales/).
 
 ## Much more than a gem
 
@@ -124,7 +124,7 @@ No. El Hoyazo is within the Cabo de Gata-Níjar Natural Park, where collecting m
 
 Seldom. It is one of its advantages over other colored gems.
 
-More guides on colored gems in the [Gemstones](/es/seccion/piedras-preciosas/) section, such as the one dedicated to [spinel](/es/espinela/).
+More guides on colored gems in the [Gemstones](/es/joyeria-de-epoca-estilos/) section, such as the one dedicated to [spinel](/es/seccion/piedras-preciosas/).
 
 ## In summary
 

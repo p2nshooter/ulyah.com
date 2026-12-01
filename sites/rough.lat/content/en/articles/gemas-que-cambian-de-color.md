@@ -111,7 +111,7 @@ More details in the [jewelry maintenance and cleaning] guide (/es/mantenimiento-
 
 ### Is Alexandrite a birthstone?
 
-In some modern lists, alexandrite appears as a June stone, along with pearl and moonstone. You can see the lists and their variants in the guide on [birthstones](/es/piedras-de-nacimiento/).
+In some modern lists, alexandrite appears as a June stone, along with pearl and moonstone. You can see the lists and their variants in the guide on [birthstones](/es/mantenimiento-y-limpieza-de-joyas/).
 
 ### Can I tell if it is natural by looking at the color change?
 
@@ -121,7 +121,7 @@ No. The color change of a synthetic stone can be even more intense than that of 
 
 No. It is a property of the material, not a coating. As long as the stone is the same, the change will remain.
 
-More guides on quality, treatments and identification in the [Gemstones](/es/categoria/piedras-preciosas/) section.
+More guides on quality, treatments and identification in the [Gemstones](/es/piedras-de-nacimiento/) section.
 
 ## In summary
 

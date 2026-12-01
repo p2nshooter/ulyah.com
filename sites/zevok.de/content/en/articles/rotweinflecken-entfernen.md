@@ -40,7 +40,7 @@ White shirts, blouses, napkins and tablecloths made of cotton or linen are robus
 
 An old trick for white cotton actually works: hang the damp, washed item in the sun. The light bleaches out any remaining color. This is not a solution for colorful items because the textile color also fades.
 
-We do not recommend bleaching products containing chlorine. They attack many fibers, can yellow certain materials and must never come into contact with acids or agents containing ammonia. Also keep stain remover in its original packaging and out of the reach of children. Find out more on our page [Safety when cleaning](/sicherheit-beim-putzen/).
+We do not recommend bleaching products containing chlorine. They attack many fibers, can yellow certain materials and must never come into contact with acids or agents containing ammonia. Also keep stain remover in its original packaging and out of the reach of children. Find out more on our page [Safety when cleaning](/ratgeber/pflegesymbole/).
 
 ## Colorful and delicate fabrics
 
@@ -95,7 +95,7 @@ If you have a large tablecloth, treat individual stains directly. If there are a
 
 Only iron when all the stains have disappeared, because the heat of the iron fixes every residue. If the blanket is on a wooden table, wipe the table top dry before the liquid is absorbed.
 
-If the red wine ends up on the carpet, sofa or mattress, the basic problem is different: too much water leaves marks there. The guide [Removing stains from carpets, sofas and mattresses](/ratgeber/flecken-teppich-polster/) shows you how to work with little liquid.
+If the red wine ends up on the carpet, sofa or mattress, the basic problem is different: too much water leaves marks there. The guide [Removing stains from carpets, sofas and mattresses](/sicherheit-beim-putzen/) shows you how to work with little liquid.
 
 ## Typical mistakes and how to avoid them
 

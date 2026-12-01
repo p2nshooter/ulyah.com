@@ -89,7 +89,7 @@ A simple table on your cell phone or on paper is enough. It is important to fill
 
 **Accommodation:** A holiday apartment with a kitchen saves a lot of money, especially for families. Prices are often noticeably lower a few kilometers from the beach or city center. The guide [Hotel, guesthouse, holiday apartment or farm?] (/reisen/hotel-pension-ferienwohnung/) offers a comparison.
 
-**Arrival:** Saver train fares booked early, taking children with you free of charge and the Germany ticket for excursions in the region can reduce mobility costs. More about this in the guide [Go on vacation with the Germany ticket](/reisen/deutschlandticket-im-urlaub/).
+**Arrival:** Saver train fares booked early, taking children with you free of charge and the Germany ticket for excursions in the region can reduce mobility costs. More about this in the guide [Go on vacation with the Germany ticket](/reisen/beste-reisezeit/).
 
 **Guest cards:** In many holiday regions you get a guest card with the spa tax, which offers free travel on local transport or reduced entrance fees. Ask for it and use it.
 
@@ -155,4 +155,4 @@ Not automatically. The journey is shorter and cheaper, but accommodation on popu
 
 ### When should I book to save?
 
-It's worth booking early for the summer holidays because cheap accommodation sells out quickly. You can also find good offers at short notice for the off-season. For more planning topics, see [Travel Planning](/themen/reiseplanung/).
+It's worth booking early for the summer holidays because cheap accommodation sells out quickly. You can also find good offers at short notice for the off-season. For more planning topics, see [Travel Planning](/reisen/hotel-pension-ferienwohnung/).

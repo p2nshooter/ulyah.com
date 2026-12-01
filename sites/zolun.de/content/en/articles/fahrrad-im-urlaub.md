@@ -82,7 +82,7 @@ E-bikes have changed cycling travel. Climbs, headwinds and longer stages become 
 - **Local transport:** You usually need your own bike card; the Germany ticket is not valid for bikes in most regions. You can refuse to take your bike with you.
 - **Ferries:** You can take your bike with you on many ferries to the islands and across rivers for a fee. However, on some car-free islands, owning bikes is unnecessary or impractical because rental bikes are available on site.
 
-More about traveling by train in the guide [On vacation by train](/reisen/mit-der-bahn-in-den-urlaub/).
+More about traveling by train in the guide [On vacation by train](/reisen/hotel-pension-ferienwohnung/).
 
 ## Road traffic rules
 
@@ -149,4 +149,4 @@ Not necessarily. On flat river cycle paths, most people get along well without i
 
 ### When is the best time for a cycling holiday?
 
-May, June and September are ideal: pleasant temperatures, long days and less activity than during the summer holidays. More in the guide [Best travel time for a vacation in Germany] (/reisen/beste-reisezeit/). For more planning topics, see [Travel Planning](/themen/reiseplanung/).
+May, June and September are ideal: pleasant temperatures, long days and less activity than during the summer holidays. More in the guide [Best travel time for a vacation in Germany] (/reisen/beste-reisezeit/). For more planning topics, see [Travel Planning](/reisen/mit-der-bahn-in-den-urlaub/).

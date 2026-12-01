@@ -121,7 +121,7 @@ If you react to fragrances, you can find fragrance-free detergents for sensitive
 - Store detergent **dry and sealed** to prevent powder from clumping.
 - **Keep out of the reach of children** and pets.
 - **Do not transfer** into beverage bottles or other containers that may cause confusion.
-- **Do not mix detergents** with each other or with cleaners. Which combinations are dangerous can be found on the page [Safety when cleaning](/sicherheit-beim-putzen/).
+- **Do not mix detergents** with each other or with cleaners. Which combinations are dangerous can be found on the page [Safety when cleaning](/ratgeber/waesche-sortieren/).
 
 ## Typical mistakes and how to avoid them
 
@@ -144,7 +144,7 @@ Yes. Most everyday laundry is only slightly soiled. Dosing according to the inst
 
 ### What do I do if there is too much foam?
 
-Do not stop the wash cycle in the middle of the program. Let it run to the end and then start a washing program without detergent. Next time you dose less. You can find further instructions in the [Laundry & Care](/themen/waesche-und-pflege/) section.
+Do not stop the wash cycle in the middle of the program. Let it run to the end and then start a washing program without detergent. Next time you dose less. You can find further instructions in the [Laundry & Care](/ratgeber/wolle-und-seide-waschen/) section.
 
 ## Briefly summarized
 

@@ -101,11 +101,11 @@ They are affordable specimens compared to other classics, so it is better to wai
 - **Dry each piece well** before storing.
 - **Keep them separate** from harder minerals, which could scratch them.
 
-In general, Molina aragonite is a stable and easy-to-preserve mineral, without the humidity requirements that others require, such as pyrite, which we talk about in the guide on [Navajún pyrite](/es/pirita-de-navajun/).
+In general, Molina aragonite is a stable and easy-to-preserve mineral, without the humidity requirements that others require, such as pyrite, which we talk about in the guide on [Navajún pyrite](/es/minerales-de-espana/).
 
 ## Visit the Señorío de Molina
 
-Molina de Aragón preserves a large castle, a notable historic center and an environment of moors and gorges next to the Alto Tajo Natural Park. It is a good getaway for those who want to see the landscape from which the crystals came, but remember that the fields and slopes have owners, and that in the natural park it is prohibited to collect minerals, rocks and fossils. Before collecting anything, consult the guide on [responsible mineral collection](/es/recoleccion-responsable-de-minerales/).
+Molina de Aragón preserves a large castle, a notable historic center and an environment of moors and gorges next to the Alto Tajo Natural Park. It is a good getaway for those who want to see the landscape from which the crystals came, but remember that the fields and slopes have owners, and that in the natural park it is prohibited to collect minerals, rocks and fossils. Before collecting anything, consult the guide on [responsible mineral collection](/es/pirita-de-navajun/).
 
 ## Frequent errors
 
@@ -133,7 +133,7 @@ Due to the inclusions of clay and iron oxides trapped during crystal growth in t
 
 They are usually affordable specimens, although large, perfect or group twins are rarer and are valued more.
 
-More guides on minerals and deposits in the [Rough Gems](/es/seccion/gemas-en-bruto/) section.
+More guides on minerals and deposits in the [Rough Gems](/es/recoleccion-responsable-de-minerales/) section.
 
 ## In summary
 

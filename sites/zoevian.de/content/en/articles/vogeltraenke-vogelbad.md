@@ -65,7 +65,7 @@ This is how you keep the troughs clean:
 - **No additives.** No detergent, no chemicals against algae, no salt. After disinfection, rinse thoroughly in case of illness.
 - **For sick birds** temporarily dismantle the waterer and clean it thoroughly.
 
-One advantage of daily water changes: mosquitoes have no chance to develop their larvae in the bowl. This is also important because mosquitoes transmit diseases such as the Usutu virus, which primarily affects blackbirds. More about this in the guide [The Blackbird in the Garden](/vogelwissen/amsel-im-garten/).
+One advantage of daily water changes: mosquitoes have no chance to develop their larvae in the bowl. This is also important because mosquitoes transmit diseases such as the Usutu virus, which primarily affects blackbirds. More about this in the guide [The Blackbird in the Garden](/vogelwissen/futterstelle-hygiene-krankheiten/).
 
 ## Help with heat
 
@@ -109,7 +109,7 @@ Not every watering hole in the garden is safe for birds:
 
 ## What you can observe at the trough
 
-A bird bath is a wonderful observation spot. You will see how different birds bathe: Blackbirds almost completely submerge themselves and splash extensively, sparrows bathe in groups and bicker as they do so, titmice come briefly and hectically, robins are thorough and careful. In summer, parents bring their young to the watering place. And with a bit of luck, rarer guests such as bullfinches, grosbeaks and gray wagtails also come. The guide [Identifying the most common garden birds](/vogelwissen/haeufigste-gartenvoegel-erkennen/) will help you determine, and the guide [Photographing birds](/vogelwissen/voegel-fotografieren/) explains how you can capture such moments.
+A bird bath is a wonderful observation spot. You will see how different birds bathe: Blackbirds almost completely submerge themselves and splash extensively, sparrows bathe in groups and bicker as they do so, titmice come briefly and hectically, robins are thorough and careful. In summer, parents bring their young to the watering place. And with a bit of luck, rarer guests such as bullfinches, grosbeaks and gray wagtails also come. The guide [Identifying the most common garden birds](/vogelwissen/amsel-im-garten/) will help you determine, and the guide [Photographing birds](/vogelwissen/vogelfreundlicher-garten-anlegen/) explains how you can capture such moments.
 
 ## Build a trough yourself
 

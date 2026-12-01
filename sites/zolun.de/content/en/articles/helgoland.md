@@ -126,4 +126,4 @@ Spring and early summer are suitable for seabirds at Lummenfelsen, spring and au
 
 ### Is Heligoland suitable for children?
 
-Yes. Children love the boat ride, the seals and the birds. However, a day trip is long for small children. One or two nights on the dune are often more relaxing. The guides [East Frisian Islands](/reisen/ostfriesische-inseln/) and [North Frisian Islands](/reisen/nordfriesische-inseln/) introduce other North Sea islands. You can find all island themes under [Islands](/themen/inseln/).
+Yes. Children love the boat ride, the seals and the birds. However, a day trip is long for small children. One or two nights on the dune are often more relaxing. The guides [East Frisian Islands](/reisen/seehunde-und-zugvoegel/) and [North Frisian Islands](/reisen/sicher-baden-am-meer/) introduce other North Sea islands. You can find all island themes under [Islands](/reisen/ferienwohnung-buchen/).

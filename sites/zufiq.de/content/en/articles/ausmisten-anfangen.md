@@ -109,7 +109,7 @@ There are separate instructions for the closet itself: [Clear out the closet] (/
 
 ### Areas with their own guidance
 
-Some areas need more space than a checklist provides. For the kitchen with dishes, utensils and appliances, [Clear out the kitchen](/ratgeber/kueche-ausmisten/) will help you. If your shelf is bursting at the seams, you can find questions for each individual book in [Decluttering Books](/ratgeber/buecher-ausmisten/). And for letters, children's drawings and heirlooms that are your last concern, there's [Clearing Out Memorabilia](/ratgeber/erinnerungsstuecke-ausmisten/).
+Some areas need more space than a checklist provides. For the kitchen with dishes, utensils and appliances, [Clear out the kitchen](/ratgeber/kleiderschrank-ausmisten/) will help you. If your shelf is bursting at the seams, you can find questions for each individual book in [Decluttering Books](/ratgeber/kueche-ausmisten/). And for letters, children's drawings and heirlooms that are your last concern, there's [Clearing Out Memorabilia](/ratgeber/buecher-ausmisten/).
 
 ## Where should the discarded items go?
 
@@ -157,7 +157,7 @@ Setbacks are part of it. A strenuous period of work, an illness or a move, and t
 
 ## And after that: order that remains
 
-When a room is cleared out, give everything that remains a permanent place. Only then will the new calm last in everyday life. The guide [Fixed Places and Labels](/ratgeber/feste-plaetze-und-beschriften/) explains how this works.
+When a room is cleared out, give everything that remains a permanent place. Only then will the new calm last in everyday life. The guide [Fixed Places and Labels](/ratgeber/erinnerungsstuecke-ausmisten/) explains how this works.
 
 ## Briefly summarized
 

@@ -78,7 +78,7 @@ Admission is free to almost all Christmas markets. Individual markets in castles
 
 ## Arrival and accommodation
 
-**By train:** Most of the large markets are located in the middle of the old town, often just a few minutes' walk from the train station. By taking the train you save yourself having to look for a parking space and can drink a mulled wine without worrying. The Germany ticket is suitable for trips to smaller towns. More about this in the guide [Go on vacation with the Germany ticket](/reisen/deutschlandticket-im-urlaub/).
+**By train:** Most of the large markets are located in the middle of the old town, often just a few minutes' walk from the train station. By taking the train you save yourself having to look for a parking space and can drink a mulled wine without worrying. The Germany ticket is suitable for trips to smaller towns. More about this in the guide [Go on vacation with the Germany ticket](/reisen/urlaubsbudget-planen/).
 
 **By car:** Parking garages in the city center fill up quickly on Advent weekends. Many cities are setting up park-and-ride services with shuttle buses.
 
@@ -112,7 +112,7 @@ Many visitors combine several cities into one tour. Some examples:
 - **Franconia:** Nuremberg with detours to Bamberg and Rothenburg.
 - **Saxony:** Dresden, Meißen and a day in the Erzgebirge.
 - **Rhineland:** Cologne, Aachen with its prints and a small market in Monschau.
-- **North:** Hamburg and Lübeck with their Hanseatic markets. Tips about Hamburg in the guide [Discover Hamburg](/reisen/hamburg-entdecken/).
+- **North:** Hamburg and Lübeck with their Hanseatic markets. Tips about Hamburg in the guide [Discover Hamburg](/reisen/deutschlandticket-im-urlaub/).
 
 Two markets in one day are enough. If you plan too much, you'll spend more time on the train than under the lights. The guide [plan a city weekend] (/reisen/staedtewochenende-planen/) explains how you can generally plan a city weekend.
 
@@ -136,4 +136,4 @@ That's a matter of taste. Nuremberg and Dresden are the most famous, smaller pla
 
 ### Are there Christmas markets without alcohol?
 
-Soft drinks are available at every market, from children's punch to hot juice. Some markets have quieter areas for families. More ideas for the cold season in the guide [Rainy days on vacation](/reisen/regentage-im-urlaub/). You can find more cities under [City Trips](/themen/staedtereisen/).
+Soft drinks are available at every market, from children's punch to hot juice. Some markets have quieter areas for families. More ideas for the cold season in the guide [Rainy days on vacation](/reisen/hotel-pension-ferienwohnung/). You can find more cities under [City Trips](/reisen/urlaub-mit-kindern/).

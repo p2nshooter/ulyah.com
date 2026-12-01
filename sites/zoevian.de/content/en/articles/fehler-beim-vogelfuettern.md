@@ -75,7 +75,7 @@ A bird feeder that is two to five meters in front of a large pane of glass is da
 
 A feeding table right next to a dense hedge or a bird feeder on a low post that a cat can jump onto becomes a trap.
 
-**Better:** Hang feeders at least 1.5 meters high on a smooth post or thin branch, with a clear view all around and an escape route two to three meters away. More about this in the guide [Cats and birds in the garden](/vogelwissen/katzen-und-voegel-im-garten/).
+**Better:** Hang feeders at least 1.5 meters high on a smooth post or thin branch, with a clear view all around and an escape route two to three meters away. More about this in the guide [Cats and birds in the garden](/vogelwissen/vogeltraenke-vogelbad/).
 
 ## Errors in how and when
 
@@ -101,13 +101,13 @@ Many people feed but don't think about water. Birds need water all year round to
 
 Perhaps the biggest mistake is the idea that feeding alone is enough. Feeding stations are particularly helpful for common species. Many birds whose populations are declining only benefit from better habitats: native hedgerows, wildflowers, insects, nesting sites.
 
-**Better:** Combine feeding with a natural garden. The guides [Create a bird-friendly garden](/vogelwissen/vogelfreundlicher-garten-anlegen/) and [Native shrubs for birds](/vogelwissen/heimische-straeucher-fuer-voegel/) provide ideas for this.
+**Better:** Combine feeding with a natural garden. The guides [Create a bird-friendly garden](/vogelwissen/vogelfutter-sorten-welcher-vogel/) and [Native shrubs for birds](/vogelwissen/fettfutter-meisenknoedel-selber-machen/) provide ideas for this.
 
 ## More misunderstandings
 
 ### “Feeding in summer is forbidden”
 
-That's not true. In Germany there is no general ban on feeding garden birds in summer. Whether it makes sense is debated. The arguments are presented in the guide [All-season feeding: pros and cons](/vogelwissen/ganzjahresfuetterung-pro-und-contra/).
+That's not true. In Germany there is no general ban on feeding garden birds in summer. Whether it makes sense is debated. The arguments are presented in the guide [All-season feeding: pros and cons](/vogelwissen/futterstelle-hygiene-krankheiten/).
 
 ### “Birds become dependent on feeding”
 

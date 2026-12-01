@@ -97,7 +97,7 @@ Dead nestlings are sad, but unfortunately not uncommon, especially after cold an
 
 If you look after several boxes in the garden or in an allotment, you can use the annual cleaning to take stock. To do this, make a simple list: number or location of the box, hole size, orientation, what was found during cleaning and suspected type. After a few years you will recognize patterns. Perhaps a box on the east side of the garage is used by blue tits every year, while one on the south wall always remains empty. Such observations help you to move boxes specifically or add new ones in good locations.
 
-Many conservation groups have been conducting such inspections in parks and forests for decades. Their data shows, for example, how the start of laying of tits shifts with milder springs. If you feel like it, you can join such a group or share your own data via reporting platforms, see [Participate in bird counts](/vogelwissen/vogelzaehlung-mitmachen/).
+Many conservation groups have been conducting such inspections in parks and forests for decades. Their data shows, for example, how the start of laying of tits shifts with milder springs. If you feel like it, you can join such a group or share your own data via reporting platforms, see [Participate in bird counts](/vogelwissen/nistkasten-richtig-aufhaengen/).
 
 ## How often clean?
 

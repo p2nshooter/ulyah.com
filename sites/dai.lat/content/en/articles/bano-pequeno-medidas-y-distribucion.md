@@ -87,7 +87,7 @@ The faucets also influence the comfort of a small bathroom. A single lever, with
 
 ## Ventilation: essential
 
-A small bathroom without a window accumulates humidity in minutes. If you don't have a window, you need an extractor fan with access to the outside or a ventilation duct. If you have a small window, open it after each shower. Mold on ceilings and joints is the most common consequence of a poorly ventilated bathroom, and we cover it in the guide on [ventilation and mold in the bathroom](/articulos/ventilacion-y-moho-en-el-bano/).
+A small bathroom without a window accumulates humidity in minutes. If you don't have a window, you need an extractor fan with access to the outside or a ventilation duct. If you have a small window, open it after each shower. Mold on ceilings and joints is the most common consequence of a poorly ventilated bathroom, and we cover it in the guide on [ventilation and mold in the bathroom](/articulos/iluminacion-de-la-casa/).
 
 ## Security: what cannot be missed
 
@@ -128,7 +128,7 @@ The transparent glass partition maintains the feeling of spaciousness and is eas
 
 In some departments it is the only option. If you do, make sure the outlet has differential protection, that the washing machine is far from the shower, and that the bathroom has good ventilation.
 
-More guides on these rooms in the [Kitchens and Bathrooms](/temas/cocinas-y-banos/) section.
+More guides on these rooms in the [Kitchens and Bathrooms](/articulos/ventilacion-y-moho-en-el-bano/) section.
 
 ## In summary
 

@@ -20,7 +20,7 @@ Lime is a mineral that only dissolves with **acid**. Alkaline products such as b
 
 **Household vinegar** usually has around five percent acidity and can be diluted with water for light deposits or used pure for heavier deposits. **Vinegar essence** is significantly more concentrated and should only be diluted on surfaces. How to use vinegar safely can be found in the guide [Vinegar in the Household](/ratgeber/essig-im-haushalt/). For **citric acid**, about two tablespoons of powder in half a liter of warm water is enough. More about this in the guide [Citric acid in the household] (/ratgeber/zitronensaeure/).
 
-**Important:** Acid must never come into contact with cleaners containing chlorine because dangerous chlorine gas can be formed. Only use one product at a time and rinse thoroughly with water before using another. You can find all the rules on our page [Safety when cleaning](/sicherheit-beim-putzen/).
+**Important:** Acid must never come into contact with cleaners containing chlorine because dangerous chlorine gas can be formed. Only use one product at a time and rinse thoroughly with water before using another. You can find all the rules on our page [Safety when cleaning](/ratgeber/zitronensaeure/).
 
 ## First check: What materials do you have?
 
@@ -128,7 +128,7 @@ Short contact usually does not harm silicone. Nevertheless, rinse the joints tho
 
 For uncoated glass, a glass sealant from a specialist retailer can improve beading. However, it does not replace daily removal and must be renewed according to the manufacturer's instructions. If the glass is already coated, it is better to ask the manufacturer.
 
-You can find more instructions for the room in the [Bathroom & Toilet](/themen/bad-und-wc/) and the [Cleaning the bathroom](/ratgeber/bad-putzen/) guide.
+You can find more instructions for the room in the [Bathroom & Toilet](/sicherheit-beim-putzen/) and the [Cleaning the bathroom](/ratgeber/fliesenfugen-reinigen/) guide.
 
 ## Briefly summarized
 

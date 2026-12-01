@@ -31,7 +31,7 @@ This checklist will guide you through the basic cleaning room by room. You will 
 - A sturdy step ladder.
 - Radiator brush, gloves and garbage bags.
 
-The few resources you really need can be found in the [cleaning supplies basic equipment] guide (/ratgeber/putzmittel-grundausstattung/). And remember: never mix cleaners. You can find the rules on the [Safety when cleaning](/sicherheit-beim-putzen/) page.
+The few resources you really need can be found in the [cleaning supplies basic equipment] guide (/ratgeber/putzmittel-grundausstattung/). And remember: never mix cleaners. You can find the rules on the [Safety when cleaning](/ratgeber/putzmittel-grundausstattung/) page.
 
 ## The order
 
@@ -157,7 +157,7 @@ As a rule, it is enough to dust the walls and carefully remove individual stains
 
 ### What do I do first, windows or floors?
 
-First the windows, then the floors. When cleaning windows, water drips onto the window sill and floor, and the floor always comes last. You can find further instructions in the [Systematic Cleaning](/themen/putzen-mit-system/) section.
+First the windows, then the floors. When cleaning windows, water drips onto the window sill and floor, and the floor always comes last. You can find further instructions in the [Systematic Cleaning](/sicherheit-beim-putzen/) section.
 
 ## Briefly summarized
 

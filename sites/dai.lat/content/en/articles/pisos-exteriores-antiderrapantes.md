@@ -69,7 +69,7 @@ A good exterior floor does not allow water to accumulate:
 - **Grates and gutters** sufficient for heavy rain.
 - **Well made joints** that do not leave water trapped under the pieces.
 
-Puddles don't just slip: they encourage moss, algae and stains, and can leak onto walls and interiors. More details in the guide to [rainwater, gutters and drainage](/articulos/agua-de-lluvia-canaletas-y-drenaje/).
+Puddles don't just slip: they encourage moss, algae and stains, and can leak onto walls and interiors. More details in the guide to [rainwater, gutters and drainage](/articulos/pergolas-toldos-y-sombra/).
 
 ## Installation: what you can't see also matters
 
@@ -135,7 +135,7 @@ One with a high level barefoot rating, light in color so it doesn't get too hot,
 
 Yes, if they are well leveled and compacted. Over time some pieces may sink, which should be corrected to avoid tripping over.
 
-More ideas in the section [Patios and exteriors](/temas/patios-y-exteriores/) and in the guide on [safe balconies and terraces](/articulos/balcones-y-terrazas-seguras/).
+More ideas in the section [Patios and exteriors](/articulos/agua-de-lluvia-canaletas-y-drenaje/) and in the guide on [safe balconies and terraces](/articulos/iluminacion-de-la-casa/).
 
 ## In summary
 

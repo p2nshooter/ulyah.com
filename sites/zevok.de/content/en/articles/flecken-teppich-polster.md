@@ -46,7 +46,7 @@ Remove excess fat, sprinkle on cornstarch and leave to work for a few hours, the
 
 **Blood**
 
-Always treat with cold water, never with warm water. More in the guide [Removing blood stains](/ratgeber/blutflecken-entfernen/).
+Always treat with cold water, never with warm water. More in the guide [Removing blood stains](/ratgeber/rotweinflecken-entfernen/).
 
 **Chocolate and cocoa**
 
@@ -154,7 +154,7 @@ Yes. Sprinkle baking soda thinly, let it work for a few hours or overnight and v
 
 ### Can I use a steam cleaner on upholstery?
 
-Only if the manufacturer expressly allows it. Steam can shrink fabrics, change colors and fix protein stains. You can find further instructions in the [Remove stains](/themen/flecken-entfernen/) section.
+Only if the manufacturer expressly allows it. Steam can shrink fabrics, change colors and fix protein stains. You can find further instructions in the [Remove stains](/ratgeber/fettflecken-entfernen/) section.
 
 ## Briefly summarized
 

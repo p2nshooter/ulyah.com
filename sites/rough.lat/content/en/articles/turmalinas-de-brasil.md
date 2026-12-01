@@ -136,7 +136,7 @@ Not under normal conditions. Some irradiated stones can lighten with intense hea
 
 It can be with a protective setting and reasonable care. It is less hard than sapphire, so it will accumulate minor wear on the edges over the years if worn daily.
 
-More guides on minerals and crystals in the [Rough Gems](/es/categoria/gemas-en-bruto/) section.
+More guides on minerals and crystals in the [Rough Gems](/es/mantenimiento-y-limpieza-de-joyas/) section.
 
 ## In summary
 

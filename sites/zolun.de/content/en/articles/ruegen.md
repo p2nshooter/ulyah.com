@@ -92,7 +92,7 @@ Rügen is big. Walks from one end to the other can take a long time during the s
 
 **By car:** You can reach the island via the Rügen Bridge without waiting for a ferry. In high season and on weekends, however, there are often traffic jams in front of the bridge and on the main road to Bergen and the seaside resorts. Many seaside resorts have large parking spaces on the outskirts.
 
-**By bike:** Rügen has a good network of cycle paths, the Baltic Sea cycle path leads across the island. Note that unlike the North Sea, there are hills on Rügen, especially on Jasmund and the Mönchgut. You can rent e-bikes in many places. More tips can be found in the guide [Bicycle on Vacation](/reisen/fahrrad-im-urlaub/).
+**By bike:** Rügen has a good network of cycle paths, the Baltic Sea cycle path leads across the island. Note that unlike the North Sea, there are hills on Rügen, especially on Jasmund and the Mönchgut. You can rent e-bikes in many places. More tips can be found in the guide [Bicycle on Vacation](/reisen/deutschlandticket-im-urlaub/).
 
 ## Typical mistakes and how to avoid them
 
@@ -114,4 +114,4 @@ Yes. The flat sandy beaches of the east coast, the Racing Roland, boat trips and
 
 ### When is the best time to travel to Rügen?
 
-You can swim from around June to September. Spring and autumn are quieter and ideal for hiking, and in autumn the cranes come. More about this in the guide [Best travel time for a vacation in Germany] (/reisen/beste-reisezeit/). You can find more islands under [Islands](/themen/inseln/).
+You can swim from around June to September. Spring and autumn are quieter and ideal for hiking, and in autumn the cranes come. More about this in the guide [Best travel time for a vacation in Germany] (/reisen/beste-reisezeit/). You can find more islands under [Islands](/reisen/fahrrad-im-urlaub/).

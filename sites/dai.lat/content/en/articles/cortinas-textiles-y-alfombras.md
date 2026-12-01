@@ -124,9 +124,9 @@ It depends on the dust, humidity and proximity to the kitchen. For reference, va
 
 ### Do curtains help with noise?
 
-Thick fabrics absorb some of the echo inside the room and some of the noise coming through the window. For real insulation, windows with good closure are needed. We see it in the guide to [acoustic insulation at home](/articulos/aislamiento-acustico-en-casa/).
+Thick fabrics absorb some of the echo inside the room and some of the noise coming through the window. For real insulation, windows with good closure are needed. We see it in the guide to [acoustic insulation at home](/articulos/sala-medidas-y-distribucion/).
 
-More ideas in the section [Interiors and decoration](/temas/interiores-y-decoracion/).
+More ideas in the section [Interiors and decoration](/articulos/closet-y-guardado-sin-humedad/).
 
 ## In summary
 

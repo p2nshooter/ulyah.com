@@ -63,7 +63,7 @@ In many parks you have to register when entering or inform the park rangers of t
 | Whistle | can be heard much further away than the voice |
 | Garbage bags | everything that enters the park comes back to you |
 
-Also wear tested shoes before the trip: wearing new boots on a long walk is the surest way to end up with blisters. The guide on [luggage for various climates](/bitacora/equipaje-para-climas-variados/) helps you combine clothing for different climates on the same trip.
+Also wear tested shoes before the trip: wearing new boots on a long walk is the surest way to end up with blisters. The guide on [luggage for various climates](/bitacora/mal-de-altura-soroche/) helps you combine clothing for different climates on the same trip.
 
 ## Water: how much and from where
 
@@ -79,7 +79,7 @@ Water from rivers and streams can appear clean and still contain microorganisms 
 - **Thunderstorms:** in many mountain areas, especially in the rainy season, storms usually form in the afternoon. If you hear thunder, get off ridges and peaks, stay away from isolated trees and metal structures, and do not take shelter under an exposed rock overhang.
 - **Hypothermia:** severe shaking, clumsiness and confusion are warning signs. Seek shelter, change wet clothes, dress warmly, and drink something warm.
 
-The guide on [Patagonia: climate and wind](/bitacora/patagonia-clima-y-viento/) expands on how to walk in one of the most changeable climates on the continent, and the one on [visiting volcanoes](/bitacora/visitar-volcanes/) addresses the risks inherent to those mountains.
+The guide on [Patagonia: climate and wind](/bitacora/equipaje-para-climas-variados/) expands on how to walk in one of the most changeable climates on the continent, and the one on [visiting volcanoes](/bitacora/patagonia-clima-y-viento/) addresses the risks inherent to those mountains.
 
 ### Jungle and tropical forest
 
@@ -88,7 +88,7 @@ The guide on [Patagonia: climate and wind](/bitacora/patagonia-clima-y-viento/) 
 - **Insects:** use repellent, long clothing and check your body when finished for ticks.
 - **Floods:** An easy river to cross in the morning can become dangerous after heavy rain upstream. Do not cross if the water rises, runs strongly or reaches above the knee.
 
-More information in the guide about [travel to the Amazon](/bitacora/viajar-a-la-amazonia/).
+More information in the guide about [travel to the Amazon](/bitacora/visitar-volcanes/).
 
 ### Moorland, desert and open areas
 
@@ -102,7 +102,7 @@ In most parks, the biggest risk with wildlife is for the animals themselves: bei
 
 In tropical areas there are poisonous snakes. Accidents are rare if you follow a few guidelines: walk on the trail, watch where you step and where you put your hands, wear closed-toed shoes and a flashlight if you walk at dusk. If someone is bitten, keep them calm and still, remove rings or watches from the affected limb and seek medical attention as soon as possible, because the treatment is done in a health center. Do not cut the wound, suction out the poison, or apply tourniquets or ice.
 
-If you are interested in wildlife, the guide on [bird watching](/bitacora/observacion-de-aves/) explains how to enjoy it without disturbing it.
+If you are interested in wildlife, the guide on [bird watching](/bitacora/viajar-a-la-amazonia/) explains how to enjoy it without disturbing it.
 
 ## If you get lost
 
@@ -161,7 +161,7 @@ For reference, at least half a liter per hour in temperate weather, and more in 
 
 Get off high, exposed areas, stay away from isolated trees and metal objects, and wait in a lower area for it to pass. If the storm surprises you near the trailhead, the wisest thing to do is to turn around.
 
-More nature guides in the [Mountains and nature] section (/destinos/montanas-y-naturaleza/). And before you leave, check that your [travel insurance](/bitacora/seguro-de-viaje/) covers rescues and mountain activities.
+More nature guides in the [Mountains and nature] section (/destinos/montanas-y-naturaleza/). And before you leave, check that your [travel insurance](/bitacora/observacion-de-aves/) covers rescues and mountain activities.
 
 ## In summary
 

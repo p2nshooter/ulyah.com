@@ -116,11 +116,11 @@ The extended back wall offers space for hanging at the top and bottom. Drill hol
 
 ### Semi-cave for robins, black redstarts and spotted flycatchers
 
-Instead of a small hole, the front wall only has a **half height**, about 8 to 10 centimeters. The upper part remains open. Half caves are hung lower and well hidden, for example in thick ivy or on a protected house wall. More about robins in the guide [Robins in the Garden](/vogelwissen/rotkehlchen-im-garten/).
+Instead of a small hole, the front wall only has a **half height**, about 8 to 10 centimeters. The upper part remains open. Half caves are hung lower and well hidden, for example in thick ivy or on a protected house wall. More about robins in the guide [Robins in the Garden](/vogelwissen/nistkastentypen-einflugloch/).
 
 ### Sparrow colony house
 
-For house sparrows, build a wide box with three or four chambers next to each other, each with its own entry hole of around 32 to 35 millimeters. Sparrows like to breed socially. The guide [House Sparrow: How to Help Sparrows](/vogelwissen/haussperling-spatzen-helfen/) explains why they need help.
+For house sparrows, build a wide box with three or four chambers next to each other, each with its own entry hole of around 32 to 35 millimeters. Sparrows like to breed socially. The guide [House Sparrow: How to Help Sparrows](/vogelwissen/nistkasten-richtig-aufhaengen/) explains why they need help.
 
 ### Starling box
 

@@ -71,7 +71,7 @@ A hanging lamp above the table focuses attention and creates atmosphere. As a re
 
 ### Kitchen
 
-The overhead light leaves the deck in shadow when you bend down to work. A **light under tall furniture**, with LED strips or strips, illuminates the work surface directly. Complete with neutral general lighting and, if there is an island, hanging lamps. We see it in the [kitchen layout](/articulos/distribucion-de-la-cocina/) guide.
+The overhead light leaves the deck in shadow when you bend down to work. A **light under tall furniture**, with LED strips or strips, illuminates the work surface directly. Complete with neutral general lighting and, if there is an island, hanging lamps. We see it in the [kitchen layout](/articulos/sala-medidas-y-distribucion/) guide.
 
 ### Bathroom
 
@@ -105,7 +105,7 @@ Daylight is the best and cheapest:
 - **Use mirrors** in front of or next to windows to distribute light.
 - **Control direct sun** with blinds or awnings to avoid glare and heat.
 
-In small apartments, well-used natural light makes the space appear larger. We see it in the guide to [gain space in a small apartment](/articulos/departamento-pequeno-ganar-espacio/).
+In small apartments, well-used natural light makes the space appear larger. We see it in the guide to [gain space in a small apartment](/articulos/distribucion-de-la-cocina/).
 
 ## Outdoor lighting
 
@@ -117,7 +117,7 @@ On patios, balconies and gardens, choose fixtures with water and dust protection
 - **Turn off what you don't use** and take advantage of sensors in transit areas.
 - **Electrical installations,** new circuits or changes to recessed luminaires must be carried out by qualified electricians, following local regulations.
 
-More ideas to reduce consumption in the [energy saving at home](/articulos/ahorro-de-energia-en-casa/) guide.
+More ideas to reduce consumption in the [energy saving at home](/articulos/departamento-pequeno-ganar-espacio/) guide.
 
 ## Frequent errors
 

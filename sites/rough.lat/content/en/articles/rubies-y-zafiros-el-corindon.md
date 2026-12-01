@@ -37,7 +37,7 @@ The border between a ruby and a pink sapphire is not exact. Different laboratori
 
 ## Special phenomena
 
-- **Rubies and star sapphires:** When the crystal contains very fine rutile needles oriented in three directions, a well-cut cabochon shows a six-armed star that slides when the light moves. We explain it in the guide on [optical phenomena in gems](/es/fenomenos-opticos-en-gemas/).
+- **Rubies and star sapphires:** When the crystal contains very fine rutile needles oriented in three directions, a well-cut cabochon shows a six-armed star that slides when the light moves. We explain it in the guide on [optical phenomena in gems](/es/dureza-tenacidad-y-estabilidad/).
 - **Silk:** those same needles, in smaller quantities, soften the color and give it a velvety shine that is highly appreciated in some sapphires.
 - **Color Zones:** Many sapphires show bands of deeper and paler color. A good cutter places them so that the gem looks homogeneous from the table.
 
@@ -78,7 +78,7 @@ Both are difficult to detect without a laboratory.
 
 ### Others
 
-**Oils and resins** are also used in fractures, **dyes** in low quality stones and even **coatings**. The general guide to [gem treatments](/es/tratamientos-de-gemas/) explains how each affects value.
+**Oils and resins** are also used in fractures, **dyes** in low quality stones and even **coatings**. The general guide to [gem treatments](/es/fenomenos-opticos-en-gemas/) explains how each affects value.
 
 ## Synthetics and imitations
 
@@ -87,13 +87,13 @@ Corundum was one of the first gems made in a laboratory. Since the beginning of 
 - Flame fusion corundums can show **curved growth lines** and round **gas bubbles** under the microscope.
 - Flux and hydrothermal ones require laboratory and often advanced analysis.
 
-Synthetics have the same composition, hardness and shine as natural ones: they are real corundum, but much cheaper, and should be sold as synthetics. We explain them in the guide on [synthetic and laboratory gems](/es/gemas-sinteticas-y-de-laboratorio/).
+Synthetics have the same composition, hardness and shine as natural ones: they are real corundum, but much cheaper, and should be sold as synthetics. We explain them in the guide on [synthetic and laboratory gems](/es/tratamientos-de-gemas/).
 
-**imitations** are something else: glass, synthetic spinel or garnet and glass **doublets** that imitate the color without being corundum. The guide to [imitations, doublets and triplets](/es/imitaciones-y-dobletes/) teaches how to recognize them.
+**imitations** are something else: glass, synthetic spinel or garnet and glass **doublets** that imitate the color without being corundum. The guide to [imitations, doublets and triplets](/es/gemas-sinteticas-y-de-laboratorio/) teaches how to recognize them.
 
 ## What determines the value
 
-1. **Color:** the main factor. We are looking for saturated, medium-toned colors, without excess gray or brown. We explain it in the guide on [how to judge the quality of a colored gem](/es/calidad-de-las-gemas-de-color/).
+1. **Color:** the main factor. We are looking for saturated, medium-toned colors, without excess gray or brown. We explain it in the guide on [how to judge the quality of a colored gem](/es/imitaciones-y-dobletes/).
 2. **Purity:** Rubies tend to have more inclusions than sapphires; A clean ruby ​​to the naked eye is rare.
 3. **Cut:** Many stones are originally cut very deep to conserve weight. A well-proportioned size shines more and looks older.
 4. **Size:** the price per carat goes up with size, especially in rubies.
@@ -103,7 +103,7 @@ Synthetics have the same composition, hardness and shine as natural ones: they a
 ## How to buy a ruby or sapphire
 
 - **Request treatment in writing.** "Heated", "no signs of heating", "glass filled" or "diffusion" must be listed on the invoice.
-- **Laboratory report required** for high-priced stones, for stones sold as unheated, and for any stone sold based on its origin. The [gemological laboratory reports](/es/informes-de-laboratorio-gemologico/) guide explains how to read and verify them.
+- **Laboratory report required** for high-priced stones, for stones sold as unheated, and for any stone sold based on its origin. The [gemological laboratory reports](/es/calidad-de-las-gemas-de-color/) guide explains how to read and verify them.
 - **Look at the stone in various lights.** Some sapphires darken under artificial light and some rubies become more purple.
 - **Be wary of too low prices** for large, transparent rubies: they are often filled or synthetic.
 - **Ask about the return policy** and the possibility of having the stone verified in an independent laboratory.
@@ -117,7 +117,7 @@ Natural or heated corundum is very resistant:
 - **avoid ultrasound, steam, acids and heat** on glass-filled rubies or highly fractured stones;
 - Inform the jeweler if the stone is filled before any torch repair.
 
-The [jewelry maintenance and cleaning](/es/mantenimiento-y-limpieza-de-joyas/) guide has more details.
+The [jewelry maintenance and cleaning](/es/informes-de-laboratorio-gemologico/) guide has more details.
 
 ## Frequently asked questions
 

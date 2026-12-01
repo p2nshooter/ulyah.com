@@ -162,4 +162,4 @@ For houseplants, a complete liquid fertilizer is the easiest choice.
 
 ## Conclusion
 
-Fertilizing is important, but in moderation. Fertilize regularly from spring to late summer with a suitable fertilizer, preferably weakly rather than rarely heavily, only in moist soil, and give the plants a break in winter. Watch for signs of deficiency or over-fertilization and always combine fertilizing with proper light and watering. Nutrients alone do not make a plant healthy. Further: [Potting soil and substrate](/ratgeber/blumenerde-und-substrat/).
+Fertilizing is important, but in moderation. Fertilize regularly from spring to late summer with a suitable fertilizer, preferably weakly rather than rarely heavily, only in moist soil, and give the plants a break in winter. Watch for signs of deficiency or over-fertilization and always combine fertilizing with proper light and watering. Nutrients alone do not make a plant healthy. Further: [Potting soil and substrate](/ratgeber/gelbe-blaetter-ursachen/).

@@ -115,7 +115,7 @@ The Ouro Preto region, in Minas Gerais, is its main historical and current sourc
 
 The pink variety of beryl, colored by manganese. It is a sister gem of the aquamarine and the emerald.
 
-More guides on deposits in the [Rough Gems](/es/categoria/gemas-en-bruto/) section, such as [how gems are formed](/es/como-se-forman-las-gemas/).
+More guides on deposits in the [Rough Gems](/es/dureza-tenacidad-y-estabilidad/) section, such as [how gems are formed](/es/categoria/gemas-en-bruto/).
 
 ## In summary
 

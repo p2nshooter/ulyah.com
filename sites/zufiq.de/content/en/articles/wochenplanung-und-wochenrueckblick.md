@@ -100,7 +100,7 @@ It's worth taking a closer look once a month. During the first weekly review of 
 - **Short minimum version:** If you don't have time, spend at least five minutes looking at the upcoming week's events.
 - **Use template:** A list of questions and steps makes it easier to get started.
 
-How to turn this into a lasting habit is found in [Building New Habits](/ratgeber/neue-gewohnheiten-aufbauen/).
+How to turn this into a lasting habit is found in [Building New Habits](/ratgeber/unterlagen-aufbewahren/).
 
 ## Frequently asked questions
 
@@ -122,4 +122,4 @@ Most people notice after three to four weeks that the appointment becomes more n
 
 ## Briefly summarized
 
-Weekly planning takes about 30 minutes: ten minutes looking back, five minutes collecting everything, fifteen minutes planning. Enter fixed dates, choose a maximum of three focal points, block time for them, plan buffers and bundle small things. With a fixed appointment and a short minimum version, it becomes a habit that makes your weeks noticeably calmer. More about this in the room [Habits & Routines](/themen/gewohnheiten-und-routinen/) and in the room [Time, Energy & Sleep](/themen/zeit-energie-und-schlaf/).
+Weekly planning takes about 30 minutes: ten minutes looking back, five minutes collecting everything, fifteen minutes planning. Enter fixed dates, choose a maximum of three focal points, block time for them, plan buffers and bundle small things. With a fixed appointment and a short minimum version, it becomes a habit that makes your weeks noticeably calmer. More about this in the room [Habits & Routines](/ratgeber/neue-gewohnheiten-aufbauen/) and in the room [Time, Energy & Sleep](/themen/gewohnheiten-und-routinen/).

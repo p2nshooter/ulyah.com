@@ -83,7 +83,7 @@ Munich has a dense network of subway, S-Bahn, tram and bus. For a city trip, a d
 - **From the airport** S-Bahn trains take you to the city center in about 40 minutes.
 - **Munich is easy to explore by bike**. There are many cycle paths and rental bike offers.
 
-Driving into the city center is rarely worth it. The old town is partly a pedestrian zone and parking garages are expensive. More about traveling by train in the guide [On vacation by train](/reisen/mit-der-bahn-in-den-urlaub/).
+Driving into the city center is rarely worth it. The old town is partly a pedestrian zone and parking garages are expensive. More about traveling by train in the guide [On vacation by train](/reisen/weihnachtsmaerkte/).
 
 ## Where to stay? The quarters in comparison
 
@@ -117,7 +117,7 @@ Families often live more relaxedly in a holiday apartment on the edge of a quiet
 
 **Day 3: Excursion**
 
-- A lake in the surrounding area, such as Starnberger See, Ammersee or Tegernsee. More in the guide [Bavarian Lakes](/reisen/bayerische-seen/).
+- A lake in the surrounding area, such as Starnberger See, Ammersee or Tegernsee. More in the guide [Bavarian Lakes](/reisen/mit-der-bahn-in-den-urlaub/).
 - The **Dachau Concentration Camp Memorial** north of the city, a place of remembrance that you can reach by S-Bahn and bus. Plan enough time and rest.
 - Neuschwanstein Castle near Füssen. The journey takes around two hours each way by train and bus. You should reserve tickets for the castle in advance.
 
@@ -153,4 +153,4 @@ Accommodation is among the most expensive in Germany, especially at Oktoberfest 
 
 ### Is Munich suitable for children?
 
-Yes. The German Museum with its hands-on areas, the Hellabrunn Zoo, the Olympic Park and the beer gardens with playgrounds make the city family-friendly. Further tips in the guide [Holiday in Germany with children] (/reisen/urlaub-mit-kindern/). You can find more cities under [City Trips](/themen/staedtereisen/).
+Yes. The German Museum with its hands-on areas, the Hellabrunn Zoo, the Olympic Park and the beer gardens with playgrounds make the city family-friendly. Further tips in the guide [Holiday in Germany with children] (/reisen/urlaub-mit-kindern/). You can find more cities under [City Trips](/reisen/hotel-pension-ferienwohnung/).

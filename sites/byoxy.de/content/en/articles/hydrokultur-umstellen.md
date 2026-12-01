@@ -106,7 +106,7 @@ Only fertilize fully during the growing season from spring to autumn and signifi
 - **Yellow leaves after switching:** Normal for the first few weeks. If they stop, there is often too much water in the container.
 - **Brown leaf tips:** too much fertilizer or accumulated salts. Rinse thoroughly once.
 - **Hanging leaves despite water:** Root damage, usually due to waterlogging. Check roots.
-- **No growth:** too little light or no fertilizer. Hydroponics does not change the fact that plants need enough light. See [Houseplant Light](/ratgeber/licht-fuer-zimmerpflanzen/).
+- **No growth:** too little light or no fertilizer. Hydroponics does not change the fact that plants need enough light. See [Houseplant Light](/ratgeber/zimmerpflanzen-duengen/).
 
 ## Practical example: The office with the thirsty plants
 

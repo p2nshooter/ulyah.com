@@ -61,11 +61,11 @@ Natural juices are another of the great pleasures of the region, with fruits tha
 | camu camu | Amazon | very acidic, rich in vitamin C |
 | Acai | Brazil | earthy; It is mostly taken as frozen pulp |
 
-Order juices with treated water or milk, or in trusted places, and be careful with ice in dubious stalls, as we explain in the guide on [safe street food](/bitacora/comida-callejera-segura/).
+Order juices with treated water or milk, or in trusted places, and be careful with ice in dubious stalls, as we explain in the guide on [safe street food](/bitacora/cacao-y-chocolate/).
 
 ## Coffee and chocolate
 
-Coffee is part of everyday life in much of the region, from Colombian red to Brazilian cafezinho or Mexican café de Olla, and hot chocolate has ancient roots. Both have their own guides: [coffee routes](/bitacora/rutas-del-cafe/) and [cocoa and chocolate](/bitacora/cacao-y-chocolate/).
+Coffee is part of everyday life in much of the region, from Colombian red to Brazilian cafezinho or Mexican café de Olla, and hot chocolate has ancient roots. Both have their own guides: [coffee routes](/bitacora/comida-callejera-segura/) and [cocoa and chocolate](/bitacora/rutas-del-cafe/).
 
 ## Agave drinks: pulque, mezcal and tequila
 
@@ -154,7 +154,7 @@ No. Chicha morada is a non-alcoholic purple corn drink. The one that is fermente
 
 In Peru and Bolivia it is legal and very common. But it can test positive for drugs and should not be taken to other countries.
 
-More guides on cooking and drinks in the [Flavors of travel](/destinos/sabores-del-viaje/) section, such as the one on [traditional markets](/bitacora/mercados-tradicionales/).
+More guides on cooking and drinks in the [Flavors of travel](/bitacora/cacao-y-chocolate/) section, such as the one on [traditional markets](/bitacora/seguridad-en-grandes-ciudades/).
 
 ## In summary
 

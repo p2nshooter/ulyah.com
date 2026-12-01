@@ -81,7 +81,7 @@ On small, smooth surfaces, such as gaskets, silicone or a corner of the ceiling:
 
 **Ceilings:** After cleaning and resolving ventilation, a bathroom paint with an anti-mold additive helps stains take longer to return. More information in the [interior and exterior paints] guide (/articulos/pinturas-interior-y-exterior/).
 
-If the mold covers a large surface, returns in a few days or there are people with asthma or allergies at home, it is advisable to ask for professional help and check for leaks, as we explain in the guide on [humidity in walls](/articulos/humedad-en-paredes-causas-y-soluciones/).
+If the mold covers a large surface, returns in a few days or there are people with asthma or allergies at home, it is advisable to ask for professional help and check for leaks, as we explain in the guide on [humidity in walls](/articulos/pinturas-interior-y-exterior/).
 
 ## Materials that help
 
@@ -95,11 +95,11 @@ Some finishing decisions make the bathroom dry faster and give mold less room to
 
 ## When the problem is a leak
 
-If the stains always appear in the same place, such as the base of the shower wall, the floor next to the shower tray, or the ceiling under another bathroom, there may be a leak and not just condensation. Open joints, lack of waterproofing or a leaking pipe keep the wall wet. The guide to [waterproofing your shower](/articulos/impermeabilizar-la-ducha/) explains how to properly protect it.
+If the stains always appear in the same place, such as the base of the shower wall, the floor next to the shower tray, or the ceiling under another bathroom, there may be a leak and not just condensation. Open joints, lack of waterproofing or a leaking pipe keep the wall wet. The guide to [waterproofing your shower](/articulos/humedad-en-paredes-causas-y-soluciones/) explains how to properly protect it.
 
 ## Safety: gas and carbon monoxide
 
-Gas water heaters, called calefón, terma or boiler depending on the country, should not be installed inside the bathroom. They need air for combustion and a gas outlet to the outside. Poorly located or poorly ventilated equipment can produce carbon monoxide, an odorless, colorless gas that can be deadly. More details in the guide on [extractor hood and gas in the kitchen](/articulos/campana-extractora-y-gas-en-la-cocina/).
+Gas water heaters, called calefón, terma or boiler depending on the country, should not be installed inside the bathroom. They need air for combustion and a gas outlet to the outside. Poorly located or poorly ventilated equipment can produce carbon monoxide, an odorless, colorless gas that can be deadly. More details in the guide on [extractor hood and gas in the kitchen](/articulos/impermeabilizar-la-ducha/).
 
 ## Frequent errors
 
@@ -124,7 +124,7 @@ Not significantly. Some plants tolerate humidity well, but they are not a substi
 
 It can help in unventilated bathrooms, but it is a complementary solution. The effective thing is to extract the steam to the outside.
 
-More guides on these rooms in the [Kitchens and bathrooms](/temas/cocinas-y-banos/) section, such as the [small bathroom](/articulos/bano-pequeno-medidas-y-distribucion/) section.
+More guides on these rooms in the [Kitchens and bathrooms](/articulos/campana-extractora-y-gas-en-la-cocina/) section, such as the [small bathroom](/temas/cocinas-y-banos/) section.
 
 ## In summary
 

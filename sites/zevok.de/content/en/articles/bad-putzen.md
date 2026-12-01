@@ -83,7 +83,7 @@ You don't need ten special cleaners for the bathroom. It is important to disting
 | Toilet cleaner | the inside of the toilet | other surfaces unless the label specifically allows it |
 | scouring milk | robust ceramic, economical | Acrylic, glass, mirrors, chrome, coated surfaces |
 
-Most toilet and limescale cleaners are acidic. You don't need cleaners containing chlorine for normal bathroom cleaning. If you do use one, it should never be mixed with an acidic product, even in the same toilet one after the other. This can produce toxic chlorine gas. Read our [Cleaning Safety](/sicherheit-beim-putzen/) page and keep all cleaners out of the reach of children and pets.
+Most toilet and limescale cleaners are acidic. You don't need cleaners containing chlorine for normal bathroom cleaning. If you do use one, it should never be mixed with an acidic product, even in the same toilet one after the other. This can produce toxic chlorine gas. Read our [Cleaning Safety](/ratgeber/fliesenfugen-reinigen/) page and keep all cleaners out of the reach of children and pets.
 
 ## Small steps for every day
 

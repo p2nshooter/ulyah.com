@@ -61,7 +61,7 @@ For many people, the cell phone is the biggest opponent in their evening routine
 - Set a fixed time from which work emails will no longer be opened.
 - If you like to watch TV in the evening, decide in advance how many episodes there will be and then switch off instead of letting the next one start automatically.
 
-You can find more ideas for calmly using your cell phone and mailbox in the room [Digital Calm](/themen/digitale-ruhe/).
+You can find more ideas for calmly using your cell phone and mailbox in the room [Digital Calm](/ratgeber/kleiderschrank-ausmisten/).
 
 ### 6. Shut down the body
 
@@ -101,8 +101,8 @@ If bedtimes are constantly changing, don't focus on the clock, but rather when y
 
 ## When a routine is not enough
 
-A good evening routine can make many things easier, but it is not a treatment. If you have trouble falling asleep for several weeks or if you repeatedly lie awake for a long time at night, if you are very exhausted during the day despite having enough time in bed, if you snore loudly or if someone has noticed that you are having pauses in your breathing, please talk to your family doctor. This also applies if you are unable to let go of ruminations, worries or depression. We have put together a list of who can help in such cases on the [Help & Contact Points](/hilfe-und-anlaufstellen/) page.
+A good evening routine can make many things easier, but it is not a treatment. If you have trouble falling asleep for several weeks or if you repeatedly lie awake for a long time at night, if you are very exhausted during the day despite having enough time in bed, if you snore loudly or if someone has noticed that you are having pauses in your breathing, please talk to your family doctor. This also applies if you are unable to let go of ruminations, worries or depression. We have put together a list of who can help in such cases on the [Help & Contact Points](/themen/digitale-ruhe/) page.
 
 ## Briefly summarized
 
-An evening routine is a bridge between day and night. It consists of a few, always the same steps: end the day, reset the apartment, prepare for the morning, turn down the screens, shut down the body and set a clear conclusion. Start small, anchor each step to something that is already happening, and allow yourself a minimum version for hard days. You can find further suggestions about strength, breaks and sleep in the room [Time, Energy & Sleep](/themen/zeit-energie-und-schlaf/) and in all [Habits & Routines](/themen/gewohnheiten-und-routinen/).
+An evening routine is a bridge between day and night. It consists of a few, always the same steps: end the day, reset the apartment, prepare for the morning, turn down the screens, shut down the body and set a clear conclusion. Start small, anchor each step to something that is already happening, and allow yourself a minimum version for hard days. You can find further suggestions about strength, breaks and sleep in the room [Time, Energy & Sleep](/hilfe-und-anlaufstellen/) and in all [Habits & Routines](/themen/zeit-energie-und-schlaf/).

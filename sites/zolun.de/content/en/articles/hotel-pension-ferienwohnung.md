@@ -102,7 +102,7 @@ Germany has thousands of campsites, many in beautiful locations on lakes, rivers
 - In high season, popular places are booked up early. Reserve early.
 - Sanitary facilities are shared.
 
-If you don't have your own equipment, you can book rental tents, mobile homes or wooden cabins at many sites, often as glamping with beds and your own terrace. Wild camping is generally not allowed in Germany. More about this in the guide [Camping in Germany](/reisen/camping-in-deutschland/).
+If you don't have your own equipment, you can book rental tents, mobile homes or wooden cabins at many sites, often as glamping with beds and your own terrace. Wild camping is generally not allowed in Germany. More about this in the guide [Camping in Germany](/reisen/staedtewochenende-planen/).
 
 ## Youth hostel and hostel
 
@@ -123,11 +123,11 @@ Youth hostels are no longer just for school classes. Many offer family rooms wit
 
 ## Three examples: which accommodation suits which trip
 
-**A weekend in Hamburg for two:** A hotel or a small guesthouse in a well-connected area is the best choice here. You're only staying for two nights, you want to go out for dinner in the evening and explore the city during the day. A holiday apartment is rarely worth it because of the final cleaning. Ideas for the city in the guide [Discover Hamburg](/reisen/hamburg-entdecken/).
+**A weekend in Hamburg for two:** A hotel or a small guesthouse in a well-connected area is the best choice here. You're only staying for two nights, you want to go out for dinner in the evening and explore the city during the day. A holiday apartment is rarely worth it because of the final cleaning. Ideas for the city in the guide [Discover Hamburg](/reisen/ferienwohnung-buchen/).
 
 **Two weeks on the Baltic Sea with two children:** A holiday apartment or holiday home near the beach offers space, a kitchen for breakfast and dinner and a washing machine for sandy clothes. Alternatively, a farm in the hinterland is a nice choice if you have a car.
 
-**A cycle trip along a river:** Guesthouses and inns that cater to cyclists, with lockable storage for the bikes and a hearty breakfast. Can also be booked for one night and often includes tips for the next stage. More about this in the guide [Bicycle on Vacation](/reisen/fahrrad-im-urlaub/).
+**A cycle trip along a river:** Guesthouses and inns that cater to cyclists, with lockable storage for the bikes and a hearty breakfast. Can also be booked for one night and often includes tips for the next stage. More about this in the guide [Bicycle on Vacation](/reisen/urlaub-mit-kindern/).
 
 ## Travel barrier-free
 
@@ -181,4 +181,4 @@ Often yes. Many guesthouses, holiday apartments and farms also rent directly via
 
 ### Can I take my dog ​​with me?
 
-This depends on the accommodation. Many holiday apartments, guesthouses and campsites allow dogs for a fee, hotels vary. Always ask beforehand. Tips in the guide [Holidays with dogs in Germany] (/reisen/urlaub-mit-hund/). You can find further topics about travel and accommodation under [Travel & Accommodation](/themen/anreise-und-unterkunft/).
+This depends on the accommodation. Many holiday apartments, guesthouses and campsites allow dogs for a fee, hotels vary. Always ask beforehand. Tips in the guide [Holidays with dogs in Germany] (/reisen/urlaub-mit-hund/). You can find further topics about travel and accommodation under [Travel & Accommodation](/reisen/camping-in-deutschland/).

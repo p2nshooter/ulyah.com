@@ -129,4 +129,4 @@ Sowing and planting dates, the varieties, the spacing of the rows and notes on t
 
 ### How do I plan space for flowers and herbs?
 
-Reserve border strips or individual squares for accompanying flowers and herbs right from the start. They attract beneficial insects and make the bed more lively. You can find ideas for this in the guide [Flowers in the vegetable patch](/gartenwissen/blumen-im-gemuesebeet/).
+Reserve border strips or individual squares for accompanying flowers and herbs right from the start. They attract beneficial insects and make the bed more lively. You can find ideas for this in the guide [Flowers in the vegetable patch](/gartenwissen/fruchtfolge-planen/).

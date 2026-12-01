@@ -96,7 +96,7 @@ Pets do not belong on work surfaces or dining tables. Feed them using your own b
 
 In a healthy household this is not necessary in everyday life. Hot water, dish soap, a clean cloth and thorough drying are all you need for the kitchen. The regular use of disinfectants has no demonstrable benefit, can irritate the skin and respiratory tract and pollutes the environment.
 
-Exceptions can make sense if someone in the household suffers from a contagious gastrointestinal disease or is severely immunocompromised. Then talk to your doctor about what measures are necessary. Never mix disinfectants with other cleaners. The rules are on the page [Safety when cleaning](/sicherheit-beim-putzen/).
+Exceptions can make sense if someone in the household suffers from a contagious gastrointestinal disease or is severely immunocompromised. Then talk to your doctor about what measures are necessary. Never mix disinfectants with other cleaners. The rules are on the page [Safety when cleaning](/ratgeber/kuehlschrank-reinigen/).
 
 ## Typical mistakes and how to avoid them
 
@@ -123,7 +123,7 @@ Often yes. The best before date indicates until when an unopened product will at
 
 ### How do I clean wooden spoons and wooden boards?
 
-Rinse thoroughly with hot water and detergent and allow to dry upright. Do not leave it in water and do not put it in the dishwasher. Occasionally care with food-safe oil. You can find further instructions in the [Cleaning the kitchen](/themen/kueche-reinigen/) section.
+Rinse thoroughly with hot water and detergent and allow to dry upright. Do not leave it in water and do not put it in the dishwasher. Occasionally care with food-safe oil. You can find further instructions in the [Cleaning the kitchen](/sicherheit-beim-putzen/) section.
 
 ## Briefly summarized
 

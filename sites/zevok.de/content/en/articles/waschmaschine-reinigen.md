@@ -135,7 +135,7 @@ Gray or greasy stains can come from biofilm in the machine, too much fabric soft
 
 ### When should I call customer service?
 
-If the water does not drain despite the lint filter being clean, the machine is leaking, makes unusual noises or displays error messages that cannot be remedied. Do not open the device yourself. You can find further instructions in the [Laundry & Care](/themen/waesche-und-pflege/) section.
+If the water does not drain despite the lint filter being clean, the machine is leaking, makes unusual noises or displays error messages that cannot be remedied. Do not open the device yourself. You can find further instructions in the [Laundry & Care](/ratgeber/waschmittel-dosieren/) section.
 
 ## Briefly summarized
 

@@ -85,7 +85,7 @@ One exception: you open letters from authorities, courts or with formal delivery
 
 ### Weekly: do, file, throw away
 
-Set aside a fixed quarter to half an hour once a week, for example on Saturday mornings or as part of your [weekly planning](/ratgeber/wochenplanung-und-wochenrueckblick/). Empty the inbox completely:
+Set aside a fixed quarter to half an hour once a week, for example on Saturday mornings or as part of your [weekly planning](/ratgeber/dokumente-digitalisieren/). Empty the inbox completely:
 
 1. **Open everything.** Even the letters you're avoiding. When unopened, they are usually more threatening than their contents.
 2. **Do small things immediately.** What can be done in just a few minutes, a transfer, a short answer, a signature, you do straight away.
@@ -107,7 +107,7 @@ When several adults live together, a few agreements are needed so that the syste
 - **A common scheme:** Everyone uses the same categories, even if individual areas are managed separately.
 - **Separate common and personal:** Rental agreement, household contents insurance and electricity contract belong in the shared file. Work, health and personal accounts have their own register or folder for each person, which can be easily identified by a color.
 - **Clarify responsibilities:** Who empties the inbox, who handles which areas? What is important is not that everything is distributed fairly, but that each person knows what they are responsible for.
-- **Both know the system:** Even if you don't usually bother with paperwork, you should know where the most important documents are. In the event of illness or an accident, it is also worth having your own [emergency folder](/ratgeber/notfallordner-anlegen/) with the most important documents and contact details.
+- **Both know the system:** Even if you don't usually bother with paperwork, you should know where the most important documents are. In the event of illness or an accident, it is also worth having your own [emergency folder](/ratgeber/unterlagen-aufbewahren/) with the most important documents and contact details.
 
 In a shared apartment, a common register for rental agreements, additional costs and joint contracts is often sufficient. Each person does everything else for themselves.
 

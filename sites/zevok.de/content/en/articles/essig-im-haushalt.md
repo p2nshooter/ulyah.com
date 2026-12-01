@@ -81,19 +81,19 @@ The list of places where vinegar has no place is almost as important as the list
 | Enamel | becomes dull with frequent use | mild cleaners, acid only briefly |
 | Coated surfaces, screens | Coating can suffer | Manufacturer's information, soft cloth |
 
-**Washing Machine and Dishwasher:** Vinegar is often recommended as a replacement for fabric softener or rinse aid. Many manufacturers advise against this because the acid can permanently damage seals and hoses. The guides [Cleaning the washing machine](/ratgeber/waschmaschine-reinigen/) and [Cleaning the dishwasher](/ratgeber/spuelmaschine-reinigen/) describe how to care for the devices.
+**Washing Machine and Dishwasher:** Vinegar is often recommended as a replacement for fabric softener or rinse aid. Many manufacturers advise against this because the acid can permanently damage seals and hoses. The guides [Cleaning the washing machine](/ratgeber/kalk-in-der-dusche/) and [Cleaning the dishwasher](/ratgeber/fenster-putzen/) describe how to care for the devices.
 
 **Fully automatic coffee machines:** Vinegar is almost always the wrong choice here. It can damage seals and leave a taste. Use the descaler recommended by the manufacturer.
 
 ## The most important safety rule: never use chlorine
 
-Vinegar should **never** be mixed with cleaners that contain chlorine, including many bleach, disinfectant and mildew cleaners. This produces toxic chlorine gas that severely irritates the eyes and respiratory tract. This also applies if you put the products one after the other in the same toilet or on the same surface. Always rinse thoroughly with water between two products. You can find all the rules on our page [Safety when cleaning](/sicherheit-beim-putzen/).
+Vinegar should **never** be mixed with cleaners that contain chlorine, including many bleach, disinfectant and mildew cleaners. This produces toxic chlorine gas that severely irritates the eyes and respiratory tract. This also applies if you put the products one after the other in the same toilet or on the same surface. Always rinse thoroughly with water between two products. You can find all the rules on our page [Safety when cleaning](/ratgeber/entkalken-wasserkocher-kaffeemaschine/).
 
 Also, don't mix vinegar with baking soda hoping for a particularly strong effect. The two neutralize each other, and what's left is mostly water with a little salt. The resulting gas builds up pressure in a sealed bottle.
 
 ## Vinegar is not a disinfectant
 
-Vinegar can reduce the number of some germs, but it is **not a reliable disinfectant**. Disinfection is rarely necessary for normal households anyway. Thorough cleaning with dishwashing liquid or all-purpose cleaner, drying and changing cloths regularly are usually sufficient. The guide [Kitchen Hygiene](/ratgeber/kuechenhygiene/) tells you how to work hygienically in the kitchen.
+Vinegar can reduce the number of some germs, but it is **not a reliable disinfectant**. Disinfection is rarely necessary for normal households anyway. Thorough cleaning with dishwashing liquid or all-purpose cleaner, drying and changing cloths regularly are usually sufficient. The guide [Kitchen Hygiene](/ratgeber/kuehlschrank-reinigen/) tells you how to work hygienically in the kitchen.
 
 Vinegar is also not a good choice against **mold**, especially on calcareous plaster, where the acid is neutralized by the lime. The background information is explained in the guide [Preventing and removing mold in the bathroom] (/ratgeber/schimmel-im-bad/).
 
@@ -128,9 +128,9 @@ Store both in the original bottle, tightly closed, cool and out of the reach of 
 
 ### Can I use vinegar and citric acid alternately?
 
-Yes, both are acids and get along. However, a mixture does not bring any advantage. You can read about which remedies don't work together and which home remedy tips don't deliver what they promise in the guide [Home Remedy Myths Checked](/ratgeber/hausmittel-mythen/).
+Yes, both are acids and get along. However, a mixture does not bring any advantage. You can read about which remedies don't work together and which home remedy tips don't deliver what they promise in the guide [Home Remedy Myths Checked](/ratgeber/spuelmaschine-reinigen/).
 
-You can find more home remedies and their limitations in the [Home Remedies](/themen/hausmittel/) section, for example in the guide [Soda, Soda and Baking Powder](/ratgeber/natron-soda-backpulver/).
+You can find more home remedies and their limitations in the [Home Remedies](/ratgeber/waschmaschine-reinigen/) section, for example in the guide [Soda, Soda and Baking Powder](/ratgeber/spuelmaschine-reinigen/).
 
 ## Briefly summarized
 

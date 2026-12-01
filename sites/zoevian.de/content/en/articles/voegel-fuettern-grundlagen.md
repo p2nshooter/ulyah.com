@@ -85,7 +85,7 @@ A good feeding place meets several conditions:
 
 1. **Clear view:** The birds must be able to see approaching cats and birds of prey in good time. Do not place the feeder directly in dense bushes where a cat can lurk.
 2. **Cover nearby:** At the same time, there should be a bush or tree about two to three meters away into which the birds can escape in case of danger.
-3. **Cat-safe:** Hang feeders at least 1.5 meters high on a post or branch that no cat can jump onto. A cuff on the post keeps climbers away. More about this in the guide [Cats and birds in the garden](/vogelwissen/katzen-und-voegel-im-garten/).
+3. **Cat-safe:** Hang feeders at least 1.5 meters high on a post or branch that no cat can jump onto. A cuff on the post keeps climbers away. More about this in the guide [Cats and birds in the garden](/vogelwissen/vogelfreundlicher-garten-anlegen/).
 4. **Distance from windows:** Either very close to the window, less than one meter, or more than five meters away. In between, birds gain enough speed when flying up to injure themselves on the window. How to make glass surfaces safer can be found in the guide [Prevent bird strikes on glass panes] (/vogelwissen/vogelschlag-glasscheiben-verhindern/).
 5. **Weather protected:** Lining should not get wet. A roof or a silo helps.
 6. **Several small spots instead of one big one:** This way the birds spread out, fights become less frequent and diseases spread less.
@@ -111,7 +111,7 @@ Only give as much food as the birds will eat in one to two days. If there is sti
 
 ## What you can observe at the feeding station
 
-The feeding station is a small stage. You will observe how a hierarchy is formed: great tits drive away blue tits, nuthatches drive both away, and the great spotted woodpecker has the right of way anyway. You see greenfinches sitting for hours cracking kernels, while titmice quickly grab a kernel and disappear with it. And you get to know species that you would otherwise never have seen so close. The guide [Identifying the most common garden birds] (/vogelwissen/haeufigste-gartenvoegel-erkennen/) offers an identification aid. If you would like to share your observations, you can take part in the “Hour of Winter Birds”, see [Bird Counts to Participate in](/vogelwissen/vogelzaehlung-mitmachen/).
+The feeding station is a small stage. You will observe how a hierarchy is formed: great tits drive away blue tits, nuthatches drive both away, and the great spotted woodpecker has the right of way anyway. You see greenfinches sitting for hours cracking kernels, while titmice quickly grab a kernel and disappear with it. And you get to know species that you would otherwise never have seen so close. The guide [Identifying the most common garden birds] (/vogelwissen/haeufigste-gartenvoegel-erkennen/) offers an identification aid. If you would like to share your observations, you can take part in the “Hour of Winter Birds”, see [Bird Counts to Participate in](/vogelwissen/ganzjahresfuetterung-pro-und-contra/).
 
 ## Frequently asked questions
 

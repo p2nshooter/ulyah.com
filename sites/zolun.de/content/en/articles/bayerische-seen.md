@@ -134,8 +134,8 @@ The lakes of the Franconian Lake District and many smaller, shallow lakes in the
 
 ### Can you visit the Bavarian lakes as a day trip from Munich?
 
-Yes, most of them. Starnberger See, Ammersee, Tegernsee and Chiemsee can be reached by train in one to two hours. Tips for the city itself can be found in the guide [Munich](/reisen/muenchen-staedtereise/).
+Yes, most of them. Starnberger See, Ammersee, Tegernsee and Chiemsee can be reached by train in one to two hours. Tips for the city itself can be found in the guide [Munich](/reisen/beste-reisezeit/).
 
 ### Where is it less crowded on the weekend?
 
-The further away from Munich and the smaller the lake, the quieter it is. During the week, early in the morning and in the evening you can also find quiet places at well-known lakes. The guide [Lake Constance](/reisen/bodensee/) offers a comparison with the largest lake in the south. For more waterfront destinations, see [Lakes & Rivers](/themen/seen-und-fluesse/).
+The further away from Munich and the smaller the lake, the quieter it is. During the week, early in the morning and in the evening you can also find quiet places at well-known lakes. The guide [Lake Constance](/reisen/muenchen-staedtereise/) offers a comparison with the largest lake in the south. For more waterfront destinations, see [Lakes & Rivers](/reisen/bodensee/).

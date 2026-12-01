@@ -126,7 +126,7 @@ In most weddings, yes, unless the bride and groom indicate otherwise or it is a 
 
 Black lace-up shoes, highly polished or patent leather.
 
-More guides on clothing, footwear and accessories in the [Men's style](/es/seccion/estilo-masculino/) section.
+More guides on clothing, footwear and accessories in the [Men's style](/es/relojes-mecanicos/) section.
 
 ## In summary
 

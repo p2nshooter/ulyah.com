@@ -125,4 +125,4 @@ This is strongly discouraged. The current is strong, the river is a busy waterwa
 
 ### Can the Middle Rhine be connected to the Moselle?
 
-Yes. From Koblenz the Moselle valley with wine towns like Cochem leads upstream. The two valleys complement each other well to form a round trip. For more waterfront destinations, see [Lakes & Rivers](/themen/seen-und-fluesse/).
+Yes. From Koblenz the Moselle valley with wine towns like Cochem leads upstream. The two valleys complement each other well to form a round trip. For more waterfront destinations, see [Lakes & Rivers](/reisen/hotel-pension-ferienwohnung/).

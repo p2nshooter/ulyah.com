@@ -80,7 +80,7 @@ In current constructions, a high plinth, a floor raised above the ground or an o
 - **Eaves that protect the walls** from the rain that falls at an angle.
 - **Drainage around the house** and sloping exterior floors.
 
-More details in the guide to [rainwater, gutters and drainage](/articulos/agua-de-lluvia-canaletas-y-drenaje/).
+More details in the guide to [rainwater, gutters and drainage](/articulos/madera-en-casa-especies-y-cuidados/).
 
 ## 7. Moisture and mold
 
@@ -91,7 +91,7 @@ Constant humidity favors mold on walls, closets, clothes and furniture. To contr
 - **Separate furniture** from exterior walls.
 - **If you use air conditioning,** it also reduces the humidity in the air while it operates. Keep doors and windows closed in that room and clean the filters.
 
-The guide on [damp in walls](/articulos/humedad-en-paredes-causas-y-soluciones/) helps identify the origin of stains.
+The guide on [damp in walls](/articulos/agua-de-lluvia-canaletas-y-drenaje/) helps identify the origin of stains.
 
 ## 8. Mosquitoes
 
@@ -121,12 +121,12 @@ In the tropics, the kitchen and laundry are important sources of heat and humidi
 If you already live in a hot house, these are the improvements with the most impact:
 
 1. **Protect the roof** with light color, insulation or a ventilated double roof.
-2. **Shade** windows and exposed walls with awnings, lattices, pergolas or trees. The guide to [pergolas, awnings and shade](/articulos/pergolas-toldos-y-sombra/) offers options.
+2. **Shade** windows and exposed walls with awnings, lattices, pergolas or trees. The guide to [pergolas, awnings and shade](/articulos/humedad-en-paredes-causas-y-soluciones/) offers options.
 3. **Improve ventilation** by opening openings, studs or grilles where possible.
 4. **Install ceiling fans.**
 5. **Place mosquito nets** to be able to leave the windows open.
 
-More strategies in the guide to [cool the house without air conditioning](/articulos/enfriar-la-casa-sin-aire-acondicionado/).
+More strategies in the guide to [cool the house without air conditioning](/articulos/pergolas-toldos-y-sombra/).
 
 ## Frequent errors
 
@@ -151,7 +151,7 @@ In hot climates, high ceilings, around three meters or more, give more air volum
 
 Yes. On ceilings and walls exposed to the sun, light colors reflect more radiation and heat up less.
 
-If you live in the opposite climate, check out the guide on the [high altitude cold climate house](/articulos/casa-para-clima-frio-de-altura/). More ideas in the section [Architecture and houses](/temas/arquitectura-y-casas/).
+If you live in the opposite climate, check out the guide on the [high altitude cold climate house](/articulos/enfriar-la-casa-sin-aire-acondicionado/). More ideas in the section [Architecture and houses](/articulos/casa-para-clima-frio-de-altura/).
 
 ## In summary
 

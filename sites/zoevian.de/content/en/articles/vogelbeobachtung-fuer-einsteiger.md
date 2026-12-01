@@ -137,7 +137,7 @@ Children are often enthusiastic bird watchers. A few tips:
 - **Your own, robust binoculars** in the right size
 - **Easy tasks:** Find five birds that are red or discover the loudest singer
 - **Feeding place at the nursery window**
-- **Build a nesting box** and watch together to see who moves in, see [Build your own nesting box](/vogelwissen/nistkasten-bauen-anleitung/)
+- **Build a nesting box** and watch together to see who moves in, see [Build your own nesting box](/vogelwissen/fernglas-vogelbeobachtung-kaufen/)
 
 ## Security
 

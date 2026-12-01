@@ -75,9 +75,9 @@ For small, superficial infestations on smooth surfaces such as tiles, joints or 
 6. **Disposal:** Place used cloths immediately in a bag, close and dispose of with residual waste.
 7. **Dry and observe:** Allow the area to dry thoroughly and check in the following weeks.
 
-**Chlorine-containing mold removers** bleach the stains so much that they become invisible. However, they irritate the respiratory tract and skin and should never come into contact with acidic cleaners because this produces toxic chlorine gas. If you use them, do so only according to instructions, sparingly and with the window open. All the rules can be found on our page [Safety when cleaning](/sicherheit-beim-putzen/).
+**Chlorine-containing mold removers** bleach the stains so much that they become invisible. However, they irritate the respiratory tract and skin and should never come into contact with acidic cleaners because this produces toxic chlorine gas. If you use them, do so only according to instructions, sparingly and with the window open. All the rules can be found on our page [Safety when cleaning](/ratgeber/waesche-trocknen/).
 
-**Vinegar** is often recommended, but is not very suitable for plaster containing lime because the acid is neutralized by the lime. More about popular but ineffective tips can be found in the guide [Home Remedies Myths Checked](/ratgeber/hausmittel-mythen/).
+**Vinegar** is often recommended, but is not very suitable for plaster containing lime because the acid is neutralized by the lime. More about popular but ineffective tips can be found in the guide [Home Remedies Myths Checked](/sicherheit-beim-putzen/).
 
 ## Mold in the silicone
 
@@ -120,7 +120,7 @@ Mold spores can cause allergies and irritate the respiratory tract, especially i
 
 According to the care label, many shower curtains made of plastic fibers can be put in the washing machine. Wash it there and let it dry spread out. If the stains remain, a new curtain is often the better solution.
 
-You can find further instructions in the [Bath & Toilet](/themen/bad-und-wc/) section and in the guides [Cleaning the bathroom](/ratgeber/bad-putzen/) and [Removing limescale in the shower](/ratgeber/kalk-in-der-dusche/).
+You can find further instructions in the [Bath & Toilet](/ratgeber/hausmittel-mythen/) section and in the guides [Cleaning the bathroom](/ratgeber/fliesenfugen-reinigen/) and [Removing limescale in the shower](/themen/bad-und-wc/).
 
 ## Briefly summarized
 

@@ -104,7 +104,7 @@ More about caring for these materials in the guide [Washing wool, cashmere and s
 - **Open the dryer in good time:** Take out the laundry immediately after the end of the program and fold it flat.
 - **Buy easy-iron fabrics** if you really hate ironing.
 
-More about this in the guide [Drying laundry](/ratgeber/waesche-trocknen/).
+More about this in the guide [Drying laundry](/ratgeber/pflegesymbole/).
 
 ## Security
 
@@ -138,7 +138,7 @@ No. Ironed bed linen feels smoother, but it is not more hygienic if it has been 
 
 ### How do I iron a shirt without an ironing board?
 
-In an emergency, place it on a thick towel on the table that you have previously tested for heat resistance. A steam straightener or iron in the steamy bathroom is an alternative when you're on the go. You can find further instructions in the [Laundry & Care](/themen/waesche-und-pflege/) section.
+In an emergency, place it on a thick towel on the table that you have previously tested for heat resistance. A steam straightener or iron in the steamy bathroom is an alternative when you're on the go. You can find further instructions in the [Laundry & Care](/ratgeber/wolle-und-seide-waschen/) section.
 
 ## Briefly summarized
 

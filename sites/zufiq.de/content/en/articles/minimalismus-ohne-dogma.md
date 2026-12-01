@@ -102,7 +102,7 @@ Decluttering is a start. So that the apartment doesn't slowly fill up again, you
 - **Care for instead of replacing:** What you care for and have repaired stays with you longer and new things come along less often.
 - **Small passages by the way:** If you open a drawer anyway, take out what no longer fits. This way, your “enough” is retained without any major actions.
 
-You can find out how to understand buying impulses in the guide [Avoid impulse purchases] (/ratgeber/spontankaeufe-vermeiden/). And when you buy something new, [Detect Quality](/ratgeber/qualitaet-erkennen/) will help you choose things that will last.
+You can find out how to understand buying impulses in the guide [Avoid impulse purchases] (/ratgeber/spontankaeufe-vermeiden/). And when you buy something new, [Detect Quality](/ratgeber/spontankaeufe-vermeiden/) will help you choose things that will last.
 
 ## When reducing itself becomes stressful
 
@@ -116,7 +116,7 @@ Minimalism is meant to relieve stress. But sometimes it turns into the opposite.
 
 If you find yourself in this, take a break. Leave the apartment as it is for a while and ask yourself what you originally hoped to achieve by downsizing: more peace, more time, more money? Maybe you have already achieved this. Then you can stop optimizing. A full bookshelf or a drawer full of knick-knacks doesn't make you a worse person.
 
-If thoughts of possessing or letting go bother you greatly, either because you can't part with anything or because you have to part with everything, talk to a professional. Anyone who can help can be found at [Help & Contact Points](/hilfe-und-anlaufstellen/).
+If thoughts of possessing or letting go bother you greatly, either because you can't part with anything or because you have to part with everything, talk to a professional. Anyone who can help can be found at [Help & Contact Points](/ratgeber/qualitaet-erkennen/).
 
 ## Typical mistakes and how to avoid them
 
@@ -142,4 +142,4 @@ If you find what you are looking for, cupboards can be closed without effort and
 
 ## Briefly summarized
 
-Minimalism without dogma means: You decide for yourself what is enough. Look at your things one area at a time, ask yourself honest questions, and set boundaries that you can see, like a shelf or a box. When living together, the following applies: start with yourself, decide on things together, and never give away other people's things. In everyday life, “one in, one out”, a waiting list and a critical look at free things help. And if cutting back is causing more stress than relief, it's time for a break. You can find further suggestions in the room [Decluttering & Minimalism](/themen/ausmisten-und-minimalismus/).
+Minimalism without dogma means: You decide for yourself what is enough. Look at your things one area at a time, ask yourself honest questions, and set boundaries that you can see, like a shelf or a box. When living together, the following applies: start with yourself, decide on things together, and never give away other people's things. In everyday life, “one in, one out”, a waiting list and a critical look at free things help. And if cutting back is causing more stress than relief, it's time for a break. You can find further suggestions in the room [Decluttering & Minimalism](/hilfe-und-anlaufstellen/).

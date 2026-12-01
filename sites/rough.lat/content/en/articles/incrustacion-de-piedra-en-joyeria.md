@@ -73,7 +73,7 @@ A very widespread practice, especially in inexpensive pieces, is to fill the gap
 | Touch and temperature | cold and hard | somewhat warmer; the resin scratches more |
 | Price | reflects work hours | much lower |
 
-**Plastics and resins** that imitate turquoise, coral or onyx are also used. The [imitations, doublets and triplets](/es/imitaciones-y-dobletes/) guide explains how to recognize them.
+**Plastics and resins** that imitate turquoise, coral or onyx are also used. The [imitations, doublets and triplets](/es/lapislazuli-chileno/) guide explains how to recognize them.
 
 ## Design an embedded part
 
@@ -85,7 +85,7 @@ If you order a piece with an inlay from a workshop, these decisions greatly chan
 - **The surface:** flat, domed or embossed. Domed surfaces take more hits in the center.
 - **Use:** For an everyday ring, the channel inlay is better, protected by metal walls; For a pendant or earrings, open mosaic is a good option.
 
-If you want to commission your own design, the guide on [bespoke jewelry](/es/joyas-a-medida/) explains how to work with a workshop step by step.
+If you want to commission your own design, the guide on [bespoke jewelry](/es/imitaciones-y-dobletes/) explains how to work with a workshop step by step.
 
 ## What to check when buying
 

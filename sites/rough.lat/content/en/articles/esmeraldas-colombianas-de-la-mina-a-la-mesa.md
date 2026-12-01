@@ -135,7 +135,7 @@ Not for sure. The three-phase inclusions and the chemistry of the stone help, bu
 
 An emerald with a drawing of six dark arms that start from the center, characteristic of some Colombian deposits. They are collector's items.
 
-More guides on crystals and deposits in the [Rough Gems](/es/categoria/gemas-en-bruto/) section, such as [how gems are formed](/es/como-se-forman-las-gemas/).
+More guides on crystals and deposits in the [Rough Gems](/es/oro-responsable-y-trazabilidad/) section, such as [how gems are formed](/es/categoria/gemas-en-bruto/).
 
 ## In summary
 

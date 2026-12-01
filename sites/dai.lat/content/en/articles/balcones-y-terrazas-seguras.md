@@ -100,7 +100,7 @@ A balcony with plants is cooler and more pleasant, but requires some precautions
 - **Place plates under the pots,** but empty them after watering: stagnant water breeds mosquitoes and can drip onto neighbors.
 - **Simple drip irrigation** saves water and prevents spills.
 
-The guide to [indoor plants according to light](/articulos/plantas-de-interior-segun-la-luz/) helps to choose species according to orientation.
+The guide to [indoor plants according to light](/articulos/pergolas-toldos-y-sombra/) helps to choose species according to orientation.
 
 ## Annual Review: A Quick Checklist
 
@@ -115,7 +115,7 @@ Once a year, ideally before the rainy or windy season:
 
 ## Take advantage of the balcony with peace of mind
 
-A secure balcony can become a small garden or outdoor room. Folding furniture, light potted plants, warm lighting and some shade are enough to transform it. The guide to [gain space in a small apartment](/articulos/departamento-pequeno-ganar-espacio/) includes ideas for using it as another room.
+A secure balcony can become a small garden or outdoor room. Folding furniture, light potted plants, warm lighting and some shade are enough to transform it. The guide to [gain space in a small apartment](/articulos/plantas-de-interior-segun-la-luz/) includes ideas for using it as another room.
 
 ## Frequent errors
 
@@ -140,7 +140,7 @@ Only if an engineer confirms that the structure supports the weight of the water
 
 It depends on the building regulations and the law of each country. In many cases, the structure and façade are the responsibility of the community. Inform management as soon as you see signs of deterioration.
 
-More ideas for outdoor spaces in the [Patios and Outdoors](/temas/patios-y-exteriores/) section.
+More ideas for outdoor spaces in the [Patios and Outdoors](/articulos/departamento-pequeno-ganar-espacio/) section.
 
 ## In summary
 

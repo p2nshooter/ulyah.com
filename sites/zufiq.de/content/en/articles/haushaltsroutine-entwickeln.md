@@ -63,13 +63,13 @@ Each of these tasks usually takes twenty to thirty minutes. This is much more pl
 
 Some tasks are less common, but should not be forgotten: cleaning windows, cleaning the oven, wiping out the refrigerator thoroughly, turning the mattress, washing curtains, cleaning drains. For these tasks, it's worth making a simple list that you go through on the first weekend of the month, for example. Just focus on one or two points at a time.
 
-Seasonal tasks such as rearranging clothes between summer and winter, tidying up the balcony or cleaning out the [basement and storage room](/ratgeber/keller-und-abstellraum-ordnen/) fit well into spring and autumn. Put them in your calendar as an appointment so that they don't get lost.
+Seasonal tasks such as rearranging clothes between summer and winter, tidying up the balcony or cleaning out the [basement and storage room](/ratgeber/abendroutine-entwickeln/) fit well into spring and autumn. Put them in your calendar as an appointment so that they don't get lost.
 
 ## Own less, clean less
 
-A household routine is easier the fewer things are lying around. Every decorative figurine needs to be dusted, every pile on the countertop makes wiping difficult, and every item of clothing needs to be washed, dried and put away. If you [clean out](/ratgeber/ausmisten-anfangen/) regularly, you save a lot of work around the house.
+A household routine is easier the fewer things are lying around. Every decorative figurine needs to be dusted, every pile on the countertop makes wiping difficult, and every item of clothing needs to be washed, dried and put away. If you [clean out](/ratgeber/keller-und-abstellraum-ordnen/) regularly, you save a lot of work around the house.
 
-Fixed places are just as important. When every thing has a home, tidying up is quick because you don't have to think about where something belongs. The guide [Fixed places and labeling](/ratgeber/feste-plaetze-und-beschriften/) shows how you can implement this throughout the apartment. The entrance area in particular benefits from this, as described in the guide [Order in the hallway] (/ratgeber/ordnung-im-flur/).
+Fixed places are just as important. When every thing has a home, tidying up is quick because you don't have to think about where something belongs. The guide [Fixed places and labeling](/ratgeber/ausmisten-anfangen/) shows how you can implement this throughout the apartment. The entrance area in particular benefits from this, as described in the guide [Order in the hallway] (/ratgeber/ordnung-im-flur/).
 
 ## Distribute tasks fairly
 
@@ -91,7 +91,7 @@ Even the best routine needs some discipline at the beginning. These tricks make 
 
 - **The Timer.** Set a timer for ten minutes and vacate until it rings. After that you can stop. Often you continue voluntarily because the beginning has been made.
 - **Music or podcast.** A favorite playlist or an exciting podcast makes housework more enjoyable. Some people reserve certain podcasts just for cleaning.
-- **Visible progress.** A simple [habit tracker](/ratgeber/gewohnheits-tracker/) shows how often you've completed the routine. Not letting the chain break is motivating.
+- **Visible progress.** A simple [habit tracker](/ratgeber/feste-plaetze-und-beschriften/) shows how often you've completed the routine. Not letting the chain break is motivating.
 - **The two-minute rule.** Anything that takes less than two minutes is done immediately: hang up the jacket, put the plate in the dishwasher, open the letter and put it away.
 - **Good tools.** A decent mop, a working vacuum cleaner and microfiber cloths make the job quicker and more pleasant. Store the bathroom cleaning supplies directly in the bathroom so that the journey is short.
 
@@ -106,13 +106,13 @@ Set up an emergency routine in advance, such as:
 3. Secure clean laundry for the next few days.
 4. Give the bathroom a quick wipe once a week.
 
-Everything else can wait. This emergency routine prevents the apartment from descending into complete chaos and makes it easier to get back to work when the stressful phase is over. Be gentle with yourself during such times. A routine is a tool, not a yardstick to measure yourself against. The guide [Divide Energy](/ratgeber/energie-einteilen/) explains how to manage your energy well during strenuous phases.
+Everything else can wait. This emergency routine prevents the apartment from descending into complete chaos and makes it easier to get back to work when the stressful phase is over. Be gentle with yourself during such times. A routine is a tool, not a yardstick to measure yourself against. The guide [Divide Energy](/ratgeber/ordnung-im-flur/) explains how to manage your energy well during strenuous phases.
 
 ## Adapt the routine to your life
 
 There is no one correct household routine. Anyone who works shifts needs a different schedule than someone with fixed office hours. Families with small children have different needs than singles in a one-room apartment. Use the examples in this guide as a starting point and modify them until they suit you.
 
-A good rhythm for checking is the [Weekly Review](/ratgeber/wochenplanung-und-wochenrueckblick/). Ask yourself briefly: What tasks did I complete this week? Where does it regularly get stuck? What could I simplify, give away or leave out? With each week your routine gets a little better and a little more natural.
+A good rhythm for checking is the [Weekly Review](/ratgeber/gewohnheits-tracker/). Ask yourself briefly: What tasks did I complete this week? Where does it regularly get stuck? What could I simplify, give away or leave out? With each week your routine gets a little better and a little more natural.
 
 ## Frequently asked questions
 

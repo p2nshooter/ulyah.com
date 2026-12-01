@@ -78,7 +78,7 @@ Two small, olive-green warblers that hardly differ visually, but sing completely
 | behavior | frequently wags its tail | rocks less often |
 | Return | already in March | more likely in April |
 
-**The Key:** Without singing it is difficult to differentiate. Leg color is a clue, but not certain proof. The guide [Learn Bird Sounds](/vogelwissen/vogelstimmen-lernen/) explains how to learn songs.
+**The Key:** Without singing it is difficult to differentiate. Leg color is a clue, but not certain proof. The guide [Learn Bird Sounds](/vogelwissen/haussperling-spatzen-helfen/) explains how to learn songs.
 
 ## 6. Blackcap and Garden Warbler
 
@@ -101,7 +101,7 @@ Three greenish-yellow finches.
 | plumage | olive green, yellow markings on wings and tail | **yellow with dark dashes**, yellow rump | yellow-green, **male with black cap**, yellow wing bars |
 | singing | drawled “dschuuii” | fast, jangly chirping | Chirping with a pressed final tone |
 
-More about this family in the guide [Identifying finches](/vogelwissen/finken-erkennen/).
+More about this family in the guide [Identifying finches](/vogelwissen/kohlmeise-und-blaumeise/).
 
 ## 8. Song thrush and mistle thrush
 
@@ -113,7 +113,7 @@ More about this family in the guide [Identifying finches](/vogelwissen/finken-er
 | flight | straight | wavy, **white underwings** |
 | singing | Motifs **repeated two to three times** | similar to a blackbird, but shorter and more melancholic |
 
-More about this in the guide [Distinguishing throttles](/vogelwissen/drosseln-unterscheiden/).
+More about this in the guide [Distinguishing throttles](/vogelwissen/nistkastentypen-einflugloch/).
 
 ## 9. Wood pigeon, Turkish pigeon, stock pigeon and city pigeon
 
@@ -131,7 +131,7 @@ Three spotted birds on the lawn, causing confusion, especially in summer and aut
 - **Star in winter plumage:** dark with many **light spots**, short tail, pointed beak, runs purposefully.
 - **Song Thrush:** **light belly with dark drops**, warm brown upperside, hops.
 
-**The key:** Bright spots on a dark background mean starling, dark spots on a light background mean song thrush, a reddish-brown overall picture with spots mean young blackbirds. More about the blackbird in the guide [The Blackbird in the Garden](/vogelwissen/amsel-im-garten/).
+**The key:** Bright spots on a dark background mean starling, dark spots on a light background mean song thrush, a reddish-brown overall picture with spots mean young blackbirds. More about the blackbird in the guide [The Blackbird in the Garden](/vogelwissen/vogelstimmen-lernen/).
 
 ## Two bonus pairs for advanced users
 
@@ -141,7 +141,7 @@ Both are small, brown-and-white-flecked birds with a thin, curved beak that clim
 
 ### Sparrowhawk and hawk
 
-Both are birds of prey with short, round wings and long tails that rush through gardens at lightning speed. The sparrowhawk is significantly smaller, about the size of a pigeon in the female and even smaller in the male. The hawk is as big as a buzzard, appears bulkier and has a stronger chest. A bird of prey that hits a tit at the feeder is usually a sparrowhawk. More about this in the guide [Identifying birds of prey](/vogelwissen/greifvoegel-erkennen/).
+Both are birds of prey with short, round wings and long tails that rush through gardens at lightning speed. The sparrowhawk is significantly smaller, about the size of a pigeon in the female and even smaller in the male. The hawk is as big as a buzzard, appears bulkier and has a stronger chest. A bird of prey that hits a tit at the feeder is usually a sparrowhawk. More about this in the guide [Identifying birds of prey](/vogelwissen/finken-erkennen/).
 
 ## Exercise ideas
 

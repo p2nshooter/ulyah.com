@@ -115,7 +115,7 @@ Here's how to deal with it calmly:
 3. **Feel good about passing it on.** Giving away, donating, trading or selling are all legitimate ways. Just make sure that the person giving the gift isn't unhappy about it.
 4. **Share your wishes next time.** If you know what makes you happy, you will give more accurately.
 
-When [decluttering](/ratgeber/ausmisten-anfangen/) you come across old gifts that you keep only out of obligation, ask yourself: Would the person giving the gift want this thing to burden me? In the vast majority of cases the answer is no.
+When [decluttering](/ratgeber/digitale-fotos-ordnen/) you come across old gifts that you keep only out of obligation, ask yourself: Would the person giving the gift want this thing to burden me? In the vast majority of cases the answer is no.
 
 ## Packaging without waste
 

@@ -64,7 +64,7 @@ The guide [wiping the floor] (/ratgeber/boden-wischen/) explains more about the 
 
 **Hand washing robust items:** Socks, tea towels or work gloves made of cotton can be hand washed with soap. Rinse thoroughly to avoid leaving any soap residue in the fibers.
 
-**Wool and silk:** Curd soap is not a good choice for these fibers because of its alkaline effect. A wool or mild detergent will protect them better. More about this in the guide [Washing wool and silk](/ratgeber/wolle-und-seide-waschen/).
+**Wool and silk:** Curd soap is not a good choice for these fibers because of its alkaline effect. A wool or mild detergent will protect them better. More about this in the guide [Washing wool and silk](/ratgeber/boden-wischen/).
 
 ## Make your own detergent from curd soap?
 
@@ -145,9 +145,9 @@ No. Soap cleans, but does not reliably kill mold, and soap residue is even food 
 
 ### Are curd soap and soft soap environmentally friendly?
 
-Soaps are easily biodegradable and often do not contain any fragrances or dyes. As with any cleaner, use sparingly. A comparison with other home remedies can be found in the guide [Home Remedies Myths Checked](/ratgeber/hausmittel-mythen/).
+Soaps are easily biodegradable and often do not contain any fragrances or dyes. As with any cleaner, use sparingly. A comparison with other home remedies can be found in the guide [Home Remedies Myths Checked](/ratgeber/gallseife/).
 
-You can find more home remedies and their limitations in the [Home Remedies](/themen/hausmittel/) and in the guide [Soda, Soda and Baking Powder](/ratgeber/natron-soda-backpulver/).
+You can find more home remedies and their limitations in the [Home Remedies](/ratgeber/wolle-und-seide-waschen/) and in the guide [Soda, Soda and Baking Powder](/ratgeber/waschmittel-dosieren/).
 
 ## Briefly summarized
 

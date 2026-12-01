@@ -85,7 +85,7 @@ If you, as a private individual, commission construction work or other work on a
 
 Getting the deadline right is only half the battle. It is at least as important that you find the papers again. A division into three locations has proven successful:
 
-1. **The document folder for the most important things.** Certificates, certificates, pension certificates and powers of attorney belong together in a folder or folder that is in a safe place. Many people use a fireproof document case for this. This folder is also the core of an [Emergency Folder](/ratgeber/notfallordner-anlegen/).
+1. **The document folder for the most important things.** Certificates, certificates, pension certificates and powers of attorney belong together in a folder or folder that is in a safe place. Many people use a fireproof document case for this. This folder is also the core of an [Emergency Folder](/ratgeber/dokumente-digitalisieren/).
 2. **The folder for ongoing life.** This is where contracts, insurance, tax, banking and housing are located, separated by topic. The guide [filing system for papers] (/ratgeber/ablagesystem-fuer-papiere/) explains how to set it up.
 3. **The archive for completed years.** One box or file folder per year for tax receipts and bank statements, labeled with the year and destruction date. It can be kept in the basement or on the cupboard as long as it stays dry.
 
@@ -124,7 +124,7 @@ So that the pile doesn't build up again, plan a fixed paper hour once a year, fo
 3. Go through the current life folder: canceled contracts go into the archive, new contracts get a register.
 4. Check the document folder: Is everything still up to date, such as copies of ID cards, powers of attorney and contact details?
 
-This lesson combines well with a look at ongoing costs. If you already have account statements in hand, you can quickly see which debits you still need. The guide [Check and cancel subscriptions](/ratgeber/abos-pruefen-und-kuendigen/) shows you how to do this.
+This lesson combines well with a look at ongoing costs. If you already have account statements in hand, you can quickly see which debits you still need. The guide [Check and cancel subscriptions](/ratgeber/notfallordner-anlegen/) shows you how to do this.
 
 ## Frequently asked questions
 

@@ -43,7 +43,7 @@ The Uyuni salt flat, at about 3,650 meters above sea level, is the largest salt 
 
 Many travelers take multi-day 4x4 excursions through southern Lípez, with colorful lagoons, flamingos, geysers and volcanic landscapes, often to the border with Chile to continue towards San Pedro de Atacama. The accommodations along the route are simple and very cold at night.
 
-**Choose the operator well:** ask about the condition of the vehicles, the seat belts, the experience of the drivers, the rest between shifts and if they carry oxygen and a first aid kit. Read recent reviews and be wary of offers that are too cheap. If you cross into Chile, review the guide on [crossing borders by land](/bitacora/cruzar-fronteras-por-tierra/).
+**Choose the operator well:** ask about the condition of the vehicles, the seat belts, the experience of the drivers, the rest between shifts and if they carry oxygen and a first aid kit. Read recent reviews and be wary of offers that are too cheap. If you cross into Chile, review the guide on [crossing borders by land](/bitacora/mal-de-altura-soroche/).
 
 ## Deserts of Peru: Ica, Huacachina and Nazca
 
@@ -94,7 +94,7 @@ Ultraviolet radiation in high-altitude deserts is among the highest in the world
 - **Notify your route** and do not have a phone signal.
 - **Drive during the day:** Livestock, wildlife and potholes are difficult to see at night.
 
-More tips in the guide on [driving in Latin America](/bitacora/conducir-en-america-latina/).
+More tips in the guide on [driving in Latin America](/bitacora/cruzar-fronteras-por-tierra/).
 
 ## Summer rains and flash floods
 
@@ -121,7 +121,7 @@ Deserts seem empty and indestructible, but they are very fragile ecosystems.
 - **Respect sacred sites** and community norms.
 - **Do not disturb the fauna:** vicuñas, flamingos, foxes and vizcachas live at the limit of their resources.
 
-If you are interested in flamingos and other birds of high altitude lagoons, the guide on [bird watching](/bitacora/observacion-de-aves/) will give you ideas.
+If you are interested in flamingos and other birds of high altitude lagoons, the guide on [bird watching](/bitacora/conducir-en-america-latina/) will give you ideas.
 
 ## What to bring
 
@@ -134,7 +134,7 @@ If you are interested in flamingos and other birds of high altitude lagoons, the
 - Warm sleeping bag for multi-day excursions in the highlands.
 - Cash for community tickets and purchases in small towns.
 
-The guide on [luggage for various climates](/bitacora/equipaje-para-climas-variados/) helps you combine these items with the rest of your trip.
+The guide on [luggage for various climates](/bitacora/observacion-de-aves/) helps you combine these items with the rest of your trip.
 
 ## Frequent errors
 
@@ -163,7 +163,7 @@ Like any adventure activity, it has risks. Start on soft dunes, follow the guide
 
 Yes, with precautions: avoid extreme altitude with small children without consulting the pediatrician, protect them from the sun and cold, and carry plenty of water.
 
-More nature guides in the section [Mountains and nature](/destinos/montanas-y-naturaleza/), and to explore the desert coast of Peru and Chile, the guide on the [South American Pacific coast](/bitacora/costa-del-pacifico-sudamericano/).
+More nature guides in the section [Mountains and nature](/bitacora/equipaje-para-climas-variados/), and to explore the desert coast of Peru and Chile, the guide on the [South American Pacific coast](/destinos/montanas-y-naturaleza/).
 
 ## In summary
 

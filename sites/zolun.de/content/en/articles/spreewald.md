@@ -96,7 +96,7 @@ More about holidays and seasons in the guide [Best travel time for a vacation in
 
 ## In the rain
 
-A rainy day in the Spreewald doesn't have to be a wasted day. Boat trips often take place even in light rain; some boats have a roof. There are also museums, the thermal baths in Burg and, in the wider area, a large swimming area under a hall roof. More ideas in the guide [Rainy days on vacation](/reisen/regentage-im-urlaub/).
+A rainy day in the Spreewald doesn't have to be a wasted day. Boat trips often take place even in light rain; some boats have a roof. There are also museums, the thermal baths in Burg and, in the wider area, a large swimming area under a hall roof. More ideas in the guide [Rainy days on vacation](/reisen/hotel-pension-ferienwohnung/).
 
 ## Typical mistakes and how to avoid them
 
@@ -110,7 +110,7 @@ A rainy day in the Spreewald doesn't have to be a wasted day. Boat trips often t
 
 ### Is the Spreewald worth a day trip from Berlin?
 
-Yes. You can get to Lübbenau in an hour by regional train, take a boat trip or a paddling tour and be back in the evening. If you want to get to know the Unterspreewald and the villages, it's better to stay for two or three days. Tips for the capital can be found in the guide [Berlin on the first visit](/reisen/berlin-erster-besuch/).
+Yes. You can get to Lübbenau in an hour by regional train, take a boat trip or a paddling tour and be back in the evening. If you want to get to know the Unterspreewald and the villages, it's better to stay for two or three days. Tips for the capital can be found in the guide [Berlin on the first visit](/reisen/beste-reisezeit/).
 
 ### Is the Spreewald suitable for children?
 
@@ -118,4 +118,4 @@ Very. Children love boat trips, paddling, the open-air museum in Lehde and the w
 
 ### Can you swim in the Spreewald?
 
-Yes, at designated bathing areas and lakes in the area. In many places, swimming is not welcome or permitted in the rivers themselves due to boat traffic and nature conservation. More about swimming in inland waters in the guide [Swimming in lakes and rivers] (/reisen/baden-in-seen-und-fluessen/). For more waterfront destinations, see [Lakes & Rivers](/themen/seen-und-fluesse/).
+Yes, at designated bathing areas and lakes in the area. In many places, swimming is not welcome or permitted in the rivers themselves due to boat traffic and nature conservation. More about swimming in inland waters in the guide [Swimming in lakes and rivers] (/reisen/baden-in-seen-und-fluessen/). For more waterfront destinations, see [Lakes & Rivers](/reisen/regentage-im-urlaub/).

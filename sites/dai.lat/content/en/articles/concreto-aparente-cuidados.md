@@ -75,7 +75,7 @@ Polished concrete floors and concrete countertops are becoming more common. Some
 
 Concrete has a large **thermal mass**: it accumulates heat and releases it slowly. On a roof slab exposed to the tropical sun, this means a hot interior well into the night. The solution is to insulate or shade the roof, as we explain in the [roof thermal insulation] guide (/articulos/aislamiento-termico-del-techo/).
 
-Indoors, concrete surfaces are hard and reflect sound. An environment with concrete walls, ceiling and floor can have a lot of echo. Rugs, curtains, upholstered furniture, bookcases and absorbent panels help balance it out. More ideas in the guide on [acoustic insulation at home](/articulos/aislamiento-acustico-en-casa/).
+Indoors, concrete surfaces are hard and reflect sound. An environment with concrete walls, ceiling and floor can have a lot of echo. Rugs, curtains, upholstered furniture, bookcases and absorbent panels help balance it out. More ideas in the guide on [acoustic insulation at home](/articulos/aislamiento-termico-del-techo/).
 
 ## Cosmetic repairs
 

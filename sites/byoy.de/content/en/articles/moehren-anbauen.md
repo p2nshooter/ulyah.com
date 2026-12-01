@@ -31,7 +31,7 @@ Carrots come in many shapes and colors, and your choice of variety determines wh
 - **Round and short varieties:** good for heavy soils, boxes and containers.
 - **Colored varieties:** In addition to the orange ones, there are yellow, white and purple carrots. The purple ones are not a modern invention: carrots were originally purple or yellow, the orange varieties only emerged later through breeding.
 
-Seed-resistant varieties allow you to grow your own seeds, although they only appear in the second year because carrots are biennial. More about this in the guide [Seed Festival or F1](/gartenwissen/samenfest-oder-f1/).
+Seed-resistant varieties allow you to grow your own seeds, although they only appear in the second year because carrots are biennial. More about this in the guide [Seed Festival or F1](/gartenwissen/fruchtfolge-planen/).
 
 ## Sowing without frustration
 
@@ -43,7 +43,7 @@ Carrots germinate slowly, after two to three weeks or longer depending on the so
 4. **Marking seeds:** Sow a few radishes in the row. They germinate after a few days, show you where the carrot row runs, and are harvested before the carrots need the space.
 5. **Press down and keep moist:** Press the soil lightly and water with a fine spray. A board or fleece on the row keeps the moisture until the first seedlings appear. Check daily and remove the cover immediately if anything appears.
 
-The guide [Direct sowing in the bed](/gartenwissen/direktsaat-im-beet/) describes the technology in more detail.
+The guide [Direct sowing in the bed](/gartenwissen/samenfest-oder-f1/) describes the technology in more detail.
 
 ## Separating: space for beautiful beets
 
@@ -67,7 +67,7 @@ Prevention is particularly helpful against carrot flies:
 - **Airy location:** The carrot fly flies low and avoids windy, open areas.
 - **Sowing date:** Very early and late sowing often avoids the peak flight times of flies.
 - **Crop rotation:** Grow carrots in a different spot every year, as far away as possible from the previous year's bed.
-- **Mixed culture:** The classic combination with onions is intended to confuse the flies with the smell. The effect is not equally strong in every garden, but it doesn't do any harm. More about this in the guide [Mixed Culture](/gartenwissen/mischkultur-gute-und-schlechte-nachbarn/).
+- **Mixed culture:** The classic combination with onions is intended to confuse the flies with the smell. The effect is not equally strong in every garden, but it doesn't do any harm. More about this in the guide [Mixed Culture](/gartenwissen/direktsaat-im-beet/).
 
 ## harvest
 

@@ -119,8 +119,8 @@ A trial weekend at a place nearby will quickly show you what's missing before th
 
 ## Beautiful regions for camping
 
-- **Baltic Sea** with places behind the dunes, for example on Fehmarn or Usedom. More in the guides [Fehmarn](/reisen/fehmarn/) and [Usedom](/reisen/usedom/).
-- **Mecklenburg Lake District** with places right on the water and canoe tours from lake to lake. More in the guide [Mecklenburg Lake District](/reisen/mecklenburgische-seenplatte/).
+- **Baltic Sea** with places behind the dunes, for example on Fehmarn or Usedom. More in the guides [Fehmarn](/reisen/urlaubsbudget-planen/) and [Usedom](/reisen/urlaub-mit-kindern/).
+- **Mecklenburg Lake District** with places right on the water and canoe tours from lake to lake. More in the guide [Mecklenburg Lake District](/reisen/fehmarn/).
 - **Bavarian lakes and foothills of the Alps** with mountain views.
 - **Rivers such as the Moselle, Rhine and Danube** with cycle paths in front of the square.
 
@@ -148,4 +148,4 @@ Yes. Many places in the Alps, the Black Forest and low mountain ranges are open 
 
 ### Can I leave my motorhome on a lake overnight?
 
-Only where it is allowed. Many riverside parking lots expressly prohibit overnight stays. Use RV parks or campsites. You can find further topics about travel and accommodation under [Travel & Accommodation](/themen/anreise-und-unterkunft/).
+Only where it is allowed. Many riverside parking lots expressly prohibit overnight stays. Use RV parks or campsites. You can find further topics about travel and accommodation under [Travel & Accommodation](/reisen/usedom/).

@@ -63,7 +63,7 @@ In a kitchen, an entrance or a heavily used hallway, at least PEI III is recomme
 | Terraces and patios | porcelain tile for exterior, non-slip |
 | Cold areas with frost | very low absorption porcelain |
 
-In small bathrooms, large pieces with few joints help the space appear larger, as we tell in the [small bathroom](/articulos/bano-pequeno-medidas-y-distribucion/) guide.
+In small bathrooms, large pieces with few joints help the space appear larger, as we tell in the [small bathroom](/articulos/pisos-exteriores-antiderrapantes/) guide.
 
 ## Large formats: beautiful, but demanding
 
@@ -80,7 +80,7 @@ Pieces measuring 60 by 120 centimeters or more reduce joints and give a continuo
 - **Adhesive suitable for the material and location:** Porcelain tile, which hardly absorbs water, requires adhesives with better adhesion than a traditional mortar. Flexible adhesives are used outdoors, on underfloor heating or in large formats.
 - **Placement joints:** even if the pieces are ground, it is advisable to leave a minimum joint of a few millimeters. Placing pieces "butt", without a joint, encourages them to lift or break with movements.
 - **Movement joints** on the perimeter and on large surfaces, which absorb expansion.
-- **Suitable Gasket Material:** In showers and kitchens, epoxy gaskets resist water and stains better. We see it in the guide to [waterproofing the shower](/articulos/impermeabilizar-la-ducha/).
+- **Suitable Gasket Material:** In showers and kitchens, epoxy gaskets resist water and stains better. We see it in the guide to [waterproofing the shower](/articulos/bano-pequeno-medidas-y-distribucion/).
 
 ## Placement patterns
 
@@ -144,7 +144,7 @@ It depends on the type of part and the manufacturer's recommendation. In ground 
 
 The most common causes are an unstable base, insufficient adhesive with gaps under the piece, lack of movement joints, and placement without a joint between pieces.
 
-More guides on materials in the [Materials and finishes](/temas/materiales-y-acabados/) section, such as [natural stone at home](/articulos/piedra-natural-en-casa/).
+More guides on materials in the [Materials and finishes](/articulos/impermeabilizar-la-ducha/) section, such as [natural stone at home](/temas/materiales-y-acabados/).
 
 ## In summary
 

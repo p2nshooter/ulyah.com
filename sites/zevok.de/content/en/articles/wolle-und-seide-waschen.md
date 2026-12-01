@@ -139,7 +139,7 @@ Often it is due to detergent residue or water that is too warm, which has roughe
 
 ### Can I wash wool with shampoo?
 
-In an emergency, yes, a mild shampoo without silicones is gentler than a heavy-duty detergent. However, a proper wool detergent is better suited to the fiber. Which detergents are suitable for what can be found in the guide [How to dose detergent correctly] (/ratgeber/waschmittel-dosieren/). You can find further instructions in the [Laundry & Care](/themen/waesche-und-pflege/) section.
+In an emergency, yes, a mild shampoo without silicones is gentler than a heavy-duty detergent. However, a proper wool detergent is better suited to the fiber. Which detergents are suitable for what can be found in the guide [How to dose detergent correctly] (/ratgeber/waschmittel-dosieren/). You can find further instructions in the [Laundry & Care](/ratgeber/pflegesymbole/) section.
 
 ## Briefly summarized
 

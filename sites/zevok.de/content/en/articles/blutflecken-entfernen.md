@@ -100,7 +100,7 @@ When cleaning blood from other people, wear disposable gloves. Wash your hands t
 | Enzymes on wool and silk | Fibers are attacked |
 | Mix different remedies | dangerous reactions possible |
 
-Which means should never come together can be found on the page [Safety when cleaning](/sicherheit-beim-putzen/).
+Which means should never come together can be found on the page [Safety when cleaning](/ratgeber/flecken-entfernen-grundregeln/).
 
 ## Typical mistakes and how to avoid them
 
@@ -122,11 +122,11 @@ If it was washed at a low temperature and not tumble dried, often yes. Soak the 
 
 ### Does vinegar or cola help against blood stains?
 
-Both are often recommended in guides on the Internet, but have no real advantage over cold water with soap. Cola contains sugar and dyes that can stain themselves, and vinegar can change delicate colors. Stick with cold water, gall soap, and enzyme-based detergent. More about this in the guide [Home Remedy Myths Checked](/ratgeber/hausmittel-mythen/).
+Both are often recommended in guides on the Internet, but have no real advantage over cold water with soap. Cola contains sugar and dyes that can stain themselves, and vinegar can change delicate colors. Stick with cold water, gall soap, and enzyme-based detergent. More about this in the guide [Home Remedy Myths Checked](/ratgeber/wolle-und-seide-waschen/).
 
 ### How do I remove period blood from underwear?
 
-Just like other blood stains: rinse immediately with cold water, treat with gall soap or detergent and then wash. For cotton underwear, you can use oxygen bleach for residual shadows if the label allows it. You can find further instructions in the [Remove stains](/themen/flecken-entfernen/) section.
+Just like other blood stains: rinse immediately with cold water, treat with gall soap or detergent and then wash. For cotton underwear, you can use oxygen bleach for residual shadows if the label allows it. You can find further instructions in the [Remove stains](/ratgeber/flecken-teppich-polster/) section.
 
 ## Briefly summarized
 

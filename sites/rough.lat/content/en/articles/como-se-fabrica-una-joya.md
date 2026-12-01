@@ -77,7 +77,7 @@ With the metal piece finished, it is time to place the gems. The **setter** prep
 - **rails** that hold it between two walls;
 - **grains** raised with a graver in the pavé.
 
-It is precision work: a poorly seated stone can come loose, and excessive pressure can break it. The guide on [types of crimping](/es/tipos-de-engaste/) explains the advantages of each one.
+It is precision work: a poorly seated stone can come loose, and excessive pressure can break it. The guide on [types of crimping](/es/plateria-y-filigrana-latinoamericana/) explains the advantages of each one.
 
 ## Sixth stage: finishing
 
@@ -120,7 +120,7 @@ With a 10x magnifying glass you can check:
 - Can it be sized or repaired in the future?
 - What warranty do you offer on manufacturing and setting?
 
-The responses say a lot about the seriousness of the workshop. For the metal and its laws, see the guide on [gold, silver and platinum](/es/oro-plata-y-platino/).
+The responses say a lot about the seriousness of the workshop. For the metal and its laws, see the guide on [gold, silver and platinum](/es/tipos-de-engaste/).
 
 ## Frequently asked questions
 

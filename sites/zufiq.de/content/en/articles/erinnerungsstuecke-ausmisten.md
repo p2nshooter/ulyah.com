@@ -73,7 +73,7 @@ Set a limit for your memories, such as one nice box per person or a specific she
 Letting go doesn't mean the memory disappears. There are many ways to preserve them in a smaller form:
 
 - **Photography:** Take a nice photo of crafts, souvenirs, or large items before giving them away. When collected in a photo book, they hardly take up any space.
-- **Digitize:** Letters, drawings and certificates can be scanned. The guide [Digitizing Documents](/ratgeber/dokumente-digitalisieren/) describes how to do this.
+- **Digitize:** Letters, drawings and certificates can be scanned. The guide [Digitizing Documents](/ratgeber/ausmisten-anfangen/) describes how to do this.
 - **A piece representative:** Keep a single cup from a large service, a favorite piece from your grandfather's collection.
 - **Use instead of hiding:** Beautiful dishes from the heritage belong on the table, not in the box. A piece you use reminds you daily.
 - **Write down stories:** Write a few sentences about special pieces: Where does it come from, who owned it, what is the story behind it? For later generations, this story is often more valuable than the object itself.

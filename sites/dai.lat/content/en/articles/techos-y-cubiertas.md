@@ -49,16 +49,16 @@ In the tropics, the roof is the main source of heat in the house; in cold climat
 
 ## Choose according to climate and location
 
-- **Hot and humid climate:** High, ventilated ceilings, with wide eaves, insulated ceiling and generous gutters. We develop it in the guide on the [house for hot and humid climate](/articulos/casa-para-clima-calido-humedo/).
-- **Cold high altitude climate:** priority to insulation and airtightness, as we explain in the guide on the [house for cold high altitude climate](/articulos/casa-para-clima-frio-de-altura/).
+- **Hot and humid climate:** High, ventilated ceilings, with wide eaves, insulated ceiling and generous gutters. We develop it in the guide on the [house for hot and humid climate](/articulos/aislamiento-termico-del-techo/).
+- **Cold high altitude climate:** priority to insulation and airtightness, as we explain in the guide on the [house for cold high altitude climate](/articulos/casa-para-clima-calido-humedo/).
 - **Very rainy areas:** greater slopes, eaves that protect the walls and oversized drains.
 - **Costa:** materials and fixings resistant to corrosion due to salinity.
-- **Seismic zones:** the lighter the roof, the lower the forces that the earthquake generates on the walls. A heavy tile roof on weak walls is a risk, especially in adobe houses, as we explain in the guide on [adobe and earth construction](/articulos/adobe-y-construccion-con-tierra/).
+- **Seismic zones:** the lighter the roof, the lower the forces that the earthquake generates on the walls. A heavy tile roof on weak walls is a risk, especially in adobe houses, as we explain in the guide on [adobe and earth construction](/articulos/casa-para-clima-frio-de-altura/).
 - **Hurricane Zones:** Calculated anchorages and compliance with local wind regulations.
 
 ## The structure that supports the roof
 
-Sloped roofs are supported on a structure of beams, trusses or trusses and purlins, made of wood or steel. That structure must be sized for the weight of the covering material, rain, wind, and, where applicable, snow or volcanic ash. A wooden structure needs protection against humidity and termites, as we explain in the guide on [wood at home](/articulos/madera-en-casa-especies-y-cuidados/), and a steel structure needs protection against corrosion. Changing a light roof for a heavier one, for example a sheet for a tile, requires first checking that the structure and walls can support it.
+Sloped roofs are supported on a structure of beams, trusses or trusses and purlins, made of wood or steel. That structure must be sized for the weight of the covering material, rain, wind, and, where applicable, snow or volcanic ash. A wooden structure needs protection against humidity and termites, as we explain in the guide on [wood at home](/articulos/adobe-y-construccion-con-tierra/), and a steel structure needs protection against corrosion. Changing a light roof for a heavier one, for example a sheet for a tile, requires first checking that the structure and walls can support it.
 
 ## The flat slab as a roof
 
@@ -67,7 +67,7 @@ In many cities the flat slab is used to hang clothes, place water tanks or grow 
 - **Support the tanks** on beams or structural elements, because water weighs a lot.
 - **Protect the waterproofing** from traffic with appropriate flooring in areas of use.
 - **Keep drains clean,** especially before the rainy season.
-- **If you plan a second floor,** follow the recommendations in the guide on [expanding the house with a second floor](/articulos/ampliar-la-casa-segundo-piso/).
+- **If you plan a second floor,** follow the recommendations in the guide on [expanding the house with a second floor](/articulos/madera-en-casa-especies-y-cuidados/).
 
 ## Maintenance: one review per year
 
@@ -114,7 +114,7 @@ Water usually travels along the ceiling before dripping, so the interior stain m
 
 Most roofs accept them, but the structure, orientation and waterproofing of the fixings must be checked. It is advisable to have it evaluated by a qualified installer.
 
-More guides in the [Architecture and houses](/temas/arquitectura-y-casas/) section, such as the one on [rainwater harvesting](/articulos/captacion-de-agua-de-lluvia/).
+More guides in the [Architecture and houses](/articulos/ampliar-la-casa-segundo-piso/) section, such as the one on [rainwater harvesting](/temas/arquitectura-y-casas/).
 
 ## In summary
 

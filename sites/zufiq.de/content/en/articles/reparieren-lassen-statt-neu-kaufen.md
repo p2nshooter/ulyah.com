@@ -93,7 +93,7 @@ Here's how to prepare well:
 - **Allow time.** On busy days there may be a wait and some repairs may take longer.
 - **Be open to the outcome.** Not every repair will be successful. But even then, you will know afterwards what the problem was and can make a more conscious decision.
 
-You can find addresses via the repair initiative networks on the Internet, on the website of your city or municipality and often on noticeboards in libraries, district centers and church communities. Many repair cafés are also meeting places where you can get to know neighbors, similar to the ideas in the guide [Borrow, share, exchange](/ratgeber/leihen-teilen-tauschen/).
+You can find addresses via the repair initiative networks on the Internet, on the website of your city or municipality and often on noticeboards in libraries, district centers and church communities. Many repair cafés are also meeting places where you can get to know neighbors, similar to the ideas in the guide [Borrow, share, exchange](/ratgeber/unterlagen-aufbewahren/).
 
 ## Repair yourself: start small
 
@@ -116,7 +116,7 @@ There are illustrated step-by-step instructions and videos for many devices onli
 
 To ensure that repairs don't just remain a good intention, a little routine helps. Set up a designated spot at home for “repairs,” such as a basket or box. Anything that needs a little goes there instead of in the trash or back in the closet. Once a month you take an hour and work through the basket or take the items together to the cobbler, the tailor's shop or the repair café.
 
-It is also helpful to think about the future when buying a new one. Ask for spare parts, choose screwed instead of glued products, and consider whether a good quality [used product](/ratgeber/gebraucht-kaufen/) might not be a better choice. And if the impulse comes to replace something immediately, the trick from the guide [Avoid impulse purchases] (/ratgeber/spontankaeufe-vermeiden/) helps: first sleep on it for a night, then decide.
+It is also helpful to think about the future when buying a new one. Ask for spare parts, choose screwed instead of glued products, and consider whether a good quality [used product](/ratgeber/leihen-teilen-tauschen/) might not be a better choice. And if the impulse comes to replace something immediately, the trick from the guide [Avoid impulse purchases] (/ratgeber/spontankaeufe-vermeiden/) helps: first sleep on it for a night, then decide.
 
 ## If a repair is no longer possible
 

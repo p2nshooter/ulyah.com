@@ -73,7 +73,7 @@ Wood provides warmth and is pleasant to work with. Requires periodic oiling with
 
 ## Tile or ceramic
 
-A tile countertop resists heat very well and is economical, but the **joints** accumulate grease and dirt and the surface is not completely flat for kneading. Epoxy joints are more resistant to stains than cement joints. The guide on [ceramic or porcelain tile](/articulos/ceramica-o-porcelanato/) helps you choose pieces.
+A tile countertop resists heat very well and is economical, but the **joints** accumulate grease and dirt and the surface is not completely flat for kneading. Epoxy joints are more resistant to stains than cement joints. The guide on [ceramic or porcelain tile](/articulos/madera-en-casa-especies-y-cuidados/) helps you choose pieces.
 
 ## Details that also matter
 
@@ -122,7 +122,7 @@ A good laminate, properly installed and sealed, can last for many years if prote
 
 It depends on the material. The solid surface and wood are sanded and repaired. The stone can be polished and filled with small chips. Water-swollen laminate usually needs to be replaced.
 
-More guides on these rooms in the [Kitchens and bathrooms](/temas/cocinas-y-banos/) section, such as [kitchen layout](/articulos/distribucion-de-la-cocina/).
+More guides on these rooms in the [Kitchens and bathrooms](/articulos/ceramica-o-porcelanato/) section, such as [kitchen layout](/temas/cocinas-y-banos/).
 
 ## In summary
 

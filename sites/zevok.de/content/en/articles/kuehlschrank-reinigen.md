@@ -116,13 +116,13 @@ The value intended for your device can be found in the operating instructions. F
 
 ### Can I use vinegar to clean?
 
-It is not necessary, dishwashing liquid and warm water remove the usual dirt in the refrigerator. Many manufacturers advise against using acidic cleaners in the interior. Follow your device's operating instructions. And never mix several products: the rules for this are on our page [Safety when cleaning](/sicherheit-beim-putzen/).
+It is not necessary, dishwashing liquid and warm water remove the usual dirt in the refrigerator. Many manufacturers advise against using acidic cleaners in the interior. Follow your device's operating instructions. And never mix several products: the rules for this are on our page [Safety when cleaning](/ratgeber/putzplan-erstellen/).
 
 ### What do I do if a smell remains despite cleaning?
 
 Check the seal, condensation drain and the corners of the door shelves carefully again and leave the switched off device open for a while so that it can air out. If the smell persists, contact the manufacturer's customer service department.
 
-You can find further instructions for the sink, oven and appliances in the [Cleaning the kitchen](/themen/kueche-reinigen/) section, and tips for dishcloths and cutting boards in the [Kitchen hygiene](/ratgeber/kuechenhygiene/) guide.
+You can find further instructions for the sink, oven and appliances in the [Cleaning the kitchen](/ratgeber/natron-soda-backpulver/) section, and tips for dishcloths and cutting boards in the [Kitchen hygiene](/sicherheit-beim-putzen/) guide.
 
 ## Briefly summarized
 

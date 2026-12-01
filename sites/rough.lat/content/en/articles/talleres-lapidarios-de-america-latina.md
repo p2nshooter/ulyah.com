@@ -39,7 +39,7 @@ In the center of Bogotá, next to the places where emeralds are traded, numerous
 
 ## Querétaro and the opal carving
 
-In Querétaro, around San Juan del Río and Tequisquiapan, and in some areas of Jalisco, opal workshops work with a material that requires a lot of experience: you have to know how to read its play of colors, decide whether to face it or cut it as a cabochon and prevent it from cracking. Many workshops preserve quarry pieces, with the opal within its volcanic rock. We see it in the guide on [Mexican fire opal](/es/opalo-de-fuego-mexicano/).
+In Querétaro, around San Juan del Río and Tequisquiapan, and in some areas of Jalisco, opal workshops work with a material that requires a lot of experience: you have to know how to read its play of colors, decide whether to face it or cut it as a cabochon and prevent it from cracking. Many workshops preserve quarry pieces, with the opal within its volcanic rock. We see it in the guide on [Mexican fire opal](/es/la-talla-de-esmeraldas/).
 
 ## Larimar and amber in the Dominican Republic
 
@@ -48,7 +48,7 @@ The Dominican Republic has two materials that identify it:
 - **Larimar:** a blue variety of pectolite that, as a gem, is known almost exclusively in the province of Barahona, in the southwest of the country. Its sky blue with white veins is reminiscent of the Caribbean sea, and is carved into cabochons, beads and silver pieces.
 - **Amber:** the fossil resin from the Northern mountain range, in the north of the country, known for its transparency and, in some pieces, for inclusions of insects or plant remains and for a highly appreciated bluish fluorescence.
 
-Both are worked on in workshops and stores throughout the country. Be wary of very low prices and pieces that are too perfect, because there are imitations of both materials, as we explain in the guide on [imitations and doublets](/es/imitaciones-y-dobletes/).
+Both are worked on in workshops and stores throughout the country. Be wary of very low prices and pieces that are too perfect, because there are imitations of both materials, as we explain in the guide on [imitations and doublets](/es/opalo-de-fuego-mexicano/).
 
 ## Jade in Guatemala
 
@@ -60,17 +60,17 @@ In eastern Bolivia, a mine known as Anahí is the world's main source of ametrin
 
 ## Andean stones: lapis lazuli, rhodochrosite and more
 
-- **Chile:** Lapis lazuli from the Coquimbo region is worked in workshops in Santiago and other cities, along with ornamental stones such as combarbalite. We see it in the guide on [Chilean lapis lazuli](/es/lapislazuli-chileno/).
-- **Argentina:** Catamarca rhodochrosite is transformed into sheets, cabochons and figures. More information in the guide about [Argentine rhodochrosite](/es/rodocrosita-argentina/).
+- **Chile:** Lapis lazuli from the Coquimbo region is worked in workshops in Santiago and other cities, along with ornamental stones such as combarbalite. We see it in the guide on [Chilean lapis lazuli](/es/imitaciones-y-dobletes/).
+- **Argentina:** Catamarca rhodochrosite is transformed into sheets, cabochons and figures. More information in the guide about [Argentine rhodochrosite](/es/lapislazuli-chileno/).
 - **Peru:** In addition to gem carving, the stone sculptures of Huamanga de Ayacucho and the work of stones such as chrysocolla and Andean opals stand out.
 
-Many of these ornamental stones have their own guide at [ornamental stone carvings](/es/tallas-en-piedras-ornamentales/).
+Many of these ornamental stones have their own guide at [ornamental stone carvings](/es/rodocrosita-argentina/).
 
 ## A job that seeks its future
 
 Over the past few decades, a significant portion of the world's colored gems, including many mined in Latin America, have been cut in large centers in Asia, with lower labor costs. This has led, in many cases, to the raw material leaving the region without the added value of the carving remaining in it. At the same time, Latin American carvers have emerged who are committed to quality, signature carvings and custom work, and projects that seek to have more stones carved near where they are extracted.
 
-For the buyer, choosing stones cut in the region, when the quality is comparable, is a way to support that craft. If you are interested in learning, the guide on [learn lapidary safely](/es/aprender-lapidaria-con-seguridad/) explains how to get started, and the one on [signature and modern carvings](/es/tallas-de-autor-y-modernas/) shows where the craft is evolving.
+For the buyer, choosing stones cut in the region, when the quality is comparable, is a way to support that craft. If you are interested in learning, the guide on [learn lapidary safely](/es/tallas-en-piedras-ornamentales/) explains how to get started, and the one on [signature and modern carvings](/es/aprender-lapidaria-con-seguridad/) shows where the craft is evolving.
 
 ## Visit a workshop
 
@@ -88,7 +88,7 @@ Many workshops receive visitors, especially in areas with tourism. To make the e
 - **Ask about the material:** if it is natural, treated, dyed or reconstituted.
 - **Ask for invoice or receipt** with the description of the piece.
 - **Value the workmanship:** A complex carving or a large piece polished without defects takes many hours.
-- **Find out about export** if you buy large pieces or in quantity, as we explain in the guide on [buying raw gems without deception](/es/comprar-gemas-en-bruto-sin-enganos/).
+- **Find out about export** if you buy large pieces or in quantity, as we explain in the guide on [buying raw gems without deception](/es/tallas-de-autor-y-modernas/).
 
 ## Frequent errors
 

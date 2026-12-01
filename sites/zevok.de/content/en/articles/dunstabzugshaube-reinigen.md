@@ -136,7 +136,7 @@ No. Without a grease filter, the grease goes directly into the fan, motor and ex
 
 ### How do I get rid of the sticky layer on top of kitchen cabinets?
 
-This layer is a mixture of grease and dust. A warm cloth with detergent and a little patience will solve it. Then place paper or a wipeable film on the cabinets that you replace regularly. You can find further instructions in the [Cleaning the kitchen](/themen/kueche-reinigen/) section, such as [Hob](/ratgeber/ceranfeld-reinigen/) and [Kitchen hygiene](/ratgeber/kuechenhygiene/).
+This layer is a mixture of grease and dust. A warm cloth with detergent and a little patience will solve it. Then place paper or a wipeable film on the cabinets that you replace regularly. You can find further instructions in the [Cleaning the kitchen](/ratgeber/natron-soda-backpulver/) section, such as [Hob](/themen/kueche-reinigen/) and [Kitchen hygiene](/ratgeber/ceranfeld-reinigen/).
 
 ## Briefly summarized
 

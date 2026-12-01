@@ -89,7 +89,7 @@ Shaving is a small daily aggression for the skin. Prepare your beard well, use s
 - **Excessive alcohol:** dehydrates and can worsen some skin conditions.
 - **Varied diet:** There are no miracle foods, but a balanced diet promotes overall health.
 - **Hygiene of what touches the face:** pillowcases, towels, cell phone screens and helmets.
-- **Clean hands:** touching your face with dirty hands promotes pimples; Hand care is explained in the guide on [hands and nails](/es/manos-y-unas/).
+- **Clean hands:** touching your face with dirty hands promotes pimples; Hand care is explained in the guide on [hands and nails](/es/cuidado-de-la-barba/).
 
 ## When to go to the dermatologist
 
@@ -136,7 +136,7 @@ Yes, with light textures. Oily skin can also be dehydrated.
 
 To start, three: a gentle cleanser, a moisturizer and a sunscreen.
 
-More guides on beard, skin, hair and fragrance in the [Personal Care](/es/seccion/cuidado-personal/) section.
+More guides on beard, skin, hair and fragrance in the [Personal Care](/es/manos-y-unas/) section.
 
 ## In summary
 

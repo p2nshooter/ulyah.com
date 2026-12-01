@@ -55,7 +55,7 @@ The start screen is like the display at the supermarket checkout: whatever is th
 6. **Remove widgets with feeds.** Headlines, photos or posts right on the home screen are little bait.
 7. **Choose a calm background image.** A plain surface is less distracting than a busy photo.
 
-Notifications are a close part of this, because every red number on an icon attracts the eye. A quick first step: turn off the number badges on all time wasters. The guide [Taming Notifications](/ratgeber/benachrichtigungen-zaehmen/) explains how you can generally organize notifications and set up focus times.
+Notifications are a close part of this, because every red number on an icon attracts the eye. A quick first step: turn off the number badges on all time wasters. The guide [Taming Notifications](/ratgeber/schlechte-gewohnheiten-ablegen/) explains how you can generally organize notifications and set up focus times.
 
 ## Install hurdles: app limits, grayscale and more
 
@@ -74,7 +74,7 @@ Colors make icons, photos and videos more attractive. If you set the screen to g
 ### More small hurdles
 
 - **Turn off automatic playback:** Many video and streaming apps can be set so that the next video does not start automatically.
-- **Schedule quiet times:** The Screen Time features can now only allow selected apps at set times. How you can anchor such offline islands in everyday life can be found in [Mobile-free times](/ratgeber/handyfreie-zeiten/).
+- **Schedule quiet times:** The Screen Time features can now only allow selected apps at set times. How you can anchor such offline islands in everyday life can be found in [Mobile-free times](/ratgeber/benachrichtigungen-zaehmen/).
 - **Determine a fixed storage location:** When you're at home, keep your phone in a tray or on a shelf, not in your pocket. Those who have to get up first are less likely to do so out of boredom.
 
 ## Replacement for the empty moments
@@ -109,7 +109,7 @@ At the end, compare not only the minutes, but also how you feel: Do you fall asl
 
 ## If you can't do it alone
 
-Almost everyone uses their cell phone more often than they would like. But if you notice that no matter how hard you try, you can't stop, that your sleep, work or relationships are suffering significantly, or that you become restless when your cell phone is out of reach, talk to someone about it. Addiction counseling centers also provide advice on problematic media use, usually free of charge and confidentially. If you can still help, see [Help & Contact Points](/hilfe-und-anlaufstellen/).
+Almost everyone uses their cell phone more often than they would like. But if you notice that no matter how hard you try, you can't stop, that your sleep, work or relationships are suffering significantly, or that you become restless when your cell phone is out of reach, talk to someone about it. Addiction counseling centers also provide advice on problematic media use, usually free of charge and confidentially. If you can still help, see [Help & Contact Points](/ratgeber/handyfreie-zeiten/).
 
 ## Frequently asked questions
 

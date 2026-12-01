@@ -67,7 +67,7 @@ It is the traditional method for pearls and fine beads. Between account and acco
 - It prevents all the beads from being lost at the same time if the thread breaks;
 - gives the necklace a flexible and elegant drape.
 
-Knotted necklaces should be **renewed** from time to time, especially if they are worn frequently, because the thread stretches and gets dirty. The guide on [natural and cultured pearls](/es/perlas-naturales-y-cultivadas/) explains how to care for pearl necklaces.
+Knotted necklaces should be **renewed** from time to time, especially if they are worn frequently, because the thread stretches and gets dirty. The guide on [natural and cultured pearls](/es/tallas-en-piedras-ornamentales/) explains how to care for pearl necklaces.
 
 ### coated cable
 
@@ -81,7 +81,7 @@ Widely used in bracelets. It is practical, but it stretches and degrades with th
 
 The beads can be assembled with wire bent into links, forming rosaries and bead chains. It is laborious work, but very resistant.
 
-For clasps and lengths, see the guide on [earrings, necklaces and bracelets](/es/aretes-collares-y-pulseras/).
+For clasps and lengths, see the guide on [earrings, necklaces and bracelets](/es/perlas-naturales-y-cultivadas/).
 
 ## Design a bead necklace or bracelet
 
@@ -91,7 +91,7 @@ A beautiful string does not depend only on the quality of each bead, but on how 
 - **The rhythm:** alternating stone beads with small metal or other stone separators gives order to the design and protects the beads from rubbing.
 - **The total weight:** dense stones, such as hematite or some agates, make a long necklace heavy; It is advisable to try it on before finishing it.
 - **The closure:** must be in proportion to the beads and resist their weight.
-- **The length:** think about the neckline and the use, as we explain in the guide on [how to wear jewelry judiciously](/es/como-llevar-joyas-con-criterio/).
+- **The length:** think about the neckline and the use, as we explain in the guide on [how to wear jewelry judiciously](/es/aretes-collares-y-pulseras/).
 
 ## How to recognize a quality account
 
@@ -114,7 +114,7 @@ The world of beads is full of treated or substituted materials:
 - **Glass and plastic** that imitate almost any stone.
 - **Reconstituted stones:** stone powder mixed with resin and molded.
 
-A simple test, if the seller allows it, is to wipe a cotton ball with a little alcohol or acetone on an inconspicuous bead: if it fades, it is dyed. For valuable pieces, a gemologist is better. The [imitations, doublets and triplets](/es/imitaciones-y-dobletes/) guide expands on the methods.
+A simple test, if the seller allows it, is to wipe a cotton ball with a little alcohol or acetone on an inconspicuous bead: if it fades, it is dyed. For valuable pieces, a gemologist is better. The [imitations, doublets and triplets](/es/como-llevar-joyas-con-criterio/) guide expands on the methods.
 
 ## If you want to make your own accounts
 
@@ -125,7 +125,7 @@ Making beads at home is possible, but requires specific equipment and precaution
 - Start with **stones of medium hardness** and without fractures;
 - Consider starting with **factory punched beads** to learn how to thread and design before carving.
 
-The guide to [learning lapidary safely](/es/aprender-lapidaria-con-seguridad/) explains how to set up a safe workspace.
+The guide to [learning lapidary safely](/es/piedras-del-cobre/) explains how to set up a safe workspace.
 
 ## Frequently asked questions
 

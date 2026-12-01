@@ -67,7 +67,7 @@ After a fall or an accident with a car, cats often initially appear uninjured an
 
 ### poisoning
 
-If you suspect poisoning, call the veterinary practice or animal clinic immediately. Take the packaging, plant parts or leftovers with you. Do not induce vomiting or give home remedies such as milk, oil, or salt water. If a substance gets on the fur, such as oil, paint or a cleaning product, prevent the cat from grooming itself by wrapping it in a towel and, after consultation, wash the area with lukewarm water and mild dishwashing liquid. Typical sources of danger are described in [Poisonous plants for cats](/katzenwissen/giftige-pflanzen-fuer-katzen/) and [Poisonous foods for cats](/katzenwissen/giftige-lebensmittel-fuer-katzen/).
+If you suspect poisoning, call the veterinary practice or animal clinic immediately. Take the packaging, plant parts or leftovers with you. Do not induce vomiting or give home remedies such as milk, oil, or salt water. If a substance gets on the fur, such as oil, paint or a cleaning product, prevent the cat from grooming itself by wrapping it in a towel and, after consultation, wash the area with lukewarm water and mild dishwashing liquid. Typical sources of danger are described in [Poisonous plants for cats](/katzenwissen/balkon-katzensicher-machen/) and [Poisonous foods for cats](/katzenwissen/giftige-pflanzen-fuer-katzen/).
 
 ### Heat stroke
 
@@ -91,7 +91,7 @@ During a seizure, the cat twitches uncontrollably, often lies on its side, saliv
 
 ### Urinary retention
 
-A tomcat who repeatedly goes to the toilet, strains and does not urinate is in acute danger to his life. Go to the practice or veterinary clinic immediately, even at night. More about this can be found in [Cat pees in the apartment](/katzenwissen/katze-pinkelt-in-die-wohnung/).
+A tomcat who repeatedly goes to the toilet, strains and does not urinate is in acute danger to his life. Go to the practice or veterinary clinic immediately, even at night. More about this can be found in [Cat pees in the apartment](/katzenwissen/giftige-lebensmittel-fuer-katzen/).
 
 ## Resuscitation: when the heart stops
 
