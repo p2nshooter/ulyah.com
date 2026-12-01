@@ -69,7 +69,23 @@ function icons() {
       { src: "/brand/dawaim/icon-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ];
   }
-  // 1fr (and any future sibling): one square icon declared at both sizes.
+  // Owner, 1 Dec 2026: installable on EVERY device incl. computers — desktop Chrome/Edge pick the icon by its declared
+  // size, so each declared size must be a real file of that size (1fr used one 1254px file declared as 192 and 512).
+  if (TENANT.id === "1fr") {
+    return [
+      { src: "/brand/1fr/icon-192.png", sizes: "192x192", type: "image/png" },
+      { src: "/brand/1fr/icon-512.png", sizes: "512x512", type: "image/png" },
+      { src: "/brand/1fr/icon-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+    ];
+  }
+  if (TENANT.id === "xad") {
+    return [
+      { src: "/brand/xad/icon-192.png", sizes: "192x192", type: "image/png" },
+      { src: "/brand/xad/icon-512.png", sizes: "512x512", type: "image/png" },
+      { src: "/brand/xad/icon-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+    ];
+  }
+  // any future sibling: one square icon declared at both sizes.
   return [
     { src: TENANT.logoIcon, sizes: "192x192", type: "image/png" },
     { src: TENANT.logoIcon, sizes: "512x512", type: "image/png" },
@@ -94,7 +110,11 @@ export function GET(req: NextRequest) {
     start_url: locale === DEFAULT_LOCALE ? "/" : `/${locale}`,
     scope: "/",
     display: "standalone",
-    orientation: "portrait",
+    // Installed as a real app window on computers too (owner, 1 Dec 2026: "bisa di install di perangkat manapun
+    // termasuk di komputer bukan hanya di hp"): no portrait lock (tablets/desktops), standalone window on desktop.
+    display_override: ["standalone", "minimal-ui"],
+    orientation: "any",
+    launch_handler: { client_mode: "navigate-existing" },
     background_color: t.bg,
     theme_color: t.theme,
     icons: icons(),

@@ -99,6 +99,8 @@ export function InstallAppButton({
   const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [installed, setInstalled] = useState(false);
   const [isIOS, setIsIOS] = useState(false);
+  // computer vs phone — the manual hint must match the device (owner, 1 Dec 2026: install on computers too)
+  const [kind, setKind] = useState<"mobile" | "desktop" | "mac-safari" | "firefox">("mobile");
   const [showHint, setShowHint] = useState(false);
   // The page's own locale, the same on the server and in the browser. It used
   // to start as "id" and switch after mount, so every site's server HTML said
@@ -151,6 +153,15 @@ export function InstallAppButton({
     }
 
     setIsIOS(/iphone|ipad|ipod/i.test(navigator.userAgent));
+    {
+      const ua = navigator.userAgent;
+      const mobile = /android|iphone|ipad|ipod|mobile/i.test(ua) || (navigator.maxTouchPoints > 1 && /macintosh/i.test(ua) && "ontouchend" in document);
+      if (!mobile) {
+        if (/firefox\//i.test(ua)) setKind("firefox");
+        else if (/macintosh/i.test(ua) && /safari\//i.test(ua) && !/chrome|chromium|edg\//i.test(ua)) setKind("mac-safari");
+        else setKind("desktop");
+      }
+    }
 
     const onPrompt = (e: Event) => {
       e.preventDefault();
@@ -204,7 +215,15 @@ export function InstallAppButton({
     setShowHint((v) => !v);
   }
 
-  const hintText = isIOS ? t.iosHint : t.manualHint;
+  const hintText = isIOS
+    ? t.iosHint
+    : kind === "desktop"
+      ? t.desktopHint
+      : kind === "mac-safari"
+        ? t.macSafariHint
+        : kind === "firefox"
+          ? t.firefoxHint
+          : t.manualHint;
 
   // Fixed, theme-independent tooltip colors. The old classes used
   // bg-surface + text-text-primary — but in
