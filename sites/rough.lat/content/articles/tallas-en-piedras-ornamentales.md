@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
   - OSHA: Crystalline silica | https://www.osha.gov/silica-crystalline
+image: /img/tallas-en-piedras-ornamentales.webp
+imageAlt: "Tallas en piedras ornamentales: Huamanga, tecali, piedra jabón, obsidiana, combarbalita y más"
 ---
 No todas las piedras que fascinan a los artesanos son gemas transparentes. En América Latina existe una riquísima tradición de tallas en piedras ornamentales: materiales más blandos, opacos o translúcidos que se convierten en figuras, retablos, vasijas, ventanas, máscaras o pequeñas esculturas. Algunas tradiciones vienen de tiempos prehispánicos; otras nacieron en la época colonial; y muchas siguen vivas en talleres familiares de pueblos y ciudades.
 

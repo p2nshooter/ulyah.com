@@ -2,6 +2,8 @@
 slug: rubies-and-sapphires-corundum-its-colors-its-origins-its-treatments
 title: "Rubies and sapphires: corundum, its colors, its origins, its treatments and how to buy it correctly"
 description: "All about corundum: why ruby and sapphire are the same gem, what each color gives, what treatments are common, how synthetics are detected and what to ask for before buying."
+image: /img/rubies-y-zafiros-el-corindon.webp
+imageAlt: "Rubies and sapphires: corundum, its colors, its origins, its treatments and how to buy it correctly"
 ---
 The ruby ​​and the sapphire seem like two different gems, with their own stories, legends and prices. They are actually the same mineral: **corundum**. The only thing that separates them is color. A red corundum is a ruby; a corundum of any other color is a sapphire. This family brings together some of the hardest, most durable and most appreciated gems in the world, ideal for everyday jewelry, and also one of the markets with the most treatments and synthetics, so it is a good idea to know it well before buying.
 

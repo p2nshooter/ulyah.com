@@ -2,6 +2,8 @@
 slug: lapidary-workshops-in-latin-america-where-the-region-s-gems-and
 title: "Lapidary workshops in Latin America: where the region's gems and stones are carved"
 description: "The great lapidary trades of the region: colored gems in Minas Gerais, agates from Soledade, emeralds in Bogotá, opal in Querétaro, Dominican larimar and amber, Guatemalan jade and more."
+image: /img/talleres-lapidarios-de-america-latina.webp
+imageAlt: "Lapidary workshops in Latin America: where the region's gems and stones are carved"
 ---
 The gems of Latin America are not only mined: they are also cut, polished, carved and set in thousands of workshops throughout the region. Some are large companies that export all over the world; Many more are family workshops where the trade is learned by watching the elderly at work. In them, an opaque crystal becomes a shiny gem, a block of agate becomes translucent sheets and a piece of jade becomes a figure that refers to ancient cultures.
 

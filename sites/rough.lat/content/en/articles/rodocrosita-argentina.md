@@ -2,6 +2,8 @@
 slug: argentine-rhodochrosite-the-rosa-del-inca-of-catamarca-from-mine-to
 title: "Argentine Rhodochrosite: the Rosa del Inca of Catamarca, from mine to jewel"
 description: What is rhodochrosite, how the stalactites of the Capillitas mine were formed, why it shows bands, how it is valued, how to distinguish it from rhodonite and imitations and what care it needs.
+image: /img/rodocrosita-argentina.webp
+imageAlt: "Argentine Rhodochrosite: the Rosa del Inca of Catamarca, from mine to jewel"
 ---
 In the mountains of Catamarca, in northwest Argentina, an old copper mine keeps one of the most recognizable mineral treasures in Latin America: rhodochrosite with pink and white bands that, when cut into sheets, show concentric rings like those of a tree or like the petals of an open flower. It is known commercially as Rosa del Inca, and its color, from pale pink to deep raspberry, has made it a symbol of Argentina, which considers it its national stone.
 

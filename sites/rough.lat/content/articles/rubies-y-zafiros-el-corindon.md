@@ -9,6 +9,8 @@ sources:
   - GIA: Ruby care and cleaning guide | https://www.gia.edu/ruby-care-cleaning
   - GIA: Sapphire care and cleaning guide | https://www.gia.edu/sapphire-care-cleaning
   - GIA: July birthstone, ruby | https://www.gia.edu/birthstones/july-birthstones
+image: /img/rubies-y-zafiros-el-corindon.webp
+imageAlt: "Rubíes y zafiros: el corindón, sus colores, sus orígenes, sus tratamientos y cómo comprarlo bien"
 ---
 El rubí y el zafiro parecen dos gemas distintas, con historias, leyendas y precios propios. En realidad son el mismo mineral: el **corindón**. Lo único que los separa es el color. Un corindón rojo es un rubí; un corindón de cualquier otro color es un zafiro. Esta familia reúne algunas de las gemas más duras, duraderas y apreciadas del mundo, ideales para joyas de uso diario, y también uno de los mercados con más tratamientos y sintéticos, por lo que conviene conocerla bien antes de comprar.
 

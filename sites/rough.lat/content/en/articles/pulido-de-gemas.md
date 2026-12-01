@@ -2,6 +2,8 @@
 slug: gem-polishing-abrasives-discs-powders-and-why-each-stone-requires-a
 title: "Gem polishing: abrasives, discs, powders and why each stone requires a different polishing"
 description: "How mirror polishing is achieved on cabochons and facets: sequence of abrasives, discs and powders, common mistakes and the method for quartz, corundum, jade, opal and soft stones."
+image: /img/pulido-de-gemas.webp
+imageAlt: "Gem polishing: abrasives, discs, powders and why each stone requires a different polishing"
 ---
 On a cut gem, polishing is the last thing done and the first thing seen. A good colored stone with a mediocre polish looks dull, dirty or cheap. The same stone, with impeccable polishing, reflects light like a mirror and allows you to see its interior clearly. For the hobbyist who is starting out in lapidary, polishing is also usually the most frustrating stage: scratches that do not disappear, surfaces with "orange peel", facets that become rounded. The good news is that almost all of these problems have a known cause and solution.
 

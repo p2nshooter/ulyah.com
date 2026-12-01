@@ -2,6 +2,8 @@
 slug: giving-jewelry-how-to-get-it-right-at-every-stage-of-life-from
 title: "Giving jewelry: how to get it right at every stage of life, from baptisms to anniversaries"
 description: "How to choose a piece of jewelry to give as a gift: observe the person's style, gifts by stage, safety with babies, fifteen years, weddings and anniversaries, which piece risks the least and what…"
+image: /img/regalar-joyas.webp
+imageAlt: "Giving jewelry: how to get it right at every stage of life, from baptisms to anniversaries"
 ---
 Few things are as exciting as opening a box and finding a jewel designed for you. A piece of jewelry is never worn out or forgotten: it is worn, remembered who gave it, and often ends up being passed on to the next generation. That is why giving jewelry is such a deep-rooted custom in Latin America, linked to the great moments of life, from baptism to the fifteenth birthday, from the engagement to the golden wedding anniversary.
 

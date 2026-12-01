@@ -2,6 +2,8 @@
 slug: jewelry-insurance-and-appraisal-how-to-value-document-and-protect
 title: "Jewelry Insurance and Appraisal: How to Value, Document and Protect Your Valuable Pieces"
 description: What is an appraisal and how it differs from a report, types of value, how to choose an appraiser, insurance options, coverage, underinsurance, how to document jewelry and what to do in case of theft.
+image: /img/seguro-y-tasacion-de-joyas.webp
+imageAlt: "Jewelry Insurance and Appraisal: How to Value, Document and Protect Your Valuable Pieces"
 ---
 Many people discover that their jewelry was not well protected just when they lose it. An engagement ring dropped on the beach, a home stolen, or a suitcase lost on a trip can become a double loss if there is no insurance, if the policy had unknown limits, or if there is no documentation to prove what you had and how much it was worth.
 

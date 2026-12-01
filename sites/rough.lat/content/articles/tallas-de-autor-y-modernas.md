@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA 4Cs: Understanding the 4Cs of diamond quality | https://4cs.gia.edu/en-us/4cs-of-diamond-quality/
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
+image: /img/tallas-de-autor-y-modernas.webp
+imageAlt: "Tallas de autor y modernas: facetas cóncavas, tallas escultóricas, formas libres y cómo valorarlas"
 ---
 Durante siglos, la talla de gemas buscó sobre todo una cosa: devolver la mayor cantidad de luz posible con formas cada vez más precisas. En las últimas décadas, sin embargo, una corriente de talladores empezó a tratar la gema como una pequeña escultura: facetas curvas, ranuras talladas en el reverso, formas libres que siguen el contorno del cristal, combinaciones de varias piedras encajadas como un mosaico. Son las llamadas tallas de autor o tallas de fantasía.
 

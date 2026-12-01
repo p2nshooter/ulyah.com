@@ -2,6 +2,8 @@
 slug: ornamental-stone-carvings-huamanga-tecali-soapstone-obsidian
 title: "Ornamental stone carvings: Huamanga, tecali, soapstone, obsidian, combarbalite and more"
 description: "Stone carving traditions of the region: Huamanga stone, tecali poblano, soapstone, obsidian and combarbalite, how they are carved, how to distinguish them from resin and how to care for them."
+image: /img/tallas-en-piedras-ornamentales.webp
+imageAlt: "Ornamental stone carvings: Huamanga, tecali, soapstone, obsidian, combarbalite and more"
 ---
 Not all stones that fascinate artisans are transparent gems. In Latin America there is a very rich tradition of ornamental stone carvings: softer, opaque or translucent materials that become figures, altarpieces, vessels, windows, masks or small sculptures. Some traditions come from pre-Hispanic times; others were born in the colonial era; and many are still alive in family workshops in towns and cities.
 

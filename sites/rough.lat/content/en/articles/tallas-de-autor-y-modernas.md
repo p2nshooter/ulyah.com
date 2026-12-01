@@ -2,6 +2,8 @@
 slug: signature-and-modern-carvings-concave-facets-sculptural-carvings-free
 title: "Signature and modern carvings: concave facets, sculptural carvings, free forms and how to value them"
 description: "What is a signature carving: concave facets, sculptural carvings and engravings, chessboard, portrait and rose, free forms, intarsia, technology and how to judge, set and value them."
+image: /img/tallas-de-autor-y-modernas.webp
+imageAlt: "Signature and modern carvings: concave facets, sculptural carvings, free forms and how to value them"
 ---
 For centuries, gem cutting sought above all one thing: to return as much light as possible with increasingly precise shapes. In recent decades, however, a trend of cutters began to treat the gem as a small sculpture: curved facets, grooves carved into the reverse, free shapes that follow the contour of the crystal, combinations of several stones fitted together like a mosaic. They are called author's carvings or fantasy carvings.
 

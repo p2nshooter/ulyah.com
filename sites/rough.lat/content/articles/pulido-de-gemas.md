@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - OSHA: Crystalline silica | https://www.osha.gov/silica-crystalline
   - GIA 4Cs: More than the Mohs scale, gem durability | https://4cs.gia.edu/en-us/blog/more-than-mohs-scale-gem-durability/
+image: /img/pulido-de-gemas.webp
+imageAlt: "El pulido de gemas: abrasivos, discos, polvos y por qué cada piedra pide un pulido distinto"
 ---
 En una gema tallada, el pulido es lo último que se hace y lo primero que se ve. Una piedra de buen color con un pulido mediocre parece apagada, sucia o barata. La misma piedra, con un pulido impecable, refleja la luz como un espejo y deja ver su interior con nitidez. Para el aficionado que empieza en la lapidaria, el pulido suele ser también la etapa más frustrante: rayas que no desaparecen, superficies con "piel de naranja", facetas que se redondean. La buena noticia es que casi todos estos problemas tienen causa conocida y solución.
 

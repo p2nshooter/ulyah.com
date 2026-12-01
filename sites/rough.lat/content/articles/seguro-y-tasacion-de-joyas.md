@@ -9,6 +9,8 @@ sources:
   - GIA 4Cs: Jewelry appraisal guide | https://4cs.gia.edu/en-us/blog/appraisal-tips/
   - GIA: Appraisal associations | https://www.gia.edu/library-appraisal-associations
   - GIA 4Cs: Insurance and appraisal | https://4cs.gia.edu/en-us/insurance-and-appraisal/
+image: /img/seguro-y-tasacion-de-joyas.webp
+imageAlt: "Seguro y tasación de joyas: cómo valorar, documentar y proteger tus piezas de valor"
 ---
 Muchas personas descubren que sus joyas no estaban bien protegidas justo cuando las pierden. Un anillo de compromiso que se cae en la playa, un robo en casa o una maleta extraviada en un viaje pueden convertirse en una pérdida doble si no hay seguro, si la póliza tenía límites desconocidos o si no existe documentación para demostrar qué se tenía y cuánto valía.
 
