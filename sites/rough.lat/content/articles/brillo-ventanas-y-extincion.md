@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA 4Cs: Understanding the 4Cs of diamond quality | https://4cs.gia.edu/en-us/4cs-of-diamond-quality/
   - GIA: Natural diamonds buyer's guide | https://www.gia.edu/diamond/buyers-guide
+image: /img/brillo-ventanas-y-extincion.webp
+imageAlt: "Brillo, ventanas y extinción: cómo la talla controla la luz dentro de una gema"
 ---
 Dos gemas del mismo color, el mismo peso y la misma pureza pueden verse completamente distintas. Una parece encendida desde dentro, llena de destellos; la otra se ve apagada, con una zona central lavada por la que se transparenta el fondo o con manchas oscuras que no se van al moverla. La diferencia casi siempre está en la talla, es decir, en cómo las facetas conducen la luz dentro de la piedra.
 

@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
+image: /img/coleccionar-gemas-y-minerales.webp
+imageAlt: "Coleccionar gemas y minerales: qué buscar, cómo catalogar, conservar y recolectar con legalidad"
 ---
 Coleccionar minerales y gemas es asomarse a la historia de la Tierra desde el escritorio de casa. Una drusa de amatista de Uruguay, un cristal de aguamarina de Minas Gerais, una lámina de rodocrosita de Catamarca o una pequeña esmeralda colombiana sobre su matriz de calcita cuentan, cada uno, una historia geológica distinta. Para muchos coleccionistas, la afición empieza con una piedra comprada en un viaje y termina convertida en un conocimiento profundo de la mineralogía.
 

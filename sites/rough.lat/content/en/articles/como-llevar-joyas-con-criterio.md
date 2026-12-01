@@ -2,6 +2,8 @@
 slug: how-to-wear-jewelry-wisely-proportion-combinations-occasions-and
 title: "How to wear jewelry wisely: proportion, combinations, occasions and pieces with meaning"
 description: "Ideas to wear jewelry with your own style: a few well-chosen pieces, proportion, mixing metals, layering, necklines, jewelry depending on the occasion, pieces with meaning and discretion."
+image: /img/como-llevar-joyas-con-criterio.webp
+imageAlt: "How to wear jewelry wisely: proportion, combinations, occasions and pieces with meaning"
 ---
 Wearing jewelry with elegance has nothing to do with how much you have or how much it cost. One person with three well-chosen pieces can look better than another with a full jewelry box, and a simple heirloom ring can say more than a piece of fashion jewelry. The criterion is knowing which pieces go with each moment, how to combine them with each other and with the clothes, and what story you want to tell with them.
 

@@ -2,6 +2,8 @@
 slug: earrings-necklaces-and-bracelets-types-clasps-lengths-chains-and-how
 title: "Earrings, necklaces and bracelets: types, clasps, lengths, chains and how to choose pieces that last"
 description: "Practical guide to choosing earrings, necklaces, chains and bracelets: styles, secure closures, lengths depending on the neckline, types of links, solid or hollow, baths and care so that they do…"
+image: /img/aretes-collares-y-pulseras.webp
+imageAlt: "Earrings, necklaces and bracelets: types, clasps, lengths, chains and how to choose pieces that last"
 ---
 Rings get a lot of the attention in jewelry, but the pieces we use most every day tend to be others: earrings that we don't take off, a thin chain with a pendant, a bracelet that accompanies the watch. They are simpler jewelry in appearance and, however, the ones that are lost, broken or tangled the most. The cause is almost always the same: an inappropriate clasp, a chain that is too thin for the pendant or a poorly chosen length.
 

@@ -2,6 +2,8 @@
 slug: engagement-rings-styles-stones-metals-budget-and-how-to-buy-wisely
 title: "Engagement rings: styles, stones, metals, budget and how to buy wisely"
 description: "How to choose an engagement ring: customs, styles, colored diamond or gem, metal and setting, size without ruining the surprise, budget without myths, documents, rings and care."
+image: /img/anillos-de-compromiso.webp
+imageAlt: "Engagement rings: styles, stones, metals, budget and how to buy wisely"
 ---
 Few pieces of jewelry carry as much meaning as an engagement ring. It is a piece that is often chosen secretly, with nerves and with the intention that it last a lifetime, and that is why it is usually surrounded by doubts: what stone to choose, how much to spend, how to get the size right without ruining the surprise, what metal will resist better or how to combine it later with the wedding ring.
 

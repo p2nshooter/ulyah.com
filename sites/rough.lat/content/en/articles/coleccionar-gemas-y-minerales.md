@@ -2,6 +2,8 @@
 slug: collecting-gems-and-minerals-what-to-look-for-how-to-catalog-preserve
 title: "Collecting gems and minerals: what to look for, how to catalog, preserve and collect legally"
 description: "How to start a mineral or gem collection: types and sizes, what gives value to a specimen, repairs and fakes, labels, conservation, delicate minerals, legality and ethics."
+image: /img/coleccionar-gemas-y-minerales.webp
+imageAlt: "Collecting gems and minerals: what to look for, how to catalog, preserve and collect legally"
 ---
 Collecting minerals and gems is peering into the history of the Earth from your desk at home. An amethyst druse from Uruguay, an aquamarine crystal from Minas Gerais, a sheet of rhodochrosite from Catamarca or a small Colombian emerald on its calcite matrix each tell a different geological story. For many collectors, the hobby begins with a stone purchased on a trip and ends up becoming a deep knowledge of mineralogy.
 

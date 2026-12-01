@@ -2,6 +2,8 @@
 slug: luster-windows-and-extinction-how-cut-controls-light-within-a-gem
 title: "Luster, windows and extinction: how cut controls light within a gem"
 description: What happens to light inside a gem, the refractive index and critical angle, brilliance, fire and scintillation, why windows and dark areas appear, the bow tie effect and how to evaluate it.
+image: /img/brillo-ventanas-y-extincion.webp
+imageAlt: "Luster, windows and extinction: how cut controls light within a gem"
 ---
 Two gems of the same color, the same weight and the same purity can look completely different. One seems lit from within, full of sparkles; the other looks dull, with a washed central area through which the background shows through or with dark spots that do not go away when moved. The difference is almost always in the cut, that is, in how the facets guide light into the stone.
 

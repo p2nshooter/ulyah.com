@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA: Ruby buyer's guide | https://www.gia.edu/ruby/buyers-guide
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
+image: /img/calidad-de-las-gemas-de-color.webp
+imageAlt: "Cómo se juzga la calidad de una gema de color: matiz, tono, saturación, pureza y talla"
 ---
 Para los diamantes existe un sistema de clasificación muy difundido, con letras para el color y siglas para la pureza. Para las gemas de color, como rubíes, zafiros, esmeraldas, turmalinas o aguamarinas, no hay una escala única que todo el mundo use de la misma manera. Cada laboratorio, cada comerciante y cada mercado tienen sus propias referencias, y eso desconcierta a muchos compradores.
 

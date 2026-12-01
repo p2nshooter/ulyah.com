@@ -2,6 +2,8 @@
 slug: how-to-judge-the-quality-of-a-colored-gem-hue-tone-saturation-purity
 title: "How to judge the quality of a colored gem: hue, tone, saturation, purity and cut"
 description: "How to value rubies, sapphires, emeralds and other colored gems: color in three dimensions, light, types of purity, cut, weight, origin, treatments and how to look at a stone."
+image: /img/calidad-de-las-gemas-de-color.webp
+imageAlt: "How to judge the quality of a colored gem: hue, tone, saturation, purity and cut"
 ---
 For diamonds there is a widespread classification system, with letters for color and acronyms for purity. For colored gemstones, such as rubies, sapphires, emeralds, tourmalines or aquamarines, there is no single scale that everyone uses in the same way. Each laboratory, each merchant and each market has its own references, and that confuses many buyers.
 

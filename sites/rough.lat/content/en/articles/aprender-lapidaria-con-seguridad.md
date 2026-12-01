@@ -2,6 +2,8 @@
 slug: learn-lapidary-safely-from-the-first-cabochon-to-the-faceted-without
 title: "Learn lapidary safely: from the first cabochon to the faceted, without putting your health at risk"
 description: "How to get started in lapidary: basic equipment, the risk of silica dust, toxic minerals, machines, water and electricity, personal protection, a first cabochon step by step and where to learn."
+image: /img/aprender-lapidaria-con-seguridad.webp
+imageAlt: "Learn lapidary safely: from the first cabochon to the faceted, without putting your health at risk"
 ---
 Turning a piece of agate into a sparkling cabochon or a fragment of quartz into a faceted gem is an engaging experience. Lapidary combines patience, precision, knowledge of materials and enormous satisfaction when seeing the shine appear after hours of work. More and more people in Latin America are approaching this profession as a hobby, through clubs, shared workshops or courses.
 

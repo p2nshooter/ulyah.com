@@ -9,6 +9,8 @@ sources:
   - GIA 4Cs: Understanding the 4Cs of diamond quality | https://4cs.gia.edu/en-us/4cs-of-diamond-quality/
   - GIA: Natural diamonds buyer's guide | https://www.gia.edu/diamond/buyers-guide
   - GIA 4Cs: How to protect your diamond engagement ring | https://4cs.gia.edu/en-us/blog/how-to-protect-your-diamond-engagement-ring/
+image: /img/anillos-de-compromiso.webp
+imageAlt: "Anillos de compromiso: estilos, piedras, metales, presupuesto y cómo comprar con criterio"
 ---
 Pocas joyas cargan tanto significado como un anillo de compromiso. Es una pieza que se elige, a menudo, en secreto, con nervios y con la intención de que dure toda la vida, y por eso suele rodearse de dudas: qué piedra elegir, cuánto gastar, cómo acertar con la talla sin arruinar la sorpresa, qué metal resistirá mejor o cómo combinarlo después con la argolla de matrimonio.
 

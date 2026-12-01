@@ -2,6 +2,8 @@
 slug: wedding-rings-profiles-widths-metals-finishes-engravings-and-how-to
 title: "Wedding rings: profiles, widths, metals, finishes, engravings and how to combine them with the engagement ring"
 description: "How to choose wedding rings or rings: flat profile, half-round or comfort, width, metal, finish, engraving, rings with stones and how to make them fit with the engagement ring."
+image: /img/alianzas-de-matrimonio.webp
+imageAlt: "Wedding rings: profiles, widths, metals, finishes, engravings and how to combine them with the engagement ring"
 ---
 The wedding ring is, for many people, the jewel they wear the most years. It is used every day, at work, at home, on vacation, for decades. Therefore, more than a matter of fashion, choosing it is a practical decision: it has to be comfortable, withstand wear, combine with the engagement ring if there is one and be liked in twenty years as much as on the wedding day.
 

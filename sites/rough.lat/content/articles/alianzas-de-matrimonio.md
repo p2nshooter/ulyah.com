@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - ISO 8653:2016, Jewellery, ring-sizes: definition, measurement and designation | https://www.iso.org/standard/65408.html
+image: /img/alianzas-de-matrimonio.webp
+imageAlt: "Alianzas de matrimonio: perfiles, anchos, metales, acabados, grabados y cómo combinarlas con el anillo de compromiso"
 ---
 La alianza de matrimonio es, para muchas personas, la joya que más años se lleva puesta. Se usa todos los días, en el trabajo, en casa, en vacaciones, durante décadas. Por eso, más que una cuestión de moda, elegirla es una decisión práctica: tiene que ser cómoda, resistir el uso, combinar con el anillo de compromiso si lo hay y gustar dentro de veinte años tanto como el día de la boda.
 
