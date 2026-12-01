@@ -2,6 +2,8 @@
 slug: gems-from-minas-gerais-pegmatites-aquamarine-and-imperial-topaz
 title: "Gems from Minas Gerais: pegmatites, aquamarine and imperial topaz"
 description: "Why Minas Gerais is one of the great gemological territories in the world: pegmatites, aquamarines and the beryl family, the imperial topaz of Ouro Preto, blue topaz and how to buy."
+image: /img/gemas-de-minas-gerais-topacio-y-aguamarina.webp
+imageAlt: "Gems from Minas Gerais: pegmatites, aquamarine and imperial topaz"
 ---
 The name says it all: Minas Gerais, "general mines." This state in southeastern Brazil experienced a gold rush in the 18th century that built baroque cities like Ouro Preto, and shortly after a diamond rush around Diamantina. But his wealth did not end there. Under its hills hide thousands of pegmatites, giant crystal rocks that have given the world aquamarines, topaz, tourmalines, morganites and other gems in quantities and sizes that few regions can match.
 

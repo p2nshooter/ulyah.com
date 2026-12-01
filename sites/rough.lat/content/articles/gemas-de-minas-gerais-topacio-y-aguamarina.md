@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
+image: /img/gemas-de-minas-gerais-topacio-y-aguamarina.webp
+imageAlt: "Gemas de Minas Gerais: pegmatitas, aguamarina y topacio imperial"
 ---
 El nombre lo dice todo: Minas Gerais, "minas generales". Este estado del sudeste de Brasil vivió en el siglo dieciocho una fiebre del oro que levantó ciudades barrocas como Ouro Preto, y poco después una fiebre de los diamantes en torno a Diamantina. Pero su riqueza no terminó ahí. Bajo sus colinas se esconden miles de pegmatitas, rocas de cristales gigantes que han dado al mundo aguamarinas, topacios, turmalinas, morganitas y otras gemas en cantidades y tamaños que pocas regiones pueden igualar.
 

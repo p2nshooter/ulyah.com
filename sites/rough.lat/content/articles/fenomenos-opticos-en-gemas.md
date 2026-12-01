@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA Gems & Gemology: Guide to phenomenal gems | https://www.gia.edu/gems-gemology-summary-guide-to-phenomenal-gems
   - GIA: Opal | https://www.gia.edu/opal/gem-research
+image: /img/fenomenos-opticos-en-gemas.webp
+imageAlt: "Fenómenos ópticos en gemas: estrellas, ojos de gato, piedra de luna, juego de color, labradorescencia y más"
 ---
 Algunas gemas no se valoran solo por su color o su transparencia, sino por algo que parece moverse dentro de ellas: una estrella que se desliza sobre la superficie, una banda de luz que se abre y se cierra como el ojo de un gato, un resplandor azulado que flota bajo la piel de la piedra o un mosaico de colores que cambia a cada giro. Son los **fenómenos ópticos**, efectos producidos por la estructura interna del mineral, por inclusiones diminutas o por capas microscópicas que interfieren con la luz.
 

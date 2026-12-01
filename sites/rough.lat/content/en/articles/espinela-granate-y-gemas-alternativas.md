@@ -2,6 +2,8 @@
 slug: spinel-garnet-zircon-and-other-alternative-gems-beauty-and-durability
 title: "Spinel, garnet, zircon and other alternative gems: beauty and durability beyond the classics"
 description: "What gems can replace ruby, sapphire or emerald without giving up color or resistance: spinel, the garnet family, zircon, chrysoberyl and others, with their advantages and care."
+image: /img/espinela-granate-y-gemas-alternativas.webp
+imageAlt: "Spinel, garnet, zircon and other alternative gems: beauty and durability beyond the classics"
 ---
 When someone thinks of a colored gemstone, three names almost always come up: ruby, sapphire, and emerald. They are magnificent stones, but they are not the only ones, and many times they are not the best option for a specific budget, for an active lifestyle or for those who prefer an untreated stone. There is a group of less famous gems that offer rich colors, good resistance and, in many cases, a fascinating history. Some were confused for centuries with the rubies of royal crowns.
 

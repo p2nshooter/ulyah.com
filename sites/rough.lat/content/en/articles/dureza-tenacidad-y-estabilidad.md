@@ -2,6 +2,8 @@
 slug: hardness-tenacity-and-stability-which-gems-withstand-daily-use-and
 title: "Hardness, tenacity and stability: which gems withstand daily use and which need care"
 description: The Mohs scale, why hardness is not the same as shock resistance, exfoliation, stability to light, heat and chemicals, and a table to choose the right gem for each piece of jewelry.
+image: /img/dureza-tenacidad-y-estabilidad.webp
+imageAlt: "Hardness, tenacity and stability: which gems withstand daily use and which need care"
 ---
 "Diamond is the hardest thing there is" is a phrase that almost everyone has heard. And it is true, but incomplete: a diamond can chip with a sharp blow against the edge of a table, while a piece of jade, much less hard, resists impacts that would break many other gems. An emerald can crack in a sudden change in temperature, an opal can crack if it dries too much, and a pearl can lose its shine due to perfume.
 

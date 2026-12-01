@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
   - GIA Gems & Gemology: Guide to phenomenal gems | https://www.gia.edu/gems-gemology-summary-guide-to-phenomenal-gems
+image: /img/fotografiar-joyas-y-gemas.webp
+imageAlt: "Cómo fotografiar joyas y gemas: luz, fondo, enfoque, color fiel y fotos útiles para el seguro, la venta o la colección"
 ---
 Fotografiar una joya parece sencillo hasta que se intenta. El metal refleja todo lo que tiene alrededor, incluido el teléfono y la persona que dispara; los diamantes se ven grises o con manchas negras; las gemas de color cambian de tono según la luz; y la pieza, tan pequeña, nunca queda enfocada entera. Sin embargo, una buena foto es útil por muchos motivos: para un inventario de seguro, para vender una pieza, para compartir una colección de minerales o simplemente para recordar una joya familiar.
 

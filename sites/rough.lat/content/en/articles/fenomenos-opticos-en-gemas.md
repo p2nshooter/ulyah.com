@@ -2,6 +2,8 @@
 slug: optical-phenomena-in-gems-stars-cat-s-eyes-moonstone-play-of-color
 title: "Optical phenomena in gems: stars, cat's eyes, moonstone, play of color, labradorescence and more"
 description: "What causes the star of a sapphire, the band of a cat's eye, the blue glow of a moonstone or the sparkle of an opal, how these gems are cut and how to recognize their imitations."
+image: /img/fenomenos-opticos-en-gemas.webp
+imageAlt: "Optical phenomena in gems: stars, cat's eyes, moonstone, play of color, labradorescence and more"
 ---
 Some gems are valued not just for their color or transparency, but for something that seems to move within them: a star that slides over the surface, a band of light that opens and closes like a cat's eye, a bluish glow that floats under the stone's skin, or a mosaic of colors that changes with each turn. They are **optical phenomena**, effects produced by the internal structure of the mineral, by tiny inclusions or by microscopic layers that interfere with light.
 

@@ -2,6 +2,8 @@
 slug: colombian-emeralds-from-the-mine-to-the-merchant-s-table
 title: "Colombian emeralds: from the mine to the merchant's table"
 description: The mines of Muzo, Chivor and Coscuez, the unique formation of the Colombian emerald, its inclusions, the mills, how the quality is judged, the oil, the cut and how to buy wisely.
+image: /img/esmeraldas-colombianas-de-la-mina-a-la-mesa.webp
+imageAlt: "Colombian emeralds: from the mine to the merchant's table"
 ---
 Few stones are as linked to a country as the emerald is to Colombia. For centuries, the mountains of Boyacá and Cundinamarca have produced some of the most prized emeralds in the world, an intense and luminous green that merchants recognize at first sight. They traveled on galleons to Seville, adorned jewels of Mughal emperors in India and European crowns, and today they continue to arrive every day on the streets of downtown Bogotá, where they are negotiated on white papers with a magnifying glass in hand.
 

@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA Gems & Gemology: Guide to phenomenal gems | https://www.gia.edu/gems-gemology-summary-guide-to-phenomenal-gems
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
+image: /img/gemas-que-cambian-de-color.webp
+imageAlt: "Gemas que cambian de color: alejandrita, zafiros, granates y otras piedras que se transforman con la luz"
 ---
 Hay pocas experiencias tan sorprendentes en gemología como ver una piedra verde junto a una ventana y, minutos después, encontrarla roja bajo la luz de una lámpara. No es un truco ni un tratamiento: algunas gemas cambian de color de forma natural según la luz que las ilumina. La más famosa es la alejandrita, pero no es la única. Zafiros, granates, espinelas y otras piedras pueden mostrar el mismo fenómeno, con matices muy distintos.
 

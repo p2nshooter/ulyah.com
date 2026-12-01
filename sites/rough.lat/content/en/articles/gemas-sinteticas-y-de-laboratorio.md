@@ -2,6 +2,8 @@
 slug: synthetic-and-laboratory-gems-how-they-are-made-how-they-are
 title: "Synthetic and laboratory gems: how they are made, how they are recognized and when they make sense"
 description: What is a synthetic gem and how it differs from an imitation, how rubies, emeralds and laboratory diamonds are made, how they are recognized, what names to use and their resale value.
+image: /img/gemas-sinteticas-y-de-laboratorio.webp
+imageAlt: "Synthetic and laboratory gems: how they are made, how they are recognized and when they make sense"
 ---
 A lab-created ruby ​​has the same chemical composition, crystal structure, and hardness as a natural ruby. At first glance, even an experienced jeweler cannot distinguish them with certainty. The same happens with emeralds, sapphires, alexandrines or laboratory diamonds, which in recent years have gained an important place in jewelry stores around the world, including in Latin America.
 

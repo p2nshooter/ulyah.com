@@ -2,6 +2,8 @@
 slug: gems-that-change-color-alexandrite-sapphires-garnets-and-other-stones
 title: "Gems that change color: alexandrite, sapphires, garnets and other stones that transform with light"
 description: Why some gems change color between daylight and warm light, which stones do it, how the change is measured, how to spot imitations, and how to check before buying.
+image: /img/gemas-que-cambian-de-color.webp
+imageAlt: "Gems that change color: alexandrite, sapphires, garnets and other stones that transform with light"
 ---
 There are few experiences as surprising in gemology as seeing a green stone next to a window and, minutes later, finding it red under the light of a lamp. It's neither a trick nor a treatment: some gems naturally change color depending on the light that shines on them. The most famous is alexandrite, but it is not the only one. Sapphires, garnets, spinels and other stones can show the same phenomenon, with very different nuances.
 

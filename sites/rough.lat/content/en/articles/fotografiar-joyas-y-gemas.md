@@ -2,6 +2,8 @@
 slug: how-to-photograph-jewelry-and-gems-light-background-focus-true-color
 title: "How to Photograph Jewelry and Gems: Light, Background, Focus, True Color, and Useful Photos for Insurance, Sale, or Collection"
 description: "Practical guide to taking honest and beautiful photos of jewelry, gems and minerals with a phone or camera: diffuse lighting, backgrounds, focus, color, video, trick-free editing and inventory photos."
+image: /img/fotografiar-joyas-y-gemas.webp
+imageAlt: "How to Photograph Jewelry and Gems: Light, Background, Focus, True Color, and Useful Photos for Insurance, Sale, or Collection"
 ---
 Photographing a piece of jewelry seems simple until you try. Metal reflects everything around it, including the phone and the person shooting; diamonds appear gray or with black spots; Color gems change tone depending on the light; and the piece, so small, is never fully focused. However, a good photo is useful for many reasons: for an insurance inventory, to sell a piece, to share a mineral collection or simply to remember a family jewel.
 

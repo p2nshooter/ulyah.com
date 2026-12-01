@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - Federal Trade Commission: The many facets of advertising diamonds with clarity | https://www.ftc.gov/business-guidance/blog/2019/05/many-facets-advertising-diamonds-clarity
+image: /img/gemas-sinteticas-y-de-laboratorio.webp
+imageAlt: "Gemas sintéticas y de laboratorio: cómo se fabrican, cómo se reconocen y cuándo tienen sentido"
 ---
 Un rubí creado en un laboratorio tiene la misma composición química, la misma estructura cristalina y la misma dureza que un rubí natural. A simple vista, ni un joyero experimentado puede distinguirlos con seguridad. Lo mismo ocurre con las esmeraldas, los zafiros, las alejandrinas o los diamantes de laboratorio, que en los últimos años han ganado un lugar importante en las joyerías de todo el mundo, también en América Latina.
 

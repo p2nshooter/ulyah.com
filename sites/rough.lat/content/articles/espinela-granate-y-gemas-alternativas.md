@@ -8,6 +8,8 @@ change: Fuentes añadidas y guía revisada con ellas
 sources:
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
   - GIA 4Cs: More than the Mohs scale, gem durability | https://4cs.gia.edu/en-us/blog/more-than-mohs-scale-gem-durability/
+image: /img/espinela-granate-y-gemas-alternativas.webp
+imageAlt: "Espinela, granate, circón y otras gemas alternativas: belleza y durabilidad más allá de las clásicas"
 ---
 Cuando alguien piensa en una gema de color, casi siempre aparecen tres nombres: rubí, zafiro y esmeralda. Son piedras magníficas, pero no son las únicas, y muchas veces no son la mejor opción para un presupuesto concreto, para un estilo de vida activo o para quien prefiere una piedra sin tratamientos. Existe un grupo de gemas menos famosas que ofrecen colores intensos, buena resistencia y, en muchos casos, una historia fascinante. Algunas fueron confundidas durante siglos con los rubíes de las coronas reales.
 
