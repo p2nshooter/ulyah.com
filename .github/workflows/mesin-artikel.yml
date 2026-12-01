@@ -1,36 +1,72 @@
-name: Mesin artikel (jatah gratis Workers AI)
+name: Mesin artikel v2 (500/situs, foto, edisi Inggris)
 
-# Pemilik, 1 Des 2026: „jalankan engine pembuat artikel yang sempat tertunda“ · „jangan make engine yang make biaya,
-# inget dan kunci perintah ini, cari yang gratisan aja, pake layanan CF yang gratisan, ukur berapa lama“.
-# Hanya jatah GRATIS Workers AI (≤ 9.000 dari 10.000 neuron/hari per akun, dibaca dari GraphQL sebelum & selama jalan).
-# Artikel baru masuk lewat PR (gerbang check.mjs + CI), lalu digabung; terbit satu per hari per situs.
+# Pemilik, 1 Des 2026: „500 artikel berkualitas tinggi di setiap website nya … setiap artikel punya gambar … 2 bahasa …
+# pakai AI berbayar saja di akun lama … langsung terupload ke setiap website nya ketika setiap artikel selesai di buat dan
+# artikel di pindahkan ke R2“. Akun baru: jatah gratis saja. Akun lama: berbayar dengan batas harian BATAS_LAMA neuron
+# (pemakaian NYATA seluruh akun, GraphQL). Satu job per 2 situs; tiap job mengirim ke main per beberapa artikel dan memicu
+# deploy-sites.yml untuk situsnya. push ke cabang kerja = uji v2 (2 artikel, tidak disimpan ke git).
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "ukur (uji kecepatan, tidak menyimpan) atau jalan"
+        description: "jalan atau uji"
         default: jalan
       situs:
         description: "batasi ke situs (koma), kosong = semua"
         default: ""
+      batas_lama:
+        description: "batas neuron/hari akun lama (berbayar; 1.000.000 ≈ $11)"
+        default: "2000000"
+      menit:
+        description: "menit kerja per job"
+        default: "330"
   push:
     branches: [claude/audit-repo-pending-tasks-em7a63]
-    paths: ['sites/_engine/mesin-artikel.mjs', '.github/workflows/mesin-artikel.yml']
+    paths: ['sites/_engine/mesin-artikel.mjs', 'sites/_engine/r2-gambar.mjs', '.github/workflows/mesin-artikel.yml']
   schedule:
-    - cron: '41 0 * * *' # sesudah jatah gratis harian Workers AI direset (00.00 UTC)
+    - cron: '41 0,6,12,18 * * *'
 
 permissions:
   contents: write
-  pull-requests: write
+  actions: write
 
 concurrency:
   group: mesin-artikel
   cancel-in-progress: false
 
 jobs:
-  artikel:
+  rencana:
+    if: github.event_name != 'push' && inputs.mode != 'uji'
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    outputs:
+      grup: ${{ steps.g.outputs.grup }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: g
+        env:
+          IN_SITUS: ${{ inputs.situs || '' }}
+        run: |
+          grup=$(IN_SITUS="$IN_SITUS" node -e '
+            const fs = require("fs");
+            const pilih = (process.env.IN_SITUS || "").split(",").map((s) => s.trim()).filter(Boolean);
+            const s = fs.readdirSync("sites").filter((d) => fs.existsSync(`sites/${d}/site.json`) && (!pilih.length || pilih.includes(d)));
+            const g = []; for (let i = 0; i < s.length; i += 2) g.push(s.slice(i, i + 2).join(","));
+            process.stdout.write(JSON.stringify(g));')
+          echo "grup=$grup" >> "$GITHUB_OUTPUT"; echo "Grup: $grup"
+
+  artikel:
+    needs: rencana
+    if: needs.rencana.outputs.grup != '[]' && github.event_name != 'push' && inputs.mode != 'uji'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 13
+      matrix:
+        situs: ${{ fromJson(needs.rencana.outputs.grup) }}
+    name: ${{ matrix.situs }}
     env:
       AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
@@ -38,45 +74,46 @@ jobs:
       AI_LAMA_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID }}
       AI_LAMA_API_KEY: ${{ secrets.CF_LAMA_API_KEY }}
       AI_LAMA_EMAIL: ${{ secrets.CF_LAMA_EMAIL }}
-      SITUS: ${{ inputs.situs || '' }}
-      # uji model di akun lama (AI berbayar diizinkan pemilik 1 Des 2026 untuk artikel; biaya uji ±$0,06)
-      AKUN_UKUR: lama
-      MODEL_UKUR: '@cf/meta/llama-3.3-70b-instruct-fp8-fast,@cf/openai/gpt-oss-120b,@cf/mistralai/mistral-small-3.1-24b-instruct'
-      MENIT: '170'
+      R2_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+      R2_API_KEY: ${{ secrets.CF_LAMA_API_KEY || secrets.CLOUDFLARE_API_KEY }}
+      R2_EMAIL: ${{ secrets.CF_LAMA_EMAIL || secrets.CLOUDFLARE_EMAIL }}
+      BATAS_LAMA: ${{ inputs.batas_lama || '2000000' }}
+      TARGET_ARTIKEL: '500'
+      MENIT: ${{ inputs.menit || '330' }}
+      KIRIM_TIAP: '8'
+      SITUS: ${{ matrix.situs }}
+      SHARP_DIR: /tmp/sharp
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - uses: actions/checkout@v4
-        if: github.event_name == 'push'
-        with:
-          path: mesin-baru
+          fetch-depth: 50
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Ukur kecepatan di jatah gratis (tanpa menyimpan)
-        if: github.event_name == 'push' || inputs.mode == 'ukur'
-        run: node "$( [ -d mesin-baru ] && echo mesin-baru || echo . )/sites/_engine/mesin-artikel.mjs" --ukur
-      - name: Buat artikel dalam jatah gratis
-        if: github.event_name != 'push' && inputs.mode != 'ukur'
+      - run: mkdir -p /tmp/sharp && cd /tmp/sharp && npm init -y >/dev/null && npm i sharp@0.35.5 --no-audit --no-fund --silent
+      - name: Buat, terjemahkan, beri foto, kirim
         run: node sites/_engine/mesin-artikel.mjs
-      - name: PR + gerbang mutu + gabung
-        if: github.event_name != 'push' && inputs.mode != 'ukur'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -eu
-          [ -n "$(git status --porcelain sites)" ] || { echo "tidak ada artikel baru"; exit 0; }
-          for s in $(git status --porcelain sites | awk '{print $2}' | cut -d/ -f2 | sort -u); do node sites/_engine/check.mjs "$s" || echo "::warning::check.mjs $s belum lulus"; done
-          b="mesin-artikel/$(date -u +%Y%m%d-%H%M)"
-          git config user.name "axto-mesin-artikel"; git config user.email "mesin-artikel@users.noreply.github.com"
-          git checkout -b "$b"; git add sites; git commit -qm "Mesin artikel: $(git status --porcelain | wc -l) artikel baru (jatah gratis Workers AI)"
-          git push -q origin "$b"
-          n=$(gh api repos/${{ github.repository }}/pulls -X POST -f title="Mesin artikel $(date -u +%F): artikel baru (gratis)" -f head="$b" -f base=main -f body="Dibuat mesin artikel dalam jatah gratis Workers AI (tanpa biaya). Terbit satu per hari per situs." --jq .number)
-          sha=$(git rev-parse HEAD)
-          for i in $(seq 1 60); do
-            st=$(gh api "repos/${{ github.repository }}/commits/$sha/check-runs?per_page=100" --jq '[.check_runs[] | select(.name!="artikel")] | if length==0 then "none" elif any(.status!="completed") then "pending" elif all(.conclusion=="success" or .conclusion=="skipped" or .conclusion=="neutral") then "ok" else "fail" end')
-            [ "$st" = pending ] || { [ "$st" = none ] && [ $i -lt 4 ] && { sleep 30; continue; }; break; }
-            sleep 30
-          done
-          if [ "$st" = ok ] || [ "$st" = none ]; then gh api -X PUT repos/${{ github.repository }}/pulls/$n/merge -f merge_method=squash >/dev/null && echo "PR #$n digabung"; else echo "::warning::PR #$n CI=$st — tidak digabung otomatis"; fi
+
+  uji:
+    if: github.event_name == 'push' || inputs.mode == 'uji'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      AI_LAMA_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID }}
+      AI_LAMA_API_KEY: ${{ secrets.CF_LAMA_API_KEY }}
+      AI_LAMA_EMAIL: ${{ secrets.CF_LAMA_EMAIL }}
+      R2_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+      R2_API_KEY: ${{ secrets.CF_LAMA_API_KEY || secrets.CLOUDFLARE_API_KEY }}
+      R2_EMAIL: ${{ secrets.CF_LAMA_EMAIL || secrets.CLOUDFLARE_EMAIL }}
+      BATAS_LAMA: '2000000'
+      AKUN_UJI: lama
+      SHARP_DIR: /tmp/sharp
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: mkdir -p /tmp/sharp && cd /tmp/sharp && npm init -y >/dev/null && npm i sharp@0.35.5 --no-audit --no-fund --silent
+      - run: node sites/_engine/mesin-artikel.mjs --uji
