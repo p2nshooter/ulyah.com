@@ -41,7 +41,10 @@ CF yang gratisan“ · „jgn sampe ada tagihan di akun CF yang baru“.
 - New Cloudflare account: no bill at all — stay inside the free tiers (Workers 100k requests/day, R2 10 GB + 1M class A +
   10M class B per month, KV 1k writes/day, D1 never).
 - State the free-tier time cost (how long it takes) instead of buying speed.
-- Pengecualian (pemilik, 1 Des 2026, sesudah kunci di atas): „pakai AI berbayar saja di akun lama“ untuk mesin artikel
-  (`sites/_engine/mesin-artikel.mjs`: 500 artikel/situs, foto, edisi Inggris) dan mutu AdSense. Hanya Workers AI akun
-  LAMA, dengan batas harian `BATAS_LAMA` yang dicek dari pemakaian NYATA (GraphQL) sebelum setiap artikel; akun baru
-  tetap jatah gratis saja. Biaya dan waktunya dilaporkan ke pemilik.
+- Mesin artikel (`sites/_engine/mesin-artikel.mjs`, hanya untuk situs artikel di `sites/`, bukan ulyah.com atau situs
+  islami): GRATIS SAJA (pemilik, 2 Des 2026: „Mesin artikel pakai api key gratis yg ada atau di CF yg baru, tp pastikan
+  mengikuti aturan gratisnya, bergantian aja klo api key yg satu habis tokonya di lanjut api key lainya, coba di kumpulin
+  semua api key, save di R2 CF baru, dan sambung semuanya api key nya“). Izin AI berbayar akun lama (1 Des) dicabut.
+  Teks lewat kolam kunci gratis bergantian (`sites/_engine/kolam-ai.mjs`: Groq, OpenRouter `:free`, NVIDIA NIM, Gemini,
+  GitHub Models); kunci terenkripsi di R2 privat akun baru `ulyah-kunci/kolam.json` (`kolam-ai.yml`). Foto lewat jatah
+  gratis Workers AI kedua akun, dipotong ke 9.000 neuron/akun/hari dari pemakaian NYATA.

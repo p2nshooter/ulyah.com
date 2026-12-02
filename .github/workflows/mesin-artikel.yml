@@ -1,10 +1,12 @@
 name: Mesin artikel v2 (500/situs, foto, edisi Inggris)
 
 # Pemilik, 1 Des 2026: „500 artikel berkualitas tinggi di setiap website nya … setiap artikel punya gambar … 2 bahasa …
-# pakai AI berbayar saja di akun lama … langsung terupload ke setiap website nya ketika setiap artikel selesai di buat dan
-# artikel di pindahkan ke R2“. Akun baru: jatah gratis saja. Akun lama: berbayar dengan batas harian BATAS_LAMA neuron
-# (pemakaian NYATA seluruh akun, GraphQL). Satu job per 2 situs; tiap job mengirim ke main per beberapa artikel dan memicu
-# deploy-sites.yml untuk situsnya. push ke cabang kerja = uji v2 (2 artikel, tidak disimpan ke git).
+# langsung terupload ke setiap website nya“ · 2 Des 2026: „Mesin artikel pakai api key gratis yg ada atau di CF yg baru, tp
+# pastikan mengikuti aturan gratisnya, bergantian aja klo api key yg satu habis tokonya di lanjut api key lainya … save di
+# R2 CF baru, dan sambung semuanya api key nya“. GRATIS SAJA: teks lewat kolam kunci gratis bergantian (R2 privat akun
+# baru ulyah-kunci/kolam.json, kolam-ai.yml), foto lewat jatah gratis Workers AI kedua akun (maks. 9.000 neuron/akun/hari,
+# pemakaian NYATA GraphQL). Satu job per 2 situs; tiap job mengirim ke main per beberapa artikel dan memicu deploy-sites.yml
+# untuk situsnya. push ke cabang kerja = uji v2 (2 artikel, tidak disimpan ke git).
 on:
   workflow_dispatch:
     inputs:
@@ -15,16 +17,16 @@ on:
         description: "batasi ke situs (koma), kosong = semua"
         default: ""
       batas_lama:
-        description: "batas neuron/hari akun lama (berbayar; 1.000.000 ≈ $11)"
-        default: "2000000"
+        description: "batas neuron/hari akun lama — jatah gratis, dipotong ke 9000"
+        default: "9000"
       menit:
         description: "menit kerja per job"
         default: "330"
   push:
     branches: [claude/audit-repo-pending-tasks-em7a63]
-    paths: ['sites/_engine/mesin-artikel.mjs', 'sites/_engine/r2-gambar.mjs', '.github/workflows/mesin-artikel.yml']
+    paths: ['sites/_engine/mesin-artikel.mjs', 'sites/_engine/r2-gambar.mjs', 'sites/_engine/kolam-ai.mjs', '.github/workflows/mesin-artikel.yml']
   schedule:
-    - cron: '41 0,6,12,18 * * *'
+    - cron: '41 * * * *' # tiap jam (gratis; concurrency mencegah tumpang-tindih) — kuota tiap kunci pulih bergiliran
 
 permissions:
   contents: write
@@ -67,6 +69,10 @@ jobs:
       matrix:
         situs: ${{ fromJson(needs.rencana.outputs.grup) }}
     name: ${{ matrix.situs }}
+    permissions:
+      contents: write
+      actions: write
+      models: read # GitHub Models (tier gratis) sebagai salah satu kunci di kolam
     env:
       AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
@@ -77,7 +83,13 @@ jobs:
       R2_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
       R2_API_KEY: ${{ secrets.CF_LAMA_API_KEY || secrets.CLOUDFLARE_API_KEY }}
       R2_EMAIL: ${{ secrets.CF_LAMA_EMAIL || secrets.CLOUDFLARE_EMAIL }}
-      BATAS_LAMA: ${{ inputs.batas_lama || '2000000' }}
+      BATAS_LAMA: ${{ inputs.batas_lama || '9000' }}
+      KEY_ENCRYPTION_SECRET: ${{ secrets.KEY_ENCRYPTION_SECRET }}
+      KOLAM_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      KOLAM_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      KOLAM_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      KOLAM_BUCKET: ulyah-kunci
+      GITHUB_TOKEN: ${{ github.token }}
       TARGET_ARTIKEL: '500'
       MENIT: ${{ inputs.menit || '330' }}
       KIRIM_TIAP: '8'
@@ -100,6 +112,9 @@ jobs:
     if: github.event_name == 'push' || inputs.mode == 'uji'
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    permissions:
+      contents: read
+      models: read
     env:
       AI_LAMA_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID }}
       AI_LAMA_API_KEY: ${{ secrets.CF_LAMA_API_KEY }}
@@ -107,8 +122,14 @@ jobs:
       R2_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
       R2_API_KEY: ${{ secrets.CF_LAMA_API_KEY || secrets.CLOUDFLARE_API_KEY }}
       R2_EMAIL: ${{ secrets.CF_LAMA_EMAIL || secrets.CLOUDFLARE_EMAIL }}
-      BATAS_LAMA: '2000000'
+      BATAS_LAMA: '9000'
       AKUN_UJI: lama
+      KEY_ENCRYPTION_SECRET: ${{ secrets.KEY_ENCRYPTION_SECRET }}
+      KOLAM_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      KOLAM_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      KOLAM_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      KOLAM_BUCKET: ulyah-kunci
+      GITHUB_TOKEN: ${{ github.token }}
       SHARP_DIR: /tmp/sharp
     steps:
       - uses: actions/checkout@v7
