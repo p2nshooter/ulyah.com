@@ -7,9 +7,12 @@
  * artikel selesai di buat dan artikel di pindahkan ke R2 CF yang baru secara otomatis“ · „minta worker AI yang ada di akun
  * lama agar seluruh website artikel memiliki kualitas yang di harapkan adsense“.
  *
- * - Akun BARU: hanya jatah gratis (BATAS_NEURON, bawaan 9.000 dari 10.000/hari) — tidak pernah ada tagihan di akun baru.
- *   Akun LAMA: Workers AI berbayar atas perintah pemilik di atas, dengan batas harian BATAS_LAMA neuron (pemakaian NYATA
- *   seluruh akun hari ini dari GraphQL `aiInferenceAdaptiveGroups` + perkiraan putaran ini); 0 = akun lama tidak dipakai.
+ * - GRATIS SAJA (pemilik, 2 Des 2026: „Mesin artikel pakai api key gratis yg ada atau di CF yg baru, tp pastikan mengikuti
+ *   aturan gratisnya, bergantian aja klo api key yg satu habis … kumpulin semua api key, save di R2 CF baru, dan sambung
+ *   semuanya“): teks lewat kolam kunci gratis (kolam-ai.mjs — Groq, OpenRouter :free, NVIDIA NIM, Gemini, GitHub Models,
+ *   bergantian; kunci di R2 privat akun baru), foto lewat Workers AI. Kedua akun Cloudflare hanya memakai jatah gratis
+ *   harian (maks. 9.000 dari 10.000 neuron, pemakaian NYATA dari GraphQL `aiInferenceAdaptiveGroups` + perkiraan putaran
+ *   ini) — angka lebih besar dari luar dipotong ke 9.000, jadi tidak pernah ada tagihan AI.
  * - Per artikel: rencana → isi panjang (≥ 1.500 kata, Jerman ≥ 1.350) → edisi Inggris lengkap (situs berbahasa lain) →
  *   foto FLUX (webp 1200×675) → tulis berkas + salinan di R2 (`ulyah-media/situs/<domain>/…`) → dikirim ke main per
  *   KIRIM_TIAP artikel dan deploy-sites.yml dipicu untuk situs itu, jadi artikel tayang tanpa menunggu.
@@ -23,11 +26,14 @@ import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { r2Get, r2Put, kunciArtikel, kunciGambar } from "./r2-gambar.mjs";
+import { ambilBerkasKolam, muatKolam, buatPemutar } from "./kolam-ai.mjs";
 
 const SITES = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ARG = new Set(process.argv.slice(2));
 const TARGET = Number(process.env.TARGET_ARTIKEL || 500);
-const BATAS = { baru: Number(process.env.BATAS_NEURON || 9000), lama: Number(process.env.BATAS_LAMA || 0) };
+/** Jatah gratis Workers AI 10.000 neuron/akun/hari — mesin berhenti di 9.000 (tidak pernah melewati gratis). */
+const BEBAS = 9000;
+const BATAS = { baru: Math.min(Number(process.env.BATAS_NEURON || BEBAS), BEBAS), lama: Math.min(Number(process.env.BATAS_LAMA || BEBAS), BEBAS) };
 const MAKS = Number(process.env.MAKS_ARTIKEL || 100_000);
 const MENIT = Number(process.env.MENIT || 150);
 const KIRIM_TIAP = Number(process.env.KIRIM_TIAP || 8);
@@ -77,8 +83,21 @@ async function segarkan() {
   }
 }
 
+// ───────────────────────────── kolam kunci gratis ─────────────────────────────
+let PUTAR = null;
+/** Akun semu untuk teks lewat kolam saat jatah Workers AI habis — tidak pernah dipakai untuk memanggil Workers AI. */
+const TANPA_AKUN = { nama: "kolam", nyata: Number.POSITIVE_INFINITY, kini: 0, batas: 0 };
+async function siapkanKolam() {
+  const berkas = await ambilBerkasKolam().catch(() => null);
+  const kolam = await muatKolam({ berkas, githubToken: process.env.GITHUB_TOKEN || process.env.GH_TOKEN || "", log });
+  PUTAR = kolam.length ? buatPemutar(kolam, { log }) : null;
+}
+
 // ───────────────────────────── Workers AI ─────────────────────────────
 async function tanya(a, model, messages, max_tokens) {
+  // teks: kolam kunci gratis dulu (bergantian); Workers AI hanya bila semua kunci beristirahat DAN jatah gratisnya cukup
+  if (PUTAR) { const h = await PUTAR.tanya(messages, max_tokens); if (h) return h; }
+  if (!a || a.nyata + a.kini + 400 > a.batas) throw new Error("semua kunci gratis sedang beristirahat dan jatah gratis Workers AI hari ini hampir habis");
   const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${a.acc}/ai/run/${model}`, {
     method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" },
     body: JSON.stringify(/gpt-oss/.test(model) ? { input: messages, max_output_tokens: max_tokens, reasoning: { effort: "low" } } : { messages, max_tokens, temperature: 0.6 }), signal: AbortSignal.timeout(240_000),
@@ -307,7 +326,7 @@ async function lengkapi(s, hitung) {
     const sudah = new Set(s.en.map((x) => x.file));
     for (const x of s.artikel.filter((y) => !sudah.has(y.file))) {
       if (waktuHabis()) return;
-      const a = akunBebas(500);
+      const a = PUTAR?.tersedia() ? (akunBebas(0) ?? TANPA_AKUN) : akunBebas(500);
       if (!a) return;
       try {
         const en = await terjemah(s, a, x);
@@ -354,6 +373,7 @@ async function artikelBaru(s, a, uji = false) {
 
 async function uji() {
   await segarkan();
+  await siapkanKolam();
   const a = AKUN.find((x) => x.nama === (process.env.AKUN_UJI || "lama")) ?? AKUN[0];
   if (!a) throw new Error("kredensial / batas Workers AI tidak ada");
   const awal = await neuronHariIni(a);
@@ -378,20 +398,22 @@ async function uji() {
 async function jalan() {
   if (!AKUN.length) { log("Kredensial / batas Workers AI tidak ada — tidak ada yang dibuat."); return; }
   await segarkan();
-  for (const a of AKUN) log(`- akun ${a.nama}: terpakai hari ini ${Math.round(a.nyata)} / batas ${a.batas} neuron${a.nama === "lama" ? " (berbayar, perintah pemilik 1 Des 2026)" : " (gratis)"}`);
+  await siapkanKolam();
+  for (const a of AKUN) log(`- akun ${a.nama}: terpakai hari ini ${Math.round(a.nyata)} / batas ${a.batas} neuron (jatah gratis)`);
   const daftar = situs().filter((s) => !HANYA.length || HANYA.includes(s.d));
   const hitung = { baru: 0, en: 0, foto: 0, gagal: 0 };
   for (const s of daftar) { if (waktuHabis()) break; await lengkapi(s, hitung); await segarkan(); }
   kirim("melengkapi foto & edisi Inggris");
-  const butuh = 1300; // isi ±370 + Inggris ±400 + foto ±300 neuron, dengan cadangan
+  // teks lewat kolam gratis → Workers AI hanya untuk foto (±300 neuron); tanpa kolam: isi ±370 + Inggris ±400 + foto ±300
+  const butuh = () => (PUTAR?.tersedia() ? NEURON_FOTO + 50 : 1300);
   for (let putar = 0; hitung.baru < MAKS && !waktuHabis(); putar += 1) {
     const sisa = daftar.filter((s) => s.artikel.length < TARGET);
     if (!sisa.length) break;
     let maju = false;
     for (const s of sisa.sort((p, r) => p.artikel.length - r.artikel.length)) {
       if (hitung.baru >= MAKS || waktuHabis()) break;
-      const a = akunBebas(butuh);
-      if (!a) { log("- batas neuron hari ini tercapai di semua akun — berhenti (lanjut setelah 00.00 UTC)"); kirim("artikel baru"); return selesai(hitung); }
+      const a = akunBebas(butuh());
+      if (!a) { log("- jatah gratis Workers AI hari ini (foto) tercapai di semua akun — berhenti, lanjut setelah 00.00 UTC"); kirim("artikel baru"); return selesai(hitung); }
       try {
         const r = await artikelBaru(s, a);
         writeFileSync(join(s.dir, `${r.slug}.md`), r.md);
@@ -416,7 +438,7 @@ async function jalan() {
 }
 function selesai(h) {
   kirim("penutup");
-  log(`Selesai: ${h.baru} artikel baru · ${h.en} edisi Inggris dilengkapi · ${h.foto} foto · ${h.gagal} gagal · neuron: ${AKUN.map((a) => `${a.nama} ±${Math.round(a.nyata + a.kini)}/${a.batas}`).join(", ")} · ${Math.round((Date.now() - t0) / 60000)} menit`);
+  log(`Selesai: ${h.baru} artikel baru · ${h.en} edisi Inggris dilengkapi · ${h.foto} foto · ${h.gagal} gagal · kolam: ${PUTAR?.ringkasan() ?? "-"} · neuron: ${AKUN.map((a) => `${a.nama} ±${Math.round(a.nyata + a.kini)}/${a.batas}`).join(", ")} · ${Math.round((Date.now() - t0) / 60000)} menit`);
 }
 
 await (ARG.has("--uji") ? uji() : jalan());
