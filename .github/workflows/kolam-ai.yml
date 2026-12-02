@@ -1,0 +1,47 @@
+name: Kolam kunci AI → R2 privat akun baru (kumpulkan & sambungkan)
+
+# Pemilik, 2 Des 2026: „coba di kumpulin semua api key, save di R2 CF baru, dan sambung semuanya api key nya“ (mesin artikel
+# memakai kunci gratis bergantian). scripts/kolam-ai.ts: kolam lama di R2 (kunci tetap terenkripsi) + secret
+# AI_KEY_BULK_IMPORT (kunci baru dienkripsi KEY_ENCRYPTION_SECRET, masuk kolam R2 — bukan D1) → ulyah-kunci/kolam.json di
+# akun Cloudflare baru. Tidak ada kunci yang dicetak.
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: '23 */6 * * *'
+  push:
+    branches: [claude/audit-repo-pending-tasks-em7a63]
+    paths: ['scripts/kolam-ai.ts', '.github/workflows/kolam-ai.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kolam-ai
+  cancel-in-progress: false
+
+jobs:
+  kumpul:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ulyah-media
+      KEY_ENCRYPTION_SECRET: ${{ secrets.KEY_ENCRYPTION_SECRET }}
+      AI_KEY_BULK_IMPORT: ${{ secrets.AI_KEY_BULK_IMPORT }}
+      BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      BARU_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      KOLAM_BUCKET: ulyah-kunci
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 10.33.0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: npx tsx scripts/kolam-ai.ts
