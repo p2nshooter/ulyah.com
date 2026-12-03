@@ -2,6 +2,8 @@
 slug: use-the-cold-frame-harvest-earlier-grow-young-plants-and-have-lettuce
 title: "Use the cold frame: harvest earlier, grow young plants and have lettuce until winter"
 description: "Cold frame, manure bed and polytunnel: types, location, sowing from February to December, ventilation to prevent overheating, frost protection and a manure bed with natural warmth."
+image: /img/fruehbeet-nutzen.webp
+imageAlt: "Use the cold frame: harvest earlier, grow young plants and have lettuce until winter"
 ---
 A cold frame is the small greenhouse of the vegetable garden. A simple box with a clear lid captures the warmth of the spring sun, protects against wind, rain and light night frosts, and extends the gardening season by several weeks at either end. Radishes and lettuce grow in it as early as March, while there is still frost outside. In May you grow young plants for the bed, and in autumn and winter the cold frame provides fresh lamb's lettuce and winter purslane. If you garden without having space for a greenhouse, you can get a lot of harvest in a small space with a cold frame.
 

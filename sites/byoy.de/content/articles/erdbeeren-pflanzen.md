@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Bayerische Gartenakademie: Balkongemüse – der Gemüsegarten auf kleinstem Raum | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/150326/index.php
+image: /img/erdbeeren-pflanzen.webp
+imageAlt: "Erdbeeren pflanzen im Sommer: Termin, Abstand, Ableger und Pflege"
 ---
 Wer im nächsten Juni eigene Erdbeeren ernten möchte, muss jetzt aktiv werden. Das überrascht viele, denn Erdbeerpflanzen werden im Frühjahr in jedem Gartencenter angeboten. Doch die meisten Sorten legen ihre Blüten für das kommende Jahr im Spätsommer und Herbst an. Pflanzen, die im Juli oder August gesetzt werden, haben genug Zeit, kräftig einzuwachsen und viele Blütenknospen zu bilden. Im Frühjahr gepflanzte Erdbeeren tragen im ersten Jahr meist nur wenig.
 

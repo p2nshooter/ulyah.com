@@ -2,6 +2,8 @@
 slug: planning-crop-rotation-plant-families-cultivation-breaks-and-four
 title: "Planning crop rotation: plant families, cultivation breaks and four-field farming in the home garden"
 description: "Why vegetables should change places every year: plant families, necessary cultivation breaks and a simple four-field plan that allows you to rotate even in a small garden."
+image: /img/fruchtfolge-planen.webp
+imageAlt: "Planning crop rotation: plant families, cultivation breaks and four-field farming in the home garden"
 ---
 Anyone who plants tomatoes in the same place year after year, always puts cabbage in the same corner or constantly grows peas in the same bed often experiences this after just a few years: the plants suffer, diseases increase, and the harvest becomes smaller, even though fertilization and watering have been carried out. The reason is simple. Plants in the same family get the same nutrients from the soil and have the same pests and pathogens that accumulate in the soil. Crop rotation is agriculture's oldest answer to this: crops change places every year so that the soil has time to recover. With a little planning, this is easy to implement in your home garden.
 

@@ -2,6 +2,8 @@
 slug: gardening-without-digging-mulch-compost-pad-and-sow-tooth-instead-of
 title: "Gardening without digging: mulch, compost pad and sow tooth instead of spade"
 description: Why annual digging is harmful to soil life, how gardening works without digging, which tools help, how to move a bed and when digging still makes sense.
+image: /img/gaertnern-ohne-umgraben.webp
+imageAlt: "Gardening without digging: mulch, compost pad and sow tooth instead of spade"
 ---
 For decades, digging in the fall was part of the garden ritual. Clods were turned over so that the frost would break them up, and in the spring there was a seemingly perfectly prepared bed. Today we know more about what happens in the ground. A healthy soil is built up in layers in which other living beings work. Earthworms, fungi and microorganisms create a stable crumb structure that stores water and gives roots air. Anyone who digs up every year destroys this structure again and again. Gardening without digging, on the other hand, relies on loosening, covering and feeding. It saves energy, reduces weeds and makes the soil better every year.
 

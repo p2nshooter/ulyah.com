@@ -2,6 +2,8 @@
 slug: planting-strawberries-in-summer-date-distance-cuttings-and-care
 title: "Planting strawberries in summer: date, distance, cuttings and care"
 description: Why July and August are the best planting times for strawberries, how to prepare the bed, get cuttings, choose varieties and prevent gray mold without spraying.
+image: /img/erdbeeren-pflanzen.webp
+imageAlt: "Planting strawberries in summer: date, distance, cuttings and care"
 ---
 If you want to harvest your own strawberries next June, you need to take action now. This surprises many people, because strawberry plants are available in every garden center in spring. But most varieties produce their flowers for the coming year in late summer and autumn. Plants planted in July or August have enough time to grow vigorously and form many flower buds. Strawberries planted in spring usually only produce a little in the first year.
 

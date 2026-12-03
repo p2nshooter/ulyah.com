@@ -2,6 +2,8 @@
 slug: create-a-new-vegetable-patch-turn-the-lawn-into-a-bed-prepare-the
 title: "Create a new vegetable patch: turn the lawn into a bed, prepare the soil, plan paths"
 description: "Step by step to your first vegetable bed: choose a sunny spot, remove the lawn or cover it with cardboard, loosen the soil instead of digging it up, bed width, paths and light crops."
+image: /img/gemuesebeet-anlegen.webp
+imageAlt: "Create a new vegetable patch: turn the lawn into a bed, prepare the soil, plan paths"
 ---
 The desire to grow your own vegetables often starts with a piece of lawn behind the house. Turning it into a fertile bed is not rocket science, but it does take some planning. A well-designed vegetable patch is easy to work with, forgiving of beginners' mistakes, and gets better every year because the soil becomes more vibrant with each addition of compost. A poorly planned bed, on the other hand, is too wide, is in the shade or is full of couch grass. This guide will show you how to proceed from the first sod to the first harvest, in the spirit of organic gardening: with compost, gentle tillage and no chemicals.
 
