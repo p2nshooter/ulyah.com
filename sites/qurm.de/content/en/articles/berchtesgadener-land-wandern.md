@@ -2,6 +2,8 @@
 slug: hiking-in-berchtesgadener-land-konigssee-jenner-wimbachklamm-and
 title: "Hiking in Berchtesgadener Land: Königssee, Jenner, Wimbachklamm and Watzmann"
 description: "Day tours in the Berchtesgaden National Park: from the Malerwinkel and Obersee to the Wimbachklamm, the Jenner and the Watzmannhaus, with difficulty, boat connection and rules in the national park."
+image: /img/berchtesgadener-land-wandern.webp
+imageAlt: "Hiking in Berchtesgadener Land: Königssee, Jenner, Wimbachklamm and Watzmann"
 ---
 In the extreme southeast of Germany lies a mountain landscape that amazes even experienced Alpine hikers. The Königssee nestles like a fjord between almost vertical rock walls, the Watzmann towers above it with its famous east face, and all around rise Hochkalter, Steinernes Meer and Hoher Göll. Berchtesgaden National Park is the only Alpine national park in Germany. For hikers, it offers tours for every requirement, from the flat bank tour to the strenuous hut hike. Here we introduce the classics and explain how you can plan them well.
 

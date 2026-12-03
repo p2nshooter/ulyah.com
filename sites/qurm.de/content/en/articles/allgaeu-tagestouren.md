@@ -2,6 +2,8 @@
 slug: hiking-in-the-allgau-day-tours-from-the-nagelfluhkette-to-the
 title: "Hiking in the Allgäu: Day tours from the Nagelfluhkette to the Gaisalpsees"
 description: "The most beautiful day tours in the Allgäu for different requirements: Nagelfluhkette, Grünten, Gaisalpseen near Oberstdorf, Tegelberg, with information about mountain railways, the Alps,…"
+image: /img/allgaeu-tagestouren.webp
+imageAlt: "Hiking in the Allgäu: Day tours from the Nagelfluhkette to the Gaisalpsees"
 ---
 For many, the Allgäu is the epitome of hiking in Germany: green slopes where cows with bells graze, Alps with Kässpatzen and buttermilk, clear mountain lakes and behind them the rocky peaks of the Allgäu Alps. The region ranges from gentle hills in the foothills to rugged two-thousanders on the Austrian border. The selection is correspondingly large, from a leisurely alpine hike with children to an exposed ridge crossing. We present tours that show the Allgäu in its entire spectrum and explain what you need to pay attention to.
 

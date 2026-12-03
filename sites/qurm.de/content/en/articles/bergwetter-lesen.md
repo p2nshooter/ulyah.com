@@ -2,6 +2,8 @@
 slug: read-mountain-weather-interpret-the-weather-report-correctly-and
 title: "Read mountain weather: interpret the weather report correctly and recognize clouds as warning signs"
 description: What really counts in the mountain weather report, how zero degrees, wind and thunderstorm tendency influence your tour, which clouds herald thunderstorms, fronts and foehn winds and when you…
+image: /img/bergwetter-lesen.webp
+imageAlt: "Read mountain weather: interpret the weather report correctly and recognize clouds as warning signs"
 ---
 Weather is the most important factor for safety in the mountains. A thunderstorm on the ridge, fog on a plateau or a cold snap in summer have turned many harmless hikes into dangerous situations. At the same time, hardly anything is as predictable as the weather for the next 24 hours if you know what to look out for. If you read the mountain weather report correctly and watch the sky along the way, you will recognize most dangers in good time. This guide explains the most important terms, the typical cloud images and simple decision-making rules.
 

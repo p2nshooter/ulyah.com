@@ -2,6 +2,8 @@
 slug: bavarian-forest-arber-rachel-lusen-and-falkenstein-on-foot
 title: "Bavarian Forest: Arber, Rachel, Lusen and Falkenstein on foot"
 description: "The most famous peaks in the Bavarian Forest: Großer Arber, Großer Rachel with Rachelsee, Lusen via the Himmelsleiter and Falkenstein, with demands and national park rules."
+image: /img/bayerischer-wald-gipfel.webp
+imageAlt: "Bavarian Forest: Arber, Rachel, Lusen and Falkenstein on foot"
 ---
 The Bavarian Forest is the largest contiguous forest area in Central Europe, together with the Bohemian Forest on the Czech side. Its peaks reach almost 1,500 meters, and yet many tours here feel wilder than in many Alpine valleys. In the Bavarian Forest National Park, the first German national park, founded in 1970, the forest has been allowed to develop freely for decades. Dead spruce trees, young beech trees and mountain ash trees, raised bogs and granite boulders characterize the picture. Anyone who climbs the well-known peaks will experience this development up close and will be rewarded with far-reaching views of the Alps when the air is clear.
 

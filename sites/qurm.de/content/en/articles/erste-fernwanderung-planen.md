@@ -2,6 +2,8 @@
 slug: plan-your-first-long-distance-hike-choose-the-route-stages
 title: "Plan your first long-distance hike: choose the route, stages, accommodation and luggage"
 description: "Step by step to your first multi-day hike: find the right long-distance hiking trail, determine the length of the stage, book accommodation, with or without luggage transport, training and packing…"
+image: /img/erste-fernwanderung-planen.webp
+imageAlt: "Plan your first long-distance hike: choose the route, stages, accommodation and luggage"
 ---
 At some point the day trip is no longer enough. You want to start walking in the morning, arrive somewhere else in the evening and continue walking the next day, several days in a row, until you have a whole way behind you. A long-distance hike changes hiking: everyday life moves far away, the day takes on a simple rhythm, and you experience a landscape in its entire context. To ensure that your first multi-day tour is a wonderful experience and does not fail due to blisters, stages that are too long or accommodations that are fully booked, it is worth planning carefully. This guide will guide you through the most important decisions.
 

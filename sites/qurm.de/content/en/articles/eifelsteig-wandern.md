@@ -2,6 +2,8 @@
 slug: eifelsteig-15-stages-from-aachen-to-trier-through-fens-national-park
 title: "Eifelsteig: 15 stages from Aachen to Trier through Fens, national park and maars"
 description: "The Eifelsteig at a glance: Course from the High Fens via the Eifel National Park and the Volcanic Eifel to Trier, character of the stages, demands, seasons and planning."
+image: /img/eifelsteig-wandern.webp
+imageAlt: "Eifelsteig: 15 stages from Aachen to Trier through Fens, national park and maars"
 ---
 The Eifelsteig is a long-distance hiking trail with quiet sounds. It has no high mountain peaks and no famous castles on the river, but a landscape that completely changes every two days. It stretches for around 313 kilometers from Aachen-Kornelimünster to Trier, from the high moors of the High Fens over dams and beech forests in the Eifel National Park, past limestone cliffs, volcanic cones and deep blue maars, until it ends at the Porta Nigra in Germany's oldest city. Anyone who enjoys long, varied hikes and without crowds will find one of the most beautiful trails in the country here.
 

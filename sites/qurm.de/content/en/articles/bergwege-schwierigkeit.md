@@ -2,6 +2,8 @@
 slug: mountain-trails-blue-red-black-understand-the-difficulty-be-sure
 title: "Mountain trails blue, red, black: understand the difficulty, be sure-footed and have a head for heights"
 description: What the colors blue, red and black mean on mountain signposts, how the SAC hiking scale T1 to T6 works, what sure-footedness and a head for heights mean and how you can honestly assess yourself.
+image: /img/bergwege-schwierigkeit.webp
+imageAlt: "Mountain trails blue, red, black: understand the difficulty, be sure-footed and have a head for heights"
 ---
 “Surefootedness and a head for heights required”: This sentence is found in many tour descriptions, and everyone understands it differently. For some, a narrow path with a few stones is a challenge, while others consider an exposed passage with a wire rope to be a walk. There are uniform categories in the Alps so that hikers can assess the difficulty of a trail in advance. If you understand them and assess yourself honestly, you will avoid the most common cause of mountain accidents: the wrong tour for your own abilities.
 

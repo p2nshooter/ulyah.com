@@ -2,6 +2,8 @@
 slug: first-aid-kit-for-hiking-what-goes-in-it-and-how-to-use-it-in-an
 title: "First aid kit for hiking: What goes in it and how to use it in an emergency"
 description: "The packing list for a first aid kit for day and multi-day tours: blister care, wound care, emergency blanket, tweezers, personal medication, plus application tips and the Alpine emergency signal."
+image: /img/erste-hilfe-set-wandern.webp
+imageAlt: "First aid kit for hiking: What goes in it and how to use it in an emergency"
 ---
 Most hiking injuries are small: a heel blister, a scraped knee, a splinter, a tick bite. But sometimes it is more serious, such as a twisted ankle far from the nearest path or a fall that leaves someone lying there and cooling down. A well-put together first aid kit only weighs a few hundred grams and makes the difference in both cases. Ready-made kits from stores are a good start, but they often contain things you don't need and are missing what really matters when hiking. Here you will find out what belongs in it, how you can complement it sensibly and how you can use the items in an emergency.
 
