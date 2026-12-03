@@ -2,6 +2,8 @@
 slug: the-first-night-in-a-hut-with-children-suitable-hut-packing-list-and
 title: "The first night in a hut with children: suitable hut, packing list and evening on the mountain"
 description: "This is how to make your first night in a hut with children a success: family-friendly hut with a short entrance, reserve a family room, packing list for children and plan B in case of weather."
+image: /img/erste-huettennacht-mit-kindern.webp
+imageAlt: "The first night in a hut with children: suitable hut, packing list and evening on the mountain"
 ---
 “Are we really sleeping on the mountain today?” This question, asked with shining eyes on the way up, is one of the most beautiful moments of family life. A night in a hut is a real adventure for children: mattresses, dinner at long tables with strangers, a sunset over the peaks, a starry sky that you never see in the city, and breakfast in the morning while there is still fog down in the valley. To ensure that the adventure doesn't turn into a strenuous night, it's important to choose the hut, a short approach and good preparation.
 

@@ -2,6 +2,8 @@
 slug: thunderstorms-while-hiking-recognize-warning-signs-and-react-correctly
 title: "Thunderstorms while hiking: Recognize warning signs and react correctly"
 description: How to recognize thunderstorms early, why the afternoon in the mountains is critical and what to do if lightning and thunder surprise you on the way.
+image: /img/gewitter-beim-wandern.webp
+imageAlt: "Thunderstorms while hiking: Recognize warning signs and react correctly"
 ---
 A summer thunderstorm is one of the greatest dangers for hikers, and not just in the Alps. A thunderstorm can also be life-threatening in low mountain ranges, on open plateaus, at observation towers or on rocky plateaus such as in Saxon Switzerland. The good news: Most dangerous situations can be avoided with planning, and if it does happen, there are clear rules of conduct.
 

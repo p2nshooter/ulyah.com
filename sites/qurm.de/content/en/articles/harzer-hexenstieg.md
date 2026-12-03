@@ -2,6 +2,8 @@
 slug: harzer-hexenstieg-from-osterode-over-the-brocken-to-thale
 title: "Harzer Hexenstieg: From Osterode over the Brocken to Thale"
 description: "The Harzer Hexenstieg in five to six stages: course over the Brocken and through the Bodetal, Brocken or southern variant, altitude, weather, Brockenbahn and planning tips."
+image: /img/harzer-hexenstieg.webp
+imageAlt: "Harzer Hexenstieg: From Osterode over the Brocken to Thale"
 ---
 The Harzer Hexenstieg is the classic in northern Germany: around 100 kilometers across the Harz, from Osterode in the west to Thale in the east. On the way there is the Brocken, at 1,141 meters the highest mountain in Northern Germany, ancient mining landscapes with ponds and ditches that are part of the World Heritage, the Harz National Park with its changing spruce forests and finally the Bodetal, one of the most impressive rocky gorges north of the Alps. Because the route is short enough for a week's holiday and is easily accessible by train and bus, it is the first long-distance hike for many people.
 

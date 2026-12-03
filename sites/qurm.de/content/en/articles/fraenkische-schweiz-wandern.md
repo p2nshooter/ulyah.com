@@ -2,6 +2,8 @@
 slug: franconian-switzerland-hiking-between-rocks-castles-caves-and
 title: "Franconian Switzerland: Hiking between rocks, castles, caves and breweries"
 description: "Rock towers, castles, show caves and cherry blossoms: the most beautiful hiking destinations in Franconian Switzerland, arrival by train and bus, seasons and tips for families."
+image: /img/fraenkische-schweiz-wandern.webp
+imageAlt: "Franconian Switzerland: Hiking between rocks, castles, caves and breweries"
 ---
 Between Bamberg, Bayreuth and Nuremberg lies a landscape that offers a surprising amount in a small space. Bright rock towers rise from wooded slopes, rivers such as Wiesent and Püttlach meander in the valleys, castles sit on the rocky spurs, and hundreds of caves are hidden underground. There are also half-timbered villages, orchards and a density of small breweries that is unrivaled in Europe. Franconian Switzerland is not a high mountain region; its altitudes are usually between 400 and 600 meters. This is precisely why it is ideal for day tours with variety, for families and for anyone who wants to combine hiking with culture and contemplation.
 

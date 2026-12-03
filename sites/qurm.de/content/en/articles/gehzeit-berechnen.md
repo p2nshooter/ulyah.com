@@ -2,6 +2,8 @@
 slug: calculate-walking-time-this-is-how-you-plan-realistically-with
 title: "Calculate walking time: This is how you plan realistically with kilometers and meters in altitude"
 description: "The rule of thumb according to DIN 33466, mileage and surcharges for breaks, children and terrain: this is how you can reliably estimate the duration of a hike."
+image: /img/gehzeit-berechnen.webp
+imageAlt: "Calculate walking time: This is how you plan realistically with kilometers and meters in altitude"
 ---
 “How long will this take us?” is the most important question before every hike. The answer depends on when you start, whether you reach the last cable car, whether the hut still serves dinner and whether you get down from the summit before the afternoon thunderstorm. If you only look at the kilometers, you're almost always making a miscalculation, because altitude difference takes significantly more time than flat routes.
 
