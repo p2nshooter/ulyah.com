@@ -2,6 +2,8 @@
 slug: determine-soil-type-finger-test-sludge-test-and-ph-value-for-the
 title: "Determine soil type: finger test, sludge test and pH value for the vegetable garden"
 description: Sand, silt, loam or clay? You can determine the type of soil with a finger test and a sludge glass, interpret indicator plants, measure the pH value and improve any soil with compost, green manure…
+image: /img/bodenart-bestimmen.webp
+imageAlt: "Determine soil type: finger test, sludge test and pH value for the vegetable garden"
 ---
 The soil is the foundation of every garden. Whether carrots grow long and straight, whether lettuce rots after every rain or whether tomatoes wilt in July often depends less on the seeds than on the soil. If you know your soil, you water, fertilize and loosen more specifically and don't waste money on products that aren't necessary. You don't need a laboratory for this: with your hands, a screw-top jar and a little observation, you can figure out what you're dealing with. This guide shows you the simple tests and what you do with the results.
 

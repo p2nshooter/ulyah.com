@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Umweltbundesamt: Bioabfall verwerten und Kompost gewinnen | https://umweltbundesamt.de/umwelttipps-fuer-den-alltag/garten-freizeit/bioabfaelle
   - Umweltbundesamt: Nachhaltig gärtnern mit Kompost und Komposterde | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/nachhaltig-gaertnern-kompost-komposterde
+image: /img/bokashi-kuechenabfaelle.webp
+imageAlt: "Bokashi: Küchenabfälle fermentieren und den Gartenboden beleben"
 ---
 Bokashi ist eine Methode, Küchenabfälle in einem luftdicht verschlossenen Eimer zu fermentieren, statt sie wie im Kompost an der Luft verrotten zu lassen. Das Wort stammt aus dem Japanischen und bedeutet sinngemäß „fermentiertes organisches Material“. In Wohnungen, auf Balkonen und in kleinen Gärten ist Bokashi beliebt, weil der Eimer in der Küche stehen kann, kaum riecht und Abfälle schon nach wenigen Wochen für den Boden aufbereitet.
 

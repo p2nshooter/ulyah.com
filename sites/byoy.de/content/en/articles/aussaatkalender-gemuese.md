@@ -2,6 +2,8 @@
 slug: sowing-calendar-for-vegetables-what-you-prefer-when-to-sow-and-plant
 title: "Sowing calendar for vegetables: what you prefer, when to sow and plant directly"
 description: "Sowing calendar for the organic garden: advance month by month, direct sowing and planting from February to October, with subsequent sowings and the phenological calendar as a natural clock."
+image: /img/aussaatkalender-gemuese.webp
+imageAlt: "Sowing calendar for vegetables: what you prefer, when to sow and plant directly"
 ---
 The right time is half the battle when sowing. Beans sown too early rot in the cold soil, lamb's lettuce sown too late will no longer grow large before winter, and tomatoes that are only grown in April hardly ripen before the first autumn rain. A sowing calendar gives you guidance for the entire gardening year. It is not a rigid set of rules: depending on the region, altitude and weather, the dates are postponed by two to three weeks. If you also pay attention to nature, for example to the blossoms of forsythia, apple and elderberry, you will find the right moment even better.
 

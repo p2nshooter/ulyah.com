@@ -2,6 +2,8 @@
 slug: growing-bush-beans-and-pole-beans-sowing-climbing-support-and
 title: "Growing bush beans and pole beans: sowing, climbing support and harvesting"
 description: "Beans in the organic garden: when the ground is warm enough, how deep you sow, what climbing support pole beans need, which varieties prove successful and why beans need to be cooked."
+image: /img/buschbohnen-und-stangenbohnen.webp
+imageAlt: "Growing bush beans and pole beans: sowing, climbing support and harvesting"
 ---
 Beans are ideal starter plants: the large seeds are easy to sow, the seedlings are strong, and the plants hardly need any fertilizer because they get their own nitrogen from the air. Bush beans bear fruit just two months after sowing, pole beans provide fresh pods for many weeks in a small area. There are still a few things you should know so that the seeds don't rot in the cold ground and the harvest doesn't become woody.
 

@@ -2,6 +2,8 @@
 slug: bokashi-fermenting-kitchen-waste-and-revitalizing-the-garden-soil
 title: "Bokashi: Fermenting kitchen waste and revitalizing the garden soil"
 description: How Bokashi works, what is allowed in the bucket, how you prepare it, use the juice and incorporate the ferment into the bed or compost, and what the limitations of the method are.
+image: /img/bokashi-kuechenabfaelle.webp
+imageAlt: "Bokashi: Fermenting kitchen waste and revitalizing the garden soil"
 ---
 Bokashi is a method of fermenting kitchen waste in an airtight bucket instead of allowing it to rot in the air like in compost. The word comes from Japanese and means “fermented organic material”. Bokashi is popular in apartments, on balconies and in small gardens because the bucket can stand in the kitchen, hardly smells and processes waste for the soil after just a few weeks.
 

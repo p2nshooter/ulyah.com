@@ -2,6 +2,8 @@
 slug: flowers-in-the-vegetable-patch-marigold-tagetes-nasturtium-and-borage
 title: "Flowers in the vegetable patch: marigold, tagetes, nasturtium and borage as helpers"
 description: Which flowers in the vegetable garden attract beneficial insects, distract pests and improve the soil, what the effects are, where they belong and which flowers you can eat.
+image: /img/blumen-im-gemuesebeet.webp
+imageAlt: "Flowers in the vegetable patch: marigold, tagetes, nasturtium and borage as helpers"
 ---
 In old cottage gardens, vegetables and flowers always grew together: marigolds among the cabbages, nasturtiums on the fence, borage on the edge of the bed. It didn't just look nice. The flowers attract bees and bumblebees, which pollinate beans, cucumbers and zucchini. They feed on hoverflies and parasitic wasps, whose larvae eat aphids and caterpillars. Some flowers distract pests from vegetables, others improve the soil. A vegetable patch with flowers is therefore a lively, diverse system in which fewer problems arise than in a purely vegetable area. This guide introduces the best companion flowers and honestly explains what they can do.
 

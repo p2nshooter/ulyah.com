@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Naturgarten – Bayern blüht (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/brosch%C3%BCre_bayern_blueht-naturgarten.pdf
   - NABU: Tipps für wirksame Wildbienen-Nisthilfen | https://www.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/hautfluegler/bienen/13704.html
+image: /img/bluehwiese-anlegen.webp
+imageAlt: "Blühwiese anlegen: Regiosaatgut, magerer Boden, Aussaat und die richtige Mahd"
 ---
 Eine Blumenwiese ist eines der schönsten Elemente eines naturnahen Gartens. Von Mai bis September blühen Margeriten, Wiesensalbei, Flockenblumen, Glockenblumen und Hornklee, und zwischen den Halmen summt und brummt es von Wildbienen, Hummeln, Schmetterlingen und Käfern. Gleichzeitig ist eine Wiese weniger Arbeit als ein Rasen: Statt jede Woche mähst du sie nur ein- bis zweimal im Jahr. Allerdings entsteht eine echte Wiese nicht mit einer bunten Samentüte über Nacht. Sie braucht den richtigen Boden, heimisches Saatgut und etwas Geduld. Dieser Ratgeber zeigt, wie es gelingt.
 

@@ -2,6 +2,8 @@
 slug: create-a-bed-plan-plan-a-vegetable-garden-on-paper-calculate
 title: "Create a bed plan: plan a vegetable garden on paper, calculate quantities and use space wisely"
 description: "Plan the vegetable garden on paper: wish list according to family needs, planting quantities per person, spacing, placing tall crops correctly, subsequent sowing, mixed culture and crop rotation."
+image: /img/beetplan-erstellen.webp
+imageAlt: "Create a bed plan: plan a vegetable garden on paper, calculate quantities and use space wisely"
 ---
 In January, when nothing is growing outside, one of the most beautiful jobs begins in the vegetable garden: planning. With seed catalogs, squared paper and a cup of tea, the plan for the whole year is created. A good bed plan prevents there being twenty zucchini and not a single lettuce in the garden in July, tomatoes from depriving the beans of light, or cabbage ending up on the bed where it was the previous year. It doesn't have to be perfect. It's a map that you adjust throughout the year. This guide will guide you to your own plan in six steps.
 

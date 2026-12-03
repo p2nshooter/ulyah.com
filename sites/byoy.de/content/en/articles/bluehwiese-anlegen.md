@@ -2,6 +2,8 @@
 slug: creating-a-flowering-meadow-regional-seeds-poor-soil-sowing-and-the
 title: "Creating a flowering meadow: regional seeds, poor soil, sowing and the right mowing"
 description: "This is how lawn becomes a flower meadow: flowering strips or perennial meadow, local regional seeds, thinning the soil, sowing as light germinators, cupping pruning and proper mowing."
+image: /img/bluehwiese-anlegen.webp
+imageAlt: "Creating a flowering meadow: regional seeds, poor soil, sowing and the right mowing"
 ---
 A flower meadow is one of the most beautiful elements of a natural garden. From May to September, daisies, meadow sage, knapweed, bluebells and horn trefoil bloom, and wild bees, bumblebees, butterflies and beetles hum and buzz between the stalks. At the same time, a meadow is less work than a lawn: instead of mowing it every week, you only mow it once or twice a year. However, a real meadow is not created overnight with a colorful bag of seeds. It needs the right soil, local seeds and a little patience. This guide shows how to do it.
 

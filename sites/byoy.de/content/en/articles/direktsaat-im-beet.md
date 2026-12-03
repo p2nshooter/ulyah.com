@@ -2,6 +2,8 @@
 slug: direct-sowing-in-the-bed-prepare-the-seedbed-sow-really-deep-keep
 title: "Direct sowing in the bed: Prepare the seedbed, sow really deep, keep moist and separate"
 description: "Which vegetables should be sown directly into the bed: prepare the seed bed, soil temperature and sowing depth, mark seeds with radishes, avoid crusting, separate and protect the seeds."
+image: /img/direktsaat-im-beet.webp
+imageAlt: "Direct sowing in the bed: Prepare the seedbed, sow really deep, keep moist and separate"
 ---
 Many vegetables grow best when they germinate where they spend their entire lives. Carrots, parsnips and radishes cannot tolerate transplanting because their taproot is damaged. Peas, beans, spinach and lamb's lettuce germinate so reliably in the bed that it's not worth it. Direct sowing saves pots, soil and space on the windowsill. But it has its pitfalls: seeds dry out, are eaten by birds, do not germinate in cold soil or remain stuck under a hard crust. This guide shows you how to prepare the seedbed, sow correctly and get the seedlings safely through the first few weeks.
 
