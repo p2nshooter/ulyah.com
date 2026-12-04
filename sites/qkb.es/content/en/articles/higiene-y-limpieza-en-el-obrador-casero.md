@@ -2,6 +2,8 @@
 slug: hygiene-in-the-home-workshop-clean-disinfect-and-work-safely-with
 title: "Hygiene in the home workshop: clean, disinfect and work safely with dairy and fermented products"
 description: "Practical hygiene for cheeses, fermented foods, bread and preserves: cleaning and disinfecting, jars and cloths, cross contamination, raw milk and when to discard."
+image: /img/higiene-y-limpieza-en-el-obrador-casero.webp
+imageAlt: "Hygiene in the home workshop: clean, disinfect and work safely with dairy and fermented products"
 ---
 In the home workshop we work with microorganisms on purpose. We want lactic acid bacteria to ferment cabbage, yeast to make bread rise, and yogurt cultures to curdle milk. But other microorganisms that we do not want can also be present in the same space: molds, putrefactive bacteria or, in rare cases, bacteria capable of causing diseases. Hygiene consists of tipping the balance in favor of the former and against the latter.
 

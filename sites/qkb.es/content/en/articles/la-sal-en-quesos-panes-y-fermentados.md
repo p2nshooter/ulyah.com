@@ -2,6 +2,8 @@
 slug: salt-in-the-bakery-how-much-to-use-in-breads-cheeses-and-fermented
 title: "Salt in the bakery: how much to use in breads, cheeses and fermented foods, and what type to choose"
 description: What does salt do in bread, cheese and fermented foods, how much to use in each case, how to calculate it and what type of salt to choose for the bakery.
+image: /img/la-sal-en-quesos-panes-y-fermentados.webp
+imageAlt: "Salt in the bakery: how much to use in breads, cheeses and fermented foods, and what type to choose"
 ---
 Salt is the smallest ingredient in most of the workshop's recipes, and one of the most important. In bread it accounts for only 2% of the weight of flour, but if you forget it, the bread comes out tasteless, spreads like a cake and ferments at full speed. With a cheese, you decide how long it will keep and what its rind will be like. In sauerkraut, it's the difference between clean fermentation and rotten cabbage.
 

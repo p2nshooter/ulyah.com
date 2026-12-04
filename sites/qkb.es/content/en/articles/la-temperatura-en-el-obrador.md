@@ -2,6 +2,8 @@
 slug: the-temperature-in-the-home-workshop-the-thermometer-the-key-figures
 title: "The temperature in the home workshop: the thermometer, the key figures and how to control the heat"
 description: Thermometers, calibration, key temperatures of cheeses, fermented foods, bread and preserves, the danger zone and how to calculate the water in a dough.
+image: /img/la-temperatura-en-el-obrador.webp
+imageAlt: "The temperature in the home workshop: the thermometer, the key figures and how to control the heat"
 ---
 If you had to choose a single factor that explains why a recipe turns out well one day and poorly the next, that factor would be temperature. Yogurt curdles or doesn't curdle depending on a few degrees; the sourdough rises in four or twelve hours; fresh cheese is soft or rubbery; a jam gels or remains liquid; The frying oil seals a torrija or soaks it. In the home bakery, temperature is the invisible ingredient.
 

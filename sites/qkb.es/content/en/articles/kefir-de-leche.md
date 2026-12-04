@@ -2,6 +2,8 @@
 slug: homemade-milk-kefir-how-to-make-it-take-care-of-the-nodules-and-take
 title: "Homemade milk kefir: how to make it, take care of the nodules and take advantage of it every day"
 description: "Complete guide to milk kefir: what are nodules, how to ferment, strain and preserve, the right proportion, flavor depending on time, second fermentation and what to do if something goes wrong."
+image: /img/kefir-de-leche.webp
+imageAlt: "Homemade milk kefir: how to make it, take care of the nodules and take advantage of it every day"
 ---
 Milk kefir is a fermented drink native to the Caucasus, slightly acidic, creamy and sometimes with a slight effervescent tingle. Unlike yogurt, which is made from a few strains of bacteria, kefir is made from **nodules** that contain a complex community of lactic acid bacteria and yeast that live together in a gelatinous matrix.
 

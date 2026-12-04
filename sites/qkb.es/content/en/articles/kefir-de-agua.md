@@ -2,6 +2,8 @@
 slug: water-kefir-the-dairy-free-fermented-drink-step-by-step
 title: "Water kefir: the dairy-free fermented drink, step by step"
 description: "How to make water kefir with nodules, sugar and dried fruit: proportions, times, second fermentation with flavors, how to safely control gas and how to keep nodules healthy."
+image: /img/kefir-de-agua.webp
+imageAlt: "Water kefir: the dairy-free fermented drink, step by step"
 ---
 Water kefir is the dairy-free cousin of milk kefir. It is a slightly sweet, acidic and refreshing drink, which with a second fermentation becomes bubbly, like a homemade soft drink. It is made with translucent nodules, similar to small crystals, that ferment water with sugar.
 

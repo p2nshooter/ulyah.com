@@ -2,6 +2,8 @@
 slug: sourdough-loaf-step-by-step-recipe-times-and-technique-for-a-crispy
 title: "Sourdough loaf step by step: recipe, times and technique for a crispy crust"
 description: "Complete recipe for sourdough loaf at 72% hydration with an iron pot: autolysis, folds, block fermentation, forming, delay in the refrigerator, kneading, baking and how to read the result."
+image: /img/hogaza-de-masa-madre-paso-a-paso.webp
+imageAlt: "Sourdough loaf step by step: recipe, times and technique for a crispy crust"
 ---
 The sourdough loaf is the bread that many people dream of making when they start baking at home: golden, crispy crust that sings as it cools, shiny, honeycombed crumb, slightly acidic flavor, and a shelf life of several days. It requires time, but very little active work. Most of the process is waiting and watching.
 

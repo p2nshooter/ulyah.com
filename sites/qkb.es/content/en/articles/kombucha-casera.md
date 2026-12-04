@@ -2,6 +2,8 @@
 slug: homemade-kombucha-how-to-prepare-it-safely-from-the-first
 title: "Homemade Kombucha: how to prepare it safely, from the first fermentation to the bottle"
 description: "Guide to making kombucha at home: what is SCOBY, proportions of tea and sugar, initial acidity, times, second fermentation with fruit, signs of mold and who should avoid it."
+image: /img/kombucha-casera.webp
+imageAlt: "Homemade Kombucha: how to prepare it safely, from the first fermentation to the bottle"
 ---
 Kombucha is a sweetened tea drink fermented by a colony of bacteria and yeast. The result is an acidic liquid, slightly sweet and, if bottled well, with fine and persistent bubbles. In recent years it has become very popular in shops and cafes, but its homemade preparation is old and simple, as long as a few rules of hygiene and acidity are respected.
 

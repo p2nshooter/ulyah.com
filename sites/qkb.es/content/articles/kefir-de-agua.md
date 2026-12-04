@@ -3,6 +3,8 @@ title: Kéfir de agua: la bebida fermentada sin lácteos, paso a paso
 description: Cómo hacer kéfir de agua con nódulos, azúcar y fruta seca: proporciones, tiempos, segunda fermentación con sabores, cómo controlar el gas con seguridad y cómo mantener sanos los nódulos.
 category: kefir-y-fermentados
 date: 2026-10-04
+image: /img/kefir-de-agua.webp
+imageAlt: "Kéfir de agua: la bebida fermentada sin lácteos, paso a paso"
 ---
 El kéfir de agua es el primo sin lácteos del kéfir de leche. Es una bebida ligeramente dulce, ácida y refrescante, que con una segunda fermentación se vuelve burbujeante, como un refresco casero. Se elabora con unos nódulos translúcidos, parecidos a pequeños cristales, que fermentan agua con azúcar.
 

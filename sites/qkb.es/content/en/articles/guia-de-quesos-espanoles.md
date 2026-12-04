@@ -2,6 +2,8 @@
 slug: guide-to-spanish-cheeses-from-fresh-to-cured-region-by-region
 title: "Guide to Spanish cheeses: from fresh to cured, region by region"
 description: A tour of the great cheeses of Spain according to their milk, their production and their maturation, with keys to recognize them, preserve them and serve them on a table.
+image: /img/guia-de-quesos-espanoles.webp
+imageAlt: "Guide to Spanish cheeses: from fresh to cured, region by region"
 ---
 Spain is one of the countries in Europe with the greatest diversity of cheeses. The variety of climates, livestock breeds and pastoral traditions has given rise to hundreds of elaborations, many of them protected with a designation of origin. Knowing them helps to enjoy them more, to choose well in the market and, for those who make cheese at home, to understand where the techniques they practice in their kitchen come from.
 
