@@ -2,6 +2,8 @@
 slug: homemade-mozzarella-in-an-hour-the-pasta-filata-technique-explained
 title: "Homemade mozzarella in an hour: the pasta filata technique explained"
 description: "How to make mozzarella at home with pasteurized milk, citric acid and rennet: temperatures, acidity, spinning with hot water, how to know if the curd is ready and what to do if it doesn't stretch."
+image: /img/mozzarella-casera.webp
+imageAlt: "Homemade mozzarella in an hour: the pasta filata technique explained"
 ---
 Mozzarella is a fascinating cheese. Unlike most, its curd is heated and stretched into long, shiny fibers, a technique Italians call *pasta filata*, spun pasta. The result is that elastic, juicy and soft cheese that melts into the pizza and that, freshly made, has a dairy and fresh flavor that is impossible to match with the supermarket one.
 

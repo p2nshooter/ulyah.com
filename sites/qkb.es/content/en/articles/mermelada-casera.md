@@ -2,6 +2,8 @@
 slug: homemade-jam-sugar-proportions-gelation-point-jars-and-safe-storage
 title: "Homemade jam: sugar proportions, gelation point, jars and safe storage"
 description: "Homemade jam without added pectin: fruits with more and less pectin, amount of sugar, gelling point, packaging and safe double boiler."
+image: /img/mermelada-casera.webp
+imageAlt: "Homemade jam: sugar proportions, gelation point, jars and safe storage"
 ---
 Homemade jam is one of the oldest and most grateful ways to preserve seasonal fruit. With ripe strawberries in spring, apricots in summer or plums at the end of August, an afternoon of cooking is transformed into several jars that brighten breakfasts for months. All you need is fruit, sugar, a little lemon and some technique.
 

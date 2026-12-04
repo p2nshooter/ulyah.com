@@ -2,6 +2,8 @@
 slug: homemade-muffins-with-a-fork-the-traditional-spanish-recipe-and-the
 title: "Homemade muffins with a fork: the traditional Spanish recipe and the secret of thermal contrast"
 description: "How to make spongy muffins with a high crest: ingredients, beating eggs and sugar, resting the dough in the cold, filling the capsules, baking with heat stroke and conservation."
+image: /img/magdalenas-caseras.webp
+imageAlt: "Homemade muffins with a fork: the traditional Spanish recipe and the secret of thermal contrast"
 ---
 Madeleines are part of the memory of almost all Spanish kitchens: the smell of lemon in the oven at home, the curled paper that is carefully peeled off, the crunchy sugar on the top and the moment of dipping them in milk or coffee. They are simple, economical and, well made, much better than industrial ones.
 

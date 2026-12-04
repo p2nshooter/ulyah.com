@@ -2,6 +2,8 @@
 slug: labneh-the-world-s-easiest-yogurt-cheese
 title: "Labneh: The World's Easiest Yogurt Cheese"
 description: How to transform natural yogurt into labneh, a creamy spreadable cheese, with just salt and draining time; Variants in balls with oil, uses, conservation and tips.
+image: /img/labneh-queso-de-yogur.webp
+imageAlt: "Labneh: The World's Easiest Yogurt Cheese"
 ---
 If you want to make your first homemade cheese without a thermometer, without rennet and without any risk of it going wrong, labneh is the perfect choice. It is yogurt drained until it loses much of its whey, with a little salt. The result is a thick, acidic and smooth cream, halfway between cream cheese and Greek yogurt.
 

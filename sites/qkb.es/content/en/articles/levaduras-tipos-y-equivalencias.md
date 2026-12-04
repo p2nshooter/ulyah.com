@@ -2,6 +2,8 @@
 slug: yeasts-fresh-dry-chemical-and-sourdough-differences-equivalences-and
 title: "Yeasts: fresh, dry, chemical and sourdough, differences, equivalences and when to use each one"
 description: "Fresh, dry, chemical, baking soda and sourdough yeast: how they differ, table of equivalences, temperatures and what to use in each recipe."
+image: /img/levaduras-tipos-y-equivalencias.webp
+imageAlt: "Yeasts: fresh, dry, chemical and sourdough, differences, equivalences and when to use each one"
 ---
 In Spain, the word "yeast" is used for very different things, and this confusion is responsible for many failures in the kitchen. Whoever puts chemical yeast in bread obtains a dense cake; who puts baker's yeast in a sponge cake, a bread-flavored sponge cake that does not rise as it should. This guide clarifies the differences, explains how each type works, and offers equivalences so you can adapt any recipe.
 
