@@ -2,6 +2,8 @@
 slug: ticks-while-hiking-protection-correct-removal-tbe-and-lyme-disease
 title: "Ticks while hiking: protection, correct removal, TBE and Lyme disease"
 description: Where ticks lurk, how to protect yourself, how to safely remove a tick and when you should see a doctor because of TBE or Lyme disease.
+image: /img/zecken-fsme-borreliose.webp
+imageAlt: "Ticks while hiking: protection, correct removal, TBE and Lyme disease"
 ---
 Ticks are a companion on almost every hike through forests and meadows in Germany. Most stings have no consequences. However, some ticks transmit pathogens, especially Borrelia, which can cause Lyme borreliosis and, in certain regions, the tick-borne encephalitis virus, or TBE for short. If you know how ticks live and how to protect yourself, you can significantly reduce the risk without spoiling your enjoyment of being outside.
 

@@ -2,6 +2,8 @@
 slug: winter-hiking-and-snowshoe-tours-safe-on-the-move-in-snow-and-cold
 title: "Winter hiking and snowshoe tours: safe on the move in snow and cold"
 description: Cleared winter paths, snowshoes or Grödel? Equipment, technology, basic avalanche knowledge, short days, cold and consideration for wild animals when hiking in winter.
+image: /img/winterwandern-und-schneeschuhtouren.webp
+imageAlt: "Winter hiking and snowshoe tours: safe on the move in snow and cold"
 ---
 A winter day in the low mountain ranges has its own magic. The forests are quiet, the snow crunches under your shoes, hoarfrost covers the branches, and from an open summit the view often extends much further when the air is clear than in summer. Many paths that are full in summer are almost yours alone in winter. At the same time, hiking in winter is more demanding: the days are short, the ground is slippery or covered in deep snow, cold and wind take a toll on the body, and in steep terrain there is also the risk of avalanches.
 

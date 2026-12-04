@@ -2,6 +2,8 @@
 slug: alexandrite-and-color-change-gems-how-the-effect-works-and-how-not-to
 title: "Alexandrite and color change gems: how the effect works and how not to be fooled"
 description: What is alexandrite, why it changes from green to red depending on the light, what other gems change color, how to distinguish it from synthetics and imitations and how to check the effect before…
+image: /img/alejandrita-y-cambio-de-color.webp
+imageAlt: "Alexandrite and color change gems: how the effect works and how not to be fooled"
 ---
 There are gems that look like two different stones depending on where you look at them. In daylight, next to a window, a fine alexandrite looks green or bluish-green; at night, under a warm lamp or candlelight, it turns red or purple. During the 19th century it was said that it was "an emerald by day and a ruby ​​by night", and this dual personality has made it one of the most fascinating and, also, most imitated gems that exist.
 

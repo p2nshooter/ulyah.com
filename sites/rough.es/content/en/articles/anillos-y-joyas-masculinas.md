@@ -2,6 +2,8 @@
 slug: men-s-rings-and-jewelry-seal-alliance-cufflinks-and-chains-how-to
 title: "Men's rings and jewelry: seal, alliance, cufflinks and chains, how to choose them and wear them naturally"
 description: "Men's jewelry guide: signet ring, alliance and rings with stones, metals such as gold, platinum, titanium or tungsten, cufflinks, barrettes, chains and bracelets, sizes and care."
+image: /img/anillos-y-joyas-masculinas.webp
+imageAlt: "Men's rings and jewelry: seal, alliance, cufflinks and chains, how to choose them and wear them naturally"
 ---
 For a long time, men's jewelry in Spain was limited to a few pieces with a very specific meaning: the wedding ring, the signet ring with the initials or the family crest, the cufflinks for big occasions, the baptism medal and the watch. Today the range is broader, and many men wear rings with stones, bracelets or fine chains with total naturalness. What has not changed is the golden rule: men's jewelry works best when it is few, of quality and with meaning.
 

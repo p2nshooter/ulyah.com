@@ -2,6 +2,8 @@
 slug: classic-shaving-safety-razor-razor-and-brush-step-by-step-technique
 title: "Classic shaving: safety razor, razor and brush, step-by-step technique and how to avoid irritation"
 description: "How to shave the classic way: tools, skin preparation, foam with brush, angle and strokes, aftercare, how to avoid irritation and ingrown hairs, and hygiene."
+image: /img/afeitado-clasico.webp
+imageAlt: "Classic shaving: safety razor, razor and brush, step-by-step technique and how to avoid irritation"
 ---
 For decades, men's shaving became a formality: a few seconds with a cartridge razor and spray foam, in a hurry before leaving the house. In recent years, many men have rediscovered classic shaving, with a safety razor, brush and soap, and some even with a razor. It's not nostalgia: done well, the classic shave can be closer, irritate the skin less and turn a routine gesture into a few minutes of calm at the start of the day. Traditional barbershops, which have reopened in many Spanish cities, have contributed to this renaissance.
 

@@ -3,6 +3,8 @@ title: "Afeitado clásico: maquinilla de seguridad, navaja y brocha, técnica pa
 description: "Cómo afeitarse a la manera clásica: herramientas, preparación de la piel, espuma con brocha, ángulo y pasadas, cuidados posteriores, cómo evitar la irritación y los pelos enquistados, e higiene."
 category: cuidado-personal
 date: 2026-10-12
+image: /img/afeitado-clasico.webp
+imageAlt: "Afeitado clásico: maquinilla de seguridad, navaja y brocha, técnica paso a paso y cómo evitar la irritación"
 ---
 Durante décadas, el afeitado masculino se convirtió en un trámite: unos segundos con una maquinilla de cartuchos y espuma en aerosol, a toda prisa antes de salir de casa. En los últimos años, muchos hombres han redescubierto el afeitado clásico, con maquinilla de seguridad, brocha y jabón, y algunos incluso con navaja. No es nostalgia: bien hecho, el afeitado clásico puede ser más apurado, irritar menos la piel y convertir un gesto rutinario en unos minutos de calma al empezar el día. Las barberías tradicionales, que han vuelto a abrir en muchas ciudades españolas, han contribuido a ese renacimiento.
 

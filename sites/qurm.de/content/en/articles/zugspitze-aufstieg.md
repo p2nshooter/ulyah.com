@@ -2,6 +2,8 @@
 slug: zugspitze-on-foot-reintal-hollental-and-what-you-need-to-know
 title: "Zugspitze on foot: Reintal, Höllental and what you need to know beforehand"
 description: "The normal routes on Germany's highest mountain in comparison: length, difficulty, overnight stay, equipment and why the Zugspitze is not a hiking mountain for beginners."
+image: /img/zugspitze-aufstieg.webp
+imageAlt: "Zugspitze on foot: Reintal, Höllental and what you need to know beforehand"
 ---
 Stand on the highest mountain in Germany: For many, the Zugspitze with its 2,962 meters is a lifelong goal. Once you get to the top, you're often surprised because the summit is anything but lonely. Two cable cars and a cog railway take many people up every day, and there are restaurants, viewing terraces and a hut on the summit platform. Anyone who climbs on foot shares the summit with people in sneakers and summer dresses.
 

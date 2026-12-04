@@ -2,6 +2,8 @@
 slug: the-onion-principle-hiking-clothing-that-works-in-all-weathers
 title: "The onion principle: hiking clothing that works in all weathers"
 description: "Base layer, insulation layer, weather protection: how to combine clothing sensibly for hiking, which materials are suitable and why cotton stays outside."
+image: /img/zwiebelprinzip-wanderbekleidung.webp
+imageAlt: "The onion principle: hiking clothing that works in all weathers"
 ---
 When hiking, the climate changes constantly. On the climb you sweat in the sun, on the windy summit you freeze after five minutes, in the shady valley it gets damp and cool. A single thick jacket cannot handle it. The solution has been tried and tested for decades: the onion principle. You wear several thin layers on top of each other, which you put on or take off depending on your effort and the weather.
 

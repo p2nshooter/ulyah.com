@@ -2,6 +2,8 @@
 slug: aragonite-from-molina-de-aragon-the-hexagonal-twins-that-gave-their
 title: "Aragonite from Molina de Aragón: the hexagonal twins that gave their name to a mineral"
 description: Aragonite takes its name from Molina de Aragón. What it is, how its hexagonal-looking twins are formed, how to distinguish it from calcite and how to choose and preserve a good specimen.
+image: /img/aragonito-de-molina-de-aragon.webp
+imageAlt: "Aragonite from Molina de Aragón: the hexagonal twins that gave their name to a mineral"
 ---
 Very few minerals have a place in Spain in their name, and one of them is studied in all geology faculties in the world: aragonite. It owes its name to Molina de Aragón, a town that, despite what it suggests, is not in Aragón but in the province of Guadalajara. More than two centuries ago, hexagonal-looking crystals emerged from its reddish clay fields that caught the attention of European mineralogists and that today remain an essential piece in any collection of Spanish minerals.
 
