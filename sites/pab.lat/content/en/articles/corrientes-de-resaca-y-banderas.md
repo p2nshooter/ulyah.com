@@ -2,6 +2,8 @@
 slug: rip-currents-and-beach-flags-how-to-swim-safely-in-the-sea
 title: "Rip currents and beach flags: how to swim safely in the sea"
 description: How to recognize a rip current, what to do if you get swept away, what beach flags mean, beware of shore waves, rays and jellyfish, and how to watch children in the water.
+image: /img/corrientes-de-resaca-y-banderas.webp
+imageAlt: "Rip currents and beach flags: how to swim safely in the sea"
 ---
 The beaches of Latin America are among the most beautiful in the world, from the turquoise Caribbean to the big waves of the Pacific. But the sea is not a pool. Every year drownings occur on tourist beaches, and many of them have the same cause: a rip current that drags bathers out to sea who did not recognize it or who tried to swim against it until they were exhausted.
 

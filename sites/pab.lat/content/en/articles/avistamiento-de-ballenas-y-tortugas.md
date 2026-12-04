@@ -2,6 +2,8 @@
 slug: whale-and-turtle-watching-in-latin-america-where-when-and-how-to-do
 title: "Whale and turtle watching in Latin America: where, when and how to do it respectfully"
 description: "Humpback, gray, right and blue whales, whale sharks and sea turtle nesting: approximate locations and seasons, how to choose a responsible excursion and do not disturb rules."
+image: /img/avistamiento-de-ballenas-y-tortugas.webp
+imageAlt: "Whale and turtle watching in Latin America: where, when and how to do it respectfully"
 ---
 Seeing the back of a humpback whale emerge from the water, hearing the blow of a right whale a few meters from the coast or silently contemplating how a sea turtle digs its nest in the sand in the moonlight are some of those experiences that change the way you look at the ocean. Latin America has some of the best places in the world to experience them, in the Pacific, the Caribbean and the Atlantic.
 

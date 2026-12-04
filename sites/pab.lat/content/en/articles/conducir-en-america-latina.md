@@ -2,6 +2,8 @@
 slug: driving-in-latin-america-documents-insurance-rental-routes-tolls-and
 title: "Driving in Latin America: documents, insurance, rental, routes, tolls and controls"
 description: What documents and insurance do you need to drive in another country, how to rent a car without surprises, mountain and gravel routes, fuel, tolls, police controls and why avoid the night.
+image: /img/conducir-en-america-latina.webp
+imageAlt: "Driving in Latin America: documents, insurance, rental, routes, tolls and controls"
 ---
 Touring Latin America by car is one of the freest ways to travel. It allows you to stop at an unexpected viewpoint on the Carretera Austral, take a detour to a town in the Mexican mountains, explore the Uruguayan coast at your own pace or cross the Argentine Puna on roads where no bus passes. But driving in another country involves documents, insurance, regulations, driving customs and road conditions that are important to know before turning the key.
 

@@ -2,6 +2,8 @@
 slug: long-distance-buses-in-latin-america-classes-terminals-safety-and-how
 title: "Long-distance buses in Latin America: classes, terminals, safety and how to sleep on board"
 description: "How to choose between semi-bed, bed and other classes, buy tickets, move around the terminals, take care of your luggage, travel at night safely and arrive rested on the region's buses."
+image: /img/buses-de-larga-distancia.webp
+imageAlt: "Long-distance buses in Latin America: classes, terminals, safety and how to sleep on board"
 ---
 In much of Latin America, the bus is the backbone of the trip. It links capitals and remote towns, crosses mountain ranges and deserts, covers thousands of kilometers of coastline and is often the most economical and flexible way to get around. In Argentina, Chile or Peru there are double-decker buses with seats that convert into beds; in Mexico, first class buses that connect the entire country; in Central America, from comfortable intercity services to the colorful local buses that stop in every town.
 

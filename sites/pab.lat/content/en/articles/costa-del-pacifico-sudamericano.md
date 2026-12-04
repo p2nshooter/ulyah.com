@@ -2,6 +2,8 @@
 slug: the-south-american-pacific-coast-from-the-choco-jungle-to-the-deserts
 title: "The South American Pacific coast: from the Chocó jungle to the deserts of Peru and Chile"
 description: "What is the Pacific coast of Colombia, Ecuador, Peru and Chile like: the Humboldt current, El Niño, times for each area, surfing, marine fauna, beaches to bathe safely and coastal flavors."
+image: /img/costa-del-pacifico-sudamericano.webp
+imageAlt: "The South American Pacific coast: from the Chocó jungle to the deserts of Peru and Chile"
 ---
 Whoever imagines South American beaches usually thinks of the Caribbean or the Brazilian coast. But the Pacific, which bathes Colombia, Ecuador, Peru and Chile for thousands of kilometers, offers a variety of landscapes that are difficult to match: rainforests that fall into the sea in Chocó, fishing villages on the Ecuadorian coast, sunny beaches all year round in the north of Peru, cliffs in front of Lima, deserts that end in the ocean in the north of Chile and cold, green bays further south.
 

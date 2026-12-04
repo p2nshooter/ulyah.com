@@ -2,6 +2,8 @@
 slug: traditional-latin-american-drinks-mate-chicha-fresh-waters-pulque
 title: "Traditional Latin American drinks: mate, chicha, fresh waters, pulque, pisco and much more"
 description: "The drinks of the region: the ritual of mate and tereré, corn chichas, fresh waters and juices, pulque and agave distillates, pisco, cachaça, wines, customs and how to drink safely."
+image: /img/bebidas-tradicionales.webp
+imageAlt: "Traditional Latin American drinks: mate, chicha, fresh waters, pulque, pisco and much more"
 ---
 To get to know a country, sometimes it is enough to accept what they offer you to drink. A mate shared in a plaza in Montevideo, a cold chicha morada with lunch in Lima, an agua de jamaica in a market in Oaxaca, a red coffee mid-morning in Manizales or an iced tereré in the heat of Asunción tell as much about the local culture as a museum. Behind every drink are native ingredients, ancient techniques, social rituals, and often centuries of history.
 

@@ -2,6 +2,8 @@
 slug: cocoa-and-chocolate-in-latin-america-history-farms-traditional-drinks
 title: "Cocoa and chocolate in Latin America: history, farms, traditional drinks and how to taste"
 description: The Amazonian origin of cocoa, its role in Mesoamerica, varieties, producing countries, visits to farms, drinks such as tejate or Santafereño chocolate, tasting and purchasing good chocolate.
+image: /img/cacao-y-chocolate.webp
+imageAlt: "Cocoa and chocolate in Latin America: history, farms, traditional drinks and how to taste"
 ---
 The chocolate that is eaten all over the world today was born in America. Long before becoming a tablet, chocolate or dessert, cocoa was a ceremonial drink, offering, medicine and even currency. Its seeds traveled from the Amazon rainforest to Mesoamerica, from there to Europe and then to the rest of the planet. For those who travel through Latin America, following the trail of cocoa is a delicious way to learn about history, tropical landscapes and communities that have been cultivating it for generations.
 

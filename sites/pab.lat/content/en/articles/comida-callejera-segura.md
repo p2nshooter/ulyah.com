@@ -2,6 +2,8 @@
 slug: street-food-in-latin-america-how-to-choose-stalls-what-to-try-and-how
 title: "Street food in Latin America: how to choose stalls, what to try and how to take care of your stomach"
 description: "Signs of a good street stall, typical dishes from each country, water and ice, sauces and raw materials, allergies, traveler's diarrhea and how to enjoy street food without unnecessary risks."
+image: /img/comida-callejera-segura.webp
+imageAlt: "Street food in Latin America: how to choose stalls, what to try and how to take care of your stomach"
 ---
 To get to know the cuisine of a Latin American country, it is not necessary to reserve a table at a famous restaurant. It is enough to go out on the street at lunchtime or at dusk: al pastor tacos spinning on the top, arepas on the griddle, freshly fried empanadas, anticuchos smoking on the grill, pupusas, choripanes, tamales, elotes, salteñas or fruit juices that you have never tried before. Street food is part of daily life, the work of thousands of families and the identity of each city.
 
