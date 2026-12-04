@@ -2,6 +2,8 @@
 slug: hiking-with-a-baby-baby-carrier-baby-carrier-and-the-right-tour-for
 title: "Hiking with a baby: baby carrier, baby carrier and the right tour for your first excursions"
 description: From when which carrier fits, how to protect your baby from sun, cold and wind, which tours are suitable and what belongs in the changing backpack.
+image: /img/wandern-mit-baby.webp
+imageAlt: "Hiking with a baby: baby carrier, baby carrier and the right tour for your first excursions"
 ---
 Going hiking with a baby initially sounds like a contradiction to many new parents. Babies are often wonderfully relaxed hiking companions: they sleep in the carrier, are soothed by the rocking and look into the treetops with big eyes. With the right equipment and realistic expectations, you can go out into nature with your child in the first few months.
 

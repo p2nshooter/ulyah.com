@@ -2,6 +2,8 @@
 slug: hiking-apps-and-gpx-tracks-navigate-digitally-without-getting-lost
 title: "Hiking apps and GPX tracks: Navigate digitally without getting lost"
 description: "Offline maps, GPX files, saving battery and the limits of technology: how to use navigation apps sensibly for day trips and long-distance hikes."
+image: /img/wander-apps-und-gpx.webp
+imageAlt: "Hiking apps and GPX tracks: Navigate digitally without getting lost"
 ---
 For most hikers today, the smartphone is the most important navigation tool. A good hiking app shows you topographical maps, your location with an accuracy of a few meters, elevation profiles and walking times. You can plan tours, load GPX files from trail operators and record your route. This is a huge improvement over earlier times when people puzzled at intersections with folded paper maps.
 

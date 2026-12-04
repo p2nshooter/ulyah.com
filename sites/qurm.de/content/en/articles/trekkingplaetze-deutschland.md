@@ -2,6 +2,8 @@
 slug: trekking-sites-in-germany-legally-camp-in-the-forest-instead-of-wild
 title: "Trekking sites in Germany: legally camp in the forest instead of wild camping"
 description: Why wild camping is usually forbidden in Germany, how trekking sites work, where they are available, how to book, what to expect on site and what rules apply to fire, toilets and rubbish.
+image: /img/trekkingplaetze-deutschland.webp
+imageAlt: "Trekking sites in Germany: legally camp in the forest instead of wild camping"
 ---
 A tent between trees, dinner on the stove, the sound of the forest as you fall asleep and dew on the outer tent in the morning: for many hikers, the night outside is the epitome of freedom. In Germany, this wish quickly comes up against legal limits, as wild camping is prohibited in almost all federal states. The good news: In more and more regions there are trekking sites, small, simple campsites in the middle of nature where you can legally spend a night. Here you can find out how the system works and how to plan your first tour with a tent.
 

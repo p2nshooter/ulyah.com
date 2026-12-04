@@ -2,6 +2,8 @@
 slug: hiking-in-the-heat-plan-tours-recognize-heat-exhaustion-and-heat
 title: "Hiking in the heat: plan tours, recognize heat exhaustion and heat stroke"
 description: "How to hike safely in midsummer: start early, choose shady tours, drink properly, wear clothing and sun protection, warning signs of heat exhaustion and heat stroke and what to do in an emergency."
+image: /img/hitze-beim-wandern.webp
+imageAlt: "Hiking in the heat: plan tours, recognize heat exhaustion and heat stroke"
 ---
 Hot summers have become more common in Germany. Days with more than 30 degrees, where the air is already cold in the morning, are now part of every summer. For hikers this means: A tour that was pleasant in May can become a serious strain on a south-facing slope in July. The body cools itself primarily through sweating. If it generates more heat than it can get rid of, body temperature rises and performance drops. In the worst case, heat stroke occurs, a life-threatening emergency. With clever planning, you can also go on beautiful tours in midsummer.
 

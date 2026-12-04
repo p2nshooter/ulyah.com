@@ -2,6 +2,8 @@
 slug: saxon-switzerland-the-most-beautiful-day-tours-between-bastei-and
 title: "Saxon Switzerland: The most beautiful day tours between Bastei and Schrammsteinen"
 description: "Bastei, Sweden holes, Lilienstein, Pfaffenstein, Schrammsteine and Kuhstall: day tours in the Elbe Sandstone Mountains with tips on arrival, crowds and national park rules."
+image: /img/saechsische-schweiz-tagestouren.webp
+imageAlt: "Saxon Switzerland: The most beautiful day tours between Bastei and Schrammsteinen"
 ---
 The Elbe Sandstone Mountains southeast of Dresden are one of the most unusual hiking areas in Germany. Over millions of years, water has shaped the sandstone into mesas, rocky pinnacles, gorges and reefs. Pines and beeches grow between the rocks, the narrow grounds are cool and mossy, and from the viewing points you can see far across the Elbe valley. Part of this landscape has been protected as the Saxon Switzerland National Park since 1990.
 

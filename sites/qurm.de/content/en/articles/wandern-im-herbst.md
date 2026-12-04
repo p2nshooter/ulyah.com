@@ -2,6 +2,8 @@
 slug: hiking-in-autumn-properly-plan-for-leaves-fog-short-days-and-hunting
 title: "Hiking in autumn: properly plan for leaves, fog, short days and hunting season"
 description: "Clear distant views, colorful forests and empty paths: how to plan autumn tours with shorter days, wet leaves, fog, hunts and closed huts safely and relaxed."
+image: /img/wandern-im-herbst.webp
+imageAlt: "Hiking in autumn: properly plan for leaves, fog, short days and hunting season"
 ---
 For many hikers, autumn is the most beautiful season. The heat of summer is over, the air is clear, and on some days the view from the summit extends to mountain ranges that disappear into the haze in summer. Beech, maple and larches color the slopes in yellow, orange and red, there is hoarfrost on the meadows in the morning, and the major excursion destinations become quieter after the summer holidays. At the same time, autumn requires slightly different planning: the days are getting shorter, wet leaves make paths slippery, fog can make orientation difficult, hunts take place in many forests, and huts and inns close after the season.
 

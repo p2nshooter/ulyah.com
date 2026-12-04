@@ -2,6 +2,8 @@
 slug: swabian-alb-hiking-along-the-albtrauf-to-caves-castles-and-juniper
 title: "Swabian Alb: Hiking along the Albtrauf, to caves, castles and juniper heaths"
 description: "Albtrauf, waterfalls, caves with Ice Age art, castles and juniper heaths: the most beautiful hiking destinations in the Swabian Alb, the Albsteig and tips on arrival and seasons."
+image: /img/schwaebische-alb-wandern.webp
+imageAlt: "Swabian Alb: Hiking along the Albtrauf, to caves, castles and juniper heaths"
 ---
 Anyone who looks south from Stuttgart will see a long, wooded wall on the horizon: the Albtrauf, the steep northern edge of the Swabian Alb. Behind it lies a plateau with juniper heaths, flocks of sheep, beech forests and wide fields, crossed by deep valleys. Beneath the surface lies a world of caves where Ice Age people created some of humanity's oldest works of art. There are also castles on rock spurs, waterfalls and springs in bright blue.
 

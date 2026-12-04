@@ -2,6 +2,8 @@
 slug: hiking-backpack-the-right-size-adjust-properly-and-pack-wisely
 title: "Hiking backpack: The right size, adjust properly and pack wisely"
 description: How many liters you need for a day trip, hut tour and long-distance hike, how to adjust the back length and hip belt and how to properly stow heavy things.
+image: /img/rucksack-packen-und-einstellen.webp
+imageAlt: "Hiking backpack: The right size, adjust properly and pack wisely"
 ---
 You won't even notice a backpack that fits well after an hour. A backpack that doesn't fit well reminds you of itself with every step you take: it pulls on your shoulders, pinches the small of your back, and rocks back and forth with every step. The causes are usually not the model, but rather the wrong size, an unsuitable back length or an unfavorable packing method.
 
