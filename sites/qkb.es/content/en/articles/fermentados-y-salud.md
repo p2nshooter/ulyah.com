@@ -2,6 +2,8 @@
 slug: fermented-foods-and-health-what-science-says-and-what-we-still-don-t
 title: "Fermented foods and health: what science says and what we still don't know"
 description: "What science says about fermented foods: difference between fermented and probiotic, proven benefits, common myths and who should be cautious."
+image: /img/fermentados-y-salud.webp
+imageAlt: "Fermented foods and health: what science says and what we still don't know"
 ---
 Kefir, yogurt, kombucha, sauerkraut, kimchi or fermented pickles: in recent years, fermented foods have gone from being a domestic tradition to starring on entire shelves in supermarkets, often accompanied by eye-catching health promises. Some of these promises are scientifically based, others are exaggerations, and many simply have not been studied.
 

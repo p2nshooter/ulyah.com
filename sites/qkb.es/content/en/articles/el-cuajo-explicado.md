@@ -2,6 +2,8 @@
 slug: rennet-explained-what-it-is-types-and-how-to-use-it-to-make-cheese-at
 title: "Rennet explained: what it is, types and how to use it to make cheese at home"
 description: What is rennet, how it acts on milk, the differences between animal, microbial, vegetable and thistle rennet, how to dose it, preserve it and what acid alternatives exist.
+image: /img/el-cuajo-explicado.webp
+imageAlt: "Rennet explained: what it is, types and how to use it to make cheese at home"
 ---
 Without rennet there would not be most of the cheeses we know. That small amount of liquid, sometimes just a few drops per liter of milk, is responsible for transforming a liquid food into a firm curd that can be cut, molded and, over time, turned into a manchego, an idiazábal or a humble fresh cheese.
 

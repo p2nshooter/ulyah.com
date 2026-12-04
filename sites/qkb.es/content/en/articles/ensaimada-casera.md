@@ -2,6 +2,8 @@
 slug: homemade-ensaimada-in-the-style-of-mallorca-dough-butter-stretching
 title: "Homemade ensaimada in the style of Mallorca: dough, butter, stretching and long fermentation"
 description: "How to make ensaimadas at home: very elastic dough, stretched thin with butter, spiral, overnight fermentation, baking and fillings."
+image: /img/ensaimada-casera.webp
+imageAlt: "Homemade ensaimada in the style of Mallorca: dough, butter, stretching and long fermentation"
 ---
 The ensaimada is the most emblematic piece of Mallorcan pastry: a light, flaky and tender spiral, covered in icing sugar, that melts in the mouth. Its name comes from *saïm*, the Mallorcan word for lard, the ingredient that gives it its unique texture and unmistakable aroma. The "Ensaimada de Mallorca" has a Protected Geographical Indication, which regulates how it is made on the island.
 

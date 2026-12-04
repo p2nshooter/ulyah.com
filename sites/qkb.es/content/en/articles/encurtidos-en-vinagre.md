@@ -2,6 +2,8 @@
 slug: homemade-pickles-in-vinegar-gherkins-chives-and-chillies-with-the
 title: "Homemade pickles in vinegar: gherkins, chives and chillies with the right acidity"
 description: "Pickles in vinegar at home: 5% vinegar, non-reducing proportions, quick refrigerator pickles, water bath preserves and Spanish recipes."
+image: /img/encurtidos-en-vinagre.webp
+imageAlt: "Homemade pickles in vinegar: gherkins, chives and chillies with the right acidity"
 ---
 Pickles are vegetables preserved in an acidic medium, usually vinegar. In Spain they have a long tradition: the banderillas and gildas of the bars, the olives with gherkins and chives, the Ibarra chillies, the pickled garlic or the Almagro eggplants. Made at home, they allow you to control salt, sugar and aromas, and take advantage of seasonal vegetables.
 

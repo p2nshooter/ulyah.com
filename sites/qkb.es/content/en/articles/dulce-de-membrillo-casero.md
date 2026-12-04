@@ -2,6 +2,8 @@
 slug: homemade-quince-candy-cooking-point-molding-and-the-perfect-pair-with
 title: "Homemade quince candy: cooking, point, molding and the perfect pair with cheese"
 description: "Homemade quince meat: prepare the fruit, sugar proportion, cooking until reddish, point, molding, conservation and ideas with cheese."
+image: /img/dulce-de-membrillo-casero.webp
+imageAlt: "Homemade quince candy: cooking, point, molding and the perfect pair with cheese"
 ---
 Quince is one of those fruits that almost no one eats raw. It is hard, acidic, rough and somewhat astringent, but it has a perfumed aroma that fills the kitchen in autumn. Cooked with sugar for long enough, it is transformed into **meat or quince paste**: a firm paste, reddish in color and jewel-like shine, which is cut into slices and accompanies the cheese in one of the most classic pairings of Spanish cuisine.
 

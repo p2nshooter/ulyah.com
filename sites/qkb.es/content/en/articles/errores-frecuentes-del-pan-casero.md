@@ -2,6 +2,8 @@
 slug: common-homemade-bread-mistakes-and-how-to-correct-them-diagnosis
 title: "Common homemade bread mistakes and how to correct them: diagnosis guide by symptoms"
 description: "Why homemade bread comes out dense, flat, pale, rubbery, burnt on the bottom or with a large hole under the crust: probable causes and specific solutions, ordered by symptom."
+image: /img/errores-frecuentes-del-pan-casero.webp
+imageAlt: "Common homemade bread mistakes and how to correct them: diagnosis guide by symptoms"
 ---
 Everyone who makes bread at home has ever pulled something out of the oven that didn't look like what they expected: a dense brick, a flat cake, a pale crust, or a moist crumb that sticks to the knife. The good thing is that bread is very expressive: each defect tells what happened during the process. Learning to read it is the fastest way to improve.
 

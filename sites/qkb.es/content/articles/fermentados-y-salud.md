@@ -3,6 +3,8 @@ title: Alimentos fermentados y salud: lo que dice la ciencia y lo que todavía n
 description: Qué dice la ciencia sobre los fermentados: diferencia entre fermentado y probiótico, beneficios demostrados, mitos frecuentes y quién debe tener precaución.
 category: kefir-y-fermentados
 date: 2026-10-04
+image: /img/fermentados-y-salud.webp
+imageAlt: "Alimentos fermentados y salud: lo que dice la ciencia y lo que todavía no sabemos"
 ---
 Kéfir, yogur, kombucha, chucrut, kimchi o encurtidos fermentados: en los últimos años, los alimentos fermentados han pasado de ser una tradición doméstica a protagonizar estanterías enteras en los supermercados, a menudo acompañados de promesas de salud llamativas. Algunas de esas promesas tienen base científica, otras son exageraciones y muchas simplemente no se han estudiado.
 

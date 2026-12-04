@@ -2,6 +2,8 @@
 slug: how-to-care-for-and-feed-sourdough-proportions-refrigerator-travel
 title: "How to care for and feed sourdough: proportions, refrigerator, travel and rescues"
 description: "Everything to keep your sourdough healthy for years: feeding rates, when to use it, how to store it in the refrigerator, how to dry it for travel, how to reactivate it and how to change its flavor."
+image: /img/cuidar-y-alimentar-la-masa-madre.webp
+imageAlt: "How to care for and feed sourdough: proportions, refrigerator, travel and rescues"
 ---
 Creating sourdough is the exciting part; keeping it alive for years is the part that really makes the difference. A well-tended sourdough is predictable: you know how long it takes to rise, what it smells like at its best, and how it will behave in bread. A neglected sourdough, on the other hand, is slow, very acidic and capricious.
 

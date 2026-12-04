@@ -2,6 +2,8 @@
 slug: guide-to-flours-for-bread-and-pastries-strength-protein-whole-wheat
 title: "Guide to flours for bread and pastries: strength, protein, whole wheat, rye and spelled"
 description: "How to choose flour: what strength or W means, protein and gluten, loose, bread-making and strength flour, whole wheat, rye, spelled and equivalences."
+image: /img/guia-de-harinas-para-pan.webp
+imageAlt: "Guide to flours for bread and pastries: strength, protein, whole wheat, rye and spelled"
 ---
 Flour is the main ingredient in bread and almost all pastries, and also the one that generates the most doubts in the supermarket. Wheat, bread-making, strength, pastry, wholemeal, spelled, rye, 00, T65 flour... Each one behaves in a different way, and choosing the wrong one can turn a spongy brioche into a sticky dough that doesn't rise, or a tender muffin into a hard muffin.
 
