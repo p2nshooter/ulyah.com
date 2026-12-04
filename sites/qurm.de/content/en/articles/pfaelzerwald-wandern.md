@@ -2,6 +2,8 @@
 slug: palatinate-forest-rock-tours-castles-and-hut-hiking-between-kalmit
 title: "Palatinate Forest: rock tours, castles and hut hiking between Kalmit and Dahner Felsenland"
 description: "Hiking in the Palatinate Forest: Buntsandsteinfelsen in the Dahner Felsenland, Teufelstisch, Altschlossfelsen, Trifels and Kalmit, plus the huts of the Palatinate Forest Association and tips for…"
+image: /img/pfaelzerwald-wandern.webp
+imageAlt: "Palatinate Forest: rock tours, castles and hut hiking between Kalmit and Dahner Felsenland"
 ---
 The Palatinate Forest is one of the largest contiguous forest areas in Germany and, together with the French Northern Vosges, forms a cross-border UNESCO biosphere reserve. Its peaks are not high; the Kalmit, the highest point, reaches almost 673 meters. Nevertheless, hiking here is anything but boring. Red sandstone cliffs in the most bizarre shapes rise out of the forests, castles sit enthroned on mountain spurs, and on almost every corner there is a Palatinate Forest Association hut with Palatinate cuisine and spritzer. Hut hiking is its own culture here, and it makes the Palatinate Forest one of the most sociable hiking areas in Germany.
 

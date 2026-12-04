@@ -2,6 +2,8 @@
 slug: gorges-in-bavaria-partnachklamm-hollentalklamm-breitachklamm-and-more
 title: "Gorges in Bavaria: Partnachklamm, Höllentalklamm, Breitachklamm and more"
 description: "Roaring water, narrow rock faces and climbs in the rock: the most famous gorges in the Bavarian Alps with tips on opening times, crowds, clothing and safety."
+image: /img/klammen-in-bayern.webp
+imageAlt: "Gorges in Bavaria: Partnachklamm, Höllentalklamm, Breitachklamm and more"
 ---
 A gorge is a narrow, deeply cut gorge that a mountain stream has dug into the rock over thousands of years. The walls are so close together that you can only see the sky as a narrow strip, the water thunders beneath you through pools and over steps, and everywhere it drips, sprays and rushes. There are a number of such gorges in the Bavarian Alps, which are accessible through paths, galleries, tunnels and bridges. For many families and hikers, they are among the most impressive excursion destinations ever.
 

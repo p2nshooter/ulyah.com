@@ -2,6 +2,8 @@
 slug: emergency-on-the-mountain-make-an-emergency-call-provide-first-aid
 title: "Emergency on the mountain: Make an emergency call, provide first aid, expect rescue"
 description: "What you do in the event of an accident while hiking: Secure yourself, call 112, give your location, treat the injured and instruct the helicopter."
+image: /img/notfall-am-berg.webp
+imageAlt: "Emergency on the mountain: Make an emergency call, provide first aid, expect rescue"
 ---
 A sprained ankle on the descent, a fall on wet roots, a circulatory collapse in the midday heat: emergencies while hiking usually come without warning, and the people accompanying you are often alone in the situation at that moment. If you then know what to do and in what order, you will remain calmer and help more effectively.
 

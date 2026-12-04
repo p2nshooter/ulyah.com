@@ -2,6 +2,8 @@
 slug: cows-in-the-pasture-safely-past-with-dogs-and-children-mother-cows
 title: "Cows in the pasture: safely past with dogs and children, mother cows and herd guard dogs"
 description: Why mother cows defend their calves, how to safely cross pastures with dogs and children, recognize warning signs and how to behave around livestock guard dogs.
+image: /img/kuehe-auf-der-weide.webp
+imageAlt: "Cows in the pasture: safely past with dogs and children, mother cows and herd guard dogs"
 ---
 Cows in an alpine meadow are part of the image that many people have in their minds about hiking in the mountains. Most of the time the animals are peaceful, grazing, dozing and at most just looking curiously after hikers. Nevertheless, incidents occur every year in which hikers are harassed, knocked over or injured by cows. Two things almost always play a role: mother cows with calves and dogs. If you understand the animals' body language and follow a few simple rules, you can almost always get past any herd without any problems. This also applies to flocks of sheep, which are increasingly being guarded by large livestock guard dogs.
 

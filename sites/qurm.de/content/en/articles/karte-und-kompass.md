@@ -2,6 +2,8 @@
 slug: map-and-compass-orientation-without-battery-step-by-step
 title: "Map and compass: orientation without battery step by step"
 description: "Scale, contour lines, positioning the map to the north and determining the direction of travel: the basics of classic orientation, which will help you even if your cell phone fails."
+image: /img/karte-und-kompass.webp
+imageAlt: "Map and compass: orientation without battery step by step"
 ---
 Today, most hikers navigate using their cell phones, and it works surprisingly well. Nevertheless, it is worth mastering a map and compass. Batteries run out, cell phones fall into the stream, and the GPS signal is sometimes inaccurate in deep valleys or thick fog. Above all, a paper map helps you to keep an overview: you can see at a glance where valleys, ridges, huts and descent options are and can better assess your tour in the terrain.
 

@@ -2,6 +2,8 @@
 slug: malerweg-eight-stages-through-the-elbe-sandstone-mountains
 title: "Malerweg: Eight stages through the Elbe Sandstone Mountains"
 description: The Malerweg leads through Saxon Switzerland in eight stages over around 115 kilometers. Course, character of the stages, overnight stay and planning tips.
+image: /img/malerweg-saechsische-schweiz.webp
+imageAlt: "Malerweg: Eight stages through the Elbe Sandstone Mountains"
 ---
 The Malerweg is one of the most famous long-distance hiking trails in Germany, and there are good reasons for that. For around 115 kilometers it leads through the rock world of Saxon Switzerland: over table mountains and through narrow grounds, past viewpoints that attracted Romantic painters as early as the 18th and 19th centuries. This is where the name comes from. Artists like Adrian Ludwig Richter and Caspar David Friedrich traveled in this landscape, and you can still recognize some of their motifs today.
 

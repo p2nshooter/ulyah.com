@@ -2,6 +2,8 @@
 slug: spending-the-night-in-the-hut-reservation-hut-sleeping-bag-camp-and
 title: "Spending the night in the hut: reservation, hut sleeping bag, camp and hut rules"
 description: "The first night in a mountain hut: reserve in good time, hut sleeping bag and packing list, camp, half board and mountaineering food, hut rest, drying room and cancellation."
+image: /img/huettenuebernachtung.webp
+imageAlt: "Spending the night in the hut: reservation, hut sleeping bag, camp and hut rules"
 ---
 A night in a mountain hut is one of the most beautiful experiences in the mountains. In the evening, people from all over the world sit at long wooden tables, there are cheese dumplings or lentils with spaetzle, outside the sky turns red, and when the stars come out, it is as quiet as it ever gets in the valley. The next morning you start early, with cool air and the whole day ahead of you. Anyone who spends the night in a hut for the first time has many questions: Do I have to make a reservation? What is a cabin sleeping bag? How's the food going? This guide explains the processes and unwritten rules.
 

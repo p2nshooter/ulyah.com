@@ -2,6 +2,8 @@
 slug: provisions-and-drink-when-hiking-how-much-water-what-snacks-what
 title: "Provisions and drink when hiking: How much water, what snacks, what lasts in the heat?"
 description: How much you should drink while hiking, water from streams and wells, electrolytes, the best snacks for energy, snacks without spoiling, recognizing hunger pangs and provisions for children.
+image: /img/proviant-und-trinken.webp
+imageAlt: "Provisions and drink when hiking: How much water, what snacks, what lasts in the heat?"
 ---
 If you don't drink or eat enough while hiking, you often don't notice it until late: your legs get heavy, your mood drops, your head hurts, and suddenly the last climb feels twice as long. With the right provisions, however, you will stay productive all day, make better decisions and have more fun on the tour. It's not about expensive sports nutrition. A few basic rules about water, salt and energy, as well as food that can survive a day in a backpack, are completely sufficient.
 
