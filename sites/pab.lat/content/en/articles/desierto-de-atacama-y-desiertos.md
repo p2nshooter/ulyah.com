@@ -2,6 +2,8 @@
 slug: the-atacama-desert-and-other-deserts-in-latin-america-how-to-visit
 title: "The Atacama Desert and other deserts in Latin America: how to visit them safely"
 description: "Atacama, the Uyuni salt flats, Huacachina and Nazca, Ischigualasto, the deserts of Mexico and the Lençóis: extreme heat and cold, sun, altitude, driving, starry skies and how to take care of the…"
+image: /img/desierto-de-atacama-y-desiertos.webp
+imageAlt: "The Atacama Desert and other deserts in Latin America: how to visit them safely"
 ---
 Few landscapes are as impressive as a desert. In Latin America there are some of the most extraordinary on the planet: the Atacama, in northern Chile, one of the driest places on Earth; the Uyuni salt flat, in Bolivia, a white plain that seems to have no end; the dunes of Ica and the Nazca lines in Peru; the sculpted rock valleys of Ischigualasto and Talampaya in Argentina; or the deserts of northern Mexico, with their giant cacti and extinct volcanoes.
 

@@ -2,6 +2,8 @@
 slug: real-distances-and-times-in-latin-america-why-maps-are-deceiving-and
 title: "Real distances and times in Latin America: why maps are deceiving and how to plan"
 description: "Why land trips take longer than the map says: mountains, gravel, rain, traffic, borders and blockades, reference routes, plane or bus door to door and how to leave room."
+image: /img/distancias-y-tiempos-reales.webp
+imageAlt: "Real distances and times in Latin America: why maps are deceiving and how to plan"
 ---
 One of the most common mistakes when planning a trip to Latin America is looking at the map and thinking that two cities are "close." On paper, three or four hundred kilometers seems like a morning's trip. In reality, that same stretch can include a mountain range, dozens of curves, road works, a police checkpoint, rain that causes a landslide, and leaving a big city at rush hour. Result: the trip takes twice as long as planned and the itinerary falls apart.
 

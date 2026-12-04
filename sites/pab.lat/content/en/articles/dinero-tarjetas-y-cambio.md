@@ -2,6 +2,8 @@
 slug: money-on-the-trip-through-latin-america-cards-atms-cash-change-and
 title: "Money on the trip through Latin America: cards, ATMs, cash, change and tips"
 description: Currencies of the region, card or cash, how to avoid commissions and dynamic conversion, change money safely, ATMs, tips and what to do if you lose the card.
+image: /img/dinero-tarjetas-y-cambio.webp
+imageAlt: "Money on the trip through Latin America: cards, ATMs, cash, change and tips"
 ---
 Paying for a taxi in a mountain town, leaving a tip in a restaurant in Buenos Aires, withdrawing cash at an ATM in Cartagena or buying crafts in a market in Oaxaca: money accompanies every moment of the trip, and managing it well saves much more than it seems. Banking fees, unfavorable exchange rates, ATMs that charge for each withdrawal or the famous dynamic conversion in the card machine can add up to a significant amount at the end of the trip.
 

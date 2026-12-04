@@ -2,6 +2,8 @@
 slug: crossing-borders-by-land-in-latin-america-migration-customs-vehicles
 title: "Crossing borders by land in Latin America: migration, customs, vehicles and precautions"
 description: How a land border crossing works, what documents to bring, fees, schedules and closures due to snow, food health controls, crossings with your own or rented car and how to avoid scams.
+image: /img/cruzar-fronteras-por-tierra.webp
+imageAlt: "Crossing borders by land in Latin America: migration, customs, vehicles and precautions"
 ---
 Crossing a border by land is one of the most characteristic experiences of a long trip through Latin America. From Lake Titicaca to the border between Peru and Bolivia, from the high mountain pass between Mendoza and Santiago, from the bridges over the Uruguay River or from the Central American passes where in a few hours you can change country, currency and accent. It is also a time that can generate nerves: lines, forms, baggage checks and, sometimes, people trying to take advantage of the traveler's confusion.
 
