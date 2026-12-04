@@ -2,6 +2,8 @@
 slug: understanding-route-markings-diamonds-bars-signposts-and-quality-seals
 title: "Understanding route markings: diamonds, bars, signposts and quality seals"
 description: "Reading hiking signs in Germany: club markings, long-distance trail logos, red-white-red mountain trails, signposts with walking times and quality seals, and what to do without markings."
+image: /img/wegmarkierungen-verstehen.webp
+imageAlt: "Understanding route markings: diamonds, bars, signposts and quality seals"
 ---
 A white St. Andrew's cross on a tree, a red diamond on a post, a yellow signpost with walking times, a logo with a stylized castle: Anyone hiking in Germany will encounter a confusing variety of signs. There is a simple reason for this. Most trails were created and marked by regional hiking clubs, often over a hundred years ago, and each club has developed its own system. There are also logos for long-distance hiking trails, award-winning trails and themed trails. Anyone who understands the principle can still find their way around quickly. This guide explains the most important signs and gives rules for when you're on the go.
 

@@ -2,6 +2,8 @@
 slug: westweg-in-the-black-forest-from-pforzheim-to-basel-on-the-red-diamond
 title: "Westweg in the Black Forest: From Pforzheim to Basel on the red diamond"
 description: "Around 285 kilometers via Hornisgrinde, Feldberg and Belchen: route, sections, variants, overnight stay and tips for the oldest long-distance hiking trail in the Black Forest."
+image: /img/westweg-schwarzwald.webp
+imageAlt: "Westweg in the Black Forest: From Pforzheim to Basel on the red diamond"
 ---
 The Westweg is the classic long-distance hiking trail in the Black Forest and one of the oldest in Germany. The Black Forest Association created it around 1900, and since then it has led from Pforzheim in the north to Basel in the south, always along the highest elevations of the low mountain range. On the way you will experience everything that defines the Black Forest: deep fir forests, high moors, cirque lakes, wide areas with heather, farms with low roofs and, on clear days, the view over the Rhine plain to the Vosges and the Alps.
 

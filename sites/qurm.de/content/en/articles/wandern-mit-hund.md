@@ -2,6 +2,8 @@
 slug: hiking-with-a-dog-preparation-leash-rules-and-consideration-on-the-way
 title: "Hiking with a dog: preparation, leash rules and consideration on the way"
 description: Which tours are suitable for your dog, what should be in the backpack, where leashes are required and how you can get heat, grazing animals and sore paws under control.
+image: /img/wandern-mit-hund.webp
+imageAlt: "Hiking with a dog: preparation, leash rules and consideration on the way"
 ---
 For many dogs, there is nothing better than a long day outside: new smells, streams to jump in, roots and stones under their paws and their human with them all day. Hiking with a dog can be a wonderful shared experience. In order for it to stay that way, it takes a little planning, because a dog has different needs and limits than a human, and along the way you will meet other hikers, grazing animals and wild animals that you have to be considerate of.
 

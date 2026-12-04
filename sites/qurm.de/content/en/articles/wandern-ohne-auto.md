@@ -2,6 +2,8 @@
 slug: hiking-without-a-car-plan-route-hikes-by-bus-and-train
 title: "Hiking without a car: Plan route hikes by bus and train"
 description: "This is how you plan hikes by bus and train: route tours, timetable and last connection, Germany ticket, guest cards, on-call buses and a plan B for cancellations."
+image: /img/wandern-ohne-auto.webp
+imageAlt: "Hiking without a car: Plan route hikes by bus and train"
 ---
 If you go hiking by car, you are tied to the parking lot and always have to go back there at the end. Using buses and trains opens up a completely different type of hiking: the route hike. You start at a train station, walk over a ridge, through a valley or a whole section of a long-distance hiking trail and get back on at the end at another train station. In addition, there are relaxed return journeys without being tired at the wheel, no searching for parking spaces in overcrowded hiking car parks and a smaller ecological footprint. In Germany, this is possible in many regions, but requires some planning.
 

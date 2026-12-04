@@ -2,6 +2,8 @@
 slug: buy-hiking-shoes-categories-fit-and-breaking-in-without-blisters
 title: "Buy hiking shoes: categories, fit and breaking in without blisters"
 description: Low shoes, trekking boots or mountain boots? How to choose the right category, avoid mistakes when trying on and break in new shoes properly.
+image: /img/wanderschuhe-kaufen.webp
+imageAlt: "Buy hiking shoes: categories, fit and breaking in without blisters"
 ---
 No piece of equipment determines a good day of hiking as much as shoes. A shoe that's too tight will turn a nice descent into torture, a shoe that's too soft will cause you to twist your ankle on scree, and a boot that isn't broken in will give you blisters on the second day of a long-distance hike that will stay with you for the rest of the week. At the same time, the selection in specialist retailers is huge, and the terms on the labels are often of little help.
 

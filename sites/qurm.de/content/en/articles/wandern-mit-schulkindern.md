@@ -2,6 +2,8 @@
 slug: hiking-with-school-children-how-far-how-high-and-how-fun-it-is
 title: "Hiking with school children: How far, how high and how fun it is"
 description: "Hiking with children aged 6 to 12: realistic routes and altitudes, tours with goals, motivation without bribery, equipment and safety rules on the mountain."
+image: /img/wandern-mit-schulkindern.webp
+imageAlt: "Hiking with school children: How far, how high and how fun it is"
 ---
 A special phase when hiking with children begins with school age. They are no longer carried and no longer just run from puddle to puddle, they create real routes, first peaks and maybe even a night in the hut. At the same time, they have their own ideas about what a good day is, and “hiking” sounds boring to many people. But with realistic tours, exciting destinations and a little involvement in the planning, it can become a passion that lasts a lifetime. This guide will help you choose the right tour and keep everyone happy along the way.
 

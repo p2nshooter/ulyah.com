@@ -2,6 +2,8 @@
 slug: hiking-with-small-children-how-two-to-five-year-olds-like-to-run
 title: "Hiking with small children: How two to five year olds like to run"
 description: "Realistic routes, the right tour, games on the go, provisions and equipment: this makes hiking with small children an experience for everyone."
+image: /img/wandern-mit-kleinkindern.webp
+imageAlt: "Hiking with small children: How two to five year olds like to run"
 ---
 Hiking with a small child is completely different than hiking with adults. The goal is not the summit, but the path to get there, in the literal sense: the stream into which you can throw stones, the fallen tree over which you have to balance, the snail on the side of the path. If you accept this, you can spend wonderful days outside with two to five year olds. On the other hand, those who want to “complete” a route usually experience tears, defiance and a frustrating journey back with a child on their shoulders.
 

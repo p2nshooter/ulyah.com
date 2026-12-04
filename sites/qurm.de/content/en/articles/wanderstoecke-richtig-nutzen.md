@@ -2,6 +2,8 @@
 slug: use-hiking-poles-correctly-adjust-the-length-loop-technique-and
 title: "Use hiking poles correctly: adjust the length, loop technique and walking technique uphill and downhill"
 description: "When hiking poles help and when they are annoying: the right length, telescopic or folding pole, gripping the loop correctly, technique for ascent, descent and crossing, typical mistakes and care."
+image: /img/wanderstoecke-richtig-nutzen.webp
+imageAlt: "Use hiking poles correctly: adjust the length, loop technique and walking technique uphill and downhill"
 ---
 Twenty years ago, hikers with sticks on German low mountain paths were laughed at. Today you can see them everywhere, in the Allgäu as well as in the Palatinate Forest. There are good reasons for this: When used correctly, poles relieve the strain on the knees and hips when descending, provide support on slippery surfaces, help when crossing streams and put the arms to work when going up steep hills. However, if used incorrectly, they are useless or even a hindrance. Many people wear their poles too short, grip the strap incorrectly or use them where they should have their hands free. This guide explains how to find the right poles, adjust them correctly and walk with them.
 
