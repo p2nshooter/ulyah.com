@@ -3,6 +3,8 @@ title: Conservas caseras al baño maría con seguridad: acidez, botulismo, tiemp
 description: Conservas caseras seguras: qué se puede tratar al baño maría y qué no, botulismo, tomate acidificado, tiempos, vacío y señales de conserva estropeada.
 category: conservas
 date: 2026-10-04
+image: /img/conservas-al-bano-maria-con-seguridad.webp
+imageAlt: "Conservas caseras al baño maría con seguridad: acidez, botulismo, tiempos y cierre al vacío"
 ---
 Las conservas caseras en tarros de cristal forman parte de la tradición de muchas familias españolas: tomate en verano, pimientos asados, mermeladas, melocotón en almíbar. Bien hechas, permiten disfrutar de los productos de temporada durante todo el año. Mal hechas, pueden ser peligrosas. La principal amenaza tiene nombre propio: el **botulismo**, una intoxicación poco frecuente pero muy grave.
 

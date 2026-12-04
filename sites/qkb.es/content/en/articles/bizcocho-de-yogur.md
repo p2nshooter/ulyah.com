@@ -2,6 +2,8 @@
 slug: yogurt-cake-with-the-glass-measure-the-easy-recipe-of-a-lifetime-and
 title: "Yogurt cake with the glass measure: the easy recipe of a lifetime and its variants"
 description: "The traditional yogurt cake with the measurement of the glass: proportions, mix, oven, why it sinks or remains dry, conservation and variants."
+image: /img/bizcocho-de-yogur.webp
+imageAlt: "Yogurt cake with the glass measure: the easy recipe of a lifetime and its variants"
 ---
 The yogurt cake is probably the first pastry recipe that many people in Spain learned. Its great advantage is that it does not need a scale: the yogurt glass itself serves as a measure for the rest of the ingredients. It is fluffy, aromatic, prepared in ten minutes and is the perfect base for breakfasts, snacks and simple birthday cakes.
 

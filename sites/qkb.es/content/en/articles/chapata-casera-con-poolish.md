@@ -2,6 +2,8 @@
 slug: homemade-ciabatta-with-poolish-open-crumb-thin-crust-and-handling-of
 title: "Homemade ciabatta with poolish: open crumb, thin crust and handling of wet doughs"
 description: "Italian ciabatta recipe at home with poolish preferment and 75% hydration: how to prepare the poolish, handle a very wet dough with folds, divide without degassing and bake with steam."
+image: /img/chapata-casera-con-poolish.webp
+imageAlt: "Homemade ciabatta with poolish: open crumb, thin crust and handling of wet doughs"
 ---
 Ciabatta, or *ciabatta* in Italian, is a young bread in the history of baking: it was popularized in Italy in the 1980s as an answer to the French baguette. Its name means "slipper", due to its flat and elongated shape. What makes it special is its very open, moist and shiny crumb, with large, irregular alveoli, and a thin, crispy crust, perfect for sandwiches and for dipping in oil.
 

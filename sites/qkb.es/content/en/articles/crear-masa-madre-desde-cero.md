@@ -2,6 +2,8 @@
 slug: how-to-create-sourdough-from-scratch-in-7-to-14-days-explained-day-by
 title: How to create sourdough from scratch in 7 to 14 days, explained day by day
 description: "Guide to creating your own cultured sourdough with just flour and water: what flour to use, temperature, day-by-day calendar, the false rise of the third day and how to know that it is ready to bake."
+image: /img/crear-masa-madre-desde-cero.webp
+imageAlt: "How to create sourdough from scratch in 7 to 14 days, explained day by day"
 ---
 Sourdough is a culture of wild yeast and lactic bacteria that feeds on flour and water. Bread has been made with it for thousands of years, long before commercial yeast existed. Creating it at home doesn't require anything special: flour, water, a jar, a scale and about ten days of perseverance.
 

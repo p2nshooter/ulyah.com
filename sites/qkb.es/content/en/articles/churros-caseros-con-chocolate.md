@@ -2,6 +2,8 @@
 slug: homemade-churros-with-hot-chocolate-dough-churrera-safe-frying-and
 title: "Homemade churros with hot chocolate: dough, churrera, safe frying and porras"
 description: "How to make churros at home with flour, water and salt: proportions, why use a star nozzle, oil temperature, risk-free frying, batons, and thick hot chocolate for dipping."
+image: /img/churros-caseros-con-chocolate.webp
+imageAlt: "Homemade churros with hot chocolate: dough, churrera, safe frying and porras"
 ---
 Few things are as Spanish as a breakfast of churros with chocolate on a winter Sunday, or the last stop of a night of partying at a churrería. Churros are, in their most classic version, a very simple dough made of flour, water and salt, which is fried in very hot oil and sprinkled, if desired, with sugar. Its secret is not in the ingredients, but in the technique: the consistency of the dough, the shape of the nozzle and the temperature of the oil.
 

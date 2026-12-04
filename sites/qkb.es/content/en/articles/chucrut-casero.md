@@ -2,6 +2,8 @@
 slug: homemade-sauerkraut-fermented-cabbage-with-just-salt-step-by-step-and
 title: "Homemade sauerkraut: fermented cabbage with just salt, step by step and without errors"
 description: "How to make sauerkraut at home with cabbage and 2% salt: exact proportions, how to press, how much to ferment, the difference between surface yeast and mold, variants and preservation."
+image: /img/chucrut-casero.webp
+imageAlt: "Homemade sauerkraut: fermented cabbage with just salt, step by step and without errors"
 ---
 Sauerkraut is cabbage fermented with salt. Nothing else. It does not contain vinegar, sugar, or purchased cultures. The entire transformation is carried out by lactic acid bacteria that live naturally in the leaves of cabbage, which convert their sugars into lactic acid. The result is an acidic, crunchy and aromatic vegetable, which is preserved for months and goes wonderfully with meats, legumes, sandwiches and salads.
 

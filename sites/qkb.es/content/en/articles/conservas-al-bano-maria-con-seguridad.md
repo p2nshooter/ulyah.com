@@ -2,6 +2,8 @@
 slug: homemade-preserves-in-a-water-bath-safely-acidity-botulism-times-and
 title: "Homemade preserves in a water bath safely: acidity, botulism, times and vacuum sealing"
 description: "Safe home preserves: what can be treated in a water bath and what cannot, botulism, acidified tomato, times, vacuum and signs of spoiled preserves."
+image: /img/conservas-al-bano-maria-con-seguridad.webp
+imageAlt: "Homemade preserves in a water bath safely: acidity, botulism, times and vacuum sealing"
 ---
 Homemade preserves in glass jars are part of the tradition of many Spanish families: tomato in summer, roasted peppers, jams, peaches in syrup. Well made, they allow you to enjoy seasonal products all year round. Done poorly, they can be dangerous. The main threat has its own name: **botulism**, a rare but very serious poisoning.
 

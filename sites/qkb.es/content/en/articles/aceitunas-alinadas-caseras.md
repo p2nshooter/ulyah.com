@@ -2,6 +2,8 @@
 slug: homemade-dressed-olives-how-to-remove-the-bitterness-from-green
 title: "Homemade dressed olives: how to remove the bitterness from green olives and dress them in the traditional style"
 description: How to remove bitterness from green olives with water or brine, split or crush them, season them in the traditional style and preserve them safely.
+image: /img/aceitunas-alinadas-caseras.webp
+imageAlt: "Homemade dressed olives: how to remove the bitterness from green olives and dress them in the traditional style"
 ---
 Anyone who has ever tasted an olive freshly picked from the tree knows that it is inedible: it has an intense bitterness that is nothing like the olives eaten with an aperitif. This bitterness is due to a natural compound called **oleuropein**, and transforming the olive into a tasty snack consists precisely of eliminating it, a process that in many towns in Spain is called "sweetening" the olives.
 

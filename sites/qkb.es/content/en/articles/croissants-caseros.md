@@ -2,6 +2,8 @@
 slug: homemade-butter-croissants-step-by-step-rolling-temperatures-and
 title: "Homemade butter croissants: step-by-step rolling, temperatures and forming"
 description: "Croissants at home step by step: base dough, butter block, double and single turn lamination, forming, fermentation below 27°C and baking."
+image: /img/croissants-caseros.webp
+imageAlt: "Homemade butter croissants: step-by-step rolling, temperatures and forming"
 ---
 The croissant is one of the most demanding pieces of pastry and, at the same time, one of the most rewarding to make at home. Its secret is in the **laminate**: a dough fermented with yeast and a sheet of butter that is folded and stretched several times to form dozens of very thin layers. In the oven, the water in the dough and butter turns into steam, separating the layers and creating that characteristic honeycomb structure.
 
