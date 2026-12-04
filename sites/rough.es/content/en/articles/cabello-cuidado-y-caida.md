@@ -2,6 +2,8 @@
 slug: male-hair-daily-care-dandruff-and-hair-loss-what-is-normal-and-when
 title: "Male hair: daily care, dandruff and hair loss, what is normal and when to consult a dermatologist"
 description: "How to take care of your hair sensibly: washing, styling and cutting, dandruff, how much hair is normal to lose, types of hair loss, treatments with medical endorsement and false promises that…"
+image: /img/cabello-cuidado-y-caida.webp
+imageAlt: "Male hair: daily care, dandruff and hair loss, what is normal and when to consult a dermatologist"
 ---
 Hair is one of the parts of the appearance that worries many men the most, and also one of the ones that accumulate the most myths. Shampoos that promise to stop baldness, miracle lotions, supplements that would make hair grow in weeks... The reality is simpler and, at the same time, more demanding: daily hair care is easy and does not require expensive products, while hair loss, when it goes beyond normal, is a medical issue that deserves a diagnosis and not home remedies.
 

@@ -2,6 +2,8 @@
 slug: leather-boots-goodyear-or-blake-construction-leather-types-models-and
 title: "Leather boots: Goodyear or Blake construction, leather types, models and how to choose ones that will last decades"
 description: "How to choose quality leather boots: Goodyear, Blake or glued construction, types of leather, classic models from Chelsea to jacket, fit, soles and Spanish shoemaking tradition."
+image: /img/botas-de-cuero.webp
+imageAlt: "Leather boots: Goodyear or Blake construction, leather types, models and how to choose ones that will last decades"
 ---
 Good leather boots can last you twenty years. They adapt to the shape of the foot, gain character with each wrinkle, and when the sole wears out, a shoemaker can replace it and leave them ready for another decade. Poorly made boots, on the other hand, come loose, become deformed and end up in the trash within a couple of winters. From the outside, sometimes it is difficult to distinguish them. The difference is in how they are constructed and the leather with which they were made.
 

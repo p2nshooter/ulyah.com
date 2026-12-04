@@ -2,6 +2,8 @@
 slug: azabache-from-asturias-the-black-stone-of-pilgrims-how-to-recognize
 title: "Azabache from Asturias: the black stone of pilgrims, how to recognize and care for it"
 description: What is jet, why the Asturian jet is famous, its link with the Camino de Santiago and the fig against the evil eye, how to distinguish it from imitations and how to care for a piece.
+image: /img/azabache-de-asturias.webp
+imageAlt: "Azabache from Asturias: the black stone of pilgrims, how to recognize and care for it"
 ---
 Black, light and warm to the touch, jet is one of the most unique gems that exist: it is not a mineral, but fossil wood transformed over millions of years. In Spain it has a very particular history. For centuries, the artisans of Santiago de Compostela carved it for pilgrims in the shape of shells, figures of the apostle and amulets, and one of the cathedral's facades still bears the name of the azabacheros. Much of this material came from the Asturian coast, where the extraction and work of jet have remained a family tradition.
 

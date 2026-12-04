@@ -3,6 +3,8 @@ title: "Cabello masculino: cuidado diario, caspa y caída, qué es normal y cuá
 description: "Cómo cuidar el pelo con sensatez: lavado, peinado y corte, caspa, cuánto cabello es normal perder, tipos de caída, tratamientos con aval médico y falsas promesas que conviene ignorar."
 category: cuidado-personal
 date: 2026-10-12
+image: /img/cabello-cuidado-y-caida.webp
+imageAlt: "Cabello masculino: cuidado diario, caspa y caída, qué es normal y cuándo consultar al dermatólogo"
 ---
 El pelo es una de las partes del aspecto que más preocupan a muchos hombres, y también una de las que más mitos acumula. Champús que prometen frenar la calvicie, lociones milagrosas, suplementos que harían crecer el cabello en semanas... La realidad es más sencilla y, a la vez, más exigente: el cuidado diario del pelo es fácil y no requiere productos caros, mientras que la caída del cabello, cuando va más allá de lo normal, es un asunto médico que merece un diagnóstico y no remedios caseros.
 

@@ -2,6 +2,8 @@
 slug: how-to-cut-a-cabochon-from-stone-block-to-polished-dome-step-by-step
 title: "How to Cut a Cabochon: From Stone Block to Polished Dome, Step by Step"
 description: "The complete process for cutting a cabochon: choosing and orienting the material, cutting, shaping, doping, doming, sanding and polishing, with common mistakes and safety precautions."
+image: /img/como-se-talla-un-cabujon.webp
+imageAlt: "How to Cut a Cabochon: From Stone Block to Polished Dome, Step by Step"
 ---
 The cabochon is the oldest and, for many, the most honest form of carving: a smooth, polished dome that shows the stone as it is, without facets to multiply the light. For centuries it was the usual gem cut in Europe, and still today it is the best choice for agates, jaspers, turquoise, opals, moonstones and all star or cat's eye gems. It is also, almost always, the gateway to lapidary: with modest equipment and patience, anyone can learn to turn a piece of stone into a piece ready to be set.
 

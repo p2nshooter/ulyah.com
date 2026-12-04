@@ -2,6 +2,8 @@
 slug: essential-men-s-wardrobe-the-basic-garments-how-they-should-fit-and
 title: "Essential men's wardrobe: the basic garments, how they should fit and how to build it little by little"
 description: "How to build a versatile and durable men's wardrobe: basic garments, colors that match, how each piece should fit, seasonal fabrics, quality signals and purchasing order."
+image: /img/armario-masculino-esencial.webp
+imageAlt: "Essential men's wardrobe: the basic garments, how they should fit and how to build it little by little"
 ---
 Many men have a full closet and still feel like they have nothing to wear. It usually happens for the same reason: clothes bought on impulse, on sale or following fashions that last a season, that do not combine with each other or feel quite right. The alternative is not to spend more, but to buy with a plan: a small number of good quality garments, in colors that combine with each other and with a flattering cut. With that you dress well for work, for the weekend and for almost any occasion.
 
