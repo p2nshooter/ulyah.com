@@ -2,6 +2,8 @@
 slug: rothaarsteig-the-path-of-the-senses-from-brilon-to-dillenburg-through
 title: "Rothaarsteig: the path of the senses from Brilon to Dillenburg through Sauerland and Siegerland"
 description: "The Rothaarsteig at a glance: Course from Brilon via Kahlen Asten and Rhein-Weser-Turm to Dillenburg, stages, character, forest walks, arrival and tips."
+image: /img/rothaarsteig-sauerland.webp
+imageAlt: "Rothaarsteig: the path of the senses from Brilon to Dillenburg through Sauerland and Siegerland"
 ---
 The Rothaarsteig leads over the ridge of the Rothaar Mountains, one of the most wooded low mountain ranges in Germany. Over around 150 kilometers it connects Brilon in the Hochsauerland with Dillenburg in Hesse and crosses the Sauerland, the Wittgensteiner Land and the Siegerland. Since it opened in 2001, it has been nicknamed the “Path of the Senses”: along the way, viewpoints, forest sofas, towers and works of art invite you to consciously perceive the landscape. The path is well marked, technically easy and easily accessible by train, making it an ideal first long-distance hike.
 

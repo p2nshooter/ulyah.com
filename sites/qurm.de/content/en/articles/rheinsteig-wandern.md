@@ -2,6 +2,8 @@
 slug: hiking-the-rheinsteig-from-bonn-to-wiesbaden-via-vineyards-and-castles
 title: "Hiking the Rheinsteig: From Bonn to Wiesbaden via vineyards and castles"
 description: "The Rheinsteig on the right bank of the Rhine: course, sections from the Siebengebirge to the Rheingau, demands, best season, arrival by train and tips for stages."
+image: /img/rheinsteig-wandern.webp
+imageAlt: "Hiking the Rheinsteig: From Bonn to Wiesbaden via vineyards and castles"
 ---
 Hardly any long-distance hiking trail in Germany offers as many postcard views as the Rheinsteig. For around 320 kilometers it leads on the right bank of the Rhine from Bonn to Wiesbaden, through the Siebengebirge, over steep vineyards, past castles and through the UNESCO World Heritage Upper Middle Rhine Valley with the Loreley. Ships pass by down in the valley, trains roll along both banks, and up on the heights it is often surprisingly quiet. However, anyone who underestimates the path will quickly notice: the Rheinsteig is not a comfortable riverside path, but rather a high-altitude path with many steep ascents and descents.
 

@@ -2,6 +2,8 @@
 slug: rain-jacket-for-hiking-water-column-breathability-cut-and-proper-care
 title: "Rain jacket for hiking: water column, breathability, cut and proper care"
 description: "What is important in a hiking rain jacket: understanding the water column and RET value, 2 or 3 layer laminate, hood and ventilation, rain pants, poncho, backpack protection and impregnation…"
+image: /img/regenjacke-wandern.webp
+imageAlt: "Rain jacket for hiking: water column, breathability, cut and proper care"
 ---
 In Germany it is almost a certainty: at some point on a hike it will rain. In the low mountain ranges, a shower often comes without warning; in the mountains, a change in the weather can turn a summer day into a wet, cold afternoon in an hour. A good rain jacket is therefore, along with shoes, the most important piece of clothing for outdoors. It should keep out rain and wind, at the same time let sweat out, be light and fit small in your backpack. No jacket can do everything perfectly. If you understand the technical terms, you can find the jacket that suits your tours and, with the right care, keep it functional for many years.
 

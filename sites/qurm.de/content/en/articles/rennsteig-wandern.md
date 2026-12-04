@@ -2,6 +2,8 @@
 slug: hiking-the-rennsteig-route-stages-and-tips-for-germany-s-most-famous
 title: "Hiking the Rennsteig: route, stages and tips for Germany's most famous high-altitude trail"
 description: "Around 170 kilometers over the ridges of the Thuringian Forest, Slate Mountains and Franconian Forest: how to plan, divide and enjoy the Rennsteig."
+image: /img/rennsteig-wandern.webp
+imageAlt: "Hiking the Rennsteig: route, stages and tips for Germany's most famous high-altitude trail"
 ---
 For many people in Germany, the Rennsteig is the epitome of a long-distance hike. It runs almost continuously along the ridge of the Thuringian Forest, the Thuringian Slate Mountains and the Franconian Forest, from Hörschel on the Werra near Eisenach to Blankenstein on the Saale. On the way there are no spectacular rock faces or high mountain-style summit crosses, but long forest passages, wide views of clearings, old boundary stones and an astonishing peace, even though the path is so well known.
 
