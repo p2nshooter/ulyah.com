@@ -4,6 +4,8 @@ description: "From the Moon to the edge of the observable universe: what a light
 category: space
 date: 2026-10-27
 order: 8
+image: /img/how-big-is-the-universe.webp
+imageAlt: "How Big Is the Universe? Light-Years, the Observable Universe and How Astronomers Measure Cosmic Distances"
 ---
 The universe is so large that ordinary numbers lose their meaning. A trip to the Moon would take a few days in a spacecraft. A trip to the nearest star would take tens of thousands of years with today's technology. And the nearest star is just next door compared with the galaxies scattered across the observable universe. How do astronomers measure such enormous distances, and how big is the universe really? This explainer takes you on a journey outward, step by step, from our own neighborhood to the edge of what we can see.
 

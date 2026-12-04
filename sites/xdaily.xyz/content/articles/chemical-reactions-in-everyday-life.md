@@ -4,6 +4,8 @@ description: "What a chemical reaction is, how to spot one, why reactions need e
 category: physics-and-chemistry
 date: 2026-10-27
 order: 6
+image: /img/chemical-reactions-in-everyday-life.webp
+imageAlt: "Chemical Reactions in Everyday Life: Burning, Rusting, Baking, Digesting and Cleaning Explained"
 ---
 Chemistry is not something that only happens in laboratories with bubbling flasks. It happens all around us, every second. When you light a candle, toast bread, digest your breakfast, wash your hands with soap or watch an iron gate slowly turn rusty, chemical reactions are at work. Your body carries out thousands of reactions every moment to keep you alive. Understanding a few basic ideas about chemical reactions helps explain everyday events and the technology we rely on. This explainer describes what chemical reactions are and explores some of the most familiar examples.
 
