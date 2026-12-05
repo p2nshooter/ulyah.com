@@ -2,6 +2,8 @@
 slug: prevent-fungal-diseases-in-the-garden-mildew-gray-mold-scab-etc
 title: "Prevent fungal diseases in the garden: mildew, gray mold, scab, etc."
 description: "How to prevent fungal diseases on vegetables and fruit without sprays: identifying the most common pathogens, location, distance, watering technique, choice of variety and garden hygiene."
+image: /img/pilzkrankheiten-vorbeugen.webp
+imageAlt: "Prevent fungal diseases in the garden: mildew, gray mold, scab, etc."
 ---
 White coating on zucchini leaves, gray fur on strawberries, black spots on apples: fungal diseases are part of everyday gardening. In the organic garden, however, there is no miracle cure in a bottle, and that's a good thing. Most fungal diseases can be suppressed with simple measures to such an extent that they hardly affect the harvest. The key is understanding: If you know when and how a pathogen attacks, you can deprive it of the conditions it needs.
 

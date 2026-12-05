@@ -2,6 +2,8 @@
 slug: seed-solid-or-f1-hybrid-understanding-seeds-and-choosing-the-right
 title: Seed solid or F1 hybrid? Understanding seeds and choosing the right variety for the organic garden
 description: "Seed-resistant varieties and F1 hybrids in comparison: how hybrids are created, advantages and disadvantages for the home garden, organic seeds, old varieties and the best choice for vegetables."
+image: /img/samenfest-oder-f1.webp
+imageAlt: "Seed solid or F1 hybrid? Understanding seeds and choosing the right variety for the organic garden"
 ---
 Anyone who stands in front of the seed shelf or leafs through a seed catalog in spring will come across terms that are initially confusing: “F1”, “seed-proof”, “organic seeds”, “old variety”, “organically bred”. These names cover different types of breeding with real consequences for your garden. They determine whether you can harvest your own seeds, how uniformly and productively the plants grow and how well they adapt to your location. This guide explains the differences clearly and helps you make the right choice for each vegetable.
 

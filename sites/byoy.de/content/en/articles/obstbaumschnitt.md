@@ -2,6 +2,8 @@
 slug: fruit-tree-pruning-winter-and-summer-pruning-training-care-and
 title: "Fruit tree pruning: winter and summer pruning, training, care and rejuvenation"
 description: "Pruning fruit trees correctly: winter or summer pruning, training young trees, fruit wood for apples and pears, cherries and plums, tools, astring and typical mistakes."
+image: /img/obstbaumschnitt.webp
+imageAlt: "Fruit tree pruning: winter and summer pruning, training, care and rejuvenation"
 ---
 An uncut fruit tree also bears fruit, but usually many small ones, often only every other year, and over time its crown becomes dense, dark and susceptible to fungal diseases. A well-pruned tree, on the other hand, has a light crown in which sun and wind reach every leaf, regularly bears large, aromatic fruits and remains healthy and stable for decades. Many garden owners shy away from pruning because they fear making mistakes. Pruning fruit trees follows a few clear principles that can be learned quickly. Anyone who knows them and prefers to cut regularly in moderation rather than rarely and radically will not go wrong.
 

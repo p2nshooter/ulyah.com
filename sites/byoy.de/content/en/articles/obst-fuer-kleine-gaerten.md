@@ -2,6 +2,8 @@
 slug: fruit-for-small-gardens-columnar-fruit-espalier-spindle-multi-variety
 title: "Fruit for small gardens: columnar fruit, espalier, spindle, multi-variety tree and berries in a small space"
 description: "Fruit also grows in the terraced house garden: columnar apples, espaliered fruit on the house wall, slender spindles, multi-variety trees without pollinator problems, berry stems and fruit in pots…"
+image: /img/obst-fuer-kleine-gaerten.webp
+imageAlt: "Fruit for small gardens: columnar fruit, espalier, spindle, multi-variety tree and berries in a small space"
 ---
 Many people believe that you need a large meadow with old high trunks to grow your own fruit. Apples, pears, cherries and berries can also be grown on a terrace, on a house wall or in a narrow terraced house garden. The key is the right tree shape and support: cultivated columnar trees, trellises pulled on wires and weakly growing spindles require hardly any more space than a shrub and often bear fruit in their second or third year. This guide presents the options and helps you find the right solution for your garden.
 

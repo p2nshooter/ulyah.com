@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Bayerische Gartenakademie: Balkongemüse – der Gemüsegarten auf kleinstem Raum | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/150326/index.php
+image: /img/obst-fuer-kleine-gaerten.webp
+imageAlt: "Obst für kleine Gärten: Säulenobst, Spalier, Spindel, Mehrsortenbaum und Beeren auf wenig Platz"
 ---
 Viele Menschen glauben, für eigenes Obst brauche man eine große Wiese mit alten Hochstämmen. Dabei lassen sich Äpfel, Birnen, Kirschen und Beeren auch auf einer Terrasse, an einer Hauswand oder in einem schmalen Reihenhausgarten ziehen. Der Schlüssel liegt in der richtigen Baumform und Unterlage: Gezüchtete Säulenbäume, an Drähten gezogene Spaliere und schwach wachsende Spindeln brauchen kaum mehr Platz als ein Strauch und tragen oft schon im zweiten oder dritten Jahr. Dieser Ratgeber stellt die Möglichkeiten vor und hilft dir, die passende Lösung für deinen Garten zu finden.
 

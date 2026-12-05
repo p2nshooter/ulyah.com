@@ -2,6 +2,8 @@
 slug: planting-a-fruit-tree-timing-rootstock-pollinator-variety-and-step-by
 title: "Planting a fruit tree: timing, rootstock, pollinator variety and step-by-step instructions"
 description: "Planting a fruit tree correctly: timing, bare root or container, tree shape and rootstock, pollinator varieties, stake, vole protection, plant pruning and the first few years."
+image: /img/obstbaum-pflanzen.webp
+imageAlt: "Planting a fruit tree: timing, rootstock, pollinator variety and step-by-step instructions"
 ---
 Anyone who plants a fruit tree is planning for decades. With good care, an apple tree can last for fifty years or longer, and a standard tree in an orchard can often last even longer. The decisions at the beginning are all the more important: the right variety, the right tree shape for the available space, a good location and careful planting. Mistakes can hardly be corrected later, while a well-planted tree bears the first fruit after just a few years and grows stronger with each passing year.
 

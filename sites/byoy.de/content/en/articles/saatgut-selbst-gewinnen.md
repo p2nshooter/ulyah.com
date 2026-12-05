@@ -2,6 +2,8 @@
 slug: grow-your-own-seeds-from-beans-and-tomatoes-to-pumpkin-carrots-and
 title: "Grow your own seeds: from beans and tomatoes to pumpkin, carrots and cabbage"
 description: "This is how you harvest your own seeds: which vegetables are suitable to start with, self-pollination and external pollination, spacing to prevent crossing, fermenting tomato seeds, drying,…"
+image: /img/saatgut-selbst-gewinnen.webp
+imageAlt: "Grow your own seeds: from beans and tomatoes to pumpkin, carrots and cabbage"
 ---
 Harvesting your own seeds closes a circle: the bean you planted in May will become next year's beans in the fall. Over the years, the plants adapt to your garden, your soil and your climate, saving you money and helping to preserve old varieties that are hardly available in stores anymore. Some vegetables make it easy for you, others require knowledge about pollination, spacing and biennial cultures. This guide explains the basics and shows you where to start.
 

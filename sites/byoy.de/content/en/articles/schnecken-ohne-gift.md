@@ -2,6 +2,8 @@
 slug: slugs-in-the-vegetable-garden-effective-ways-without-poison
 title: "Slugs in the vegetable garden: effective ways without poison"
 description: "What really helps against slugs: collecting them at the right time, fencing snails, watering in the morning, encouraging beneficial insects and avoiding mistakes like beer traps."
+image: /img/schnecken-ohne-gift.webp
+imageAlt: "Slugs in the vegetable garden: effective ways without poison"
 ---
 Anyone who walks through the garden in the morning in a damp early summer knows the picture: eaten heads of lettuce, bare bean seedlings, traces of slime over the bed. Slugs are the biggest nuisance of all for many vegetable gardeners. You won't get rid of them completely, and that's not necessary. With a combination of habits, barriers and beneficial insects, you can keep the numbers small enough for your vegetables to thrive.
 

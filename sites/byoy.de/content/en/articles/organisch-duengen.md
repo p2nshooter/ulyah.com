@@ -2,6 +2,8 @@
 slug: fertilize-organically-in-the-vegetable-garden-compost-horn-shavings
 title: "Fertilize organically in the vegetable garden: compost, horn shavings, manure and nettle manure"
 description: "Supply vegetables without mineral fertilizer: understand nutrients, correctly dose horn shavings, sheep's wool, manure, rock dust and ash, prepare nettle manure, avoid over-fertilization."
+image: /img/organisch-duengen.webp
+imageAlt: "Fertilize organically in the vegetable garden: compost, horn shavings, manure and nettle manure"
 ---
 In an organic garden, it is not the plant that is fertilized, but the soil. Instead of quickly soluble mineral salts, soil life receives organic material, which it gradually converts into nutrients available to plants. The result is plants that grow evenly, form firm tissue and are less susceptible to pests. However, fertilizing organically does not mean fertilizing as much as possible. Many garden soils are even over-supplied. This guide explains which nutrients vegetables need, which organic fertilizers are available and how to use them in moderation.
 
