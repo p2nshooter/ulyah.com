@@ -2,6 +2,8 @@
 slug: do-a-germination-test-and-store-seeds-correctly-how-long-seeds-last
 title: "Do a germination test and store seeds correctly: how long seeds last and how to test them"
 description: How long vegetable seeds remain germinable, how you can check the germination rate with a simple germination test on kitchen paper, adjust the seed rate and store seeds in a cool, dry and dark place.
+image: /img/keimprobe-und-saatgut-lagern.webp
+imageAlt: "Do a germination test and store seeds correctly: how long seeds last and how to test them"
 ---
 Almost every gardener has one: a box full of opened seed packets from the last few years. Carrots from three years ago, beans from the seed exchange, tomato seeds from our own harvest. Are they still good? Is it worth sowing them or will the row remain empty in the spring? The answer comes from a germination test that only takes a few days and costs almost nothing. And if you store your seeds correctly, you can use many varieties for significantly longer than what is written on the bag. This guide shows how long different seeds last, how the germination test works and how to organize your seed supply.
 

@@ -2,6 +2,8 @@
 slug: use-leaves-in-the-garden-as-mulch-for-leaf-compost-and-as-winter
 title: "Use leaves in the garden: as mulch, for leaf compost and as winter quarters for hedgehogs"
 description: "Autumn leaves are not waste: which leaves rot quickly, mulch beds and bushes, make leaf compost, build winter quarters for hedgehogs and collect leaves from the lawn."
+image: /img/laub-im-garten-nutzen.webp
+imageAlt: "Use leaves in the garden: as mulch, for leaf compost and as winter quarters for hedgehogs"
 ---
 Every autumn, gardeners are faced with the same picture: lawns, paths and beds sinking under a blanket of brown, yellow and red leaves. Many people rake everything together, fill sacks and take them to the recycling center. Leaves are one of the most valuable raw materials that a garden receives free of charge. In the forest, leaves fall every year, rot and form the loose, humus-rich forest soil in which everything grows. You can imitate exactly this cycle in the garden: leaves protect the soil in winter, feed earthworms, become the finest humus and offer hedgehogs and insects a place to overwinter.
 

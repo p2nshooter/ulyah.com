@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - NABU Niedersachsen: Tipps für Haus und Garten | https://niedersachsen.nabu.de/umwelt-und-ressourcen/oekologisch-leben/tipps-haus-garten/index.html
   - Bayerische Gartenakademie: Naturgarten – Bayern blüht (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/brosch%C3%BCre_bayern_blueht-naturgarten.pdf
+image: /img/nistkaesten-fuer-voegel.webp
+imageAlt: "Nistkästen für Gartenvögel: richtig bauen, aufhängen und reinigen"
 ---
 Höhlenbrütende Vögel wie Meisen, Spatzen oder Kleiber finden in vielen Gärten keine natürlichen Bruthöhlen mehr. Alte Bäume mit Spechthöhlen und ausgefaulten Astlöchern sind selten geworden, und moderne Häuser bieten kaum Nischen. Ein gut gebauter und richtig aufgehängter Nistkasten kann diese Lücke schließen und bringt gleichzeitig ein Stück Natur direkt vor das Fenster.
 

@@ -2,6 +2,8 @@
 slug: recognizing-and-promoting-beneficial-insects-in-the-garden-the-silent
 title: "Recognizing and promoting beneficial insects in the garden: the silent working community"
 description: "Ladybugs, lacewings, hoverflies, parasitic wasps, earwigs and ground beetles: how you can recognize beneficial insects and how you can give them food and accommodation in the organic garden."
+image: /img/nuetzlinge-im-garten.webp
+imageAlt: "Recognizing and promoting beneficial insects in the garden: the silent working community"
 ---
 In the organic garden, a whole team works for you that you hardly notice. Larvae of ladybirds and lacewings clear aphid colonies, tiny parasitic wasps lay their eggs in pests, ground beetles hunt snail eggs at night. These animals replace any spray, but only if they find food, hiding places and winter quarters in the garden. Here you will find out which beneficial insects are particularly important, how you can recognize them and how you can establish them permanently.
 

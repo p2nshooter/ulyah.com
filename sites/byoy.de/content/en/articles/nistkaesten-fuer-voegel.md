@@ -2,6 +2,8 @@
 slug: nesting-boxes-for-garden-birds-build-hang-and-clean-correctly
 title: "Nesting boxes for garden birds: build, hang and clean correctly"
 description: Which birds use nesting boxes, which entrance holes suit which species, where and when you hang boxes, how you protect them from cats and when you clean them.
+image: /img/nistkaesten-fuer-voegel.webp
+imageAlt: "Nesting boxes for garden birds: build, hang and clean correctly"
 ---
 Cave-nesting birds such as tits, sparrows and nuthatches no longer find natural breeding holes in many gardens. Old trees with woodpecker holes and rotten knotholes have become rare, and modern houses hardly offer any niches. A well-built and properly hung nesting box can close this gap while bringing a piece of nature right outside the window.
 

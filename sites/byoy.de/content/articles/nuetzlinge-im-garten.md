@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Julius Kühn-Institut: Nützlinge im Garten (PDF) | https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/NuetzlingeGarten.pdf
   - Umweltbundesamt: Mit Nützlingen gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/nuetzlingen-gaertnern
+image: /img/nuetzlinge-im-garten.webp
+imageAlt: "Nützlinge im Garten erkennen und fördern: die stille Arbeitsgemeinschaft"
 ---
 Im biologischen Garten arbeitet eine ganze Mannschaft für dich, die du kaum bemerkst. Larven von Marienkäfern und Florfliegen räumen Blattlauskolonien ab, winzige Schlupfwespen legen ihre Eier in Schädlinge, Laufkäfer jagen nachts Schneckeneier. Diese Tiere ersetzen jedes Spritzmittel, aber nur, wenn sie im Garten Nahrung, Verstecke und Winterquartiere finden. Hier erfährst du, welche Nützlinge besonders wichtig sind, woran du sie erkennst und wie du sie dauerhaft ansiedelst.
 

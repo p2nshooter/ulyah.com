@@ -2,6 +2,8 @@
 slug: mixed-culture-good-and-bad-neighbors-in-the-vegetable-patch
 title: "Mixed culture: good and bad neighbors in the vegetable patch"
 description: "Which vegetables get along well in the bed and which don't: mixed culture table, the reasons behind it, what is documented and what is garden tradition, plus examples of beds."
+image: /img/mischkultur-gute-und-schlechte-nachbarn.webp
+imageAlt: "Mixed culture: good and bad neighbors in the vegetable patch"
 ---
 A bed in which there is only one type of vegetable in a row is a set table for pests. On the other hand, if you cleverly combine different crops, you make better use of space, light and nutrients, confuse insect pests and reduce the risk of a disease affecting the entire bed. That is the basic idea of ​​mixed culture. Here you will find the tried and tested combinations, a clear table and an honest classification of which rules are based on experience and which are well founded.
 

@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Bayerische Gartenakademie: Infoschrift Mischkulturen im Gemüsegarten | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/247859/index.php
+image: /img/moehren-anbauen.webp
+imageAlt: "Möhren anbauen: Aussaat, Vereinzeln, Möhrenfliege und Lagerung"
 ---
 Möhren gehören zu den beliebtesten Gemüsen im Hausgarten, und frisch aus der Erde gezogen schmecken sie süßer und aromatischer als fast jede Möhre aus dem Supermarkt. Gleichzeitig gelten sie als etwas launisch: Die Samen keimen langsam, die Keimlinge sind winzig, und die Möhrenfliege kann eine ganze Ernte verderben. Wer die Ansprüche der Möhre kennt, hat aber kaum Probleme.
 

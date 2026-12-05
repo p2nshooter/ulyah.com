@@ -2,6 +2,8 @@
 slug: growing-carrots-sowing-separating-carrot-fly-and-storage
 title: "Growing carrots: sowing, separating, carrot fly and storage"
 description: "This is how carrots succeed in the organic garden: soil and location, choice of variety, sowing without frustration, separating, watering, protection from the carrot fly, harvesting and storage…"
+image: /img/moehren-anbauen.webp
+imageAlt: "Growing carrots: sowing, separating, carrot fly and storage"
 ---
 Carrots are one of the most popular vegetables in the home garden, and when freshly pulled from the ground they taste sweeter and more aromatic than almost any carrot from the supermarket. At the same time, they are considered somewhat capricious: the seeds germinate slowly, the seedlings are tiny, and the carrot fly can spoil an entire harvest. Anyone who knows the requirements of carrots will hardly have any problems.
 

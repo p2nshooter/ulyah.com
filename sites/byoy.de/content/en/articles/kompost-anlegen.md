@@ -2,6 +2,8 @@
 slug: creating-compost-location-correct-mix-turning-and-recognizing-ripe
 title: "Creating compost: location, correct mix, turning and recognizing ripe compost"
 description: "This is how garden compost works: space and container, what is allowed in and what is not, mixing green and brown material, moisture, turning, cress test for ripe compost and the right amounts in…"
+image: /img/kompost-anlegen.webp
+imageAlt: "Creating compost: location, correct mix, turning and recognizing ripe compost"
 ---
 Compost is the heart of the organic garden. In a few months, grass clippings, vegetable scraps, leaves and shrub cuttings create dark, crumbly soil that smells like the forest floor. It can do more than any store-bought fertilizer: it feeds the soil life, improves the structure, stores water and delivers nutrients slowly and evenly. At the same time, a large proportion of garden waste disappears without you having to drive to the recycling center. Good compost is no accident. It needs the right place, a balanced mix and a little care.
 

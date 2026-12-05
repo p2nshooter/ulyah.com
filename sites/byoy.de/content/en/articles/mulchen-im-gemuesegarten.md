@@ -2,6 +2,8 @@
 slug: mulching-in-the-vegetable-garden-material-timing-and-typical-mistakes
 title: "Mulching in the vegetable garden: material, timing and typical mistakes"
 description: Mulching protects the soil from drying out, feeds soil life and saves irrigation water. Which material suits which vegetables and when you mulch.
+image: /img/mulchen-im-gemuesegarten.webp
+imageAlt: "Mulching in the vegetable garden: material, timing and typical mistakes"
 ---
 In nature, soil is almost never bare. In the forest it is covered by leaves and in the meadow by a dense carpet of plants. Only in the vegetable patch do we often chop it bare and are surprised when it crusts over in the summer, dries out and becomes muddy after every thunderstorm. Mulching mimics nature's protective blanket. It is one of the simplest and most effective methods in organic gardening, and yet there are a few mistakes that are better known before you tip the first wheelbarrow of grass clippings onto the bed.
 
