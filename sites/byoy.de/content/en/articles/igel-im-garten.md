@@ -2,6 +2,8 @@
 slug: hedgehogs-in-the-garden-shelter-passages-avoiding-dangers-and-helping
 title: "Hedgehogs in the garden: shelter, passages, avoiding dangers and helping properly"
 description: "This is how your garden becomes hedgehog-friendly: piles of leaves and brushwood, hedgehog house, passages in the fence, watering hole, dangers from robotic lawnmowers, shafts and poison, and when…"
+image: /img/igel-im-garten.webp
+imageAlt: "Hedgehogs in the garden: shelter, passages, avoiding dangers and helping properly"
 ---
 If there is rustling, smacking and snorting in the bed on a warm summer night, there is often a hedgehog on the move. Hedgehogs are one of the most beloved garden creatures, and they are useful: they eat beetles, larvae, caterpillars, millipedes and also some snails. But many hedgehogs are not doing well. Tidy gardens without hiding places, thick fences, roads, robotic lawnmowers and a lack of insects make life difficult for them, and experts are observing a decline in populations in many regions. With little effort you can make your garden a safe area. This guide shows what hedgehogs need, what dangers you should avoid and when a hedgehog actually needs help.
 

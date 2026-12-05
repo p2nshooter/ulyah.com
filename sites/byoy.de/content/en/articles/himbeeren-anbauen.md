@@ -2,6 +2,8 @@
 slug: growing-raspberries-summer-or-autumn-raspberries-planting-wire
 title: "Growing raspberries: summer or autumn raspberries, planting, wire framework and the correct cane cut"
 description: "Raspberries in the organic garden: summer or autumn raspberries, location without waterlogging, planting distance and scaffolding, cane pruning, taming runners, raspberry beetles and cane disease."
+image: /img/himbeeren-anbauen.webp
+imageAlt: "Growing raspberries: summer or autumn raspberries, planting, wire framework and the correct cane cut"
 ---
 Freshly picked raspberries, still warm from the sun, are one of the greatest joys in the garden. In the store they are expensive, delicate and often mushy after a day. In your own garden, however, they grow almost by themselves once they have grown. Raspberries are forest edge plants: They love humus-rich, loose soil, a layer of mulch and not too much heat. If you know the difference between summer and autumn raspberries and cut the canes correctly, you can harvest from June to October.
 

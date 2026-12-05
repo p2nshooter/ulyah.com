@@ -2,6 +2,8 @@
 slug: currants-and-gooseberries-planting-cutting-correctly-preventing-and
 title: "Currants and gooseberries: planting, cutting correctly, preventing and propagating mildew"
 description: "Currants, gooseberries and jostaberries: location, planting depth, mulch, the right cut depending on the species, gooseberry mildew, sawflies and propagation via cuttings."
+image: /img/johannisbeeren-und-stachelbeeren.webp
+imageAlt: "Currants and gooseberries: planting, cutting correctly, preventing and propagating mildew"
 ---
 Currants and gooseberries are among the most reliable fruit bushes in the garden. They are hardy, can cope with partial shade, bear fruit in the second year after planting and provide berries for jelly, juice, red fruit jelly and cakes for many years. They were never missing in old cottage gardens. To prevent them from becoming an impenetrable thicket of old, barely bearing canes, they need regular pruning, and this varies depending on the species. This guide explains planting, care and pruning step by step.
 

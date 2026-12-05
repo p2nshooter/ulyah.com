@@ -2,6 +2,8 @@
 slug: creating-a-raised-bed-location-material-correct-layering-and-planting
 title: "Creating a raised bed: location, material, correct layering and planting in the first year"
 description: "Building and filling a raised bed: ideal dimensions, wood or metal, vole grid and foil, the classic layers from branches to soil, planting after years, watering and refilling."
+image: /img/hochbeet-anlegen.webp
+imageAlt: "Creating a raised bed: location, material, correct layering and planting in the first year"
 ---
 For many gardeners, a raised bed is the gateway to growing their own vegetables. It's easy on your back because you sow, plant and harvest while standing. It warms up faster than the garden soil in spring, so lettuce and radishes grow earlier. Snails have a harder time, voles can't get in with a grid, and vegetables can also be grown on poor soil, on clay or even on paved surfaces. In order for a raised bed to produce good harvests for many years, it depends on the location, the material and, above all, the filling.
 

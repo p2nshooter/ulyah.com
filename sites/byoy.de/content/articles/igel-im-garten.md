@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - NABU Thüringen: Tipps für den igelfreundlichen Garten | https://thueringen.nabu.de/umwelt-und-ressourcen/oekologisch-leben/igelschutz/index.html
   - NABU Baden-Württemberg: Naturverträgliche Lösungen im Garten | https://baden-wuerttemberg.nabu.de/umwelt-und-leben/umweltbewusst-leben/naturgarten/gartenpflege/22573.html
+image: /img/igel-im-garten.webp
+imageAlt: "Igel im Garten: Unterschlupf, Durchgänge, Gefahren vermeiden und richtig helfen"
 ---
 Wenn es in einer warmen Sommernacht im Beet raschelt, schmatzt und schnauft, ist oft ein Igel unterwegs. Igel gehören zu den liebsten Gartenbewohnern, und sie sind nützlich: Sie fressen Käfer, Larven, Raupen, Tausendfüßer und auch einige Schnecken. Doch vielen Igeln geht es nicht gut. Aufgeräumte Gärten ohne Verstecke, dichte Zäune, Straßen, Mähroboter und Insektenmangel machen ihnen das Leben schwer, und Fachleute beobachten in vielen Regionen einen Rückgang der Bestände. Mit wenig Aufwand kannst du deinen Garten zu einem sicheren Revier machen. Dieser Ratgeber zeigt, was Igel brauchen, welche Gefahren du vermeiden solltest und wann ein Igel tatsächlich Hilfe benötigt.
 

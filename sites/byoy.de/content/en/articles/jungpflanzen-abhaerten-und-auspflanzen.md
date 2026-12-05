@@ -2,6 +2,8 @@
 slug: harden-off-young-plants-and-plant-them-out-from-the-windowsill-safely
 title: "Harden off young plants and plant them out: from the windowsill safely into the bed"
 description: "Bring pre-grown plants safely into the bed: ten-day hardening plan, ice cream and soil temperature, identify healthy young plants, plant them correctly and protect them in the first few days."
+image: /img/jungpflanzen-abhaerten-und-auspflanzen.webp
+imageAlt: "Harden off young plants and plant them out: from the windowsill safely into the bed"
 ---
 You've been tending tomatoes, peppers, cabbage and lettuce on the windowsill for weeks. They are strong and green, and it is finally May. But anyone who puts the plants directly from the warm living room into the bed often experiences disappointment: the next day the leaves are burnt white, the plants hang limply, or a cold night has damaged them. The reason is simple: plants grown indoors know neither direct sun, wind nor cool nights. You have to get used to it. This step is called hardening. It lasts one to two weeks and determines how well your young plants start in the bed.
 

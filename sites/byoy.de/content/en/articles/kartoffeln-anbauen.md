@@ -2,6 +2,8 @@
 slug: growing-potatoes-pre-germinate-lay-pile-and-harvest-healthily
 title: "Growing potatoes: pre-germinate, lay, pile and harvest healthily"
 description: "Potatoes in the organic garden: choose planting material, pre-germinate, laying date and distance, pile, deal with late blight and Colorado potato beetles without poison, harvest and store."
+image: /img/kartoffeln-anbauen.webp
+imageAlt: "Growing potatoes: pre-germinate, lay, pile and harvest healthily"
 ---
 Hardly any other vegetable produces as much yield in such a small area as the potato, and hardly any other harvest is as much fun: anyone who drives a digging fork under a perennial in late summer and lifts the yellow, red or blue tubers out of the ground feels like they are on a treasure hunt. Homegrown potatoes taste different than store-bought ones, especially if you choose varieties that are rarely available in stores. Cultivation is easy, but requires some planning: the right planting material, patience when laying, regular hilling and a watchful eye for late blight.
 

@@ -2,6 +2,8 @@
 slug: grow-young-plants-yourself-or-buy-them-an-honest-comparison-for-the
 title: Grow young plants yourself or buy them? An honest comparison for the organic garden
 description: "When it's worth growing your own and when purchased young plants are better: costs, choice of variety, time required, light and space, quality characteristics when buying and an overview by type…"
+image: /img/jungpflanzen-selbst-ziehen-oder-kaufen.webp
+imageAlt: "Grow young plants yourself or buy them? An honest comparison for the organic garden"
 ---
 Every spring, gardening enthusiasts are faced with the same question: Is it worth growing tomatoes, peppers, cabbage and herbs yourself on the windowsill, or is it easier to buy ready-made young plants in May? The answer depends on your space, your time, your requirements for varieties and also the vegetables themselves.
 

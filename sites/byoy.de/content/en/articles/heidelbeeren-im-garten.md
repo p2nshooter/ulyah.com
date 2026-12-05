@@ -2,6 +2,8 @@
 slug: blueberries-in-the-garden-acidic-soil-moorland-without-peat-planting
 title: "Blueberries in the garden: acidic soil, moorland without peat, planting in a container and cutting"
 description: "Cultivated blueberries need acidic soil around pH 4.5: create a peat-free blueberry bed or grow in a bucket, water with rainwater, fertilize properly, cut and harvest for a long time."
+image: /img/heidelbeeren-im-garten.webp
+imageAlt: "Blueberries in the garden: acidic soil, moorland without peat, planting in a container and cutting"
 ---
 Blueberries are healthy, delicious and quite expensive in the store. In your own garden, cultivated blueberries, which come from North America and produce significantly larger berries than our native wild blueberries, often produce kilos per bush. Nevertheless, many gardeners fail with them: the leaves turn yellow, the bushes are carefree and barely bear fruit. The reason is almost always the ground. Blueberries are bog and heather plants and need very acidic, loose, humus-rich soil, which is rarely found in normal gardens. Anyone who offers them this soil, in a bed or in a bucket, will enjoy them for decades.
 
