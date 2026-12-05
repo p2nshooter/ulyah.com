@@ -2,6 +2,8 @@
 slug: heavy-eaters-medium-eaters-weak-eaters-divide-vegetables-according-to
 title: "Heavy eaters, medium eaters, weak eaters: divide vegetables according to nutrient requirements and provide them properly"
 description: Which vegetables need a lot, medium or little nutrients, how to fertilize each group, why legumes improve the soil and how the classification helps with crop rotation and mixed cultivation.
+image: /img/starkzehrer-mittelzehrer-schwachzehrer.webp
+imageAlt: "Heavy eaters, medium eaters, weak eaters: divide vegetables according to nutrient requirements and provide them properly"
 ---
 In gardening books and on seed bags you will often come across three terms: heavy feeders, medium feeders and weak feeders. They describe how many nutrients, especially nitrogen, a vegetable needs to grow well. Classification is a simple but very practical tool. It helps you give each vegetable the right amount of compost and fertilizer, plan beds sensibly and use the soil in a balanced way over the years. Anyone who knows them fertilizes less and more specifically and avoids both starving cabbages and over-fertilized lettuce.
 

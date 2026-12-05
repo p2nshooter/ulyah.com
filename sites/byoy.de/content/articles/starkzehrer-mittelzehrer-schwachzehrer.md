@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Bayerische Gartenakademie: Kräuter- und Gemüse-Hochbeet (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/hochbeet_folder.pdf
+image: /img/starkzehrer-mittelzehrer-schwachzehrer.webp
+imageAlt: "Starkzehrer, Mittelzehrer, Schwachzehrer: Gemüse nach Nährstoffbedarf einteilen und richtig versorgen"
 ---
 In Gartenbüchern und auf Samentüten begegnen dir immer wieder drei Begriffe: Starkzehrer, Mittelzehrer und Schwachzehrer. Sie beschreiben, wie viele Nährstoffe, vor allem Stickstoff, ein Gemüse für ein gutes Wachstum braucht. Die Einteilung ist ein einfaches, aber sehr praktisches Werkzeug. Sie hilft dir, jedem Gemüse die passende Menge Kompost und Dünger zu geben, Beete sinnvoll zu planen und den Boden über die Jahre ausgeglichen zu nutzen. Wer sie kennt, düngt weniger und gezielter und vermeidet sowohl hungernde Kohlköpfe als auch überdüngten Salat.
 

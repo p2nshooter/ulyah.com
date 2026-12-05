@@ -2,6 +2,8 @@
 slug: tomatoes-outdoors-plant-prune-and-protect-from-brown-rot
 title: "Tomatoes outdoors: plant, prune and protect from brown rot"
 description: "How tomatoes stay healthy in the garden bed: planting date after the Ice Saints, distance, rain cover against late blight and brown rot, rooting out, fertilizing and harvesting."
+image: /img/tomaten-im-freiland.webp
+imageAlt: "Tomatoes outdoors: plant, prune and protect from brown rot"
 ---
 Tomatoes are the Germans' favorite vegetable, and hardly anything tastes as good as a sun-warmed fruit straight from the vine. But in the field they have a serious opponent: late blight. In wet summers it can destroy an entire crop within two weeks. The good news: With the right location, a simple rain cover and suitable varieties, you can reliably get ripe tomatoes until October, even without spraying.
 

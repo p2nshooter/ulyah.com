@@ -2,6 +2,8 @@
 slug: promote-wild-bees-in-the-garden-nesting-places-food-plants-and
 title: "Promote wild bees in the garden: nesting places, food plants and mistakes in insect hotels"
 description: Wild bees pollinate fruits and vegetables. So you can help them with native flowering plants, open areas in the ground, properly constructed nesting aids and stalks with pith.
+image: /img/wildbienen-foerdern.webp
+imageAlt: "Promote wild bees in the garden: nesting places, food plants and mistakes in insect hotels"
 ---
 When the apple trees bloom in April, the crowns hum. A large part of this work is not done by honey bees, but by wild bees: mason bees, sand bees, bumblebees and many other species. Around 560 wild bee species live in Germany, and around half of them are considered endangered. A kitchen garden can be a valuable living space for them, and they reward it with better harvests of fruit, berries and many types of vegetables. But good intentions often go astray: many purchased insect hotels are worthless or even harmful. Here you can find out what really matters.
 

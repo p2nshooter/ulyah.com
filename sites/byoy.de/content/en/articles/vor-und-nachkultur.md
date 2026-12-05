@@ -2,6 +2,8 @@
 slug: pre-culture-main-culture-post-culture-harvest-a-bed-three-times-a-year
 title: "Pre-culture, main culture, post-culture: harvest a bed three times a year"
 description: "How to use beds all year round: quick pre-crops in spring, main crops in summer and post-crops into winter, with sowing dates and tried-and-tested sequences."
+image: /img/vor-und-nachkultur.webp
+imageAlt: "Pre-culture, main culture, post-culture: harvest a bed three times a year"
 ---
 A vegetable patch where tomatoes grow from May to September and then lies fallow is only half used. The season in Germany is long enough to harvest two or even three crops one after the other on many beds. Spinach is already growing in March, beans or cabbage follow in the summer, and lamb's lettuce awaits winter in the fall. If you plan this sequence, you will harvest significantly more from the same area, and the soil will remain covered and alive almost all year round.
 

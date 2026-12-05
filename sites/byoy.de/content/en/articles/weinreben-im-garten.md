@@ -2,6 +2,8 @@
 slug: grape-vines-in-the-garden-varieties-training-pruning-and-a-healthy
 title: "Grape vines in the garden: varieties, training, pruning and a healthy grape harvest"
 description: "This is how table grapes grow in the home garden: fungus-resistant varieties, location, planting, training on a trellis, winter and summer pruning, mildew, wasps, harvesting and utilization."
+image: /img/weinreben-im-garten.webp
+imageAlt: "Grape vines in the garden: varieties, training, pruning and a healthy grape harvest"
 ---
 A grape vine on the wall of the house, over the pergola or on the garden fence is a beautiful sight and delivers sweet grapes straight from the vine in late summer. Many gardeners don't dare to approach grape vines because they think pruning is a science and fear fungal diseases. With the right variety and a few basic rules, even beginners can grow table grapes in the home garden.
 
