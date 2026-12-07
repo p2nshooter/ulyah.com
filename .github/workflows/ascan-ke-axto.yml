@@ -1,0 +1,72 @@
+name: ascan.es → axto.io (pengalihan DNS)
+
+# Pemilik, 7 Des 2026: „redirect ascan.es ke axto.io via DNS“. Worker ascan-es tidak lagi dideploy; zona ascan.es di akun
+# Cloudflare baru (CLOUDFLARE_*, bukan CF_LAMA) hanya membawa catatan DNS proksi kosong (AAAA 100::) dan satu Single
+# Redirect 301 gratis: setiap jalur ascan.es / www.ascan.es diteruskan ke jalur yang sama di https://axto.io.
+# Aman diulang: catatan & aturan yang sama ditimpa, tidak bertumpuk.
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [.github/workflows/ascan-ke-axto.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ascan-ke-axto
+  cancel-in-progress: false
+
+env:
+  CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+  CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+  DOMAIN: ascan.es
+  TUJUAN: https://axto.io
+
+jobs:
+  alihkan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Zona, DNS proksi, dan Single Redirect 301
+        run: |
+          set -euo pipefail
+          A=https://api.cloudflare.com/client/v4
+          api() { curl -s -H "X-Auth-Email: $CLOUDFLARE_EMAIL" -H "X-Auth-Key: $CLOUDFLARE_API_KEY" -H "Content-Type: application/json" "$@"; }
+          zone=$(api "$A/zones?name=$DOMAIN&account.id=$CLOUDFLARE_ACCOUNT_ID" | jq -r '.result[0].id // empty')
+          [ -n "$zone" ] || { echo "::error::zona $DOMAIN tidak ada di akun CF baru"; exit 1; }
+          for host in "$DOMAIN" "www.$DOMAIN"; do
+            # lepas custom domain Worker lama (ascan-es / jembatan) — pengalihan dilayani aturan zona
+            for id in $(api "$A/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains?hostname=$host" | jq -r '.result[]?.id'); do
+              api -X DELETE "$A/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains/$id" >/dev/null && echo "lepas custom domain Worker $host"
+            done
+            ada=$(api "$A/zones/$zone/dns_records?name=$host" | jq -r '[.result[]? | select(.type=="A" or .type=="AAAA" or .type=="CNAME")] | length')
+            if [ "$ada" = "0" ]; then
+              r=$(api -X POST "$A/zones/$zone/dns_records" -d "{\"type\":\"AAAA\",\"name\":\"$host\",\"content\":\"100::\",\"proxied\":true,\"comment\":\"ascan.es → axto.io (pemilik 7 Des 2026)\"}")
+              [ "$(jq -r .success <<<"$r")" = true ] && echo "DNS AAAA 100:: proksi $host" || { echo "$r" | jq -c .errors; exit 1; }
+            else
+              # catatan yang ada harus diproksi agar aturan pengalihan berlaku
+              for id in $(api "$A/zones/$zone/dns_records?name=$host" | jq -r '.result[]? | select((.type=="A" or .type=="AAAA" or .type=="CNAME") and (.proxied|not)) | .id'); do
+                api -X PATCH "$A/zones/$zone/dns_records/$id" -d '{"proxied":true}' >/dev/null && echo "proksi dinyalakan $host"
+              done
+            fi
+          done
+          aturan=$(jq -nc --arg d "$DOMAIN" --arg t "$TUJUAN" '{rules:[{description:"ascan.es → axto.io (pemilik 7 Des 2026)",
+            expression:("(http.host in {\"" + $d + "\" \"www." + $d + "\"})"), action:"redirect",
+            action_parameters:{from_value:{status_code:301, preserve_query_string:true,
+              target_url:{expression:("concat(\"" + $t + "\", http.request.uri.path)")}}}}]}')
+          r=$(api -X PUT "$A/zones/$zone/rulesets/phases/http_request_dynamic_redirect/entrypoint" -d "$aturan")
+          [ "$(jq -r .success <<<"$r")" = true ] || { echo "$r" | jq -c .errors; exit 1; }
+          echo "Single Redirect 301 $DOMAIN → $TUJUAN terpasang"
+      - name: Cek live
+        run: |
+          for i in $(seq 1 12); do
+            loc=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' "https://$DOMAIN/kontak?x=1" || true)
+            [ "$loc" = "301 $TUJUAN/kontak?x=1" ] && break
+            sleep 10
+          done
+          echo "https://$DOMAIN/kontak?x=1 → $loc"
+          [ "$loc" = "301 $TUJUAN/kontak?x=1" ] || { echo "::error::pengalihan belum aktif"; exit 1; }
+          echo "- ascan.es → axto.io: 301 aktif ✅" >> "$GITHUB_STEP_SUMMARY"
