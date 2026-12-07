@@ -44,5 +44,5 @@ for (const a of AKUN) {
     }
   }
 }
-if (process.env.GITHUB_STEP_SUMMARY) (await import('node:fs')).appendFileSync(process.env.GITHUB_STEP_SUMMARY, `### Scheduled Workers (${MODE})\n\n${baris.join('\n')}\n`);
+// the list is in the run log above; nothing read from the API is written to a file
 if (gagal) process.exit(1);

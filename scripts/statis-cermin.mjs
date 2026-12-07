@@ -17,7 +17,7 @@
  *      limit is 20,000 files), MEDIA (comma-separated domains whose `api.` host pictures are copied, e.g. ulyah.com).
  */
 import { existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve, sep } from 'node:path';
 
 const SITUS = process.env.SITUS;
 const ASAL = (process.env.ASAL || '').replace(/\/+$/, '');
@@ -90,7 +90,14 @@ async function ambil(url, kali = 0) {
     return { status: 599, headers: new Headers(), arrayBuffer: async () => new ArrayBuffer(0), text: async () => String(e) };
   }
 }
-const tulis = (f, isi) => { mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, isi); };
+const AKAR = resolve(KELUAR);
+/** Writes only inside the copy's own folder, whatever a fetched link says. */
+const tulis = (f, isi) => {
+  const penuh = resolve(f);
+  if (penuh !== AKAR && !penuh.startsWith(AKAR + sep)) return;
+  mkdirSync(dirname(penuh), { recursive: true });
+  writeFileSync(penuh, isi);
+};
 
 /** Links in HTML, CSS and JS, and the strings a bundler uses to load chunks later. */
 function tautan(teks, dari, jenis) {
@@ -118,7 +125,8 @@ function tautan(teks, dari, jenis) {
  */
 async function salinMedia(teks) {
   if (!MEDIA.length) return teks;
-  const pola = new RegExp(`https://api\\.(${MEDIA.map((h) => h.replace(/^api\./, '').replace(/\./g, '\\.')).join('|')})(/[A-Za-z0-9_\\-./~%@+]+?\\.(?:png|jpe?g|webp|gif|svg|avif))(?=["'\\s\\\\)?])`, 'g');
+  const lolos = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const pola = new RegExp(`https://api\\.(${MEDIA.map((h) => lolos(h.replace(/^api\./, ''))).join('|')})(/[A-Za-z0-9_\\-./~%@+]+?\\.(?:png|jpe?g|webp|gif|svg|avif))(?=["'\\s\\\\)?])`, 'g');
   const temu = new Map();
   for (const m of teks.matchAll(pola)) temu.set(m[0], { host: m[1], path: m[2] });
   for (const [url, { host, path }] of temu) {
