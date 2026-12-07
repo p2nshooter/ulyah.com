@@ -105,6 +105,8 @@ jobs:
             echo "::warning::Zona ${DOMAIN} berstatus '${ZONE_STATUS}', belum 'active'. Selesaikan pemindahan nameserver; deploy harian akan memasangnya otomatis."
             exit 0
           fi
+          # lepas jembatan/Worker lain dari domain ini dulu (code 100116), pemilik 7 Des 2026: akun CF baru saja
+          bash "$GITHUB_WORKSPACE/scripts/lepas-domain-lain.sh" "$DOMAIN" jenius-es
           printf '%s\n' '"routes": [{ "pattern": "'"${DOMAIN}"'", "custom_domain": true }, { "pattern": "www.'"${DOMAIN}"'", "custom_domain": true }],' > /tmp/routes.txt
           sed -i "/__CUSTOM_DOMAIN_ROUTES__/r /tmp/routes.txt" wrangler.jsonc
           sed -i "/__CUSTOM_DOMAIN_ROUTES__/d" wrangler.jsonc

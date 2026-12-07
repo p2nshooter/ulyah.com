@@ -54,6 +54,10 @@ if [ "$MODE" = "routes" ]; then
   exit 0
 fi
 
+# Lepas jembatan/Worker lain dari luaja.com & www dulu — tanpa ini Cloudflare menolak (code 100116) dan domain tetap
+# dilayani akun lama (pemilik, 7 Des 2026: „putuskan koneksi ke akun CF_Lama“).
+bash "${GITHUB_WORKSPACE:-$(cd "$(dirname "$0")/../.." && pwd)}/scripts/lepas-domain-lain.sh" "$DOMAIN" "$SCRIPT"
+
 attach() { api -X PUT -H "$JSON" -d "{\"zone_id\":\"$ZONE_ID\",\"hostname\":\"$1\",\"service\":\"$SCRIPT\",\"environment\":\"production\"}" "$CF/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/domains"; }
 routed=""; blocked=""
 for host in "${DOMAIN}" "www.${DOMAIN}"; do

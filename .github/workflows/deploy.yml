@@ -1520,7 +1520,16 @@ jobs:
         working-directory: apps/worker-api
         run: |
           if [ "${MASA_PINDAH:-}" = true ]; then python3 -c "import re,pathlib;p=pathlib.Path('wrangler.toml');p.write_text(re.sub(r'routes = \\[[\\s\\S]*?\\]\\n','',p.read_text(),count=1))"; fi
-          npx wrangler deploy
+          # Akun lama kini Workers Free (batas 5 cron per akun, code 10072, 7 Des 2026): kode worker tetap terunggah,
+          # hanya jadwal cron yang ditolak — itu tidak boleh menahan deploy web (AdSense, halaman) di langkah berikutnya.
+          set -o pipefail
+          if ! npx wrangler deploy 2>&1 | tee /tmp/api-deploy.log; then
+            if grep -q "Uploaded ulyah-api" /tmp/api-deploy.log && grep -q "code: 10072" /tmp/api-deploy.log; then
+              echo "::warning::ulyah-api terunggah, tetapi cron ditolak (batas 5 cron akun Workers Free) — jadwal */15 tidak aktif"
+            else
+              exit 1
+            fi
+          fi
 
       # Each site's admin portal needs an API host of its OWN site (docs/ADSENSE-BLUEPRINT.md
       # §18): the admin session cookie is SameSite=Strict, so a browser on 1fr.fr never
