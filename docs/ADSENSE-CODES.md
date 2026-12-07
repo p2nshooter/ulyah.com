@@ -10,7 +10,30 @@ Situs di `sites/` juga punya salinan di `sites/<domain>/ADSENSE.txt`.
 karakter saja dari file itu. Situs lain diperiksa di browser oleh
 `.github/workflows/site-audit.yml`.
 
-> **27 Nov 2026 — BERLAKU SEKARANG: 5 AKUN, 5 CUPLIKAN KODE DI SETIAP HALAMAN.** Pemilik: „Website masih blm di otorisasi jg,
+> **7 Des 2026 — BERLAKU SEKARANG: SATU AKUN PER DOMAIN, 9 DOMAIN SAJA. DOMAIN LAIN DIBERSIHKAN TOTAL.** Pemilik (berkas
+> „Baca ini untuk adsense“): „Tolong Gunakan Code ini aja … Kode adsense lain selain kode2 ini di website yg di cantumi
+> tolong di hapus … cukup 1 kode adsense aja di setiap domain yg tercantum … Sisa domain yg lain yg tidak di cantumkan kode
+> adsense nya di bersihkan total untuk nunggu di berikan kode baru“.
+>
+> | Domain | Akun |
+> |---|---|
+> | jenius.es, dawa.im | `ca-pub-6701063918838796` |
+> | 1fr.fr, xad.es | `ca-pub-6560360898389273` ¹ |
+> | luaja.com, tilawa.de | `ca-pub-4906992051458194` |
+> | yapida.sch.id, ulyah.com, xaa.es | `ca-pub-5928074389292014` |
+>
+> ¹ Di berkas pemilik, baris ads.txt kelompok ini `pub-6560360898389273`, tetapi cuplikan & tag meta di bawahnya menyalin
+> `ca-pub-6701063918838796` dari kelompok pertama. Dipakai `6560360898389273` (baris ads.txt yang berbeda dari kelompok lain)
+> untuk ketiganya — dilaporkan ke pemilik untuk dikonfirmasi.
+>
+> - Setiap domain beriklan: **1 cuplikan kode, 1 tag meta, 1 baris ads.txt** (`adsense-stack.json`: `stack` kosong,
+>   `loaders` = `primary`).
+> - Semua domain lain (`adsense-stack.json` → `none`, termasuk axto.io, axto.dev, axto.us, xscan.es, ascan.es, oldco.in,
+>   profity.in, jai.lat, lie.skin dan semua situs di `sites/`): **tanpa cuplikan, tanpa tag meta, tanpa ads.txt**.
+> - Diperiksa `sites/_engine/check.mjs`, `scripts/check-ads.ts`, `scripts/site-audit.mjs` (verdict `OK cleared`).
+> - Daftar lengkap per domain: `docs/ADSENSE-SEMUA-DOMAIN.txt`.
+
+> **27 Nov 2026 — digantikan 7 Des 2026: 5 AKUN, 5 CUPLIKAN KODE DI SETIAP HALAMAN.** Pemilik: „Website masih blm di otorisasi jg,
 > coba pasang cuplikan adsensenya, krn check box nya bergeser ke cuplikan adsense … adsense buatin meta tag, ads.txt dan
 > cuplikan adsense … bikinin cuplikanya manual“, dengan lima cuplikan ini ditempel manual:
 >

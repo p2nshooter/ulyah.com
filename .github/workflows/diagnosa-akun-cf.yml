@@ -1,0 +1,49 @@
+# Diagnosa akun Cloudflare (sementara, pemilik 7 Des 2026: „Cek isi seluru secret di semua repo, biar lu bisa nentuin
+# cara deploy seluruh website … putuskan koneksi ke akun CF_Lama, gunakan CF yg baru“).
+# Hanya mencetak NAMA secret dan data akun yang tidak rahasia (nama akun, zona, worker, proyek Pages, status R2).
+# Tidak pernah mencetak nilai secret. Dihapus lagi setelah migrasi selesai.
+name: Diagnosa akun CF (sementara)
+on:
+  push:
+    branches: [claude/kitab-hadits-ipfs-nspdjz]
+    paths: [.github/workflows/diagnosa-akun-cf.yml]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  diagnosa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Nama secret yang terisi (tanpa nilai)
+        env:
+          SEMUA: ${{ toJSON(secrets) }}
+        run: echo "$SEMUA" | jq -r 'keys[]' | grep -v '^github_token$' | sort | tr '\n' ' '; echo
+      - name: Akun, zona, worker, Pages, R2
+        env:
+          L_KEY: ${{ secrets.CF_LAMA_API_KEY }}
+          L_MAIL: ${{ secrets.CF_LAMA_EMAIL }}
+          L_ACC: ${{ secrets.CF_LAMA_ACCOUNT_ID }}
+          B_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+          B_MAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+          B_ACC: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -u
+          cek() {
+            local label="$1" key="$2" mail="$3" acc="$4"
+            echo "================ $label"
+            if [ -z "$key" ] || [ -z "$acc" ]; then echo "(secret kosong)"; return; fi
+            api() { curl -s -H "X-Auth-Key: $key" -H "X-Auth-Email: $mail" "https://api.cloudflare.com/client/v4$1"; }
+            echo "akun      : $(api "/accounts/$acc" | jq -r '.result.name // (.errors|tostring)')"
+            echo "akun lain : $(api "/accounts?per_page=50" | jq -r '[.result[]?.name]|join(", ")')"
+            echo "subdomain : $(api "/accounts/$acc/workers/subdomain" | jq -r '.result.subdomain // (.errors|tostring)')"
+            echo "zona      : $(api "/zones?per_page=100&account.id=$acc" | jq -r '[.result[]? | "\(.name)(\(.status))"]|join(" ")')"
+            echo "worker    : $(api "/accounts/$acc/workers/scripts" | jq -r '[.result[]?.id]|join(" ")')"
+            echo "pages     : $(api "/accounts/$acc/pages/projects" | jq -r '[.result[]? | "\(.name)[\([.domains[]?]|join(","))]"]|join(" ")')"
+            echo "r2        : $(api "/accounts/$acc/r2/buckets" | jq -r 'if .success then ([.result.buckets[]?.name]|join(" ")) else (.errors|tostring) end')"
+            echo "kv        : $(api "/accounts/$acc/storage/kv/namespaces?per_page=100" | jq -r '[.result[]?.title]|join(" ")')"
+            echo "d1        : $(api "/accounts/$acc/d1/database?per_page=50" | jq -r '[.result[]? | "\(.name)"]|join(" ")')"
+          }
+          # repo publik: alamat email apa pun di nama akun disamarkan
+          { cek "CF_LAMA_*" "${L_KEY:-}" "${L_MAIL:-}" "${L_ACC:-}"
+            cek "CLOUDFLARE_* (baru)" "${B_KEY:-}" "${B_MAIL:-}" "${B_ACC:-}"; } | sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/<email>/g' 

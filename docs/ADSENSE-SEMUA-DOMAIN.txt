@@ -1,351 +1,117 @@
 =====================================================================
- KODE ADSENSE SEMUA DOMAIN — ditumpuk, data per 2026-11-27
+ KODE ADSENSE SEMUA DOMAIN — data per 2026-12-07
 =====================================================================
 
- Domain dalam daftar pemilik : 44
- Akun yang ditumpuk         : 5 (di setiap domain)
- Domain yang kodenya lama tetap dipakai (keep) : 0
+ Perintah pemilik, 7 Des 2026: „Tolong Gunakan Code ini aja … cukup 1 kode adsense aja di setiap
+ domain yg tercantum … Sisa domain yg lain yg tidak di cantumkan kode adsense nya di bersihkan total
+ untuk nunggu di berikan kode baru“.
 
- Perintah pemilik, 7 Nov 2026: „kode2 adsense ini di tumpuk aja di dusun yg rapih agar tidak
- saling bentrok dan tidak melanggar kebijakan adsense, maksudnya 1 website memakai beberapa kode
- adsense dari akun yg berbeda“.
-
- Cara menumpuk (rapi, tidak bentrok):
-   • ads.txt   : SATU BARIS PER AKUN (akun utama dulu, lalu akun lainnya — total 5 akun). Boleh banyak baris.
-   • tag meta  : SATU TAG PER AKUN di <head> setiap halaman, jadi setiap akun bisa
-                 memverifikasi situs dengan tag meta atau dengan ads.txt.
-   • cuplikan  : SATU CUPLIKAN KODE PER AKUN (5) di <head> setiap halaman, akun utama dulu
-                 (pemilik, 27 Nov 2026: „check box nya bergeser ke cuplikan adsense … bikinin
-                 cuplikanya manual“). Setiap akun bisa memverifikasi situs lewat cuplikan kode,
-                 tag meta, atau ads.txt. Auto ads berjalan lewat cuplikan pertama (akun utama).
-   • Auto ads saja, tanpa slot manual. Sumber tunggal: adsense-stack.json di repo ulyah.com.
+ Domain beriklan : 9 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
+ Domain bersih   : 35 (tanpa cuplikan, tanpa tag meta, tanpa ads.txt)
 
 ---------------------------------------------------------------------
- A. 5 AKUN YANG DITUMPUK DI SETIAP DOMAIN (urutan dari pemilik; akun ke-5 pub-5092800160376210 ditambah 24 Nov 2026)
+ A. DOMAIN BERIKLAN — dikelompokkan per akun
 ---------------------------------------------------------------------
 
-  1. ca-pub-6560360898389273
-  2. ca-pub-4906992051458194
-  3. ca-pub-5928074389292014
-  4. ca-pub-6701063918838796
-  5. ca-pub-5092800160376210
+[jenius.es, dawa.im]
 
- Baris ads.txt ke-5 akun (sama di setiap domain):
-   google.com, pub-6560360898389273, DIRECT, f08c47fec0942fa0
-   google.com, pub-4906992051458194, DIRECT, f08c47fec0942fa0
-   google.com, pub-5928074389292014, DIRECT, f08c47fec0942fa0
-   google.com, pub-6701063918838796, DIRECT, f08c47fec0942fa0
-   google.com, pub-5092800160376210, DIRECT, f08c47fec0942fa0
+ Ads.txt :
+ google.com, pub-6701063918838796, DIRECT, f08c47fec0942fa0
 
- Tag meta ke-5 akun (sama di setiap domain):
-   <meta name="google-adsense-account" content="ca-pub-6560360898389273">
-   <meta name="google-adsense-account" content="ca-pub-4906992051458194">
-   <meta name="google-adsense-account" content="ca-pub-5928074389292014">
-   <meta name="google-adsense-account" content="ca-pub-6701063918838796">
-   <meta name="google-adsense-account" content="ca-pub-5092800160376210">
+ Cuplikan adsense :
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6701063918838796"
+      crossorigin="anonymous"></script>
 
- Cuplikan kode 5 akun (persis cuplikan pemilik; di setiap domain akun utama dulu):
-   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6560360898389273"
-        crossorigin="anonymous"></script>
+ Tag meta :
+ <meta name="google-adsense-account" content="ca-pub-6701063918838796">
 
-   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4906992051458194"
-        crossorigin="anonymous"></script>
+   jenius.es       ← ulyah.com · jenius/src/lib/adsense.ts
+   dawa.im         ← ulyah.com · apps/web (tenant dawaim) · src/lib/ad-config.ts
 
-   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5928074389292014"
-        crossorigin="anonymous"></script>
+[1fr.fr, xad.es]
 
-   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6701063918838796"
-        crossorigin="anonymous"></script>
+ Ads.txt :
+ google.com, pub-6560360898389273, DIRECT, f08c47fec0942fa0
 
-   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5092800160376210"
-        crossorigin="anonymous"></script>
+ Cuplikan adsense :
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6560360898389273"
+      crossorigin="anonymous"></script>
 
+ Tag meta :
+ <meta name="google-adsense-account" content="ca-pub-6560360898389273">
 
----------------------------------------------------------------------
- B. PER DOMAIN: akun utama (cuplikan pertama) + akun tambahan
----------------------------------------------------------------------
+   1fr.fr          ← ulyah.com · apps/web (tenant 1fr) · src/lib/ad-config.ts
+   xad.es          ← ulyah.com · apps/web (tenant xad) · src/lib/ad-config.ts + repo xad
 
-[axto.io]   5 akun   (axto · worker (Worker axto-web; ads.txt & tag meta dari adsense-stack.json))
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
+[luaja.com, tilawa.de]
 
-[xaa.es]   5 akun   (xaa · src/lib/site.ts + public/ads.txt)
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
+ Ads.txt :
+ google.com, pub-4906992051458194, DIRECT, f08c47fec0942fa0
 
-[xscan.es]   5 akun   (ulyah.com · detektor-artikel/src/pages/ui.ts)
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
+ Cuplikan adsense :
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4906992051458194"
+      crossorigin="anonymous"></script>
 
-[ulyah.com]   5 akun   (ulyah.com · apps/web (tenant ulyah) · src/lib/ad-config.ts)
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
+ Tag meta :
+ <meta name="google-adsense-account" content="ca-pub-4906992051458194">
 
-[tilawa.de]   5 akun   (ulyah.com · apps/web (tenant tilawa) · src/lib/ad-config.ts)
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
+   luaja.com       ← ulyah.com · luaja/src/lib/adsense.ts (membaca adsense-stack.json)
+   tilawa.de       ← ulyah.com · apps/web (tenant tilawa) · src/lib/ad-config.ts
 
-[1fr.fr]   5 akun   (ulyah.com · apps/web (tenant 1fr) · src/lib/ad-config.ts)
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
+[yapida.sch.id, ulyah.com, xaa.es]
 
-[xad.es]   5 akun   (ulyah.com · apps/web (tenant xad) · src/lib/ad-config.ts)
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
+ Ads.txt :
+ google.com, pub-5928074389292014, DIRECT, f08c47fec0942fa0
 
-[dawa.im]   5 akun   (ulyah.com · apps/web (tenant dawaim) · src/lib/ad-config.ts)
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
+ Cuplikan adsense :
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5928074389292014"
+      crossorigin="anonymous"></script>
 
-[byodd.de]   5 akun   (ulyah.com · sites/byodd.de (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
+ Tag meta :
+ <meta name="google-adsense-account" content="ca-pub-5928074389292014">
 
-[byoxy.de]   5 akun   (ulyah.com · sites/byoxy.de (engine))
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[byoy.de]   5 akun   (ulyah.com · sites/byoy.de (engine))
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[nexvilo.de]   5 akun   (ulyah.com · sites/nexvilo.de (engine))
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[qarf.de]   5 akun   (ulyah.com · sites/qarf.de (engine))
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[qulen.de]   5 akun   (ulyah.com · sites/qulen.de (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[qurm.de]   5 akun   (ulyah.com · sites/qurm.de (engine))
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[rubiy.de]   5 akun   (ulyah.com · sites/rubiy.de (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[velnixo.de]   5 akun   (ulyah.com · sites/velnixo.de (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[zavik.de]   5 akun   (ulyah.com · sites/zavik.de (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[zevok.de]   5 akun   (ulyah.com · sites/zevok.de (engine))
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[zoevian.de]   5 akun   (ulyah.com · sites/zoevian.de (engine))
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[zolun.de]   5 akun   (ulyah.com · sites/zolun.de (engine))
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[zuvik.de]   5 akun   (ulyah.com · sites/zuvik.de (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[axto.dev]   5 akun   (axtodev · src/lib/site.ts + public/ads.txt)
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[dawo.es]   5 akun   (ulyah.com · sites/dawo.es (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[qkb.es]   5 akun   (ulyah.com · sites/qkb.es (engine))
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[rough.es]   5 akun   (ulyah.com · sites/rough.es (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[xko.es]   5 akun   (ulyah.com · sites/xko.es (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[ascan.es]   5 akun   (belum ada situs — kode siap, dipasang saat situsnya dibuat)
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[jenius.es]   5 akun   (ulyah.com · jenius/src/lib/adsense.ts (Worker jenius-es; ads.txt dari kode))
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[oldco.in]   5 akun   (oldco.in · src/lib/adsense.ts + public/ads.txt)
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[profity.in]   5 akun   (profity.in · src/lib/adsense.ts + public/ads.txt)
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[dai.lat]   5 akun   (ulyah.com · sites/dai.lat (engine))
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[jai.lat]   5 akun   (Jai · src/lib/site.ts + public/ads.txt)
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[pab.lat]   5 akun   (ulyah.com · sites/pab.lat (engine))
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[rough.lat]   5 akun   (ulyah.com · sites/rough.lat (engine))
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[saved.lat]   5 akun   (ulyah.com · sites/saved.lat (engine))
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[crone.skin]   5 akun   (ulyah.com · sites/crone.skin (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[lie.skin]   5 akun   (Lie · src/lib/site.ts + public/ads.txt)
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[axto.us]   5 akun   (axto.us · sites/axto.us (engine))
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[odaily.xyz]   5 akun   (ulyah.com · sites/odaily.xyz (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[xdaily.xyz]   5 akun   (ulyah.com · sites/xdaily.xyz (engine))
-    akun utama : ca-pub-4906992051458194   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-4906992051458194, ca-pub-6560360898389273, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[zufiq.de]   5 akun   (ulyah.com · sites/zufiq.de (engine))
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[yapida.sch.id]   5 akun   (ulyah.com · yapida/src/lib/adsense.ts (Worker yapida-sch-id; membaca adsense-stack.json langsung, ads.txt dari kode))
-    akun utama : ca-pub-6560360898389273   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-5928074389292014, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
-
-[luaja.com]   5 akun   (ulyah.com · luaja/src/lib/adsense.ts (Worker luaja-com; membaca adsense-stack.json langsung, ads.txt dari kode))
-    akun utama : ca-pub-5928074389292014   ← salah satu akun tumpukan
-    cuplikan   : 5 cuplikan kode — urutan: ca-pub-5928074389292014, ca-pub-6560360898389273, ca-pub-4906992051458194, ca-pub-6701063918838796, ca-pub-5092800160376210
-    ads.txt    : 5 baris di bagian A (akun utama di baris pertama)
-    meta       : 5 tag di bagian A (akun utama lebih dulu)
+   yapida.sch.id   ← alhuda · adsense-stack.json (salinan)
+   ulyah.com       ← ulyah.com · apps/web (tenant ulyah) · src/lib/ad-config.ts
+   xaa.es          ← xaa · src/lib/site.ts + public/ads.txt
 
 ---------------------------------------------------------------------
- C. TIDAK IKUT DITUMPUK
+ B. DOMAIN YANG ADSENSE-NYA DIBERSIHKAN (menunggu kode baru dari pemilik)
 ---------------------------------------------------------------------
 
-  dawa.es      ca-pub-6371903555702163   (sudah milik orang lain — tidak diubah)
+   ascan.es
+   axto.dev
+   axto.io
+   axto.us
+   byodd.de
+   byoxy.de
+   byoy.de
+   crone.skin
+   dai.lat
+   dawo.es
+   jai.lat
+   lie.skin
+   nexvilo.de
+   odaily.xyz
+   oldco.in
+   pab.lat
+   profity.in
+   qarf.de
+   qkb.es
+   qulen.de
+   qurm.de
+   rough.es
+   rough.lat
+   rubiy.de
+   saved.lat
+   velnixo.de
+   xdaily.xyz
+   xko.es
+   xscan.es
+   zavik.de
+   zevok.de
+   zoevian.de
+   zolun.de
+   zufiq.de
+   zuvik.de
 
----------------------------------------------------------------------
- Catatan
----------------------------------------------------------------------
-  • Kode lama yang DIHAPUS 7 Nov 2026 (domain di luar daftar keep, perintah pemilik „Domain yg lain
-    kode adsensenya boleh di hapus ikuti dengan perintah terbaru“): axto.io 8991272269211824,
-    xaa.es 6284085719914185, tilawa.de 5944786950535069, 1fr.fr 4548005919629272,
-    byodd.de 2228462932360966, byoy.de 1768325549147657, nexvilo.de 6908951782430508,
-    qulen.de 7516944260248026, qurm.de 8212039662308316 (kembali 8 Nov 2026 sebagai akun tumpukan ke-17), velnixo.de 7345352440829958,
-    zavik.de 5254913739159445, rough.es 4504974645924459, dai.lat 8469557036744946,
-    jai.lat 6019445914743449.
-  • Riwayat kode sebelum 7 Nov 2026: docs/ADSENSE-CODES.md.
-  • Kebijakan AdSense: satu orang hanya boleh punya SATU akun AdSense. Banyak akun di satu situs
-    diperbolehkan bila akun-akun itu milik orang/badan yang berbeda (mis. situs bagi hasil).
-    Jika akun-akun tumpukan milik satu orang yang sama, Google dapat menutup akun-akun tambahan.
+ Diperiksa: sites/_engine/check.mjs (situs di sites/), scripts/check-ads.ts, scripts/site-audit.mjs (live).

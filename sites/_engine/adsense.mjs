@@ -10,7 +10,7 @@
 //              … bikinin cuplikanya manual", adsense-stack.json "loaders": "all") one per account, primary first, so every
 //              account can also verify the site by the code-snippet method.
 //
-// A domain the stack does not list (zufiq.de) keeps the single account in its site.json.
+// A domain the stack does not list carries no AdSense at all (owner, 7 Dec 2026).
 import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -24,14 +24,24 @@ export function stack() {
   return cache;
 }
 
-/** { primary, accounts } for a domain, or null when it has no account at all. */
-export function adsenseFor(domain, siteAdsense = "") {
+/**
+ * { primary, accounts, loaders } for a domain, or null when it carries no AdSense at all.
+ *
+ * Owner, 7 Dec 2026: „cukup 1 kode adsense aja di setiap domain yg tercantum … Sisa domain yg lain … di bersihkan total
+ * untuk nunggu di berikan kode baru“. Only a domain listed in adsense-stack.json "primary" gets AdSense — one account,
+ * one loader, one meta tag, one ads.txt line. A domain in "none" (or not listed) gets nothing, whatever its site.json
+ * says: no loader, no meta tag, no ads.txt.
+ */
+export function adsenseFor(domain, _siteAdsense = "") {
   const s = stack();
   const primary = s.primary[domain];
-  if (!primary) return siteAdsense ? { primary: siteAdsense, accounts: [siteAdsense], loaders: [siteAdsense], stacked: false } : null;
+  if (!primary || (s.none || []).includes(domain)) return null;
   const accounts = [...new Set([primary, ...s.stack])];
-  return { primary, accounts, loaders: s.loaders === "all" ? accounts : [primary], stacked: true };
+  return { primary, accounts, loaders: s.loaders === "all" ? accounts : [primary], stacked: s.stack.length > 0 };
 }
+
+/** True when adsense-stack.json says this domain must carry no AdSense code at all. */
+export const adsenseCleared = (domain) => !stack().primary[domain];
 
 export const pubOf = (client) => client.replace(/^ca-/, "");
 export const adsTxtLine = (client) => `google.com, ${pubOf(client)}, DIRECT, ${CERT}`;

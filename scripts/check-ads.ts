@@ -82,15 +82,13 @@ console.log("\n=== each site declares the account the owner gave it ===");
 // owner moved to its own account on 2026-10-11. dawa.es is detached and not the
 // owner's any more: it keeps its original account, untouched (§10).
 const EXPECTED: Record<string, string> = {
-  // 22 Nov 2026 (owner): only three accounts remain everywhere — "sisakan 3 adsense saja" (adsense-stack.json).
-  // 31 Oct 2026 (owner): each to its own account (before: ca-pub-8991272269211824).
-  // 7 Nov 2026 (owner): primary accounts of the stacked list (adsense-stack.json); xad.es keeps its own.
-  ulyah: "ca-pub-6560360898389273",
-  "1fr": "ca-pub-5928074389292014",
-  tilawa: "ca-pub-6560360898389273",
+  // 7 Dec 2026 (owner): one account per listed domain, no stack (adsense-stack.json).
+  ulyah: "ca-pub-5928074389292014",
+  "1fr": "ca-pub-6560360898389273",
+  tilawa: "ca-pub-4906992051458194",
   xad: "ca-pub-6560360898389273",
   // dawa.im, the owner's Spanish member: Auto ads only.
-  dawaim: "ca-pub-6560360898389273",
+  dawaim: "ca-pub-6701063918838796",
 };
 for (const [tenant, pub] of Object.entries(EXPECTED)) {
   const key = tenant === "1fr" ? '"1fr"' : tenant;
@@ -100,9 +98,9 @@ check("dawa stays on its own original account", /dawa:\s*ORIGINAL_ACCOUNT/.test(
 
 console.log("\n=== the stacked accounts (owner, 7–8 Nov 2026) are the same everywhere ===");
 // adsense-stack.json at the root is the one list; apps/web and detektor-artikel (xscan.es) carry copies.
-const stackFile = JSON.parse(read("adsense-stack.json")) as { stack: string[]; primary: Record<string, string>; keep: string[] };
+const stackFile = JSON.parse(read("adsense-stack.json")) as { stack: string[]; primary: Record<string, string>; keep: string[]; none?: string[] };
 const listIn = (src: string, name: string) => {
-  const m = new RegExp(`${name}\\s*=\\s*\\[([\\s\\S]*?)\\]`).exec(src);
+  const m = new RegExp(`${name}(?::[^=]*)?\\s*=\\s*\\[([\\s\\S]*?)\\]`).exec(src);
   return m ? [...m[1].matchAll(/ca-pub-\d{16}/g)].map((x) => x[0]) : [];
 };
 check(
@@ -124,17 +122,15 @@ const brandTs = read("detektor-artikel/src/brand.ts");
 check("xscan.es / ascan.es take their AdSense primary from the brand layer", ui.includes("ADSENSE_PUB = B.adsensePub"));
 for (const [brand, domain] of [["xscan", "xscan.es"], ["ascan", "ascan.es"]] as const) {
   const block = brandTs.slice(brandTs.indexOf(`  ${brand}: {`), brandTs.indexOf("},", brandTs.indexOf(`  ${brand}: {`) + 1) + 400);
-  check(
-    `${domain} primary in src/brand.ts is the stack's primary`,
-    block.includes(`adsensePub: '${stackFile.primary[domain].replace(/^ca-pub-/, "")}'`),
-    block.slice(0, 200)
-  );
+  const want = stackFile.primary[domain] ? stackFile.primary[domain].replace(/^ca-pub-/, "") : "";
+  check(`${domain} AdSense in src/brand.ts follows adsense-stack.json (${want || "cleared"})`, block.includes(`adsensePub: '${want}'`), block.slice(0, 200));
 }
 for (const d of stackFile.keep) {
   check(`${d} (keeps its existing code) has a primary outside or inside the stack`, Boolean(stackFile.primary[d]));
 }
 for (const [d, p] of Object.entries(stackFile.primary)) {
-  if (!stackFile.keep.includes(d)) check(`${d}: primary is one of the stacked accounts`, stackFile.stack.includes(p), p);
+  if (!stackFile.keep.includes(d) && stackFile.stack.length) check(`${d}: primary is one of the stacked accounts`, stackFile.stack.includes(p), p);
+  check(`${d}: listed with one real account`, /^ca-pub-\d{16}$/.test(p), p);
 }
 check(
   "ads.txt is built per site from the same constant (AD_ACCOUNTS, one line per account)",

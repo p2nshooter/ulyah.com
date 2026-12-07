@@ -138,24 +138,18 @@ async function ctx(opts = {}) {
 }
 const pub = await ctx();
 let p = await pub.newPage();
-for (const path of ['/', '/en', '/cara-kerja', '/en/how-it-works', '/harga', '/en/pricing', '/akurasi', '/contoh-laporan', '/en/sample-report', '/kebijakan-privasi', '/syarat', '/penggunaan-etis', '/verifikasi', '/ads.txt', '/robots.txt']) {
+for (const path of ['/', '/en', '/cara-kerja', '/en/how-it-works', '/harga', '/en/pricing', '/akurasi', '/contoh-laporan', '/en/sample-report', '/kebijakan-privasi', '/syarat', '/penggunaan-etis', '/verifikasi', '/robots.txt']) {
   const r = await p.goto(BASE + path);
   ok(r.status() === 200, `publik ${path} 200`);
 }
 {
   const r = await p.goto(BASE + '/');
   ok(!r.headers()['x-robots-tag'], 'tidak ada X-Robots-Tag yang menghambat Google');
-  // 24 Nov 2026: 5 akun (adsense-stack.json; akun ke-5 pub-5092800160376210) — satu tag meta per akun, akun utama lebih dulu; satu loader.
-  const metas = await p.locator('meta[name="google-adsense-account"]').evaluateAll((els) => els.map((e) => e.getAttribute('content')));
-  ok(metas.length === 5 && metas[0] === 'ca-pub-5928074389292014' && new Set(metas).size === 5 && metas.includes('ca-pub-4906992051458194') && metas.includes('ca-pub-6701063918838796') && metas.includes('ca-pub-5092800160376210'), 'AdSense: tag meta per akun (5)');
-  // 27 Nov 2026 (pemilik: „bikinin cuplikanya manual“): satu cuplikan kode per akun, akun utama dulu.
-  ok((await p.locator('script[src*="adsbygoogle.js?client="]').count()) === 5, 'AdSense: 5 cuplikan kode (satu per akun)');
-  ok(((await p.locator('script[src*="adsbygoogle.js?client="]').first().getAttribute('src')) || '').endsWith('ca-pub-5928074389292014'), 'AdSense: cuplikan akun utama lebih dulu');
-  ok((await p.locator('script[src*="adsbygoogle.js?client=ca-pub-5928074389292014"]').count()) === 1, 'AdSense: cuplikan akun utama');
+  // 7 Des 2026 (pemilik): AdSense xscan.es dibersihkan total sampai ada kode baru.
+  ok((await p.locator('meta[name="google-adsense-account"]').count()) === 0, 'AdSense: tanpa tag meta');
+  ok((await p.locator('script[src*="adsbygoogle.js"]').count()) === 0, 'AdSense: tanpa cuplikan kode');
   ok((await p.locator('meta[name=robots]').count()) === 0, 'beranda bisa diindeks');
-  const ads = await (await p.request.get(BASE + '/ads.txt')).text();
-  const adsLines = ads.trim().split('\n');
-  ok(adsLines.length === 5 && adsLines[0] === 'google.com, pub-5928074389292014, DIRECT, f08c47fec0942fa0' && adsLines.every((l) => /^google\.com, pub-\d{16}, DIRECT, f08c47fec0942fa0$/.test(l)), 'ads.txt: satu baris per akun (4)');
+  ok((await p.request.get(BASE + '/ads.txt')).status() === 404, 'ads.txt: tidak ada (AdSense dibersihkan)');
   const robots = await (await p.request.get(BASE + '/robots.txt')).text();
   ok(/User-agent: Googlebot\nAllow: \//.test(robots) && /User-agent: Mediapartners-Google\nAllow: \//.test(robots) && !/Disallow: \/\n/.test(robots) && /Sitemap: /.test(robots), 'robots.txt membuka semua crawler Google');
   ok((await p.request.get(BASE + '/blueprint')).status() === 404, 'blueprint internal tidak publik');
@@ -413,7 +407,7 @@ await m.screenshot({ path: `${OUT}/check-form.png`, fullPage: true });
   ok((await m.locator('.report.is-free .paper .wm').count()) === (await m.locator('.report.is-free .paper').count()), 'tanda air logo domain di setiap halaman laporan');
   ok((await m.locator('.wm-print img[src="/assets/watermark.webp"]').count()) === 1, 'tanda air logo domain untuk cetak');
   ok(await m.evaluate(async () => (await fetch('/assets/watermark.webp')).ok && (await fetch('/assets/watermark-tile.webp')).ok), 'berkas logo tanda air tersedia');
-  ok((await m.locator('script[src*="adsbygoogle"]').count()) === 5, 'laporan Cek Gratis: 5 cuplikan AdSense (satu per akun)');
+  ok((await m.locator('script[src*="adsbygoogle"]').count()) === 0, 'laporan Cek Gratis: tanpa cuplikan AdSense (dibersihkan, pemilik 7 Des 2026)');
   ok((await m.locator('a[href$="unduh.json"]').count()) === 0, 'Cek Gratis: tanpa tombol unduh data JSON');
   const fid = m.url().split('/').pop();
   ok((await m.evaluate(async (u) => (await fetch(u)).status, `/app/laporan/${fid}/unduh.json`)) === 403, 'Cek Gratis: JSON ditolak server (403)');
