@@ -25,3 +25,7 @@ apps/web/public/kitab-data/
 
 # gambar artikel: disinkron dari R2 saat build (tidak masuk git)
 sites/*/public/img/
+
+# pustaka statis (dibangun di CI dari TiDB)
+pustaka/dist/
+node_modules
