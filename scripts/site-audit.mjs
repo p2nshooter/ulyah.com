@@ -121,6 +121,10 @@ const STACK = JSON.parse(
   readFileSync(existsSync(new URL("./adsense-stack.json", import.meta.url)) ? new URL("./adsense-stack.json", import.meta.url) : new URL("../adsense-stack.json", import.meta.url), "utf8"),
 );
 for (const [d, client] of Object.entries(STACK.primary)) EXPECTED[d] = client.replace(/^ca-pub-/, "");
+// 7 Dec 2026 (owner): „Sisa domain yg lain yg tidak di cantumkan kode adsense nya di bersihkan total“ — a domain in
+// adsense-stack.json "none" must carry no loader, no google-adsense-account meta tag and no ads.txt publisher line.
+const CLEARED = new Set(STACK.none || []);
+for (const d of CLEARED) delete EXPECTED[d];
 const accountsOf = (d) => (STACK.primary[d] ? [...new Set([STACK.primary[d], ...STACK.stack])].map((c) => c.replace(/^ca-pub-/, "")) : [EXPECTED[d]]);
 const verdicts = [];
 
@@ -225,6 +229,15 @@ for (const domain of domains) {
       out[path.slice(1)] = `ERR ${String(e.message || e).split("\n")[0].slice(0, 120)}`;
     }
   }
+  if (CLEARED.has(domain)) {
+    const left = [
+      ...new Set([...(out.rawMetas || []), ...(out.adsenseMetas || [])]).values(),
+    ].map((c) => `meta ${c}`);
+    for (const c of out.rawLoader || []) left.push(`loader ${c}`);
+    for (const l of out.adsTxtLines || []) if (/^google\.com,\s*pub-\d+/i.test(l)) left.push(`ads.txt ${l.split(",")[1].trim()}`);
+    out.verdict = out.error ? `UNREACHABLE (${out.error.slice(0, 60)})` : left.length ? `WRONG: AdSense must be cleared — still ${left.slice(0, 4).join(" · ")}${left.length > 4 ? "…" : ""}` : "OK cleared (no AdSense, owner 7 Dec 2026)";
+    verdicts.push(`${domain.padEnd(12)} ${out.verdict}`);
+  }
   const pub = EXPECTED[domain];
   if (pub) {
     const wrong = [];
@@ -258,7 +271,7 @@ for (const domain of domains) {
     if ((out.adsterraRequests || []).length || out.htmlAdsterra) wrong.push("adsterra");
     if (out.manualUnits) wrong.push(`${out.manualUnits} manual ad unit(s) — Auto ads only`);
     if ((out.robotsBlocks || []).length) wrong.push(`robots.txt blocks ${out.robotsBlocks.join(", ")} from the whole site`);
-    out.verdict = out.error ? `UNREACHABLE (${out.error.slice(0, 60)})` : wrong.length ? `WRONG: ${wrong.join(" · ")}` : `OK ca-pub-${pub} + ${all.length - 1} stacked (${(out.rawLoader || []).length} code snippets)`;
+    out.verdict = out.error ? `UNREACHABLE (${out.error.slice(0, 60)})` : wrong.length ? `WRONG: ${wrong.join(" · ")}` : (all.length > 1 ? `OK ca-pub-${pub} + ${all.length - 1} stacked (${(out.rawLoader || []).length} code snippets)` : `OK ca-pub-${pub} (one account, one code snippet)`);
     if (host !== domain) out.verdict += ` (read on ${host}; the zone is not on Cloudflare yet)`;
     verdicts.push(`${domain.padEnd(12)} ${out.verdict}`);
   }

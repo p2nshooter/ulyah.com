@@ -129,18 +129,14 @@ jobs:
           want=$(node -e 'const s=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));const a=[...new Set([s.primary["ascan.es"],...s.stack])];process.stdout.write(a.map(c=>"google.com, "+c.replace(/^ca-/,"")+", DIRECT, f08c47fec0942fa0").join("\n"))' "$STACK")
           [ "$ads" = "$want" ] || { echo "::error::ads.txt salah (harus $(echo "$want" | wc -l) baris dari adsense-stack.json)"; exit 1; }
           home=$(curl -sfL "$URL/")
-          for c in $(node -e 'const s=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));console.log([...new Set([s.primary["ascan.es"],...s.stack])].join(" "))' "$STACK"); do
-            echo "$home" | grep -q "name=\"google-adsense-account\" content=\"$c\"" || { echo "::error::tag meta AdSense $c hilang"; exit 1; }
-            echo "$home" | grep -q "adsbygoogle.js?client=$c\"" || { echo "::error::cuplikan AdSense $c hilang"; exit 1; }
-          done
-          # 27 Nov 2026 (pemilik: „bikinin cuplikanya manual“): satu cuplikan kode per akun, sama banyak dengan tag meta.
-          [ "$(echo "$home" | grep -o 'adsbygoogle.js?client=' | wc -l)" = "$(echo "$home" | grep -o 'name="google-adsense-account"' | wc -l)" ] || { echo "::error::harus satu cuplikan AdSense per akun"; exit 1; }
-          echo "$home" | grep -q 'adsbygoogle.js?client=ca-pub-6560360898389273' || { echo "::error::loader AdSense hilang"; exit 1; }
+          # 7 Des 2026 (pemilik): AdSense ascan.es dibersihkan total sampai ada kode baru — tanpa loader, tag meta, maupun ads.txt.
+          if echo "$home" | grep -q 'adsbygoogle\|google-adsense-account'; then echo "::error::AdSense masih ada di ascan.es (harus bersih)"; exit 1; fi
+          if curl -sf "$URL/ads.txt" | grep -q 'pub-'; then echo "::error::ads.txt ascan.es masih memuat akun AdSense"; exit 1; fi
           if curl -sf "$URL/robots.txt" | grep -qx 'Disallow: /'; then echo "::error::robots.txt menutup situs"; exit 1; fi
           {
             echo "## ascan.es online"
             echo ""
             echo "- Situs publik: $URL"
             [ -n "$WORKERS_URL" ] && [ "$WORKERS_URL" != "$URL" ] && echo "- Alamat cadangan: $WORKERS_URL"
-            echo "- AdSense: loader ca-pub-6560360898389273 + tag meta dan ads.txt untuk semua akun di adsense-stack.json ✅"
+            echo "- AdSense: dibersihkan (pemilik, 7 Des 2026) ✅"
           } >> "$GITHUB_STEP_SUMMARY"

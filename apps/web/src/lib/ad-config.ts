@@ -47,22 +47,17 @@ import { TENANT } from "./tenant";
  */
 const ORIGINAL_ACCOUNT = "ca-pub-6371903555702163";
 const AD_CLIENT_BY_TENANT: Record<string, string> = {
-  // 22 Nov 2026 (owner): only three accounts remain everywhere — "sisakan 3 adsense saja" (adsense-stack.json).
-  // 7 Nov 2026 (owner): every owner site stacks the accounts in STACK below (16 on 7 Nov, 17 since 8 Nov 2026). The account here is the PRIMARY one —
-  // the only loader on the page. xad.es keeps its existing account as primary ("kode adsense yg sudah ada biarkan
-  // saja, jgn di hapus, tambahin dengan kode adsense baru"); the others follow the new list (adsense-stack.json).
-  // 31 Oct 2026 (owner): each of the four sites to its own account. ulyah.com
-  // "google.com, pub-5092800160376210, DIRECT, f08c47fec0942fa0"; dawa.im
-  // "pub-9354298681597606"; "1fr.fr jd ini … pub-4548005919629272"; "Tilawa.de …
-  // pub-5944786950535069". Before, all four were on ca-pub-8991272269211824
-  // (26 Oct, with axto.io and xaa.es).
-  ulyah: "ca-pub-6560360898389273",
-  "1fr": "ca-pub-5928074389292014",
-  tilawa: "ca-pub-6560360898389273",
+  // 7 Dec 2026 (owner, file "Baca ini untuk adsense"): „cukup 1 kode adsense aja di setiap domain yg tercantum“ — one
+  // account per domain, no stack (adsense-stack.json "primary"):
+  //   ulyah.com = ca-pub-5928074389292014 · 1fr.fr + xad.es = ca-pub-6560360898389273 ·
+  //   tilawa.de = ca-pub-4906992051458194 · dawa.im = ca-pub-6701063918838796.
+  ulyah: "ca-pub-5928074389292014",
+  "1fr": "ca-pub-6560360898389273",
+  tilawa: "ca-pub-4906992051458194",
   dawa: ORIGINAL_ACCOUNT,
   // dawa.im, the owner's Spanish member: Auto ads only — SHOWS_AD_UNITS below
   // stays false for it.
-  dawaim: "ca-pub-6560360898389273",
+  dawaim: "ca-pub-6701063918838796",
   xad: "ca-pub-6560360898389273",
 };
 
@@ -79,13 +74,9 @@ export const AD_CLIENT_ID = AD_CLIENT_BY_TENANT[TENANT.id] ?? ORIGINAL_ACCOUNT;
  * berbeda"). Same list, same order as adsense-stack.json at the root of the repository; scripts/check-ads.ts fails when
  * the two differ.
  */
-export const STACK = [
-  "ca-pub-6560360898389273",
-  "ca-pub-4906992051458194",
-  "ca-pub-5928074389292014",
-  "ca-pub-6701063918838796",
-  "ca-pub-5092800160376210",
-] as const;
+// 7 Dec 2026 (owner): the stack is gone — „cukup 1 kode adsense aja di setiap domain“. Kept as an empty list so the
+// copies (adsense-stack.json, detektor-artikel) stay checkable by scripts/check-ads.ts.
+export const STACK: readonly string[] = [];
 
 /**
  * Every account THIS build authorises: the primary first, then the stack. Each gets its own google-adsense-account meta

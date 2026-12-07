@@ -31,7 +31,7 @@ export function brandMark(extra: Raw | string = ''): Raw {
  * Satu konstanta untuk tag meta, loader dan /ads.txt — lihat docs/ADSENSE-CODES.md di akar repo.
  */
 export const ADSENSE_PUB = B.adsensePub;
-export const ADSENSE_CLIENT = `ca-pub-${ADSENSE_PUB}`;
+export const ADSENSE_CLIENT = ADSENSE_PUB ? `ca-pub-${ADSENSE_PUB}` : '';
 
 /**
  * Akun yang ditumpuk (pemilik: 16 akun 7 Nov 2026, akun ke-17 pub-8212039662308316 8 Nov 2026; „kode2 adsense ini di tumpuk aja di dusun yg rapih agar tidak
@@ -39,17 +39,13 @@ export const ADSENSE_CLIENT = `ca-pub-${ADSENSE_PUB}`;
  * repo (diperiksa scripts/check-ads.ts). Setiap akun mendapat tag meta dan baris ads.txt sendiri; loader tetap SATU,
  * akun utama di atas, karena Google mengabaikan tag kepala AdSense kedua di halaman yang sama.
  */
-export const ADSENSE_STACK = [
-  'ca-pub-6560360898389273',
-  'ca-pub-4906992051458194',
-  'ca-pub-5928074389292014',
-  'ca-pub-6701063918838796',
-  'ca-pub-5092800160376210',
-];
-export const ADSENSE_ACCOUNTS: readonly string[] = [...new Set([ADSENSE_CLIENT, ...ADSENSE_STACK])];
+// 7 Dec 2026 (owner): „cukup 1 kode adsense aja di setiap domain yg tercantum … Sisa domain yg lain … di bersihkan total“.
+// xscan.es and ascan.es are not listed: no account, no loader, no meta tag, and /ads.txt answers 404.
+export const ADSENSE_STACK: readonly string[] = [];
+export const ADSENSE_ACCOUNTS: readonly string[] = ADSENSE_CLIENT ? [...new Set([ADSENSE_CLIENT, ...ADSENSE_STACK])] : [];
 /** Cuplikan kode AdSense — satu per akun, akun utama dulu (pemilik, 27 Nov 2026: „bikinin cuplikanya manual“). */
 export const ADSENSE_LOADERS = ADSENSE_ACCOUNTS.map((a) => `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${a}" crossorigin="anonymous"></script>`).join('\n');
-export const ADS_TXT = `${ADSENSE_ACCOUNTS.map((a) => `google.com, ${a.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0`).join('\n')}\n`;
+export const ADS_TXT = ADSENSE_ACCOUNTS.length ? `${ADSENSE_ACCOUNTS.map((a) => `google.com, ${a.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0`).join('\n')}\n` : '';
 const ADSENSE_METAS = ADSENSE_ACCOUNTS.map((a) => `<meta name="google-adsense-account" content="${a}">`).join('\n');
 
 export interface PageOpts {

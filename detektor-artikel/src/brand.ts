@@ -42,7 +42,7 @@ export const BRANDS: Record<BrandId, BrandSpec> = {
     host: 'xscan.es',
     name: 'AI Content Analyzer',
     tagline: 'Detect · Analyze · Verify',
-    adsensePub: '5928074389292014',
+    adsensePub: '', // 7 Dec 2026 (owner): AdSense cleared on xscan.es until a new code is given
     css: '/assets/app.css?v=1',
     themeColor: '#0a1238',
     font: 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap',
@@ -63,7 +63,7 @@ export const BRANDS: Record<BrandId, BrandSpec> = {
     host: 'ascan.es',
     name: 'ascan.es',
     tagline: 'Article & Domain Analyzer',
-    adsensePub: '6560360898389273',
+    adsensePub: '', // 7 Dec 2026 (owner): AdSense cleared on ascan.es until a new code is given
     css: '/assets/ascan/ascan.css?v=1',
     themeColor: '#0b3bb5',
     font: 'https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap',
