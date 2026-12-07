@@ -1,0 +1,22 @@
+name: Deploy xaa.es (dari repo xaa, akun CF baru)
+
+# Pemilik, 7 Des 2026: „CF mandiri hanya 3 ya … Dan sisanya gabung dengan CF di repo ulyah.con … gunakan CF yg baru“.
+# Repo p2nshooter/xaa tidak lagi punya secret Cloudflare. Workflow deploy milik repo itu (uji, cek AdSense satu akun
+# ca-pub-5928074389292014, bangun OpenNext, R2 xaa-data/xaa-uploads/xaa-backups, custom domain xaa.es) dipanggil dari
+# sini dengan secret akun baru ulyah.com. Tidak pernah D1: tanpa database lama, binding D1 dibuang saat build.
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [.github/workflows/deploy-xaa.yml]
+  schedule:
+    - cron: '17 4 * * *' # harian: perubahan di repo xaa ikut tayang tanpa secret di sana
+
+permissions:
+  contents: read
+
+jobs:
+  xaa:
+    uses: p2nshooter/xaa/.github/workflows/deploy.yml@main
+    secrets: inherit

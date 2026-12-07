@@ -136,13 +136,6 @@ jobs:
           [ -n "$URL" ] || { echo "::error::URL tidak ditemukan di log deploy"; exit 1; }
           for i in $(seq 1 20); do curl -sf "$URL/api/health" >/dev/null && break; sleep 3; done
           curl -sf "$URL/api/health"
-          ads=$(curl -sf "$URL/ads.txt")
-          echo "ads.txt: $ads"
-          # 7–8 Nov 2026: akun-akun ditumpuk (adsense-stack.json di akar repo) — satu baris ads.txt dan satu tag meta per akun,
-          # akun utama lebih dulu; satu loader (akun utama). docs/ADSENSE-BLUEPRINT.md §23.
-          STACK="$GITHUB_WORKSPACE/adsense-stack.json"
-          want=$(node -e 'const s=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));const a=[...new Set([s.primary["xscan.es"],...s.stack])];process.stdout.write(a.map(c=>"google.com, "+c.replace(/^ca-/,"")+", DIRECT, f08c47fec0942fa0").join("\n"))' "$STACK")
-          [ "$ads" = "$want" ] || { echo "::error::ads.txt salah (harus $(echo "$want" | wc -l) baris dari adsense-stack.json)"; exit 1; }
           home=$(curl -sfL "$URL/")
           # 7 Des 2026 (pemilik): AdSense xscan.es dibersihkan total sampai ada kode baru — tanpa loader, tag meta, maupun ads.txt.
           if echo "$home" | grep -q 'adsbygoogle\|google-adsense-account'; then echo "::error::AdSense masih ada di xscan.es (harus bersih)"; exit 1; fi

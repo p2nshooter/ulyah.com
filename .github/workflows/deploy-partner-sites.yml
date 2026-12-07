@@ -56,9 +56,8 @@ jobs:
           - repo: p2nshooter/lie
             worker: lie-skin
             domain: lie.skin
-          - repo: p2nshooter/axtodev
-            worker: axto-dev
-            domain: axto.dev
+          # axto.dev tidak dideploy dari sini: zonanya di akun Cloudflare milik axto (pemilik, 7 Des 2026: „CF di repo axto
+          # dan coinaxto milik axto.io dan axto.dev“), bukan akun ulyah.com.
     name: ${{ matrix.domain }}
     steps:
       - name: Checkout ${{ matrix.repo }}
@@ -122,7 +121,7 @@ jobs:
         run: |
           set -e
           zone=$(curl -s -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" \
-            "https://api.cloudflare.com/client/v4/zones?name=${{ matrix.domain }}" \
+            "https://api.cloudflare.com/client/v4/zones?name=${{ matrix.domain }}&account.id=${CLOUDFLARE_ACCOUNT_ID}" \
             | node -e "try{const d=JSON.parse(require('fs').readFileSync(0,'utf8'));process.stdout.write((d.result&&d.result[0]&&d.result[0].id)||'')}catch(e){}")
           if [ -z "$zone" ]; then
             echo "Zone ${{ matrix.domain }} not visible to this token — attach the domain manually once (Workers & Pages → ${{ matrix.worker }} → Settings → Domains & Routes)."
@@ -144,6 +143,8 @@ jobs:
             curl -s -X DELETE -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" \
               "https://api.cloudflare.com/client/v4/zones/$zone/dns_records/$id" > /dev/null
           done
+          # override_existing_origin: host masih dipegang Worker lain (jembatan ke akun lama) — tanpa ini Cloudflare
+          # menjawab 100116 dan domain tetap dilayani akun lama (pemilik, 7 Des 2026: „putuskan koneksi ke akun CF_Lama“).
           for host in ${{ matrix.domain }} www.${{ matrix.domain }}; do
             for type in A AAAA CNAME; do
               ids=$(curl -s -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" \
@@ -157,7 +158,7 @@ jobs:
             done
             echo "Attaching $host ..."
             curl -s -X PUT -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" -H "Content-Type: application/json" \
-              -d "{\"hostname\":\"$host\",\"zone_id\":\"$zone\",\"service\":\"${{ matrix.worker }}\",\"environment\":\"production\"}" \
+              -d "{\"hostname\":\"$host\",\"zone_id\":\"$zone\",\"service\":\"${{ matrix.worker }}\",\"environment\":\"production\",\"override_existing_origin\":true,\"override_existing_dns_record\":true}" \
               "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains"
             echo
           done
