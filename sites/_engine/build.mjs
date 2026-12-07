@@ -720,7 +720,7 @@ export async function build(domain, { quiet = false } = {}) {
   // group keeps Google-Extended, GoogleOther and Google-CloudVertexBot allowed.
   writeFileSync(
     join(out, "robots.txt"),
-    `User-agent: *\nAllow: /\n\nUser-agent: Google-Extended\nUser-agent: GoogleOther\nUser-agent: Google-CloudVertexBot\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`
+    `User-agent: *\nAllow: /\n\nUser-agent: Google-Extended\nUser-agent: GoogleOther\nUser-agent: Google-CloudVertexBot\nAllow: /\n\nSitemap: ${base}/sitemap.xml\nSitemap: ${base}/news-sitemap.xml\n`
   );
   const todayIso = day;
   const urls = editions.flatMap((ed) => [
@@ -745,6 +745,21 @@ export async function build(domain, { quiet = false } = {}) {
       urls.map((u) => `  <url><loc>${base}${u.loc}</loc><lastmod>${u.lastmod}</lastmod>${alt(u.loc)}</url>`).join("\n") +
       `\n</urlset>\n`
   );
+  // Google News (owner, 7 Dec 2026: „termasuk google news di website artikel"): a news sitemap of the articles of the
+  // last two days in every edition (Google reads only those, at most 1,000), named in robots.txt. The publication name
+  // must match the one registered in Google Publisher Center: the site's own name.
+  {
+    const batas = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
+    const baru = editions.flatMap((ed) => ed.articles.filter((a) => a.date && a.date >= batas).map((a) => ({ a, ed }))).slice(0, 1000);
+    writeFileSync(
+      join(out, "news-sitemap.xml"),
+      `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n` +
+        baru
+          .map(({ a, ed }) => `  <url><loc>${base}${a.url}</loc><news:news><news:publication><news:name>${esc(ed.site.name)}</news:name><news:language>${esc(String(ed.en ? "en" : ed.site.lang).slice(0, 2))}</news:language></news:publication><news:publication_date>${a.date}T08:00:00Z</news:publication_date><news:title>${esc(a.title)}</news:title></news:news></url>`)
+          .join("\n") +
+        `\n</urlset>\n`
+    );
+  }
   for (const ed of editions) {
     writeFileSync(
       join(out, ed.en ? "en" : "", "feed.xml"),
