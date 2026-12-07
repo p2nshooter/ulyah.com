@@ -1,0 +1,65 @@
+name: Pustaka statis (TiDB → pustaka.ulyah.com)
+
+# Pemilik, 7 Des 2026: „lu jadiin semua website statis“ · „database sekarang … tidb“ · kredit sumber wajib.
+# Hadits (HadeethEnc) & terjemah Al-Qur'an (QuranEnc) disimpan di TiDB Cloud (klaster AxtoCenter, batas belanja 0 = hanya
+# kuota gratis). Kunci TiDB diambil dari brankas R2 akun ini (scripts/brankas.mjs, masked) — tidak pernah di repo/log.
+# Hasilnya Worker aset-saja di akun CF ulyah baru: statis, gratis, tanpa batas permintaan.
+on:
+  push:
+    branches: [main]
+    paths: [pustaka/**, scripts/tidb/**, .github/workflows/deploy-pustaka.yml]
+  schedule:
+    - cron: '23 2 * * 0' # mingguan: ambil yang baru dari sumber, bangun ulang
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-pustaka
+  cancel-in-progress: false
+
+jobs:
+  pustaka:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      BRANKAS_BUCKET: ulyah-kunci
+      BRANKAS_PEMILIK: ${{ github.repository }}
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Kunci TiDB dari brankas R2 (masked)
+        id: kunci
+        run: |
+          if node scripts/brankas.mjs ambil tidb.sql.host TIDB_HOST && node scripts/brankas.mjs ambil tidb.sql.user TIDB_USER \
+             && node scripts/brankas.mjs ambil tidb.sql.password TIDB_PASSWORD; then echo "ada=1" >> "$GITHUB_OUTPUT"
+          else echo "::notice::Kunci TiDB belum ada di brankas (run „Brankas kredensial“ menunggu persetujuan pemilik) — deploy dilewati"; fi
+      - name: Driver TiDB (HTTPS, gratis)
+        if: steps.kunci.outputs.ada == '1'
+        run: |
+          for d in pustaka scripts/tidb; do (cd "$d" && npm i --no-save --no-package-lock --silent @tidbcloud/serverless@0); done
+      - name: Perbarui isi dari HadeethEnc & QuranEnc (hanya yang baru)
+        if: steps.kunci.outputs.ada == '1' && github.event_name == 'schedule'
+        run: node scripts/tidb/impor-pustaka.mjs --hadits=id,en --quran --menit=40
+      - name: Bangun situs statis dari TiDB
+        if: steps.kunci.outputs.ada == '1'
+        run: node pustaka/bangun.mjs pustaka/dist
+      - name: Terbitkan (Worker aset-saja, akun ulyah baru)
+        if: steps.kunci.outputs.ada == '1'
+        working-directory: pustaka
+        run: |
+          for i in 1 2 3; do npx --yes wrangler@4 deploy && exit 0; sleep 20; done; exit 1
+      - name: Cek hidup
+        if: steps.kunci.outputs.ada == '1'
+        run: |
+          for p in / /hadits/ /quran/ /sumber/ /sitemap.xml; do
+            for i in 1 2 3 4 5 6; do c=$(curl -s -o /dev/null -w '%{http_code}' "https://pustaka.ulyah.com$p"); [ "$c" = 200 ] && break; sleep 15; done
+            echo "https://pustaka.ulyah.com$p → $c"; [ "$c" = 200 ] || exit 1
+          done
