@@ -1,0 +1,21 @@
+name: Deploy axto.us (dari repo axto.us, akun CF baru)
+
+# Pemilik, 7 Des 2026: „CF mandiri hanya 3 ya … Dan sisanya gabung dengan CF di repo ulyah.con … gunakan CF yg baru“.
+# Repo p2nshooter/axto.us tidak lagi punya secret Cloudflare. Workflow deploy milik repo itu (situs statis dari
+# sites/axto.us, gerbang check.mjs: AdSense dibersihkan) dipanggil dari sini dengan secret akun baru ulyah.com.
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [.github/workflows/deploy-axto-us.yml]
+  schedule:
+    - cron: '41 4 * * *' # harian: perubahan di repo axto.us ikut tayang tanpa secret di sana
+
+permissions:
+  contents: read
+
+jobs:
+  axto-us:
+    uses: p2nshooter/axto.us/.github/workflows/deploy.yml@main
+    secrets: inherit
