@@ -1,0 +1,30 @@
+name: Hentikan cron worker axto.io di akun lama
+
+# Pemilik, 7 Des 2026: „Hentikan dulu produksi GPU dan hentikan dulu seluruh engine2 otomatis axto.io“. Worker axto.io lama
+# ada di akun Cloudflare lama (CF_LAMA_*); jadwal cron-nya dihapus. Worker lain di akun lama hanya didaftar, tidak diubah.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/kitab-hadits-ipfs-nspdjz]
+    paths: ['.github/workflows/hentikan-cron-lama.yml', 'scripts/hentikan-cron-lama.mjs']
+
+permissions:
+  contents: read
+
+jobs:
+  hentikan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Jadwal worker akun lama
+        run: node scripts/hentikan-cron-lama.mjs
+        env:
+          MODE: hentikan
+          WORKERS: axto-web
+          CF_LAMA_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID }}
+          CF_LAMA_API_KEY: ${{ secrets.CF_LAMA_API_KEY }}
+          CF_LAMA_EMAIL: ${{ secrets.CF_LAMA_EMAIL }}
