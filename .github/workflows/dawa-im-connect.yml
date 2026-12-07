@@ -76,8 +76,9 @@ jobs:
           for host in dawa.im www.dawa.im; do
             CUR=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/domains?hostname=$host" \
               | jq -r '.result[0].service // empty')
-            if [ "$CUR" = "dawaim-web" ]; then
-              say "- ✅ $host → dawaim-web (already attached)"
+            if [ "$CUR" = "dawaim-web" ] || [ "${CUR#statis-}" != "$CUR" ]; then
+              # statis-*: the static copy serves the domain (statis-muslim.yml, owner 7 Dec 2026) — never taken back
+              say "- ✅ $host → $CUR (already attached)"
               continue
             fi
             # Remove the plain records that block the attach (parking/placeholder).

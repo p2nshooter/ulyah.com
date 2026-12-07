@@ -41,7 +41,9 @@ export const SALE_DEFAULTS: SaleTerms = {
 
 /** The five sites on sale (worker-api lib/sites.ts). */
 export const SALE_SITE_IDS = ["ulyah", "1fr", "tilawa", "dawaim", "xad"] as const;
-export const IS_SALE_SITE = (SALE_SITE_IDS as readonly string[]).includes(TENANT.id);
+// Owner, 7 Dec 2026: „website Muslim … hapus promosi jualnya yg ada di header homepage, ga jadi d jual“ — no site is
+// for sale any more: no sale band, no sale menu, no acquisition page (tenant.ts forSale: false).
+export const IS_SALE_SITE = false && (SALE_SITE_IDS as readonly string[]).includes(TENANT.id);
 
 /** A body of unknown shape → the terms, every field checked (scripts/check-api-shape-guards.ts). */
 export function toSaleTerms(raw: unknown): SaleTerms {

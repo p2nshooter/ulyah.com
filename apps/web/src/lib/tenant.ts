@@ -61,7 +61,7 @@ const ULYAH: TenantConfig = {
   // ulyah.com itself is for sale (owner, 28–29 Oct 2026; docs/ADSENSE-BLUEPRINT.md §17):
   // the home-page band, the header menu and /acquisition, shown or hidden from
   // Admin → Situs dijual (lib/site-sale.ts).
-  features: { ads: true, donationForward: false, forSale: true },
+  features: { ads: true, donationForward: false, forSale: false },
 };
 
 const ONEFAITH: TenantConfig = {
@@ -79,7 +79,7 @@ const ONEFAITH: TenantConfig = {
   acquisitionEmail: "hello@axto.io",
   // Owner (Update Global Seluruh Portal §2): the AdSense loader script must be
   // present on every page of EVERY site — ads are enabled on all tenants.
-  features: { ads: true, donationForward: true, forSale: true },
+  features: { ads: true, donationForward: true, forSale: false },
 };
 
 const TILAWA: TenantConfig = {
@@ -99,7 +99,7 @@ const TILAWA: TenantConfig = {
   // ke +6285691234561"). The sibling domain's own mailbox is an asset the BUYER
   // receives, not the negotiation channel.
   acquisitionEmail: "hello@axto.io",
-  features: { ads: true, donationForward: true, forSale: true },
+  features: { ads: true, donationForward: true, forSale: false },
 };
 
 const DAWA: TenantConfig = {
@@ -115,7 +115,7 @@ const DAWA: TenantConfig = {
   wordmark: null,
   wordmarkGold: null,
   acquisitionEmail: "hello@axto.io",
-  features: { ads: true, donationForward: true, forSale: true },
+  features: { ads: true, donationForward: true, forSale: false },
 };
 
 // dawa.im — the owner's Spanish member of the ecosystem (owner, 26 Oct 2026:
@@ -137,7 +137,7 @@ const DAWAIM: TenantConfig = {
   acquisitionEmail: "hello@axto.io",
   // Auto ads only (no manual units), donation forward; for sale like ulyah.com since 29 Oct 2026
   // (docs/ADSENSE-BLUEPRINT.md §17.3), terms from the ulyah.com admin.
-  features: { ads: true, donationForward: true, forSale: true },
+  features: { ads: true, donationForward: true, forSale: false },
 };
 
 const XAD: TenantConfig = {
@@ -159,7 +159,7 @@ const XAD: TenantConfig = {
   acquisitionEmail: "hello@axto.io",
   // Core English member of the ecosystem — ads on, donation forward; for sale like ulyah.com
   // since 29 Oct 2026 (docs/ADSENSE-BLUEPRINT.md §17.3), terms from the ulyah.com admin.
-  features: { ads: true, donationForward: true, forSale: true },
+  features: { ads: true, donationForward: true, forSale: false },
 };
 
 const TENANTS: Record<string, TenantConfig> = { "1fr": ONEFAITH, tilawa: TILAWA, dawa: DAWA, dawaim: DAWAIM, xad: XAD, ulyah: ULYAH };

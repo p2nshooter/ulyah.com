@@ -1,0 +1,172 @@
+name: Situs muslim statis (ulyah.com, 1fr.fr, tilawa.de, xad.es, dawa.im)
+
+# Owner, 7 Dec 2026: „website2 yg sy daftarkan di AdSense jd kan statis agar anti down seperti axto.io agar tidak di
+# layani worker CF … Pastikan seluruhnya 100% statis tapi tampilan tetep optimal tanpa perubahan“ (the five sites were
+# down with Error 1027: every visit ran a Worker and the free plan's 100,000 requests a day ran out).
+#
+# Each site is copied page by page from its own Worker (scripts/statis-cermin.mjs: byte-exact HTML, the build's own
+# JS/CSS/fonts, the site's ads.txt, robots.txt and sitemaps) and the copy is deployed as STATIC ASSETS ONLY (no Worker
+# script). A visit then runs nothing: it is free, unlimited and cannot answer Error 1027. The copy is kept between runs
+# and refreshed every day right after the free quota resets (00:00 UTC); a run that finds the origin out of quota keeps
+# serving the copy it already has.
+
+on:
+  schedule:
+    - cron: '7 0 * * *'
+    - cron: '7 12 * * *'
+  workflow_dispatch:
+    inputs:
+      situs:
+        description: 'Only these domains (comma separated); blank = all five'
+        required: false
+        default: ''
+      batas:
+        description: 'Pages fetched per site in this run'
+        required: false
+        default: '3000'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/statis-cermin.mjs'
+      - '.github/workflows/statis-muslim.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: statis-muslim-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  situs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { domain: ulyah.com, asal: ulyah-web, nama: statis-ulyah-com }
+          - { domain: 1fr.fr, asal: onefaith-web, nama: statis-1fr-fr }
+          - { domain: tilawa.de, asal: tilawa-web, nama: statis-tilawa-de }
+          - { domain: xad.es, asal: xad-web, nama: statis-xad-es }
+          - { domain: dawa.im, asal: dawaim-web, nama: statis-dawa-im }
+    name: ${{ matrix.domain }}
+    env:
+      CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER_SEND_METRICS: 'false'
+      DOMAIN: ${{ matrix.domain }}
+      WORKER: ${{ matrix.nama }}
+      KELUAR: .cermin/${{ matrix.domain }}
+    steps:
+      - name: Only the chosen sites
+        id: pilih
+        run: |
+          only=",${{ inputs.situs }},"
+          if [ "$only" = ",," ] || [[ "$only" == *",$DOMAIN,"* ]]; then echo "jalan=ya" >> "$GITHUB_OUTPUT"; else echo "jalan=tidak" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v7
+        if: steps.pilih.outputs.jalan == 'ya'
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-node@v7
+        if: steps.pilih.outputs.jalan == 'ya'
+        with:
+          node-version: 22
+      - name: Copy kept from the last run
+        if: steps.pilih.outputs.jalan == 'ya'
+        uses: actions/cache/restore@v4
+        with:
+          path: .cermin/${{ matrix.domain }}
+          key: cermin-${{ matrix.domain }}-${{ github.run_id }}
+          restore-keys: cermin-${{ matrix.domain }}-
+
+      - name: Origin answering?
+        if: steps.pilih.outputs.jalan == 'ya'
+        id: asal
+        run: |
+          # the account behind the origin is found from its workers.dev address; a site with no answer keeps its copy
+          for sub in axto; do
+            url="https://${{ matrix.asal }}.$sub.workers.dev"
+            code=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "$url/ads.txt" || true)
+            echo "$url → $code"
+            if [ "$code" = "200" ]; then echo "url=$url" >> "$GITHUB_OUTPUT"; exit 0; fi
+          done
+          echo "::warning title=$DOMAIN origin not answering::the copy from the last run is served as it is"
+
+      - name: Copy the site
+        if: steps.pilih.outputs.jalan == 'ya' && steps.asal.outputs.url != ''
+        id: cermin
+        env:
+          SITUS: ${{ matrix.domain }}
+          ASAL: ${{ steps.asal.outputs.url }}
+          BATAS: ${{ inputs.batas || '3000' }}
+          BATAS_MENIT: '75'
+          PARALEL: '4'
+          MEDIA: ${{ matrix.domain }}
+        run: node scripts/statis-cermin.mjs
+
+      - name: Keep the copy for the next run
+        if: always() && steps.cermin.outcome != 'skipped' && steps.pilih.outputs.jalan == 'ya'
+        uses: actions/cache/save@v4
+        with:
+          path: .cermin/${{ matrix.domain }}
+          key: cermin-${{ matrix.domain }}-${{ github.run_id }}
+
+      - name: Ready to serve?
+        if: steps.pilih.outputs.jalan == 'ya'
+        id: siap
+        run: |
+          n=$(find "$KELUAR" -name '*.html' 2>/dev/null | wc -l)
+          echo "pages: $n"
+          if [ -f "$KELUAR/index.html" ] && [ -f "$KELUAR/ads.txt" ] && [ "$n" -ge 20 ]; then echo "siap=ya" >> "$GITHUB_OUTPUT"; else echo "::warning title=$DOMAIN not deployed::no complete copy yet ($n pages)"; fi
+
+      - name: Deploy as static assets (no Worker script)
+        if: steps.siap.outputs.siap == 'ya'
+        run: |
+          set -o pipefail
+          cat > /tmp/statis.jsonc <<JSON
+          { "name": "$WORKER", "compatibility_date": "2025-06-01",
+            "assets": { "directory": "$GITHUB_WORKSPACE/$KELUAR", "not_found_handling": "404-page", "html_handling": "auto-trailing-slash" } }
+          JSON
+          for attempt in 1 2 3; do
+            if npx -y wrangler@4 deploy --config /tmp/statis.jsonc 2>&1 | tee /tmp/deploy.log; then exit 0; fi
+            if grep -qiE "Invalid access token|code: ?9109|Authentication error" /tmp/deploy.log; then exit 1; fi
+            sleep $((attempt * 20))
+          done
+          exit 1
+
+      - name: Serve the domain from the static copy
+        if: steps.siap.outputs.siap == 'ya'
+        run: |
+          set -uo pipefail
+          api() { curl -s -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" -H "Content-Type: application/json" "$@"; }
+          zone_json=$(api "https://api.cloudflare.com/client/v4/zones?name=$DOMAIN&account.id=$CLOUDFLARE_ACCOUNT_ID")
+          zone=$(jq -r '.result[0].id // empty' <<<"$zone_json")
+          if [ -z "$zone" ]; then echo "::warning title=$DOMAIN::zone not in this Cloudflare account"; exit 0; fi
+          failed=0
+          for host in "$DOMAIN" "www.$DOMAIN"; do
+            cur=$(api "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains?hostname=$host" | jq -r '.result[0].service // empty')
+            if [ "$cur" = "$WORKER" ]; then echo "$host → $WORKER (already)"; continue; fi
+            for id in $(api "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains?hostname=$host" | jq -r --arg w "$WORKER" '.result[]? | select(.service != $w) | .id'); do
+              api -X DELETE "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains/$id" >/dev/null && echo "released $host from $cur"
+            done
+            resp=$(api -X PUT "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains" \
+              -d "{\"hostname\":\"$host\",\"zone_id\":\"$zone\",\"service\":\"$WORKER\",\"environment\":\"production\",\"override_existing_origin\":true,\"override_existing_dns_record\":true}")
+            if [ "$(jq -r '.success' <<<"$resp")" = "true" ]; then echo "Attached $host → $WORKER"; else jq -c '.errors' <<<"$resp"; echo "::error::Could not attach $host"; failed=1; fi
+          done
+          exit $failed
+
+      - name: Check the real domain
+        if: steps.siap.outputs.siap == 'ya'
+        run: |
+          set -uo pipefail
+          for i in 1 2 3 4 5 6 7 8; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "https://$DOMAIN/" || true)
+            ads=$(curl -s -o /dev/null -w '%{http_code}' "https://$DOMAIN/ads.txt" || true)
+            [ "$code" = "200" ] && [ "$ads" = "200" ] && break
+            sleep 15
+          done
+          echo "https://$DOMAIN/ → $code · ads.txt → $ads"
+          echo "### https://$DOMAIN → $code (static copy, ads.txt $ads)" >> "$GITHUB_STEP_SUMMARY"
+          [ "$code" = "200" ] || echo "::warning title=$DOMAIN::answered $code — the certificate may still be settling"

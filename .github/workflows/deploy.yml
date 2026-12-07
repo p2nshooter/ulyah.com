@@ -1902,5 +1902,12 @@ jobs:
             echo "attempt $i failed, retrying in 20s..."
             sleep 20
           done
-          echo "::error::api.ulyah.com health check failed after 6 attempts — check the Cloudflare dashboard (Workers > ulyah-api > Settings > Domains) and workflow logs above."
+          code=$(curl -s -o /dev/null --max-time 15 -w '%{http_code}' "https://api.ulyah.com/health" || true)
+          if [ "$code" = "429" ]; then
+            # Error 1027: the account's free daily Worker requests are spent. The deploy itself went through; the sites are
+            # served from their static copies (statis-muslim.yml), so this is reported, not failed.
+            echo "::warning::api.ulyah.com answers 429 (free daily Worker requests spent) — deploy done, health check skipped until the quota resets."
+            exit 0
+          fi
+          echo "::error::api.ulyah.com health check failed after 6 attempts (HTTP $code) — check the Cloudflare dashboard (Workers > ulyah-api > Settings > Domains) and workflow logs above."
           exit 1
