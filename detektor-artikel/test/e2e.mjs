@@ -407,7 +407,7 @@ await m.screenshot({ path: `${OUT}/check-form.png`, fullPage: true });
   ok((await m.locator('.report.is-free .paper .wm').count()) === (await m.locator('.report.is-free .paper').count()), 'tanda air logo domain di setiap halaman laporan');
   ok((await m.locator('.wm-print img[src="/assets/watermark.webp"]').count()) === 1, 'tanda air logo domain untuk cetak');
   ok(await m.evaluate(async () => (await fetch('/assets/watermark.webp')).ok && (await fetch('/assets/watermark-tile.webp')).ok), 'berkas logo tanda air tersedia');
-  ok((await m.locator('script[src*="adsbygoogle"]').count()) === 5, 'laporan Cek Gratis: 5 cuplikan AdSense (satu per akun)');
+  ok((await m.locator('script[src*="adsbygoogle"]').count()) === 0, 'laporan Cek Gratis: tanpa cuplikan AdSense (dibersihkan, pemilik 7 Des 2026)');
   ok((await m.locator('a[href$="unduh.json"]').count()) === 0, 'Cek Gratis: tanpa tombol unduh data JSON');
   const fid = m.url().split('/').pop();
   ok((await m.evaluate(async (u) => (await fetch(u)).status, `/app/laporan/${fid}/unduh.json`)) === 403, 'Cek Gratis: JSON ditolak server (403)');
