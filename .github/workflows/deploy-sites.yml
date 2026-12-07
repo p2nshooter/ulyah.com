@@ -91,9 +91,9 @@ jobs:
 
       - name: Foto artikel dari R2 (aturan R2-only; berkasnya tidak disimpan di git)
         env:
-          R2_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
-          R2_API_KEY: ${{ secrets.CF_LAMA_API_KEY || secrets.CLOUDFLARE_API_KEY }}
-          R2_EMAIL: ${{ secrets.CF_LAMA_EMAIL || secrets.CLOUDFLARE_EMAIL }}
+          R2_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          R2_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+          R2_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
         run: node sites/_engine/r2-gambar.mjs ambil "$DOMAIN" || echo "::warning::foto R2 $DOMAIN tidak terunduh — artikel tampil dengan gambar animasi saja"
 
       - name: Build + AdSense readiness check
