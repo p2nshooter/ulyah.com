@@ -56,9 +56,8 @@ jobs:
           - repo: p2nshooter/lie
             worker: lie-skin
             domain: lie.skin
-          - repo: p2nshooter/axtodev
-            worker: axto-dev
-            domain: axto.dev
+          # axto.dev tidak dideploy dari sini: zonanya di akun Cloudflare milik axto (pemilik, 7 Des 2026: „CF di repo axto
+          # dan coinaxto milik axto.io dan axto.dev“), bukan akun ulyah.com.
     name: ${{ matrix.domain }}
     steps:
       - name: Checkout ${{ matrix.repo }}
