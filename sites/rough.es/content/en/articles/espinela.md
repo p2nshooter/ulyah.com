@@ -2,6 +2,8 @@
 slug: spinel-the-gem-that-passed-for-a-ruby-for-centuries
 title: "Spinel: the gem that passed for a ruby for centuries"
 description: What is spinel, why it was confused with ruby in crowns and treasures, the history of the ruby of the Black Prince and Peter I of Castile, its colors, origins and what to check when buying it.
+image: /img/espinela.webp
+imageAlt: "Spinel: the gem that passed for a ruby for centuries"
 ---
 On the British imperial crown, right in front, shines a large red stone known for centuries as the Black Prince's ruby. It's not a ruby: it's a spinel. And its history goes through 14th century Castile, through the hands of Pedro I and through a battle fought in Rioja lands. The anecdote well summarizes the destiny of this gem for centuries: admired, set in the most important jewels of Europe and Asia, but almost always with a name that was not its own.
 

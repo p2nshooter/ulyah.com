@@ -2,6 +2,8 @@
 slug: damascene-from-toledo-and-eibar-gold-on-steel-how-it-is-done-and-how
 title: "Damascene from Toledo and Éibar: gold on steel, how it is done and how to recognize an authentic piece"
 description: What is damascene, how the gold thread is embedded in blued steel, its history in Toledo and Eibar, why it is not Damascus steel, how to distinguish imitations and how to care for it.
+image: /img/damasquinado-de-toledo-y-eibar.webp
+imageAlt: "Damascene from Toledo and Éibar: gold on steel, how it is done and how to recognize an authentic piece"
 ---
 In the shop windows of the historic center of Toledo, hundreds of pieces shine with the same unmistakable contrast: a deep black background on which arabesques, flowers, birds and gold fretwork are drawn. It is damascene, a technique that embeds gold and silver threads in a steel or iron surface, and which in Spain has two proper names: Toledo, with its long tradition of swordsmiths and craftsmen, and Éibar, the Gipuzkoan gunsmith town where the technique experienced an extraordinary renaissance in the 19th century.
 

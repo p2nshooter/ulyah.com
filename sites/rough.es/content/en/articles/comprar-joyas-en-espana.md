@@ -2,6 +2,8 @@
 slug: buy-jewelry-in-spain-where-what-to-ask-what-the-invoice-should-say
 title: "Buy jewelry in Spain: where, what to ask, what the invoice should say and what rights you have"
 description: "Practical guide to buying jewelry in Spain safely: types of establishment, key questions, what should appear on the invoice, contrasts, payment, legal guarantee and when you can return."
+image: /img/comprar-joyas-en-espana.webp
+imageAlt: "Buy jewelry in Spain: where, what to ask, what the invoice should say and what rights you have"
 ---
 Buying an important piece of jewelry in Spain is, almost always, a decision that combines emotion and money: an engagement ring, an anniversary gift, a watch to celebrate an achievement or a piece that you want to keep for a lifetime. Precisely for this reason it is advisable to do it with a cool head. Jewelry is a difficult product to value for an untrained buyer: the metal cannot be seen inside, the stones may be treated or synthetic, and the price difference between two seemingly identical pieces can be enormous.
 

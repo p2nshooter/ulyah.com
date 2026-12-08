@@ -2,6 +2,8 @@
 slug: buy-jewelry-online-safely-how-to-verify-the-store-what-rights-you
 title: "Buy jewelry online safely: how to verify the store, what rights you have and what to do when receiving it"
 description: "How to buy jewelry online without scares: verify the seller, signs of a fake store, what the form should say, sizes, secure payments, withdrawal, purchases outside the EU and reception."
+image: /img/comprar-joyas-online.webp
+imageAlt: "Buy jewelry online safely: how to verify the store, what rights you have and what to do when receiving it"
 ---
 Buying jewelry online has become common: it allows you to compare hundreds of pieces in an afternoon, access workshops and designers from anywhere and, often, find better prices than in a physical store. But jewelry has something that makes it especially delicate for remote purchasing: its value depends on details that a photograph does not always show, such as the actual grade of the metal, the exact size of a stone or whether it is natural, synthetic or treated. And jewelry e-commerce is also one of the favorite areas of fraudulent stores.
 

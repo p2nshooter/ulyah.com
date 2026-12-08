@@ -2,6 +2,8 @@
 slug: caring-for-leather-clean-nourish-and-protect-shoes-boots-belts-and
 title: "Caring for leather: clean, nourish and protect shoes, boots, belts and bags so they last decades"
 description: "Routine to care for leather: lasts, brushing, cleaning, cream, wax and protector; how to treat suede, patent leather and oiled leather, and how to dry wet shoes or remove salt and mold stains."
+image: /img/cuidar-el-cuero.webp
+imageAlt: "Caring for leather: clean, nourish and protect shoes, boots, belts and bags so they last decades"
 ---
 Leather is a living material in the most practical sense of the word: it absorbs and loses moisture, dries out, cracks if not nourished, and deforms if not stored properly. But it also responds wonderfully to care. Well-maintained good leather shoes improve over the years, develop a patina that no new product can imitate, and last for decades. Identical shoes, neglected, can be ruined in a couple of seasons.
 

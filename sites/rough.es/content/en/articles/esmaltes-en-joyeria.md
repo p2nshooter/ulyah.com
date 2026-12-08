@@ -2,6 +2,8 @@
 slug: enamels-in-jewelry-honeycomb-excavated-openwork-and-how-to-recognize
 title: "Enamels in jewelry: honeycomb, excavated, openwork and how to recognize a real enamel"
 description: What is vitreous enamel, how it is applied and baked, the classic techniques of openwork alveolation, its history in Spain and modernism, how to distinguish it from resin and how to care for it.
+image: /img/esmaltes-en-joyeria.webp
+imageAlt: "Enamels in jewelry: honeycomb, excavated, openwork and how to recognize a real enamel"
 ---
 Enamel is literally glass cast onto metal. A very fine powder of colored glass is placed on a piece of gold, silver or copper and baked until it melts and adheres to it, forming a shiny, hard surface with colors that do not fade over the centuries. Romanesque reliquaries, Renaissance jewels, painted miniatures of court portraits, Russian imperial eggs and some of the most beautiful pieces of modernism were made with this technique, including those that came out of the Barcelona workshops at the beginning of the 20th century.
 

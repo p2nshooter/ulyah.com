@@ -3,6 +3,8 @@ title: "Cuidar el cuero: limpiar, nutrir y proteger zapatos, botas, cinturones y
 description: "Rutina para cuidar el cuero: hormas, cepillado, limpieza, crema, cera y protector; cómo tratar el ante, el charol y la piel engrasada, y cómo secar zapatos mojados o quitar manchas de sal y moho."
 category: estilo-masculino
 date: 2026-10-12
+image: /img/cuidar-el-cuero.webp
+imageAlt: "Cuidar el cuero: limpiar, nutrir y proteger zapatos, botas, cinturones y bolsos para que duren décadas"
 ---
 El cuero es un material vivo en el sentido más práctico de la palabra: absorbe y pierde humedad, se seca, se agrieta si no se nutre y se deforma si no se guarda bien. Pero también responde de maravilla a los cuidados. Unos zapatos de buena piel bien mantenidos mejoran con los años, desarrollan una pátina que ningún producto nuevo puede imitar y llegan a durar décadas. Unos zapatos idénticos, descuidados, pueden quedar arruinados en un par de temporadas.
 

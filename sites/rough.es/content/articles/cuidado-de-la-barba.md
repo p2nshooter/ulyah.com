@@ -3,6 +3,8 @@ title: "Cuidado de la barba: dejarla crecer, darle forma, lavarla e hidratarla s
 description: "Guía práctica para cuidar la barba: la fase de crecimiento, estilos según la cara, líneas del cuello y las mejillas, herramientas, lavado, aceites y bálsamos, recortes y problemas de la piel."
 category: cuidado-personal
 date: 2026-10-12
+image: /img/cuidado-de-la-barba.webp
+imageAlt: "Cuidado de la barba: dejarla crecer, darle forma, lavarla e hidratarla sin complicaciones"
 ---
 Una barba bien cuidada puede definir un rostro, equilibrar sus proporciones y dar un aire de madurez y personalidad. Una barba descuidada, en cambio, transmite justo lo contrario. La diferencia rara vez está en productos caros o en rutinas complicadas: depende de unos pocos hábitos constantes, de elegir un estilo que favorezca a tu cara y de mantener limpias las líneas. Y, sobre todo, de entender que la barba es pelo que crece sobre piel, y que ambos necesitan atención.
 

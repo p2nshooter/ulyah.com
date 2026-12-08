@@ -2,6 +2,8 @@
 slug: contrasts-and-guarantee-marks-how-to-read-the-gold-silver-and
 title: "Contrasts and guarantee marks: how to read the gold, silver and platinum stamps in Spain"
 description: What the numbers and stamps on a piece of jewelry mean, what Spanish regulations on precious metals require, how to read old marks, what GP or vermeil indicate and how to check the grade of a piece.
+image: /img/contrastes-y-marcas-de-garantia.webp
+imageAlt: "Contrasts and guarantee marks: how to read the gold, silver and platinum stamps in Spain"
 ---
 If you look inside a gold ring purchased in Spain with a magnifying glass, it is normal to find several tiny marks: a number like 750, a small symbol and some letters or a drawing. They are not decorations. They are the contrasts, the marks that identify who manufactured or imported the piece and what proportion of precious metal it contains. Knowing how to read them is one of the most useful tools to buy, sell or inherit jewelry judiciously, because they turn a statement from the seller into verifiable data.
 

@@ -2,6 +2,8 @@
 slug: beard-care-let-it-grow-shape-it-wash-it-and-moisturize-it-without
 title: "Beard care: let it grow, shape it, wash it and moisturize it without complications"
 description: "Practical guide to caring for your beard: the growth phase, styles according to the face, neck and cheek lines, tools, washing, oils and balms, trimming and skin problems."
+image: /img/cuidado-de-la-barba.webp
+imageAlt: "Beard care: let it grow, shape it, wash it and moisturize it without complications"
 ---
 A well-groomed beard can define a face, balance its proportions and give an air of maturity and personality. An unkempt beard, on the other hand, conveys just the opposite. The difference is rarely in expensive products or complicated routines: it comes down to a few consistent habits, choosing a style that flatters your face, and keeping your lines clean. And, above all, to understand that a beard is hair that grows on skin, and that both need attention.
 
