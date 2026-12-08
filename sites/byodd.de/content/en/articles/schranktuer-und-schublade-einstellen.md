@@ -2,6 +2,8 @@
 slug: adjust-the-cupboard-door-and-drawer-adjust-the-concealed-hinges-pull
 title: "Adjust the cupboard door and drawer: adjust the concealed hinges, pull-outs and fronts"
 description: How to align crooked cabinet doors using the three adjusting screws of cup hinges, repair torn hinges, free jammed drawers and straighten drawer fronts.
+image: /img/schranktuer-und-schublade-einstellen.webp
+imageAlt: "Adjust the cupboard door and drawer: adjust the concealed hinges, pull-outs and fronts"
 ---
 Kitchen cupboards, wardrobes and bathroom furniture have one thing in common: after a while, doors hang crooked, the joints between the fronts become uneven, a door no longer closes properly or a drawer gets stuck. This is rarely due to a defect, but rather because the furniture has settled, screws are loose or the fittings need to be adjusted. Modern hinges and pullouts are designed to be adjusted with a screwdriver.
 

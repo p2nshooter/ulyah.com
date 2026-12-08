@@ -2,6 +2,8 @@
 slug: mold-on-the-wall-find-the-causes-remove-them-safely-and-prevent-them
 title: "Mold on the wall: Find the causes, remove them safely, and prevent them permanently"
 description: "How you can recognize mold, when you can and can't remove it yourself, what remedies help, how to ventilate and heat properly and what tenants and landlords should know."
+image: /img/schimmel-an-der-wand-entfernen-und-vorbeugen.webp
+imageAlt: "Mold on the wall: Find the causes, remove them safely, and prevent them permanently"
 ---
 Black dots in the corner of the room, a gray border behind the wardrobe, a musty smell in the bedroom: mold in the apartment is a common problem, especially in the cold season. It is unsightly, can be harmful to your health and comes back if you only treat the surface. If you want to get rid of mold permanently, you have to find the cause.
 

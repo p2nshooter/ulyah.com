@@ -2,6 +2,8 @@
 slug: sanding-with-sandpaper-grit-technology-and-machines-explained
 title: "Sanding with sandpaper: grit, technology and machines explained"
 description: Which grain size for which work step, when to sand by hand and when with an eccentric or orbital sander, how to avoid dust and cleanly prepare wood, paint and filler.
+image: /img/schleifen-mit-schleifpapier-koernung.webp
+imageAlt: "Sanding with sandpaper: grit, technology and machines explained"
 ---
 Sanding is the job that no one likes to do and that determines the outcome of almost all surface projects. A varnish on poorly sanded wood shows every groove, a patch of filler without a clean transition stands out under the paint, and a piece of furniture that was painted without intermediate sanding feels rough. On the other hand, if you use the right grit size in the right order, you will get smooth surfaces more quickly and save material.
 

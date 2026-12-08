@@ -2,6 +2,8 @@
 slug: build-a-wall-shelf-and-securely-attach-it-planning-materials-assembly
 title: "Build a wall shelf and securely attach it: planning, materials, assembly"
 description: How to plan a wall shelf, choose the right board thickness and span, install supports and invisible brackets and secure shelves and tall cabinets against tipping over.
+image: /img/regal-bauen-und-sicher-an-der-wand-befestigen.webp
+imageAlt: "Build a wall shelf and securely attach it: planning, materials, assembly"
 ---
 A wall shelf is often your first furniture project: It creates space for books, plants or spices and gives a wall character. At the same time, it is a project in which errors become visible: boards that bend under books, supports that pull out of the wall, or a shelf that hangs crooked.
 

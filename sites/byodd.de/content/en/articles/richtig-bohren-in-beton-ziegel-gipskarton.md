@@ -2,6 +2,8 @@
 slug: correct-drilling-in-concrete-brick-and-plasterboard-drill-technology
 title: "Correct drilling in concrete, brick and plasterboard: drill, technology, mistakes"
 description: How to recognize the wall building material, choose the right drill and machine, drill clean holes and avoid typical mistakes such as broken holes.
+image: /img/richtig-bohren-in-beton-ziegel-gipskarton.webp
+imageAlt: "Correct drilling in concrete, brick and plasterboard: drill, technology, mistakes"
 ---
 Drilling a hole in the wall sounds easy, and yet it often goes wrong: the drill slips, the hole becomes too big, the anchor spins or you hit something hard and can't get any further. This is usually not due to skill, but rather to the wrong combination of wall building material, drill and machine.
 
