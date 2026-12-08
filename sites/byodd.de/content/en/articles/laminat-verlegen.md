@@ -2,6 +2,8 @@
 slug: laying-laminate-instructions-from-the-substrate-to-the-skirting-board
 title: "Laying laminate: instructions from the substrate to the skirting board"
 description: How to lay laminate flooring step by step, which impact sound insulation and vapor barrier are necessary, how to align the first row, plan expansion joints, shorten door frames and bypass heating…
+image: /img/laminat-verlegen.webp
+imageAlt: "Laying laminate: instructions from the substrate to the skirting board"
 ---
 Laminate is one of the most popular floor coverings for do-it-yourselfers: It is comparatively inexpensive, robust, available in many wood and stone looks and can be laid without glue thanks to the click system. A living room can be redesigned in a weekend. To ensure that the floor does not creak, bulge or develop joints later, preparation and a few basic rules are important.
 

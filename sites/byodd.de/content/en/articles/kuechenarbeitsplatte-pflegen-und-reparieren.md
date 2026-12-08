@@ -2,6 +2,8 @@
 slug: maintain-and-repair-kitchen-worktops-wood-laminate-and-stone
 title: "Maintain and repair kitchen worktops: wood, laminate and stone"
 description: How to properly care for worktops made of solid wood, laminate and stone, repair scratches, burn marks and swollen edges and keep the joint on the wall tight.
+image: /img/kuechenarbeitsplatte-pflegen-und-reparieren.webp
+imageAlt: "Maintain and repair kitchen worktops: wood, laminate and stone"
 ---
 The worktop is the most heavily used surface in the kitchen. People cut on it, knead it, place it on it, spill it and sometimes place a hot pot on it that doesn't belong there. Depending on the material, it reacts differently to these stresses, and the care and repair of damage also differ greatly.
 

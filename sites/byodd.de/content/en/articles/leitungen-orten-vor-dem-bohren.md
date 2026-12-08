@@ -2,6 +2,8 @@
 slug: locate-pipes-before-drilling-installation-zones-locating-devices
 title: "Locate pipes before drilling: installation zones, locating devices, emergency"
 description: Where power and water pipes are allowed to run in the wall, how locating devices work, what their limits are and what to do if a pipe has been drilled into.
+image: /img/leitungen-orten-vor-dem-bohren.webp
+imageAlt: "Locate pipes before drilling: installation zones, locating devices, emergency"
 ---
 A drilled power cable or a punctured water pipe is one of the most unpleasant experiences when doing DIY. In the best case scenario, the fuse blows and you need an electrician. In the worst case scenario, you get an electric shock or water runs into the wall, ceiling and apartment below you. The good news: With knowledge of the installation zones, a tracking device and a little care, this risk can be greatly reduced.
 

@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Umweltbundesamt: Lampen und Leuchten | https://www.umweltbundesamt.de/themen/klima-energie/energiesparen/energieverbrauchskennzeichnung/lampen-leuchten
   - Umweltbundesamt: Häufige Fragen zum Thema Licht | https://www.umweltbundesamt.de/themen/klima-energie/energiesparen/licht/haeufige-fragen-thema-licht
+image: /img/licht-planen-in-der-wohnung.webp
+imageAlt: "Licht in der Wohnung planen: Grundlicht, Zonenlicht und Akzente"
 ---
 Eine einzige Deckenlampe in der Raummitte ist in vielen Wohnungen die Standardbeleuchtung, und sie ist meist der Grund, warum sich ein Raum abends ungemütlich, flach oder zu dunkel anfühlt. Gutes Licht entsteht aus mehreren Lichtquellen, die unterschiedliche Aufgaben erfüllen. Mit etwas Planung lässt sich fast jede Wohnung deutlich wohnlicher und praktischer beleuchten, und vieles davon geht ganz ohne Elektroarbeiten.
 

@@ -2,6 +2,8 @@
 slug: beautify-your-rental-apartment-without-the-hassle-what-is-allowed-and
 title: "Beautify your rental apartment without the hassle: What is allowed and what counts when moving out"
 description: What tenants are allowed to change without consent, what they should ask about, ideas for dismantling walls, floors, kitchen and bathroom and how to move out without a fight.
+image: /img/mietwohnung-verschoenern-ohne-aerger.webp
+imageAlt: "Beautify your rental apartment without the hassle: What is allowed and what counts when moving out"
 ---
 A rental apartment should feel like a home. At the same time, it belongs to the landlord and there can be disputes when moving out if changes cannot be reversed or damage has occurred. The good news: A lot is allowed, and for almost every wish there is a solution that can be dismantled without leaving a trace.
 

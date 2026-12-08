@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Deutscher Mieterbund: Unwirksame Schönheitsreparaturklausel | https://mieterbund.de/aktuelles/meldungen/bgh/unverstaendlich-unwirksame-schoenheitsreparaturklausel-verursacht-mehrkosten-fuer-mieter/
   - Deutscher Mieterbund: Weihnachtsdekoration – was Mieter dürfen | https://mieterbund.de/aktuelles/meldungen/weihnachtsdekoration/
+image: /img/mietwohnung-verschoenern-ohne-aerger.webp
+imageAlt: "Mietwohnung verschönern ohne Ärger: Was erlaubt ist und was beim Auszug zählt"
 ---
 Eine Mietwohnung soll sich wie ein Zuhause anfühlen. Gleichzeitig gehört sie dem Vermieter, und beim Auszug kann es Streit geben, wenn Veränderungen nicht rückgängig gemacht werden oder Schäden entstanden sind. Die gute Nachricht: Vieles ist erlaubt, und für fast jeden Wunsch gibt es eine Lösung, die sich spurlos zurückbauen lässt.
 

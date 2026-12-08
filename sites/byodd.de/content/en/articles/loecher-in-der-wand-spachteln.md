@@ -2,6 +2,8 @@
 slug: fill-holes-in-the-wall-repair-dowel-holes-cracks-and-large-breakouts
 title: "Fill holes in the wall: repair dowel holes, cracks and large breakouts"
 description: Which filler for which hole, how to invisibly close dowel holes, hairline cracks and larger breakouts in plaster and plasterboard, sand them and prepare them for painting.
+image: /img/loecher-in-der-wand-spachteln.webp
+imageAlt: "Fill holes in the wall: repair dowel holes, cracks and large breakouts"
 ---
 Dowel holes after moving out, a crack above the door, a dent from a chair that has been pushed against the wall for years, or a fist-sized hole in the plasterboard wall: holes and damage in walls are among the most common household repairs. With the right filler and a little patience, almost all damage can be repaired so that it is no longer visible after painting.
 

@@ -2,6 +2,8 @@
 slug: measuring-and-marking-use-a-ruler-spirit-level-and-cross-line-laser
 title: "Measuring and marking: use a ruler, spirit level and cross line laser correctly"
 description: How to measure accurately, mark drill holes and lines clearly, check and read a spirit level, use a cross-line laser and avoid typical measuring errors.
+image: /img/messen-und-anreissen-wasserwaage-laser.webp
+imageAlt: "Measuring and marking: use a ruler, spirit level and cross line laser correctly"
 ---
 “Measure twice, cut once” is the oldest craftsman rule and it still applies today. A shelf that is one centimeter crooked, a picture frame that is not aligned with the others, a laminate board that is two millimeters too short: almost all visible errors in DIY do not occur when drilling or sawing, but when measuring and marking.
 

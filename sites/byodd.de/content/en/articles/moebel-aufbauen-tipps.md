@@ -2,6 +2,8 @@
 slug: assembling-furniture-without-frustration-tips-for-kit-furniture-and
 title: "Assembling furniture without frustration: Tips for kit furniture and cabinets"
 description: How to assemble kit furniture faster and more stably, read the instructions cleverly, prepare tools and workstations, assemble back panels and drawers correctly and secure tall furniture.
+image: /img/moebel-aufbauen-tipps.webp
+imageAlt: "Assembling furniture without frustration: Tips for kit furniture and cabinets"
 ---
 Furniture made from a box is practical and cheap, but for many people, assembling it is a test of patience: missing parts, incomprehensible drawings, a cupboard that is crooked after being put up, and three screws left at the end. With a few tricks, the setup can be made much more relaxed, faster and, above all, more stable.
 

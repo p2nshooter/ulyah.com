@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Deutsches Institut für Bautechnik: Kunststoffdübel | https://www.dibt.de/de/bauprodukte/informationsportal-bauprodukte-und-bauarten/produktgruppen/bauprodukte-detail/bauprodukt/kunststoffduebel
   - Deutsches Institut für Bautechnik: Hinweise für die Montage von Dübelverankerungen (PDF) | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Referat/I2/Duebel_Hinweise_Montage.pdf
+image: /img/moebel-aufbauen-tipps.webp
+imageAlt: "Möbel aufbauen ohne Frust: Tipps für Bausatzmöbel und Schränke"
 ---
 Möbel aus dem Karton sind praktisch und günstig, aber ihr Aufbau ist für viele eine Geduldsprobe: fehlende Teile, unverständliche Zeichnungen, ein Schrank, der nach dem Aufrichten schief steht, und am Ende drei übrig gebliebene Schrauben. Dabei lässt sich der Aufbau mit ein paar Kniffen deutlich entspannter, schneller und vor allem stabiler gestalten.
 

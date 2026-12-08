@@ -2,6 +2,8 @@
 slug: planning-light-in-the-apartment-basic-light-zone-light-and-accents
 title: "Planning light in the apartment: basic light, zone light and accents"
 description: How you can plan cozy and practical lighting with three light levels, which light color and brightness belong in which room and how tenants can create more light without electrical work.
+image: /img/licht-planen-in-der-wohnung.webp
+imageAlt: "Planning light in the apartment: basic light, zone light and accents"
 ---
 A single ceiling lamp in the middle of the room is the standard lighting in many homes, and it is usually the reason why a room feels uncomfortable, flat or too dark in the evening. Good light comes from multiple light sources that perform different tasks. With a little planning, almost any apartment can be lit in a much more comfortable and practical way, and much of this can be done without any electrical work.
 
