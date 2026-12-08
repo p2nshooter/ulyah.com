@@ -41,6 +41,11 @@ updates:
       # ignore applies to version updates only.
       - dependency-name: "next"
         update-types: ["version-update:semver-major"]
+      # Next 16.5.0 broke every page on Workers with OpenNext 1.20.19 ("Dynamic require of
+      # /.next/server/functions-config-manifest.json is not supported"; the five Muslim sites answered 500 on
+      # 8 Dec 2026). Next stays pinned at 16.4.6 and is moved by hand, together with the adapter, once a build is proven.
+      - dependency-name: "next"
+        update-types: ["version-update:semver-minor"]
       - dependency-name: "@opennextjs/cloudflare"
         update-types: ["version-update:semver-major"]
       - dependency-name: "wrangler"
