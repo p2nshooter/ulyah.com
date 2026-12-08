@@ -1,12 +1,15 @@
-name: Mesin artikel v2 (500/situs, foto, edisi Inggris)
+name: Mesin artikel v3 (harian ≥2000 kata EN per situs, foto, hanya jatah gratis)
 
 # Pemilik, 1 Des 2026: „500 artikel berkualitas tinggi di setiap website nya … setiap artikel punya gambar … 2 bahasa …
 # langsung terupload ke setiap website nya“ · 2 Des 2026: „Mesin artikel pakai api key gratis yg ada atau di CF yg baru, tp
 # pastikan mengikuti aturan gratisnya, bergantian aja klo api key yg satu habis tokonya di lanjut api key lainya … save di
 # R2 CF baru, dan sambung semuanya api key nya“. GRATIS SAJA: teks lewat kolam kunci gratis bergantian (R2 privat akun
 # baru ulyah-kunci/kolam.json, kolam-ai.yml), foto lewat jatah gratis Workers AI kedua akun (maks. 9.000 neuron/akun/hari,
-# pemakaian NYATA GraphQL). Satu job per 2 situs; tiap job mengirim ke main per beberapa artikel dan memicu deploy-sites.yml
-# untuk situsnya. push ke cabang kerja = uji v2 (2 artikel, tidak disimpan ke git).
+# pemakaian NYATA GraphQL). 8 Des 2026: „minimal 1 Artikel per hari di setiap domain … bahasa Inggris … minimal 2000 kata
+# … berjalan hanya jika jatah gratis masih tersedia dan stop jika quota gratis habis dan aktif lg jika quota gratis ada lagi“.
+# SATU job berurutan (bukan matriks): satu anggaran neuron, buku pemakaian bersama di R2 (GraphQL terlambat beberapa menit
+# — job paralel 8 Des sempat membaca „0“ bersamaan). Tiap artikel harian langsung dikirim ke main dan deploy situsnya
+# dipicu. Jatah habis → berhenti; cron tiap jam menyala lagi dan bekerja begitu jatah pulih (00.00 UTC).
 on:
   workflow_dispatch:
     inputs:
@@ -20,10 +23,22 @@ on:
         description: "batas neuron/hari akun lama — jatah gratis, dipotong ke 9000"
         default: "9000"
       menit:
-        description: "menit kerja per job"
+        description: "menit kerja per putaran"
         default: "330"
+      harian:
+        description: "1 = artikel harian Inggris ≥2000 kata per situs didahulukan"
+        default: "1"
+      uji_harian:
+        description: "mode uji: 1 = uji artikel harian"
+        default: "1"
+      situs_uji:
+        description: "mode uji: situs (koma)"
+        default: "zevok.de"
+      akun_uji:
+        description: "mode uji: akun Workers AI (baru / lama)"
+        default: "baru"
   push:
-    branches: [claude/audit-repo-pending-tasks-em7a63]
+    branches: [claude/mesin-artikel-uji]
     paths: ['sites/_engine/mesin-artikel.mjs', 'sites/_engine/r2-gambar.mjs', 'sites/_engine/kolam-ai.mjs', '.github/workflows/mesin-artikel.yml']
   schedule:
     - cron: '41 * * * *' # tiap jam (gratis; concurrency mencegah tumpang-tindih) — kuota tiap kunci pulih bergiliran
@@ -37,38 +52,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  rencana:
+  mesin:
     if: github.event_name != 'push' && inputs.mode != 'uji'
     runs-on: ubuntu-latest
-    outputs:
-      grup: ${{ steps.g.outputs.grup }}
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          ref: main
-      - id: g
-        env:
-          IN_SITUS: ${{ inputs.situs || '' }}
-        run: |
-          grup=$(IN_SITUS="$IN_SITUS" node -e '
-            const fs = require("fs");
-            const pilih = (process.env.IN_SITUS || "").split(",").map((s) => s.trim()).filter(Boolean);
-            const s = fs.readdirSync("sites").filter((d) => fs.existsSync(`sites/${d}/site.json`) && (!pilih.length || pilih.includes(d)));
-            const g = []; for (let i = 0; i < s.length; i += 2) g.push(s.slice(i, i + 2).join(","));
-            process.stdout.write(JSON.stringify(g));')
-          echo "grup=$grup" >> "$GITHUB_OUTPUT"; echo "Grup: $grup"
-
-  artikel:
-    needs: rencana
-    if: needs.rencana.outputs.grup != '[]' && github.event_name != 'push' && inputs.mode != 'uji'
-    runs-on: ubuntu-latest
-    timeout-minutes: 350
-    strategy:
-      fail-fast: false
-      max-parallel: 6
-      matrix:
-        situs: ${{ fromJson(needs.rencana.outputs.grup) }}
-    name: ${{ matrix.situs }}
+    timeout-minutes: 345
     permissions:
       contents: write
       actions: write
@@ -77,10 +64,15 @@ jobs:
       AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
       AI_BARU_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      # akun lama: HANYA jatah gratis harian untuk foto (aturan 2 Des), dipotong ke batas_lama ≤ 9000
+      AI_LAMA_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID }}
+      AI_LAMA_API_KEY: ${{ secrets.CF_LAMA_API_KEY }}
+      AI_LAMA_EMAIL: ${{ secrets.CF_LAMA_EMAIL }}
       R2_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       R2_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
       R2_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
-      BATAS_LAMA: ${{ inputs.batas_lama || '9000' }}
+      BATAS_LAMA: ${{ inputs.batas_lama || '8000' }}
+      HARIAN: ${{ inputs.harian || '1' }}
       KEY_ENCRYPTION_SECRET: ${{ secrets.KEY_ENCRYPTION_SECRET }}
       KOLAM_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       KOLAM_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
@@ -90,7 +82,7 @@ jobs:
       TARGET_ARTIKEL: '500'
       MENIT: ${{ inputs.menit || '330' }}
       KIRIM_TIAP: '8'
-      SITUS: ${{ matrix.situs }}
+      SITUS: ${{ inputs.situs || '' }}
       SHARP_DIR: /tmp/sharp
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -102,7 +94,7 @@ jobs:
         with:
           node-version: 22
       - run: mkdir -p /tmp/sharp && cd /tmp/sharp && npm init -y >/dev/null && npm i sharp@0.35.5 --no-audit --no-fund --silent
-      - name: Buat, terjemahkan, beri foto, kirim
+      - name: Artikel harian, lalu foto, edisi Inggris dan artikel tambahan — selama jatah gratis ada
         run: node sites/_engine/mesin-artikel.mjs
 
   uji:
@@ -113,11 +105,19 @@ jobs:
       contents: read
       models: read
     env:
+      AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      AI_BARU_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      AI_LAMA_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID }}
+      AI_LAMA_API_KEY: ${{ secrets.CF_LAMA_API_KEY }}
+      AI_LAMA_EMAIL: ${{ secrets.CF_LAMA_EMAIL }}
       R2_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       R2_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
       R2_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
-      BATAS_LAMA: '9000'
-      AKUN_UJI: lama
+      BATAS_LAMA: '8000'
+      AKUN_UJI: ${{ inputs.akun_uji || 'baru' }}
+      UJI_HARIAN: ${{ inputs.uji_harian || '1' }}
+      SITUS_UJI: ${{ inputs.situs_uji || 'zevok.de' }}
       KEY_ENCRYPTION_SECRET: ${{ secrets.KEY_ENCRYPTION_SECRET }}
       KOLAM_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       KOLAM_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}

@@ -19,6 +19,16 @@
  * - Melengkapi artikel lama: foto untuk yang belum punya, edisi Inggris untuk yang belum punya.
  * - Tanggal = hari artikel benar-benar tayang (aturan tanggal jujur check.mjs). Tanpa D1.
  * - `--uji`: satu artikel lengkap (tidak disimpan ke git) → kata, detik, neuron NYATA (GraphQL), cek baca-ulang R2.
+ * - HARIAN (pemilik, 8 Des 2026: „minimal 1 Artikel per hari di setiap domain … bahasa Inggris dengan tema mengikuti tema
+ *   website nya, minimal 2000 kata … berjalan hanya jika jatah gratis masih tersedia dan stop jika quota gratis habis dan
+ *   aktif lg jika quota gratis ada lagi“): tiap putaran, situs yang belum mendapat artikel hari ini didahulukan (yang
+ *   artikel terbarunya paling lama lebih dulu). Naskah induk berbahasa Inggris ≥ 2.000 kata ditulis Workers AI (akun baru,
+ *   model hemat MODEL_HARIAN); situs berbahasa lain mendapat edisi bahasanya (terjemahan lengkap) sebagai artikel asli
+ *   dan naskah Inggris sebagai edisi /en/. Foto lewat jatah gratis akun lama dulu, lalu akun baru (aturan 2 Des).
+ *   Setelah semua situs kebagian, sisa jatah dipakai melengkapi foto/edisi Inggris dan artikel tambahan.
+ * - Buku neuron bersama di R2 (`mesin/neuron/<tanggal>.json`): pemakaian tercatat setelah tiap panggilan, jadi putaran
+ *   berikutnya tidak tertipu GraphQL yang terlambat beberapa menit (8 Des: job paralel sempat membaca „0“ bersamaan).
+ *   Satu job saja (tanpa matriks) — satu anggaran, tidak pernah dibagi diam-diam. Galat 4006 = jatah habis → berhenti.
  */
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -39,10 +49,15 @@ const MENIT = Number(process.env.MENIT || 150);
 const KIRIM_TIAP = Number(process.env.KIRIM_TIAP || 8);
 const MODEL = process.env.MODEL_ARTIKEL || "@cf/mistralai/mistral-small-3.1-24b-instruct";
 const MODEL_FOTO = "@cf/black-forest-labs/flux-1-schnell";
-const NEURON_FOTO = 300; // nyata ±221/gambar (tagihan Nov 2026), dibulatkan ke atas
+const NEURON_FOTO = 230; // nyata ±221/gambar (tagihan Nov 2026, 8 langkah); kini 4 langkah — tetap dihitung 230 demi aman
+const LANGKAH_FOTO = 4; // FLUX.1 schnell disuling untuk 1–4 langkah
+const MODEL_HARIAN = process.env.MODEL_HARIAN || "@cf/google/gemma-4-26b-a4b-it";
+const MIN_KATA_HARIAN = 2000;
+const HARIAN = process.env.HARIAN !== "0";
 const HANYA = (process.env.SITUS || "").split(",").map((s) => s.trim()).filter(Boolean);
 /** Neuron per 1 juta token (harga Workers AI / $0,011 per 1.000 neuron), dibulatkan ke atas ±10 % agar rem aman. */
 const TARIF = {
+  "@cf/google/gemma-4-26b-a4b-it": [10_000, 30_000],
   "@cf/mistralai/mistral-small-3.1-24b-instruct": [35_100, 55_500],
   "@cf/meta/llama-3.3-70b-instruct-fp8-fast": [29_300, 225_300],
   "@cf/meta/llama-3.1-8b-instruct-fast": [4_500, 38_400],
@@ -73,14 +88,35 @@ async function neuronHariIni(a) {
   return g.reduce((n, x) => n + Number(x.sum?.totalNeurons ?? 0), 0);
 }
 const perkiraan = (model, masuk, keluar) => { const [i, o] = TARIF[model] ?? [60_000, 250_000]; return (masuk * i + keluar * o) / 1e6; };
-function akunBebas(butuh) {
-  for (const a of AKUN) if (!a.habis && a.nyata + a.kini + butuh <= a.batas) return a;
+/** Teks hanya di akun baru; foto boleh di jatah gratis akun lama dulu (aturan 2 Des), lalu akun baru. */
+function akunBebas(butuh, jenis = "teks") {
+  const urut = jenis === "foto" ? [...AKUN].sort((p, r) => (p.nama === "lama" ? -1 : 0) - (r.nama === "lama" ? -1 : 0)) : AKUN.filter((a) => a.nama === "baru");
+  for (const a of urut) if (!a.habis && a.nyata + a.kini + butuh <= a.batas) return a;
   return null;
 }
+const sisaNeuron = (jenis = "teks") => (jenis === "foto" ? AKUN : AKUN.filter((a) => a.nama === "baru")).reduce((n, a) => n + (a.habis ? 0 : Math.max(0, a.batas - a.nyata - a.kini)), 0);
+// buku neuron bersama (R2): pemakaian tercatat walau GraphQL terlambat, dan putaran berikutnya membacanya
+const kunciBuku = (d = hariIni()) => `mesin/neuron/${d}.json`;
+async function bacaBuku(d = hariIni()) {
+  const b = await r2Get(kunciBuku(d)).catch(() => null);
+  try { return b ? JSON.parse(b.toString("utf8")) : {}; } catch { return {}; }
+}
+async function tulisBuku() {
+  if (ARG.has("--uji")) return;
+  const d = hariIni();
+  const buku = await bacaBuku(d);
+  for (const a of AKUN) if (a.hari === d) buku[a.nama] = Math.round(Math.max(Number(buku[a.nama] || 0), a.nyata + a.kini, a.habis4006 ? a.batas : 0));
+  buku.diperbarui = new Date().toISOString();
+  await r2Put(kunciBuku(d), JSON.stringify(buku), "application/json").catch((e) => log(`  ! buku neuron: ${String(e.message).slice(0, 120)}`));
+}
 async function segarkan() {
+  const d = hariIni();
+  const buku = await bacaBuku(d);
   for (const a of AKUN) {
-    try { const n = await neuronHariIni(a); a.nyata = Math.max(n, a.nyata + a.kini); a.kini = 0; } catch (e) { a.habis = true; log(`- akun ${a.nama}: pemakaian tidak terbaca (${String(e.message).slice(0, 120)}) — tidak dipakai demi aman`); }
+    if (a.hari !== d) { a.hari = d; a.nyata = 0; a.kini = 0; a.habis = false; a.habis4006 = false; } // hari baru UTC = jatah baru
+    try { const n = await neuronHariIni(a); a.nyata = Math.max(n, Number(buku[a.nama] || 0), a.nyata + a.kini); a.kini = 0; } catch (e) { a.habis = true; log(`- akun ${a.nama}: pemakaian tidak terbaca (${String(e.message).slice(0, 120)}) — tidak dipakai demi aman`); }
   }
+  await tulisBuku();
 }
 
 // ───────────────────────────── kolam kunci gratis ─────────────────────────────
@@ -94,9 +130,10 @@ async function siapkanKolam() {
 }
 
 // ───────────────────────────── Workers AI ─────────────────────────────
-async function tanya(a, model, messages, max_tokens) {
-  // teks: kolam kunci gratis dulu (bergantian); Workers AI hanya bila semua kunci beristirahat DAN jatah gratisnya cukup
-  if (PUTAR) { const h = await PUTAR.tanya(messages, max_tokens); if (h) return h; }
+async function tanya(a, model, messages, max_tokens, { kolam = true } = {}) {
+  // teks: kolam kunci gratis dulu (bergantian); Workers AI hanya bila semua kunci beristirahat DAN jatah gratisnya cukup.
+  // Naskah induk harian (kolam:false) selalu lewat Workers AI.
+  if (PUTAR && kolam) { const h = await PUTAR.tanya(messages, max_tokens); if (h) return h; }
   if (!a || a.nyata + a.kini + 400 > a.batas) throw new Error("semua kunci gratis sedang beristirahat dan jatah gratis Workers AI hari ini hampir habis");
   const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${a.acc}/ai/run/${model}`, {
     method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" },
@@ -105,7 +142,7 @@ async function tanya(a, model, messages, max_tokens) {
   const j = await r.json().catch(() => ({}));
   if (!j.success) {
     const m = (j.errors ?? []).map((e) => `${e.code} ${e.message}`).join("; ") || `HTTP ${r.status}`;
-    if (/4006|daily free allocation|neurons/i.test(m)) a.habis = true;
+    if (/4006|daily free allocation|neurons/i.test(m)) { a.habis = true; a.habis4006 = true; }
     throw new Error(`${model} (${a.nama}): ${m.slice(0, 200)}`);
   }
   // bentuk jawaban berbeda per model: teks, objek JSON (llama), atau format Responses (gpt-oss: hanya item "message",
@@ -135,12 +172,12 @@ async function foto(a, prompt) {
   for (let i = 0; i < 2; i += 1) {
     const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${a.acc}/ai/run/${MODEL_FOTO}`, {
       method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" },
-      body: JSON.stringify({ prompt, steps: 8 }), signal: AbortSignal.timeout(120_000),
+      body: JSON.stringify({ prompt, steps: LANGKAH_FOTO }), signal: AbortSignal.timeout(120_000),
     }).catch((e) => ({ json: async () => ({ errors: [{ message: e.message }] }) }));
     const j = await r.json().catch(() => ({}));
     a.kini += NEURON_FOTO;
     const b64 = j.result?.image;
-    if (!b64) { galat = (j.errors ?? []).map((e) => `${e.code ?? ""} ${e.message}`).join("; "); if (/4006|daily free allocation/i.test(galat)) { a.habis = true; break; } continue; }
+    if (!b64) { galat = (j.errors ?? []).map((e) => `${e.code ?? ""} ${e.message}`).join("; "); if (/4006|daily free allocation/i.test(galat)) { a.habis = true; a.habis4006 = true; break; } continue; }
     const mentah = Buffer.from(b64, "base64");
     if (mentah.length < 30_000) { galat = `gambar kosong (${mentah.length} B)`; continue; }
     const s = await muatSharp();
@@ -191,19 +228,31 @@ function setFM(md, kunci, nilai) {
   return `---\n${baris.join("\n")}\n---\n${isi}`;
 }
 
+const ATURAN = [
+  "Rules you must always follow:",
+  "- Original, accurate, genuinely useful, practical content for real readers; explain the why and the how with concrete steps, examples, common mistakes and what to do instead.",
+  "- Every paragraph must add new information. Never restate the title, never repeat an idea in other words, never pad.",
+  "- NEVER invent statistics, percentages, prices, dates, quotes, named studies, named experts, brands or product claims. No first-person stories presented as real.",
+  "- No medical, legal or financial promises; for health or safety topics recommend asking a qualified professional.",
+  "- No clickbait, no filler, no lists of more than 7 bullets, no emoji, no HTML.",
+  "- Markdown only: paragraphs, '## ' headings exactly as given, optional '### ' sub-headings, short bullet lists.",
+];
 function sistem(s) {
   const lang = BAHASA[s.site.lang] ?? s.site.lang;
   const contoh = s.artikel.map((a) => a.body).find((b) => kata(b) > 300)?.slice(0, 900) ?? "";
   return [
     `You are the senior editor of ${s.site.name} (${s.site.domain}), "${s.site.tagline ?? ""}": ${s.site.description ?? ""}`,
     `Write ONLY in ${lang}, in a natural, warm, expert human magazine style that matches this sample from the site (same form of address, tone and rhythm):\n<<<\n${contoh}\n>>>`,
-    "Rules you must always follow:",
-    "- Original, accurate, genuinely useful, practical content for real readers; explain the why and the how with concrete steps, examples, common mistakes and what to do instead.",
-    "- Every paragraph must add new information. Never restate the title, never repeat an idea in other words, never pad.",
-    "- NEVER invent statistics, percentages, prices, dates, quotes, named studies, named experts, brands or product claims. No first-person stories presented as real.",
-    "- No medical, legal or financial promises; for health or safety topics recommend asking a qualified professional.",
-    "- No clickbait, no filler, no lists of more than 7 bullets, no emoji, no HTML.",
-    "- Markdown only: paragraphs, '## ' headings exactly as given, optional '### ' sub-headings, short bullet lists.",
+    ...ATURAN,
+  ].join("\n");
+}
+/** Penulis naskah induk harian: bahasa Inggris, tema & nada situs. */
+function sistemEn(s) {
+  const contoh = (s.site.lang === "en" ? s.artikel : s.en).map((a) => a.body).find((b) => kata(b) > 300)?.slice(0, 900) ?? "";
+  return [
+    `You are the senior editor of ${s.site.name} (${s.site.domain}), "${s.site.tagline ?? ""}": ${s.site.description ?? ""}`,
+    `Write ONLY in natural, fluent English for international readers, in a warm, expert human magazine style${contoh ? ` that matches this sample from the site (tone and rhythm):\n<<<\n${contoh}\n>>>` : "."}`,
+    ...ATURAN,
   ].join("\n");
 }
 
@@ -343,7 +392,7 @@ async function lengkapi(s, hitung) {
   // foto untuk artikel yang belum punya
   for (const x of s.artikel.filter((y) => !y.data.image)) {
     if (waktuHabis()) return;
-    const a = akunBebas(NEURON_FOTO + 50);
+    const a = akunBebas(NEURON_FOTO + 50, "foto");
     if (!a) return;
     try {
       const enx = s.en.find((y) => y.file === x.file);
@@ -358,17 +407,135 @@ async function lengkapi(s, hitung) {
   }
 }
 
-async function artikelBaru(s, a, uji = false) {
+async function artikelBaru(s, a, uji = false, af = a) {
   const w0 = Date.now();
   const r = await satuArtikel(s, a);
   let md = r.md;
   let en = null;
   if (s.dwi) en = await terjemah(s, a, { md, file: `${r.slug}.md` });
   const judulEn = en?.title ?? r.judul;
-  const f = await fotoArtikel(s, a, uji ? `_uji-${r.slug}` : r.slug, judulEn, en?.description ?? r.deskripsi);
+  const f = await fotoArtikel(s, af, uji ? `_uji-${r.slug}` : r.slug, judulEn, en?.description ?? r.deskripsi);
   md = setFM(setFM(md, "image", f.image), "imageAlt", q(r.judul));
   const mdEn = en ? `---\nslug: ${en.slug}\ntitle: ${q(en.title)}\ndescription: ${q(en.description)}\nimage: ${f.image}\nimageAlt: ${q(en.title)}\n---\n${en.body}\n` : null;
   return { ...r, md, mdEn, en, foto: f, detik: Math.round((Date.now() - w0) / 1000) };
+}
+
+// ───────────────────────────── harian: naskah induk Inggris ≥ 2.000 kata per situs per hari ─────────────────────────────
+/** Terjemahan lengkap (bukan ringkasan) dari satu bahasa ke bahasa lain: judul + deskripsi (JSON), isi per potongan. */
+async function alihBahasa(s, a, { title, description, body }, dari, ke) {
+  const sys = { role: "system", content: `You are a professional translator for ${s.site.name}. Translate from ${dari} into natural, fluent, idiomatic ${ke} for the readers of ${s.site.domain}, using the site's usual form of address. Translate EVERYTHING in full — never summarise, shorten, skip or add content. Keep the Markdown exactly: '## ' and '### ' headings, bullet lists, **bold**, *italics*. Output only the translation.` };
+  const kepala = jsonDari((await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: `Translate and return ONLY JSON {"title": "...", "description": "..."} (description 120-180 characters):\n${JSON.stringify({ title, description })}` }], 400)).teks);
+  const potong = [];
+  for (const b of body.split(/\n(?=## )/)) { if (potong.length && kata(potong.at(-1)) + kata(b) < 650) potong[potong.length - 1] += `\n${b}`; else potong.push(b); }
+  const hasil = [];
+  for (const p of potong) {
+    let t = (await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: p }], 2600)).teks.trim();
+    if (kata(t) < kata(p) * 0.78) t = (await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: `${p}\n\n(Translate the WHOLE text above — every paragraph and every list item.)` }], 2600)).teks.trim();
+    hasil.push(t.replace(/^```(?:markdown)?\n?|```$/g, "").trim());
+  }
+  let desk = String(kepala.description ?? "").trim();
+  if (desk.length > 200) desk = `${desk.slice(0, 196).replace(/\s+\S*$/, "")}…`;
+  if (desk.length < 70) throw new Error(`deskripsi ${ke} terlalu pendek`);
+  return { title: String(kepala.title ?? "").trim(), description: desk, body: hasil.join("\n\n").replace(/\n{3,}/g, "\n\n") };
+}
+
+/** Naskah induk Inggris ≥ 2.000 kata (Workers AI), lalu edisi bahasa situs bila situs bukan berbahasa Inggris. */
+async function artikelHarian(s, a, af, uji = false) {
+  const w0 = Date.now();
+  const kategori = (s.site.categories ?? []).map((c) => `${c.slug}: ${c.name} — ${c.description ?? ""}`).join("\n");
+  const judul = [...s.artikel, ...s.en].map((x) => `- ${x.data.title}`).slice(-500).join("\n");
+  const sys = { role: "system", content: sistemEn(s) };
+  const r1 = await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: `Plan ONE new, in-depth, genuinely helpful long-form article (at least 2,200 words) for ${s.site.domain}, squarely on the site's theme, on a specific topic the site has NOT covered yet. Existing titles (do not repeat or closely paraphrase any; pick a clearly different subject or angle):\n${judul}\n\nCategories:\n${kategori}\n\nReturn ONLY JSON: {"title": "...", "description": "one sentence, 140-160 characters", "category": "<one category slug>", "sections": [{"heading": "...", "notes": "what this section must cover"}]} with exactly 9 sections; the last one is a practical conclusion. Everything in English.` }], 1000, { kolam: false });
+  const rencana = jsonDari(r1.teks);
+  if (!rencana.title || !Array.isArray(rencana.sections) || rencana.sections.length < 7) throw new Error("rencana tidak lengkap");
+  const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  if ([...s.artikel, ...s.en].some((x) => norm(x.data.title) === norm(rencana.title))) throw new Error(`judul sudah ada: ${rencana.title}`);
+  const kat = (s.site.categories ?? []).find((c) => c.slug === rencana.category)?.slug ?? s.site.categories?.[0]?.slug;
+  const garis = rencana.sections.map((x, i) => `${i + 1}. ${x.heading} — ${x.notes ?? ""}`).join("\n");
+  const isi = [];
+  for (const [dari, sampai, pengantar] of [[0, 3, true], [3, 6, false], [6, rencana.sections.length, false]]) {
+    const bagian = rencana.sections.slice(dari, sampai);
+    if (!bagian.length) continue;
+    const minta = `${pengantar ? "Write the introduction (two paragraphs, about 200 words, NO heading) and then " : "Write "}these sections of the article "${rencana.title}" — about 300 words each, starting each with its heading line exactly as given:\n${bagian.map((x) => `## ${x.heading}\n(${x.notes ?? ""})`).join("\n")}\n\nFull outline for context:\n${garis}\n\nDo not write any other section, title or conclusion.`;
+    let teks = (await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: minta }], 2600, { kolam: false })).teks.trim();
+    if (LARANGAN.test(teks)) teks = (await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: `${minta}\n\nIMPORTANT: no percentages, prices, currency amounts, statistics or references to studies.` }], 2600, { kolam: false })).teks.trim();
+    isi.push(teks.replace(/^#\s.*\n/m, ""));
+  }
+  const bersihkan = (b) => b.replace(/\n{3,}/g, "\n\n").split("\n").map((ln) => (LARANGAN.test(ln) ? ln.split(/(?<=[.!?])\s+/).filter((k) => !LARANGAN.test(k)).join(" ") : ln)).join("\n").trim();
+  let body = bersihkan(isi.join("\n\n"));
+  if (kata(body) < MIN_KATA_HARIAN) {
+    // satu bagian tambahan yang benar-benar berguna, bukan pengisi
+    const tambah = (await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: `The article "${rencana.title}" (outline below) needs one more genuinely useful section. Write it now: start with the heading line "## Questions readers often ask", then 5 practical questions as '### ' sub-headings, each answered in 80-100 words. Do not repeat advice already in the outline.\n\nOutline:\n${garis}` }], 1600, { kolam: false })).teks.trim();
+    const akhir = body.lastIndexOf("\n## ");
+    body = bersihkan(akhir > 0 ? `${body.slice(0, akhir)}\n\n${tambah}\n${body.slice(akhir)}` : `${body}\n\n${tambah}`);
+  }
+  const nEn = kata(body);
+  if (nEn < MIN_KATA_HARIAN) throw new Error(`naskah Inggris terlalu pendek (${nEn} kata)`);
+  let deskEn = String(rencana.description ?? "").trim();
+  if (deskEn.length > 200) deskEn = `${deskEn.slice(0, 196).replace(/\s+\S*$/, "")}…`;
+  if (deskEn.length < 70) throw new Error("deskripsi Inggris terlalu pendek");
+  // edisi bahasa situs (asli) untuk situs berbahasa lain; terjemahan boleh lewat kolam gratis, lalu Workers AI
+  let asli = { title: rencana.title, description: deskEn, body };
+  if (s.site.lang !== "en") {
+    asli = await alihBahasa(s, a, asli, "English", BAHASA[s.site.lang] ?? s.site.lang);
+    const lantai = s.site.lang === "de" ? 0.78 : 0.9;
+    if (kata(asli.body) < nEn * lantai) throw new Error(`terjemahan ${s.site.lang} terlalu pendek (${kata(asli.body)}/${nEn} kata)`);
+  }
+  const sumberHit = new Map();
+  for (const x of s.artikel) for (const src of Array.isArray(x.data.sources) ? x.data.sources : []) sumberHit.set(src, (sumberHit.get(src) ?? 0) + (x.data.category === kat ? 10 : 1));
+  const sumber = [...sumberHit.entries()].sort((p, r) => r[1] - p[1]).slice(0, 3).map(([src]) => src);
+  const teman = s.artikel.filter((x) => x.data.category === kat && x.data.title).slice(-3);
+  const lanjutan = teman.length ? `\n\n**${LANJUT[s.site.lang] ?? "Keep reading"}:** ${teman.map((x) => `[${x.data.title}](${s.site.paths?.article ?? "/"}${x.slug}/)`).join(" · ")}` : "";
+  const ada = new Set(s.artikel.map((x) => x.slug));
+  let slug = slugify(asli.title);
+  for (let i = 2; ada.has(slug); i += 1) slug = `${slugify(asli.title)}-${i}`;
+  const f = await fotoArtikel(s, af, uji ? `_uji-${slug}` : slug, rencana.title, deskEn);
+  const md = `---\ntitle: ${q(asli.title)}\ndescription: ${q(asli.description)}\ncategory: ${kat}\ndate: ${hariIni()}\n${sumber.length ? `sources:\n${sumber.map((x) => `  - ${x}`).join("\n")}\n` : ""}image: ${f.image}\nimageAlt: ${q(asli.title)}\n---\n${asli.body.trim()}${lanjutan}\n`;
+  let mdEn = null;
+  if (s.dwi) {
+    const adaEn = new Set(s.en.map((x) => x.data.slug));
+    let slugEn = slugify(rencana.title);
+    for (let i = 2; adaEn.has(slugEn); i += 1) slugEn = `${slugify(rencana.title)}-${i}`;
+    mdEn = `---\nslug: ${slugEn}\ntitle: ${q(rencana.title)}\ndescription: ${q(deskEn)}\nimage: ${f.image}\nimageAlt: ${q(rencana.title)}\n---\n${body}\n`;
+  }
+  return { slug, md, mdEn, judul: rencana.title, kataEn: nEn, kataAsli: kata(asli.body), body, asli: asli.body, foto: f, detik: Math.round((Date.now() - w0) / 1000) };
+}
+
+/** Situs yang belum mendapat artikel hari ini didahulukan; berhenti begitu jatah gratis tidak cukup. Kembalikan
+ *  true bila semua situs sudah kebagian (sisa jatah boleh dipakai pekerjaan lain). */
+async function putaranHarian(daftar, hitung) {
+  const buku = await bacaBuku();
+  const sudah = new Set(Array.isArray(buku.harian) ? buku.harian : []);
+  const terbaru = (s) => s.artikel.reduce((m, x) => (String(x.data.date ?? "") > m ? String(x.data.date) : m), "");
+  const antre = daftar.filter((s) => !sudah.has(s.d)).sort((p, r) => terbaru(p).localeCompare(terbaru(r)) || p.artikel.length - r.artikel.length);
+  log(`- harian ${hariIni()}: ${sudah.size} situs sudah, ${antre.length} menunggu · sisa jatah teks ±${Math.round(sisaNeuron("teks"))}, foto ±${Math.round(sisaNeuron("foto"))} neuron`);
+  for (const s of antre) {
+    if (waktuHabis()) return false;
+    const butuhTeks = s.site.lang === "en" ? 260 : 520;
+    const a = akunBebas(butuhTeks), af = akunBebas(NEURON_FOTO + 50, "foto");
+    if (!a || !af) { log(`- jatah gratis Workers AI hari ini tidak cukup untuk artikel berikutnya — mesin berhenti, aktif lagi setelah 00.00 UTC (${antre.length - antre.indexOf(s)} situs menunggu besok)`); return false; }
+    try {
+      const r = await artikelHarian(s, a, af);
+      writeFileSync(join(s.dir, `${r.slug}.md`), r.md);
+      await r2Put(kunciArtikel(s.d, s.site.lang, `${r.slug}.md`), r.md, "text/markdown; charset=utf-8");
+      s.artikel.push({ file: `${r.slug}.md`, slug: r.slug, ...frontmatter(r.md) });
+      if (r.mdEn) {
+        mkdirSync(s.enDir, { recursive: true });
+        writeFileSync(join(s.enDir, `${r.slug}.md`), r.mdEn);
+        await r2Put(kunciArtikel(s.d, "en", `${r.slug}.md`), r.mdEn, "text/markdown; charset=utf-8");
+        s.en.push({ file: `${r.slug}.md`, slug: r.slug, ...frontmatter(r.mdEn) });
+      }
+      hitung.harian += 1; antreKirim.add(s.d);
+      log(`  + HARIAN ${s.d}/${r.slug}: "${r.judul}" — EN ${r.kataEn} kata${s.site.lang !== "en" ? ` + ${s.site.lang} ${r.kataAsli}` : ""}, foto, ${r.detik} dtk`);
+      kirim(`artikel harian ${s.d}`); // langsung tayang: kirim ke main + deploy situs itu
+      const b2 = await bacaBuku();
+      b2.harian = [...new Set([...(Array.isArray(b2.harian) ? b2.harian : []), s.d])];
+      await r2Put(kunciBuku(), JSON.stringify(b2), "application/json").catch(() => {});
+    } catch (e) { hitung.gagal += 1; log(`  ✗ HARIAN ${s.d}: ${String(e.message).slice(0, 200)}`); }
+    await segarkan();
+    if (AKUN.find((x) => x.nama === "baru")?.habis4006) { log("- akun baru: jatah gratis harian habis (4006) — berhenti, aktif lagi setelah 00.00 UTC"); return false; }
+  }
+  return true;
 }
 
 async function uji() {
@@ -382,6 +549,15 @@ async function uji() {
   for (const d of (process.env.SITUS_UJI || "zevok.de,dawo.es").split(",")) {
     const s = semua.find((x) => x.d === d);
     if (!s) continue;
+    if (process.env.UJI_HARIAN === "1") {
+      try {
+        const r = await artikelHarian(s, a, a, true);
+        log(`- HARIAN ${d}: EN ${r.kataEn} kata "${r.judul}" · ${s.site.lang} ${r.kataAsli} kata · foto ${r.foto.image} · ${r.detik} dtk · perkiraan neuron ${Math.round(a.kini)}`);
+        log(`  CUPLIKAN EN: ${r.body.slice(0, 700).replace(/\n/g, " ⏎ ")}`);
+        if (s.site.lang !== "en") log(`  CUPLIKAN ${s.site.lang}: ${r.asli.slice(0, 400).replace(/\n/g, " ⏎ ")}`);
+      } catch (e) { log(`- HARIAN ${d}: GAGAL ${String(e.message).slice(0, 240)}`); }
+      continue;
+    }
     try {
       const r = await artikelBaru(s, a, true);
       const balik = await r2Get(kunciGambar(s.d, r.foto.image.replace("/img/", "")));
@@ -401,21 +577,25 @@ async function jalan() {
   await siapkanKolam();
   for (const a of AKUN) log(`- akun ${a.nama}: terpakai hari ini ${Math.round(a.nyata)} / batas ${a.batas} neuron (jatah gratis)`);
   const daftar = situs().filter((s) => !HANYA.length || HANYA.includes(s.d));
-  const hitung = { baru: 0, en: 0, foto: 0, gagal: 0 };
+  const hitung = { baru: 0, en: 0, foto: 0, gagal: 0, harian: 0 };
+  if (HARIAN) {
+    const lanjut = await putaranHarian(daftar, hitung);
+    if (!lanjut) return selesai(hitung);
+  }
   for (const s of daftar) { if (waktuHabis()) break; await lengkapi(s, hitung); await segarkan(); }
   kirim("melengkapi foto & edisi Inggris");
   // teks lewat kolam gratis → Workers AI hanya untuk foto (±300 neuron); tanpa kolam: isi ±370 + Inggris ±400 + foto ±300
-  const butuh = () => (PUTAR?.tersedia() ? NEURON_FOTO + 50 : 1300);
   for (let putar = 0; hitung.baru < MAKS && !waktuHabis(); putar += 1) {
     const sisa = daftar.filter((s) => s.artikel.length < TARGET);
     if (!sisa.length) break;
     let maju = false;
     for (const s of sisa.sort((p, r) => p.artikel.length - r.artikel.length)) {
       if (hitung.baru >= MAKS || waktuHabis()) break;
-      const a = akunBebas(butuh());
-      if (!a) { log("- jatah gratis Workers AI hari ini (foto) tercapai di semua akun — berhenti, lanjut setelah 00.00 UTC"); kirim("artikel baru"); return selesai(hitung); }
+      const af = akunBebas(NEURON_FOTO + 50, "foto");
+      const a = PUTAR?.tersedia() ? (akunBebas(0) ?? TANPA_AKUN) : akunBebas(1000);
+      if (!a || !af) { log("- jatah gratis Workers AI hari ini tercapai — berhenti, aktif lagi setelah 00.00 UTC"); kirim("artikel baru"); return selesai(hitung); }
       try {
-        const r = await artikelBaru(s, a);
+        const r = await artikelBaru(s, a, false, af);
         writeFileSync(join(s.dir, `${r.slug}.md`), r.md);
         await r2Put(kunciArtikel(s.d, s.site.lang, `${r.slug}.md`), r.md, "text/markdown; charset=utf-8");
         s.artikel.push({ file: `${r.slug}.md`, slug: r.slug, ...frontmatter(r.md) });
@@ -438,7 +618,7 @@ async function jalan() {
 }
 function selesai(h) {
   kirim("penutup");
-  log(`Selesai: ${h.baru} artikel baru · ${h.en} edisi Inggris dilengkapi · ${h.foto} foto · ${h.gagal} gagal · kolam: ${PUTAR?.ringkasan() ?? "-"} · neuron: ${AKUN.map((a) => `${a.nama} ±${Math.round(a.nyata + a.kini)}/${a.batas}`).join(", ")} · ${Math.round((Date.now() - t0) / 60000)} menit`);
+  log(`Selesai: ${h.harian ?? 0} artikel harian · ${h.baru} artikel baru · ${h.en} edisi Inggris dilengkapi · ${h.foto} foto · ${h.gagal} gagal · kolam: ${PUTAR?.ringkasan() ?? "-"} · neuron: ${AKUN.map((a) => `${a.nama} ±${Math.round(a.nyata + a.kini)}/${a.batas}`).join(", ")} · ${Math.round((Date.now() - t0) / 60000)} menit`);
 }
 
 await (ARG.has("--uji") ? uji() : jalan());
