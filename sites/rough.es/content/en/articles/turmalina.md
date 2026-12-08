@@ -2,6 +2,8 @@
 slug: tourmaline-the-gem-of-all-colors-from-rubellite-to-paraiba
 title: "Tourmaline: the gem of all colors, from rubellite to Paraíba"
 description: What is tourmaline, why does it have so many colors, varieties such as rubellite, indicolite, watermelon and Paraíba, its electrical properties, treatments, imitations and how to choose and care…
+image: /img/turmalina.webp
+imageAlt: "Tourmaline: the gem of all colors, from rubellite to Paraíba"
 ---
 No other gemstone offers a palette like that of tourmaline. There are red, pink, green, blue, yellow, brown, black and colorless; There are some with two or three colors in the same glass, like a slice of watermelon, and there are some with an electric greenish blue that seems illuminated from within. This variety has meant that for centuries it was confused with other stones, from ruby ​​to emerald, and it is still one of the favorite gems of designers and collectors today.
 

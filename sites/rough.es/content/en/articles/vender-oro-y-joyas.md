@@ -2,6 +2,8 @@
 slug: sell-gold-and-jewelry-in-spain-how-the-price-is-calculated-where-to
 title: "Sell gold and jewelry in Spain: how the price is calculated, where to sell and how to avoid abuse"
 description: "How to sell gold and jewelry judiciously: how what they pay you is calculated, what tests are done, why they ask for your DNI, when a jeweler or an auction is appropriate, what happens with the…"
+image: /img/vender-oro-y-joyas.webp
+imageAlt: "Sell gold and jewelry in Spain: how the price is calculated, where to sell and how to avoid abuse"
 ---
 In almost all Spanish cities there are shop windows with “buy gold” signs and prices per gram that change every day. For many families, selling jewelry that is no longer worn is a legitimate way to obtain liquidity: broken chains, mismatched earrings, rings that no longer work, or heirlooms that no one will take. But selling well requires knowing what is being sold, how the price is calculated and what alternatives exist, because the difference between the first offer and the best can be considerable, and because some pieces are worth much more whole than cast.
 

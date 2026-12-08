@@ -2,6 +2,8 @@
 slug: gava-variscite-the-green-stone-from-exceptional-neolithic-mines
 title: "Gavà Variscite: the green stone from exceptional Neolithic mines"
 description: What is variscite, why the Neolithic mines of Gavà are exceptional, how it was mined and made into beads, how it differs from turquoise and how to care for a piece.
+image: /img/variscita-de-gava.webp
+imageAlt: "Gavà Variscite: the green stone from exceptional Neolithic mines"
 ---
 About six thousand years ago, in some hills of Baix Llobregat, a few kilometers from where the metropolitan area of ​​Barcelona extends today, Neolithic communities dug wells and galleries with stone tools to reach green veins. That mineral, variscite, was later converted into beads and pendants that circulated hundreds of kilometers. The Gavà mines are today one of the most important prehistoric mining complexes in Europe and a place where the history of gems and the history of humanity come together.
 

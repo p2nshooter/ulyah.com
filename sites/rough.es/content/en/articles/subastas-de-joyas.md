@@ -2,6 +2,8 @@
 slug: jewelry-auctions-in-spain-how-to-bid-how-much-a-lot-really-costs-and
 title: "Jewelry auctions in Spain: how to bid, how much a lot really costs and how to sell at auction"
 description: "How jewelry auctions work: catalog, estimate, starting price, buyer's commission, VAT, condition reports, in-room and online bidding, export and how to sell a piece."
+image: /img/subastas-de-joyas.webp
+imageAlt: "Jewelry auctions in Spain: how to bid, how much a lot really costs and how to sell at auction"
 ---
 Auctions are one of the most interesting places to buy jewelry: vintage pieces that are no longer made, jewelry signed by great houses, important stones with lab reports and, from time to time, real bargains. They are also a good channel to sell pieces with value beyond metal. But they have their own rules, a particular vocabulary and costs that are not always seen in the hammer figure. Those who bid without knowing them may end up paying much more than they thought, or buying a piece with defects that they will not be able to return.
 

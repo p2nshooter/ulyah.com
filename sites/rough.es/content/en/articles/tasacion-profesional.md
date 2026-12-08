@@ -2,6 +2,8 @@
 slug: professional-jewelry-appraisal-in-spain-when-you-need-it-how-it-is
 title: "Professional jewelry appraisal in Spain: when you need it, how it is done and how to read the report"
 description: When to order a jewelry appraisal, who can do it, what happens during the visit, what documents to bring, how antique watches and pieces are appraised, and how to spot unreliable appraisals.
+image: /img/tasacion-profesional.webp
+imageAlt: "Professional jewelry appraisal in Spain: when you need it, how it is done and how to read the report"
 ---
 Almost everyone has some piece of jewelry whose value they don't know: an inherited ring, a watch that belonged to their father, a necklace given as a gift decades ago, or a batch of antique pieces at the bottom of a drawer. As long as no one needs to know how much they are worth, the doubt doesn't matter. But there comes a time when it does matter: when taking out insurance, when distributing an inheritance, in a divorce, when thinking about selling or when an insurer asks to justify what has been lost. Then something more than an opinion is needed: a professional appraisal.
 
