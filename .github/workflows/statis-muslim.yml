@@ -75,7 +75,7 @@ jobs:
           node-version: 22
       - name: Copy kept from the last run
         if: steps.pilih.outputs.jalan == 'ya'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .cermin/${{ matrix.domain }}
           key: cermin-${{ matrix.domain }}-${{ github.run_id }}
@@ -108,7 +108,7 @@ jobs:
 
       - name: Keep the copy for the next run
         if: always() && steps.cermin.outcome != 'skipped' && steps.pilih.outputs.jalan == 'ya'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: .cermin/${{ matrix.domain }}
           key: cermin-${{ matrix.domain }}-${{ github.run_id }}
