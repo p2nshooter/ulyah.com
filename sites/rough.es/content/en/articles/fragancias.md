@@ -2,6 +2,8 @@
 slug: male-fragrances-concentrations-olfactory-families-how-to-choose-a
 title: "Male fragrances: concentrations, olfactory families, how to choose a perfume and how to wear it"
 description: "Perfume guide: cologne, eau de toilette and eau de parfum, notes and olfactory families, how to try and choose, how to apply and store it, allergies and how to avoid fakes."
+image: /img/fragancias.webp
+imageAlt: "Male fragrances: concentrations, olfactory families, how to choose a perfume and how to wear it"
 ---
 A perfume is the last thing you put on and often the first thing others notice. In Spain, furthermore, cologne has been part of daily life since childhood: squirting fresh cologne after a shower is a deep-rooted custom in many families. Choosing your own fragrance, however, can be disconcerting. Perfume stores offer hundreds of bottles, the names of the concentrations are confusing and what smells wonderful on a strip of paper can be very different on the skin an hour later.
 

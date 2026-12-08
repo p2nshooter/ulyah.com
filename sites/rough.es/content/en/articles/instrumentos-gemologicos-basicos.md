@@ -2,6 +2,8 @@
 slug: basic-gemological-instruments-what-the-magnifying-glass-refractometer
 title: "Basic gemological instruments: what the magnifying glass, refractometer or polariscope check"
 description: What are the 10x magnifying glass, refractometer, polariscope, dichroscope, spectroscope, ultraviolet light and balance used for, and what can only be checked in a laboratory?
+image: /img/instrumentos-gemologicos-basicos.webp
+imageAlt: "Basic gemological instruments: what the magnifying glass, refractometer or polariscope check"
 ---
 A red stone can be a ruby, spinel, garnet, tourmaline, synthetic ruby ​​or a piece of glass. At first glance, even a trained eye can doubt. That is why gemology relies on instruments: relatively simple devices that measure how light behaves when passing through a stone, how much it weighs in relation to its volume or what is hidden inside. With them, a gemologist can identify most gems in a few minutes, without damaging them.
 

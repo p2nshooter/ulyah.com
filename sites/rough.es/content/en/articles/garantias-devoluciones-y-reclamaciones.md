@@ -2,6 +2,8 @@
 slug: guarantees-returns-and-claims-when-buying-jewelry-in-spain-what-the
 title: "Guarantees, returns and claims when buying jewelry in Spain: what the law says and how to claim"
 description: "What the three-year legal warranty covers, what a lack of conformity is, when there is a right of withdrawal, what happens with the stores' exchange policies and how to complain step by step."
+image: /img/garantias-devoluciones-y-reclamaciones.webp
+imageAlt: "Guarantees, returns and claims when buying jewelry in Spain: what the law says and how to claim"
 ---
 A clasp that breaks after a few weeks, a stone that falls out of the setting, a bath that disappears in a month, a ring that turns out not to be of the correct quality or a jewelery purchased online that does not look like the one in the photos. These are common problems, and many people do not know if they have the right to something, who to complain to or how to do it. Spanish consumer legislation offers fairly solid protection, but it is worth knowing its rules, because not everything that is usually taken for granted is true: for example, there is no general right to return a piece of jewelry purchased in a physical store just because you no longer like it.
 

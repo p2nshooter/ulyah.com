@@ -2,6 +2,8 @@
 slug: fluorite-from-asturias-colors-classic-mines-and-how-to-care-for-one
 title: "Fluorite from Asturias: colors, classic mines and how to care for one of the most beautiful minerals in Spain"
 description: "Why Asturias is a land of fluorite: purple and yellow cubes, zoning and fluorescence, classic mines, industrial uses, how to choose a good specimen and how to protect it from shocks and light."
+image: /img/fluorita-de-asturias.webp
+imageAlt: "Fluorite from Asturias: colors, classic mines and how to care for one of the most beautiful minerals in Spain"
 ---
 If a mineral had to be chosen to represent the mineral wealth of northern Spain, many collectors would choose Asturian fluorite. Its transparent cubes, deep purple or honey yellow, often perched on white barite or calcite, are recognized in the showcases of the world's great museums. Behind that beauty there is a very specific mining history: for decades, Asturias was one of the main fluorite producing districts in Europe, and the mines that supplied the chemical and steel industry left, in the process, some of the best specimens of the species.
 

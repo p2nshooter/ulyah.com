@@ -3,6 +3,8 @@ title: "Fragancias masculinas: concentraciones, familias olfativas, cómo elegir
 description: "Guía de perfumes: colonia, eau de toilette y eau de parfum, notas y familias olfativas, cómo probar y elegir, cómo aplicarlo y conservarlo, alergias y cómo evitar falsificaciones."
 category: cuidado-personal
 date: 2026-10-12
+image: /img/fragancias.webp
+imageAlt: "Fragancias masculinas: concentraciones, familias olfativas, cómo elegir un perfume y cómo llevarlo"
 ---
 Un perfume es lo último que uno se pone y, a menudo, lo primero que perciben los demás. En España, además, la colonia forma parte de la vida cotidiana desde la infancia: el chorro de colonia fresca después de la ducha es una costumbre muy arraigada en muchas familias. Elegir una fragancia propia, sin embargo, puede resultar desconcertante. Las perfumerías ofrecen cientos de frascos, los nombres de las concentraciones confunden y lo que huele maravilloso en una tira de papel puede resultar muy distinto sobre la piel una hora después.
 

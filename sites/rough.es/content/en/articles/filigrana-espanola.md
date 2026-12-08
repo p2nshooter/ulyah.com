@@ -2,6 +2,8 @@
 slug: spanish-filigree-from-the-silverware-of-cordoba-to-the-charro-button
 title: "Spanish filigree: from the silverware of Córdoba to the charro button of Salamanca"
 description: What is filigree, how silver and gold thread is worked, the traditions of Córdoba and Salamanca with the charro button, how to distinguish a handmade piece and how to care for it.
+image: /img/filigrana-espanola.webp
+imageAlt: "Spanish filigree: from the silverware of Córdoba to the charro button of Salamanca"
 ---
 Few jewelry techniques require as much patience as filigree. With silver or gold threads thinner than a hair, twisted, flattened and folded one by one, the goldsmith builds metallic lace that seems impossible: rosettes, spirals, flowers and stars full of air and light. In Spain, filigree has ancient roots and two undisputed capitals: Córdoba, heir to a long silver tradition, and Salamanca, whose charro button has become a symbol of the city and one of the most recognizable traditional jewels in the country.
 

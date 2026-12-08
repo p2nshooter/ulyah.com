@@ -2,6 +2,8 @@
 slug: garnets-from-almandine-to-tsavorite-and-the-volcanic-garnets-of-nijar
 title: "Garnets: from almandine to tsavorite, and the volcanic garnets of Níjar"
 description: "Guide to garnets: species and varieties from red to green, Hoyazo de Níjar garnets, their role in Visigothic jewelry, imitations, and how to choose and care for them."
+image: /img/granates.webp
+imageAlt: "Garnets: from almandine to tsavorite, and the volcanic garnets of Níjar"
 ---
 For many people, garnet is a dark red stone, somewhat old-fashioned, typical of grandmother's brooches. It is a very unfair image. Garnets are a family of minerals with a stunning range of colors, from wine red to tangerine orange, emerald green to raspberry pink, and include some of the brightest and rarest gemstones in existence. They are almost never treated, they are resistant and have a history in jewelry that goes back thousands of years, with a very prominent chapter in the Iberian Peninsula.
 

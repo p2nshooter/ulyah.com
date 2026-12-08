@@ -2,6 +2,8 @@
 slug: lost-wax-casting-how-a-jewel-is-made-from-the-wax-model-to-the
 title: "Lost wax casting: how a jewel is made from the wax model to the polishing"
 description: "How microcasting works in jewelry: wax model or 3D printing, tree, coating, calcination, casting and finishing, what defects appear and how to recognize a well-cast piece."
+image: /img/fundicion-a-la-cera-perdida.webp
+imageAlt: "Lost wax casting: how a jewel is made from the wax model to the polishing"
 ---
 Many of the rings, pendants and earrings sold today began as a piece of wax. A jeweler carved it by hand, or a computer designed it and a printer made it in resin; Then, that piece was wrapped in refractory material, made to disappear with heat, and molten metal was poured into the gap it left. It is the lost wax technique, one of the oldest in metallurgy, which was used thousands of years ago and which today, with modern equipment, continues to be the basis of jewelry throughout the world.
 

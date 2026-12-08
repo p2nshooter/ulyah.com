@@ -2,6 +2,8 @@
 slug: machine-faceting-and-diagrams-how-a-gem-s-facets-are-cut-accurately
 title: "Machine Faceting and Diagrams: How a Gem's Facets are Cut Accurately"
 description: How a faceting machine works, what the diagrams indicate, why angles and meeting points matter, the pavilion to crown process, and the mistakes that dull a gem.
+image: /img/facetado-maquina-y-diagramas.webp
+imageAlt: "Machine Faceting and Diagrams: How a Gem's Facets are Cut Accurately"
 ---
 A faceted gem is, at its core, a small optical instrument. Each facet is cut at a calculated angle and orientation so that light entering through the top bounces back inside and back out to the viewer's eye. If the angles are correct, the stone shines; If they are not, the light escapes through the bottom and the gem looks dull, with a transparent window in the center or dark areas that no amount of polishing can fix.
 
