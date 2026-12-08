@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Deutscher Mieterbund: Weihnachtsdekoration – was Mieter dürfen | https://mieterbund.de/aktuelles/meldungen/weihnachtsdekoration/
   - Deutscher Mieterbund: Unwirksame Schönheitsreparaturklausel | https://mieterbund.de/aktuelles/meldungen/bgh/unverstaendlich-unwirksame-schoenheitsreparaturklausel-verursacht-mehrkosten-fuer-mieter/
+image: /img/bilder-aufhaengen-ohne-bohren.webp
+imageAlt: "Bilder aufhängen ohne Bohren: Klebestreifen, Bilderleisten, Nägel und mehr"
 ---
 Nicht jeder hat eine Bohrmaschine, nicht jeder Vermieter sieht viele Löcher gern, und in manchen Wohnungen sind die Wände so hart, dass jedes Bild zum Kraftakt wird. Zum Glück gibt es viele Möglichkeiten, Bilder, Poster und sogar leichte Spiegel ohne Bohren aufzuhängen. Jede Methode hat ihre Grenzen, und nicht jede hält auf jeder Wand.
 

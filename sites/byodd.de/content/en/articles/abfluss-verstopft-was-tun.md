@@ -2,6 +2,8 @@
 slug: drain-clogged-what-to-do-home-remedies-plunger-siphon-and-spiral
 title: "Drain clogged: what to do? Home remedies, plunger, siphon and spiral"
 description: How to clear clogged drains in sinks, showers, bathtubs and kitchens without aggressive chemicals, clean the siphon, use a pipe cleaning cable and prevent blockages.
+image: /img/abfluss-verstopft-was-tun.webp
+imageAlt: "Drain clogged: what to do? Home remedies, plunger, siphon and spiral"
 ---
 The water in the sink is draining more and more slowly, it is ankle deep in the shower, and an unpleasant smell comes from the kitchen drain: clogged drains are one of the most common household annoyances. In most cases, the problem can be solved in a few minutes and without a drain cleaning service if you follow the correct sequence.
 

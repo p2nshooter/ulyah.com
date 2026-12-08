@@ -2,6 +2,8 @@
 slug: adjusting-windows-to-prevent-drafts-fittings-seals-and-summer-winter
 title: "Adjusting windows to prevent drafts: fittings, seals and summer-winter position"
 description: How to adjust the contact pressure on tilt-and-turn windows, check and replace seals, care for fittings and adjust a hanging window to prevent drafts.
+image: /img/fenster-einstellen-zugluft.webp
+imageAlt: "Adjusting windows to prevent drafts: fittings, seals and summer-winter position"
 ---
 Cold drafts at the window, fogged up corners, a whistling sound in the wind or a window sash that requires force to close: many of these problems have to do with poorly adjusted fittings or old seals, not a defective window. Modern tilt and turn windows can be adjusted in just a few minutes using an Allen key. This saves heating costs and increases living comfort.
 

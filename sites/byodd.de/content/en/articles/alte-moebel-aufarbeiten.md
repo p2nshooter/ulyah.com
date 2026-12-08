@@ -2,6 +2,8 @@
 slug: refurbish-old-furniture-chest-of-drawers-cupboards-and-chairs-step-by
 title: "Refurbish old furniture: chest of drawers, cupboards and chairs step by step"
 description: How to assess, clean, repair, sand or sand, repaint or oil an old piece of furniture and modernize it with new handles, including chalk paint and varnishing.
+image: /img/alte-moebel-aufarbeiten.webp
+imageAlt: "Refurbish old furniture: chest of drawers, cupboards and chairs step by step"
 ---
 The chest of drawers from the flea market, the cupboard from your grandparents' household, the kitchen chair from the bulky waste: old furniture is often made of solid wood, solidly glued and has a story. With a little work, they become favorite pieces that fit your home better than any new chipboard furniture. In addition, refinishing is sustainable and inexpensive.
 

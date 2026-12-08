@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Deutscher Mieterbund: Weihnachtsdekoration – was Mieter dürfen | https://mieterbund.de/aktuelles/meldungen/weihnachtsdekoration/
   - Deutsches Institut für Bautechnik: Kunststoffdübel | https://www.dibt.de/de/bauprodukte/informationsportal-bauprodukte-und-bauarten/produktgruppen/bauprodukte-detail/bauprodukt/kunststoffduebel
+image: /img/bilderwand-gestalten.webp
+imageAlt: "Bilderwand gestalten: Anordnung, Abstände und Aufhängen ohne Chaos"
 ---
 Eine Bilderwand, auch Gallery Wall genannt, macht aus einer leeren Wand einen persönlichen Blickfang: Familienfotos, Kunstdrucke, Postkarten, kleine Spiegel und Erinnerungsstücke erzählen gemeinsam eine Geschichte. Gleichzeitig ist sie eines der Projekte, bei denen am meisten schiefgehen kann: Bilder hängen zu hoch, die Abstände sind ungleich, die Anordnung wirkt zufällig, und am Ende ist die Wand voller überflüssiger Löcher.
 

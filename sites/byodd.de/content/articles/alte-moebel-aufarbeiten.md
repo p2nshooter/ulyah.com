@@ -9,6 +9,8 @@ sources:
   - DGUV Information 209-044: Holzstaub (PDF) | https://publikationen.dguv.de/widgets/pdf/download/article/496
   - Umweltbundesamt: Lösemittelarme Lacke | https://www.umweltbundesamt.de/themen/wirtschaft-konsum/produkte/bauprodukte/studien-zur-messung-bewertung-von-schadstoffen/loesemittelarme-lacke
   - Blauer Engel: Lacke und Lasuren | https://www.blauer-engel.de/de/produktwelt/lacke-und-lasuren
+image: /img/alte-moebel-aufarbeiten.webp
+imageAlt: "Alte Möbel aufarbeiten: Kommode, Schrank und Stuhl Schritt für Schritt"
 ---
 Die Kommode vom Flohmarkt, der Schrank aus dem Haushalt der Großeltern, der Küchenstuhl aus dem Sperrmüll: Alte Möbel sind oft aus massivem Holz gebaut, solide verleimt und haben eine Geschichte. Mit etwas Arbeit werden sie zu Lieblingsstücken, die besser zur eigenen Wohnung passen als jedes neue Möbel aus der Spanplatte. Außerdem ist Aufarbeiten nachhaltig und günstig.
 

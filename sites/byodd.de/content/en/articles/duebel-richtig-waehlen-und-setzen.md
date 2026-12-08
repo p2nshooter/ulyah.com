@@ -2,6 +2,8 @@
 slug: choose-and-place-dowels-correctly-which-dowel-holds-in-which-wall
 title: "Choose and place dowels correctly: Which dowel holds in which wall?"
 description: Overview of universal dowels, expansion dowels, cavity dowels, aerated concrete dowels and injection mortar, with the appropriate screw, drilling depth and tips for heavy loads.
+image: /img/duebel-richtig-waehlen-und-setzen.webp
+imageAlt: "Choose and place dowels correctly: Which dowel holds in which wall?"
 ---
 The dowel is the most inconspicuous component of any wall fastening and at the same time the most important. The wrong dowel in the wrong wall causes shelves to collapse, wall cabinets to tip or curtain rods to slowly move out of the ceiling. With a little basic knowledge about wall building materials and types of dowels, almost anything you want to fix in your home will hold.
 

@@ -2,6 +2,8 @@
 slug: hang-pictures-without-drilling-adhesive-strips-picture-strips-nails
 title: "Hang pictures without drilling: adhesive strips, picture strips, nails and more"
 description: What methods there are to hang pictures and mirrors without a drill, how much weight they carry, what walls they hold on and how to avoid leaving residue when you remove them.
+image: /img/bilder-aufhaengen-ohne-bohren.webp
+imageAlt: "Hang pictures without drilling: adhesive strips, picture strips, nails and more"
 ---
 Not everyone has a drill, not every landlord likes to see lots of holes, and in some apartments the walls are so hard that every picture becomes an effort. Luckily, there are many ways to hang pictures, posters and even lightweight mirrors without drilling. Every method has its limitations, and not every method works on every wall.
 

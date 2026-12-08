@@ -2,6 +2,8 @@
 slug: buy-a-cordless-screwdriver-and-use-it-correctly-torque-bits-battery
 title: "Buy a cordless screwdriver and use it correctly: torque, bits, battery"
 description: What is important when buying a cordless screwdriver, what volts, Newton meters and gears mean, how to use the torque clutch and bits correctly and how long the battery lasts.
+image: /img/akkuschrauber-kaufen-und-benutzen.webp
+imageAlt: "Buy a cordless screwdriver and use it correctly: torque, bits, battery"
 ---
 The cordless screwdriver is the tool that is used in almost every DIY project: assembling furniture, screwing on shelves, adjusting hinges, drilling holes in wood and metal, loosening screws that won't move by hand. If you select and use it correctly, you will work faster, cleaner and protect screws, material and your wrist. Anyone who misses the point will be annoyed by slipping bits, frayed screw heads and batteries that fail after two years.
 

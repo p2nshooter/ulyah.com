@@ -2,6 +2,8 @@
 slug: descale-or-change-the-shower-head-and-aerator-this-is-how-to-do-it
 title: "Descale or change the shower head and aerator: this is how to do it correctly"
 description: How to remove limescale from shower heads, aerators and aerators, which products are suitable for chrome and plastic, how to replace parts and save energy with water-saving models.
+image: /img/duschkopf-und-perlator-entkalken.webp
+imageAlt: "Descale or change the shower head and aerator: this is how to do it correctly"
 ---
 If the shower jet sprays in all directions or only trickles thinly and the faucet sprays to the side, limescale is usually the cause. In many regions of Germany, the tap water is hard and limescale builds up in the fine openings of shower heads and aerators. This is annoying, but quickly fixed. If you have the opportunity, you can switch to economical models and thus save water and energy for hot water.
 

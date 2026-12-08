@@ -2,6 +2,8 @@
 slug: design-a-picture-wall-arrangement-spacing-and-hanging-without-chaos
 title: "Design a picture wall: arrangement, spacing and hanging without chaos"
 description: How to plan a harmonious picture wall, choose frames and motifs, test the arrangement with paper templates, determine distances and hang all pictures cleanly and straight.
+image: /img/bilderwand-gestalten.webp
+imageAlt: "Design a picture wall: arrangement, spacing and hanging without chaos"
 ---
 A picture wall, also known as a gallery wall, turns an empty wall into a personal eye-catcher: family photos, art prints, postcards, small mirrors and mementos tell a story together. At the same time, it is one of the projects with the most potential to go wrong: pictures hang too high, the spacing is uneven, the arrangement seems random, and in the end the wall is full of unnecessary holes.
 
