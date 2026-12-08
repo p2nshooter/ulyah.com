@@ -2,6 +2,8 @@
 slug: bleeding-radiators-when-is-it-necessary-and-how-to-do-it-step-by-step
 title: "Bleeding radiators: When is it necessary and how to do it step by step"
 description: How you can recognize air in the radiator, how to bleed it with the bleed key, check the system pressure and top up water and what applies to underfloor heating and rental apartments.
+image: /img/heizkoerper-entlueften.webp
+imageAlt: "Bleeding radiators: When is it necessary and how to do it step by step"
 ---
 The top of the radiator remains cold even though the thermostat is turned up, there is a gurgling and hissing noise in the pipes, or individual rooms no longer get really warm: these are typical signs of air in the heating system. Air collects at the highest points of the radiators and prevents warm water from reaching the entire area. This costs warmth, comfort and energy.
 

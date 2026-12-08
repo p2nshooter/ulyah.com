@@ -2,6 +2,8 @@
 slug: painting-or-sticking-on-old-tiles-refresh-the-bathroom-and-kitchen
 title: "Painting or sticking on old tiles: Refresh the bathroom and kitchen without chiseling"
 description: When tile paint, tile foil, tile stickers or wall panels make sense, how to prepare and paint tiles correctly, what applies to splash water areas and what tenants need to consider.
+image: /img/fliesen-streichen-oder-bekleben.webp
+imageAlt: "Painting or sticking on old tiles: Refresh the bathroom and kitchen without chiseling"
 ---
 Brown floral tiles from the seventies, mint green bathroom tiles from the nineties or a kitchen mirror that no longer fits the new style: knocking out old tiles is loud, dusty, expensive and usually out of the question in rented apartments. Fortunately, there are alternatives that can be used to visually renew tiles without removing them: tile paint, tile foil, tile stickers and wall panels.
 

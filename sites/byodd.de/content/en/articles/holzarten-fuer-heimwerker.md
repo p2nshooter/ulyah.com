@@ -2,6 +2,8 @@
 slug: types-of-wood-for-do-it-yourselfers-pine-spruce-beech-oak-multiplex
 title: "Types of wood for do-it-yourselfers: pine, spruce, beech, oak, multiplex and co."
 description: Which solid woods and wood-based materials are suitable for shelves, furniture, worktops and outdoor projects, how they can be processed, what they cost and what you should pay attention to when…
+image: /img/holzarten-fuer-heimwerker.webp
+imageAlt: "Types of wood for do-it-yourselfers: pine, spruce, beech, oak, multiplex and co."
 ---
 Anyone standing in front of the wooden shelf in the hardware store is spoiled for choice: pine, spruce, beech, oak, glued wood, chipboard, MDF, multiplex, OSB. Each material has its strengths, weaknesses and price. The right choice determines whether a shelf will bend, whether a table top will become stained or whether garden furniture will rot after two winters.
 

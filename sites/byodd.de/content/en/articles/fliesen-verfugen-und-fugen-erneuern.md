@@ -2,6 +2,8 @@
 slug: renew-and-grout-tile-joints-remove-old-joints-re-grease
 title: "Renew and grout tile joints: remove old joints, re-grease"
 description: When joints need to be renewed, which grout is suitable, how to scrape out old joints, re-grout, distinguish silicone joints from mortar joints and keep joints clean.
+image: /img/fliesen-verfugen-und-fugen-erneuern.webp
+imageAlt: "Renew and grout tile joints: remove old joints, re-grease"
 ---
 Tiles often last for decades, but their joints do not. They turn gray or black, crumble, become saturated with moisture or crack. A bathroom with dark, washed-out grout lines appears unkempt, even if the tiles themselves are still in perfect condition. The good news: Renewing joints is a manageable job that makes the bathroom or kitchen look almost new without having to knock off a single tile.
 

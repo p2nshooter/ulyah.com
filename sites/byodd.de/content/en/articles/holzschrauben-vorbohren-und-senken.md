@@ -2,6 +2,8 @@
 slug: use-wood-screws-correctly-pre-drill-countersink-length-and-head-shape
 title: "Use wood screws correctly: pre-drill, countersink, length and head shape"
 description: Which wood screw is suitable for what, when and how to pre-drill, how countersinking works, which screw length is suitable and how to repair torn screw holes.
+image: /img/holzschrauben-vorbohren-und-senken.webp
+imageAlt: "Use wood screws correctly: pre-drill, countersink, length and head shape"
 ---
 Screws seem to be the simplest connection in wood construction: attach, screw in, done. In practice, boards split at the edge, screw heads stick out or sink too deep, screws tear out of chipboard or don't hold because they are too short. With a little basic knowledge of screw types, pre-drilling and countersinking, wood connections can be made cleanly and permanently.
 

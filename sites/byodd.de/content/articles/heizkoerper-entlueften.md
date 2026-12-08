@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Verbraucherzentrale: Heizung – 10 einfache Tipps zum Heizkosten sparen | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
   - co2online: Die häufigsten Heizungsprobleme und ihre Lösungen | https://www.co2online.de/modernisieren-und-bauen/heizung/heizungsprobleme-loesungen/
+image: /img/heizkoerper-entlueften.webp
+imageAlt: "Heizkörper entlüften: Wann es nötig ist und wie es Schritt für Schritt geht"
 ---
 Der Heizkörper bleibt oben kalt, obwohl das Thermostat aufgedreht ist, es gluckert und rauscht in den Rohren, oder einzelne Räume werden nicht mehr richtig warm: Das sind typische Anzeichen für Luft im Heizsystem. Luft sammelt sich an den höchsten Stellen der Heizkörper und verhindert, dass warmes Wasser die ganze Fläche erreicht. Das kostet Wärme, Komfort und Energie.
 

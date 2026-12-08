@@ -2,6 +2,8 @@
 slug: oil-wax-or-varnish-wood-surfaces-for-furniture-tables-and-floors
 title: Oil, wax or varnish wood? Surfaces for furniture, tables and floors
 description: Differences between oil, hard wax oil, wax, glaze and varnish, which treatment is suitable for which piece of furniture, how to apply it step by step and how to care for wooden surfaces.
+image: /img/holz-oelen-wachsen-lackieren.webp
+imageAlt: "Oil, wax or varnish wood? Surfaces for furniture, tables and floors"
 ---
 Raw wood is beautiful, but sensitive: it absorbs stains, turns gray, swells when exposed to moisture and quickly becomes scratched. A surface treatment protects the wood and at the same time determines how it looks and feels. An oiled dining table looks warm and natural, a lacquered children's table is particularly robust, and a waxed shelf has a silky shine.
 

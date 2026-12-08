@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Blauer Engel: Lacke und Lasuren | https://www.blauer-engel.de/de/produktwelt/lacke-und-lasuren
   - Umweltbundesamt: Lösemittelarme Lacke | https://www.umweltbundesamt.de/themen/wirtschaft-konsum/produkte/bauprodukte/studien-zur-messung-bewertung-von-schadstoffen/loesemittelarme-lacke
+image: /img/holz-oelen-wachsen-lackieren.webp
+imageAlt: "Holz ölen, wachsen oder lackieren? Oberflächen für Möbel, Tische und Böden"
 ---
 Rohes Holz ist schön, aber empfindlich: Es nimmt Flecken auf, vergraut, quillt bei Feuchtigkeit und bekommt schnell Kratzer. Eine Oberflächenbehandlung schützt das Holz und bestimmt gleichzeitig, wie es aussieht und sich anfühlt. Ein geölter Esstisch wirkt warm und natürlich, ein lackierter Kindertisch ist besonders robust, ein gewachstes Regal hat einen seidigen Glanz.
 

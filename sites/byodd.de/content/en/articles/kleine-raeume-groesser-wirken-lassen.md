@@ -2,6 +2,8 @@
 slug: make-small-rooms-appear-larger-color-light-furniture-and-storage-space
 title: "Make small rooms appear larger: color, light, furniture and storage space"
 description: "Practical tricks that make small rooms, studios and hallways look larger, brighter and tidier: from wall color and mirrors to choice of furniture and storage space to curtains and lighting."
+image: /img/kleine-raeume-groesser-wirken-lassen.webp
+imageAlt: "Make small rooms appear larger: color, light, furniture and storage space"
 ---
 A 12 square meter bedroom, a narrow hallway, a one-room apartment where living, working and sleeping come together: small rooms are the norm in many cities. You cannot increase their area, but you can increase their effect. With color, light, the right choice of furniture and clever storage space, small rooms appear more open, brighter and calmer.
 

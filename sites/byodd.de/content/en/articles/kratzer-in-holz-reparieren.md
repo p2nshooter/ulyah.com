@@ -2,6 +2,8 @@
 slug: repair-scratches-dents-and-water-stains-in-wood
 title: Repair scratches, dents and water stains in wood
 description: How to discreetly repair superficial scratches, deep nicks, dents and white or dark water stains in oiled, waxed and varnished wooden furniture and floors.
+image: /img/kratzer-in-holz-reparieren.webp
+imageAlt: "Repair scratches, dents and water stains in wood"
 ---
 Wooden furniture lives with its owners: a bunch of keys leaves a scratch on the dining table, a toy car leaves a dent in the parquet, a forgotten glass leaves a white ring on the dresser. Many of these marks can be repaired with home remedies and a few tools so that they are hardly visible anymore. It is crucial to correctly assess the type of damage and the surface of the wood.
 

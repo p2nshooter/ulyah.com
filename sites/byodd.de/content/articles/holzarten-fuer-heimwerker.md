@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - DGUV Information 209-044: Holzstaub (PDF) | https://publikationen.dguv.de/widgets/pdf/download/article/496
   - Blauer Engel: Lacke und Lasuren | https://www.blauer-engel.de/de/produktwelt/lacke-und-lasuren
+image: /img/holzarten-fuer-heimwerker.webp
+imageAlt: "Holzarten für Heimwerker: Kiefer, Fichte, Buche, Eiche, Multiplex und Co."
 ---
 Wer im Baumarkt vor dem Holzregal steht, hat die Qual der Wahl: Kiefer, Fichte, Buche, Eiche, Leimholz, Spanplatte, MDF, Multiplex, OSB. Jedes Material hat seine Stärken, Schwächen und seinen Preis. Die richtige Wahl entscheidet darüber, ob ein Regal sich durchbiegt, ob eine Tischplatte Flecken bekommt oder ob ein Gartenmöbel nach zwei Wintern verrottet.
 
