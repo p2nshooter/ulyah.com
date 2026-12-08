@@ -1,0 +1,46 @@
+name: Periksa worker web situs muslim (error & versi)
+
+# Owner, 8 Dec 2026: the five Muslim sites answer 500. This reads the real exception of each web worker with
+# `wrangler tail` (exception name and message only, nothing secret) and lists its recent versions, so the cause is known
+# before anything is rolled back. It changes nothing.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/kitab-hadits-ipfs-nspdjz]
+    paths: ['.github/workflows/periksa-web-muslim.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  periksa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        worker: [ulyah-web, onefaith-web]
+    env:
+      CLOUDFLARE_API_KEY: ${{ secrets.CF_LAMA_API_KEY || secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CF_LAMA_EMAIL || secrets.CLOUDFLARE_EMAIL }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER_SEND_METRICS: 'false'
+      W: ${{ matrix.worker }}
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Versions
+        continue-on-error: true
+        run: npx -y wrangler@4 deployments list --name "$W" 2>&1 | grep -E "Created|Version\(s\)|\(100%\)|Message|Source" | tail -24
+      - name: Exception while visiting the site
+        continue-on-error: true
+        run: |
+          (timeout 60 npx -y wrangler@4 tail "$W" --format json > tail.json 2> tail.err &)
+          sleep 25
+          for p in / /ads.txt /quran; do curl -s -o /dev/null -w "$p %{http_code}\n" "https://$W.axto.workers.dev$p"; sleep 2; done
+          sleep 30
+          # name and message only, cut short; nothing that looks like a key is printed
+          jq -r 'select(.event) | "\(.outcome) \(.event.request.url // "" | sub("https://[^/]+";"")) :: \((.exceptions // []) | map("\(.name): \(.message)") | join(" | ")) :: \((.logs // []) | map(.message | tostring) | join(" ") )"' tail.json 2>/dev/null \
+            | sed -E 's/[A-Za-z0-9_-]{32,}/[…]/g' | cut -c1-600 | head -20
+          echo "tail stderr:"; sed -E 's/[A-Za-z0-9_-]{32,}/[…]/g' tail.err | grep -v "^\s*$" | head -8
