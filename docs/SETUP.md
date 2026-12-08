@@ -42,8 +42,8 @@ pre-create them or find their IDs.
 
 | Secret | Required? | What it is |
 |---|---|---|
-| `ADMIN_BOOTSTRAP_EMAIL` | **Yes** | `alghoniy2026@gmail.com` — used **once** to create the first row in `admin_users` on first login. After that, the database is the source of truth; change the email/password anytime from Portal Admin → Account (never hardcoded). |
-| `ADMIN_BOOTSTRAP_PASSWORD` | **Yes** | `ulyahM1980` — same one-time bootstrap behavior as above. |
+| `ADMIN_BOOTSTRAP_EMAIL` | **Yes** | The owner's admin email — used **once** to create the first row in `admin_users` on first login. After that, the database is the source of truth; change the email/password from the admin portal. The value lives only in the secret, never in this repository. |
+| `ADMIN_BOOTSTRAP_PASSWORD` | **Yes** | A strong one-time password — same one-time bootstrap behavior as above. The value lives only in the secret, never in this repository. |
 | `KEY_ENCRYPTION_SECRET` | No — **auto-generated** | Base64 32 bytes, encrypts every donated AI/GPU API key at rest (AES-256-GCM). If you don't set it, the deploy workflow generates it once (`openssl rand -base64 32`) and stores it **only** as a Cloudflare Worker secret, then reuses that value on every later deploy. Set it in GitHub Secrets only if you want your own copy for disaster recovery — losing it just means donated keys must be re-donated. |
 | `ADMIN_SESSION_SECRET` | No — **auto-generated** | Random string reserved for session hardening; same auto-generation behavior as above. |
 
