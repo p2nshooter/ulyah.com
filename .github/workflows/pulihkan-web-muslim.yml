@@ -1,0 +1,52 @@
+name: Pulihkan worker web situs muslim (kembali ke versi yang hidup)
+
+# Owner, 8 Dec 2026: ulyah.com, 1fr.fr, tilawa.de, xad.es and dawa.im answered 500. The web builds of 7 Dec 22:45 and
+# 23:34 fail on every page ("Dynamic require of /.next/server/functions-config-manifest.json is not supported"). Each
+# web worker is rolled back, newest first, to the latest earlier version whose home page and ads.txt answer 200, so the
+# sites live again and the static copy (statis-muslim.yml) can be made from them.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/kitab-hadits-ipfs-nspdjz]
+    paths: ['.github/workflows/pulihkan-web-muslim.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  pulihkan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        worker: [ulyah-web, onefaith-web, tilawa-web, xad-web, dawaim-web]
+    env:
+      CLOUDFLARE_API_KEY: ${{ secrets.CF_LAMA_API_KEY || secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CF_LAMA_EMAIL || secrets.CLOUDFLARE_EMAIL }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_LAMA_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER_SEND_METRICS: 'false'
+      W: ${{ matrix.worker }}
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Roll back to the newest version that answers
+        run: |
+          set -uo pipefail
+          url="https://$W.axto.workers.dev"
+          hidup() { a=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "$url/"); b=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "$url/ads.txt"); echo "  / $a · ads.txt $b"; [ "$a" = "200" ] && [ "$b" = "200" ]; }
+          echo "now:"; if hidup; then echo "$W already answers"; exit 0; fi
+          npx -y wrangler@4 versions list --name "$W" --json > v.json 2>/dev/null || true
+          ids=$(jq -r 'sort_by(.metadata.created_on) | reverse | .[] | "\(.id) \(.metadata.created_on)"' v.json 2>/dev/null | head -25)
+          [ -n "$ids" ] || { echo "::error::$W: no versions listed"; exit 1; }
+          sekarang=$(echo "$ids" | head -1 | cut -d' ' -f1)
+          while read -r id waktu; do
+            [ "$id" = "$sekarang" ] && continue
+            echo "try $id ($waktu)"
+            if ! npx -y wrangler@4 rollback "$id" --name "$W" --message "pulihkan: versi $waktu" -y > rb.log 2>&1; then tail -3 rb.log | cut -c1-200; continue; fi
+            sleep 12
+            if hidup; then echo "### $W → $id ($waktu) answers 200" >> "$GITHUB_STEP_SUMMARY"; echo "OK $W → $id"; exit 0; fi
+          done <<< "$ids"
+          echo "::error::$W: no earlier version answers"
+          exit 1

@@ -1911,3 +1911,27 @@ jobs:
           fi
           echo "::error::api.ulyah.com health check failed after 6 attempts (HTTP $code) — check the Cloudflare dashboard (Workers > ulyah-api > Settings > Domains) and workflow logs above."
           exit 1
+
+      # Owner, 8 Dec 2026: a web build that answers 500 must never stay live (Next 16.5.0 took the five Muslim sites down
+      # overnight). Each web worker is asked for its home page and ads.txt; one that fails is put back on its previous
+      # version straight away. 429 (daily free requests spent) is not a broken build and is left alone.
+      - name: Web workers answer — otherwise roll back
+        if: always()
+        run: |
+          set -uo pipefail
+          gagal=0
+          for W in ulyah-web onefaith-web tilawa-web xad-web dawaim-web; do
+            url="https://$W.axto.workers.dev"
+            ok=0
+            for i in 1 2 3 4; do
+              a=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "$url/" || true); b=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "$url/ads.txt" || true)
+              if [ "$a" = "200" ] && [ "$b" = "200" ]; then ok=1; break; fi
+              if [ "$a" = "429" ] || [ "$b" = "429" ]; then ok=1; echo "$W: 429 (quota) — not a build fault"; break; fi
+              sleep 15
+            done
+            if [ "$ok" = "1" ]; then echo "$W answers"; continue; fi
+            echo "::error::$W answered $a (ads.txt $b) after deploy — rolling back to its previous version"
+            npx -y wrangler@4 rollback --name "$W" --message "otomatis: build baru gagal ($a)" -y > /dev/null 2>&1 && echo "$W rolled back" || echo "::error::$W rollback failed"
+            gagal=1
+          done
+          exit $gagal
