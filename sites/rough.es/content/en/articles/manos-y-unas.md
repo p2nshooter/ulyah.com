@@ -2,6 +2,8 @@
 slug: hands-and-nails-simple-men-s-care-from-hand-cream-to-correct-nail
 title: "Hands and nails: simple men's care, from hand cream to correct nail trimming"
 description: "How to care for hands and nails without complications: washing and moisturizing, protection at work and in the sun, correct cutting and filing, cuticles, feet, safe manicure and signs that should…"
+image: /img/manos-y-unas.webp
+imageAlt: "Hands and nails: simple men's care, from hand cream to correct nail trimming"
 ---
 Hands talk about us more than we think. They are seen when greeting, signing, gesturing in a meeting or pouring a drink, and unkempt nails or cracked hands can spoil the impression that a good suit leaves. Taking care of them does not require time or sophisticated products: a few minutes a week and some daily habits are enough. And, in the case of nails, doing it well also has a health dimension, because an incorrect cut or a poorly treated cuticle can end in an infection or an ingrown toenail.
 

@@ -3,6 +3,8 @@ title: "Manos y uñas: cuidado masculino sencillo, de la crema de manos al corte
 description: "Cómo cuidar manos y uñas sin complicaciones: lavado e hidratación, protección en el trabajo y al sol, corte y limado correctos, cutículas, pies, manicura segura y señales que conviene consultar."
 category: cuidado-personal
 date: 2026-10-12
+image: /img/manos-y-unas.webp
+imageAlt: "Manos y uñas: cuidado masculino sencillo, de la crema de manos al corte correcto de las uñas"
 ---
 Las manos hablan de nosotros más de lo que creemos. Se ven al saludar, al firmar, al gesticular en una reunión o al servir una copa, y unas uñas descuidadas o unas manos agrietadas pueden estropear la impresión que deja un buen traje. Cuidarlas no exige tiempo ni productos sofisticados: bastan unos minutos a la semana y algunos hábitos diarios. Y, en el caso de las uñas, hacerlo bien tiene además una dimensión de salud, porque un corte incorrecto o una cutícula mal tratada pueden acabar en una infección o en una uña encarnada.
 

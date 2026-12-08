@@ -2,6 +2,8 @@
 slug: vintage-jewelry-how-to-recognize-styles-from-georgian-to-art-deco-and
 title: "Vintage jewelry: how to recognize styles, from Georgian to art deco, and buy antique pieces wisely"
 description: Guide to the great styles of antique and vintage jewelery - Georgian, Victorian and Elizabethan, Art Nouveau, Edwardian, Art Deco and Retro - how to date a piece and what to check when buying.
+image: /img/joyeria-de-epoca-estilos.webp
+imageAlt: "Vintage jewelry: how to recognize styles, from Georgian to art deco, and buy antique pieces wisely"
 ---
 An antique jewel is a document of its time. The way diamonds were cut, the metals available, the workshop techniques, clothing fashion and even historical events left their mark on each brooch, ring or earring. Therefore, whoever learns to read these traces can place a piece in its era quite accurately, distinguish an original from a reproduction and better value what they buy, what they inherit or what they intend to sell.
 

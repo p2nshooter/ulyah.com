@@ -2,6 +2,8 @@
 slug: simple-skin-routine-for-men-cleanse-hydrate-and-protect-from-the-sun
 title: "Simple skin routine for men: cleanse, hydrate and protect from the sun without the hassle"
 description: "A realistic facial routine: how to know your skin type, cleanse, moisturize and use sunscreen daily, what ingredients should be known and when to go to the dermatologist."
+image: /img/rutina-de-piel-sencilla.webp
+imageAlt: "Simple skin routine for men: cleanse, hydrate and protect from the sun without the hassle"
 ---
 For a long time, many men's skin routine was limited to washing their face with shower gel and, at most, applying lotion after shaving. At the other extreme, social networks today propose ten-step routines with products that promise miracles. Between one thing and another there is a sensible middle ground: three basic gestures, well chosen and constant, that truly take care of the skin, prevent much of premature aging and are done in a couple of minutes a day.
 

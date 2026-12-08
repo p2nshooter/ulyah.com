@@ -2,6 +2,8 @@
 slug: minerals-of-spain-the-classic-deposits-that-every-fan-should-know
 title: "Minerals of Spain: the classic deposits that every fan should know"
 description: "A tour of the most famous minerals in Spain: pyrite from Navajún, aragonite from Molina, Asturian fluorite, cinnabar from Almadén, blende from Áliva, the Pulpí geode and more."
+image: /img/minerales-de-espana.webp
+imageAlt: "Minerals of Spain: the classic deposits that every fan should know"
 ---
 Few countries in Europe bring together a mineral variety like that of Spain in such a small space. Names that are used throughout the world today were born here, such as aragonite, which owes its name to Molina de Aragón; Here is the largest mercury deposit that has ever been exploited, in Almadén; and from here come some of the specimens that collectors from any continent recognize at first glance, such as the pyrite cubes from Navajún or the transparent blende from the Picos de Europa.
 

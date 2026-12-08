@@ -3,6 +3,8 @@ title: "Rutina de piel sencilla para hombres: limpiar, hidratar y proteger del s
 description: "Una rutina facial realista: cómo conocer tu tipo de piel, limpiar, hidratar y usar protector solar a diario, qué ingredientes conviene conocer y cuándo acudir al dermatólogo."
 category: cuidado-personal
 date: 2026-10-12
+image: /img/rutina-de-piel-sencilla.webp
+imageAlt: "Rutina de piel sencilla para hombres: limpiar, hidratar y proteger del sol sin complicarse"
 ---
 Durante mucho tiempo, la rutina de piel de muchos hombres se limitaba a lavarse la cara con el gel de la ducha y, como mucho, aplicar una loción después del afeitado. En el otro extremo, las redes sociales proponen hoy rutinas de diez pasos con productos que prometen milagros. Entre una cosa y otra hay un término medio sensato: tres gestos básicos, bien elegidos y constantes, que cuidan la piel de verdad, previenen buena parte del envejecimiento prematuro y se hacen en un par de minutos al día.
 

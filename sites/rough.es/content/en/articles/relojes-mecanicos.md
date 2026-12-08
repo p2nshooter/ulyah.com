@@ -2,6 +2,8 @@
 slug: mechanical-watches-how-they-work-how-to-choose-one-and-how-to-care
 title: "Mechanical watches: how they work, how to choose one and how to care for it so it lasts a lifetime"
 description: "What's inside a mechanical, manual or automatic watch versus quartz, precision, rubies, water resistance, materials, how to choose size and style and what care and inspections it needs."
+image: /img/relojes-mecanicos.webp
+imageAlt: "Mechanical watches: how they work, how to choose one and how to care for it so it lasts a lifetime"
 ---
 Every New Year's Eve, millions of people in Spain look at the same clock: that of the Real Casa de Correos, in Madrid's Puerta del Sol. It was built and given as a gift in the 19th century by José Rodríguez de Losada, a clockmaker from León who made his career in London, and today it still marks the chimes with a mechanism of gears, weights and escapement. A mechanical wristwatch works, in essence, with the same principles, reduced to a few centimeters: a spring that stores energy, gears that distribute it and a small balance that oscillates with astonishing regularity.
 

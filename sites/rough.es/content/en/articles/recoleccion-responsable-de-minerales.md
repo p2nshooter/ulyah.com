@@ -2,6 +2,8 @@
 slug: responsible-mineral-collection-in-spain-where-you-can-what-the-law
 title: "Responsible mineral collection in Spain: where you can, what the law says and how to do it safely"
 description: "How to search for minerals in Spain responsibly: property, mines, protected areas and fossils, basic equipment, safety in the field and how to document what you find."
+image: /img/recoleccion-responsable-de-minerales.webp
+imageAlt: "Responsible mineral collection in Spain: where you can, what the law says and how to do it safely"
 ---
 Finding a crystal with your own hands, in a forgotten rubbish heap or on a slope next to a road, is one of the most exciting experiences of the mineral hobby. Many collectors remember precisely where and when they found their first piece, and that story is worth as much as the specimen itself. But going out into the field with a hammer is not as simple as it seems: in Spain, the subsoil, natural spaces, fossils and archaeological sites have their own rules, and safety is a serious issue.
 

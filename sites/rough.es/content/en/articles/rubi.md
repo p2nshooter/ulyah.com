@@ -2,6 +2,8 @@
 slug: rubi-color-origin-treatments-and-how-to-buy-one-without-surprises
 title: "Rubí: color, origin, treatments and how to buy one without surprises"
 description: What ruby is and where its red comes from, what pigeon blood means, how heating and filling with glass influence it, how to detect synthetics and what to ask for before buying.
+image: /img/rubi.webp
+imageAlt: "Rubí: color, origin, treatments and how to buy one without surprises"
 ---
 For centuries, the word ruby ​​was used to name almost any red stone: spinels, garnets and even colored glass appear as rubies in royal inventories and cathedral treasures. Today the term has a precise meaning, and behind it is one of the most coveted and, at the same time, most treated and imitated gems on the market. A quality ruby ​​can be worth a fortune; A red stone sold as a ruby ​​may be worth almost nothing, and at first glance the difference is not always evident.
 

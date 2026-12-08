@@ -3,6 +3,8 @@ title: "Relojes mecánicos: cómo funcionan, cómo elegir uno y cómo cuidarlo p
 description: "Qué hay dentro de un reloj mecánico, manual o automático frente a cuarzo, precisión, rubíes, resistencia al agua, materiales, cómo elegir tamaño y estilo y qué cuidados y revisiones necesita."
 category: estilo-masculino
 date: 2026-10-12
+image: /img/relojes-mecanicos.webp
+imageAlt: "Relojes mecánicos: cómo funcionan, cómo elegir uno y cómo cuidarlo para que dure toda una vida"
 ---
 Cada Nochevieja, millones de personas en España miran el mismo reloj: el de la Real Casa de Correos, en la Puerta del Sol de Madrid. Lo construyó y regaló en el siglo XIX José Rodríguez de Losada, un relojero leonés que hizo carrera en Londres, y todavía hoy marca las campanadas con un mecanismo de engranajes, pesas y escape. Un reloj de pulsera mecánico funciona, en esencia, con los mismos principios, reducidos a unos pocos centímetros: un muelle que almacena energía, unos engranajes que la reparten y un pequeño volante que oscila con una regularidad asombrosa.
 

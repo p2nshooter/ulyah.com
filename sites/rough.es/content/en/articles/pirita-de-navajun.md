@@ -2,6 +2,8 @@
 slug: navajun-pyrite-the-perfect-cubes-of-la-rioja-and-how-to-recognize-buy
 title: "Navajún Pyrite: the perfect cubes of La Rioja and how to recognize, buy and preserve them"
 description: Why Navajún pyrite forms such perfect cubes, how to distinguish it from gold and Marcasite, what to check when buying a specimen and how to prevent it from deteriorating with humidity.
+image: /img/pirita-de-navajun.webp
+imageAlt: "Navajún Pyrite: the perfect cubes of La Rioja and how to recognize, buy and preserve them"
 ---
 Whoever sees a Navajún pyrite cube for the first time usually asks the same question: who carved it? The flat faces, shiny like a brass mirror, and the straight edges look like the work of a machine. And yet, no one has touched them: those cubes grow like this within the gray loams of a small town in La Rioja, and from there they have traveled to museums and collections around the world, where they are probably the most recognizable Spanish mineral.
 
