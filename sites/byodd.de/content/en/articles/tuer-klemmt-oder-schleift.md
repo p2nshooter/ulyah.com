@@ -2,6 +2,8 @@
 slug: door-sticks-or-rubs-adjust-hinges-adjust-lock-shorten-door
 title: "Door sticks or rubs: adjust hinges, adjust lock, shorten door"
 description: "Why room doors drag, stick or don't lock, how to adjust door hinges, adjust the strike plate, lubricate squeaky hinges and shorten a door for a new floor."
+image: /img/tuer-klemmt-oder-schleift.webp
+imageAlt: "Door sticks or rubs: adjust hinges, adjust lock, shorten door"
 ---
 The door drags on the new carpet, only closes with a swing, jumps open again or squeaks with every movement: problems with room doors are commonplace and can almost always be fixed yourself. Common causes include sagging door hinges, a displaced strike plate, a new, higher floor covering or moisture that causes wooden doors to swell.
 

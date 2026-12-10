@@ -2,6 +2,8 @@
 slug: assembling-the-curtain-rod-and-curtain-rail-height-width-fastening
 title: "Assembling the curtain rod and curtain rail: height, width, fastening"
 description: How to mount curtain rods and curtain rails on the wall or ceiling, how high and wide they should be, which dowels hold, how to use clamp brackets and choose curtains correctly.
+image: /img/vorhangstange-montieren.webp
+imageAlt: "Assembling the curtain rod and curtain rail: height, width, fastening"
 ---
 Curtains change a room dramatically: They dampen light and sound, protect from prying eyes and can make a window appear larger or smaller. How well this works depends not only on the material, but also on where and how the rod or rail is mounted. A pole that is installed too low and too short will make any room appear squat; A poorly attached one tears out of the wall at the first strong pull.
 

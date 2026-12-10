@@ -2,6 +2,8 @@
 slug: learn-to-wallpaper-woodchip-and-non-woven-wallpaper-step-by-step
 title: "Learn to wallpaper: woodchip and non-woven wallpaper step by step"
 description: Differences between paper, woodchip and non-woven wallpaper, material, surface preparation, gluing the first strip, corners, sockets and radiators as well as removing old wallpaper.
+image: /img/tapezieren-raufaser-und-vliestapete.webp
+imageAlt: "Learn to wallpaper: woodchip and non-woven wallpaper step by step"
 ---
 Wallpapering is considered the supreme discipline of renovation. With modern non-woven wallpaper and a little planning, it can be easily achieved, even for beginners. Things usually get difficult in the same places: the first panel hangs crooked, the corners curl, cracks appear at sockets, and the seams gape after drying.
 

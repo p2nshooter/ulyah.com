@@ -2,6 +2,8 @@
 slug: painting-a-wall-step-by-step-instructions-for-a-streak-free-result
 title: "Painting a wall: step-by-step instructions for a streak-free result"
 description: How to paint walls and ceilings correctly, from masking and priming to choosing paint and rollers to the wet-on-wet technique, with a quantity calculator and solutions for typical problems.
+image: /img/wand-streichen-anleitung.webp
+imageAlt: "Painting a wall: step-by-step instructions for a streak-free result"
 ---
 A freshly painted wall transforms a room more than almost any other renovation, and it's one of those jobs that almost anyone can do themselves. Nevertheless, many self-painted walls look stained in grazing light, show roots, roller marks or old paint showing through. This is rarely due to a lack of talent, but rather to small errors in preparation, material and technology.
 

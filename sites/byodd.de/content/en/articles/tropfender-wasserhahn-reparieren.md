@@ -2,6 +2,8 @@
 slug: dripping-faucet-find-the-cause-and-repair-it-yourself
 title: "Dripping faucet: Find the cause and repair it yourself"
 description: How to replace the seal or valve top part of two-handle faucets and the cartridge of single-lever mixers, check the aerator and avoid water damage.
+image: /img/tropfender-wasserhahn-reparieren.webp
+imageAlt: "Dripping faucet: Find the cause and repair it yourself"
 ---
 A dripping faucet is more than just an annoying noise at night. One drop per second adds up to many liters per day and several thousand liters per year, with warm water adding energy costs. The repair is usually simple: in older faucets with two handles it is a worn seal or a valve top part, in single-lever mixers it is the cartridge.
 

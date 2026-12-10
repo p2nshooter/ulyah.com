@@ -2,6 +2,8 @@
 slug: vinyl-flooring-click-vinyl-or-adhesive-vinyl-differences-laying-care
 title: "Vinyl flooring: click vinyl or adhesive vinyl? Differences, laying, care"
 description: What distinguishes vinyl and design floors, how click and adhesive vinyl, rigid vinyl and vinyl with HDF carrier differ, how you lay them and where they make sense.
+image: /img/vinylboden-klicken-oder-kleben.webp
+imageAlt: "Vinyl flooring: click vinyl or adhesive vinyl? Differences, laying, care"
 ---
 Vinyl floors, often also called design floors, have developed from a niche solution into one of the best-selling floor coverings in just a few years. They are warm underfoot, quiet when walking, easy to care for and, depending on the version, even suitable for the bathroom and kitchen. At the same time, the range is confusing: click vinyl, adhesive vinyl, rigid vinyl, vinyl with cork or HDF core, wear layers in tenths of a millimeter.
 

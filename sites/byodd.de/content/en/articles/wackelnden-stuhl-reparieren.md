@@ -2,6 +2,8 @@
 slug: repair-a-wobbly-chair-re-glue-and-strengthen-connections
 title: "Repair a wobbly chair: re-glue and strengthen connections"
 description: How to find out why a wooden chair wobbles, loosen tenon and dowel connections, clean and re-glue them, tighten screw connections and compensate for chair legs of unequal length.
+image: /img/wackelnden-stuhl-reparieren.webp
+imageAlt: "Repair a wobbly chair: re-glue and strengthen connections"
 ---
 A chair that creaks and gives way with every movement is not only uncomfortable, but can also be dangerous if a connection suddenly gives way. Most wooden chairs wobble because the glue in the joints has dissolved over time. The wood works through changing humidity, and the constant strain of sitting and rocking loosens the connections. The good news: In most cases, a wobbly chair can be permanently repaired if you do it right.
 

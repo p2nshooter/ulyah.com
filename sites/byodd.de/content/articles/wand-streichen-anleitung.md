@@ -9,6 +9,8 @@ sources:
   - Umweltbundesamt: Innenwandfarben | https://www.umweltbundesamt.de/innenwandfarben
   - Blauer Engel: Wandfarben für innen | https://www.blauer-engel.de/de/produktwelt/wandfarben-innen
   - DGUV Arbeit & Gesundheit: Der sichere Umgang mit Leitern | https://aug.dguv.de/arbeitssicherheit/sicherer-umgang-mit-leitern/
+image: /img/wand-streichen-anleitung.webp
+imageAlt: "Wand streichen: Schritt-für-Schritt-Anleitung für ein streifenfreies Ergebnis"
 ---
 Eine frisch gestrichene Wand verändert einen Raum mehr als fast jede andere Renovierung, und sie gehört zu den Arbeiten, die fast jeder selbst erledigen kann. Trotzdem sehen viele selbst gestrichene Wände bei Streiflicht fleckig aus, zeigen Ansätze, Rollenspuren oder durchscheinende alte Farbe. Das liegt selten am fehlenden Talent, sondern an kleinen Fehlern bei Vorbereitung, Material und Technik.
 

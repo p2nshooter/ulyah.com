@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - U.S. EPA WaterSense: Fix a Leak Week (englisch) | https://www.epa.gov/watersense/fix-leak-week
   - U.S. EPA WaterSense: Home maintenance (englisch) | https://www.epa.gov/watersense/home-maintenance
+image: /img/tropfender-wasserhahn-reparieren.webp
+imageAlt: "Tropfender Wasserhahn: Ursachen finden und selbst reparieren"
 ---
 Ein tropfender Wasserhahn ist mehr als ein nerviges Geräusch in der Nacht. Ein Tropfen pro Sekunde summiert sich auf viele Liter am Tag und mehrere tausend Liter im Jahr, bei warmem Wasser kommen Energiekosten hinzu. Meist ist die Reparatur einfach: Bei älteren Armaturen mit zwei Griffen ist es eine verschlissene Dichtung oder ein Ventiloberteil, bei Einhebelmischern die Kartusche.
 
