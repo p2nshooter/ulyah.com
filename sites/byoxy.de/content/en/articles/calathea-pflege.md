@@ -2,6 +2,8 @@
 slug: caring-for-calathea-humidity-soft-water-and-no-brown-edges
 title: "Caring for Calathea: humidity, soft water and no brown edges"
 description: "How to properly care for calatheas and wicker marants: location, low-lime water, air humidity, soil, fertilizer and what helps against curled leaves and brown leaf edges."
+image: /img/calathea-pflege.webp
+imageAlt: "Caring for Calathea: humidity, soft water and no brown edges"
 ---
 Calatheas, also known as basket marants, are among the most beautiful foliage plants for the home. Their leaves are striped, spotted or patterned, often with purple undersides. Many species fold their leaves upwards in the evening and open them again in the morning, which is why they are also called “prayer plants”. At the same time, calatheas have a reputation for being sensitive: brown leaf edges and curled leaves are common complaints.
 

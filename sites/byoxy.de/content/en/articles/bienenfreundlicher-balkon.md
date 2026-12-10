@@ -2,6 +2,8 @@
 slug: bee-friendly-balcony-plants-flowering-calendar-and-nesting-aids
 title: "Bee-friendly balcony: plants, flowering calendar and nesting aids"
 description: "This makes your balcony a paradise for wild bees, bumblebees and butterflies: unfilled flowers, a flowering calendar from March to October, herbs, watering holes, nesting aids and no poison."
+image: /img/bienenfreundlicher-balkon.webp
+imageAlt: "Bee-friendly balcony: plants, flowering calendar and nesting aids"
 ---
 Wild bees, bumblebees, hoverflies and butterflies are finding less and less food in cities. Paved areas, short-mown lawns and double ornamental flowers offer them hardly any pollen and nectar. A balcony can make a real difference here: just a few boxes and pots with the right plants become a gas station for insects. And for the people on the balcony, the humming and fluttering is a beautiful natural experience in the middle of the city.
 

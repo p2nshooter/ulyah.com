@@ -9,6 +9,8 @@ sources:
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
   - Umweltbundesamt: Kein Torf in den Topf | https://www.umweltbundesamt.de/themen/kein-torf-in-den-topf
   - Umweltbundesamt: Nachhaltig gärtnern mit Kompost und Komposterde | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/nachhaltig-gaertnern-kompost-komposterde
+image: /img/blumenerde-und-substrat.webp
+imageAlt: "Blumenerde und Substrat: die richtige Mischung für jede Zimmerpflanze"
 ---
 Die Erde im Topf ist für eine Zimmerpflanze Lebensraum, Wasserspeicher, Nährstoffquelle und Halt zugleich. In der Natur wachsen Wurzeln in einem riesigen, lebendigen Boden. Im Topf haben sie nur wenige Liter Substrat zur Verfügung, das jahrelang funktionieren muss. Deshalb lohnt es sich, bei der Erde genauer hinzuschauen. Viele Probleme mit Staunässe, Fäulnis und Trauermücken beginnen mit einer ungeeigneten oder verbrauchten Erde.
 

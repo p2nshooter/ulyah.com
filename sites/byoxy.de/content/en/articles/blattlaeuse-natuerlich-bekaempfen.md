@@ -2,6 +2,8 @@
 slug: fight-aphids-naturally-on-indoor-balcony-and-herb-plants
 title: "Fight aphids naturally: on indoor, balcony and herb plants"
 description: "Identify aphids and combat them without poison: wiping, water jets, soft soap solutions, beneficial insects such as ladybirds and lacewings, mixed culture and prevention on herbs and balconies."
+image: /img/blattlaeuse-natuerlich-bekaempfen.webp
+imageAlt: "Fight aphids naturally: on indoor, balcony and herb plants"
 ---
 Aphids are probably the most well-known plant pests. In spring they sit in dense colonies on the tender shoot tips of roses, herbs, balcony flowers and vegetables, and houseplants are not spared either. The good news: Aphids are comparatively easy to combat, and without any chemical agents. This is particularly important when it comes to herbs and vegetables that are eaten.
 

@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - NABU: Balkon – Naturoase auf kleinem Raum | https://www.nabu.de/umwelt-und-ressourcen/oekologisch-leben/balkon-und-garten/grundlagen/balkon/26201.html
   - NABU Berlin: Insektenfreundlicher Balkon | https://berlin.nabu.de/umwelt-und-ressourcen/oekologisch-leben/haus-und-garten/balkon/28082.html
+image: /img/bienenfreundlicher-balkon.webp
+imageAlt: "Bienenfreundlicher Balkon: Pflanzen, Blühkalender und Nisthilfen"
 ---
 Wildbienen, Hummeln, Schwebfliegen und Schmetterlinge finden in Städten immer weniger Nahrung. Gepflasterte Flächen, kurz gemähter Rasen und gefüllte Zierblumen bieten ihnen kaum Pollen und Nektar. Ein Balkon kann hier einen echten Unterschied machen: Schon wenige Kästen und Töpfe mit den richtigen Pflanzen werden zur Tankstelle für Insekten. Und für die Menschen auf dem Balkon ist das Summen und Flattern ein schönes Naturerlebnis mitten in der Stadt.
 

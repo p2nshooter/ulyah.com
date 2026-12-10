@@ -2,6 +2,8 @@
 slug: caring-for-arched-hemp-sansevieria-the-almost-indestructible
 title: "Caring for arched hemp (Sansevieria): the almost indestructible houseplant"
 description: How to water bow hemp correctly, which location is right, which soil it needs, when you should repot it, how you propagate it and how you avoid rot.
+image: /img/bogenhanf-sansevieria-pflege.webp
+imageAlt: "Caring for arched hemp (Sansevieria): the almost indestructible houseplant"
 ---
 The arched hemp, botanically now mostly classified as Dracaena, but commercially known as Sansevieria, is considered the perfect plant for beginners and for those who are often on the go. It tolerates drought, little light and forgotten watering dates. Nevertheless, many bow hemp plants die, and almost always for the same reason: too much water.
 

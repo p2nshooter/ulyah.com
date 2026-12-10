@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: How to grow basil (englisch) | https://www.rhs.org.uk/herbs/basil/grow-your-own
   - Bayerische Gartenakademie: Balkongemüse – der Gemüsegarten auf kleinstem Raum | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/150326/index.php
+image: /img/basilikum-pflegen.webp
+imageAlt: "Basilikum pflegen: so lebt der Supermarkt-Basilikum länger als eine Woche"
 ---
 Basilikum ist das beliebteste Küchenkraut für Pasta, Tomaten, Pizza und Pesto. Viele kaufen es als Topfpflanze im Supermarkt, und viele erleben dasselbe: Nach wenigen Tagen hängen die Blätter, der Stängel wird schwarz, und die Pflanze ist hinüber. Das liegt nicht an mangelndem Talent, sondern daran, wie diese Pflanzen produziert werden. Mit wenigen Handgriffen lässt sich Basilikum über Monate halten und immer wieder ernten.
 

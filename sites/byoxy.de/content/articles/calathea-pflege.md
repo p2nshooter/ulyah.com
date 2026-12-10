@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - ASPCA: Calathea (englisch) | https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
+image: /img/calathea-pflege.webp
+imageAlt: "Calathea pflegen: Luftfeuchtigkeit, weiches Wasser und keine braunen Ränder"
 ---
 Calatheas, auch Korbmaranten genannt, gehören zu den schönsten Blattpflanzen für die Wohnung. Ihre Blätter sind gestreift, gefleckt oder gemustert, oft mit purpurroter Unterseite. Am Abend falten viele Arten ihre Blätter nach oben zusammen und öffnen sie morgens wieder, weshalb sie auch „Gebetspflanzen“ genannt werden. Gleichzeitig haben Calatheas den Ruf, empfindlich zu sein: Braune Blattränder und eingerollte Blätter sind häufige Klagen.
 

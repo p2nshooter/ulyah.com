@@ -2,6 +2,8 @@
 slug: potting-soil-and-substrate-the-right-mix-for-every-houseplant
 title: "Potting soil and substrate: the right mix for every houseplant"
 description: What makes good potting soil, which additives such as perlite, pumice, bark or coconut are useful, peat-free soil, your own mixtures and which soil suits which plant.
+image: /img/blumenerde-und-substrat.webp
+imageAlt: "Potting soil and substrate: the right mix for every houseplant"
 ---
 For a houseplant, the soil in the pot is a habitat, water reservoir, source of nutrients and support at the same time. In nature, roots grow in a vast, living soil. They only have a few liters of substrate available in the pot, which has to work for years. That's why it's worth taking a closer look at the earth. Many problems with waterlogging, rot and fungus gnats start with unsuitable or worn out soil.
 

@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: Aphids (englisch) | https://www.rhs.org.uk/advice/profile?pid=181
   - Umweltbundesamt: Mit Nützlingen gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/nuetzlingen-gaertnern
+image: /img/blattlaeuse-natuerlich-bekaempfen.webp
+imageAlt: "Blattläuse natürlich bekämpfen: an Zimmer-, Balkon- und Kräuterpflanzen"
 ---
 Blattläuse sind die wohl bekanntesten Pflanzenschädlinge. Im Frühjahr sitzen sie in dichten Kolonien an den zarten Triebspitzen von Rosen, Kräutern, Balkonblumen und Gemüse, und auch Zimmerpflanzen bleiben nicht verschont. Die gute Nachricht: Blattläuse sind vergleichsweise leicht zu bekämpfen, und das ganz ohne chemische Mittel. Gerade bei Kräutern und Gemüse, die gegessen werden, ist das besonders wichtig.
 

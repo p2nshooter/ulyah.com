@@ -2,6 +2,8 @@
 slug: chili-in-a-pot-cultivation-care-harvesting-and-overwintering-on-the
 title: "Chili in a pot: cultivation, care, harvesting and overwintering on the balcony and windowsill"
 description: "This is how you grow chili and peppers in a pot: varieties and degrees of spiciness, early cultivation, light and warmth, pot and soil, watering and fertilizing, pollination, harvest, influencing…"
+image: /img/chili-im-topf.webp
+imageAlt: "Chili in a pot: cultivation, care, harvesting and overwintering on the balcony and windowsill"
 ---
 Chili plants are ideal potted plants for balconies and windowsills. They are decorative with their white flowers and colorful fruits in red, yellow, orange, purple or brown, and they produce a harvest that ranges from mildly fruity to extremely spicy. At the same time, chilies are perennial and can live for many years if cared for properly. What they need above all is: lots of warmth, lots of light and early cultivation.
 

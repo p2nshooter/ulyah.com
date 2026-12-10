@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - ASPCA: These houseplants can cause trouble for your pets (englisch) | https://www.aspca.org/news/these-houseplants-can-cause-trouble-your-pets
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
+image: /img/efeutute-pflege.webp
+imageAlt: "Efeutute pflegen: hängend oder kletternd, mit langen grünen Ranken"
 ---
 Die Efeutute, botanisch Epipremnum aureum, ist eine der genügsamsten und dankbarsten Zimmerpflanzen. Ihre herzförmigen, oft gelb oder weiß gemusterten Blätter hängen in langen Ranken von Regalen und Schränken oder klettern an einem Moosstab empor. Sie verzeiht Fehler, wächst schnell und lässt sich ganz leicht vermehren. Ideal für Einsteiger, aber auch für alle, die grüne Vorhänge in der Wohnung lieben.
 

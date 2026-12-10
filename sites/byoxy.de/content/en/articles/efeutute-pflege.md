@@ -2,6 +2,8 @@
 slug: caring-for-ivy-hanging-or-climbing-with-long-green-tendrils
 title: "Caring for ivy: hanging or climbing, with long green tendrils"
 description: How to properly plant the ivy plant (Epipremnum), water it and fertilize it, how to get it bushier, how to grow it as a hanging basket or on a moss stick, how to propagate it and how to solve…
+image: /img/efeutute-pflege.webp
+imageAlt: "Caring for ivy: hanging or climbing, with long green tendrils"
 ---
 The ivy plant, botanically Epipremnum aureum, is one of the most frugal and grateful house plants. Their heart-shaped, often yellow or white patterned leaves hang in long tendrils from shelves and cupboards or climb up a moss stick. It forgives mistakes, grows quickly and is very easy to propagate. Ideal for beginners, but also for anyone who loves green curtains in their home.
 

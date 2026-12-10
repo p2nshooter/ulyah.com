@@ -2,6 +2,8 @@
 slug: caring-for-basil-this-is-how-supermarket-basil-lives-for-longer-than
 title: "Caring for basil: this is how supermarket basil lives for longer than a week"
 description: "Why supermarket basil dies quickly and how to save it: dividing pots, location, watering from below, harvesting correctly, removing flowers, propagation, varieties and overwintering."
+image: /img/basilikum-pflegen.webp
+imageAlt: "Caring for basil: this is how supermarket basil lives for longer than a week"
 ---
 Basil is the most popular culinary herb for pasta, tomatoes, pizza and pesto. Many people buy it as a potted plant in the supermarket, and many experience the same thing: after a few days, the leaves droop, the stem turns black, and the plant is dead. This is not because of a lack of talent, but because of how these plants are produced. With just a few simple steps, basil can be kept for months and harvested again and again.
 
