@@ -2,6 +2,8 @@
 slug: renew-silicone-joints-remove-old-silicone-and-clean-new-joint
 title: "Renew silicone joints: remove old silicone and clean new joint"
 description: How to remove moldy or cracked silicone joints from the shower, bathtub, sink and kitchen, prepare the surface, choose the right silicone and create a smooth, tight joint.
+image: /img/silikonfugen-erneuern.webp
+imageAlt: "Renew silicone joints: remove old silicone and clean new joint"
 ---
 Silicone joints are the seals of the bathroom. They connect tiles to the bathtub, shower tray and sink and prevent water from running behind the tiles. Over time, they become brittle, loosen at the edges or develop black mold spots that cannot be removed even with the strongest cleaner. Then at the latest it is time to renew the joint.
 
