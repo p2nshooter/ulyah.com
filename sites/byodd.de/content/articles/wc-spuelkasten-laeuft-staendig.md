@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - U.S. EPA WaterSense: Fix a Leak Week (englisch) | https://www.epa.gov/watersense/fix-leak-week
   - U.S. EPA WaterSense: Home maintenance (englisch) | https://www.epa.gov/watersense/home-maintenance
+image: /img/wc-spuelkasten-laeuft-staendig.webp
+imageAlt: "WC-Spülkasten läuft ständig nach: Ursachen finden und selbst reparieren"
 ---
 Ein leises Rinnen in der Toilettenschüssel, ein Spülkasten, der sich nach dem Spülen nicht beruhigt, oder ein Zischen, das alle paar Minuten wiederkommt: Ein ständig nachlaufender Spülkasten ist nicht nur lästig, sondern teuer. Schon ein dünnes Rinnsal kann im Jahr mehrere Kubikmeter Wasser verschwenden und die Wasserrechnung spürbar erhöhen. Meist ist die Ursache ein verkalktes oder verschlissenes Bauteil, das du mit wenig Aufwand selbst reinigen oder tauschen kannst.
 

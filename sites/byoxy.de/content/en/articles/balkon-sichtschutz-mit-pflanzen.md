@@ -2,6 +2,8 @@
 slug: balcony-privacy-screen-with-plants-climbing-plants-grasses-and-potted
 title: "Balcony privacy screen with plants: climbing plants, grasses and potted plants"
 description: "This is how you create a green privacy screen on the balcony: annual and perennial climbing plants, bamboo and grasses, potted trees, trellises, planters, statics, tenancy law and care."
+image: /img/balkon-sichtschutz-mit-pflanzen.webp
+imageAlt: "Balcony privacy screen with plants: climbing plants, grasses and potted plants"
 ---
 A balcony should be a place of retreat. But often the neighbors are only a few meters away, the street is visible or there is an office building opposite. Instead of plastic mats or fabric panels, a green privacy screen made from plants can provide privacy. It looks natural, filters wind and dust, cools in summer and provides a habitat for insects and birds.
 

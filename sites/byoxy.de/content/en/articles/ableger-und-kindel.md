@@ -2,6 +2,8 @@
 slug: offshoots-and-children-propagate-plants-that-produce-their-own
 title: "Offshoots and children: propagate plants that produce their own offspring"
 description: "This is how you propagate spider plants, aloes, bromeliads, orchids, pileas and the like via offshoots, kindlings and lowering plants: when to separate, how to root, which substrate and how the…"
+image: /img/ableger-und-kindel.webp
+imageAlt: "Offshoots and children: propagate plants that produce their own offspring"
 ---
 Some plants do the work of propagation almost completely for you. They form small, finished young plants on long runners, at the base of the mother plant or even on their flower stalks. These offshoots and children often already have their own roots or form them very quickly. This is the safest way for beginners to get new plants and an inexhaustible source for anyone who likes to give plants as gifts.
 

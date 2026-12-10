@@ -2,6 +2,8 @@
 slug: basic-tool-equipment-what-belongs-in-every-diy-household
 title: "Basic tool equipment: What belongs in every DIY household"
 description: Which tools beginners really need, how much it costs, what to pay attention to when buying and how to sensibly expand the equipment step by step.
+image: /img/werkzeug-grundausstattung.webp
+imageAlt: "Basic tool equipment: What belongs in every DIY household"
 ---
 Anyone who wants to hang up a shelf, mount a lamp or recreate a cupboard door for the first time is quickly faced with the question: What do I actually need? Hardware stores lure you with toolboxes full of shiny parts, many of which are never used, while the one tool you need is missing. Well-thought-out basic equipment saves money, nerves and trips to the hardware store.
 

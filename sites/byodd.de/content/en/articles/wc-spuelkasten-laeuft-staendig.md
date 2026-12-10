@@ -2,6 +2,8 @@
 slug: toilet-cistern-keeps-running-find-the-cause-and-repair-it-yourself
 title: "Toilet cistern keeps running: Find the cause and repair it yourself"
 description: Why water constantly flows into the toilet, how you open exposed and concealed cisterns, check the filling valve, drain valve and seals, descale or replace them and thus save water costs.
+image: /img/wc-spuelkasten-laeuft-staendig.webp
+imageAlt: "Toilet cistern keeps running: Find the cause and repair it yourself"
 ---
 A quiet trickle in the toilet bowl, a cistern that doesn't calm down after flushing, or a hissing sound that comes back every few minutes: a cistern that keeps running is not only annoying, but expensive. Even a thin trickle can waste several cubic meters of water a year and noticeably increase your water bill. The cause is usually a calcified or worn component that you can clean or replace yourself with little effort.
 

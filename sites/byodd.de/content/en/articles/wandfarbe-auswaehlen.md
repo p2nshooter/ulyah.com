@@ -2,6 +2,8 @@
 slug: select-wall-color-color-effect-light-pattern-and-color-quality
 title: "Select wall color: color effect, light, pattern and color quality"
 description: How colors affect rooms, what role the direction of the compass and light play, how to test color samples correctly, find color combinations and recognize a good wall color based on its opacity…
+image: /img/wandfarbe-auswaehlen.webp
+imageAlt: "Select wall color: color effect, light, pattern and color quality"
 ---
 The color of the walls shapes the mood of a room more than almost any piece of furniture. The same living room can look cozy in a warm sandy tone, elegant in a cool blue-grey and cozy in a lush green. At the same time, the choice of color is one of the most common causes of renovation frustration: The color that looked perfect on the small color chart in the hardware store suddenly looks too bright, too dark or completely different than expected on the wall.
 

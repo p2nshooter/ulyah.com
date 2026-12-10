@@ -2,6 +2,8 @@
 slug: balcony-irrigation-from-the-watering-can-to-the-automatic-drip-system
 title: "Balcony irrigation: from the watering can to the automatic drip system"
 description: "How to water balcony plants efficiently: assess water needs, water correctly, water storage boxes, clay cones, drip irrigation with a timer, rainwater, mulch and irrigation on vacation."
+image: /img/balkon-bewaesserung.webp
+imageAlt: "Balcony irrigation: from the watering can to the automatic drip system"
 ---
 Plants have little soil available on the balcony, and sun, wind and heat dry out the boxes quickly. On hot summer days, a sunny balcony box can be bone dry within a few hours. At the same time, watering too frequently and a lack of drainage holes lead to waterlogging and root rot. Proper watering is therefore one of the most important factors for a healthy, blooming balcony.
 

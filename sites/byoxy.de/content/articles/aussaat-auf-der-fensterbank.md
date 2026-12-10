@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Balkongemüse – der Gemüsegarten auf kleinstem Raum | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/150326/index.php
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
+image: /img/aussaat-auf-der-fensterbank.webp
+imageAlt: "Aussaat auf der Fensterbank: Gemüse, Kräuter und Blumen selbst vorziehen"
 ---
 Tomaten, Paprika, Chili, Basilikum oder Sommerblumen aus eigenem Saatgut zu ziehen, ist eines der schönsten Erlebnisse für Balkon- und Pflanzenfreunde. Aus einem winzigen Samenkorn wird innerhalb weniger Wochen eine kräftige Jungpflanze. Gleichzeitig hast du Zugang zu einer viel größeren Sortenvielfalt als im Gartencenter. Die Fensterbank ist dabei die Kinderstube. Wer einige Grundregeln beachtet, vermeidet die typischen Probleme wie lange, dünne Keimlinge oder Schimmel.
 

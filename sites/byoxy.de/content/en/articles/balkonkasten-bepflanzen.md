@@ -2,6 +2,8 @@
 slug: planting-balcony-boxes-location-soil-planting-distances-and-beautiful
 title: "Planting balcony boxes: location, soil, planting distances and beautiful combinations"
 description: "How to plant balcony boxes correctly: sun, partial shade or shade, box size, drainage and soil, plant spacing, design with leader plants, fillers and hanging plants, care and autumn."
+image: /img/balkonkasten-bepflanzen.webp
+imageAlt: "Planting balcony boxes: location, soil, planting distances and beautiful combinations"
 ---
 A lushly flowering balcony box transforms even a small balcony into a green retreat. At the same time, the box is a demanding habitat: little soil, a lot of sun or a lot of shade, wind, heat and sometimes dryness for days. If you assess the location correctly, select the right plants and follow a few basic rules when planting, you will be able to enjoy your boxes until autumn.
 

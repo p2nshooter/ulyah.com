@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Umweltbundesamt: Innenwandfarben | https://www.umweltbundesamt.de/innenwandfarben
   - Blauer Engel: Wandfarben für innen | https://www.blauer-engel.de/de/produktwelt/wandfarben-innen
+image: /img/wandfarbe-auswaehlen.webp
+imageAlt: "Wandfarbe auswählen: Farbwirkung, Licht, Muster und Farbqualität"
 ---
 Die Wandfarbe prägt die Stimmung eines Raums stärker als fast jedes Möbelstück. Dasselbe Wohnzimmer kann in warmem Sandton gemütlich, in kühlem Blaugrau elegant und in sattem Grün geborgen wirken. Gleichzeitig ist die Farbwahl eine der häufigsten Ursachen für Renovierungsfrust: Der Farbton, der auf der kleinen Farbkarte im Baumarkt perfekt aussah, wirkt an der Wand plötzlich zu grell, zu dunkel oder ganz anders als erwartet.
 

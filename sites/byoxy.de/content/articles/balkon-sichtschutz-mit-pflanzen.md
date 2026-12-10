@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - NABU: Balkon – Naturoase auf kleinem Raum | https://www.nabu.de/umwelt-und-ressourcen/oekologisch-leben/balkon-und-garten/grundlagen/balkon/26201.html
   - Bayerische Gartenakademie: Kiste, Kübel und Sack – wenig Platz (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/180720-lwg-folder-mobil.pdf
+image: /img/balkon-sichtschutz-mit-pflanzen.webp
+imageAlt: "Balkon-Sichtschutz mit Pflanzen: Kletterpflanzen, Gräser und Kübelgehölze"
 ---
 Ein Balkon soll ein Rückzugsort sein. Doch oft sitzen die Nachbarn nur wenige Meter entfernt, die Straße ist einsehbar oder gegenüber liegt ein Bürogebäude. Statt Kunststoffmatten oder Stoffbahnen kann ein grüner Sichtschutz aus Pflanzen für Privatsphäre sorgen. Er sieht natürlich aus, filtert Wind und Staub, kühlt im Sommer und bietet Insekten und Vögeln Lebensraum.
 

@@ -2,6 +2,8 @@
 slug: sowing-on-the-windowsill-prefer-vegetables-herbs-and-flowers-yourself
 title: "Sowing on the windowsill: prefer vegetables, herbs and flowers yourself"
 description: "This is how to grow on the windowsill: schedule, growing soil and containers, light and dark germinators, temperature, watering, pricking out, plant lamps, hardening and typical mistakes."
+image: /img/aussaat-auf-der-fensterbank.webp
+imageAlt: "Sowing on the windowsill: prefer vegetables, herbs and flowers yourself"
 ---
 Growing tomatoes, peppers, chili, basil or summer flowers from your own seeds is one of the most beautiful experiences for balcony and plant lovers. A tiny seed turns into a strong young plant within a few weeks. At the same time, you have access to a much larger variety of varieties than in the garden center. The windowsill is the nursery. If you follow a few basic rules, you can avoid typical problems such as long, thin seedlings or mold.
 
