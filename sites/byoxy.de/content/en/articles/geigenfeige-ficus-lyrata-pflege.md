@@ -2,6 +2,8 @@
 slug: caring-for-fiddle-leaf-fig-ficus-lyrata-light-watering-and-leaf
 title: "Caring for fiddle leaf fig (Ficus lyrata): light, watering and leaf shedding"
 description: How to properly plant, water and fertilize the fiddle leaf fig, why it loses leaves, how to branch it, repot it and avoid brown spots on the large leaves.
+image: /img/geigenfeige-ficus-lyrata-pflege.webp
+imageAlt: "Caring for fiddle leaf fig (Ficus lyrata): light, watering and leaf shedding"
 ---
 The fiddle leaf fig, botanically Ficus lyrata, is one of the most impressive houseplants with its large, violin-shaped leaves. As a standard or bushy plant, it brings structure to any room. At the same time, it has a reputation for being moody: it sheds leaves, gets brown spots and reacts insultingly to moving. The good news: Your requirements are clear and easy to meet if you know them.
 

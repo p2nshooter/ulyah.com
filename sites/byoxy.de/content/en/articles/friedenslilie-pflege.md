@@ -2,6 +2,8 @@
 slug: caring-for-peace-lily-watering-light-and-new-flowers-for-the-single
 title: "Caring for peace lily: watering, light and new flowers for the single leaf"
 description: "This is how you properly care for the peace lily (Spathiphyllum): location, watering, humidity, fertilizing, repotting and dividing, and what helps if it hangs, has brown tips or doesn't bloom."
+image: /img/friedenslilie-pflege.webp
+imageAlt: "Caring for peace lily: watering, light and new flowers for the single leaf"
 ---
 The peace lily, also called single-leaf or spathiphyllum, is one of the most popular houseplants ever. It has shiny, dark green leaves, tolerates places that are a little away from the window, and always adorns itself with elegant white flowers. There is also a feature that beginners especially appreciate: the peace lily shows very clearly when it needs water by letting its leaves hang and stands up again within a few hours after watering.
 

@@ -2,6 +2,8 @@
 slug: caring-for-lucky-feathers-zamioculcas-robust-shiny-and-undemanding
 title: "Caring for lucky feathers (Zamioculcas): robust, shiny and undemanding"
 description: "This is how you properly care for the lucky feather: location, infrequent watering, suitable soil, repotting, propagation via leaves and tubers and solving typical problems."
+image: /img/gluecksfeder-zamioculcas-pflege.webp
+imageAlt: "Caring for lucky feathers (Zamioculcas): robust, shiny and undemanding"
 ---
 The lucky feather, botanically Zamioculcas zamiifolia, is one of the most robust houseplants with its shiny, dark green pinnate leaves. It thrives on little light, survives weeks of drought and grows slowly but steadily. In offices, hallways and apartments where other plants give up, it is often the last one that is still green. Nevertheless, many lucky feathers die, and almost always from too much care in the form of water.
 

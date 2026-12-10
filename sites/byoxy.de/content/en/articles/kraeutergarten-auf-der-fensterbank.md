@@ -2,6 +2,8 @@
 slug: herb-garden-on-the-windowsill-the-best-herbs-location-and-care
 title: "Herb garden on the windowsill: the best herbs, location and care"
 description: "How to create a herb garden on the windowsill: suitable herbs according to light, combinations according to needs, containers and soil, watering, harvesting, herbs in winter and plant lamps."
+image: /img/kraeutergarten-auf-der-fensterbank.webp
+imageAlt: "Herb garden on the windowsill: the best herbs, location and care"
 ---
 Harvesting fresh herbs straight from the kitchen is a small luxury that takes up little space. A sunny windowsill is enough for basil, chives, parsley, thyme and much more. At the same time, the windowsill is a demanding location: the light is weaker than outside, the air is dry in winter, and the containers are small. If you choose the right herbs and group them according to your needs, you will have fresh spice all year round.
 

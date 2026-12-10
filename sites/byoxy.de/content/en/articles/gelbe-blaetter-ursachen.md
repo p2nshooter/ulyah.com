@@ -2,6 +2,8 @@
 slug: yellow-leaves-on-houseplants-the-most-common-causes-and-what-helps
 title: "Yellow leaves on houseplants: the most common causes and what helps"
 description: "Why houseplants get yellow leaves: watering errors, lack of light, lack of nutrients, pests, cold and natural aging, with diagnostic table, pattern recognition and solutions."
+image: /img/gelbe-blaetter-ursachen.webp
+imageAlt: "Yellow leaves on houseplants: the most common causes and what helps"
 ---
 A yellow leaf on a houseplant quickly causes unrest. Sometimes it is harmless because the plant rejects an old leaf. Sometimes it is a warning sign of root rot, nutrient deficiencies or pests. The key is to look closely: which leaves are affected, what does the discoloration look like, and how does the soil feel?
 

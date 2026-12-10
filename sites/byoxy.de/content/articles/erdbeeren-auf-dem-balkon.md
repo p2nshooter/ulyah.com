@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Balkongemüse – der Gemüsegarten auf kleinstem Raum | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/150326/index.php
   - Bayerische Gartenakademie: Kiste, Kübel und Sack – wenig Platz (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/180720-lwg-folder-mobil.pdf
+image: /img/erdbeeren-auf-dem-balkon.webp
+imageAlt: "Erdbeeren auf dem Balkon: Sorten, Pflanzzeit, Pflege und eine lange Ernte"
 ---
 Frische, sonnenwarme Erdbeeren direkt vom Balkon gehören zu den schönsten Erlebnissen für Hobbygärtner, und für Kinder sind sie oft der Einstieg ins Gärtnern überhaupt. Erdbeeren sind erstaunlich gut für Töpfe, Kästen und Ampeln geeignet: Sie haben flache Wurzeln, bleiben kompakt und tragen mit der richtigen Sortenwahl von Frühsommer bis in den Herbst.
 

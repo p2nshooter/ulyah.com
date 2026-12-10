@@ -2,6 +2,8 @@
 slug: hydroponics-keep-houseplants-without-soil-and-move-them-properly
 title: "Hydroponics: Keep houseplants without soil and move them properly"
 description: How hydroponics and semi-hydro work, which plants are suitable, how to convert soil, water and fertilize correctly, and what advantages and disadvantages the system has in everyday life.
+image: /img/hydrokultur-umstellen.webp
+imageAlt: "Hydroponics: Keep houseplants without soil and move them properly"
 ---
 Watering as you feel, fungus gnats in the soil, mold on the surface: many problems with houseplants have to do with soil and water. Hydroponics solves some of these in an elegant way. The plants do not grow in soil, but in a mineral substrate such as expanded clay, and a small water level indicator shows you exactly when they need water.
 

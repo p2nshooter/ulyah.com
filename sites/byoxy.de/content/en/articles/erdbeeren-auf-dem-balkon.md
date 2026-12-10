@@ -2,6 +2,8 @@
 slug: strawberries-on-the-balcony-varieties-planting-time-care-and-a-long
 title: "Strawberries on the balcony: varieties, planting time, care and a long harvest"
 description: "This is how strawberries grow in pots, boxes and hanging baskets: single- and multiple-bearing varieties, monthly strawberries, planting time, soil, watering, fertilizing, pollination, runners,…"
+image: /img/erdbeeren-auf-dem-balkon.webp
+imageAlt: "Strawberries on the balcony: varieties, planting time, care and a long harvest"
 ---
 Fresh, sun-warmed strawberries straight from the balcony are one of the most beautiful experiences for hobby gardeners, and for children they are often the introduction to gardening in general. Strawberries are surprisingly well suited to pots, containers and hanging baskets: they have shallow roots, remain compact and, with the right choice of variety, last from early summer to autumn.
 

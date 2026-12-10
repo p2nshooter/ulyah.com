@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
+image: /img/hydrokultur-umstellen.webp
+imageAlt: "Hydrokultur: Zimmerpflanzen ohne Erde halten und richtig umstellen"
 ---
 Gießen nach Gefühl, Trauermücken in der Erde, Schimmel auf der Oberfläche: Viele Probleme mit Zimmerpflanzen haben mit Erde und Wasser zu tun. Die Hydrokultur löst einige davon auf elegante Weise. Die Pflanzen wachsen dabei nicht in Erde, sondern in einem mineralischen Substrat wie Blähton, und ein kleiner Wasserstandsanzeiger zeigt dir genau, wann sie Wasser brauchen.
 

@@ -2,6 +2,8 @@
 slug: caring-for-cacti-and-succulents-sun-dryness-and-proper-winter-rest
 title: "Caring for cacti and succulents: sun, dryness and proper winter rest"
 description: "How to care for cacti, echeverias, aloes and other succulents: sunny location, well-drained soil, watering using the soak-and-dry method, winter dormancy and flowering."
+image: /img/kakteen-und-sukkulenten-pflege.webp
+imageAlt: "Caring for cacti and succulents: sun, dryness and proper winter rest"
 ---
 Cacti and succulents are considered the plants for people who don't have a green thumb. In fact, they forgive forgotten watering appointments like no other group of plants. Nevertheless, many of them end up in apartments, usually for two reasons: too little light and too much water at the wrong time. If you understand the natural living conditions of these plants, you can keep them for decades and even make them bloom regularly.
 

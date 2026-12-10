@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: Grow microgreens (englisch) | https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it/microgreens
   - Royal Horticultural Society: How to grow basil (englisch) | https://www.rhs.org.uk/herbs/basil/grow-your-own
+image: /img/kraeutergarten-auf-der-fensterbank.webp
+imageAlt: "Kräutergarten auf der Fensterbank: die besten Kräuter, Standort und Pflege"
 ---
 Frische Kräuter direkt aus der Küche zu ernten, ist ein kleiner Luxus, der wenig Platz braucht. Eine sonnige Fensterbank genügt für Basilikum, Schnittlauch, Petersilie, Thymian und vieles mehr. Gleichzeitig ist die Fensterbank ein anspruchsvoller Standort: Das Licht ist schwächer als draußen, die Luft im Winter trocken, und die Gefäße sind klein. Wer die richtigen Kräuter wählt und sie nach ihren Bedürfnissen gruppiert, hat das ganze Jahr über frische Würze.
 
