@@ -2,6 +2,8 @@
 slug: succulents-propagate-via-leaf-cuttings-heads-and-children
 title: Succulents propagate via leaf cuttings, heads and children
 description: "This is how you propagate echeverias, money trees, sedums, haworthias and cacti: twist off the leaves cleanly, let them dry, place them on dry substrate, remove the dead rosettes and care for the…"
+image: /img/sukkulenten-vermehren-blattstecklinge.webp
+imageAlt: "Succulents propagate via leaf cuttings, heads and children"
 ---
 Succulents are among the easiest plants to propagate. For many species, a single leaf is enough to create a completely new plant. After a few weeks, tiny roots and a mini rosette form at the base of a fallen leaf. Anyone who has ever seen a new plant grow from an echeveria leaf is usually thrilled. With a few basic rules, this almost always works.
 

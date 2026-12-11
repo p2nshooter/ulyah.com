@@ -2,6 +2,8 @@
 slug: rooting-cuttings-in-a-glass-of-water-step-by-step-to-new-plants
 title: "Rooting cuttings in a glass of water: step by step to new plants"
 description: "This is how you root cuttings in a glass of water: suitable plants, cutting correctly, finding nodes, changing water, light and heat, transplanting into soil and typical mistakes with solutions."
+image: /img/stecklinge-im-wasserglas.webp
+imageAlt: "Rooting cuttings in a glass of water: step by step to new plants"
 ---
 Cut off a shoot, place it in a glass of water and watch how white roots grow after a few weeks: Propagation in a glass of water is the easiest and most illustrative way to grow many plants from one plant. It works with many popular houseplants, costs nothing and is fun, especially with children. If you follow a few basic rules, you will almost always be successful.
 

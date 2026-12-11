@@ -2,6 +2,8 @@
 slug: dividing-houseplants-the-fastest-propagation-for-bushy-plants
 title: "Dividing houseplants: the fastest propagation for bushy plants"
 description: Which houseplants can be divided, the best time, tools, step-by-step instructions for arched hemp, calathea, fern, spider plant and peace lily, aftercare and typical mistakes.
+image: /img/pflanzen-teilen.webp
+imageAlt: "Dividing houseplants: the fastest propagation for bushy plants"
 ---
 Some houseplants do not grow from a single stem, but from many shoots that come directly from the soil. Over time they will completely fill the pot. For these plants, dividing is the quickest and easiest method of propagation: one large plant turns into two, three or more finished plants with their own roots in just a few minutes. At the same time, dividing rejuvenates the plant and gives it new space.
 

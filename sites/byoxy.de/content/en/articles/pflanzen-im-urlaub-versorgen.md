@@ -2,6 +2,8 @@
 slug: caring-for-plants-on-vacation-methods-for-a-weekend-to-three-weeks
 title: "Caring for plants on vacation: Methods for a weekend to three weeks"
 description: "This is how house and balcony plants get through your vacation well: preparation, wick watering, clay cones, water storage, bathtub method, neighborhood help and whatever is suitable for how long."
+image: /img/pflanzen-im-urlaub-versorgen.webp
+imageAlt: "Caring for plants on vacation: Methods for a weekend to three weeks"
 ---
 The suitcases are packed, but the plants stay at home. For many plant lovers, the holiday is associated with worrying about whether monsteras, basil and balcony boxes will survive the absence. The good news: With a little preparation, most plants can survive for a week without help, and with simple watering aids for two to three weeks.
 

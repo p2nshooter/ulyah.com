@@ -2,6 +2,8 @@
 slug: salad-on-the-balcony-lettuce-lettuce-and-asian-salads-in-a-box
 title: "Salad on the balcony: lettuce, lettuce and Asian salads in a box"
 description: "This is how you grow lettuce on the balcony: suitable varieties, sowing and young plants, boxes and soil, sowing in batches, watering, harvesting leaf by leaf, heat and shooting, snails and lice."
+image: /img/salat-auf-dem-balkon.webp
+imageAlt: "Salad on the balcony: lettuce, lettuce and Asian salads in a box"
 ---
 Lettuce is one of the easiest vegetables to have on the balcony. It grows quickly, requires little space, copes with partial shade and can be harvested repeatedly from spring to autumn. Lettuces in particular provide fresh leaves for weeks without having to harvest the entire plant. Even a single balcony box can regularly supply a household with crisp greenery.
 

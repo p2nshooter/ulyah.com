@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
+image: /img/pflanzen-teilen.webp
+imageAlt: "Zimmerpflanzen teilen: die schnellste Vermehrung für buschige Pflanzen"
 ---
 Manche Zimmerpflanzen wachsen nicht aus einem einzelnen Stamm, sondern aus vielen Trieben, die direkt aus der Erde kommen. Mit der Zeit füllen sie den Topf vollständig aus. Bei diesen Pflanzen ist das Teilen die schnellste und einfachste Methode der Vermehrung: Aus einer großen Pflanze werden in wenigen Minuten zwei, drei oder mehr fertige Pflanzen mit eigenen Wurzeln. Gleichzeitig verjüngt das Teilen die Pflanze und gibt ihr neuen Platz.
 

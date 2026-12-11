@@ -2,6 +2,8 @@
 slug: mold-on-potting-soil-causes-distinguishing-between-lime-and-acting
 title: "Mold on potting soil: causes, distinguishing between lime and acting correctly"
 description: "White coating on the potting soil: How to distinguish mold from lime and fertilizer salts, identify the causes, remove the coating, when repotting is necessary and how to prevent it."
+image: /img/schimmel-auf-blumenerde.webp
+imageAlt: "Mold on potting soil: causes, distinguishing between lime and acting correctly"
 ---
 A white, fluffy coating on the potting soil is a frightening moment for many people. Is it dangerous? Does the plant have to go? In most cases the answer is: no. Superficial mold on potting soil is common and usually harmless to the plant, but it is a clear sign that something is wrong in the pot. And not all white deposits are mold: they are often lime or fertilizer salts.
 

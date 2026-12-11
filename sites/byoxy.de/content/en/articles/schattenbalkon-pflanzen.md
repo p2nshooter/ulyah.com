@@ -2,6 +2,8 @@
 slug: plants-for-the-shade-balcony-flowers-foliage-and-herbs-for-north-sides
 title: "Plants for the shade balcony: flowers, foliage and herbs for north sides"
 description: "The best plants for shady northern and inner courtyard balconies: fuchsias, begonias, busy lilies, ferns, hostas, purple bells, shade-tolerant herbs, design ideas and care."
+image: /img/schattenbalkon-pflanzen.webp
+imageAlt: "Plants for the shade balcony: flowers, foliage and herbs for north sides"
 ---
 Many balconies are on the north side, in a narrow courtyard or under a deep roof overhang. There is hardly any direct sun here. It is often concluded that nothing beautiful can grow there. That's not true. There are numerous plants that not only tolerate shade, but love it. And a shaded balcony even has advantages: it hardly heats up in summer, the plants need less water, and foliage plants shine in lush green.
 

@@ -2,6 +2,8 @@
 slug: fighting-spider-mites-recognizing-showering-predatory-mites-and
 title: "Fighting spider mites: recognizing, showering, predatory mites and prevention"
 description: "How to recognize and effectively combat spider mites on houseplants: tissue test, showering, insulating, foil method, potash soap, rapeseed oil, predatory mites and more humidity."
+image: /img/spinnmilben-bekaempfen.webp
+imageAlt: "Fighting spider mites: recognizing, showering, predatory mites and prevention"
 ---
 Spider mites are one of the most persistent pests on houseplants. They are so small that you can hardly see them with the naked eye, multiply explosively in warm, dry heating air and leave behind mottled, matt leaves and fine webs. However, if you act early and remain consistent, you can get them under control.
 

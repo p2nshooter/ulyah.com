@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
+image: /img/schimmel-auf-blumenerde.webp
+imageAlt: "Schimmel auf Blumenerde: Ursachen, Kalk unterscheiden und richtig handeln"
 ---
 Ein weißer, flaumiger Belag auf der Blumenerde ist für viele ein Schreckmoment. Ist es gefährlich? Muss die Pflanze weg? In den meisten Fällen lautet die Antwort: Nein. Oberflächlicher Schimmel auf Blumenerde ist häufig und meist harmlos für die Pflanze, aber er ist ein klares Zeichen, dass im Topf etwas nicht stimmt. Und nicht jeder weiße Belag ist Schimmel: Oft handelt es sich um Kalk- oder Düngersalze.
 

@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: Glasshouse red spider mite (englisch) | https://www.rhs.org.uk/biodiversity/glasshouse-red-spider-mite
   - Royal Horticultural Society: Biological control in the garden (englisch) | https://www.rhs.org.uk/prevention-protection/biological-control-garden
+image: /img/spinnmilben-bekaempfen.webp
+imageAlt: "Spinnmilben bekämpfen: erkennen, abduschen, Raubmilben und Vorbeugung"
 ---
 Spinnmilben gehören zu den hartnäckigsten Schädlingen an Zimmerpflanzen. Sie sind so klein, dass man sie mit bloßem Auge kaum sieht, vermehren sich bei warmer, trockener Heizungsluft explosionsartig und hinterlassen gesprenkelte, matte Blätter und feine Gespinste. Wer früh handelt und konsequent bleibt, bekommt sie jedoch gut in den Griff.
 

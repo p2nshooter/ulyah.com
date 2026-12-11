@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
+image: /img/sukkulenten-vermehren-blattstecklinge.webp
+imageAlt: "Sukkulenten vermehren über Blattstecklinge, Köpfe und Kindel"
 ---
 Sukkulenten gehören zu den Pflanzen, die sich am leichtesten vermehren lassen. Bei vielen Arten genügt ein einzelnes Blatt, um eine komplette neue Pflanze entstehen zu lassen. An der Basis eines abgefallenen Blattes bilden sich nach einigen Wochen winzige Wurzeln und eine Mini-Rosette. Wer einmal gesehen hat, wie aus einem Echeverien-Blatt eine neue Pflanze wächst, ist meist begeistert. Mit wenigen Grundregeln gelingt das fast immer.
 
