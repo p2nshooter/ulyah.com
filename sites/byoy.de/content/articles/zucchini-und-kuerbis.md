@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Bayerische Gartenakademie: Kräuter- und Gemüse-Hochbeet (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/hochbeet_folder.pdf
+image: /img/zucchini-und-kuerbis.webp
+imageAlt: "Zucchini und Kürbis anbauen: Platz, Pflege, Ernte und Lagerung"
 ---
 Kürbisgewächse gehören zu den dankbarsten Kulturen im Gemüsegarten. Zwei Zucchinipflanzen versorgen eine Familie den ganzen Sommer, und eine Handvoll Hokkaido-Kürbisse liefert Suppen bis weit in den Winter. Dafür verlangen sie Wärme, viel Platz und einen nährstoffreichen Boden. Wer diese Ansprüche erfüllt und ein paar typische Fehler kennt, wird mit Erträgen belohnt, die kaum eine andere Kultur erreicht.
 

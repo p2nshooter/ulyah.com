@@ -2,6 +2,8 @@
 slug: planting-onions-and-garlic-date-distance-onion-fly-and-storage
 title: "Planting onions and garlic: date, distance, onion fly and storage"
 description: "Onion sets, seed onions, winter onions and garlic in the organic garden: when and how deep to plant, mixed culture with carrots to combat onion fly, avoid shoots, harvest, dry and braid."
+image: /img/zwiebeln-und-knoblauch-stecken.webp
+imageAlt: "Planting onions and garlic: date, distance, onion fly and storage"
 ---
 Onions and garlic are among the most rewarding crops in the vegetable garden. They require little space, hardly any care, and at the end of the summer there are golden onion braids and white garlic bulbs hanging to dry under the eaves. Home-grown tubers often last until spring and taste more aromatic than commercially grown ones. Anyone who knows a few things about planting time, distance and the typical pests will be rewarded with a reliable harvest.
 

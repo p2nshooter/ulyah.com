@@ -2,6 +2,8 @@
 slug: growing-zucchini-and-pumpkin-space-care-harvesting-and-storage
 title: "Growing zucchini and pumpkin: space, care, harvesting and storage"
 description: "Zucchini and pumpkin in the organic garden: when to sow and plant, how much space they need, what helps against mildew and how to store pumpkins until spring."
+image: /img/zucchini-und-kuerbis.webp
+imageAlt: "Growing zucchini and pumpkin: space, care, harvesting and storage"
 ---
 Pumpkins are among the most rewarding crops in the vegetable garden. Two zucchini plants will feed a family all summer long, and a handful of Hokkaido pumpkins will provide soup well into winter. To do this, they require warmth, plenty of space and nutrient-rich soil. Anyone who meets these requirements and knows a few typical mistakes will be rewarded with yields that hardly any other culture can achieve.
 

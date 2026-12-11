@@ -3,6 +3,8 @@ title: "A Kitchen That Works for You: Reorganising for Comfort, Ease and Joy in 
 description: "How to reorganise your kitchen so it is easier on the back, hands and knees: zones, the right height for everything, lighting, lighter tools, safer habits and small changes."
 category: home-and-garden
 date: 2026-11-01
+image: /img/a-kitchen-that-works-for-you.webp
+imageAlt: "A Kitchen That Works for You: Reorganising for Comfort, Ease and Joy in Cooking"
 ---
 The kitchen is the heart of many homes, and for many women it has been the room where decades of family life took place: breakfasts before school, birthday cakes, holiday feasts, quiet cups of tea. Over the years, though, a kitchen arranged for a busy family of five may no longer suit the way you live now. Heavy pans live in the lowest cupboard, the everyday mugs are on a high shelf, the light over the worktop is dim and the drawers are full of gadgets you never use. Small daily frustrations add up, and cooking can start to feel like a chore.
 

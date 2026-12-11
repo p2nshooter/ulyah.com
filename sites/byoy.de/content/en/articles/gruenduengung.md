@@ -2,6 +2,8 @@
 slug: green-manure-in-the-vegetable-garden-use-phacelia-clover-mustard-and
 title: "Green manure in the vegetable garden: use phacelia, clover, mustard and rye correctly"
 description: Why green manure improves the soil, which plants are suitable when, sowing rates, winter-hardy and frost-resistant species, the club root trap in mustard and how you incorporate green manure in…
+image: /img/gruenduengung.webp
+imageAlt: "Green manure in the vegetable garden: use phacelia, clover, mustard and rye correctly"
 ---
 A bed that lies naked over the winter after the harvest loses. Rain washes away nutrients, the surface becomes muddy, and weeds are the first to grow in spring. Nature knows no open ground: as soon as an area is free, something grows on it. Green manure makes use of this principle. You specifically sow plants that cover the ground, loosen them with their roots, hold on to nutrients and later return to the ground as mulch or humus. It is one of the simplest and cheapest methods of making garden soil more fertile over the years.
 
