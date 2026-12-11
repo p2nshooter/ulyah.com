@@ -2,6 +2,8 @@
 slug: thrips-on-houseplants-recognize-silvery-spots-and-get-rid-of-thrips
 title: "Thrips on houseplants: recognize silvery spots and get rid of thrips"
 description: How you can recognize thrips on houseplants, how their life cycle works, which remedies and beneficial insects really help and what a treatment plan looks like over several weeks.
+image: /img/thripse-bekaempfen.webp
+imageAlt: "Thrips on houseplants: recognize silvery spots and get rid of thrips"
 ---
 Silvery, shiny spots on the leaves, tiny black dots and new leaves that come out of the heart in a crippled state: these are typical traces of thrips. These pests are so small and agile that many plant owners overlook them for a long time and only notice them when a plant has already suffered significantly. At the same time, thrips are among the most stubborn pests in the home because their eggs in the leaf tissue and their pupae are often protected from many substances in the soil.
 

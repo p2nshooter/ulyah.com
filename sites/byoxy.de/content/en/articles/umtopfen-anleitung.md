@@ -2,6 +2,8 @@
 slug: repotting-houseplants-step-by-step-instructions-with-pot-selection
 title: "Repotting houseplants: step-by-step instructions with pot selection and aftercare"
 description: "When and how to properly repot houseplants: signs, best season, pot size, tools, root control, step-by-step instructions and care after repotting."
+image: /img/umtopfen-anleitung.webp
+imageAlt: "Repotting houseplants: step-by-step instructions with pot selection and aftercare"
 ---
 Repotting is one of the most important care measures for houseplants. It gives the roots new space, replaces used soil and allows a look at the health of the roots. At the same time, it is an intervention that causes stress to plants. If you repot too early, too often or in a pot that is far too large, you can do more harm than good.
 

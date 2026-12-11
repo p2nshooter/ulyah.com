@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
+image: /img/wurzelfaeule-erkennen-und-retten.webp
+imageAlt: "Wurzelfäule erkennen und retten: Notfallplan für ertrunkene Zimmerpflanzen"
 ---
 Wurzelfäule ist eine der häufigsten Todesursachen von Zimmerpflanzen und gleichzeitig eine der heimtückischsten. Sie beginnt unsichtbar unter der Erde. Wenn oberirdisch gelbe Blätter, schlaffe Triebe und weiche Stiele erscheinen, ist oft schon ein großer Teil der Wurzeln betroffen. Trotzdem lassen sich viele Pflanzen retten, wenn man schnell und entschlossen handelt.
 

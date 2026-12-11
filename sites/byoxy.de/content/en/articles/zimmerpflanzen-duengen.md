@@ -2,6 +2,8 @@
 slug: fertilize-houseplants-when-with-what-and-how-much-is-really-necessary
 title: "Fertilize houseplants: when, with what and how much is really necessary"
 description: "Everything about fertilizing houseplants: what NPK means, liquid fertilizer, slow-release fertilizer and organic fertilizer, the correct dosage, fertilizer breaks and signs of deficiency or…"
+image: /img/zimmerpflanzen-duengen.webp
+imageAlt: "Fertilize houseplants: when, with what and how much is really necessary"
 ---
 Houseplants live in a limited volume of soil. The nutrients that are in the soil when you buy or repot are used up or washed out after a few weeks to months. Without replenishment, new leaves become smaller and paler and growth stops. At the same time, too much fertilizer is more damaging than too little: salts accumulate, roots burn, leaf tips turn brown.
 

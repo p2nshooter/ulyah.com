@@ -2,6 +2,8 @@
 slug: fight-mealybugs-and-mealybugs-white-cotton-on-houseplants
 title: "Fight mealybugs and mealybugs: white cotton on houseplants"
 description: "How you can recognize mealybugs and mealybugs, why they are so stubborn and how to get rid of them: dabbing with alcohol, oil and soap preparations, root lice, beneficial insects and prevention."
+image: /img/wollaeuse-und-schmierlaeuse.webp
+imageAlt: "Fight mealybugs and mealybugs: white cotton on houseplants"
 ---
 White, cottony flakes in the leaf axils, sticky leaves and a plant that is careless despite good care: these are typical signs of mealybugs, also known as mealybugs. These scale insect relatives are among the most persistent pests on houseplants because they hide well and are protected by their wax coating. With perseverance and the right methods, they can still be removed permanently.
 

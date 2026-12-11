@@ -2,6 +2,8 @@
 slug: water-houseplants-correctly-when-how-much-and-with-what-water
 title: "Water houseplants correctly: when, how much and with what water"
 description: "The Complete Guide to Watering Houseplants: Finger Test, Watering Methods, Water Quality, Avoiding Waterlogging, Winter Watering and Signs of Too Much or Too Little Water."
+image: /img/zimmerpflanzen-richtig-giessen.webp
+imageAlt: "Water houseplants correctly: when, how much and with what water"
 ---
 Incorrect watering is the most common cause of houseplants dying. And this is much more often caused by too much water than by too little water. The problem is that both defects can present themselves similarly: drooping leaves, yellow leaves, and brown tips can indicate both thirst and drowned roots. If you understand what is happening in the pot, you will water more safely.
 

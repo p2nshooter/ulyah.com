@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: Mealybug (englisch) | https://www.rhs.org.uk/biodiversity/mealybug
   - Royal Horticultural Society: Indoor plants, sap-feeding insects (englisch) | https://www.rhs.org.uk/biodiversity/indoor-plants-sap-feeding-insects
+image: /img/wollaeuse-und-schmierlaeuse.webp
+imageAlt: "Wollläuse und Schmierläuse bekämpfen: weiße Watte an Zimmerpflanzen"
 ---
 Weiße, wattige Flöckchen in den Blattachseln, klebrige Blätter und eine Pflanze, die trotz guter Pflege kümmert: Das sind typische Anzeichen für Wollläuse, auch Schmierläuse genannt. Diese Schildlausverwandten gehören zu den hartnäckigsten Schädlingen an Zimmerpflanzen, weil sie sich gut verstecken und durch ihre Wachsschicht geschützt sind. Mit Ausdauer und den richtigen Methoden lassen sie sich trotzdem dauerhaft entfernen.
 

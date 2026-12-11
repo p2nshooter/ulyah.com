@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Tomaten im Kübel | https://www.lwg.bayern.de/gartenakademie/gartendokumente/wochentipps/376373/index.php
   - Bayerische Gartenakademie: Balkongemüse – der Gemüsegarten auf kleinstem Raum | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/150326/index.php
+image: /img/tomaten-auf-dem-balkon.webp
+imageAlt: "Tomaten auf dem Balkon: Sorten, Kübel, Ausgeizen und eine reiche Ernte"
 ---
 Sonnengereifte Tomaten vom eigenen Balkon schmecken unvergleichlich besser als die aus dem Supermarkt. Und Tomaten gehören zu den Gemüsen, die sich am besten im Kübel ziehen lassen. Mit der richtigen Sorte, einem großen Gefäß, einem sonnigen, regengeschützten Platz und regelmäßiger Pflege ist eine reiche Ernte auch auf kleinem Raum möglich.
 

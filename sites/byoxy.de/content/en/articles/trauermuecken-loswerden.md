@@ -2,6 +2,8 @@
 slug: getting-rid-of-fungus-gnats-causes-yellow-plates-nematodes-and
 title: "Getting Rid of Fungus Gnats: Causes, Yellow Plates, Nematodes and Prevention"
 description: "This is how you get rid of fungus gnats in the potting soil permanently: understand the life cycle, let the soil dry out, yellow plaques, nematodes, sand layer, check home remedies and prevention."
+image: /img/trauermuecken-loswerden.webp
+imageAlt: "Getting Rid of Fungus Gnats: Causes, Yellow Plates, Nematodes and Prevention"
 ---
 Small black mosquitoes that emerge from the potting soil when watering and buzz around the plants: Fungus gnats are the most common pest on houseplants. The adults are harmless but annoying. Their larvae, which live in the soil and can eat fine roots and seedlings in severe infestations, are problematic. The good news: With the right approach, you can get rid of them in just a few weeks.
 

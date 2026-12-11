@@ -2,6 +2,8 @@
 slug: detecting-and-saving-root-rot-emergency-plan-for-drowned-houseplants
 title: "Detecting and Saving Root Rot: Emergency Plan for Drowned Houseplants"
 description: How to recognize root rot on houseplants, how to distinguish between healthy and rotten roots, how to save the plant step by step, how to use cuttings as a plan B and how to prevent rot.
+image: /img/wurzelfaeule-erkennen-und-retten.webp
+imageAlt: "Detecting and Saving Root Rot: Emergency Plan for Drowned Houseplants"
 ---
 Root rot is one of the most common causes of death for houseplants and is also one of the most insidious. It begins invisibly underground. When yellow leaves, limp shoots and soft stems appear above ground, a large part of the roots are often already affected. Nevertheless, many plants can be saved if you act quickly and decisively.
 

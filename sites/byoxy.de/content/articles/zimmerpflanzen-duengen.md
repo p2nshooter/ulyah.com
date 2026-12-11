@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
+image: /img/zimmerpflanzen-duengen.webp
+imageAlt: "Zimmerpflanzen düngen: wann, womit und wie viel wirklich nötig ist"
 ---
 Zimmerpflanzen leben in einem begrenzten Erdvolumen. Die Nährstoffe, die beim Kauf oder Umtopfen in der Erde stecken, sind nach einigen Wochen bis Monaten verbraucht oder ausgewaschen. Ohne Nachschub werden neue Blätter kleiner und blasser, das Wachstum stockt. Gleichzeitig schadet zu viel Dünger mehr als zu wenig: Salze reichern sich an, Wurzeln verbrennen, Blattspitzen werden braun.
 

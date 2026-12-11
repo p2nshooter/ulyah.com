@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
+image: /img/zimmerpflanzen-richtig-giessen.webp
+imageAlt: "Zimmerpflanzen richtig gießen: wann, wie viel und mit welchem Wasser"
 ---
 Falsches Gießen ist die häufigste Ursache, warum Zimmerpflanzen eingehen. Und zwar viel öfter durch zu viel als durch zu wenig Wasser. Das Problem ist, dass sich beide Fehler ähnlich zeigen können: Hängende Blätter, gelbe Blätter und braune Spitzen können sowohl auf Durst als auch auf ertrunkene Wurzeln hinweisen. Wer versteht, was im Topf passiert, gießt sicherer.
 

@@ -2,6 +2,8 @@
 slug: tomatoes-on-the-balcony-varieties-containers-planting-and-a-rich
 title: "Tomatoes on the balcony: varieties, containers, planting and a rich harvest"
 description: "This is how tomatoes succeed on the balcony: suitable varieties, container size and soil, plants, supports, rooting, watering and fertilizing, rain protection against brown rot, blossom end rot…"
+image: /img/tomaten-auf-dem-balkon.webp
+imageAlt: "Tomatoes on the balcony: varieties, containers, planting and a rich harvest"
 ---
 Sun-ripened tomatoes from your own balcony taste incomparably better than those from the supermarket. And tomatoes are one of the vegetables that are best grown in a container. With the right variety, a large container, a sunny, rain-protected place and regular care, a rich harvest is possible even in a small space.
 
