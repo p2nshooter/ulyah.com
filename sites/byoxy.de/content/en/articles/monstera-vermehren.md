@@ -2,6 +2,8 @@
 slug: propagate-monstera-cuttings-with-nodes-aerial-roots-and-moss
 title: "Propagate Monstera: Cuttings with nodes, aerial roots and moss"
 description: "This is how you can successfully propagate the Monstera: Find nodes and aerial roots, cut correctly, root in water, soil, sphagnum or perlite, moss on the plant and care for the young plants."
+image: /img/monstera-vermehren.webp
+imageAlt: "Propagate Monstera: Cuttings with nodes, aerial roots and moss"
 ---
 The Monstera is not only one of the most popular houseplants, it is also surprisingly easy to propagate. If you understand their anatomy, you can grow several new plants from a large Monstera and shape the mother plant at the same time. There is a single crucial detail that many people overlook: the knot. Without nodes, each cutting remains a leaf in the vase that never becomes a new plant.
 

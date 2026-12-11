@@ -2,6 +2,8 @@
 slug: overwinter-potted-plants-light-dark-cool-or-outside-with-protection
 title: "Overwinter potted plants: light, dark, cool or outside with protection"
 description: "This is how you properly overwinter oleanders, citrus, olives, geraniums, fuchsias, angel's trumpets and the like: frost hardiness, winter quarters, temperature, light, watering, pests and…"
+image: /img/kuebelpflanzen-ueberwintern.webp
+imageAlt: "Overwinter potted plants: light, dark, cool or outside with protection"
 ---
 Oleander, lemon trees, olives, geraniums and fuchsias transform the balcony and terrace into a Mediterranean garden in summer. But when the nights get cold in autumn, the question arises: what to do with the plants? Many potted plants come from warmer regions and can tolerate little or no frost. However, with the right winter quarters and appropriate care, they survive the winter well and start the new season strong in spring.
 

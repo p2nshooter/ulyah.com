@@ -2,6 +2,8 @@
 slug: humidity-for-houseplants-measuring-increasing-and-typical-myths
 title: "Humidity for houseplants: measuring, increasing and typical myths"
 description: Why tropical houseplants need air humidity, how to measure it and increase it effectively, what spraying really does and how to avoid mold and condensation.
+image: /img/luftfeuchtigkeit-fuer-zimmerpflanzen.webp
+imageAlt: "Humidity for houseplants: measuring, increasing and typical myths"
 ---
 Many popular houseplants come from tropical rainforests, where humidity is often 70 to 90 percent. In heated apartments, however, it often drops to 30 percent or less in winter. For some plants this is not a problem, others react with brown leaf edges, curled leaves or spider mite infestation.
 

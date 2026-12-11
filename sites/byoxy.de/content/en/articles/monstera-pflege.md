@@ -2,6 +2,8 @@
 slug: caring-for-monstera-location-watering-repotting-and-holes-in-the
 title: "Caring for Monstera: location, watering, repotting and holes in the leaves"
 description: "Everything about Monstera deliciosa: the right location, watering without waterlogging, soil, fertilizer, moss stick, repotting, why leaves don't get holes and how to solve typical problems."
+image: /img/monstera-pflege.webp
+imageAlt: "Caring for Monstera: location, watering, repotting and holes in the leaves"
 ---
 The Monstera, also known as window leaf, is one of the most popular houseplants ever. Its large, deeply slotted leaves immediately bring a jungle feel to the home, and it is considered hardy and forgiving. Nevertheless, it has clear preferences: If you keep it too dark, water it too much or never repot it, you will get a plant with small, unslit leaves, long shoots and yellow spots.
 

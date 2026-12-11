@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Gartentipps | https://www.lwg.bayern.de/gartenakademie-gartentipps
   - Bayerische Gartenakademie: Kiste, Kübel und Sack – wenig Platz (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/180720-lwg-folder-mobil.pdf
+image: /img/kuebelpflanzen-ueberwintern.webp
+imageAlt: "Kübelpflanzen überwintern: hell, dunkel, kühl oder draußen mit Schutz"
 ---
 Oleander, Zitronenbäumchen, Olive, Geranien und Fuchsien verwandeln Balkon und Terrasse im Sommer in einen mediterranen Garten. Doch wenn im Herbst die Nächte kalt werden, stellt sich die Frage: Wohin mit den Pflanzen? Viele Kübelpflanzen stammen aus wärmeren Regionen und vertragen keinen oder nur wenig Frost. Mit dem richtigen Winterquartier und angepasster Pflege überstehen sie den Winter jedoch gut und starten im Frühjahr kräftig in die neue Saison.
 

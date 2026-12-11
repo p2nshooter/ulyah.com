@@ -2,6 +2,8 @@
 slug: caring-for-orchids-phalaenopsis-watering-diving-and-new-flowers
 title: "Caring for orchids (Phalaenopsis): watering, diving and new flowers"
 description: "How to properly care for butterfly orchids: bright location, diving instead of watering, the right substrate, repotting, cutting back the panicle and how to trigger a new flower."
+image: /img/orchideen-phalaenopsis-pflege.webp
+imageAlt: "Caring for orchids (Phalaenopsis): watering, diving and new flowers"
 ---
 The butterfly orchid, botanically Phalaenopsis, is by far the most common orchid on German windowsills. It blooms for months, is available in many colors and yet is considered difficult by many. The reason is usually that it is treated like a normal potted plant. In nature, Phalaenopsis do not grow in soil, but rather sit on tree bark. Anyone who understands this understands almost all of their needs.
 

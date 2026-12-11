@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
+image: /img/licht-fuer-zimmerpflanzen.webp
+imageAlt: "Licht für Zimmerpflanzen: Standorte richtig einschätzen und Pflanzenlampen nutzen"
 ---
 Licht ist für Pflanzen Nahrung. Mit Hilfe von Licht bilden sie in ihren Blättern Zucker, aus dem sie wachsen. Trotzdem wird Licht bei Zimmerpflanzen oft unterschätzt, denn unser Auge passt sich an und empfindet auch einen eher dunklen Raum als hell. Für eine Pflanze ist der Unterschied zwischen einem Platz direkt am Fenster und einem drei Meter entfernten Regal dagegen enorm.
 

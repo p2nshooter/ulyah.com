@@ -2,6 +2,8 @@
 slug: light-for-houseplants-correctly-assess-locations-and-use-plant-lamps
 title: "Light for houseplants: correctly assess locations and use plant lamps"
 description: How much light houseplants need, how to assess window directions and distances, how to recognize a lack of light and sunburn and how to use plant lamps sensibly.
+image: /img/licht-fuer-zimmerpflanzen.webp
+imageAlt: "Light for houseplants: correctly assess locations and use plant lamps"
 ---
 Light is food for plants. With the help of light, they produce sugar in their leaves from which they grow. Nevertheless, light is often underestimated in houseplants because our eyes adapt and perceive even a dark room as bright. For a plant, however, the difference between a place right next to the window and a shelf three meters away is enormous.
 

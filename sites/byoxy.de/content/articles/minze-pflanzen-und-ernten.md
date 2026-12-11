@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Balkongemüse – der Gemüsegarten auf kleinstem Raum | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/150326/index.php
   - NABU: Balkon – Naturoase auf kleinem Raum | https://www.nabu.de/umwelt-und-ressourcen/oekologisch-leben/balkon-und-garten/grundlagen/balkon/26201.html
+image: /img/minze-pflanzen-und-ernten.webp
+imageAlt: "Minze pflanzen und ernten: Sorten, Topfkultur, Rückschnitt und Vermehrung"
 ---
 Minze ist eines der dankbarsten Kräuter überhaupt. Sie wächst schnell, verträgt auch Halbschatten, kommt jedes Jahr wieder und liefert Blätter für Tee, Limonade, Salate, Desserts und Cocktails. Gleichzeitig ist sie für ihren Wuchsdrang berüchtigt: Im Beet überwuchert sie schnell alles in der Nachbarschaft. Im Topf lässt sie sich dagegen gut im Zaum halten und ist ideal für Balkon und Fensterbank.
 

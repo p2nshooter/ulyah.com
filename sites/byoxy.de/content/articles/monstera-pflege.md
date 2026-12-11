@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - ASPCA: These houseplants can cause trouble for your pets (englisch) | https://www.aspca.org/news/these-houseplants-can-cause-trouble-your-pets
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
+image: /img/monstera-pflege.webp
+imageAlt: "Monstera pflegen: Standort, Gießen, Umtopfen und Löcher in den Blättern"
 ---
 Die Monstera, auch Fensterblatt genannt, ist eine der beliebtesten Zimmerpflanzen überhaupt. Ihre großen, tief geschlitzten Blätter bringen sofort ein Gefühl von Dschungel in die Wohnung, und sie gilt als robust und verzeihend. Trotzdem hat sie klare Vorlieben: Wer sie zu dunkel stellt, zu viel gießt oder nie umtopft, bekommt eine Pflanze mit kleinen, ungeschlitzten Blättern, langen Trieben und gelben Flecken.
 

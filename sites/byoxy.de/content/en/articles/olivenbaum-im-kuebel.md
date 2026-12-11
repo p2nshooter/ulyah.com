@@ -2,6 +2,8 @@
 slug: olive-tree-in-a-pot-location-watering-pruning-and-safe-through-the
 title: "Olive tree in a pot: location, watering, pruning and safe through the winter"
 description: "This is how an olive tree thrives in a pot on the balcony and terrace: sun, soil, watering, fertilizing, pruning, flowers and fruits, winter quarters or winter protection and the most common problems."
+image: /img/olivenbaum-im-kuebel.webp
+imageAlt: "Olive tree in a pot: location, watering, pruning and safe through the winter"
 ---
 An olive tree brings a piece of the Mediterranean to the balcony and terrace. With its silvery-green leaves, gnarled trunk and calmness, it appears elegant, and many people associate it with vacation and sun. Olive trees are long-lived and slow-growing, and a well-cared-for tree can thrive in a container for many years.
 

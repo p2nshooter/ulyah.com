@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - ASPCA: Toxic and non-toxic plant list – cats (englisch) | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+image: /img/orchideen-phalaenopsis-pflege.webp
+imageAlt: "Orchideen (Phalaenopsis) pflegen: Gießen, Tauchen und neue Blüten"
 ---
 Die Schmetterlingsorchidee, botanisch Phalaenopsis, ist die mit Abstand häufigste Orchidee auf deutschen Fensterbänken. Sie blüht monatelang, ist in vielen Farben erhältlich und gilt dennoch bei vielen als schwierig. Der Grund liegt meist darin, dass sie wie eine normale Topfpflanze behandelt wird. Phalaenopsis wachsen in der Natur aber nicht in Erde, sondern sitzen auf Baumrinde. Wer das versteht, versteht fast alle ihre Bedürfnisse.
 

@@ -2,6 +2,8 @@
 slug: planting-and-harvesting-mint-varieties-pot-cultivation-pruning-and
 title: "Planting and harvesting mint: varieties, pot cultivation, pruning and propagation"
 description: "Mint on the balcony and windowsill: popular varieties, location, pot instead of bed, watering, harvesting correctly, pruning, propagation, overwintering and drying."
+image: /img/minze-pflanzen-und-ernten.webp
+imageAlt: "Planting and harvesting mint: varieties, pot cultivation, pruning and propagation"
 ---
 Mint is one of the most rewarding herbs of all. It grows quickly, tolerates partial shade, comes back every year and provides leaves for tea, lemonade, salads, desserts and cocktails. At the same time, it is notorious for its urge to grow: in the bed, it quickly overgrows everything in the neighborhood. In the pot, however, it can be kept well under control and is ideal for balconies and windowsills.
 

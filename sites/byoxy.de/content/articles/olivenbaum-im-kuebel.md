@@ -8,6 +8,8 @@ change: Quellen ergänzt und Angaben anhand der Quellen geprüft
 sources:
   - Bayerische Gartenakademie: Kiste, Kübel und Sack – wenig Platz (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/180720-lwg-folder-mobil.pdf
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
+image: /img/olivenbaum-im-kuebel.webp
+imageAlt: "Olivenbaum im Kübel: Standort, Gießen, Schnitt und sicher durch den Winter"
 ---
 Ein Olivenbaum bringt ein Stück Mittelmeer auf Balkon und Terrasse. Mit seinen silbrig-grünen Blättern, dem knorrigen Stamm und seiner Ruhe wirkt er elegant, und viele Menschen verbinden ihn mit Urlaub und Sonne. Olivenbäume sind langlebig und wachsen langsam, und ein gut gepflegter Baum kann über viele Jahre im Kübel gedeihen.
 
