@@ -3,6 +3,8 @@ title: "Lighting Your Home Well: Brighter, Safer and More Beautiful Rooms for Ch
 description: "Why we need more light as we age, and how to light each room: layers of light, bulb brightness and colour, task lamps, stairs and night lighting, and making the most of daylight."
 category: home-and-garden
 date: 2026-11-01
+image: /img/lighting-your-home-well.webp
+imageAlt: "Lighting Your Home Well: Brighter, Safer and More Beautiful Rooms for Changing Eyes"
 ---
 It often happens gradually. The book that was easy to read in the armchair now needs to be held closer to the window. The steps down to the garden seem darker in the evening. Choosing between navy and black socks in the bedroom has become a guessing game. As we get older, our eyes typically need more light to see clearly, and they adapt more slowly when moving between bright and dim spaces. Lighting that seemed perfectly adequate twenty years ago may now leave us squinting, straining or at risk of a stumble.
 

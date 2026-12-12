@@ -3,6 +3,8 @@ title: "House Swapping and House Sitting: Travelling Further, Staying Longer and
 description: "How home exchanges and house sitting work, their pros and cons, finding a reputable platform, building trust, preparing homes, insurance and agreements, and staying safe."
 category: travel-and-discovery
 date: 2026-11-01
+image: /img/house-swapping-and-house-sitting.webp
+imageAlt: "House Swapping and House Sitting: Travelling Further, Staying Longer and Living Like a Local"
 ---
 Imagine spending three weeks in a cottage in the countryside, a flat overlooking a harbour or a house with a garden in a city you have always wanted to know, with a kitchen to cook in, a sofa to read on and neighbours to greet, without paying for a hotel. For a growing number of women after fifty, house swapping and house sitting make this possible. Both approaches turn travel into something slower and more local: instead of passing through, you live somewhere for a while. They suit people with flexible time, a love of homes and gardens, and a sense of adventure.
 
