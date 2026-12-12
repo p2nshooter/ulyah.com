@@ -3,6 +3,8 @@ title: "Caring for Your Clothes So They Last: Washing, Drying, Storing and Small
 description: "How to keep favourite clothes looking good for years: care labels, gentler washing, drying without damage, pilling, protecting knitwear from moths, storage and small repairs."
 category: style-and-wardrobe
 date: 2026-11-01
+image: /img/caring-for-your-clothes.webp
+imageAlt: "Caring for Your Clothes So They Last: Washing, Drying, Storing and Small Repairs"
 ---
 After fifty, many women find that they buy fewer clothes but better ones. A cashmere jumper that feels like a hug, a perfectly cut pair of trousers, a silk blouse that flatters every time. These are pieces we want to keep for years. Yet clothes rarely wear out from wearing; more often they are worn out by washing too hot, drying too fast, storing badly or ignoring a small problem until it becomes a big one. Good care keeps clothes looking new, saves money and is kinder to the planet.
 

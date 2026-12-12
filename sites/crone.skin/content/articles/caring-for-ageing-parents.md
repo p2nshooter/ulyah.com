@@ -3,6 +3,8 @@ title: "Caring for Ageing Parents While Looking After Yourself: Conversations, S
 description: "A gentle guide for women supporting older parents: difficult conversations, paperwork, finding help and services, sharing the load with siblings and protecting your own health."
 category: purpose-and-connection
 date: 2026-11-01
+image: /img/caring-for-ageing-parents.webp
+imageAlt: "Caring for Ageing Parents While Looking After Yourself: Conversations, Support and Boundaries"
 ---
 Many women in their fifties and sixties find themselves in the middle of several generations at once: adult children who still need support, perhaps grandchildren, and parents who are growing older and gradually needing more help. Caring for an ageing parent can be an expression of love and gratitude, and it can bring moments of real closeness. It can also be exhausting, worrying and complicated, especially when it has to be balanced with work, family and your own health.
 

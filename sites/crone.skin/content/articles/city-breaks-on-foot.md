@@ -3,6 +3,8 @@ title: "City Breaks on Foot: Planning a Short Trip at Your Own Pace, With Comfor
 description: "How to plan a city break that suits you after fifty: choosing a city and a season, a well-placed hotel, a gentle daily rhythm, walking routes, museums without exhaustion, eating well and staying safe."
 category: travel-and-discovery
 date: 2026-11-01
+image: /img/city-breaks-on-foot.webp
+imageAlt: "City Breaks on Foot: Planning a Short Trip at Your Own Pace, With Comfort and Curiosity"
 ---
 A few days in a beautiful city can be one of the most refreshing ways to travel. There is no long journey to recover from, no complicated itinerary, just streets to wander, buildings to admire, museums to explore, cafés to rest in and the pleasure of discovering somewhere new. City breaks suit many women after fifty particularly well: they can be short, flexible and full of culture, and they can be done alone, with a friend, with a partner or with family.
 

@@ -3,6 +3,8 @@ title: "Choosing a Good Coat After Fifty: Styles, Fabrics, Fit and a Coat That L
 description: "How to choose a coat that flatters, keeps you warm and lasts: coat styles, wool, down and technical fabrics, checking fit and quality, versatile colours and coat care."
 category: style-and-wardrobe
 date: 2026-11-01
+image: /img/choosing-a-good-coat.webp
+imageAlt: "Choosing a Good Coat After Fifty: Styles, Fabrics, Fit and a Coat That Lasts for Years"
 ---
 For a large part of the year, in many climates, a coat is the first thing people see. It goes over everything else, it is worn almost every day, and it can make a simple outfit look polished or turn a carefully chosen look into a shapeless bundle. A good coat is also one of the most valuable investments in a wardrobe: well chosen, it can serve beautifully for many winters.
 
