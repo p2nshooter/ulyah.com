@@ -3,6 +3,8 @@ title: "Dancing for Fitness and Joy After Fifty: Finding a Style, a Class and th
 description: "Why dancing is such a rewarding way to stay active after fifty, the styles to try from ballroom to folk and Zumba, choosing a class, what to wear, starting safely and dancing at home."
 category: move-and-thrive
 date: 2026-11-01
+image: /img/dancing-for-fitness-and-joy.webp
+imageAlt: "Dancing for Fitness and Joy After Fifty: Finding a Style, a Class and the Confidence to Start"
 ---
 Ask a room full of women over fifty what kind of exercise they enjoy, and many will say they do not really enjoy exercise at all. Ask them whether they like to dance, and faces light up. Dancing is exercise in disguise: it moves the whole body, challenges the brain, lifts the mood and very often brings people together. You do not need a partner, a perfect sense of rhythm or a dancer's body. You need comfortable shoes, a little courage and somewhere to begin.
 

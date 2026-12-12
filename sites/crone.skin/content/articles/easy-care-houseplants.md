@@ -3,6 +3,8 @@ title: "Easy-Care Houseplants: Bringing Green Life Indoors Without the Fuss"
 description: "How to choose houseplants that thrive with little effort: reading the light, forgiving plants for beginners, watering, pots and soil, pests, pet safety and small spaces."
 category: home-and-garden
 date: 2026-11-01
+image: /img/easy-care-houseplants.webp
+imageAlt: "Easy-Care Houseplants: Bringing Green Life Indoors Without the Fuss"
 ---
 There is something deeply comforting about a home filled with green, growing things. A trailing plant on a bookshelf, a tall leafy specimen in a bright corner, a pot of herbs on the kitchen windowsill: plants soften a room, bring life to quiet spaces and give us something to tend and watch. For women who have downsized from a house with a garden, or who are spending more time at home, houseplants can be a real source of pleasure. Yet many people are put off by memories of plants that wilted, yellowed or simply gave up despite their best efforts.
 

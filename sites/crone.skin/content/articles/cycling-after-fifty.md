@@ -3,6 +3,8 @@ title: "Cycling After Fifty: Getting Back on a Bike, Choosing an E-Bike and Ridi
 description: "How to return to cycling after fifty: choosing a comfortable bike or e-bike, getting the fit right, building confidence, staying safe, gentle routes and bike care."
 category: move-and-thrive
 date: 2026-11-01
+image: /img/cycling-after-fifty.webp
+imageAlt: "Cycling After Fifty: Getting Back on a Bike, Choosing an E-Bike and Riding With Confidence"
 ---
 Many women remember cycling as children: the freedom of rolling down a hill, the wind in their hair, the feeling of going somewhere under their own power. Then life intervened, the bicycle went into the shed and decades passed. Cycling after fifty can bring that freedom back. It is a gentle way to move, easy on the joints for many people, a practical way to run errands and a lovely way to explore. Electric bikes have opened the door for people who would not otherwise attempt hills or longer distances.
 

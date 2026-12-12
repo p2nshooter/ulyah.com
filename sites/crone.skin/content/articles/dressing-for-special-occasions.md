@@ -3,6 +3,8 @@ title: "Dressing for Special Occasions After Fifty: Weddings, Parties, Ceremonie
 description: "What to wear to weddings, parties, dinners and ceremonies after fifty: dress codes, flattering shapes, fabrics, shoes, layers, accessories and shopping wisely."
 category: style-and-wardrobe
 date: 2026-11-01
+image: /img/dressing-for-special-occasions.webp
+imageAlt: "Dressing for Special Occasions After Fifty: Weddings, Parties, Ceremonies and Evenings Out"
 ---
 An invitation arrives: a family wedding, a milestone birthday, a grandchild's graduation, a gala dinner. Alongside the pleasure comes the familiar question, what on earth shall I wear? For many women after fifty, special occasions bring extra uncertainty. The body has changed, the shops seem full of clothes designed for someone else, and the fear of looking either frumpy or trying too hard can take the joy out of getting ready.
 
