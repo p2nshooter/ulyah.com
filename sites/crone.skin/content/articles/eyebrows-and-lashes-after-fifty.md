@@ -3,6 +3,8 @@ title: "Eyebrows and Lashes After Fifty: Shaping, Filling and Framing Your Eyes"
 description: "Why brows and lashes change after fifty, how to find a flattering brow shape, pencils, powders and gels compared, tinting, mascara that does not flake, and when to ask a doctor about hair loss."
 category: beauty-after-fifty
 date: 2026-11-01
+image: /img/eyebrows-and-lashes-after-fifty.webp
+imageAlt: "Eyebrows and Lashes After Fifty: Shaping, Filling and Framing Your Eyes"
 ---
 Of all the changes a face goes through after fifty, few make as much difference to the overall impression as the eyebrows. Brows frame the eyes, give the face its expression and balance the features. When they become thinner, paler, sparser at the tail or a little unruly, the whole face can look tired, even when we feel anything but. Lashes, too, often become shorter and finer. The good news is that a few minutes of care and the right products can restore that frame beautifully, without a heavy, drawn-on look.
 

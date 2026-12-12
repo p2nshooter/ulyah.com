@@ -3,6 +3,8 @@ title: "Everyday Sun Protection After Fifty: Sunscreen, Hats, Shade and Checking
 description: "A calm, practical guide to protecting mature skin from the sun: how sunscreen labels work, how much to apply, sunscreen under makeup, hats, clothing and sunglasses, and why checking your skin matters."
 category: beauty-after-fifty
 date: 2026-11-01
+image: /img/everyday-sun-protection.webp
+imageAlt: "Everyday Sun Protection After Fifty: Sunscreen, Hats, Shade and Checking Your Skin"
 ---
 Sun protection is often presented as a summer holiday chore: a bottle of sunscreen packed for the beach and forgotten for the rest of the year. Yet for skin after fifty, everyday protection is one of the most effective things we can do to keep it comfortable, even-toned and healthy. Years of sun exposure show up as dark spots, uneven texture, fine lines and dryness, and the skin's own defences change with age. The good news is that a few simple habits, built into the morning routine, make a real difference at any age.
 

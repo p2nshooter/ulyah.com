@@ -3,6 +3,8 @@ title: "Glasses and Makeup That Work Together: Frames That Flatter and Eye Makeu
 description: "How to choose frames that suit your face, colouring and brows after fifty, and how to adapt eye makeup, concealer and lipstick when you wear glasses, including tips for reading glasses and varifocals."
 category: beauty-after-fifty
 date: 2026-11-01
+image: /img/glasses-and-makeup.webp
+imageAlt: "Glasses and Makeup That Work Together: Frames That Flatter and Eye Makeup That Shows"
 ---
 For many women, the years after fifty bring a new accessory that sits right in the middle of the face: glasses. Some have worn them all their lives; others start with a pair of reading glasses and gradually find themselves wearing them most of the day. Glasses change how the face looks more than almost any other item. The right frames can lift the face, bring out the eyes and become part of a signature style. The wrong ones can drag features down, hide the brows or make eye makeup disappear.
 
