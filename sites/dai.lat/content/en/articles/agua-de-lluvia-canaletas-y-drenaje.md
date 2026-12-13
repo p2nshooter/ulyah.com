@@ -2,6 +2,8 @@
 slug: rainwater-gutters-and-drainage-how-to-get-water-away-from-the-house
 title: "Rainwater, Gutters, and Drainage: How to Get Water Away from the House Before It Does Damage"
 description: Well-sized gutters and downspouts, slopes of the land, patio gratings, drains, retaining walls and non-return valves so that heavy rains do not damage walls, floors or foundations.
+image: /img/agua-de-lluvia-canaletas-y-drenaje.webp
+imageAlt: "Rainwater, Gutters, and Drainage: How to Get Water Away from the House Before It Does Damage"
 ---
 In much of Latin America it doesn't rain little by little: it rains in buckets. A tropical downpour or a summer storm can deliver in an hour what falls elsewhere in a week. If water from the roof falls directly next to the walls, if the patio does not have a slope or if the gutters are clogged, the result appears quickly: wet walls, raised floors, weakened foundations, flooded patios and, sometimes, water that enters under the doors.
 

@@ -2,6 +2,8 @@
 slug: expanding-the-house-with-a-second-floor-structure-permits-stairs-and
 title: "Expanding the house with a second floor: structure, permits, stairs and costly mistakes"
 description: "Before building upwards: structural evaluation, permits, waiting rods, stairs, installations, lightweight systems and the most common mistakes of expansions in Latin America."
+image: /img/ampliar-la-casa-segundo-piso.webp
+imageAlt: "Expanding the house with a second floor: structure, permits, stairs and costly mistakes"
 ---
 In many Latin American cities, houses grow as families grow. First the ground floor is built, we live in it for a few years and, when the money arrives or a child forms their own home, a second floor is built. The steel rods that protrude from the columns on so many rooftops, awaiting expansion, are part of the region's urban landscape.
 

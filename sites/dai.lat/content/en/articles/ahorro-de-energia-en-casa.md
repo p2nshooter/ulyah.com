@@ -2,6 +2,8 @@
 slug: saving-energy-at-home-where-electricity-and-gas-goes-and-how-to-spend
 title: "Saving energy at home: where electricity and gas goes and how to spend less"
 description: How to read the bill, measure the consumption of each appliance and save on refrigerators, hot water, electricity, air conditioning, cooking and washing, plus what you should know before…
+image: /img/ahorro-de-energia-en-casa.webp
+imageAlt: "Saving energy at home: where electricity and gas goes and how to spend less"
 ---
 The electricity and gas bill weighs more and more on the family budget. In many countries in the region, in addition, rates rise in blocks: the more consumed, the more expensive each kilowatt is. Therefore, reducing consumption not only lowers the bill, but sometimes avoids going to a higher rate. And every kilowatt that is not used is also a small help for the environment.
 

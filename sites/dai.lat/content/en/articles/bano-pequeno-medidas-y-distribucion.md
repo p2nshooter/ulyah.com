@@ -2,6 +2,8 @@
 slug: small-bathroom-minimum-measurements-distribution-and-tricks-to-make
 title: "Small bathroom: minimum measurements, distribution and tricks to make it feel spacious"
 description: How much space do toilet, sink and shower need, how to distribute a small bathroom, which door is best, how to gain storage and what safety rules cannot be missed.
+image: /img/bano-pequeno-medidas-y-distribucion.webp
+imageAlt: "Small bathroom: minimum measurements, distribution and tricks to make it feel spacious"
 ---
 In many Latin American homes the bathroom is the smallest room in the house. In a new apartment it can measure just over three square meters, and in an old house it is sometimes a space stolen from a hallway or a patio. Even so, it is one of the most used rooms and one of the most expensive to renovate: it has water, drains, electricity, humidity and finishes that should last for many years.
 

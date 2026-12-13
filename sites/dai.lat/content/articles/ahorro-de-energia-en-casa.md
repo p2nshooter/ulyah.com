@@ -3,6 +3,8 @@ title: "Ahorro de energía en casa: dónde se va la electricidad y el gas y cóm
 description: "Cómo leer la factura, medir el consumo de cada aparato y ahorrar en refrigerador, agua caliente, luz, aire acondicionado, cocina y lavado, más lo que conviene saber antes de instalar paneles solares."
 category: confort-y-sostenibilidad
 date: 2026-10-11
+image: /img/ahorro-de-energia-en-casa.webp
+imageAlt: "Ahorro de energía en casa: dónde se va la electricidad y el gas y cómo gastar menos"
 ---
 La factura de luz y gas pesa cada vez más en el presupuesto familiar. En muchos países de la región, además, las tarifas suben por bloques: cuanto más se consume, más caro es cada kilovatio. Por eso, reducir el consumo no solo baja la cuenta, sino que a veces evita pasar a una tarifa más alta. Y cada kilovatio que no se usa también es una pequeña ayuda para el ambiente.
 

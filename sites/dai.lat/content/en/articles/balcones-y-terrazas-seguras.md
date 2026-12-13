@@ -2,6 +2,8 @@
 slug: safe-balconies-and-terraces-railings-weight-drains-and-how-to-enjoy
 title: "Safe balconies and terraces: railings, weight, drains and how to enjoy them without risks"
 description: Height and design of railings, weight supported by a balcony, signs of deterioration, drains, pots and objects that can fall, grills, enclosures and how to take care of children and pets.
+image: /img/balcones-y-terrazas-seguras.webp
+imageAlt: "Safe balconies and terraces: railings, weight, drains and how to enjoy them without risks"
 ---
 In cities, the balcony or terrace is often the only outdoor space in the home. There you drink your morning coffee, grow plants, hang clothes, gather your family or watch the city at sunset. That is why it is advisable to take care of it like any room in the house, and with an important difference: it is a space in height, exposed to the weather, that supports cantilevered weight and from which people or objects can fall.
 

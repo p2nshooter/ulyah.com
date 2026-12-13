@@ -2,6 +2,8 @@
 slug: thermal-insulation-of-the-roof-how-to-stop-the-heat-of-the-slab-sheet
 title: "Thermal insulation of the roof: how to stop the heat of the slab, sheet or tile"
 description: "Reflective coatings, insulators, radiant barriers, ventilated double roofs and green roofs: how to protect the roof according to its type and your climate, safely and without humidity."
+image: /img/aislamiento-termico-del-techo.webp
+imageAlt: "Thermal insulation of the roof: how to stop the heat of the slab, sheet or tile"
 ---
 If the bedroom on the top floor is the warmest in your house, if the ceiling feels warm when you touch it at night, or if the cold comes down from above in winter, the problem is probably with the roof. The roof is the part of the house that receives the most sun, especially in the tropical zone, where the sun passes almost vertically for much of the year. An unprotected concrete slab or metal sheet can reach temperatures well above that of the air and continue to radiate heat inward for hours.
 

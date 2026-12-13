@@ -2,6 +2,8 @@
 slug: kitchen-storage-cupboard-pantry-and-drawers-organized-without-pests
 title: "Kitchen storage: cupboard, pantry and drawers organized without pests or humidity"
 description: How to organize cupboards, drawers, pantry and refrigerator by areas of use, protect grains and flour from weevils and humidity, take advantage of corners and store cleaning products safely.
+image: /img/almacenamiento-en-la-cocina.webp
+imageAlt: "Kitchen storage: cupboard, pantry and drawers organized without pests or humidity"
 ---
 A kitchen can have new furniture and stone countertops and still be chaotic: pots that fall when you open the door, lids that never appear, spices repeated because you couldn't see what was already there, flour with weevils at the back of the cupboard. Almost always the problem is not a lack of space, but rather the way of storing.
 

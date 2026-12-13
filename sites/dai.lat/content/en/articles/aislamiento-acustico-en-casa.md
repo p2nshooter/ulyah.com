@@ -2,6 +2,8 @@
 slug: acoustic-insulation-at-home-how-to-reduce-noise-from-the-street
 title: "Acoustic insulation at home: how to reduce noise from the street, neighbors and echo"
 description: Difference between isolating and absorbing, why windows, doors and cracks allow noise to pass through, how to improve walls and ceilings, reduce echo and sleep better in a noisy city.
+image: /img/aislamiento-acustico-en-casa.webp
+imageAlt: "Acoustic insulation at home: how to reduce noise from the street, neighbors and echo"
 ---
 The traffic that doesn't stop, the neighbor's music on a Friday night, the footsteps from upstairs, the dogs, the construction, the speakers on the street. In Latin American cities, noise is part of the landscape, and many homes, especially apartments, are built with thin walls, hollow doors and windows that do not close properly. The result is fatigue, poor sleep and arguments with neighbors.
 
