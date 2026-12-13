@@ -3,6 +3,8 @@ title: "Travelling With Grandchildren: Planning Trips Everyone Will Remember"
 description: "How to plan a happy trip with grandchildren: agreeing everything with parents, destinations by age, documents and consent letters, pacing the days, safety and your own energy."
 category: travel-and-discovery
 date: 2026-11-01
+image: /img/travelling-with-grandchildren.webp
+imageAlt: "Travelling With Grandchildren: Planning Trips Everyone Will Remember"
 ---
 A trip with grandchildren can create memories that last a lifetime, for them and for you. Many adults remember a holiday with a grandmother as one of the happiest parts of childhood: the freedom, the treats, the stories, the feeling of being special. For grandparents, travelling with grandchildren is a chance to share passions, see the world through young eyes and build a relationship that belongs only to you. It also brings responsibilities and practical challenges, from documents and safety to energy levels and the inevitable tantrum at the airport.
 

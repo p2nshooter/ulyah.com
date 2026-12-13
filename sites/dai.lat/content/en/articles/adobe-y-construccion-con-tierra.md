@@ -2,6 +2,8 @@
 slug: adobe-rammed-earth-and-bahareque-advantages-seismic-risks-and-care-of
 title: "Adobe, rammed earth and bahareque: advantages, seismic risks and care of construction with earth"
 description: How adobe, rammed earth, bahareque or quincha and the compressed earth block work, why they are cool, what makes them vulnerable to earthquakes and humidity and how to care for them.
+image: /img/adobe-y-construccion-con-tierra.webp
+imageAlt: "Adobe, rammed earth and bahareque: advantages, seismic risks and care of construction with earth"
 ---
 Earth is one of the oldest building materials in Latin America. Chan Chan, on the northern coast of Peru, was a large adobe city. Paquimé, in northern Mexico, built its buildings with earthen walls. And still today millions of people live in adobe, rammed earth or bahareque houses in the Andes, in the highlands, in northern Mexico, in Central America and in rural areas of almost all countries.
 
