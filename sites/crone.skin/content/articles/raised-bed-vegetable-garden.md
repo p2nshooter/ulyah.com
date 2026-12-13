@@ -3,6 +3,8 @@ title: "A Raised-Bed Vegetable Garden: Growing Your Own Food With Less Bending a
 description: "How to plan, build and plant raised beds for easier vegetable growing after fifty: height and site, filling the bed, what to grow, watering, back-friendly tools and a routine."
 category: home-and-garden
 date: 2026-11-01
+image: /img/raised-bed-vegetable-garden.webp
+imageAlt: "A Raised-Bed Vegetable Garden: Growing Your Own Food With Less Bending and More Joy"
 ---
 There is a particular satisfaction in eating something you have grown yourself: a sun-warmed tomato, a handful of salad leaves picked minutes before lunch, beans that snap with freshness. Many women find that their interest in growing food deepens after fifty, with more time to enjoy the garden and a wish to eat fresh, seasonal produce. Yet traditional vegetable gardening can be hard work: digging heavy soil, kneeling for long periods, bending to weed and harvest. Raised beds change that. By bringing the soil up to you, they make growing food easier on the back, knees and hands, and often more productive too.
 

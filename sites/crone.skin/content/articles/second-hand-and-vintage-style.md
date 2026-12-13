@@ -3,6 +3,8 @@ title: "Second-Hand and Vintage Style After Fifty: Finding Treasures in Charity 
 description: "How to shop second-hand and vintage with confidence: where to look, checking quality and fit, what to avoid, cleaning and altering finds, and building a modern wardrobe."
 category: style-and-wardrobe
 date: 2026-11-01
+image: /img/second-hand-and-vintage-style.webp
+imageAlt: "Second-Hand and Vintage Style After Fifty: Finding Treasures in Charity Shops and Beyond"
 ---
 Some of the most stylish women over fifty rarely buy new clothes. Their wardrobes are full of beautifully made coats, silk scarves, cashmere jumpers and handbags with character, many of them found in charity shops, vintage boutiques, markets and second-hand websites. Second-hand shopping can mean better quality for less money, pieces that nobody else is wearing and a lighter footprint on the planet. It can also be overwhelming, with crowded rails, unclear sizes and the risk of filling the wardrobe with "bargains" that never get worn.
 
