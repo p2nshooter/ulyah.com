@@ -3,6 +3,8 @@ title: "Starting a Club or Group of Your Own: Book Clubs, Walking Groups, Supper
 description: "How to start a small club that lasts: choosing a focus, finding members, picking a place and rhythm, gentle ground rules, sharing the work, welcoming newcomers and keeping it lively for years."
 category: purpose-and-connection
 date: 2026-11-01
+image: /img/starting-a-club-or-group.webp
+imageAlt: "Starting a Club or Group of Your Own: Book Clubs, Walking Groups, Supper Clubs and More"
 ---
 Many women reach a point, after the children have left home or after retiring from work, when they realise that the structures which once filled their weeks with people have quietly disappeared. The school gate, the office, the team meetings and the after-work drinks have gone, and friendships need a new home. Joining an existing group is a wonderful option, but sometimes the group you are looking for does not exist yet. Starting your own, whether it is a book club, a walking group, a supper club, a craft circle or a film evening, can be one of the most rewarding things you do.
 

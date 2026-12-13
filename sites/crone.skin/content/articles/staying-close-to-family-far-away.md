@@ -3,6 +3,8 @@ title: "Staying Close to Family Far Away: Calls, Letters, Visits and Rituals Tha
 description: "How to stay close to children, grandchildren and relatives who live far away: video calls that work, letters and parcels, shared rituals, planning visits and missing people."
 category: purpose-and-connection
 date: 2026-11-01
+image: /img/staying-close-to-family-far-away.webp
+imageAlt: "Staying Close to Family Far Away: Calls, Letters, Visits and Rituals That Bridge the Distance"
 ---
 Families spread out. Children move to other cities or countries for work, love or adventure; grandchildren grow up in places we visit only once or twice a year; brothers and sisters retire to the coast or move closer to their own children. For many women after fifty, some of the people they love most live far away. Distance can bring a quiet ache, especially at birthdays and holidays. Yet many families stay remarkably close across hundreds or thousands of miles, through small, regular gestures and a little imagination.
 

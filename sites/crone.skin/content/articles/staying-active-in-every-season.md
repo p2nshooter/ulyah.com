@@ -3,6 +3,8 @@ title: "Staying Active in Every Season: Moving Well Through Winter Cold, Summer 
 description: "How to keep moving all year after fifty: safe winter walking, staying cool in summer heat, indoor options for wet days, layers, footwear and routines that last."
 category: move-and-thrive
 date: 2026-11-01
+image: /img/staying-active-in-every-season.webp
+imageAlt: "Staying Active in Every Season: Moving Well Through Winter Cold, Summer Heat and Rainy Days"
 ---
 Many of us find it easy to stay active in spring and early autumn, when the weather is mild and the days are bright. Then winter arrives with dark evenings, ice and cold winds, or summer brings heat that makes even a short walk feel exhausting, and our good habits quietly fade. By the time the weather improves, it can feel as though we are starting again from scratch. Yet regular movement through the whole year is one of the best things we can do for energy, mood, strength and balance.
 
