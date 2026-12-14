@@ -9,7 +9,7 @@
 import { Hono } from 'hono';
 import type { Env } from './env.ts';
 import { loadSession, setLangCookie, type Ctx, type HonoEnv } from './lib/session.ts';
-import { ADS_TXT } from './lib/adsense.ts';
+import { ADS_TXT, APP_ADS_TXT } from './lib/adsense.ts';
 import { base, isPublicPath, origin, pathFor, render } from './lib/render.ts';
 import { isLang, langForCountry, LANGS, PREFIX, t, type Lang } from './lib/i18n.ts';
 import { isAdmin, updateUser } from './data/users.ts';
@@ -126,6 +126,7 @@ function lessonState(c: Ctx, l: Lesson, prog: Progress | undefined): LessonState
 /* ── berkas teknis ──────────────────────────────────────────────────────── */
 app.get('/api/health', (c) => c.json({ ok: true, service: 'luaja.com', v: ASSET_V, lessons: LESSONS.length, sets: SETS.length, mocks: readyExams().reduce((n, e) => n + mocksOf(e.id).length, 0) }));
 app.get('/ads.txt', (c) => c.text(ADS_TXT, 200, { 'cache-control': 'public, max-age=3600' }));
+app.get('/app-ads.txt', (c) => c.text(APP_ADS_TXT, 200, { 'cache-control': 'public, max-age=3600' }));
 export const GOOGLE_CRAWLERS = ['Googlebot', 'Googlebot-Image', 'Googlebot-News', 'Googlebot-Video', 'Mediapartners-Google', 'AdsBot-Google', 'AdsBot-Google-Mobile', 'Google-InspectionTool', 'Storebot-Google', 'GoogleOther', 'GoogleOther-Image', 'GoogleOther-Video', 'Google-Extended', 'Google-CloudVertexBot', 'Google-Agent', 'Google-GeminiNotebook', 'Google-NotebookLM', 'APIs-Google', 'FeedFetcher-Google', 'Google-Read-Aloud', 'Google-Site-Verification'];
 app.get('/robots.txt', (c) => c.text([
   ...GOOGLE_CRAWLERS.map((g) => `User-agent: ${g}\nAllow: /\nDisallow: /portal\nDisallow: /api/\n`),
