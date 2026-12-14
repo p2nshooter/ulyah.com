@@ -2,6 +2,8 @@
 slug: distribution-of-the-house-by-zones-social-private-and-well-connected
 title: "Distribution of the house by zones: social, private and well-connected services"
 description: How to organize a home into social, private and service areas, how much space the rooms need, how to avoid useless hallways and how to leave the house prepared for growth.
+image: /img/distribucion-de-la-casa-por-zonas.webp
+imageAlt: "Distribution of the house by zones: social, private and well-connected services"
 ---
 There are big houses that feel uncomfortable and small houses that work wonderfully. The difference is usually in the distribution: in how the rooms are related to each other, where you enter, what is close to what and how many meters are lost in hallways that serve no purpose. A good layout makes daily life flow without anyone noticing. A bad one forces you to cross the bedroom to get to the bathroom, to receive visitors next to the hanging clothes or to listen to television from the bed.
 

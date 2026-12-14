@@ -2,6 +2,8 @@
 slug: house-lighting-lumens-color-temperature-and-layered-light-in-each
 title: "House lighting: lumens, color temperature and layered light in each environment"
 description: How to illuminate each room with general, work and accent lighting, how many lumens you need, what color temperature to choose and how to avoid annoying glare and shadows.
+image: /img/iluminacion-de-la-casa.webp
+imageAlt: "House lighting: lumens, color temperature and layered light in each environment"
 ---
 In many houses, lighting is solved with a spotlight in the center of the ceiling of each room. It illuminates, yes, but in a flat way: it leaves shadows right where you work, dazzles when you look up and turns a cozy room into something similar to an office at night. With the same square footage and a little planning, light can make a space look larger, warmer and much more comfortable.
 

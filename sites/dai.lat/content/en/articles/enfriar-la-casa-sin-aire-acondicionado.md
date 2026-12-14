@@ -2,6 +2,8 @@
 slug: how-to-cool-the-house-without-air-conditioning-strategies-that-work
 title: "How to cool the house without air conditioning: strategies that work"
 description: "Exterior shading, protected roof, ventilation according to the climate, fans and less internal heat: passive strategies to lower the temperature of the house in dry and humid climates."
+image: /img/enfriar-la-casa-sin-aire-acondicionado.webp
+imageAlt: "How to cool the house without air conditioning: strategies that work"
 ---
 When the house heats up, the first impulse is to think about an air conditioning unit. It is an effective solution, but expensive to install and keep on, and not always possible in a rented apartment or in a home with limited electrical installation. Additionally, if the house receives a lot of sun and is poorly protected, the air conditioning will have to work much harder to compensate.
 

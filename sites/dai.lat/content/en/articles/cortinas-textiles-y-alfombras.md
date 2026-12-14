@@ -2,6 +2,8 @@
 slug: curtains-textiles-and-rugs-how-to-choose-them-according-to-climate
 title: "Curtains, textiles and rugs: how to choose them according to climate, light and use"
 description: Which curtain is suitable for each window, how to hang it, what size rug to choose for the living room, dining room and bedroom, which fibers withstand humidity and how to care for the textiles in…
+image: /img/cortinas-textiles-y-alfombras.webp
+imageAlt: "Curtains, textiles and rugs: how to choose them according to climate, light and use"
 ---
 Textiles are the fastest way to change a house. A well-chosen curtain filters light and provides privacy, a rug defines the room and softens the echo, and some cushions and a blanket turn an impersonal sofa into a cozy place. They are also the elements that suffer the most from the sun, humidity, dust and daily use, and the ones that accumulate the most size and material errors.
 

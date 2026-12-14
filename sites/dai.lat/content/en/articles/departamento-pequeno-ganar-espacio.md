@@ -2,6 +2,8 @@
 slug: small-apartment-how-to-gain-space-without-works-and-live-comfortably
 title: "Small apartment: how to gain space without works and live comfortably"
 description: "Order before you buy, multifunction furniture, vertical storage, areas without walls, colors and mirrors: practical ideas to make a small apartment feel spacious and function well."
+image: /img/departamento-pequeno-ganar-espacio.webp
+imageAlt: "Small apartment: how to gain space without works and live comfortably"
 ---
 Apartments are increasingly smaller in the large cities of Latin America. In Mexico City, Bogotá, Lima, Santiago or São Paulo, many new homes are between 30 and 50 square meters, and in them you have to sleep, cook, work, store the entire season's clothes and, sometimes, receive the family. The feeling that nothing fits and that everything is always in sight is very common.
 

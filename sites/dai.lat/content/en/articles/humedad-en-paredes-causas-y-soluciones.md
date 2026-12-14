@@ -2,6 +2,8 @@
 slug: dampness-in-walls-how-to-distinguish-capillarity-filtration-and
 title: "Dampness in walls: how to distinguish capillarity, filtration and condensation and what to do"
 description: "Stains, salt, swelling paint and mold: how to identify if moisture rises from the floor, enters from the outside or condenses inside, with simple tests and solutions for each case."
+image: /img/humedad-en-paredes-causas-y-soluciones.webp
+imageAlt: "Dampness in walls: how to distinguish capillarity, filtration and condensation and what to do"
 ---
 A dark stain in the corner of the bedroom, paint that swells and peels on the lower part of a wall, white dust that appears again and again on the plaster, the smell of confinement in the closet. Moisture in the walls is one of the most frequent problems in homes in Latin America, from old houses in Lima or Buenos Aires to new apartments in Bogotá or Santiago.
 

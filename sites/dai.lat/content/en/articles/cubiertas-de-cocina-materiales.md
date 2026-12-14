@@ -2,6 +2,8 @@
 slug: kitchen-countertops-granite-quartz-laminate-steel-and-other-materials
 title: "Kitchen Countertops: Granite, Quartz, Laminate, Steel and Other Materials Compared"
 description: What material to choose for the cover, countertop or kitchen countertop according to heat, stains, scratches, maintenance and budget, with thicknesses, edges, tiles and daily care.
+image: /img/cubiertas-de-cocina-materiales.webp
+imageAlt: "Kitchen Countertops: Granite, Quartz, Laminate, Steel and Other Materials Compared"
 ---
 The kitchen work surface takes more punishment than any other in the house. It is chopped, kneaded, hot pots are placed on it, oil, lemon juice, coffee and wine are poured on it, and it is cleaned several times a day. In Mexico it is called cover, in Colombia and Chile meson, in Argentina and Uruguay countertop, and in other places board or countertop. By any name, it is one of the most visible and most expensive decisions in a kitchen.
 

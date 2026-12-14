@@ -2,6 +2,8 @@
 slug: kitchen-layout-measurements-work-areas-and-the-triangle-that-works
 title: "Kitchen layout: measurements, work areas and the triangle that works"
 description: "Linear, L-shaped, U-shaped, parallel or island kitchen: circulation and countertop measurements, the triangle between refrigerator, sink and stove and how to plan a kitchen where real cooking…"
+image: /img/distribucion-de-la-cocina.webp
+imageAlt: "Kitchen layout: measurements, work areas and the triangle that works"
 ---
 There are beautiful kitchens that are uncomfortable to cook in. To get from the refrigerator to the stove you have to go around an island, there is no space to rest the hot pot, the oven door collides with the dishwasher and the blender lives in a corner without a plug. On the other hand, there are simple kitchens, with common furniture, where everything is at hand and is cooked with pleasure every day.
 
