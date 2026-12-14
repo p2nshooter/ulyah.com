@@ -2,6 +2,8 @@
 slug: cross-ventilation-how-to-position-windows-and-doors-so-that-air
 title: "Cross ventilation: how to position windows and doors so that air passes through the house"
 description: "Air inlets and outlets, window types, heights, mullions, room depths and apartment tricks: how to design and use cross ventilation in hot climates."
+image: /img/ventilacion-cruzada.webp
+imageAlt: "Cross ventilation: how to position windows and doors so that air passes through the house"
 ---
 There are rooms with large windows where the air does not move, and modest houses where a pleasant breeze always blows. The difference is usually not the size of the windows, but their **location**. Air needs a path: a place to enter and another to leave. When this path exists and runs through the rooms, we speak of cross ventilation.
 

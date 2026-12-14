@@ -2,6 +2,8 @@
 slug: muscle-soreness-doms
 title: Muscle soreness after exercise: what it really is, why it happens and how to ease it
 description: The science behind delayed-onset muscle soreness, why it is not lactic acid crystals, which exercises cause it, how to ease it and when muscle pain stops being normal.
+image: /img/agujetas-que-son.webp
+imageAlt: "Muscle soreness after exercise: what it really is, why it happens and how to ease it"
 ---
 Almost everyone has had it: two days after going back to the gym, after a hike with a lot of downhill or after the first match of the season, going down the stairs becomes a small ordeal. Muscle soreness — *agujetas*, as it is called in Spain — is one of the most universal experiences in sport and, at the same time, one of the most surrounded by myths. Is it lactic acid crystals? Can it be cured with sugary water? Do you need to stretch to avoid it? Is it a sign that the workout was a good one?
 

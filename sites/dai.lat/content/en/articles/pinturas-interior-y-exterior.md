@@ -2,6 +2,8 @@
 slug: interior-and-exterior-paints-types-surface-preparation-and-how-to
 title: "Interior and exterior paints: types, surface preparation and how to calculate how much to buy"
 description: "Vinyl, acrylic, enamel, elastomeric, lime or anti-mold: what paint to use on walls, wood, metal and facades, how to prepare the surface, how much to buy and how to prevent it from peeling."
+image: /img/pinturas-interior-y-exterior.webp
+imageAlt: "Interior and exterior paints: types, surface preparation and how to calculate how much to buy"
 ---
 Painting is the most economical and most appreciated renovation of a house. With a few gallons of paint and a weekend you can completely change a room or renew a facade. But it is also one of the tasks where mistakes are repeated the most: paint that peels after a few months, moisture stains that reappear, enamels that do not dry, facades that lose color with the first summer.
 

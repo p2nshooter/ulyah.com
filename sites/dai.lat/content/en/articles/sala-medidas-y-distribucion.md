@@ -2,6 +2,8 @@
 slug: the-living-room-measurements-furniture-distribution-and-circulation
 title: "The living room: measurements, furniture distribution and circulation for a comfortable space"
 description: "How to distribute the room according to its use: distances between the sofa and the coffee table, circulation steps, height and distance from the television, conversation areas and rooms…"
+image: /img/sala-medidas-y-distribucion.webp
+imageAlt: "The living room: measurements, furniture distribution and circulation for a comfortable space"
 ---
 The living room is the social heart of the house. There you talk, watch television, receive your family at parties, read, children play and, in many homes, work with the computer on your knees. That is why it is also the environment where distribution errors are most noticeable: a sofa that blocks the way, a coffee table so far away that no one can reach their cup, a television that forces you to twist your neck, or an empty corner that no one uses.
 

@@ -2,6 +2,8 @@
 slug: ventilation-and-mold-in-the-bathroom-extractors-ducts-and-habits-for
 title: "Ventilation and mold in the bathroom: extractors, ducts and habits for a dry bathroom"
 description: Why the bathroom fills with mold, how to choose and install an extractor fan, what to do in bathrooms without windows, how to safely clean joints and ceilings and what habits keep you dry.
+image: /img/ventilacion-y-moho-en-el-bano.webp
+imageAlt: "Ventilation and mold in the bathroom: extractors, ducts and habits for a dry bathroom"
 ---
 The mirror that's still foggy half an hour after a shower, the paint on the ceiling that's peeling, the black spots on the silicone gaskets, and that musty smell that won't go away: these are the signs of a bathroom that's failing to dry. In many homes in the region the bathroom is small, sometimes has no window and is used several times a day. Each hot shower releases a large amount of steam that, if not released, ends up condensing on walls, ceilings and furniture.
 

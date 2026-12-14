@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
+image: /img/agujetas-que-son.webp
+imageAlt: "Agujetas: qué son de verdad, por qué aparecen y cómo aliviarlas"
 ---
 Casi todo el mundo las ha sufrido: dos días después de volver al gimnasio, de una excursión con mucha bajada o del primer partido de la temporada, bajar una escalera se convierte en una pequeña odisea. Las agujetas son una de las experiencias más universales del deporte y, al mismo tiempo, una de las más rodeadas de mitos. ¿Son cristales de ácido láctico? ¿Se curan con agua con azúcar? ¿Hay que estirar para evitarlas? ¿Son señal de que el entrenamiento ha sido bueno?
 

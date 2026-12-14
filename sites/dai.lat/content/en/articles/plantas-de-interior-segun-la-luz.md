@@ -2,6 +2,8 @@
 slug: indoor-plants-according-to-light-which-one-to-choose-for-each-corner
 title: "Indoor plants according to light: which one to choose for each corner and how to keep them healthy"
 description: How to measure the actual light in your house, which plants tolerate low light and which need sun, how to water without drowning them, which plants are toxic to pets and what is true about…
+image: /img/plantas-de-interior-segun-la-luz.webp
+imageAlt: "Indoor plants according to light: which one to choose for each corner and how to keep them healthy"
 ---
 Many of the world's most popular houseplants originate from Latin America. Adam's rib grows wild in the forests of southern Mexico and Central America; Anthuriums, philodendrons, bromeliads, peperomias and calatheas come from the tropical forests of the continent, and cacti are American. However, at home many of them suffer: they turn yellow, stretch out looking for light or rot due to excess watering.
 

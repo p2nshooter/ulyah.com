@@ -2,6 +2,8 @@
 slug: non-slip-exterior-floors-how-to-choose-safe-materials-for-patios
 title: "Non-slip exterior floors: how to choose safe materials for patios, terraces and pools"
 description: What non-slip ratings mean, what materials work on patios, decks, ramps and pool surrounds, how to avoid puddles and moss, and what sealants not to use.
+image: /img/pisos-exteriores-antiderrapantes.webp
+imageAlt: "Non-slip exterior floors: how to choose safe materials for patios, terraces and pools"
 ---
 A beautiful outdoor deck can turn into a skating rink with the first rain. Falls on patios, terraces, outdoor stairs and pool edges are common and can be serious, especially for children and older people. Many times the cause is not carelessness, but a wrong choice: a shiny ceramic designed for interiors, a polished stone, a sealant that leaves the surface smooth, or a patio without a slope where water remains.
 

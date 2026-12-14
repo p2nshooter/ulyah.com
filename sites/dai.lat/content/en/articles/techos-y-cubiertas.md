@@ -2,6 +2,8 @@
 slug: roofs-and-covers-slab-tile-sheet-or-panel-how-to-choose-and-how-to
 title: "Roofs and covers: slab, tile, sheet or panel, how to choose and how to avoid leaks"
 description: "Comparison of flat slabs, tile roofs, metal sheet, fiber cement and insulated panels: slopes, waterproofing, anchors, ventilation, maintenance and safety."
+image: /img/techos-y-cubiertas.webp
+imageAlt: "Roofs and covers: slab, tile, sheet or panel, how to choose and how to avoid leaks"
 ---
 The roof is the part of the house that works the most and the one we look at the least. Withstands midday sun, tropical downpours, hail, wind and, in some regions, hurricanes or snow. When it works, no one thinks about it. When it fails, leaks, stains, mold, sagging ceilings, and rooms that become uninhabitable due to heat or cold appear.
 
