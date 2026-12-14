@@ -2,6 +2,8 @@
 slug: exposed-concrete-how-to-achieve-a-good-finish-how-to-protect-it-and
 title: "Exposed concrete: how to achieve a good finish, how to protect it and how to clean it"
 description: What is apparent concrete, what a good finish depends on, common defects such as cracks, crabs and rust stains, how to seal it, clean it and when to call an engineer.
+image: /img/concreto-aparente-cuidados.webp
+imageAlt: "Exposed concrete: how to achieve a good finish, how to protect it and how to clean it"
 ---
 Apparent concrete, also called exposed concrete or exposed concrete, is concrete that is left exposed, without plaster or paint. For decades it was the trademark of modern Latin American architecture, especially in Brazil, and today it reappears in houses, apartments, cafes and offices throughout the region. Liked for its texture, its honesty and the feeling of solidity it conveys.
 

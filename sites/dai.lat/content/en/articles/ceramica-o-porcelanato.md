@@ -2,6 +2,8 @@
 slug: ceramic-or-porcelain-differences-classifications-and-how-to-choose
 title: Ceramic or porcelain? Differences, classifications and how to choose for each environment
 description: "Water absorption, PEI wear resistance, ground parts, large formats, adhesives and joints: how to choose between ceramic and porcelain tile and how to buy and install without surprises."
+image: /img/ceramica-o-porcelanato.webp
+imageAlt: "Ceramic or porcelain? Differences, classifications and how to choose for each environment"
 ---
 In the store, a ceramic and a porcelain tile can look almost the same. Both imitate wood, stone, cement or marble; Both come in similar colors and formats. But inside they are different materials, with different behaviors against water, wear, frost and shocks. Choosing one or the other without knowing the difference can lead to spending more on a wall that does not need it or placing a piece in a high-traffic kitchen that will be scratched in a few years.
 

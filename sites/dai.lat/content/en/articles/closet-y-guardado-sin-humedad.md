@@ -2,6 +2,8 @@
 slug: closet-and-stored-without-humidity-organized-clothes-without-mold
 title: "Closet and stored without humidity: organized clothes, without mold, without moths and without the smell of confinement"
 description: How to organize the closet by areas and measurements, ventilate it, protect clothes from mold and moths, care for leather and store seasonal clothes in humid or cold climates.
+image: /img/closet-y-guardado-sin-humedad.webp
+imageAlt: "Closet and stored without humidity: organized clothes, without mold, without moths and without the smell of confinement"
 ---
 Opening the closet and finding white spots on a leather jacket, stains on a stored shirt, or that smell of confinement that sticks to all your clothes is more common than it seems. In humid climates such as those on the Caribbean coast, Guayaquil or the Amazon, and in cities with humid winters such as Lima, Bogotá or southern Chile, the closet is one of the places where mold first appears. And in any climate, moths can quietly ruin a wool sweater or alpaca blanket.
 

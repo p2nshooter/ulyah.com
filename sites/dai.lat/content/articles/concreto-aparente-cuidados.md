@@ -3,6 +3,8 @@ title: "Concreto aparente: cómo se logra un buen acabado, cómo se protege y c�
 description: "Qué es el concreto aparente, de qué depende un buen acabado, defectos frecuentes como fisuras, cangrejeras y manchas de óxido, cómo sellarlo, limpiarlo y cuándo llamar a un ingeniero."
 category: materiales-y-acabados
 date: 2026-10-11
+image: /img/concreto-aparente-cuidados.webp
+imageAlt: "Concreto aparente: cómo se logra un buen acabado, cómo se protege y cómo se limpia"
 ---
 El concreto aparente, también llamado concreto visto u hormigón visto, es el concreto que se deja a la vista, sin revoque ni pintura. Durante décadas fue la marca de la arquitectura moderna latinoamericana, sobre todo en Brasil, y hoy vuelve a aparecer en casas, departamentos, cafés y oficinas de toda la región. Gusta por su textura, su honestidad y la sensación de solidez que transmite.
 

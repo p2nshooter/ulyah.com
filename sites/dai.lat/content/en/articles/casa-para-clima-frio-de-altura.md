@@ -2,6 +2,8 @@
 slug: house-for-cold-high-altitude-climate-sun-thermal-mass-airtightness
 title: "House for cold high altitude climate: sun, thermal mass, airtightness and safe heating"
 description: "How to make a house in Bogotá, Quito, La Paz, Cusco, Toluca or the highlands warmer: capture the sun, take advantage of the thermal mass, insulate the roof and windows, avoid condensation and heat…"
+image: /img/casa-para-clima-frio-de-altura.webp
+imageAlt: "House for cold high altitude climate: sun, thermal mass, airtightness and safe heating"
 ---
 In the high-altitude cities of Latin America, the cold has a particular character. In Bogotá, Quito, Cusco, La Paz, Toluca or Puno the midday sun can burn the skin, but as soon as it sets the temperature plummets and the mornings are frosty. Many houses do not have heating, the walls and floors are cold for months and families stay warm indoors with several layers of clothing. Added to this is the humidity that condenses on glass and corners, and the mold that appears in closets and bedrooms.
 

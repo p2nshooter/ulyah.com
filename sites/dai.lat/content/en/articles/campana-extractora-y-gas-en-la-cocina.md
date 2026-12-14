@@ -2,6 +2,8 @@
 slug: extractor-hood-and-gas-in-the-kitchen-ventilation-measures-and-safety
 title: "Extractor hood and gas in the kitchen: ventilation, measures and safety that is not negotiable"
 description: "Extraction or recirculation hood, flow, height, ducts, make-up air and safety with liquefied or natural gas: leaks, carbon monoxide, hoses, cylinders and heaters."
+image: /img/campana-extractora-y-gas-en-la-cocina.webp
+imageAlt: "Extractor hood and gas in the kitchen: ventilation, measures and safety that is not negotiable"
 ---
 Much more than the smell of food is generated in the kitchen. Every time you fry, boil or bake, the air is filled with water vapor, fat particles and, if the stove is gas, combustion gases. Without good ventilation, grease sticks to furniture and ceilings, humidity encourages mold, and odors spread throughout the house. And when gas is involved, ventilation stops being a matter of comfort and becomes a matter of safety.
 

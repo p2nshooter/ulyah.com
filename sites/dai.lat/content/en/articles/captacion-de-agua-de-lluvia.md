@@ -2,6 +2,8 @@
 slug: rainwater-harvesting-at-home-how-much-can-be-collected-how-to-store
 title: "Rainwater harvesting at home: how much can be collected, how to store it and what to use it for"
 description: How to calculate how much rain your roof collects, what components a collection system needs, how to separate the first water, avoid mosquitoes and use water safely.
+image: /img/captacion-de-agua-de-lluvia.webp
+imageAlt: "Rainwater harvesting at home: how much can be collected, how to store it and what to use it for"
 ---
 In many Latin American cities, mains water is not as safe as it seems. There are neighborhoods with supply in shifts, increasingly longer drought seasons and unexpected outages. At the same time, in the rainy season, water falls in abundance on the roofs and goes directly to the drain, sometimes flooding the streets. Capturing part of that rain is one of the simplest ways to gain autonomy and reduce drinking water consumption.
 

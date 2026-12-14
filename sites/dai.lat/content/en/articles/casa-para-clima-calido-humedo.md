@@ -2,6 +2,8 @@
 slug: house-for-hot-and-humid-climate-shade-air-rain-and-materials-that-do
 title: "House for hot and humid climate: shade, air, rain and materials that do not retain heat"
 description: "How to design or adapt a home in the Caribbean, the Gulf, the tropical Pacific coast or the Amazon: eaves, high ceilings, ventilation, elevated houses, humidity, mosquitoes and hurricanes."
+image: /img/casa-para-clima-calido-humedo.webp
+imageAlt: "House for hot and humid climate: shade, air, rain and materials that do not retain heat"
 ---
 In Cartagena, Veracruz, Mérida, Guayaquil, Panama, Manaus or Santo Domingo, the heat does not let up even at night. The temperature changes little between day and night, humidity is high almost all year round and rain, when it comes, falls heavily. In this climate, a house designed for another place, with small windows, sun-heavy walls and low ceilings, becomes a hot box where the air conditioning works tirelessly.
 

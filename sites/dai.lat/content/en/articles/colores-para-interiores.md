@@ -2,6 +2,8 @@
 slug: colors-for-interiors-how-to-choose-the-palette-of-your-house-with-the
 title: "Colors for interiors: how to choose the palette of your house with the light of Latin America"
 description: How to choose colors that work with the harsh light of the tropics or the soft light of the south, the 60-30-10 rule, matte or satin finishes, and how to test paint before deciding.
+image: /img/colores-para-interiores.webp
+imageAlt: "Colors for interiors: how to choose the palette of your house with the light of Latin America"
 ---
 Choosing a wall color seems like a simple decision until the shade that looked perfect in the store appears in the room as something completely different. Elegant gray turns bluish, warm white appears yellow, and soft green ends up dark and heavy. It's not a mistake in the painting: it's the light. The same color changes depending on the orientation of the room, the time of day, the type of light bulb and even the furniture that surrounds it.
 
