@@ -2,6 +2,8 @@
 slug: interior-patio-how-to-create-a-fresh-bright-and-livable-microclimate
 title: "Interior patio: how to create a fresh, bright and livable microclimate"
 description: "Proportion, shade, water, plants, floors and drainage: how to turn an interior patio into a space that cools and ventilates the house without becoming hot, humid or a breeding ground for mosquitoes."
+image: /img/patio-interior-microclima.webp
+imageAlt: "Interior patio: how to create a fresh, bright and livable microclimate"
 ---
 The patio is one of the great legacies of Latin American architecture. The colonial mansions of Oaxaca, Cartagena, Lima or Antigua Guatemala are organized around an open space with galleries, plants and sometimes a fountain. The chorizo ​​houses of Buenos Aires arrange their rooms along a side patio. And in many current homes, a small patio or light well is the only thing that allows air and clarity to enter the back rooms.
 

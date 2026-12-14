@@ -2,6 +2,8 @@
 slug: garden-with-native-plants-less-water-fewer-pests-and-more-life-in
 title: "Garden with native plants: less water, fewer pests and more life in your yard"
 description: "How to design a garden with plants native to your region: know the climate and soil, group by irrigation, reduce grass, use mulch, and attract hummingbirds and pollinators without invasives."
+image: /img/jardin-con-plantas-nativas.webp
+imageAlt: "Garden with native plants: less water, fewer pests and more life in your yard"
 ---
 Many gardens in Latin America are full of plants that come from other continents. Lawns that need daily watering in dry climates, shrubs that suffer from the tropical sun, species that get sick from humidity or that, on the contrary, escape from the garden and become invasive. Meanwhile, a few kilometers away, native plants perfectly adapted to the climate, soil and fauna of the place grow without help.
 

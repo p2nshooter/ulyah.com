@@ -2,6 +2,8 @@
 slug: brick-and-block-types-uses-and-what-to-check-before-building-a-wall
 title: "Brick and block: types, uses and what to check before building a wall"
 description: "Solid, hollow and perforated brick, concrete block and alternatives: what each one is for, what happens to heat and humidity and why in seismic zones the wall needs confinement."
+image: /img/ladrillo-y-bloque-tipos-y-usos.webp
+imageAlt: "Brick and block: types, uses and what to check before building a wall"
 ---
 In much of Latin America, building a house means building brick or block walls. It is the material that is seen in the neighborhoods of Lima, in the extensions of Mexico City, in the houses of Medellín and in the chalets of Buenos Aires. Precisely because it is so common, it is often chosen out of habit or price, without thinking about the differences between one brick and another.
 

@@ -2,6 +2,8 @@
 slug: waterproofing-the-shower-membrane-slope-drain-and-water-test-before
 title: "Waterproofing the shower: membrane, slope, drain and water test before plating"
 description: Why ceramics do not waterproof, how to assemble a waterproof shower with a slope, membrane, bands and drain, how to do the flood test and how to detect and prevent leaks.
+image: /img/impermeabilizar-la-ducha.webp
+imageAlt: "Waterproofing the shower: membrane, slope, drain and water test before plating"
 ---
 The shower is the most punished area of ​​the house. He receives water several times a day, with soap, heat and splashes in all directions. When it fails, the problem is rarely seen in the shower itself: It appears as a stain on the ceiling of the apartment below, as swollen paint in the hallway, as a swollen baseboard in the neighboring bedroom, or as ceramic tiles that start to sound hollow. By then, the water has been filtering for months.
 

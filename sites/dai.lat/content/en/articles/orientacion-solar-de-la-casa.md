@@ -2,6 +2,8 @@
 slug: solar-orientation-of-the-house-how-to-take-advantage-of-the-sun
 title: "Solar orientation of the house: how to take advantage of the sun depending on where you live"
 description: "Where to look at the windows, which facades to protect and how the sun's path changes between the tropics, northern Mexico and the Southern Cone to have a cooler or warmer home."
+image: /img/orientacion-solar-de-la-casa.webp
+imageAlt: "Solar orientation of the house: how to take advantage of the sun depending on where you live"
 ---
 Two identical houses, with the same materials and the same size, can feel completely different inside. One is cool in the afternoon and the other looks like an oven. One receives sun on winter mornings and the other spends the year in humid shade. The difference is often not in what was built, but in **where** each facade faces and how its windows were protected.
 

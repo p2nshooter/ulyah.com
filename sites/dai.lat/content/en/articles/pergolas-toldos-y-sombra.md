@@ -2,6 +2,8 @@
 slug: pergolas-awnings-and-shade-sails-how-to-shade-patios-and-terraces
 title: "Pergolas, awnings and shade sails: how to shade patios and terraces"
 description: "Wooden or metal pergolas, vines, awnings, shade nets, sails and light roofs: how to choose the right shade depending on the sun, wind, rain and use of the space."
+image: /img/pergolas-toldos-y-sombra.webp
+imageAlt: "Pergolas, awnings and shade sails: how to shade patios and terraces"
 ---
 A patio or terrace without shade is rarely used. In the hot climates of Latin America, the midday sun turns any open space into a place where no one wants to sit, and the warm floor returns heat back into the house into the evening. With shade, on the other hand, that same space becomes just another room: for eating, working, reading or meeting.
 

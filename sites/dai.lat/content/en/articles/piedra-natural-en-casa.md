@@ -2,6 +2,8 @@
 slug: natural-stone-at-home-granite-marble-quarry-flagstone-and-other
 title: "Natural stone at home: granite, marble, quarry, flagstone and other stones from the region"
 description: What stone to choose for floors, roofs, walls and exteriors, how to distinguish calcareous stones, what finishes exist, how to seal, clean and remove stains without damaging the surface.
+image: /img/piedra-natural-en-casa.webp
+imageAlt: "Natural stone at home: granite, marble, quarry, flagstone and other stones from the region"
 ---
 Stone is one of the most noble and durable materials in Latin American architecture. The pink quarry of Zacatecas, the green quarry of Oaxaca, the red tezontle of the colonial buildings of Mexico City, the white ashlar of Arequipa or the coral stone of Cartagena and Havana are part of the identity of entire cities. Today, in houses, stone appears in floors, kitchen countertops, bathrooms, facades, stairs and patios.
 

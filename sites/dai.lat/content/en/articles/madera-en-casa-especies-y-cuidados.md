@@ -2,6 +2,8 @@
 slug: wood-at-home-species-humidity-termites-and-finishes-to-make-it-last
 title: "Wood at home: species, humidity, termites and finishes to make it last decades"
 description: How to choose wood for furniture, floors, doors and exteriors, why it matters that it is dry, how to prevent termites and rot and what oils, varnishes or protectors to use in each case.
+image: /img/madera-en-casa-especies-y-cuidados.webp
+imageAlt: "Wood at home: species, humidity, termites and finishes to make it last decades"
 ---
 Wood gives warmth to any house. A solid table, a plank floor, a carved door or a pergola in the patio completely change an environment. In Latin America, in addition, there is an enormous tradition of carpentry and a great diversity of species, from the plantation pines and eucalyptus of the Southern Cone to the tropical hardwoods of Central America, Colombia, Brazil or Paraguay.
 
