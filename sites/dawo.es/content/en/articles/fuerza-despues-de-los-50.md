@@ -2,6 +2,8 @@
 slug: strength-after-50
 title: "Strength after 50: why it matters more than ever and how to start"
 description: How strength training slows the loss of muscle and bone with age, improves balance and independence, and how to start safely from the age of fifty.
+image: /img/fuerza-despues-de-los-50.webp
+imageAlt: "Strength after 50: why it matters more than ever and how to start"
 ---
 Past a certain age, many people think that strength exercise is no longer for them. That it is for young people, noisy gyms or athletes. Nothing could be further from the truth. People over fifty are precisely the ones who benefit most from strength training, and the science clearly backs this up.
 

@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
+image: /img/estiramientos-cuando-sirven.webp
+imageAlt: "Estiramientos: cuándo sirven, cuándo no y cómo hacerlos bien"
 ---
 Durante generaciones, estirar fue un ritual obligatorio antes de cualquier actividad física. En las clases de educación física, en los entrenamientos de fútbol y en las carreras populares, la escena se repetía: piernas apoyadas en una valla, cuerpos inclinados y segundos contados en voz alta. Se suponía que estirar evitaba lesiones, prevenía las agujetas y mejoraba el rendimiento.
 

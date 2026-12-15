@@ -2,6 +2,8 @@
 slug: stretching-when-it-helps
 title: "Stretching: when it helps, when it does not and how to do it properly"
 description: What the evidence says about stretching before and after sport, its effect on injuries and muscle soreness, the types of stretching and a useful routine for gaining flexibility.
+image: /img/estiramientos-cuando-sirven.webp
+imageAlt: "Stretching: when it helps, when it does not and how to do it properly"
 ---
 For generations, stretching was a compulsory ritual before any physical activity. In PE lessons, at football training and at fun runs, the scene was always the same: legs propped on a fence, bodies leaning over and seconds counted out loud. Stretching was supposed to prevent injuries, ward off muscle soreness and improve performance.
 

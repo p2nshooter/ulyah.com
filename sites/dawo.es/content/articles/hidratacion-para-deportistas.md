@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) | https://www.aesan.gob.es/
   - Agencia Estatal de Meteorología (AEMET) | https://www.aemet.es/
+image: /img/hidratacion-para-deportistas.webp
+imageAlt: "Hidratación para deportistas aficionados: agua, sales y bebidas deportivas"
 ---
 Beber agua parece lo más sencillo del mundo. Sin embargo, la hidratación en el deporte ha generado tantos mensajes contradictorios como la alimentación: que hay que beber antes de tener sed, que hay que beber dos litros al día, que las bebidas isotónicas son imprescindibles, que el agua sola no hidrata bien. La realidad, para el deportista aficionado, es más sencilla y más flexible.
 

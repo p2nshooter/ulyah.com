@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/
+image: /img/entrenar-en-casa-sin-material.webp
+imageAlt: "Entrenar en casa sin material: una rutina completa de cuerpo entero"
 ---
 No tener tiempo para ir al gimnasio, no querer pagar una cuota o simplemente preferir la comodidad de casa son motivos muy habituales para no hacer ejercicio de fuerza. La buena noticia es que el propio peso del cuerpo es una herramienta suficiente para entrenar de forma completa, sobre todo cuando se está empezando o se busca mantener la forma.
 

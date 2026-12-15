@@ -2,6 +2,8 @@
 slug: strength-training-for-beginners
 title: "Strength training for beginners: the five basic movements"
 description: "Squat, hip hinge, push, pull and carry: the five movement patterns behind any strength routine, how to learn them and how to progress safely."
+image: /img/fuerza-para-principiantes.webp
+imageAlt: "Strength training for beginners: the five basic movements"
 ---
 For a long time, strength training was associated with bodybuilders and gyms full of mirrors. Today we know that it is one of the most valuable tools for anyone's health, whatever their age or sport. The World Health Organization's recommendations include, as well as aerobic activity, at least two days a week of muscle-strengthening activities that work the major muscle groups.
 

@@ -2,6 +2,8 @@
 slug: hydration-for-athletes
 title: "Hydration for amateur athletes: water, salts and sports drinks"
 description: How much to drink before, during and after exercise, when you need mineral salts, what sports drinks provide and how to spot dehydration and drinking too much.
+image: /img/hidratacion-para-deportistas.webp
+imageAlt: "Hydration for amateur athletes: water, salts and sports drinks"
 ---
 Drinking water seems the simplest thing in the world. Yet hydration in sport has generated as many contradictory messages as food: that you must drink before you are thirsty, that you must drink two litres a day, that isotonic drinks are essential, that water alone does not hydrate you properly. The reality, for the amateur athlete, is simpler and more flexible.
 

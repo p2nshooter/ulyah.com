@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Real Federación Española de Fútbol (RFEF) | https://rfef.es/
   - Consejo Superior de Deportes (CSD) | https://www.csd.gob.es/
+image: /img/futbol-7-y-futbol-sala.webp
+imageAlt: "Fútbol 7 y fútbol sala: diferencias, reglas clave y cómo adaptarse a cada uno"
 ---
 Para la mayoría de los aficionados adultos, jugar un partido de fútbol once completo es complicado: hace falta reunir a veintidós personas, encontrar un campo grande y disponer de noventa minutos. Por eso, en España, el fútbol que realmente se juega entre amigos, compañeros de trabajo y ligas aficionadas es el **fútbol 7** y el **fútbol sala**. Ambos se practican en miles de instalaciones municipales y privadas, y ambos tienen ligas organizadas para todos los niveles.
 

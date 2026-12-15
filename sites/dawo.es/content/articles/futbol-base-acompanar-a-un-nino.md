@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Real Federación Española de Fútbol (RFEF) | https://rfef.es/
   - Asociación Española de Pediatría | https://www.aeped.es/
+image: /img/futbol-base-acompanar-a-un-nino.webp
+imageAlt: "Fútbol base: cómo acompañar a un niño que empieza a jugar"
 ---
 Cada septiembre, miles de niñas y niños se apuntan por primera vez a una escuela de fútbol en España. Para muchos será su primera experiencia en un deporte de equipo, con entrenador, compañeros y partidos los fines de semana. Para sus familias, empieza una etapa de madrugones, desplazamientos, lavadoras y, sobre todo, de emociones en la grada.
 

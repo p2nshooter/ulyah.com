@@ -2,6 +2,8 @@
 slug: core-training
 title: "The core is more than abs: how to train your trunk properly"
 description: What the core is, what it does in sport and daily life, why classic sit-ups are not enough and which stability, anti-extension and anti-rotation exercises to do.
+image: /img/entrenar-el-core.webp
+imageAlt: "The core is more than abs: how to train your trunk properly"
 ---
 Few words have become as popular in the fitness world as "core". It turns up in gym classes, in online videos and in adverts for gadgets that promise a toned stomach in a few weeks. But behind the fashion lies an important and widely misunderstood idea: the trunk is at the centre of almost every movement we make, and training it properly goes far beyond doing hundreds of sit-ups.
 

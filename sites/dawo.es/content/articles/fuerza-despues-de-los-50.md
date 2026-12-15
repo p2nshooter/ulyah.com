@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/
+image: /img/fuerza-despues-de-los-50.webp
+imageAlt: "Fuerza después de los 50: por qué es más importante que nunca y cómo empezar"
 ---
 A partir de cierta edad, muchas personas piensan que el ejercicio de fuerza ya no es para ellas. Que es cosa de jóvenes, de gimnasios ruidosos o de deportistas. Nada más lejos de la realidad. Las personas mayores de cincuenta años son precisamente las que más se benefician de entrenar la fuerza, y la ciencia lo respalda con claridad.
 

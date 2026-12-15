@@ -2,6 +2,8 @@
 slug: home-workout-no-equipment
 title: "Training at home with no equipment: a complete full-body routine"
 description: A bodyweight strength and conditioning routine with three levels of difficulty, designed to be done in your living room in thirty minutes without any equipment.
+image: /img/entrenar-en-casa-sin-material.webp
+imageAlt: "Training at home with no equipment: a complete full-body routine"
 ---
 Not having time to go to the gym, not wanting to pay a membership fee or simply preferring the comfort of home are very common reasons for not doing strength exercise. The good news is that your own body weight is enough to train fully, especially when you are starting out or want to stay in shape.
 

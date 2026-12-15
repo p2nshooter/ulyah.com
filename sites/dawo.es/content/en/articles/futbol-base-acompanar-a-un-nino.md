@@ -2,6 +2,8 @@
 slug: youth-football-supporting-a-child
 title: "Youth football: how to support a child who is starting to play"
 description: "Tips for parents of children starting out in football: choosing a club, the family's role on the touchline, fun as the priority, pressure and health."
+image: /img/futbol-base-acompanar-a-un-nino.webp
+imageAlt: "Youth football: how to support a child who is starting to play"
 ---
 Every September, thousands of girls and boys in Spain sign up for a football school for the first time. For many it will be their first experience of a team sport, with a coach, teammates and matches at the weekend. For their families, a new stage begins: early mornings, journeys, loads of washing and, above all, emotions on the touchline.
 

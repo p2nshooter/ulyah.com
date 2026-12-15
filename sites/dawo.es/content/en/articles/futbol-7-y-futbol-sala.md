@@ -2,6 +2,8 @@
 slug: seven-a-side-and-futsal
 title: "Seven-a-side football and futsal: differences, key rules and how to adapt to each"
 description: The differences between seven-a-side football and futsal in pitch, ball, number of players, rules and physical demands, with tips for players who switch from one to the other.
+image: /img/futbol-7-y-futbol-sala.webp
+imageAlt: "Seven-a-side football and futsal: differences, key rules and how to adapt to each"
 ---
 For most adult amateurs, playing a full eleven-a-side match is complicated: you need to gather twenty-two people, find a big pitch and have ninety minutes free. That is why, in Spain, the football that is really played among friends, workmates and amateur leagues is **seven-a-side football** (*fútbol 7*) and **futsal** (*fútbol sala*). Both are played at thousands of municipal and private facilities, and both have organised leagues for every level.
 
