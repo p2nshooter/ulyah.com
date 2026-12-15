@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Real Federación Española de Atletismo (RFEA) | https://www.rfea.es/
+image: /img/empezar-a-correr-desde-cero.webp
+imageAlt: "Cómo empezar a correr desde cero: un plan de ocho semanas que sí se puede cumplir"
 ---
 Empezar a correr parece sencillo: unas zapatillas, la puerta de casa y ganas. Sin embargo, la mayoría de las personas que lo intentan abandonan en las primeras tres semanas. No suele ser por falta de voluntad, sino por un error de planteamiento: salen a correr demasiado rápido, demasiado tiempo y demasiados días seguidos. El cuerpo protesta, aparecen las molestias en las rodillas o en las espinillas y la experiencia se convierte en algo que se recuerda con más dolor que placer.
 

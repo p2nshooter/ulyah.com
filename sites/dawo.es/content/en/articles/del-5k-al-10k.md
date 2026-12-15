@@ -2,6 +2,8 @@
 slug: from-5k-to-10k
 title: "From 5K to 10K: how to increase your distance without getting injured"
 description: An eight-week plan to go from running five to ten kilometres, with the volume progression, the long run, strength work and how to manage the race.
+image: /img/del-5k-al-10k.webp
+imageAlt: "From 5K to 10K: how to increase your distance without getting injured"
 ---
 Ten kilometres is the next big step for many runners who can already run five comfortably. It is a distance that demands a little more consistency and planning, but it is still very accessible: with three or four sessions a week and some patience, most healthy amateur runners can complete it in two or three months.
 

@@ -2,6 +2,8 @@
 slug: mediterranean-diet-and-sport
 title: "The Mediterranean diet and sport: a natural alliance"
 description: Why the Mediterranean eating pattern suits an active life so well, which foods make it up, how to adapt it if you train and an example weekly menu.
+image: /img/dieta-mediterranea-y-deporte.webp
+imageAlt: "The Mediterranean diet and sport: a natural alliance"
 ---
 Whenever healthy eating comes up, the Mediterranean diet appears again and again as the reference. It is not a recent fashion: it is the traditional eating pattern of the countries around the Mediterranean, Spain among them, and it has been studied for decades for its link with a lower rate of cardiovascular disease and better general health. UNESCO recognised it as Intangible Cultural Heritage of Humanity, not just for its foods but for its way of eating: sharing the table, cooking at home and making the most of seasonal produce.
 

@@ -9,6 +9,8 @@ sources:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Asociación Española de Pediatría | https://www.aeped.es/
   - Vías Verdes, Fundación de los Ferrocarriles Españoles | https://www.viasverdes.com/
+image: /img/deporte-en-familia.webp
+imageAlt: "Deporte en familia: actividades para moverse juntos a todas las edades"
 ---
 Entre el trabajo, el colegio, las extraescolares y las tareas de casa, encontrar tiempo para hacer deporte es difícil. Encontrar tiempo para hacerlo en familia puede parecer imposible. Sin embargo, moverse juntos es una de las mejores inversiones que puede hacer una familia: los niños adquieren hábitos saludables imitando a los adultos, los adultos suman actividad física sin restar tiempo a la familia y todos comparten momentos que se recuerdan.
 

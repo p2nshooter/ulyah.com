@@ -2,6 +2,8 @@
 slug: sleep-and-performance
 title: Sleep as a tool for sporting performance
 description: Why good sleep improves strength, endurance, coordination and recovery, how many hours an amateur athlete needs and practical habits for sleeping better.
+image: /img/el-sueno-y-el-rendimiento.webp
+imageAlt: "Sleep as a tool for sporting performance"
 ---
 If there were a supplement that improved muscle recovery, concentration, mood, appetite control and sporting performance, with no side effects and free of charge, everyone would take it. That "supplement" exists and it is called sleep. Yet it is probably the most neglected part of amateur athletes' training.
 

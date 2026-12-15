@@ -2,6 +2,8 @@
 slug: start-running-from-scratch
 title: "How to start running from scratch: an eight-week plan you can actually stick to"
 description: A progressive eight-week plan to go from not running at all to running for thirty minutes without stopping, with guidance on pace, rest and warning signs.
+image: /img/empezar-a-correr-desde-cero.webp
+imageAlt: "How to start running from scratch: an eight-week plan you can actually stick to"
 ---
 Starting to run looks simple: a pair of trainers, your front door and the will to do it. Yet most people who try give up in the first three weeks. It is not usually a lack of willpower, but a mistake in the approach: they go out running too fast, for too long and on too many days in a row. The body protests, aches appear in the knees or shins and the experience becomes something remembered with more pain than pleasure.
 

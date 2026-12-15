@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Federación Española de Pádel | https://www.padelfederacion.es/
   - Consejo Superior de Deportes (CSD) | https://www.csd.gob.es/
+image: /img/elegir-pala-de-padel.webp
+imageAlt: "Cómo elegir una pala de pádel: forma, balance, dureza y peso explicados"
 ---
 Elegir la primera pala de pádel, o cambiar la que ya tienes, puede ser más complicado de lo que parece. Los catálogos están llenos de términos técnicos como balance, núcleo EVA, fibra de carbono o rugosidad, y los precios varían enormemente. Muchos jugadores acaban comprando la pala que usa su jugador profesional favorito, que suele ser precisamente la menos adecuada para alguien que está empezando.
 

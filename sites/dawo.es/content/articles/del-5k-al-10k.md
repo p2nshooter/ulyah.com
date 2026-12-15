@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Real Federación Española de Atletismo (RFEA) | https://www.rfea.es/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
+image: /img/del-5k-al-10k.webp
+imageAlt: "Del 5K al 10K: cómo aumentar la distancia sin lesionarse"
 ---
 Los diez kilómetros son el siguiente gran paso para muchos corredores que ya completan cinco con soltura. Es una distancia que exige algo más de constancia y de planificación, pero que sigue siendo muy accesible: con tres o cuatro sesiones a la semana y algo de paciencia, la mayoría de los corredores aficionados sanos pueden completarla en dos o tres meses.
 

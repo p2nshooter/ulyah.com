@@ -2,6 +2,8 @@
 slug: choosing-running-shoes
 title: How to choose running shoes without getting carried away by fashion
 description: "What to look for when buying running shoes: comfort, size, cushioning, drop and type of terrain, and which marketing claims to take with caution."
+image: /img/elegir-zapatillas-de-running.webp
+imageAlt: "How to choose running shoes without getting carried away by fashion"
 ---
 Walking into a sports shop or a specialist website to buy running shoes can be overwhelming. There are hundreds of models, new technologies with eye-catching names appear every season and prices range from reasonable to hard to justify. On top of that, there is plenty of contradictory advice: that you need a stability shoe for overpronation, that it is best to run with little cushioning, that carbon plates change everything.
 

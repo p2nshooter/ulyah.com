@@ -2,6 +2,8 @@
 slug: choosing-football-boots
 title: "Choosing football boots for the surface: natural grass, artificial turf and dirt"
 description: Which type of sole you need for the surface you play on, how to get the size and material right, and why unsuitable boots increase the risk of injury.
+image: /img/elegir-botas-de-futbol.webp
+imageAlt: "Choosing football boots for the surface: natural grass, artificial turf and dirt"
 ---
 Anyone who has played football on different pitches knows it: playing on wet natural grass is not the same as playing on an artificial pitch in the middle of August or on a hard-packed dirt pitch. Each surface has its own grip, its own way of making the ball bounce and its own way of punishing your joints. And each one calls for a different type of boot.
 

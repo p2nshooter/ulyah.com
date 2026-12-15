@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Real Federación Española de Atletismo (RFEA) | https://www.rfea.es/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
+image: /img/elegir-zapatillas-de-running.webp
+imageAlt: "Cómo elegir zapatillas de running sin dejarse llevar por la moda"
 ---
 Entrar en una tienda de deporte o en una web especializada para comprar unas zapatillas de correr puede ser abrumador. Hay cientos de modelos, cada temporada aparecen tecnologías nuevas con nombres llamativos y los precios van desde lo razonable hasta lo difícil de justificar. Además, abundan los consejos contradictorios: que si necesitas una zapatilla de pronación, que si lo mejor es correr con poca amortiguación, que si las placas de carbono lo cambian todo.
 

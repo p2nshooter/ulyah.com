@@ -2,6 +2,8 @@
 slug: family-sport
 title: "Sport as a family: activities for moving together at every age"
 description: Ideas for physical activities to do as a family with children of different ages, how to adapt them, how to make them a habit and the benefits of parents and children moving together.
+image: /img/deporte-en-familia.webp
+imageAlt: "Sport as a family: activities for moving together at every age"
 ---
 Between work, school, after-school activities and housework, finding time for sport is hard. Finding time to do it as a family can seem impossible. Yet moving together is one of the best investments a family can make: children pick up healthy habits by copying adults, adults add physical activity without taking time away from the family, and everyone shares moments that are remembered.
 

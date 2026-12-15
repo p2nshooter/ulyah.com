@@ -2,6 +2,8 @@
 slug: choosing-a-padel-racket
 title: "How to choose a padel racket: shape, balance, hardness and weight explained"
 description: "The keys to choosing a padel racket for your level and your game: round, teardrop or diamond, balance, soft or hard core, surface and weight, and common mistakes when buying."
+image: /img/elegir-pala-de-padel.webp
+imageAlt: "How to choose a padel racket: shape, balance, hardness and weight explained"
 ---
 Choosing your first padel racket, or replacing the one you already have, can be more complicated than it seems. Catalogues are full of technical terms such as balance, EVA core, carbon fibre or roughness, and prices vary enormously. Many players end up buying the racket their favourite professional uses, which is usually precisely the least suitable one for someone starting out.
 

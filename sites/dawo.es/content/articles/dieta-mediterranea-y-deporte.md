@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) | https://www.aesan.gob.es/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/
+image: /img/dieta-mediterranea-y-deporte.webp
+imageAlt: "La dieta mediterránea y el deporte: una alianza natural"
 ---
 Cuando se habla de alimentación saludable, la dieta mediterránea aparece una y otra vez como referencia. No es una moda reciente: se trata del patrón alimentario tradicional de los países ribereños del Mediterráneo, entre ellos España, y ha sido estudiado durante décadas por su relación con una menor incidencia de enfermedades cardiovasculares y con una mejor salud general. La Unesco la reconoció como Patrimonio Cultural Inmaterial de la Humanidad, no solo por los alimentos, sino por la forma de comer: compartir la mesa, cocinar en casa y aprovechar los productos de temporada.
 
