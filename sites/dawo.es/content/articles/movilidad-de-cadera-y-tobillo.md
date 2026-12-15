@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
+image: /img/movilidad-de-cadera-y-tobillo.webp
+imageAlt: "Movilidad de cadera y tobillo: la base de casi todos los deportes"
 ---
 Hay articulaciones que pasan desapercibidas hasta que fallan. La cadera y el tobillo son dos de ellas. Pasamos muchas horas sentados, con la cadera flexionada y los tobillos casi inmóviles dentro del calzado, y poco a poco perdemos rango de movimiento sin darnos cuenta. El problema aparece cuando les pedimos algo más: una sentadilla profunda, una carrera cuesta arriba, un cambio de dirección en un partido o simplemente agacharse a recoger algo del suelo.
 

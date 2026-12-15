@@ -2,6 +2,8 @@
 slug: hip-and-ankle-mobility-the-basis-of-almost-all-sports
 title: "Hip and ankle mobility: the basis of almost all sports"
 description: Why hip and ankle mobility influences squatting, running and changes of direction, how to check it with simple tests and a ten-minute daily routine to improve it.
+image: /img/movilidad-de-cadera-y-tobillo.webp
+imageAlt: "Hip and ankle mobility: the basis of almost all sports"
 ---
 There are joints that go unnoticed until they fail. The hip and the ankle are two of them. We spend many hours sitting, with our hips flexed and our ankles almost immobile inside our shoes, and little by little we lose range of motion without realizing it. The problem appears when we ask them for something else: a deep squat, an uphill run, a change of direction in a game or simply bending down to pick up something from the ground.
 

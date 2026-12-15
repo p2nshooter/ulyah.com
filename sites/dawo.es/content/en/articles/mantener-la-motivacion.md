@@ -2,6 +2,8 @@
 slug: staying-motivated
 title: How to stay motivated to exercise all year round
 description: "Strategies from the psychology of habit for sticking with exercise: realistic goals, routines, enjoyment, company, getting through breaks and what to do when motivation disappears."
+image: /img/mantener-la-motivacion.webp
+imageAlt: "How to stay motivated to exercise all year round"
 ---
 Every January, gyms fill up and parks fill with new runners. By March, a good many of them have disappeared. It is not a lack of willpower: motivation is a resource that rises and falls, and anyone who relies on it alone to train ends up giving up when it falls. People who keep exercising for years are not more motivated than everyone else; they have built habits and surroundings that make it easy to carry on even on days when they do not feel like it.
 

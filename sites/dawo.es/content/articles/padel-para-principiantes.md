@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Federación Española de Pádel | https://www.padelfederacion.es/
   - Consejo Superior de Deportes (CSD) | https://www.csd.gob.es/
+image: /img/padel-para-principiantes.webp
+imageAlt: "Pádel para principiantes: reglas, golpes básicos y cómo jugar tus primeros partidos"
 ---
 El pádel se ha convertido en uno de los deportes más practicados en España. Basta pasear por cualquier barrio para encontrar pistas llenas a primera hora de la mañana, a la hora de comer y por la noche. Su éxito tiene una explicación sencilla: es fácil de empezar, se juega en parejas, resulta divertido desde el primer día y permite que personas de niveles distintos compartan partido.
 

@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Real Federación Española de Atletismo (RFEA) | https://www.rfea.es/
+image: /img/lesiones-comunes-del-corredor.webp
+imageAlt: "Las lesiones más comunes del corredor aficionado y cómo prevenirlas"
 ---
 Correr es una de las formas más sencillas y eficaces de mantenerse en forma, pero también tiene un lado menos amable: una parte importante de los corredores sufre alguna lesión a lo largo del año. La mayoría no son graves, pero obligan a parar, frustran y, si no se tratan bien, pueden volverse recurrentes.
 

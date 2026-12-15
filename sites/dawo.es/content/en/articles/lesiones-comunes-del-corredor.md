@@ -2,6 +2,8 @@
 slug: common-running-injuries
 title: The most common injuries among amateur runners and how to prevent them
 description: "Runner's knee, shin splints, plantar fasciitis, Achilles tendinopathy and IT band syndrome: what they are, why they appear and which habits reduce the risk."
+image: /img/lesiones-comunes-del-corredor.webp
+imageAlt: "The most common injuries among amateur runners and how to prevent them"
 ---
 Running is one of the simplest and most effective ways to stay fit, but it also has a less pleasant side: a large proportion of runners suffer some kind of injury over the course of a year. Most are not serious, but they force you to stop, they are frustrating and, if they are not treated properly, they can keep coming back.
 

@@ -2,6 +2,8 @@
 slug: swimming-for-adults-learning-to-swim-or-returning-to-the-water-after
 title: "Swimming for adults: learning to swim or returning to the water after years"
 description: "How to start swimming as an adult: overcome the fear of water, learn breathing, the first strokes, basic equipment, pool etiquette and a six-week initiation plan."
+image: /img/natacion-para-adultos.webp
+imageAlt: "Swimming for adults: learning to swim or returning to the water after years"
 ---
 Swimming is one of the most complete exercises that exist: it works the entire body, improves cardiovascular capacity, has little impact on the joints and can be practiced at any age. However, many adults never learned to swim well, or they did as children and haven't been back in the pool in decades. For them, entering a swim lane surrounded by swimmers coming and going can be intimidating.
 

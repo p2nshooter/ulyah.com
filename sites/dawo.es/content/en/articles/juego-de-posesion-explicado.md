@@ -2,6 +2,8 @@
 slug: possession-football-explained
 title: "Possession football explained: the principles of passing football for amateur teams"
 description: What possession football is, why it is associated with Spanish football, its basic principles and how to apply them in an amateur seven-a-side or eleven-a-side team.
+image: /img/juego-de-posesion-explicado.webp
+imageAlt: "Possession football explained: the principles of passing football for amateur teams"
 ---
 Over recent decades, Spanish football has become associated with a very particular idea: keeping the ball, moving it with short passes, occupying space well and wearing the opponent down until a gap appears. This way of playing, usually called **possession play** or **positional play**, has influenced clubs, national teams and academies all over the world, and it is one of the hallmarks of how football is understood in Spain.
 

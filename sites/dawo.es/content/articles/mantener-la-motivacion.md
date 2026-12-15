@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Consejo Superior de Deportes (CSD) | https://www.csd.gob.es/
+image: /img/mantener-la-motivacion.webp
+imageAlt: "Cómo mantener la motivación para hacer ejercicio todo el año"
 ---
 Cada enero, los gimnasios se llenan y los parques se llenan de corredores nuevos. Cada marzo, buena parte de ellos ha desaparecido. No es falta de voluntad: es que la motivación es un recurso que sube y baja, y quien depende solo de ella para entrenar acaba abandonando cuando baja. Las personas que mantienen el ejercicio durante años no están más motivadas que las demás; han construido hábitos y entornos que les facilitan seguir incluso los días en que no les apetece.
 

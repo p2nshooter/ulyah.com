@@ -2,6 +2,8 @@
 slug: improving-your-tennis-serve
 title: "Amateur tennis: how to improve your serve in a month with well-directed practice"
 description: "The technical keys to the tennis serve for amateur players: continental grip, ball toss, trophy position, contact and a four-week practice plan."
+image: /img/mejorar-el-saque-en-tenis.webp
+imageAlt: "Amateur tennis: how to improve your serve in a month with well-directed practice"
 ---
 The serve is the only shot in tennis that depends entirely on you. No ball arrives fast or with spin, there is no running and no guessing what your opponent intends. And yet, for many amateur players it is the most fragile shot: double faults at the important moments, first serves that never go in and second serves so soft that the opponent attacks them mercilessly.
 

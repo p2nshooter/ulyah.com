@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Consejo Superior de Deportes (CSD) | https://www.csd.gob.es/
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
+image: /img/natacion-para-adultos.webp
+imageAlt: "Natación para adultos: aprender a nadar o volver al agua después de años"
 ---
 La natación es uno de los ejercicios más completos que existen: trabaja todo el cuerpo, mejora la capacidad cardiovascular, apenas tiene impacto sobre las articulaciones y se puede practicar a cualquier edad. Sin embargo, muchos adultos nunca aprendieron a nadar bien, o lo hicieron de niños y no han vuelto a la piscina en décadas. Para ellos, entrar en una calle de natación rodeados de nadadores que van y vienen puede resultar intimidante.
 

@@ -2,6 +2,8 @@
 slug: what-to-eat-before-during-and-after-training
 title: What to eat before, during and after training
 description: "Practical eating guidelines around exercise for amateur athletes: when and what to eat before training, when it is necessary to eat during and how to recover afterward."
+image: /img/que-comer-antes-durante-despues.webp
+imageAlt: "What to eat before, during and after training"
 ---
 Sports nutrition is full of myths, special products and strict rules that seem taken from the professional world. For the amateur athlete who trains three or four times a week, the reality is much simpler: a varied and balanced diet covers most of their needs, and a few adjustments around training help them perform better and recover.
 

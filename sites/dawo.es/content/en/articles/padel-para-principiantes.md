@@ -2,6 +2,8 @@
 slug: padel-for-beginners-rules-basic-strokes-and-how-to-play-your-first
 title: "Padel for beginners: rules, basic strokes and how to play your first matches"
 description: "Everything you need to start playing paddle tennis: the court, the serve, how to play with the walls, scoring, basic strokes and pair placement."
+image: /img/padel-para-principiantes.webp
+imageAlt: "Padel for beginners: rules, basic strokes and how to play your first matches"
 ---
 Paddle tennis has become one of the most practiced sports in Spain. Just walk through any neighborhood to find crowded slopes first thing in the morning, at lunchtime and at night. Its success has a simple explanation: it is easy to start, it is played in pairs, it is fun from the first day and it allows people of different levels to share the game.
 
