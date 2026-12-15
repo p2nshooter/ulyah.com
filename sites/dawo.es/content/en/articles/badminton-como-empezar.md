@@ -2,6 +2,8 @@
 slug: badminton-how-to-start
 title: Badminton: the fastest racket sport and how to start playing it
 description: Basic rules, equipment, fundamental shots and the benefits of badminton for beginners, with tips for your first matches and for preventing injuries.
+image: /img/badminton-como-empezar.webp
+imageAlt: "Badminton: the fastest racket sport and how to start playing it"
 ---
 For many people, badminton is that beach or garden game in which you hit a shuttlecock with no net and no rules. But competitive badminton is something else: it is one of the fastest racket sports in the world, demanding reflexes, quick feet, stamina and great precision. In professional players' smashes, the shuttle can leave the racket at speeds far beyond those of any tennis ball.
 
