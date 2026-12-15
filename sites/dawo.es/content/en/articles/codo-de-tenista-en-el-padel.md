@@ -2,6 +2,8 @@
 slug: tennis-elbow-in-padel
 title: "Tennis elbow in padel: why it appears and how to prevent it"
 description: What lateral epicondylitis is, why it is so common among padel players, which technique and equipment factors play a part and which exercises help to prevent it.
+image: /img/codo-de-tenista-en-el-padel.webp
+imageAlt: "Tennis elbow in padel: why it appears and how to prevent it"
 ---
 Few complaints are as common among amateur padel players as pain on the outside of the elbow. It starts as a slight ache after a match, then it appears when you pick up a bag or turn a door handle, and in the most persistent cases it even hurts to shake hands. Its popular name is "tennis elbow", although today it probably affects more padel players than tennis players.
 

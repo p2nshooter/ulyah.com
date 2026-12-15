@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Real Federación Española de Atletismo (RFEA) | https://www.rfea.es/
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
+image: /img/correr-5-km-sin-parar.webp
+imageAlt: "Correr 5 kilómetros sin parar: el método de intervalos que funciona"
 ---
 Los cinco kilómetros son la distancia más popular entre los corredores aficionados, y no por casualidad. Es una meta alcanzable para casi cualquier persona sana en pocos meses, se puede completar en un tiempo razonable y abre la puerta a carreras populares, que en España se celebran prácticamente todos los fines de semana. Para muchos, cruzar la meta de su primer 5K es el momento en que dejan de "salir a correr" y empiezan a considerarse corredores.
 

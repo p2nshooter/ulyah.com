@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Federación Española de Pádel | https://www.padelfederacion.es/
+image: /img/codo-de-tenista-en-el-padel.webp
+imageAlt: "Codo de tenista en el pádel: por qué aparece y cómo prevenirlo"
 ---
 Pocas molestias son tan frecuentes entre los jugadores de pádel aficionados como el dolor en la parte externa del codo. Empieza como una ligera molestia al terminar el partido, después aparece al coger una bolsa o al girar el pomo de una puerta, y en los casos más persistentes llega a doler al estrechar la mano. Su nombre popular es "codo de tenista", aunque hoy probablemente lo sufren más jugadores de pádel que de tenis.
 

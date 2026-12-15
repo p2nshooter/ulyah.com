@@ -2,6 +2,8 @@
 slug: amateur-football-warm-up
 title: A warm-up for amateur football: fifteen minutes that prevent injuries
 description: A complete fifteen-minute warm-up for amateur footballers, based on injury-prevention programmes, with running, strength, balance and ball exercises.
+image: /img/calentamiento-futbol-amateur.webp
+imageAlt: "A warm-up for amateur football: fifteen minutes that prevent injuries"
 ---
 On amateur football pitches you often see the same scene: players arrive with no time to spare, change in a hurry, kick the ball around a few times and start the match. Ten minutes later, someone grabs the back of their thigh after a sprint. It is one of the most common injuries in football, and one of the most closely linked to a lack of preparation.
 

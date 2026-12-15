@@ -2,6 +2,8 @@
 slug: running-in-the-heat
 title: "Running in the heat: hydration, timing and warning signs in the Spanish summer"
 description: How to adapt your running to the heat of the Spanish summer, how much to drink, what time to go out, how to acclimatise and when you must stop.
+image: /img/correr-con-calor.webp
+imageAlt: "Running in the heat: hydration, timing and warning signs in the Spanish summer"
 ---
 In much of Spain, summer brings temperatures that easily pass thirty-five degrees in the afternoon and nights when the thermometer barely drops below twenty-five. For runners, those weeks are a challenge: the same route that felt easy in spring becomes an endurance test, your heart rate soars and your legs seem to weigh twice as much.
 

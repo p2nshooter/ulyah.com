@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/
+image: /img/caminar-10000-pasos.webp
+imageAlt: "Caminar 10.000 pasos: qué dice la evidencia y cómo integrarlo en el día"
 ---
 Los relojes inteligentes, las pulseras de actividad y los teléfonos han popularizado una cifra que muchos persiguen cada día: los 10.000 pasos. Para algunos es un objetivo motivador; para otros, una meta inalcanzable que les hace sentir que, si no llegan, no merece la pena. Pero ¿de dónde sale ese número? ¿Es realmente necesario caminar tanto para notar beneficios?
 

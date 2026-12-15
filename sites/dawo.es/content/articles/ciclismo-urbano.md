@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Dirección General de Tráfico (DGT) | https://www.dgt.es/
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
+image: /img/ciclismo-urbano.webp
+imageAlt: "Ciclismo urbano: moverse en bicicleta por la ciudad con seguridad"
 ---
 En muchas ciudades españolas, la bicicleta ha pasado en pocos años de ser una rareza a una forma habitual de moverse. Los carriles bici se han multiplicado, los sistemas de bicicleta pública se han extendido y cada vez más personas descubren que pedalear al trabajo es una manera de hacer ejercicio sin buscar tiempo extra, ahorrar dinero y evitar atascos.
 

@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Federación Española de Pádel | https://www.padelfederacion.es/
   - Consejo Superior de Deportes (CSD) | https://www.csd.gob.es/
+image: /img/bandeja-y-vibora.webp
+imageAlt: "La bandeja y la víbora: los golpes que distinguen a un buen jugador de pádel"
 ---
 Hay un momento en la evolución de todo jugador de pádel en el que deja de rematar cada pelota alta como si fuera la última. Es cuando descubre que el pádel no se gana a golpes de fuerza, sino manteniendo la posición en la red y obligando al rival a equivocarse. En ese momento aparecen dos golpes que marcan la diferencia entre el principiante y el jugador intermedio: la **bandeja** y la **víbora**.
 

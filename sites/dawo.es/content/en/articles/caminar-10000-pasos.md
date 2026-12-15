@@ -2,6 +2,8 @@
 slug: walking-10000-steps
 title: "Walking 10,000 steps: what the evidence says and how to fit it into your day"
 description: Where the 10,000-step figure comes from, what studies say about daily steps and health, why pace matters and how to add more steps without changing your life.
+image: /img/caminar-10000-pasos.webp
+imageAlt: "Walking 10,000 steps: what the evidence says and how to fit it into your day"
 ---
 Smartwatches, activity trackers and phones have made popular a figure that many people chase every day: 10,000 steps. For some it is a motivating goal; for others, an unreachable target that makes them feel that if they do not get there, it is not worth bothering. But where does that number come from? Do you really need to walk that much to notice the benefits?
 

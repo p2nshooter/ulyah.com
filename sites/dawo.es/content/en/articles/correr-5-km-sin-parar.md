@@ -2,6 +2,8 @@
 slug: running-5-km-non-stop
 title: "Running 5 kilometres non-stop: the interval method that works"
 description: How to go from running for thirty minutes to completing your first five kilometres without stopping, with a six-week plan, pace control and tips for race day.
+image: /img/correr-5-km-sin-parar.webp
+imageAlt: "Running 5 kilometres non-stop: the interval method that works"
 ---
 Five kilometres is the most popular distance among amateur runners, and not by chance. It is a goal almost any healthy person can reach in a few months, it can be completed in a reasonable time and it opens the door to fun runs, which in Spain take place practically every weekend. For many people, crossing the finish line of their first 5K is the moment they stop "going for a run" and start thinking of themselves as runners.
 

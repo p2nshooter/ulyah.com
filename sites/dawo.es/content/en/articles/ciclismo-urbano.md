@@ -2,6 +2,8 @@
 slug: urban-cycling
 title: "Urban cycling: getting around the city safely by bike"
 description: "How to start using a bike in the city: choosing a bike, the basic traffic rules in Spain, riding on the road and in cycle lanes, safety, locks and carrying loads."
+image: /img/ciclismo-urbano.webp
+imageAlt: "Urban cycling: getting around the city safely by bike"
 ---
 In many Spanish cities, the bicycle has gone in a few years from a rarity to an everyday way of getting around. Cycle lanes have multiplied, public bike-share schemes have spread and more and more people are discovering that cycling to work is a way of exercising without finding extra time, saving money and avoiding traffic jams.
 

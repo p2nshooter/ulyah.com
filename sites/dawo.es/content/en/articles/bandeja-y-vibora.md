@@ -2,6 +2,8 @@
 slug: padel-bandeja-and-vibora
 title: The bandeja and the víbora: the shots that set a good padel player apart
 description: What the bandeja and the víbora are in padel, how they differ from the smash, how to play them step by step and when to use each one during a match.
+image: /img/bandeja-y-vibora.webp
+imageAlt: "The bandeja and the víbora: the shots that set a good padel player apart"
 ---
 There comes a moment in every padel player's development when they stop smashing every high ball as if it were the last. It is when they discover that padel is not won by brute force, but by holding the net and forcing the opponents into mistakes. That is when two shots appear that mark the difference between a beginner and an intermediate player: the **bandeja** and the **víbora**.
 
