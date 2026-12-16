@@ -106,12 +106,12 @@ jobs:
           MEDIA: ${{ matrix.domain }}
         run: node scripts/statis-cermin.mjs
 
-      - name: app-ads.txt for the Android app (AdMob)
+      - name: No app-ads.txt on the website
         if: steps.pilih.outputs.jalan == 'ya'
         run: |
-          # owner, 11 Dec 2026: every site with an AdMob app serves its developer-website app-ads.txt
-          mkdir -p "$KELUAR"
-          printf 'google.com, pub-7796709351716670, DIRECT, f08c47fec0942fa0\n' > "$KELUAR/app-ads.txt"
+          # owner, 16 Dec 2026: the app-ads.txt lines of the app stores belong to the apps, not to the websites
+          # (the cached copy of the last run may still hold the file)
+          rm -f "$KELUAR/app-ads.txt"
 
       - name: Keep the copy for the next run
         if: always() && steps.cermin.outcome != 'skipped' && steps.pilih.outputs.jalan == 'ya'
@@ -171,10 +171,9 @@ jobs:
           for i in 1 2 3 4 5 6 7 8; do
             code=$(curl -s -o /dev/null -w '%{http_code}' "https://$DOMAIN/" || true)
             ads=$(curl -s -o /dev/null -w '%{http_code}' "https://$DOMAIN/ads.txt" || true)
-            app=$(curl -s -o /dev/null -w '%{http_code}' "https://$DOMAIN/app-ads.txt" || true)
-            [ "$code" = "200" ] && [ "$ads" = "200" ] && [ "$app" = "200" ] && break
+            [ "$code" = "200" ] && [ "$ads" = "200" ] && break
             sleep 15
           done
-          echo "https://$DOMAIN/ → $code · ads.txt → $ads · app-ads.txt → $app"
-          echo "### https://$DOMAIN → $code (static copy, ads.txt $ads, app-ads.txt $app)" >> "$GITHUB_STEP_SUMMARY"
+          echo "https://$DOMAIN/ → $code · ads.txt → $ads"
+          echo "### https://$DOMAIN → $code (static copy, ads.txt $ads)" >> "$GITHUB_STEP_SUMMARY"
           [ "$code" = "200" ] || echo "::warning title=$DOMAIN::answered $code — the certificate may still be settling"

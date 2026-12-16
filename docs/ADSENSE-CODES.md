@@ -10,6 +10,13 @@ Situs di `sites/` juga punya salinan di `sites/<domain>/ADSENSE.txt`.
 karakter saja dari file itu. Situs lain diperiksa di browser oleh
 `.github/workflows/site-audit.yml`.
 
+> **16 Des 2026 — axto.io MENDAPAT KODE BARU (domain ke-10).** Pemilik: „Masukin ini untuk verifikasi ads.txt AdSense axto.io“
+> dengan `google.com, pub-5928074389292014, DIRECT, f08c47fec0942fa0`. axto.io beriklan dengan akun `ca-pub-5928074389292014`
+> (akun yang sama dengan yapida.sch.id, ulyah.com, xaa.es): 1 baris ads.txt, 1 tag meta di setiap halaman, 1 cuplikan kode di
+> halaman yang diindeks (tidak di 404, halaman pengganti, portal). Kodenya ada di repo axto, `ops/statis/adsense.mjs`.
+> Pemilik, hari yang sama: app-ads.txt milik AdMob & toko Amazon **tidak** ditaruh di website — itu untuk SDK/APK/AAB aplikasi
+> (dicabut dari situs-situs yang tadinya menyajikannya).
+
 > **7 Des 2026 — BERLAKU SEKARANG: SATU AKUN PER DOMAIN, 9 DOMAIN SAJA. DOMAIN LAIN DIBERSIHKAN TOTAL.** Pemilik (berkas
 > „Baca ini untuk adsense“): „Tolong Gunakan Code ini aja … Kode adsense lain selain kode2 ini di website yg di cantumi
 > tolong di hapus … cukup 1 kode adsense aja di setiap domain yg tercantum … Sisa domain yg lain yg tidak di cantumkan kode
@@ -28,7 +35,7 @@ karakter saja dari file itu. Situs lain diperiksa di browser oleh
 >
 > - Setiap domain beriklan: **1 cuplikan kode, 1 tag meta, 1 baris ads.txt** (`adsense-stack.json`: `stack` kosong,
 >   `loaders` = `primary`).
-> - Semua domain lain (`adsense-stack.json` → `none`, termasuk axto.io, axto.dev, axto.us, xscan.es, ascan.es, oldco.in,
+> - Semua domain lain (`adsense-stack.json` → `none`, termasuk axto.dev, axto.us, xscan.es, ascan.es, oldco.in,
 >   profity.in, jai.lat, lie.skin dan semua situs di `sites/`): **tanpa cuplikan, tanpa tag meta, tanpa ads.txt**.
 > - Diperiksa `sites/_engine/check.mjs`, `scripts/check-ads.ts`, `scripts/site-audit.mjs` (verdict `OK cleared`).
 > - Daftar lengkap per domain: `docs/ADSENSE-SEMUA-DOMAIN.txt`.
@@ -232,7 +239,7 @@ karakter saja dari file itu. Situs lain diperiksa di browser oleh
 | Domain | Publisher | Tempat kodenya |
 |---|---|---|
 | ulyah.com | ca-pub-5092800160376210 | ulyah.com · apps/web (tenant ulyah) — apps/web/src/lib/ad-config.ts + route /ads.txt — diubah pemilik 31 Okt (sebelumnya 8991272269211824) |
-| axto.io | ca-pub-8991272269211824 | guardian-ai · dashboard/lib/site.ts + dashboard/public/ads.txt — diubah pemilik 26 Okt (sebelumnya 6908951782430508) |
+| axto.io | ca-pub-5928074389292014 | axto · ops/statis/adsense.mjs — kode baru dari pemilik 16 Des (dibersihkan 7 Des; sebelumnya 8991272269211824) |
 | xaa.es | ca-pub-6284085719914185 | xaa · site.ts + public/ads.txt — diubah pemilik 31 Okt (sebelumnya 8991272269211824) |
 | 1fr.fr | ca-pub-4548005919629272 | ulyah.com · apps/web (tenant 1fr) — apps/web/src/lib/ad-config.ts + route /ads.txt — diubah pemilik 31 Okt (sebelumnya 8991272269211824) |
 | axto.us | ca-pub-2990015102981265 | axto.us · sites/axto.us (site.json + ADSENSE.txt) — diubah pemilik 10 Okt |
@@ -298,25 +305,25 @@ Tag meta
 
 ## axto.io
 
-Kode dari pemilik, 26 Okt 2026 (sebelumnya ca-pub-6908951782430508).
+Kode dari pemilik, 16 Des 2026 (dibersihkan 7 Des 2026; sebelumnya ca-pub-8991272269211824).
 
 Cuplikan adsense
 
 ```html
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8991272269211824"
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5928074389292014"
      crossorigin="anonymous"></script>
 ```
 
 Cuplikan ads.txt (https://axto.io/ads.txt)
 
 ```
-google.com, pub-8991272269211824, DIRECT, f08c47fec0942fa0
+google.com, pub-5928074389292014, DIRECT, f08c47fec0942fa0
 ```
 
 Tag meta
 
 ```html
-<meta name="google-adsense-account" content="ca-pub-8991272269211824">
+<meta name="google-adsense-account" content="ca-pub-5928074389292014">
 ```
 
 ## xaa.es
