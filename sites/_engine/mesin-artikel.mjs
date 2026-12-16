@@ -137,7 +137,7 @@ async function tanya(a, model, messages, max_tokens, { kolam = true } = {}) {
   if (!a || a.nyata + a.kini + 400 > a.batas) throw new Error("semua kunci gratis sedang beristirahat dan jatah gratis Workers AI hari ini hampir habis");
   const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${a.acc}/ai/run/${model}`, {
     method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" },
-    body: JSON.stringify(/gpt-oss/.test(model) ? { input: messages, max_output_tokens: max_tokens, reasoning: { effort: "low" } } : { messages, max_tokens, temperature: 0.6 }), signal: AbortSignal.timeout(240_000),
+    body: JSON.stringify(/gpt-oss/.test(model) ? { input: messages, max_output_tokens: max_tokens, reasoning: { effort: "low" } } : { messages, max_tokens, temperature: 0.6, ...(/gemma-4/.test(model) ? { chat_template_kwargs: { enable_thinking: false } } : {}) }), signal: AbortSignal.timeout(240_000),
   });
   const j = await r.json().catch(() => ({}));
   if (!j.success) {
@@ -150,11 +150,16 @@ async function tanya(a, model, messages, max_tokens, { kolam = true } = {}) {
   const res = j.result ?? {};
   let teks = res.response ?? res.choices?.[0]?.message?.content ?? (Array.isArray(res.output) ? res.output.filter((o) => o.type === "message").flatMap((o) => (o.content ?? []).map((c) => c.text ?? "")).join("") : "");
   if (teks && typeof teks === "object") teks = JSON.stringify(teks);
-  teks = String(teks ?? "");
+  teks = String(teks ?? "").replace(/<think>[\s\S]*?<\/think>/gi, "");
   const u = res.usage ?? {};
   const masuk = Number(u.prompt_tokens ?? u.input_tokens ?? 0) || Math.ceil(JSON.stringify(messages).length / 3.2);
   const keluar = Number(u.completion_tokens ?? u.output_tokens ?? 0) || Math.ceil(teks.length / 3.2);
   a.kini += perkiraan(model, masuk, keluar);
+  if (!teks.trim()) {
+    // model berpikir menghabiskan seluruh token, atau jawaban terpotong: katakan apa adanya (neuron tetap dihitung di atas)
+    const m = res.choices?.[0];
+    throw new Error(`${model} (${a.nama}): jawaban kosong (finish=${m?.finish_reason ?? "?"}, token keluar=${keluar}/${max_tokens}, penalaran=${m?.message?.reasoning_content || m?.message?.reasoning ? "ada" : "tidak"})`);
+  }
   return { teks, masuk, keluar };
 }
 
@@ -216,9 +221,20 @@ function situs() {
 }
 const slugify = (s) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").split("-").slice(0, 8).join("-");
 function jsonDari(teks) {
-  const m = /\{[\s\S]*\}/.exec(teks.replace(/```(?:json)?/g, ""));
-  if (!m) throw new Error("jawaban bukan JSON");
-  return JSON.parse(m[0]);
+  const bersih = String(teks ?? "").replace(/<think>[\s\S]*?<\/think>/gi, "").replace(/```(?:json)?/gi, "");
+  const awal = bersih.indexOf("{");
+  const cuplik = (dari) => bersih.slice(dari, dari + 160).replace(/\s+/g, " ");
+  if (awal < 0) throw new Error(`jawaban bukan JSON: «${cuplik(0)}»`);
+  // objek pertama yang seimbang (kurung di dalam string tidak dihitung); teks sesudahnya diabaikan
+  let dalam = 0, str = false, esc = false;
+  for (let i = awal; i < bersih.length; i += 1) {
+    const c = bersih[i];
+    if (str) { if (esc) esc = false; else if (c === "\\") esc = true; else if (c === '"') str = false; continue; }
+    if (c === '"') str = true;
+    else if (c === "{") dalam += 1;
+    else if (c === "}") { dalam -= 1; if (dalam === 0) return JSON.parse(bersih.slice(awal, i + 1)); }
+  }
+  throw new Error(`JSON terpotong: «${cuplik(awal)}»`);
 }
 /** Sisipkan / ganti baris frontmatter (kunci sederhana) tanpa menyentuh isi. */
 function setFM(md, kunci, nilai) {
@@ -445,8 +461,15 @@ async function artikelHarian(s, a, af, uji = false) {
   const kategori = (s.site.categories ?? []).map((c) => `${c.slug}: ${c.name} — ${c.description ?? ""}`).join("\n");
   const judul = [...s.artikel, ...s.en].map((x) => `- ${x.data.title}`).slice(-500).join("\n");
   const sys = { role: "system", content: sistemEn(s) };
-  const r1 = await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: `Plan ONE new, in-depth, genuinely helpful long-form article (at least 2,200 words) for ${s.site.domain}, squarely on the site's theme, on a specific topic the site has NOT covered yet. Existing titles (do not repeat or closely paraphrase any; pick a clearly different subject or angle):\n${judul}\n\nCategories:\n${kategori}\n\nReturn ONLY JSON: {"title": "...", "description": "one sentence, 140-160 characters", "category": "<one category slug>", "sections": [{"heading": "...", "notes": "what this section must cover"}]} with exactly 9 sections; the last one is a practical conclusion. Everything in English.` }], 1000, { kolam: false });
-  const rencana = jsonDari(r1.teks);
+  let r1, rencana;
+  for (let coba = 1; ; coba += 1) {
+    r1 = await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: `Plan ONE new, in-depth, genuinely helpful long-form article (at least 2,200 words) for ${s.site.domain}, squarely on the site's theme, on a specific topic the site has NOT covered yet. Existing titles (do not repeat or closely paraphrase any; pick a clearly different subject or angle):\n${judul}\n\nCategories:\n${kategori}\n\nReturn ONLY JSON: {"title": "...", "description": "one sentence, 140-160 characters", "category": "<one category slug>", "sections": [{"heading": "...", "notes": "what this section must cover"}]} with exactly 9 sections; the last one is a practical conclusion. Everything in English.` }], coba === 1 ? 1600 : 3000, { kolam: false });
+    try { rencana = jsonDari(r1.teks); break; } catch (e) {
+      if (coba >= 2) throw e;
+      log(`  … rencana ${s.d}: ${String(e.message).slice(0, 200)} — mengulang sekali`);
+    }
+  }
+  
   if (!rencana.title || !Array.isArray(rencana.sections) || rencana.sections.length < 7) throw new Error("rencana tidak lengkap");
   const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   if ([...s.artikel, ...s.en].some((x) => norm(x.data.title) === norm(rencana.title))) throw new Error(`judul sudah ada: ${rencana.title}`);
