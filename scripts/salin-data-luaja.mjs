@@ -41,6 +41,14 @@ function raw(url) {
     }).on('error', no);
   });
 }
+if (process.env.HITUNG) {
+  for (const [bucket] of PAIRS) {
+    let n = 0, sum = 0, max = 0, big = 0;
+    for await (const o of list(bucket)) { n += 1; sum += o.size ?? 0; max = Math.max(max, o.size ?? 0); if ((o.size ?? 0) > 60e6) big += 1; }
+    console.log(`${bucket}: ${n} objects, ${(sum / 1e6).toFixed(1)} MB, largest ${(max / 1e6).toFixed(1)} MB, over 60 MB: ${big}`);
+  }
+  process.exit(0);
+}
 const total = {};
 for (const [bucket, target] of PAIRS) {
   const t = (total[bucket] = { source: 0, bytes: 0, written: 0, kept: 0, refused: 0, failed: 0 });
