@@ -28,6 +28,19 @@ async function send(batch) {
   if (!r.ok) throw new Error(`impor ${r.status} ${j.error ?? ''} ${j.reason ?? ''}`);
   return j;
 }
+// Raw download with node:https: fetch() would decompress objects stored with a Content-Encoding header, and the copy
+// must keep the stored bytes exactly.
+import https from 'node:https';
+function raw(url) {
+  return new Promise((ok, no) => {
+    https.get(url, { headers: H }, (res) => {
+      const parts = [];
+      res.on('data', (d) => parts.push(d));
+      res.on('end', () => ok({ ok: res.statusCode === 200, buf: Buffer.concat(parts), type: res.headers['content-type'] || '' }));
+      res.on('error', no);
+    }).on('error', no);
+  });
+}
 const total = {};
 for (const [bucket, target] of PAIRS) {
   const t = (total[bucket] = { source: 0, bytes: 0, written: 0, kept: 0, refused: 0, failed: 0 });
@@ -40,12 +53,12 @@ for (const [bucket, target] of PAIRS) {
   };
   for await (const o of list(bucket)) {
     t.source += 1;
-    const r = await fetch(`${CF}/${bucket}/objects/${encodeURIComponent(o.key).replace(/%2F/g, '/')}`, { headers: H });
+    const r = await raw(`${CF}/${bucket}/objects/${encodeURIComponent(o.key).replace(/%2F/g, '/')}`).catch(() => ({ ok: false }));
     if (!r.ok) { t.failed += 1; continue; }
-    const buf = Buffer.from(await r.arrayBuffer());
+    const buf = r.buf;
     t.bytes += buf.length;
     if (size + buf.length * 1.37 > 20e6 || batch.length >= 400) await flush();
-    batch.push({ bucket: target, key: o.key, b64: buf.toString('base64'), type: r.headers.get('content-type') || o.http_metadata?.contentType || '' });
+    batch.push({ bucket: target, key: o.key, b64: buf.toString('base64'), type: o.http_metadata?.contentType || r.type || '' });
     size += buf.length * 1.37;
   }
   await flush();
