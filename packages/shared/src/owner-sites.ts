@@ -59,8 +59,8 @@ export const OWNER_SITES: readonly OwnerSite[] = [
   // 18–19 Oct 2026: two new English sites (owner), online as drafts (noindex) until 40 articles.
   { domain: "saved.lat", trackId: "saved-lat", lang: "en", repo: "ulyah.com · sites/saved.lat", built: false },
   { domain: "crone.skin", trackId: "crone-skin", lang: "en", repo: "ulyah.com · sites/crone.skin", built: false },
-  // Fase 6: ten German + English sites, not built yet.
-  ...["byoy", "qarf", "qulen", "qurm", "rubiy", "zavik", "zevok", "zolun", "zufiq", "zuvik"].map(
+  // Fase 6: German + English sites, not built yet (rubiy.de removed 21 Dec 2026: other repository, other business).
+  ...["byoy", "qarf", "qulen", "qurm", "zavik", "zevok", "zolun", "zufiq", "zuvik"].map(
     (name): OwnerSite => ({ domain: `${name}.de`, trackId: `${name}-de`, lang: "de+en", repo: `ulyah.com · sites/${name}.de`, built: false })
   ),
 ];

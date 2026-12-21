@@ -22,18 +22,17 @@ const ONE_ACCOUNT = "5693981744147503";
 const EXPECTED = Object.fromEntries([
   "ulyah.com", "axto.io", "xaa.es", "1fr.fr", "axto.us", "axto.dev", "jai.lat", "lie.skin",
   "oldco.in", "profity.in", "dawo.es", "qkb.es", "byodd.de", "xko.es", "byoxy.de", "tilawa.de",
-  "xad.es", "byoy.de", "qarf.de", "qulen.de", "qurm.de", "rubiy.de", "zavik.de", "zevok.de",
+  "xad.es", "byoy.de", "qarf.de", "qulen.de", "qurm.de", "zavik.de", "zevok.de",
   "zolun.de", "zufiq.de", "zuvik.de",
 ].map((d) => [d, ONE_ACCOUNT]));
 // Owner's own accounts per domain. 6 Oct 2026: byodd, qulen, zolun keep theirs.
 // 10 Oct 2026 (owner): axto.dev, dawo.es, zevok.de, zufiq.de move back to the main
-// account; axto.us and rubiy.de use ca-pub-2990015102981265; the new .lat/.es
+// account; axto.us uses ca-pub-2990015102981265 (rubiy.de left this repository on 21 Dec 2026); the new .lat/.es
 // domains each have their own (docs/ADSENSE-CODES.md).
 EXPECTED["byodd.de"] = "2228462932360966";
 EXPECTED["qulen.de"] = "7516944260248026";
 EXPECTED["zolun.de"] = "6016479123891586"; // 11 Oct 2026 (owner)
 EXPECTED["axto.us"] = "2990015102981265";
-EXPECTED["rubiy.de"] = "2990015102981265";
 EXPECTED["jai.lat"] = "6019445914743449";
 EXPECTED["dai.lat"] = "8469557036744946";
 EXPECTED["pab.lat"] = "6146217038829045";

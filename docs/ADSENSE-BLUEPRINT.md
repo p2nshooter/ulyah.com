@@ -2104,3 +2104,11 @@ membuktikan susunan tumpuk ini diterima. Tidak ada tombol untuk memaksa baca ula
 qkb.es berbeda: „Perlu diperhatikan — Konten tanpa manfaat“ (*low value content*) adalah penilaian isi, bukan ads.txt —
 ditangani mesin artikel (artikel ≥ 1.500 kata dengan gambar tutorial, versi Inggris buatan manusia/engine terjemahan,
 bukan terjemahan otomatis), lihat blueprint situs artikel.
+
+### 23.13 — 21 Des 2026: rubiy.de keluar dari repo ini
+
+Pemilik: „Hapus aja itu mah yg di ulyah, usha g kepake“ · „Hapus yg d ulyah, udah ga ke pake, sudah beda repo, beda CF dan
+beda bisnis“. `sites/rubiy.de` (situs artikel resep musiman) dihapus beserta daftar audit, `adsense-stack.json`,
+`owner-sites.ts` dan dokumen kode AdSense; mesin artikel dan `deploy-sites.yml` tidak lagi menyentuh rubiy.de, jadi tidak
+ada lagi upaya memasang domain itu ke Worker `rubiy-de`. rubiy.de adalah galeri seni Rubiy (repo Rubiy, akun Cloudflare
+sendiri, tanpa AdSense).
