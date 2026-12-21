@@ -9,4 +9,4 @@ ulyah.com (`/content/kisah-tokoh`), uploaded straight to the ulyah.com YouTube c
 - No database (owner's rule: R2 only, never D1; films go straight to YouTube). R2 bucket `ulyah-film` keeps checkpoints
   and a small job log; `used/<slug>.json` marks a story already filmed.
 - Pictures never show people, faces, prophets, companions or angels: only places, nature and objects.
-- Privacy comes from the workflow input (default private); publishing is the owner's decision.
+- Privacy comes from the workflow input: public by default (owner, 21 Dec 2026: "langsung public semua aja"). A run that publishes also switches the earlier private uploads in the job log.
