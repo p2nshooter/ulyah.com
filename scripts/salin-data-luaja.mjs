@@ -65,6 +65,14 @@ for (const [bucket, target] of PAIRS) {
     if (!r.ok) { t.failed += 1; continue; }
     const buf = r.buf;
     t.bytes += buf.length;
+    if (buf.length > 5e6) { // large file: one raw request of its own
+      const u = new URL(AUD + '/raw'); u.searchParams.set('bucket', target); u.searchParams.set('key', o.key);
+      const pr = await fetch(u, { method: 'PUT', headers: { 'content-type': o.http_metadata?.contentType || r.type || 'application/octet-stream', authorization: `Bearer ${await oidc()}` }, body: buf });
+      const j = await pr.json().catch(() => ({}));
+      if (!pr.ok) { t.failed += 1; console.log(`${bucket}: one large object refused (${pr.status} ${j.error ?? ''})`); continue; }
+      t.written += j.written; t.kept += j.kept;
+      continue;
+    }
     if (size + buf.length * 1.37 > 20e6 || batch.length >= 400) await flush();
     batch.push({ bucket: target, key: o.key, b64: buf.toString('base64'), type: o.http_metadata?.contentType || r.type || '' });
     size += buf.length * 1.37;
