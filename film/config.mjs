@@ -15,7 +15,7 @@ const plain = (t) => String(t || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' 
 
 export default {
   key: 'ulyah', prefix: 'UL', bucket: 'ulyah-film', site: 'https://ulyah.com', label: 'ulyah.com',
-  scenes: 12, pace: 1.1, voice: 'voices/en_US-lessac-high.onnx',
+  scenes: 16, pace: 1.1, voice: 'voices/en_US-lessac-high.onnx',
   category: '27', madeForKids: false, lang: 'en', tags: ['Islamic stories', 'stories of the prophets', 'Quran stories', 'ulyah.com'],
   colors: { bg: '0x0d1f1a', title: '0xE8C977', sub: '0xA9C2B6' },
   playlist: { title: 'ulyah.com Stories of the Prophets and Companions', description: 'Narrated stories from ulyah.com.' },
