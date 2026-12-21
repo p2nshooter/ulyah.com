@@ -1,0 +1,27 @@
+name: Salin data luaja.com ke akun baru (sekali jalan)
+
+# Master AXTO v2, Phase 1.1: copies luaja.com's R2 data from this repository's Cloudflare account to the new luaja.com
+# Worker (repository p2nshooter/luaja.com). Source is only read. Runs only from this branch; never merged into main.
+on:
+  push:
+    branches: [claude/salin-data-luaja]
+    paths: ['scripts/salin-data-luaja.mjs', '.github/workflows/salin-data-luaja.yml']
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  salin:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/salin-data-luaja.mjs
