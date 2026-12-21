@@ -65,4 +65,4 @@ for (const [bucket, target] of PAIRS) {
   console.log(`${bucket}: source ${t.source} objects (${(t.bytes / 1e6).toFixed(1)} MB) → written ${t.written}, already there ${t.kept}, refused ${t.refused}, unreadable ${t.failed}`);
 }
 const bad = Object.values(total).some((t) => t.written + t.kept + t.refused + t.failed !== t.source || t.refused || t.failed);
-process.exit(bad ? 1 : 0);
+process.exitCode = bad ? 1 : 0; // exitCode, not exit(): exit() can drop log lines still being written to the pipe
