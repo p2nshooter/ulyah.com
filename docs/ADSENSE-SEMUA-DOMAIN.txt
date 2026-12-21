@@ -9,7 +9,7 @@
  (akun ca-pub-5928074389292014). app-ads.txt AdMob & toko Amazon tidak ditaruh di website (untuk SDK/APK/AAB).
 
  Domain beriklan : 10 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
- Domain bersih   : 34 (tanpa cuplikan, tanpa tag meta, tanpa ads.txt)
+ Domain bersih   : 33 (tanpa cuplikan, tanpa tag meta, tanpa ads.txt)
 
 ---------------------------------------------------------------------
  A. DOMAIN BERIKLAN — dikelompokkan per akun
@@ -103,7 +103,6 @@
    qurm.de
    rough.es
    rough.lat
-   rubiy.de
    saved.lat
    velnixo.de
    xdaily.xyz

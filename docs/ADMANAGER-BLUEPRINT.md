@@ -143,7 +143,7 @@ admin (label traffic), dan `scripts/site-audit.mjs`.
 | xko.es | xko-es | es | ulyah.com · sites/ | ✅ |
 | byodd.de | byodd-de | de | ulyah.com · sites/ | ✅ |
 | byoxy.de | byoxy-de | de | ulyah.com · sites/ | ✅ |
-| byoy.de, qarf.de, qulen.de, qurm.de, rubiy.de, zavik.de, zevok.de, zolun.de, zufiq.de, zuvik.de | `<nama>-de` | de+en | ulyah.com · sites/ (Fase 6) | ✅ saat dibuat |
+| byoy.de, qarf.de, qulen.de, qurm.de, zavik.de, zevok.de, zolun.de, zufiq.de, zuvik.de | `<nama>-de` | de+en | ulyah.com · sites/ (Fase 6) | ✅ saat dibuat |
 | **dawa.es** | dawa | es | ulyah.com · apps/web | ❌ **dikecualikan** |
 
 Semua situs memakai satu akun AdSense: **ca-pub-5693981744147503**.

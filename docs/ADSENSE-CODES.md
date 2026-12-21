@@ -257,7 +257,6 @@ karakter saja dari file itu. Situs lain diperiksa di browser oleh
 | qarf.de | ca-pub-4304267428455702 | ulyah.com · sites/qarf.de (site.json + ADSENSE.txt) — diubah pemilik 19 Okt (sebelumnya ca-pub-5693981744147503) |
 | qulen.de | ca-pub-7516944260248026 | ulyah.com · sites/qulen.de (site.json + ADSENSE.txt) — akun sendiri sejak 6 Okt (pemilik, urgent) |
 | qurm.de | ca-pub-8212039662308316 | ulyah.com · sites/qurm.de (site.json + ADSENSE.txt) — diubah pemilik 19 Okt (sebelumnya ca-pub-5693981744147503) |
-| rubiy.de | ca-pub-2990015102981265 | ulyah.com · sites/rubiy.de (site.json + ADSENSE.txt) — diubah pemilik 10 Okt |
 | zavik.de | ca-pub-5254913739159445 | ulyah.com · sites/zavik.de (site.json + ADSENSE.txt) — diubah pemilik 19 Okt (sebelumnya ca-pub-5693981744147503) |
 | zevok.de | ca-pub-6560360898389273 | ulyah.com · sites/zevok.de (site.json + ADSENSE.txt) — diubah pemilik 19 Okt (sebelumnya ca-pub-5693981744147503) |
 | zolun.de | ca-pub-6016479123891586 | ulyah.com · sites/zolun.de (site.json + ADSENSE.txt) — akun sendiri; diganti pemilik 11 Okt (sebelumnya 4548005919629272) |
@@ -714,26 +713,9 @@ Tag meta
 
 ## rubiy.de
 
-Kode dari pemilik, 10 Okt 2026.
-
-Cuplikan adsense
-
-```html
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2990015102981265"
-     crossorigin="anonymous"></script>
-```
-
-Cuplikan ads.txt (https://rubiy.de/ads.txt)
-
-```
-google.com, pub-2990015102981265, DIRECT, f08c47fec0942fa0
-```
-
-Tag meta
-
-```html
-<meta name="google-adsense-account" content="ca-pub-2990015102981265">
-```
+Dihapus dari repo ini 21 Des 2026 (pemilik: „Hapus yg d ulyah, udah ga ke pake, sudah beda repo, beda CF dan beda bisnis“):
+situs artikel resep `sites/rubiy.de` tidak dipakai lagi. rubiy.de kini galeri seni Rubiy di repo dan akun Cloudflare sendiri,
+tanpa AdSense.
 
 ## zavik.de
 
