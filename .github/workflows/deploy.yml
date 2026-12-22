@@ -1571,7 +1571,7 @@ jobs:
               continue
             fi
             resp=$(curl -s -X PUT -H "$AUTH" -H "$AUTH_EMAIL" -H "Content-Type: application/json" \
-              -d "{\"zone_id\":\"$ZONE_ID\",\"hostname\":\"api.$zone\",\"service\":\"ulyah-api\",\"environment\":\"production\"}" \
+              -d "{\"zone_id\":\"$ZONE_ID\",\"hostname\":\"api.$zone\",\"service\":\"ulyah-api\",\"environment\":\"production\",\"override_existing_origin\":true}" \
               "$CF/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/domains")
             echo "api.$zone -> ulyah-api: success=$(echo "$resp" | jq -r '.success') errors=$(echo "$resp" | jq -c '.errors')"
           done
@@ -1704,10 +1704,29 @@ jobs:
             echo "::warning::ulyah.com zone not found — site remains on *.workers.dev until the zone is active."
             exit 0
           fi
+          # The hosts may still be held by the bridge Worker to the old account (code 100116). Take them over only
+          # once the new ulyah-web answers on this account's own workers.dev (home + ads.txt + admin portal);
+          # otherwise the bridge keeps serving and nothing changes.
+          SUB=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/subdomain" | jq -r '.result.subdomain // empty')
+          siap=0
+          if [ -n "$SUB" ]; then
+            for i in 1 2 3 4 5 6; do
+              a=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "https://ulyah-web.$SUB.workers.dev/" || true)
+              b=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "https://ulyah-web.$SUB.workers.dev/ads.txt" || true)
+              c=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "https://ulyah-web.$SUB.workers.dev/id/admin" || true)
+              echo "ulyah-web on workers.dev: / $a · ads.txt $b · admin $c"
+              if [ "$a" = "200" ] && [ "$b" = "200" ] && [ "$c" = "200" ]; then siap=1; break; fi
+              sleep 15
+            done
+          fi
+          if [ "$siap" != "1" ]; then
+            echo "::warning::ulyah-web does not answer on this account's workers.dev yet — ulyah.com stays on its current Worker."
+            exit 0
+          fi
           blocked=""
           for host in ulyah.com www.ulyah.com; do
             resp=$(curl -s -X PUT -H "$AUTH" -H "$AUTH_EMAIL" -H "Content-Type: application/json" \
-              -d "{\"zone_id\":\"$ZONE_ID\",\"hostname\":\"$host\",\"service\":\"ulyah-web\",\"environment\":\"production\"}" \
+              -d "{\"zone_id\":\"$ZONE_ID\",\"hostname\":\"$host\",\"service\":\"ulyah-web\",\"environment\":\"production\",\"override_existing_origin\":true}" \
               "$CF/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/domains")
             ok=$(echo "$resp" | jq -r '.success')
             code=$(echo "$resp" | jq -r '.errors[0].code // 0')
@@ -1939,8 +1958,11 @@ jobs:
         run: |
           set -uo pipefail
           gagal=0
+          # this account's own workers.dev subdomain (the old account's was "axto")
+          SUB=$(curl -s -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/subdomain" | jq -r '.result.subdomain // empty')
+          if [ -z "$SUB" ]; then echo "::warning::workers.dev subdomain unknown — no probe, no rollback"; exit 0; fi
           for W in ulyah-web onefaith-web tilawa-web xad-web dawaim-web; do
-            url="https://$W.axto.workers.dev"
+            url="https://$W.$SUB.workers.dev"
             ok=0
             for i in 1 2 3 4; do
               a=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "$url/" || true); b=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "$url/ads.txt" || true)
