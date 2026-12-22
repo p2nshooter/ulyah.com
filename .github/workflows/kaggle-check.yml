@@ -93,10 +93,7 @@ jobs:
               elif 'KEY' in n and k=='legacy-key-only':
                   un=os.environ.get(n.replace('KEY','USERNAME'),'').strip()
                   if un: test(n+' with '+n.replace('KEY','USERNAME'), {'KAGGLE_USERNAME':un,'KAGGLE_KEY':v})
-              elif k=='other':
-                  test(n+' (as API token)', {'KAGGLE_API_TOKEN':v})
-                  import pathlib; d=pathlib.Path.home()/'.kaggle'; d.mkdir(exist_ok=True); f=d/'access_token'; f.write_text(v); f.chmod(0o600)
-                  test(n+' (saved as ~/.kaggle/access_token)', {}); f.unlink()
+              elif k=='other': test(n+' (as API token)', {'KAGGLE_API_TOKEN':v})
           PY
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
