@@ -40,6 +40,11 @@ function seedStories() {
 const plain = (t) => String(t || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 
 export default {
+  // Animated episodes (owner, 22 Dec 2026): moving scenery only, a narrator tells the story; no people, no faces.
+  animated: true, shots: 18, episodesPerDay: 1, cast: [],
+  voices: { narrator: { model: 'en/en_US/ryan/medium/en_US-ryan-medium', pace: 1.08 } },
+  animStyle: 'painterly cinematic animation, historical Arabian and Middle Eastern landscapes and architecture, natural light, no people, no faces, no human or angel figures, 16:9 wide shot',
+  animBrief: (src) => `Make a narrated animated film about ${src.topic}, using ONLY this source text from ulyah.com:\n"""\n${src.text}\n"""\nFollow the order of the source. Every shot is spoken by the narrator. Every scene shows only places, nature, sky, architecture and objects: never people, faces, prophets, companions or angels. The title names ${src.topic}.`,
   key: 'ulyah', prefix: 'UL',
   // Owner, 22 Dec 2026: films go to @ulyah80 only, with the plain YOUTUBE_CLIENT_ID / _SECRET / _REFRESH_TOKEN secrets.
   // UCTGKh26rjX1K0YAoRHcbjdQ is the same channel, renamed from leeJuyeon to @ulyah80 by the owner on 22 Dec 2026
