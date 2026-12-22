@@ -11,6 +11,32 @@ const get = async (path) => {
   }
   throw new Error(`ulyah api ${path}: ${last}`);
 };
+// When the API is down, the same stories are read from the seed files in this repository
+// (packages/db-schema/seed/kisah_*.sql, the content published on ulyah.com, English version).
+import { readdirSync, readFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+const SEED = join(dirname(fileURLToPath(import.meta.url)), '..', 'packages', 'db-schema', 'seed');
+const SKIP = /^kisah_(anak|person_|nabi_full|tokoh_full)/;
+const unq = (x) => x.slice(1, -1).replace(/''/g, "'");
+let seedCache = null, apiDown = false;
+function seedStories() {
+  if (seedCache) return seedCache;
+  const series = new Map();
+  for (const f of readdirSync(SEED).filter((x) => /^kisah_.*\.sql$/.test(x) && !SKIP.test(x)).sort()) {
+    const sql = readFileSync(join(SEED, f), 'utf8');
+    const re = /SELECT\s+('(?:[^']|'')*'),\s*('(?:[^']|'')*'),\s*'(\w\w)',\s*'([^']*)',\s*(\d+),\s*\d+,\s*('(?:[^']|'')*')/g;
+    let m;
+    while ((m = re.exec(sql))) {
+      const [, title, slug, lang, key, ep, body] = m;
+      if (lang !== 'en') continue;
+      if (!series.has(key)) series.set(key, []);
+      series.get(key).push({ ep: Number(ep), title: unq(title), slug: unq(slug), body: unq(body) });
+    }
+  }
+  seedCache = [...series.entries()].map(([key, eps]) => ({ key, eps: eps.sort((a, b) => a.ep - b.ep) })).filter((x) => x.eps.length);
+  return seedCache;
+}
 const plain = (t) => String(t || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 
 export default {
@@ -25,15 +51,28 @@ export default {
   playlist: { title: 'ulyah.com Stories of the Prophets and Companions', description: 'Narrated stories from ulyah.com.' },
   system: 'You are a careful, respectful narrator of Islamic history. You retell ONLY what the provided source text says: never add events, dates, numbers, quotations, hadith or Quran verses that are not in the source, and never put invented words in anyone\'s mouth. Say "peace be upon him" after a prophet\'s name and "may Allah be pleased with him/her" after a companion\'s name the first time. Reverent, clear, suitable for all ages. Output strict JSON only.',
   async source(n, { r2GetJSON }) {
-    const { persons = [] } = await get('/content/kisah-tokoh');
-    for (let k = 0; k < persons.length; k += 1) {
-      const p = persons[(n + k) % persons.length];
-      if (await r2GetJSON(`used/${p.slug}.json`)) continue;
-      const { person, sections = [] } = await get(`/content/kisah-tokoh/${encodeURIComponent(p.slug)}`);
-      const text = [plain(person.summary_id), ...sections.map((s) => `${plain(s.heading_id)}: ${plain(s.body_id)}`)].join('\n\n').slice(0, 9000);
+    let persons = null;
+    if (!apiDown) try { ({ persons = [] } = await get('/content/kisah-tokoh?lang=en')); } catch (e) { apiDown = true; console.log(`${e.message}: using the stories in the repository's seed files`); }
+    if (persons) {
+      for (let k = 0; k < persons.length; k += 1) {
+        const p = persons[(n + k) % persons.length];
+        if (await r2GetJSON(`used/${p.slug}.json`)) continue;
+        const { person, sections = [] } = await get(`/content/kisah-tokoh/${encodeURIComponent(p.slug)}?lang=en`);
+        const text = [plain(person.summary_id), ...sections.map((s) => `${plain(s.heading_id)}: ${plain(s.body_id)}`)].join('\n\n').slice(0, 9000);
+        if (text.length < 600) continue;
+        const refs = [...new Set(sections.flatMap((s) => String(s.quran_refs || '').split(/[,;]\s*/)).filter(Boolean))].slice(0, 12);
+        return { ref: p.slug, topic: plain(person.name_id), extra: { refs, url: `https://ulyah.com/kisah/tokoh/${p.slug}` }, text };
+      }
+      return null;
+    }
+    const list = seedStories();
+    for (let k = 0; k < list.length; k += 1) {
+      const s = list[(n + k) % list.length];
+      if (await r2GetJSON(`used/${s.key}.json`)) continue;
+      const text = s.eps.map((e) => `${e.title}\n${plain(e.body)}`).join('\n\n').slice(0, 9000);
       if (text.length < 600) continue;
-      const refs = [...new Set(sections.flatMap((s) => String(s.quran_refs || '').split(/[,;]\s*/)).filter(Boolean))].slice(0, 12);
-      return { ref: p.slug, topic: plain(person.name_id), extra: { refs, url: `https://ulyah.com/kisah/tokoh/${p.slug}` }, text };
+      const name = s.key.replace(/^kisah-/, '').split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ');
+      return { ref: s.key, topic: name, extra: { refs: [], url: 'https://ulyah.com/kisah' }, text };
     }
     return null;
   },
