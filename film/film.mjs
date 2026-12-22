@@ -201,7 +201,7 @@ async function main() {
   if (yt.youtubeReady()) {
     try {
       ch = await yt.channel();
-      log(`youtube channel: ${ch ? `${ch.title} (${ch.id}) long uploads ${ch.longUploads}` : 'none for this token'}`);
+      log(`youtube channel: ${ch ? `${ch.title} ${ch.handle || ""} (${ch.id}) long uploads ${ch.longUploads}` : 'none for this token'}`);
       // Owner's rule 0.7 A: wrong channel = stop and report. A config with channelIds uploads only to those channels.
       if (ch && Array.isArray(C.channelIds) && !C.channelIds.includes(ch.id) && !(C.channelHandles || []).includes(ch.handle)) { log(`channel ${ch.id} is not confirmed for this repository: films are made and kept, nothing is uploaded`); ch = null; }
     }
