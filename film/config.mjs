@@ -16,7 +16,9 @@ const plain = (t) => String(t || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' 
 export default {
   key: 'ulyah', prefix: 'UL',
   // Owner, 22 Dec 2026: films go to @ulyah80 only, with the plain YOUTUBE_CLIENT_ID / _SECRET / _REFRESH_TOKEN secrets.
-  channelIds: [], channelHandles: ['@ulyah80'], bucket: 'ulyah-film', site: 'https://ulyah.com', label: 'ulyah.com',
+  // UCTGKh26rjX1K0YAoRHcbjdQ is the same channel, renamed from leeJuyeon to @ulyah80 by the owner on 22 Dec 2026
+  // (YouTube can show the old name for a while).
+  channelIds: ['UCTGKh26rjX1K0YAoRHcbjdQ'], channelHandles: ['@ulyah80'], bucket: 'ulyah-film', site: 'https://ulyah.com', label: 'ulyah.com',
   scenes: 16, pace: 1.1, voice: 'voices/en_US-lessac-high.onnx',
   category: '27', madeForKids: false, lang: 'en', tags: ['Islamic stories', 'stories of the prophets', 'Quran stories', 'ulyah.com'],
   colors: { bg: '0x0d1f1a', title: '0xE8C977', sub: '0xA9C2B6' },
