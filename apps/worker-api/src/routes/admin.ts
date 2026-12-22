@@ -6,7 +6,7 @@ import { getProvider, AI_PROVIDERS } from "@ulyah/shared/providers";
 import type { Env } from "../env.js";
 import { requireAdmin } from "../lib/auth-middleware.js";
 import type { SessionData } from "../lib/session.js";
-import { logAdminAction } from "../lib/audit.js";
+import { logAdminAction, recentAdminActions } from "../lib/audit.js";
 import { ingestAndTestKey, ingestKeyNoTest } from "../lib/keypool-db.js";
 import { listKeySummaries, getKeyRow, setKeyState, logValidation, groupPool } from "../lib/keypool-store.js";
 import { runGpuCheck, latestGpuCheck } from "../lib/gpu-check.js";
@@ -425,10 +425,7 @@ adminRoute.post("/content/schedule-batch", async (c) => {
 // ── Audit log (§12.2, §17) ─────────────────────────────────────────────────
 
 adminRoute.get("/audit-log", async (c) => {
-  const { results } = await c.env.DB.prepare(
-    "SELECT * FROM admin_audit_log ORDER BY created_at DESC LIMIT 200"
-  ).all();
-  return c.json({ log: results });
+  return c.json({ log: await recentAdminActions(c.env, 200) });
 });
 
 // ── Donations monitor ────────────────────────────────────────────────────
