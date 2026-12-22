@@ -9,6 +9,10 @@ jobs:
   check:
     runs-on: ubuntu-latest
     env:
+      KOLAM_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      KOLAM_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      KOLAM_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      KEY_ENCRYPTION_SECRET: ${{ secrets.KEY_ENCRYPTION_SECRET }}
       KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
       KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
       KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
@@ -89,5 +93,14 @@ jobs:
               elif 'KEY' in n and k=='legacy-key-only':
                   un=os.environ.get(n.replace('KEY','USERNAME'),'').strip()
                   if un: test(n+' with '+n.replace('KEY','USERNAME'), {'KAGGLE_USERNAME':un,'KAGGLE_KEY':v})
-              elif k=='other': test(n+' (as API token)', {'KAGGLE_API_TOKEN':v})
+              elif k=='other':
+                  test(n+' (as API token)', {'KAGGLE_API_TOKEN':v})
+                  import pathlib; d=pathlib.Path.home()/'.kaggle'; d.mkdir(exist_ok=True); f=d/'access_token'; f.write_text(v); f.chmod(0o600)
+                  test(n+' (saved as ~/.kaggle/access_token)', {}); f.unlink()
           PY
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kaggle keys in the private key collection (counts and sign-in results only)
+        run: node scripts/kaggle-kolam-cek.mjs
