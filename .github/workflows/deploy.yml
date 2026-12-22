@@ -1713,7 +1713,7 @@ jobs:
             for i in 1 2 3 4 5 6; do
               a=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "https://ulyah-web.$SUB.workers.dev/" || true)
               b=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "https://ulyah-web.$SUB.workers.dev/ads.txt" || true)
-              c=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "https://ulyah-web.$SUB.workers.dev/id/admin" || true)
+              c=$(curl -sL -o /dev/null -m 30 -w '%{http_code}' "https://ulyah-web.$SUB.workers.dev/id/admin" || true)  # follows the locale redirect (301)
               echo "ulyah-web on workers.dev: / $a · ads.txt $b · admin $c"
               if [ "$a" = "200" ] && [ "$b" = "200" ] && [ "$c" = "200" ]; then siap=1; break; fi
               sleep 15
