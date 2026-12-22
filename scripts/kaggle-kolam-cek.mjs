@@ -29,7 +29,12 @@ for (const k of (berkas.kunci || []).filter((x) => x.provider === 'kaggle')) {
   const env = { ...process.env, KAGGLE_API_TOKEN: tok };
   if (user) env.KAGGLE_USERNAME = user;
   try { execFileSync('kaggle', ['kernels', 'list', '--mine', '--page-size', '3'], { env, stdio: ['ignore', 'pipe', 'pipe'] }); console.log(`kaggle #${n} (status ${k.status || 'none'}): sign-in works`); }
-  catch (e) { console.log(`kaggle #${n} (status ${k.status || 'none'}): sign-in failed: ${String(e.stderr || e.message).trim().split('\n').pop().slice(0, 140)}`); }
+  catch (e) { const lines = String(e.stderr || '') + String(e.stdout || ''); console.log(`kaggle #${n} (status ${k.status || 'none'}, ${user ? 'user:token' : 'token only'}, ${tok.startsWith('KGAT_') ? 'KGAT' : 'other'}): CLI sign-in failed: ${lines.replace(/\s+/g, ' ').slice(-220)}`); }
+  // the same check straight against Kaggle's REST API with the token as a bearer
+  try {
+    const r = await fetch('https://www.kaggle.com/api/v1/kernels/list?pageSize=3&mine=true', { headers: { authorization: `Bearer ${tok}` }, signal: AbortSignal.timeout(30_000) });
+    console.log(`kaggle #${n}: REST ${r.status}`);
+  } catch (e) { console.log(`kaggle #${n}: REST error ${e.name}`); }
   rmSync(join(dir, 'access_token'), { force: true });
 }
 if (!n) console.log('key collection: no Kaggle keys');
