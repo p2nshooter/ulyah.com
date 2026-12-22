@@ -16,7 +16,8 @@ const plain = (t) => String(t || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' 
 export default {
   key: 'ulyah', prefix: 'UL',
   // The _LEEY secrets belong to the channel "leeJuyeon" (UCTGKh26rjX1K0YAoRHcbjdQ), confirmed by the owner on 22 Dec 2026.
-  channelIds: ['UCTGKh26rjX1K0YAoRHcbjdQ'], bucket: 'ulyah-film', site: 'https://ulyah.com', label: 'ulyah.com',
+  // A token in the _ULYAH secrets (for @ulyah80, the owner's channel for these films, 22 Dec 2026) takes priority.
+  channelIds: ['UCTGKh26rjX1K0YAoRHcbjdQ'], channelHandles: ['@ulyah80'], bucket: 'ulyah-film', site: 'https://ulyah.com', label: 'ulyah.com',
   scenes: 16, pace: 1.1, voice: 'voices/en_US-lessac-high.onnx',
   category: '27', madeForKids: false, lang: 'en', tags: ['Islamic stories', 'stories of the prophets', 'Quran stories', 'ulyah.com'],
   colors: { bg: '0x0d1f1a', title: '0xE8C977', sub: '0xA9C2B6' },
