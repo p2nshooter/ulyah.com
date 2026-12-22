@@ -19,7 +19,7 @@ const buka = async (refB64, ivB64) => {
 const dir = join(homedir(), '.kaggle');
 mkdirSync(dir, { recursive: true });
 let n = 0;
-for (const k of (berkas.kunci || []).filter((x) => x.provider === 'kaggle')) {
+for (const k of (berkas.kunci || []).filter((x) => x.provider === 'kaggle').slice(0, 2)) {
   n += 1;
   let t;
   try { t = (await buka(k.key_ref, k.key_iv)).trim(); } catch { console.log(`kaggle #${n}: could not be decrypted`); continue; }
@@ -32,8 +32,11 @@ for (const k of (berkas.kunci || []).filter((x) => x.provider === 'kaggle')) {
   catch (e) { const lines = String(e.stderr || '') + String(e.stdout || ''); console.log(`kaggle #${n} (status ${k.status || 'none'}, ${user ? 'user:token' : 'token only'}, ${tok.startsWith('KGAT_') ? 'KGAT' : 'other'}): CLI sign-in failed: ${lines.replace(/\s+/g, ' ').slice(-220)}`); }
   // the same check straight against Kaggle's REST API with the token as a bearer
   try {
-    const r = await fetch('https://www.kaggle.com/api/v1/kernels/list?pageSize=3&mine=true', { headers: { authorization: `Bearer ${tok}` }, signal: AbortSignal.timeout(30_000) });
-    console.log(`kaggle #${n}: REST ${r.status}`);
+    for (const path of ['/api/v1/kernels/list?page=1&pageSize=3', '/api/v1/datasets/list?page=1', '/api/v1/hello']) {
+      const r = await fetch(`https://www.kaggle.com${path}`, { headers: { authorization: `Bearer ${tok}` }, signal: AbortSignal.timeout(30_000) });
+      const body = (await r.text()).replace(/\s+/g, ' ').replace(/[A-Za-z0-9_]{24,}/g, '…').slice(0, 120);
+      console.log(`kaggle #${n}: REST ${path.split('?')[0]} ${r.status} ${body}`);
+    }
   } catch (e) { console.log(`kaggle #${n}: REST error ${e.name}`); }
   rmSync(join(dir, 'access_token'), { force: true });
 }
