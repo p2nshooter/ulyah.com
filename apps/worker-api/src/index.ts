@@ -20,10 +20,17 @@ import { runScalingTick } from "./lib/scaling.js";
 import { orchestraMaintenance } from "./lib/orchestra.js";
 import { contentBotTick } from "./lib/content-bot.js";
 import { gpuCheckTick } from "./lib/gpu-check.js";
+import { d1Off, isD1Off } from "./lib/d1-off.js";
 
 export { KeyPoolCoordinator } from "./durable-objects/KeyPoolCoordinator.js";
 
 const app = new Hono<{ Bindings: Env }>();
+
+// No D1 on this account (owner: storage is R2 only): every D1 read becomes a clear 503 for its module only.
+app.use("*", async (c, next) => {
+  if (!c.env.DB) c.env.DB = d1Off();
+  await next();
+});
 
 // One API (api.ulyah.com) serves three front-ends: ulyah.com, 1fr.fr and
 // tilawa.de. Credentialed CORS can't use "*", so echo the request Origin when
@@ -156,6 +163,10 @@ app.get("/keypool/connect", async (c) => {
 
 app.notFound((c) => c.json({ error: "Not found" }, 404));
 app.onError((err, c) => {
+  // A module that still reads D1 while ulyah-db is absent (R2 only): say so plainly, it is not a crash.
+  if (isD1Off(err)) {
+    return c.json({ error: "Modul ini sedang dipindahkan ke penyimpanan baru.", code: "d1_off" }, 503);
+  }
   console.error(err);
   // Surface a short error digest to the client. This is an Islamic content
   // platform, not a system holding third-party secrets in its error paths;
@@ -259,6 +270,7 @@ export default {
   // Anthropic online: content-gap scheduler drafts new content through donated
   // keys, the key pool self-heals, and rate-limited keys auto-wake.
   async scheduled(_event: ScheduledEvent, env: Env, ctx: ExecutionContext): Promise<void> {
+    if (!env.DB) env.DB = d1Off();
     const id = env.KEY_POOL.idFromName("global");
     const stub = env.KEY_POOL.get(id);
     ctx.waitUntil(

@@ -104,22 +104,28 @@ jobs:
           echo "--- D1 database 'ulyah-db' ---"
           D1_RESP=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/d1/database?name=ulyah-db&per_page=100" || true)
           D1_ID=$(echo "$D1_RESP" | jq -r '.result[]? | select(.name=="ulyah-db") | .uuid' 2>/dev/null | head -n1 || true)
-          if [ -z "$D1_ID" ] && [ -n "${VAR_D1_ID:-}" ]; then
+          D1_LISTED=$(echo "$D1_RESP" | jq -r '.success // false' 2>/dev/null || echo false)
+          if [ -z "$D1_ID" ] && [ "$D1_LISTED" != "true" ] && [ -n "${VAR_D1_ID:-}" ]; then
             echo "List returned nothing; using repo Variable CLOUDFLARE_D1_DATABASE_ID."
             D1_ID="$VAR_D1_ID"
           fi
           # Aturan pemilik (20 Okt 2026): penyimpanan wajib R2, JANGAN PERNAH membuat D1 — termasuk di akun Cloudflare baru.
-          if [ -z "$D1_ID" ]; then
+          # Tanpa D1 (akun Cloudflare baru): Worker dipasang TANPA binding D1. Modul yang sudah di R2 (login admin, kolam
+          # kunci, terjemahan, kisah, media) berjalan; modul yang masih membaca D1 menjawab 503 "sedang dipindahkan"
+          # (apps/worker-api/src/lib/d1-off.ts) sampai dipindah ke R2 (docs/R2-DATA-BLUEPRINT.md §5). Semua langkah D1 dilewati.
+          if [ -z "$D1_ID" ] && [ "$D1_LISTED" = "true" ]; then
+            echo "::warning title=Tanpa D1::D1 'ulyah-db' tidak ada di akun ini dan sengaja TIDAK dibuat (wajib R2). Worker dipasang tanpa D1; modul yang belum pindah ke R2 menjawab 503."
+            echo "D1_ABSENT=true" >> "$GITHUB_ENV"
+            echo "D1_SKIP=true" >> "$GITHUB_ENV"
+            echo "CLOUDFLARE_D1_DATABASE_ID=" >> "$GITHUB_ENV"
+          elif [ -z "$D1_ID" ] || [ "$D1_ID" = "null" ]; then
             show_err "$D1_RESP"
-            echo "::error::D1 'ulyah-db' tidak ada di akun ini dan sengaja TIDAK dibuat (wajib R2, jangan pernah D1). Pindahkan modul yang masih memakai D1 ke R2 dulu (docs/R2-DATA-BLUEPRINT.md §5)."
-            exit 1
-          fi
-          if [ -z "$D1_ID" ] || [ "$D1_ID" = "null" ]; then
             echo "::error::Cannot resolve the D1 database id. The CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL) can deploy Workers but cannot read/create D1 — add the 'Account > D1 : Edit' permission to the token (the 'Edit Cloudflare Workers' template already includes it), or set the repo Variable CLOUDFLARE_D1_DATABASE_ID=28800662-2034-456d-a91d-a6532c2a9abd."
             exit 1
+          else
+            echo "D1 database id: $D1_ID"
+            echo "CLOUDFLARE_D1_DATABASE_ID=$D1_ID" >> "$GITHUB_ENV"
           fi
-          echo "D1 database id: $D1_ID"
-          echo "CLOUDFLARE_D1_DATABASE_ID=$D1_ID" >> "$GITHUB_ENV"
 
           echo "--- KV namespace 'ulyah-cache' ---"
           KV_RESP=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/storage/kv/namespaces?per_page=100" || true)
@@ -180,7 +186,19 @@ jobs:
       - name: Substitute wrangler.toml resource IDs
         run: |
           set -eu
-          sed -i "s/__D1_DATABASE_ID__/${CLOUDFLARE_D1_DATABASE_ID}/" apps/worker-api/wrangler.toml
+          if [ "${D1_ABSENT:-}" = "true" ]; then
+            # drop the whole [[d1_databases]] table (up to the next table header): no D1 binding on this account
+            python3 - <<'PY'
+          import re
+          p = "apps/worker-api/wrangler.toml"
+          s = open(p).read()
+          s2 = re.sub(r"\n\[\[d1_databases\]\]\n(?:(?!\[).*\n)*", "\n", s)
+          assert "d1_databases" not in s2
+          open(p, "w").write(s2)
+          PY
+          else
+            sed -i "s/__D1_DATABASE_ID__/${CLOUDFLARE_D1_DATABASE_ID}/" apps/worker-api/wrangler.toml
+          fi
           sed -i "s/__KV_NAMESPACE_ID__/${CLOUDFLARE_KV_NAMESPACE_ID}/" apps/worker-api/wrangler.toml
           sed -i "s/__R2_BUCKET_NAME__/${CLOUDFLARE_R2_BUCKET_NAME}/" apps/worker-api/wrangler.toml
 
@@ -197,6 +215,7 @@ jobs:
       # so it passes even when the row-read quota is gone (first version of
       # this gate, 2026-10-04) and the real failure only came at the next step.
       - name: D1 quota gate + apply D1 migrations
+        if: env.D1_ABSENT != 'true'
         working-directory: apps/worker-api
         run: |
           set -o pipefail
