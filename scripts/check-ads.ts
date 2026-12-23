@@ -83,12 +83,13 @@ console.log("\n=== each site declares the account the owner gave it ===");
 // owner's any more: it keeps its original account, untouched (§10).
 const EXPECTED: Record<string, string> = {
   // 7 Dec 2026 (owner): one account per listed domain, no stack (adsense-stack.json).
-  ulyah: "ca-pub-5928074389292014",
+  // 23 Dec 2026 (owner): ulyah.com, tilawa.de and dawa.im join 1fr.fr and xad.es; other codes removed.
+  ulyah: "ca-pub-6560360898389273",
   "1fr": "ca-pub-6560360898389273",
-  tilawa: "ca-pub-4906992051458194",
+  tilawa: "ca-pub-6560360898389273",
   xad: "ca-pub-6560360898389273",
   // dawa.im, the owner's Spanish member: Auto ads only.
-  dawaim: "ca-pub-6701063918838796",
+  dawaim: "ca-pub-6560360898389273",
 };
 for (const [tenant, pub] of Object.entries(EXPECTED)) {
   const key = tenant === "1fr" ? '"1fr"' : tenant;

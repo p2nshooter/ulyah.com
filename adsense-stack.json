@@ -1,5 +1,6 @@
 {
   "_comment": [
+    "23 Dec 2026 (owner): 'google.com, pub-6560360898389273, DIRECT, f08c47fec0942fa0' and 'Klo ada kode AdSense lain di hapus aja' — ulyah.com, tilawa.de and dawa.im move to ca-pub-6560360898389273 (one loader, one meta tag, one ads.txt line), joining 1fr.fr and xad.es. Every other domain is unchanged.",
     "21 Dec 2026 (owner): „Hapus yg d ulyah, udah ga ke pake, sudah beda repo, beda CF dan beda bisnis“ — rubiy.de leaves this repository: sites/rubiy.de (the seasonal-cooking article site) is deleted; rubiy.de is the Rubiy art gallery, in its own repository and Cloudflare account, without AdSense.",
     "16 Dec 2026 (owner): 'Masukin ini untuk verifikasi ads.txt AdSense axto.io' with google.com, pub-5928074389292014, DIRECT, f08c47fec0942fa0 — axto.io joins the listed domains on ca-pub-5928074389292014 (one loader on indexed pages, one meta tag, one ads.txt line; the code lives in the axto repository, ops/statis/adsense.mjs). Same day (owner): the app-ads.txt lines of the app stores are not served from any website — they belong to the apps.",
     "7 Dec 2026 (owner, file 'Baca ini untuk adsense'): 'Tolong Gunakan Code ini aja … Kode adsense lain selain kode2 ini di website yg di cantumi tolong di hapus … cukup 1 kode adsense aja di setiap domain yg tercantum … Sisa domain yg lain yg tidak di cantumkan kode adsense nya di bersihkan total untuk nunggu di berikan kode baru'. ONE account per listed domain (one loader, one meta tag, one ads.txt line): jenius.es + dawa.im = ca-pub-6701063918838796; 1fr.fr + xad.es = ca-pub-6560360898389273 (the owner's ads.txt line for these two; the snippet pasted under it repeated the first block's id — reported to the owner); luaja.com + tilawa.de = ca-pub-4906992051458194; yapida.sch.id + ulyah.com + xaa.es = ca-pub-5928074389292014. Every domain in 'none' carries NO AdSense at all (no loader, no meta tag, no ads.txt) until the owner gives it a new code. The stack is empty.",
@@ -24,13 +25,13 @@
   "keep": [],
   "primary": {
     "jenius.es": "ca-pub-6701063918838796",
-    "dawa.im": "ca-pub-6701063918838796",
+    "dawa.im": "ca-pub-6560360898389273",
     "1fr.fr": "ca-pub-6560360898389273",
     "xad.es": "ca-pub-6560360898389273",
     "luaja.com": "ca-pub-4906992051458194",
-    "tilawa.de": "ca-pub-4906992051458194",
+    "tilawa.de": "ca-pub-6560360898389273",
     "yapida.sch.id": "ca-pub-5928074389292014",
-    "ulyah.com": "ca-pub-5928074389292014",
+    "ulyah.com": "ca-pub-6560360898389273",
     "xaa.es": "ca-pub-5928074389292014",
     "axto.io": "ca-pub-5928074389292014"
   },
