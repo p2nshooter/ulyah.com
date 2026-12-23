@@ -48,16 +48,16 @@ import { TENANT } from "./tenant";
 const ORIGINAL_ACCOUNT = "ca-pub-6371903555702163";
 const AD_CLIENT_BY_TENANT: Record<string, string> = {
   // 7 Dec 2026 (owner, file "Baca ini untuk adsense"): „cukup 1 kode adsense aja di setiap domain yg tercantum“ — one
-  // account per domain, no stack (adsense-stack.json "primary"):
-  //   ulyah.com = ca-pub-5928074389292014 · 1fr.fr + xad.es = ca-pub-6560360898389273 ·
-  //   tilawa.de = ca-pub-4906992051458194 · dawa.im = ca-pub-6701063918838796.
-  ulyah: "ca-pub-5928074389292014",
+  // account per domain, no stack (adsense-stack.json "primary").
+  // 23 Dec 2026 (owner): „Klo ada kode AdSense lain di hapus aja“ — ulyah.com, tilawa.de and dawa.im move to
+  // ca-pub-6560360898389273, so all five sites of this app (with 1fr.fr and xad.es) are on that one account.
+  ulyah: "ca-pub-6560360898389273",
   "1fr": "ca-pub-6560360898389273",
-  tilawa: "ca-pub-4906992051458194",
+  tilawa: "ca-pub-6560360898389273",
   dawa: ORIGINAL_ACCOUNT,
   // dawa.im, the owner's Spanish member: Auto ads only — SHOWS_AD_UNITS below
   // stays false for it.
-  dawaim: "ca-pub-6701063918838796",
+  dawaim: "ca-pub-6560360898389273",
   xad: "ca-pub-6560360898389273",
 };
 

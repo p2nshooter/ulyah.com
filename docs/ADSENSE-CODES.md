@@ -10,6 +10,10 @@ Situs di `sites/` juga punya salinan di `sites/<domain>/ADSENSE.txt`.
 karakter saja dari file itu. Situs lain diperiksa di browser oleh
 `.github/workflows/site-audit.yml`.
 
+> **23 Des 2026 — ulyah.com, tilawa.de dan dawa.im PINDAH ke `ca-pub-6560360898389273`.** Pemilik: „Klo ada kode
+> AdSense lain di hapus aja“. Kelima situs utama (ulyah.com, tilawa.de, dawa.im, xad.es, 1fr.fr) kini satu akun:
+> 1 cuplikan, 1 tag meta, 1 baris ads.txt. Domain lain tidak berubah.
+
 > **16 Des 2026 — axto.io MENDAPAT KODE BARU (domain ke-10).** Pemilik: „Masukin ini untuk verifikasi ads.txt AdSense axto.io“
 > dengan `google.com, pub-5928074389292014, DIRECT, f08c47fec0942fa0`. axto.io beriklan dengan akun `ca-pub-5928074389292014`
 > (akun yang sama dengan yapida.sch.id, ulyah.com, xaa.es): 1 baris ads.txt, 1 tag meta di setiap halaman, 1 cuplikan kode di
@@ -24,10 +28,10 @@ karakter saja dari file itu. Situs lain diperiksa di browser oleh
 >
 > | Domain | Akun |
 > |---|---|
-> | jenius.es, dawa.im | `ca-pub-6701063918838796` |
-> | 1fr.fr, xad.es | `ca-pub-6560360898389273` ¹ |
-> | luaja.com, tilawa.de | `ca-pub-4906992051458194` |
-> | yapida.sch.id, ulyah.com, xaa.es | `ca-pub-5928074389292014` |
+> | jenius.es | `ca-pub-6701063918838796` |
+> | 1fr.fr, xad.es, ulyah.com, tilawa.de, dawa.im | `ca-pub-6560360898389273` ¹ |
+> | luaja.com | `ca-pub-4906992051458194` |
+> | yapida.sch.id, xaa.es | `ca-pub-5928074389292014` |
 >
 > ¹ Di berkas pemilik, baris ads.txt kelompok ini `pub-6560360898389273`, tetapi cuplikan & tag meta di bawahnya menyalin
 > `ca-pub-6701063918838796` dari kelompok pertama. Dipakai `6560360898389273` (baris ads.txt yang berbeda dari kelompok lain)
