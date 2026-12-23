@@ -323,7 +323,7 @@ async function satuArtikel(s, a) {
   }
   let body = isi.join("\n\n").replace(/\n{3,}/g, "\n\n");
   body = body.split("\n").map((ln) => (LARANGAN.test(ln) ? ln.split(/(?<=[.!?])\s+/).filter((k) => !LARANGAN.test(k)).join(" ") : ln)).join("\n");
-  const teman = s.artikel.filter((x) => x.data.category === kat && x.data.title).slice(-3);
+  const teman = s.artikel.filter((x) => x.data.category === kat && x.data.title && x.slug !== ulang?.x.slug).slice(-3);
   if (teman.length) body += `\n\n**${LANJUT[lang] ?? "Keep reading"}:** ${teman.map((x) => `[${x.data.title}](${s.site.paths?.article ?? "/"}${x.slug}/)`).join(" · ")}`;
   const n = kata(body);
   if (n < MIN_KATA(lang)) throw new Error(`terlalu pendek (${n} kata)`);
@@ -482,14 +482,17 @@ async function alihBahasa(s, a, { title, description, body }, dari, ke) {
 }
 
 /** Naskah induk Inggris ≥ 2.000 kata (Workers AI), lalu edisi bahasa situs bila situs bukan berbahasa Inggris. */
-async function artikelHarian(s, a, af, uji = false) {
+async function artikelHarian(s, a, af, uji = false, ulang = null) {
   const w0 = Date.now();
   const kategori = (s.site.categories ?? []).map((c) => `${c.slug}: ${c.name} — ${c.description ?? ""}`).join("\n");
   const judul = [...s.artikel, ...s.en].map((x) => `- ${x.data.title}`).slice(-500).join("\n");
   const sys = { role: "system", content: sistemEn(s) };
   let r1, rencana;
   for (let coba = 1; ; coba += 1) {
-    r1 = await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: `Plan ONE new, in-depth, genuinely helpful long-form article (at least 2,200 words) for ${s.site.domain}, squarely on the site's theme, on a specific topic the site has NOT covered yet. Existing titles (do not repeat or closely paraphrase any; pick a clearly different subject or angle):\n${judul}\n\nCategories:\n${kategori}\n\nReturn ONLY JSON: {"title": "...", "description": "one sentence, 140-160 characters", "category": "<one category slug>", "sections": [{"heading": "...", "notes": "what this section must cover"}]} with exactly 9 sections; the last one is a practical conclusion. Everything in English.` }], coba === 1 ? 1600 : 3000, { kolam: false });
+    const tugas = ulang
+      ? `Plan a complete, far better rewrite of an existing article on ${s.site.domain}, titled "${ulang.judul}". Keep the same subject and the same reader question, but make it genuinely useful (at least 2,200 words): concrete steps, examples, common mistakes and what to do instead, nothing generic or padded. A reviewer found these problems, fix every one:\n${ulang.masalah.map((m) => `- ${m}`).join("\n") || "- too generic"}\n\nThe current text, for reference only (do not copy its weak parts):\n<<<\n${ulang.cuplikan}\n>>>\n\nCategories:\n${kategori}\n\nThe title may be improved but must stay on the same subject.`
+      : `Plan ONE new, in-depth, genuinely helpful long-form article (at least 2,200 words) for ${s.site.domain}, squarely on the site's theme, on a specific topic the site has NOT covered yet. Existing titles (do not repeat or closely paraphrase any; pick a clearly different subject or angle):\n${judul}\n\nCategories:\n${kategori}`;
+    r1 = await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: `${tugas}\n\nReturn ONLY JSON: {"title": "...", "description": "one sentence, 140-160 characters", "category": "<one category slug>", "sections": [{"heading": "...", "notes": "what this section must cover"}]} with exactly 9 sections; the last one is a practical conclusion. Everything in English.` }], coba === 1 ? 1600 : 3000, { kolam: false });
     try { rencana = jsonDari(r1.teks); break; } catch (e) {
       if (coba >= 2) throw e;
       log(`  … rencana ${s.d}: ${String(e.message).slice(0, 200)} — mengulang sekali`);
@@ -498,8 +501,8 @@ async function artikelHarian(s, a, af, uji = false) {
   
   if (!rencana.title || !Array.isArray(rencana.sections) || rencana.sections.length < 7) throw new Error("rencana tidak lengkap");
   const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-  if ([...s.artikel, ...s.en].some((x) => norm(x.data.title) === norm(rencana.title))) throw new Error(`judul sudah ada: ${rencana.title}`);
-  const kat = (s.site.categories ?? []).find((c) => c.slug === rencana.category)?.slug ?? s.site.categories?.[0]?.slug;
+  if (!ulang && [...s.artikel, ...s.en].some((x) => norm(x.data.title) === norm(rencana.title))) throw new Error(`judul sudah ada: ${rencana.title}`);
+  const kat = (ulang && ulang.x.data.category) || ((s.site.categories ?? []).find((c) => c.slug === rencana.category)?.slug ?? s.site.categories?.[0]?.slug);
   const garis = rencana.sections.map((x, i) => `${i + 1}. ${x.heading} — ${x.notes ?? ""}`).join("\n");
   const isi = [];
   for (const [dari, sampai, pengantar] of [[0, 3, true], [3, 6, false], [6, rencana.sections.length, false]]) {
@@ -537,14 +540,16 @@ async function artikelHarian(s, a, af, uji = false) {
   const lanjutan = teman.length ? `\n\n**${LANJUT[s.site.lang] ?? "Keep reading"}:** ${teman.map((x) => `[${x.data.title}](${s.site.paths?.article ?? "/"}${x.slug}/)`).join(" · ")}` : "";
   const ada = new Set(s.artikel.map((x) => x.slug));
   let slug = slugify(asli.title);
-  for (let i = 2; ada.has(slug); i += 1) slug = `${slugify(asli.title)}-${i}`;
-  const f = await fotoArtikel(s, af, uji ? `_uji-${slug}` : slug, rencana.title, deskEn);
-  const md = `---\ntitle: ${q(asli.title)}\ndescription: ${q(asli.description)}\ncategory: ${kat}\ndate: ${hariIni()}\n${sumber.length ? `sources:\n${sumber.map((x) => `  - ${x}`).join("\n")}\n` : ""}image: ${f.image}\nimageAlt: ${q(asli.title)}\n---\n${asli.body.trim()}${lanjutan}\n`;
+  for (let i = 2; !ulang && ada.has(slug); i += 1) slug = `${slugify(asli.title)}-${i}`;
+  if (ulang) slug = ulang.x.slug; // alamat tetap: artikel ditulis ulang di tempatnya
+  // foto lama dipakai lagi bila ada (hemat 230 neuron); kalau belum punya, dibuatkan
+  const f = ulang?.x.data.image ? { image: ulang.x.data.image } : await fotoArtikel(s, af, uji ? `_uji-${slug}` : slug, rencana.title, deskEn);
+  const md = `---\ntitle: ${q(asli.title)}\ndescription: ${q(asli.description)}\ncategory: ${kat}\ndate: ${ulang ? ulang.x.data.date : hariIni()}\n${ulang ? `updated: ${hariIni()}\n` : ""}${sumber.length ? `sources:\n${sumber.map((x) => `  - ${x}`).join("\n")}\n` : ""}image: ${f.image}\nimageAlt: ${q(asli.title)}\n---\n${asli.body.trim()}${lanjutan}\n`;
   let mdEn = null;
   if (s.dwi) {
     const adaEn = new Set(s.en.map((x) => x.data.slug));
-    let slugEn = slugify(rencana.title);
-    for (let i = 2; adaEn.has(slugEn); i += 1) slugEn = `${slugify(rencana.title)}-${i}`;
+    let slugEn = ulang?.enX?.data.slug || slugify(rencana.title);
+    for (let i = 2; !ulang?.enX && adaEn.has(slugEn); i += 1) slugEn = `${slugify(rencana.title)}-${i}`;
     mdEn = `---\nslug: ${slugEn}\ntitle: ${q(rencana.title)}\ndescription: ${q(deskEn)}\nimage: ${f.image}\nimageAlt: ${q(rencana.title)}\n---\n${body}\n`;
   }
   return { slug, md, mdEn, judul: rencana.title, kataEn: nEn, kataAsli: kata(asli.body), body, asli: asli.body, foto: f, detik: Math.round((Date.now() - w0) / 1000) };
@@ -585,6 +590,96 @@ async function putaranHarian(daftar, hitung) {
     if (AKUN.filter((x) => x.nama === "baru" || x.mitra).every((x) => x.habis4006 || x.habis)) { log("- akun baru dan Penulis Mitra: jatah gratis harian habis — berhenti, aktif lagi setelah 00.00 UTC"); return false; }
   }
   return true;
+}
+
+// ───────────────────────────── Audit manfaat ─────────────────────────────
+// Pemilik, 23 Des 2026: „cek seluruh artikel yg ada, klo ga bermanfaat kontenya ganti aja, jgn buang2 waktu sama konten
+// sampah, pastikan konten 100% bermanfaat“. Setiap putaran menilai artikel yang belum dinilai (kolam kunci gratis dulu;
+// Workers AI model kecil hanya bila jatah gratis masih tersisa) dengan rubrik pembaca nyata, 1–5. Nilai ≤ 2 = tidak
+// bermanfaat → ditulis ulang di alamat yang sama (judul boleh diperbaiki, foto dipakai lagi), memakai sisa jatah gratis
+// setelah semua situs mendapat artikel harian. Catatan nilai di R2 (`mesin/manfaat/nilai.json`), tanpa D1.
+const KUNCI_NILAI = "mesin/manfaat/nilai.json";
+const MODEL_NILAI = "@cf/meta/llama-3.1-8b-instruct-fast";
+const MAKS_NILAI = Number(process.env.MAKS_NILAI || 60);
+const MAKS_GANTI = Number(process.env.MAKS_GANTI || 3);
+const AMBANG_GANTI = 2;
+async function bacaNilai() {
+  const b = await r2Get(KUNCI_NILAI).catch(() => null);
+  try { return b ? JSON.parse(b.toString("utf8")) : {}; } catch { return {}; }
+}
+async function tulisNilai(n) {
+  if (ARG.has("--uji")) return;
+  await r2Put(KUNCI_NILAI, JSON.stringify(n), "application/json").catch((e) => log(`  ! nilai manfaat: ${String(e.message).slice(0, 120)}`));
+}
+const kunciNilai = (s, x) => `${s.d}/${x.slug}`;
+function rubrik(s, x) {
+  const isi = String(x.body ?? "").split(/\s+/).slice(0, 2200).join(" ");
+  return [
+    { role: "system", content: `You are a strict reviewer who decides whether an article on ${s.site.domain} ("${s.site.tagline ?? ""}") is genuinely useful to a real reader, the way Google's helpful-content and AdSense reviewers judge it. You never reward length or polish alone.` },
+    { role: "user", content: `Score this article from 1 to 5.\n5 = expert, specific, actionable and accurate; a reader can act on it.\n4 = useful, with only small generic patches.\n3 = acceptable but noticeably generic or vague in places.\n2 = mostly generic, padded, repetitive, vague, off the site's theme, or confusing to read (for example bad machine translation or names that change).\n1 = misleading, unsafe, invented facts presented as real, spam, or unreadable.\n\nReturn ONLY JSON: {"score": <1-5>, "reason": "<at most 25 words>", "problems": ["<short concrete problem>", "... at most 4"]}\n\nTitle: ${x.data.title}\n\n${isi}` },
+  ];
+}
+async function nilaiSatu(s, x) {
+  const msg = rubrik(s, x);
+  let h = null;
+  if (PUTAR) h = await PUTAR.tanya(msg, 300);
+  if (!h) {
+    const a = akunBebas(120);
+    if (!a) return null;
+    h = await tanya(a, MODEL_NILAI, msg, 300, { kolam: false });
+  }
+  const j = jsonDari(h.teks);
+  const skor = Math.max(1, Math.min(5, Math.round(Number(j.score))));
+  if (!Number.isFinite(skor)) throw new Error("nilai tidak terbaca");
+  return { n: skor, w: String(j.reason ?? "").slice(0, 200), p: (Array.isArray(j.problems) ? j.problems : []).map((m) => String(m).slice(0, 160)).slice(0, 4), t: hariIni() };
+}
+async function nilaiManfaat(daftar, hitung) {
+  const nilai = await bacaNilai();
+  const belum = daftar.flatMap((s) => s.artikel.filter((x) => !nilai[kunciNilai(s, x)]).map((x) => ({ s, x })));
+  // situs dengan paling sedikit artikel ternilai lebih dulu, supaya setiap situs cepat terpetakan
+  const sudahPer = (s) => s.artikel.filter((x) => nilai[kunciNilai(s, x)]).length;
+  belum.sort((p, r) => sudahPer(p.s) - sudahPer(r.s));
+  let n = 0;
+  for (const { s, x } of belum) {
+    if (n >= MAKS_NILAI || waktuHabis()) break;
+    try {
+      const r = await nilaiSatu(s, x);
+      if (!r) { log("- audit manfaat: kunci gratis beristirahat dan jatah gratis habis — dilanjutkan putaran berikutnya"); break; }
+      nilai[kunciNilai(s, x)] = r; n += 1; hitung.dinilai = (hitung.dinilai ?? 0) + 1;
+      if (r.n <= AMBANG_GANTI) log(`  ! LEMAH ${s.d}/${x.slug} (${r.n}/5): ${r.w}`);
+    } catch (e) { log(`  ✗ nilai ${s.d}/${x.slug}: ${String(e.message).slice(0, 160)}`); }
+    if (n % 10 === 0) await tulisNilai(nilai);
+  }
+  await tulisNilai(nilai);
+  const semua = Object.values(nilai);
+  const lemah = semua.filter((r) => r.n <= AMBANG_GANTI && !r.g).length;
+  log(`- audit manfaat: ${n} dinilai putaran ini · ${semua.length} total · ${lemah} lemah menunggu ditulis ulang · ${belum.length - n} belum dinilai`);
+}
+async function gantiLemah(daftar, hitung) {
+  const nilai = await bacaNilai();
+  const antre = [];
+  for (const s of daftar) for (const x of s.artikel) { const r = nilai[kunciNilai(s, x)]; if (r && r.n <= AMBANG_GANTI && !r.g) antre.push({ s, x, r }); }
+  antre.sort((p, q2) => p.r.n - q2.r.n);
+  let n = 0;
+  for (const { s, x, r } of antre) {
+    if (n >= MAKS_GANTI || waktuHabis()) break;
+    const a = akunBebas(s.site.lang === "en" ? 260 : 520), af = akunBebas(NEURON_FOTO + 50, "foto");
+    if (!a || !af) { log("- tulis ulang: jatah gratis tidak cukup — dilanjutkan besok"); break; }
+    const enX = s.dwi ? s.en.find((e) => e.file === x.file) : null;
+    try {
+      const hasil = await artikelHarian(s, a, af, false, { x, enX, judul: (enX ?? x).data.title, masalah: r.p, cuplikan: String((enX ?? x).body ?? "").split(/\s+/).slice(0, 1200).join(" ") });
+      writeFileSync(join(s.dir, x.file), hasil.md);
+      await r2Put(kunciArtikel(s.d, s.site.lang, x.file), hasil.md, "text/markdown; charset=utf-8");
+      if (hasil.mdEn) { mkdirSync(s.enDir, { recursive: true }); writeFileSync(join(s.enDir, x.file), hasil.mdEn); await r2Put(kunciArtikel(s.d, "en", x.file), hasil.mdEn, "text/markdown; charset=utf-8"); }
+      Object.assign(x, frontmatter(hasil.md));
+      nilai[kunciNilai(s, x)] = { ...r, g: hariIni() }; // ditulis ulang; dinilai lagi nanti bila catatannya dihapus
+      await tulisNilai(nilai);
+      n += 1; hitung.ganti = (hitung.ganti ?? 0) + 1; antreKirim.add(s.d);
+      log(`  ↻ TULIS ULANG ${s.d}/${x.slug} (dulu ${r.n}/5): "${hasil.judul}" — EN ${hasil.kataEn} kata`);
+      kirim(`tulis ulang artikel lemah ${s.d}`);
+    } catch (e) { hitung.gagal += 1; log(`  ✗ tulis ulang ${s.d}/${x.slug}: ${String(e.message).slice(0, 200)}`); }
+    await segarkan();
+  }
 }
 
 async function uji() {
@@ -629,7 +724,9 @@ async function jalan() {
   const hitung = { baru: 0, en: 0, foto: 0, gagal: 0, harian: 0 };
   if (HARIAN) {
     const lanjut = await putaranHarian(daftar, hitung);
+    if (process.env.AUDIT_MANFAAT !== "0") await nilaiManfaat(daftar, hitung); // kolam gratis dulu: jalan walau jatah habis
     if (!lanjut) return selesai(hitung);
+    if (process.env.AUDIT_MANFAAT !== "0") await gantiLemah(daftar, hitung);
   }
   for (const s of daftar) { if (waktuHabis()) break; await lengkapi(s, hitung); await segarkan(); }
   kirim("melengkapi foto & edisi Inggris");
@@ -667,7 +764,7 @@ async function jalan() {
 }
 function selesai(h) {
   kirim("penutup");
-  log(`Selesai: ${h.harian ?? 0} artikel harian · ${h.baru} artikel baru · ${h.en} edisi Inggris dilengkapi · ${h.foto} foto · ${h.gagal} gagal · kolam: ${PUTAR?.ringkasan() ?? "-"} · neuron: ${AKUN.map((a) => `${a.nama} ±${Math.round(a.nyata + a.kini)}/${a.batas}`).join(", ")} · ${Math.round((Date.now() - t0) / 60000)} menit`);
+  log(`Selesai: ${h.harian ?? 0} artikel harian · ${h.dinilai ?? 0} dinilai · ${h.ganti ?? 0} ditulis ulang · ${h.baru} artikel baru · ${h.en} edisi Inggris dilengkapi · ${h.foto} foto · ${h.gagal} gagal · kolam: ${PUTAR?.ringkasan() ?? "-"} · neuron: ${AKUN.map((a) => `${a.nama} ±${Math.round(a.nyata + a.kini)}/${a.batas}`).join(", ")} · ${Math.round((Date.now() - t0) / 60000)} menit`);
 }
 
 await (ARG.has("--uji") ? uji() : jalan());
