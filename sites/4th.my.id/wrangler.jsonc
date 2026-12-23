@@ -1,10 +1,15 @@
-// 4th.my.id — static site on Cloudflare Workers Static Assets (no Worker script).
+// 4th.my.id — article site on Workers Static Assets, plus the th NFT contract's token addresses.
+// The contract on Base is immutable: /nft/<n>, /gambar/<n>.svg, /karya/…, /kontrak.json and /lambang.svg are answered by
+// ../_engine/nft-th/worker.mjs (painted works → 301 to axto.io); every other path is a static file of this site.
 {
   "name": "4th-my-id",
+  "main": "../_engine/nft-th/worker.mjs",
   "compatibility_date": "2026-09-01",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "html_handling": "auto-trailing-slash"
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": ["/nft/*", "/gambar/*", "/karya/*", "/kontrak.json", "/lambang.svg"]
   }
 }
