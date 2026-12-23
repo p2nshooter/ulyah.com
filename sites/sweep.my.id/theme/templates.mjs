@@ -8,60 +8,59 @@
 
 /** Every Indonesian word the theme prints, with its English twin (theme/en.json is generated from this list). */
 export const UI = [
-  ["Langsung ke isi", "Skip to main content"],
-  ["Beranda", "Home"],
-  ["Menu utama", "Main menu"],
-  ["Buka menu", "Open menu"],
+  ["Skip to main content", "Skip to main content"],
+  ["Home", "Home"],
+  ["Main menu", "Main menu"],
+  ["Open menu", "Open menu"],
   ["Menu", "Menu"],
-  ["Ruangan", "Areas"],
-  ["Tentang situs", "About the site"],
-  ["Jejak halaman", "Breadcrumb"],
-  ["Majalah rumah bersih", "A magazine for a clean home"],
-  ["Rumah yang bersih tidak harus melelahkan", "A clean home does not have to be exhausting"],
-  ["Mulai membaca", "Start reading"],
-  ["Kenali redaksi", "Meet the editors"],
-  ["Pilih ruangan", "Choose an area"],
-  ["Enam ruang pembahasan", "Six areas we cover"],
-  ["Mau mulai dari mana hari ini?", "Where would you like to start today?"],
-  ["Terbaru", "Latest"],
-  ["Kiat terbaru dari redaksi", "The latest tips from the editors"],
-  ["Artikel pertama sedang disiapkan redaksi.", "The editors are preparing the first articles."],
-  ["Kami menulis setiap panduan dengan teliti, jadi rak ini akan terisi bertahap. Sambil menunggu, kenali cara kerja kami di halaman Pedoman Redaksi.", "We write every guide with care, so this shelf will fill up step by step. In the meantime, see how we work on our Editorial Guidelines page."],
-  ["Belum ada artikel di ruangan ini.", "There are no articles in this area yet."],
-  ["Panduan untuk topik ini sedang ditulis dan akan muncul di sini begitu terbit.", "Guides on this topic are being written and will appear here as soon as they are published."],
-  ["Ritme bersih", "A cleaning rhythm"],
-  ["Sedikit setiap hari, lebih ringan di akhir pekan", "A little every day, a lighter weekend"],
-  ["Setiap hari", "Every day"],
-  ["Setiap minggu", "Every week"],
-  ["Setiap bulan", "Every month"],
-  ["Cuci piring sebelum tidur dan keringkan bak cuci.", "Wash up before bed and dry the sink."],
-  ["Kembalikan barang ke tempatnya selama lima menit.", "Spend five minutes putting things back where they belong."],
-  ["Buka jendela agar udara berganti.", "Open the windows to let fresh air in."],
-  ["Sapu dan pel lantai yang paling sering dilewati.", "Sweep and mop the busiest floors."],
-  ["Ganti sprei dan sarung bantal.", "Change the sheets and pillowcases."],
-  ["Gosok kamar mandi, termasuk kloset dan wastafel.", "Scrub the bathroom, including the toilet and basin."],
-  ["Bersihkan bagian dalam kulkas dan buang makanan kedaluwarsa.", "Clean the inside of the fridge and throw out expired food."],
-  ["Periksa saluran air, talang, dan genangan tempat nyamuk bertelur.", "Check drains, gutters and standing water where mosquitoes breed."],
-  ["Pilah satu laci atau satu rak yang mulai penuh.", "Sort out one drawer or shelf that is filling up."],
-  ["Seluruh perpustakaan", "The whole library"],
-  ["Semua panduan per ruangan", "Every guide, area by area"],
-  ["artikel", "articles"],
-  ["Oleh", "By"],
-  ["Diperbarui", "Updated"],
-  ["Terakhir ditinjau", "Last reviewed"],
-  ["Isi panduan", "In this guide"],
-  ["Catatan keselamatan.", "A safety note."],
-  ["Jangan pernah mencampur pemutih dengan amonia, cuka, atau pembersih asam lain karena dapat menghasilkan gas beracun. Pakai sarung tangan, buka jendela, dan simpan semua pembersih jauh dari anak dan hewan peliharaan. Untuk keracunan atau iritasi, segera hubungi fasilitas kesehatan terdekat.", "Never mix bleach with ammonia, vinegar or other acidic cleaners, as this can release toxic gas. Wear gloves, open a window, and keep all cleaning products away from children and pets. For poisoning or irritation, contact the nearest health facility straight away."],
-  ["Baca juga", "Read next"],
-  ["Panduan lain yang mungkin membantu", "Other guides that may help"],
-  ["panduan rumah bersih", "home-care guides"],
-  ["Halaman tidak ditemukan", "Page not found"],
-  ["Sudut ini sudah kami sapu bersih", "We have swept this corner clean"],
-  ["Halaman yang Anda cari tidak ada atau sudah dipindahkan. Silakan pilih salah satu ruangan berikut:", "The page you are looking for does not exist or has moved. Please choose one of these areas:"],
-  ["Halaman yang Anda cari tidak ada di KINCLONG.", "The page you were looking for is not on KINCLONG."],
-  ["Informasi umum seputar perawatan rumah. Ikuti petunjuk pada label produk dan utamakan keselamatan.", "General information on home care. Follow the instructions on product labels and put safety first."],
+  ["Areas", "Areas"],
+  ["About the site", "About the site"],
+  ["Breadcrumb", "Breadcrumb"],
+  ["A magazine for a clean home", "A magazine for a clean home"],
+  ["A clean home does not have to be exhausting", "A clean home does not have to be exhausting"],
+  ["Start reading", "Start reading"],
+  ["Meet the editors", "Meet the editors"],
+  ["Choose an area", "Choose an area"],
+  ["Six areas we cover", "Six areas we cover"],
+  ["Where would you like to start today?", "Where would you like to start today?"],
+  ["Latest", "Latest"],
+  ["The latest tips from the editors", "The latest tips from the editors"],
+  ["The editors are preparing the first articles.", "The editors are preparing the first articles."],
+  ["We write every guide with care, so this shelf will fill up step by step. In the meantime, see how we work on our Editorial Guidelines page.", "We write every guide with care, so this shelf will fill up step by step. In the meantime, see how we work on our Editorial Guidelines page."],
+  ["There are no articles in this area yet.", "There are no articles in this area yet."],
+  ["Guides on this topic are being written and will appear here as soon as they are published.", "Guides on this topic are being written and will appear here as soon as they are published."],
+  ["A cleaning rhythm", "A cleaning rhythm"],
+  ["A little every day, a lighter weekend", "A little every day, a lighter weekend"],
+  ["Every day", "Every day"],
+  ["Every week", "Every week"],
+  ["Every month", "Every month"],
+  ["Wash up before bed and dry the sink.", "Wash up before bed and dry the sink."],
+  ["Spend five minutes putting things back where they belong.", "Spend five minutes putting things back where they belong."],
+  ["Open the windows to let fresh air in.", "Open the windows to let fresh air in."],
+  ["Sweep and mop the busiest floors.", "Sweep and mop the busiest floors."],
+  ["Change the sheets and pillowcases.", "Change the sheets and pillowcases."],
+  ["Scrub the bathroom, including the toilet and basin.", "Scrub the bathroom, including the toilet and basin."],
+  ["Clean the inside of the fridge and throw out expired food.", "Clean the inside of the fridge and throw out expired food."],
+  ["Check drains, gutters and standing water where mosquitoes breed.", "Check drains, gutters and standing water where mosquitoes breed."],
+  ["Sort out one drawer or shelf that is filling up.", "Sort out one drawer or shelf that is filling up."],
+  ["The whole library", "The whole library"],
+  ["Every guide, area by area", "Every guide, area by area"],
+  ["By", "By"],
+  ["Updated", "Updated"],
+  ["Last reviewed", "Last reviewed"],
+  ["In this guide", "In this guide"],
+  ["A safety note.", "A safety note."],
+  ["Never mix bleach with ammonia, vinegar or other acidic cleaners, as this can release toxic gas. Wear gloves, open a window, and keep all cleaning products away from children and pets. For poisoning or irritation, contact the nearest health facility straight away.", "Never mix bleach with ammonia, vinegar or other acidic cleaners, as this can release toxic gas. Wear gloves, open a window, and keep all cleaning products away from children and pets. For poisoning or irritation, contact the nearest health facility straight away."],
+  ["Read next", "Read next"],
+  ["Other guides that may help", "Other guides that may help"],
+  ["home-care guides", "home-care guides"],
+  ["Page not found", "Page not found"],
+  ["We have swept this corner clean", "We have swept this corner clean"],
+  ["The page you are looking for does not exist or has moved. Please choose one of these areas:", "The page you are looking for does not exist or has moved. Please choose one of these areas:"],
+  ["The page you were looking for is not on KINCLONG.", "The page you were looking for is not on KINCLONG."],
+  ["General information on home care. Follow the instructions on product labels and put safety first.", "General information on home care. Follow the instructions on product labels and put safety first."],
 ];
-/** Counted words ("3 artikel", "7 menit baca"): English singular and plural, written to en.json as patterns. */
+/** Counted words ("3 articles", "7 min read"): English singular and plural, written to en.json as patterns. */
 export const COUNT = { "menit baca": ["min read", "min read"], artikel: ["article", "articles"] };
 const T = Object.fromEntries(UI.map(([id]) => [id, id]));
 const t = (s) => {
@@ -138,18 +137,18 @@ function layout(ctx, meta, body, kind = "") {
 ${ctx.head(meta)}
 </head>
 <body class="kln kln--${kind}">
-<a class="kln-skip" href="#isi">${t("Langsung ke isi")}</a>
+<a class="kln-skip" href="#isi">${t("Skip to main content")}</a>
 <div class="kln-progress" aria-hidden="true"><span></span></div>
 <header class="kln-head">
   <div class="kln-head__in">
-    <a class="kln-logo" href="/" aria-label="${esc(site.name)} — ${t("Beranda")}">
+    <a class="kln-logo" href="/" aria-label="${esc(site.name)} — ${t("Home")}">
       <svg class="kln-logo__mark" viewBox="0 0 40 40" width="38" height="38" aria-hidden="true" focusable="false"><rect x="2" y="2" width="36" height="36" rx="11" fill="#0f6b5c"/><path d="M20 8l2.6 7.4L30 18l-7.4 2.6L20 28l-2.6-7.4L10 18l7.4-2.6z" fill="#ffe066"/><circle cx="29" cy="29" r="3" fill="#bfeee3"/></svg>
       <span class="kln-logo__text"><span class="kln-logo__name">${esc(site.name)}</span><span class="kln-logo__sub">${esc(site.expansion)}</span></span>
     </a>
-    <button class="kln-burger" type="button" aria-expanded="false" aria-controls="kln-nav" aria-label="${t("Buka menu")}"><span class="kln-burger__bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="kln-burger__word">${t("Menu")}</span></button>
-    <nav id="kln-nav" class="kln-nav" aria-label="${t("Menu utama")}">
+    <button class="kln-burger" type="button" aria-expanded="false" aria-controls="kln-nav" aria-label="${t("Open menu")}"><span class="kln-burger__bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="kln-burger__word">${t("Menu")}</span></button>
+    <nav id="kln-nav" class="kln-nav" aria-label="${t("Main menu")}">
       <ul class="kln-nav__list">
-        <li><a href="/">${t("Beranda")}</a></li>
+        <li><a href="/">${t("Home")}</a></li>
         ${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("\n        ")}
         ${site.menu.map((m) => `<li class="kln-nav__soft"><a href="${m.href}">${esc(m.label)}</a></li>`).join("\n        ")}
       </ul>
@@ -166,18 +165,18 @@ ${body}
       <p class="kln-foot__sub">${esc(site.expansion)}</p>
       <p class="kln-foot__desc">${esc(site.description)}</p>
     </section>
-    <nav class="kln-foot__col" aria-label="${t("Ruangan")}">
-      <p class="kln-foot__title">${t("Ruangan")}</p>
+    <nav class="kln-foot__col" aria-label="${t("Areas")}">
+      <p class="kln-foot__title">${t("Areas")}</p>
       <ul>${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("")}</ul>
     </nav>
-    <nav class="kln-foot__col" aria-label="${t("Tentang situs")}">
-      <p class="kln-foot__title">${t("Tentang situs")}</p>
+    <nav class="kln-foot__col" aria-label="${t("About the site")}">
+      <p class="kln-foot__title">${t("About the site")}</p>
       <ul>${footLinks.map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
   </div>
   <div class="kln-foot__base">
     <p class="kln-foot__copy">© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)}</p>
-    <p class="kln-foot__note">${t("Informasi umum seputar perawatan rumah. Ikuti petunjuk pada label produk dan utamakan keselamatan.")}</p>
+    <p class="kln-foot__note">${t("General information on home care. Follow the instructions on product labels and put safety first.")}</p>
   </div>
 </footer>
 ${ctx.tail()}
@@ -186,7 +185,7 @@ ${ctx.tail()}
 }
 
 const crumbs = (ctx, items) =>
-  `<nav class="kln-crumbs" aria-label="${t("Jejak halaman")}"><ol>${items
+  `<nav class="kln-crumbs" aria-label="${t("Breadcrumb")}"><ol>${items
     .map((it, i) => (i === items.length - 1 || !it.href ? `<li><span aria-current="page">${ctx.esc(it.name)}</span></li>` : `<li><a href="${it.href}">${ctx.esc(it.name)}</a></li>`))
     .join("")}</ol></nav>`;
 
@@ -210,48 +209,48 @@ export function home(ctx) {
   const { site, articles, categories, esc } = ctx;
   const [first, ...rest] = articles;
   const rhythm = [
-    ["Setiap hari", ["Cuci piring sebelum tidur dan keringkan bak cuci.", "Kembalikan barang ke tempatnya selama lima menit.", "Buka jendela agar udara berganti."]],
-    ["Setiap minggu", ["Sapu dan pel lantai yang paling sering dilewati.", "Ganti sprei dan sarung bantal.", "Gosok kamar mandi, termasuk kloset dan wastafel."]],
-    ["Setiap bulan", ["Bersihkan bagian dalam kulkas dan buang makanan kedaluwarsa.", "Periksa saluran air, talang, dan genangan tempat nyamuk bertelur.", "Pilah satu laci atau satu rak yang mulai penuh."]],
+    ["Every day", ["Wash up before bed and dry the sink.", "Spend five minutes putting things back where they belong.", "Open the windows to let fresh air in."]],
+    ["Every week", ["Sweep and mop the busiest floors.", "Change the sheets and pillowcases.", "Scrub the bathroom, including the toilet and basin."]],
+    ["Every month", ["Clean the inside of the fridge and throw out expired food.", "Check drains, gutters and standing water where mosquitoes breed.", "Sort out one drawer or shelf that is filling up."]],
   ];
   const body = `
 <section class="kln-hero">
   <div class="kln-hero__text">
-    <p class="kln-kicker">${t("Majalah rumah bersih")}</p>
-    <h1 class="kln-hero__title">${t("Rumah yang bersih tidak harus melelahkan")}</h1>
+    <p class="kln-kicker">${t("A magazine for a clean home")}</p>
+    <h1 class="kln-hero__title">${t("A clean home does not have to be exhausting")}</h1>
     <p class="kln-hero__lead">${esc(site.tagline)}.</p>
     <p class="kln-hero__desc">${esc(site.description)}</p>
-    <p class="kln-hero__actions">${first ? `<a class="kln-btn" href="${first.url}">${t("Mulai membaca")}</a>` : ""}<a class="kln-btn kln-btn--line" href="/tentang-kami/">${t("Kenali redaksi")}</a></p>
+    <p class="kln-hero__actions">${first ? `<a class="kln-btn" href="${first.url}">${t("Start reading")}</a>` : ""}<a class="kln-btn kln-btn--line" href="/about/">${t("Meet the editors")}</a></p>
   </div>
   <figure class="kln-hero__art">${morningWindow()}</figure>
 </section>
 
 <section class="kln-rooms" aria-labelledby="kln-rooms-t">
-  <header class="kln-heading"><p class="kln-kicker">${t("Enam ruang pembahasan")}</p><h2 id="kln-rooms-t">${t("Mau mulai dari mana hari ini?")}</h2></header>
+  <header class="kln-heading"><p class="kln-kicker">${t("Six areas we cover")}</p><h2 id="kln-rooms-t">${t("Where would you like to start today?")}</h2></header>
   <ul class="kln-rooms__grid">
     ${categories.map((c) => `<li><a class="kln-room" href="${c.url}">
       <span class="kln-room__icon">${icon(c.icon)}</span>
       <span class="kln-room__name">${esc(c.name)}</span>
       <span class="kln-room__desc">${esc(c.description)}</span>
-      <span class="kln-room__count">${c.articles.length} ${t("artikel")}</span>
+      <span class="kln-room__count">${c.articles.length === 1 ? "article" : "articles"}</span>
     </a></li>`).join("\n    ")}
   </ul>
 </section>
 
 <section class="kln-latest" aria-labelledby="kln-latest-t">
-  <header class="kln-heading"><p class="kln-kicker">${t("Terbaru")}</p><h2 id="kln-latest-t">${t("Kiat terbaru dari redaksi")}</h2></header>
-  ${first ? `<div class="kln-latest__grid">${tile(ctx, first, "tile--wide")}${rest.slice(0, 8).map((a) => tile(ctx, a)).join("\n  ")}</div>` : empty(t("Artikel pertama sedang disiapkan redaksi."), t("Kami menulis setiap panduan dengan teliti, jadi rak ini akan terisi bertahap. Sambil menunggu, kenali cara kerja kami di halaman Pedoman Redaksi."))}
+  <header class="kln-heading"><p class="kln-kicker">${t("Latest")}</p><h2 id="kln-latest-t">${t("The latest tips from the editors")}</h2></header>
+  ${first ? `<div class="kln-latest__grid">${tile(ctx, first, "tile--wide")}${rest.slice(0, 8).map((a) => tile(ctx, a)).join("\n  ")}</div>` : empty(t("The editors are preparing the first articles."), t("We write every guide with care, so this shelf will fill up step by step. In the meantime, see how we work on our Editorial Guidelines page."))}
 </section>
 
 <section class="kln-rhythm" aria-labelledby="kln-rhythm-t">
-  <header class="kln-heading"><p class="kln-kicker">${t("Ritme bersih")}</p><h2 id="kln-rhythm-t">${t("Sedikit setiap hari, lebih ringan di akhir pekan")}</h2></header>
+  <header class="kln-heading"><p class="kln-kicker">${t("A cleaning rhythm")}</p><h2 id="kln-rhythm-t">${t("A little every day, a lighter weekend")}</h2></header>
   <div class="kln-rhythm__grid">
     ${rhythm.map(([title, items], i) => `<section class="kln-rhythm__card kln-rhythm__card--${i + 1}"><h3>${t(title)}</h3><ul>${items.map((x) => `<li>${t(x)}</li>`).join("")}</ul></section>`).join("\n    ")}
   </div>
 </section>
 
 ${articles.length ? `<section class="kln-library" aria-labelledby="kln-lib-t">
-  <header class="kln-heading"><p class="kln-kicker">${t("Seluruh perpustakaan")}</p><h2 id="kln-lib-t">${t("Semua panduan per ruangan")}</h2></header>
+  <header class="kln-heading"><p class="kln-kicker">${t("The whole library")}</p><h2 id="kln-lib-t">${t("Every guide, area by area")}</h2></header>
   <div class="kln-library__cols">
     ${categories.filter((c) => c.articles.length).map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3><ul>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ul></section>`).join("\n    ")}
   </div>
@@ -263,22 +262,22 @@ export function category(ctx, c) {
   const { esc, site } = ctx;
   const body = `
 <header class="kln-pagehead">
-  ${crumbs(ctx, [{ name: t("Beranda"), href: "/" }, { name: c.name }])}
+  ${crumbs(ctx, [{ name: t("Home"), href: "/" }, { name: c.name }])}
   <span class="kln-pagehead__icon">${icon(c.icon)}</span>
   <h1>${esc(c.name)}</h1>
   <p class="kln-pagehead__lead">${esc(c.description)}</p>
-  <p class="kln-pagehead__count">${c.articles.length} ${t("artikel")}</p>
+  <p class="kln-pagehead__count">${c.articles.length === 1 ? "article" : "articles"}</p>
 </header>
 <section class="kln-latest kln-latest--cat">
-  ${c.articles.length ? `<div class="kln-latest__grid">${c.articles.map((a) => tile(ctx, a)).join("\n  ")}</div>` : empty(t("Belum ada artikel di ruangan ini."), t("Panduan untuk topik ini sedang ditulis dan akan muncul di sini begitu terbit."))}
+  ${c.articles.length ? `<div class="kln-latest__grid">${c.articles.map((a) => tile(ctx, a)).join("\n  ")}</div>` : empty(t("There are no articles in this area yet."), t("Guides on this topic are being written and will appear here as soon as they are published."))}
 </section>`;
   return layout(
     ctx,
     {
-      title: `${c.name}: ${t("panduan rumah bersih")}`,
+      title: `${c.name}: ${t("home-care guides")}`,
       description: c.description,
       path: c.url,
-      jsonld: [ctx.crumbs([{ name: t("Beranda"), path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
+      jsonld: [ctx.crumbs([{ name: t("Home"), path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
     },
     body,
     "cat"
@@ -291,22 +290,22 @@ export function article(ctx, a) {
   const body = `
 <article class="kln-article">
   <header class="kln-article__head">
-    ${crumbs(ctx, [{ name: t("Beranda"), href: "/" }, { name: a.cat.name, href: a.cat.url }, { name: a.title }])}
+    ${crumbs(ctx, [{ name: t("Home"), href: "/" }, { name: a.cat.name, href: a.cat.url }, { name: a.title }])}
     <p class="kln-article__cat">${icon(a.cat.icon, "kln-article__caticon")}<a href="${a.cat.url}">${esc(a.cat.name)}</a></p>
     <h1 class="kln-article__title">${esc(a.title)}</h1>
     <p class="kln-article__lead">${esc(a.description)}</p>
-    <p class="kln-article__meta"><span>${t("Oleh")} ${esc(site.author)}</span> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>${t("Diperbarui")}</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <span>${a.minutes} menit baca</span></p>
+    <p class="kln-article__meta"><span>${t("By")} ${esc(site.author)}</span> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>${t("Updated")}</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <span>${a.minutes} menit baca</span></p>
   </header>
   <div class="kln-article__grid">
-    ${toc.length > 2 ? `<nav class="kln-toc" aria-label="${t("Isi panduan")}"><p class="kln-toc__title">${t("Isi panduan")}</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
+    ${toc.length > 2 ? `<nav class="kln-toc" aria-label="${t("In this guide")}"><p class="kln-toc__title">${t("In this guide")}</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
     <div class="kln-prose">
 ${a.html}
-      <aside class="kln-safety"><p><strong>${t("Catatan keselamatan.")}</strong> ${t("Jangan pernah mencampur pemutih dengan amonia, cuka, atau pembersih asam lain karena dapat menghasilkan gas beracun. Pakai sarung tangan, buka jendela, dan simpan semua pembersih jauh dari anak dan hewan peliharaan. Untuk keracunan atau iritasi, segera hubungi fasilitas kesehatan terdekat.")}</p></aside>
+      <aside class="kln-safety"><p><strong>${t("A safety note.")}</strong> ${t("Never mix bleach with ammonia, vinegar or other acidic cleaners, as this can release toxic gas. Wear gloves, open a window, and keep all cleaning products away from children and pets. For poisoning or irritation, contact the nearest health facility straight away.")}</p></aside>
     </div>
   </div>
 </article>
 ${a.related.length ? `<section class="kln-latest kln-latest--next" aria-labelledby="kln-next-t">
-  <header class="kln-heading"><p class="kln-kicker">${t("Baca juga")}</p><h2 id="kln-next-t">${t("Panduan lain yang mungkin membantu")}</h2></header>
+  <header class="kln-heading"><p class="kln-kicker">${t("Read next")}</p><h2 id="kln-next-t">${t("Other guides that may help")}</h2></header>
   <div class="kln-latest__grid">${a.related.map((r) => tile(ctx, r)).join("")}</div>
 </section>` : ""}`;
   return layout(
@@ -317,7 +316,7 @@ ${a.related.length ? `<section class="kln-latest kln-latest--next" aria-labelled
       path: a.url,
       type: "article",
       jsonld: [
-        ctx.crumbs([{ name: t("Beranda"), path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
+        ctx.crumbs([{ name: t("Home"), path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
         {
           "@type": "Article",
           headline: a.title,
@@ -327,7 +326,7 @@ ${a.related.length ? `<section class="kln-latest kln-latest--next" aria-labelled
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },
@@ -343,25 +342,25 @@ export function page(ctx, p) {
   const body = `
 <article class="kln-article kln-article--page">
   <header class="kln-article__head">
-    ${crumbs(ctx, [{ name: t("Beranda"), href: "/" }, { name: p.title }])}
+    ${crumbs(ctx, [{ name: t("Home"), href: "/" }, { name: p.title }])}
     <h1 class="kln-article__title">${esc(p.title)}</h1>
     ${p.description ? `<p class="kln-article__lead">${esc(p.description)}</p>` : ""}
-    ${p.updated ? `<p class="kln-article__meta"><span>${t("Terakhir ditinjau")}</span> <time datetime="${p.updated}">${ctx.fmtDate(p.updated)}</time></p>` : ""}
+    ${p.updated ? `<p class="kln-article__meta"><span>${t("Last reviewed")}</span> <time datetime="${p.updated}">${ctx.fmtDate(p.updated)}</time></p>` : ""}
   </header>
   <div class="kln-article__grid kln-article__grid--single"><div class="kln-prose">
 ${p.html}
   </div></div>
 </article>`;
-  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: t("Beranda"), path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
+  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: t("Home"), path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
 }
 
 export function notFound(ctx) {
   const body = `
 <section class="kln-lost">
   <p class="kln-lost__code" aria-hidden="true">404</p>
-  <h1>${t("Sudut ini sudah kami sapu bersih")}</h1>
-  <p>${t("Halaman yang Anda cari tidak ada atau sudah dipindahkan. Silakan pilih salah satu ruangan berikut:")}</p>
+  <h1>${t("We have swept this corner clean")}</h1>
+  <p>${t("The page you are looking for does not exist or has moved. Please choose one of these areas:")}</p>
   <ul class="kln-rooms__grid">${ctx.categories.map((c) => `<li><a class="kln-room" href="${c.url}"><span class="kln-room__icon">${icon(c.icon)}</span><span class="kln-room__name">${ctx.esc(c.name)}</span></a></li>`).join("")}</ul>
 </section>`;
-  return layout(ctx, { title: t("Halaman tidak ditemukan"), description: t("Halaman yang Anda cari tidak ada di KINCLONG."), path: "/404.html", noindex: true }, body, "lost");
+  return layout(ctx, { title: t("Page not found"), description: t("The page you were looking for is not on KINCLONG."), path: "/404.html", noindex: true }, body, "lost");
 }

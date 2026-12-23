@@ -1,32 +1,31 @@
 ---
 title: Disclaimer
-description: Batasan isi CAKAP: panduan belajar bersifat umum, hasil setiap orang berbeda, informasi tes dan aplikasi dapat berubah, dan keputusan karier tetap di tangan pembaca.
-order: 13
+description: The limits of CAKAP's content: learning guides are general, results differ from person to person, test and app details change, and career decisions stay with the reader.
 ---
-CAKAP menyajikan pelajaran tentang teknik belajar, bahasa asing, keterampilan digital, karier, membaca dan menulis, serta kebiasaan dan fokus. Mohon baca catatan berikut sebelum memakai informasi dari situs ini.
+CAKAP publishes lessons on study techniques, foreign languages, digital skills, careers, reading and writing, and habits and focus. Please read the following notes before using information from this site.
 
-## Informasi umum, bukan nasihat profesional
+## General information, not professional advice
 
-Pelajaran kami ditulis untuk membantu pembaca memahami cara belajar yang lazim dan didukung bukti. Isinya tidak menggantikan bimbingan guru, dosen, konselor pendidikan, konselor karier, atau tenaga profesional lain yang mengenal keadaan Anda secara langsung. Bila Anda sedang mengambil keputusan besar, misalnya memilih jurusan, berganti pekerjaan, atau mendaftar program beasiswa, bicarakanlah dengan pihak yang berwenang dan periksa ketentuan resminya.
+Our lessons are written to help readers understand common, evidence-based ways of learning. They do not replace guidance from a teacher, lecturer, education counsellor, career counsellor or other professional who knows your situation directly. If you are making a big decision, such as choosing a degree, changing jobs or applying for a scholarship, talk it through with the relevant people and check the official requirements.
 
-## Hasil belajar berbeda-beda
+## Learning results differ
 
-Kecepatan belajar dipengaruhi banyak hal: waktu yang tersedia, pengalaman sebelumnya, kesehatan, lingkungan, dan kesempatan berlatih. Teknik yang bekerja baik untuk satu orang belum tentu memberi hasil sama untuk orang lain. Angka atau perkiraan waktu yang kami sebut hanyalah gambaran umum, bukan janji.
+The speed of learning depends on many things: the time available, previous experience, health, surroundings and the chance to practise. A technique that works well for one person will not necessarily give the same result for another. Any figures or time estimates we mention are only a general picture, not a promise.
 
-## Fokus, tidur, dan kesehatan
+## Focus, sleep and health
 
-Beberapa pelajaran di jalur Kebiasaan & Fokus membahas tidur, istirahat, dan stres. Informasi itu bersifat umum dan bukan nasihat medis atau psikologis. Bila Anda mengalami kesulitan konsentrasi yang berat, gangguan tidur yang lama, atau tekanan perasaan yang mengganggu kegiatan sehari-hari, temuilah dokter atau psikolog.
+Some lessons in the Habits & Focus path discuss sleep, rest and stress. That information is general and is not medical or psychological advice. If you have serious difficulty concentrating, long-lasting sleep problems or emotional strain that interferes with daily life, see a doctor or psychologist.
 
-## Tes, aplikasi, dan lowongan dapat berubah
+## Tests, apps and vacancies change
 
-Format tes bahasa, biaya sertifikasi, menu aplikasi, dan persyaratan kerja sering diperbarui. Kami mencantumkan tanggal peninjauan terakhir, tetapi selalu cocokkan dengan situs resmi penyelenggara sebelum mendaftar atau membayar. CAKAP tidak menyalurkan lowongan kerja dan tidak terhubung dengan perusahaan perekrut mana pun.
+Language test formats, certification fees, app menus and job requirements are updated often. We show the date of the last review, but always check the organiser's official website before registering or paying. CAKAP does not pass on job vacancies and is not connected with any recruitment company.
 
-## Keamanan digital
+## Digital safety
 
-Saat mengikuti pelajaran keterampilan digital, buatlah cadangan data penting sebelum mengubah pengaturan. Jangan memasukkan kata sandi atau data pribadi ke situs yang tidak Anda kenal.
+When following digital-skills lessons, back up important data before changing settings. Never enter passwords or personal data on websites you do not recognise.
 
-## Halaman promosi
+## Promotional page
 
-Halaman [Museum AXTO](/museum-axto/) memperkenalkan proyek pengelola situs ini dan tidak termasuk pelajaran. Aset digital seperti NFT memiliki risiko, dan halaman itu bukan ajakan untuk berinvestasi.
+The [AXTO Museum](/axto-museum/) page introduces a project of this site's operator and is not part of the lessons. Digital assets such as NFTs carry risks, and that page is not an invitation to invest.
 
-Pertanyaan tentang disclaimer ini dapat dikirim ke [redaksi@acquisition.my.id](mailto:redaksi@acquisition.my.id).
+Questions about this disclaimer can be sent to [redaksi@acquisition.my.id](mailto:redaksi@acquisition.my.id).

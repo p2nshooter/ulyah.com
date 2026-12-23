@@ -1,32 +1,31 @@
 ---
 title: Disclaimer
-description: Batasan isi KRAYONA: ide seni untuk anak bersifat umum, keselamatan bahan tetap tanggung jawab pendamping, dan informasi museum perlu dicek ulang sebelum berkunjung.
-order: 13
+description: The limits of KRAYONA's content: art ideas for children are general, material safety stays with the supervising adult, and museum details should be rechecked before a visit.
 ---
-KRAYONA menyajikan tulisan tentang apresiasi seni untuk keluarga dan anak: berkunjung ke museum, berkarya di rumah, mengenal karya dan seniman, serta seni Nusantara. Mohon baca catatan berikut sebelum mempraktikkan isi situs ini.
+KRAYONA publishes articles about art appreciation for families and children: museum visits, making art at home, getting to know artworks and artists, and the arts of Indonesia. Please read the following notes before putting anything on this site into practice.
 
-## Informasi umum untuk keluarga
+## General information for families
 
-Tulisan kami bersifat informasi umum. Isinya tidak menggantikan saran dari guru, terapis okupasi, psikolog anak, dokter anak, atau tenaga profesional lain yang mengenal anak Anda secara langsung. Bila Anda khawatir tentang perkembangan motorik, bahasa, atau perilaku anak, konsultasikan dengan tenaga ahli.
+Our articles are general information. They do not replace advice from a teacher, occupational therapist, child psychologist, paediatrician or other professional who knows your child directly. If you are worried about your child's motor, language or behavioural development, consult a specialist.
 
-## Saran usia hanyalah perkiraan
+## Age suggestions are only estimates
 
-Setiap anak tumbuh dengan kecepatannya sendiri. Saran usia yang kami cantumkan hanyalah gambaran umum. Sesuaikan kegiatan dengan minat, kemampuan, dan kebutuhan anak, termasuk anak berkebutuhan khusus yang mungkin memerlukan cara atau alat yang berbeda.
+Every child grows at their own pace. The age suggestions we give are only a general guide. Adapt activities to your child's interests, abilities and needs, including children with special needs who may require different methods or tools.
 
-## Keselamatan bahan dan alat
+## Safety of materials and tools
 
-Pilih krayon, cat, lem, dan tanah liat yang berlabel aman untuk anak. Awasi pemakaian gunting, lem tembak, jarum, dan benda kecil yang dapat tertelan, terutama untuk anak di bawah tiga tahun. Periksa kemungkinan alergi bila memakai bahan makanan atau tanaman dalam kegiatan seni. Keselamatan saat berkegiatan tetap menjadi tanggung jawab pendamping.
+Choose crayons, paints, glues and clay labelled safe for children. Supervise the use of scissors, glue guns, needles and small objects that could be swallowed, especially with children under three. Check for possible allergies when using food or plants in art activities. Safety during activities remains the responsibility of the supervising adult.
 
-## Informasi museum dapat berubah
+## Museum details can change
 
-Jam buka, harga tiket, pameran, dan aturan kunjungan museum atau galeri sering berubah. Kami mencantumkan tanggal peninjauan, tetapi selalu periksa situs resmi atau media sosial resmi pengelola sebelum berangkat.
+Opening hours, ticket prices, exhibitions and visiting rules at museums and galleries change often. We show a review date, but always check the operator's official website or official social media before you set off.
 
-## Tentang karya dan seniman
+## About artworks and artists
 
-Kami berusaha menyampaikan fakta tentang karya dan seniman secara tepat. Bila para ahli memiliki pendapat yang berbeda, kami menyebutkannya. Untuk anak-anak, kami kadang menyederhanakan cerita; penyederhanaan itu tidak dimaksudkan untuk mengubah fakta.
+We try to present facts about artworks and artists accurately. Where experts disagree, we say so. For children we sometimes simplify a story; such simplification is not meant to change the facts.
 
-## Halaman promosi
+## Promotional page
 
-Halaman [Museum AXTO](/museum-axto/) memperkenalkan proyek pengelola situs ini. Halaman itu ditujukan kepada pembaca dewasa, tidak termasuk kegiatan untuk anak, dan bukan ajakan untuk membeli aset digital.
+The [AXTO Museum](/axto-museum/) page introduces a project of this site's operator. It is meant for adult readers, is not one of the children's activities and is not an invitation to buy digital assets.
 
-Pertanyaan tentang disclaimer ini dapat dikirim ke [redaksi@9th.my.id](mailto:redaksi@9th.my.id).
+Questions about this disclaimer can be sent to [redaksi@9th.my.id](mailto:redaksi@9th.my.id).

@@ -69,12 +69,12 @@ function layout(ctx, meta, body, kind = "") {
 ${ctx.head(meta)}
 </head>
 <body class="kv kv--${kind}">
-<a class="kv-skip" href="#isi">Lewati ke konten</a>
+<a class="kv-skip" href="#isi">Skip to content</a>
 <header class="kv-head">
   <div class="kv-head__in">
-    <a class="kv-mark" href="/" aria-label="${esc(site.name)} — beranda">${mark()}<span class="kv-mark__long">${esc(site.expansion)}</span></a>
-    <button class="kv-toggle" type="button" aria-expanded="false" aria-controls="kv-nav" aria-label="Buka menu"><span class="kv-toggle__bars" aria-hidden="true"></span><span class="kv-toggle__word">Menu</span></button>
-    <nav id="kv-nav" class="kv-nav" aria-label="Menu utama">
+    <a class="kv-mark" href="/" aria-label="${esc(site.name)} — home">${mark()}<span class="kv-mark__long">${esc(site.expansion)}</span></a>
+    <button class="kv-toggle" type="button" aria-expanded="false" aria-controls="kv-nav" aria-label="Open menu"><span class="kv-toggle__bars" aria-hidden="true"></span><span class="kv-toggle__word">Menu</span></button>
+    <nav id="kv-nav" class="kv-nav" aria-label="Main menu">
       <ul class="kv-nav__rubrik">${categories.map((c) => `<li><a href="${c.url}" style="--hue:${hue(ctx, c)}">${esc(c.name)}</a></li>`).join("")}</ul>
       <ul class="kv-nav__info">${site.menu.map((m) => `<li><a href="${m.href}"${m.promo ? ' class="kv-nav__promo"' : ""}>${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
@@ -91,16 +91,16 @@ ${body}
       <p>${esc(site.description)}</p>
       <p><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></p>
     </section>
-    <nav aria-label="Rubrik">
-      <p class="kv-foot__title">Rubrik</p>
+    <nav aria-label="Sections">
+      <p class="kv-foot__title">Sections</p>
       <ul>${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("")}</ul>
     </nav>
-    <nav aria-label="Informasi situs">
-      <p class="kv-foot__title">Informasi</p>
+    <nav aria-label="Site information">
+      <p class="kv-foot__title">Information</p>
       <ul>${[...site.menu.filter((m) => !site.legal.some((l) => l.href === m.href)), ...site.legal].map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
   </div>
-  <p class="kv-foot__note">© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)} · <span>Konten edukasi seni untuk umum; hormati hak cipta setiap kreator.</span></p>
+  <p class="kv-foot__note">© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)} · <span>Art education content for a general audience; respect every creator's copyright.</span></p>
 </footer>
 ${ctx.tail()}
 </body>
@@ -114,11 +114,11 @@ const swatch = (ctx, a, extra = "") => `<article class="swatch ${extra}" style="
     <span class="swatch__cat">${icon(a.cat.icon, "swatch__icon")}<span>${ctx.esc(a.cat.name)}</span></span>
     <h3 class="swatch__title">${ctx.esc(a.title)}</h3>
     <p class="swatch__sum">${ctx.esc(a.description)}</p>
-    <span class="swatch__foot"><span>${a.minutes}</span> <span>menit baca</span> <span class="swatch__arrow" aria-hidden="true">→</span></span>
+    <span class="swatch__foot"><span>${a.minutes}</span> <span>min read</span> <span class="swatch__arrow" aria-hidden="true">→</span></span>
   </a>
 </article>`;
 
-const empty = () => `<div class="kv-empty"><p class="kv-empty__title">Artikel pertama sedang disiapkan redaksi.</p><p>Sementara itu, kenali kami dan cara kami menulis.</p><p class="kv-empty__links"><a class="kv-btn kv-btn--ghost" href="/tentang-kami/">Tentang Kami</a> <a class="kv-btn kv-btn--ghost" href="/pedoman-redaksi/">Pedoman Redaksi</a></p></div>`;
+const empty = () => `<div class="kv-empty"><p class="kv-empty__title">Our first articles are being prepared by the editors.</p><p>In the meantime, get to know us and how we write.</p><p class="kv-empty__links"><a class="kv-btn kv-btn--ghost" href="/about/">About Us</a> <a class="kv-btn kv-btn--ghost" href="/editorial-guidelines/">Editorial Guidelines</a></p></div>`;
 
 export function home(ctx) {
   const { site, articles, categories, esc } = ctx;
@@ -127,50 +127,50 @@ export function home(ctx) {
 <section class="kv-hero">
   <div class="kv-hero__text">
     <p class="kv-kicker">Majalah seni &amp; kreativitas</p>
-    <h1 class="kv-hero__title">Berkarya dengan <em>nalar</em>, tekun pada <em>teknik</em></h1>
+    <h1 class="kv-hero__title">Create with <em>reason</em>, stay patient with <em>technique</em></h1>
     <p class="kv-hero__lead">${esc(site.tagline)}.</p>
     <p class="kv-hero__intro">${esc(site.description)}</p>
-    <p class="kv-hero__buttons">${first ? `<a class="kv-btn" href="${first.url}">Mulai membaca</a>` : `<a class="kv-btn" href="${categories[0].url}">Lihat rubrik</a>`}<a class="kv-btn kv-btn--ghost" href="/tentang-kami/">Tentang Kami</a></p>
+    <p class="kv-hero__buttons">${first ? `<a class="kv-btn" href="${first.url}">Start reading</a>` : `<a class="kv-btn" href="${categories[0].url}">See the sections</a>`}<a class="kv-btn kv-btn--ghost" href="/about/">About Us</a></p>
   </div>
   <figure class="kv-hero__art">${studio()}</figure>
 </section>
 
 <section class="kv-picks" aria-labelledby="kv-picks-t">
-  <header class="kv-heading"><p class="kv-kicker">Dari meja redaksi</p><h2 id="kv-picks-t">Pilihan untuk dibaca</h2></header>
+  <header class="kv-heading"><p class="kv-kicker">From the editors' desk</p><h2 id="kv-picks-t">Picks worth reading</h2></header>
   ${first ? `<div class="kv-picks__grid">${swatch(ctx, first, "swatch--wide")}${[second, third].filter(Boolean).map((a) => swatch(ctx, a)).join("")}</div>` : empty()}
 </section>
 
 <section class="kv-rubrik" aria-labelledby="kv-rubrik-t">
-  <header class="kv-heading"><p class="kv-kicker">Enam rubrik</p><h2 id="kv-rubrik-t">Mau belajar apa hari ini?</h2></header>
+  <header class="kv-heading"><p class="kv-kicker">Six sections</p><h2 id="kv-rubrik-t">What would you like to learn today?</h2></header>
   <ul class="kv-rubrik__grid">
     ${categories.map((c) => `<li><a class="kv-chip" href="${c.url}" style="--hue:${hue(ctx, c)}">
       <span class="kv-chip__icon">${icon(c.icon)}</span>
       <span class="kv-chip__name">${esc(c.name)}</span>
       <span class="kv-chip__desc">${esc(c.description)}</span>
-      <span class="kv-chip__count"><span>Artikel:</span> <b>${c.articles.length}</b></span>
+      <span class="kv-chip__count"><span>Articles:</span> <b>${c.articles.length}</b></span>
     </a></li>`).join("\n    ")}
   </ul>
 </section>
 
 ${rest.length ? `<section class="kv-latest" aria-labelledby="kv-latest-t">
-  <header class="kv-heading"><p class="kv-kicker">Baru terbit</p><h2 id="kv-latest-t">Artikel terbaru</h2></header>
+  <header class="kv-heading"><p class="kv-kicker">Just published</p><h2 id="kv-latest-t">Latest articles</h2></header>
   <div class="kv-grid">${rest.slice(0, 12).map((a) => swatch(ctx, a)).join("\n  ")}</div>
 </section>` : ""}
 
 <section class="kv-promise" aria-labelledby="kv-promise-t">
   <div class="kv-promise__in">
-    <h2 id="kv-promise-t">Cara kami menulis</h2>
+    <h2 id="kv-promise-t">How we write</h2>
     <ul>
-      <li><strong>Bisa dipraktikkan.</strong> <span>Setiap panduan berisi langkah yang bisa langsung dicoba dengan alat yang mudah didapat.</span></li>
-      <li><strong>Menghormati kreator.</strong> <span>Kami mencantumkan kredit, menjelaskan lisensi, dan tidak memakai karya orang tanpa izin.</span></li>
-      <li><strong>Diperiksa ulang.</strong> <span>Fakta dan istilah teknis dicek ke sumber resmi, lalu diperbarui bila ada perubahan.</span></li>
+      <li><strong>Practical.</strong> <span>Every guide has steps you can try straight away with tools that are easy to find.</span></li>
+      <li><strong>Respect for creators.</strong> <span>We give credit, explain licences and never use other people's work without permission.</span></li>
+      <li><strong>Checked twice.</strong> <span>Facts and technical terms are checked against official sources and updated when things change.</span></li>
     </ul>
-    <p><a class="kv-btn kv-btn--light" href="/pedoman-redaksi/">Baca pedoman redaksi</a></p>
+    <p><a class="kv-btn kv-btn--light" href="/editorial-guidelines/">Read our editorial guidelines</a></p>
   </div>
 </section>
 
 ${articles.length ? `<section class="kv-archive" aria-labelledby="kv-archive-t">
-  <header class="kv-heading"><p class="kv-kicker">Seluruh pustaka</p><h2 id="kv-archive-t">Semua artikel per rubrik</h2></header>
+  <header class="kv-heading"><p class="kv-kicker">The whole library</p><h2 id="kv-archive-t">All articles by section</h2></header>
   <div class="kv-archive__cols">
     ${categories.filter((c) => c.articles.length).map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3><ol>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ol></section>`).join("\n    ")}
   </div>
@@ -182,11 +182,11 @@ export function category(ctx, c) {
   const { esc, site } = ctx;
   const body = `
 <header class="kv-cathead" style="--hue:${hue(ctx, c)}">
-  <nav class="kv-crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
+  <nav class="kv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
   <span class="kv-cathead__icon">${icon(c.icon)}</span>
   <h1>${esc(c.name)}</h1>
   <p class="kv-cathead__desc">${esc(c.description)}</p>
-  <p class="kv-cathead__count"><span>Artikel:</span> <b>${c.articles.length}</b></p>
+  <p class="kv-cathead__count"><span>Articles:</span> <b>${c.articles.length}</b></p>
 </header>
 <section class="kv-latest kv-latest--cat">
   ${c.articles.length ? `<div class="kv-grid">${c.articles.map((a) => swatch(ctx, a)).join("\n  ")}</div>` : empty()}
@@ -194,10 +194,10 @@ export function category(ctx, c) {
   return layout(
     ctx,
     {
-      title: `${c.name}: panduan seni dan kreativitas`,
+      title: `${c.name}: art and creativity guides`,
       description: c.description,
       path: c.url,
-      jsonld: [ctx.crumbs([{ name: "Beranda", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
+      jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
     },
     body,
     "cat"
@@ -210,21 +210,21 @@ export function article(ctx, a) {
   const body = `
 <article class="kv-story" style="--hue:${hue(ctx, a.cat)}">
   <header class="kv-story__head">
-    <nav class="kv-crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
+    <nav class="kv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
     <h1 class="kv-story__title">${esc(a.title)}</h1>
     <p class="kv-story__lead">${esc(a.description)}</p>
-    <p class="kv-story__meta"><span>Oleh</span> <a href="/tentang-kami/">${esc(site.author)}</a> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Diperbarui</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <span>${a.minutes}</span> <span>menit baca</span></p>
+    <p class="kv-story__meta"><span>By</span> <a href="/about/">${esc(site.author)}</a> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Updated</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <span>${a.minutes}</span> <span>min read</span></p>
   </header>
   <div class="kv-story__body">
-    ${toc.length > 2 ? `<nav class="kv-toc" aria-label="Isi artikel"><p class="kv-toc__title">Isi artikel</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
+    ${toc.length > 2 ? `<nav class="kv-toc" aria-label="In this article"><p class="kv-toc__title">In this article</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
     <div class="kv-prose">
 ${a.html}
-      <aside class="kv-note"><p><strong>Catatan redaksi.</strong> <span>Hasil setiap teknik bergantung pada alat, bahan, dan latihan. Bila memakai karya, foto, atau font milik orang lain, periksa lisensinya dan cantumkan kredit.</span></p></aside>
+      <aside class="kv-note"><p><strong>Editor's note.</strong> <span>Results depend on your tools, materials and practice. If you use someone else's artwork, photo or font, check its licence and give credit.</span></p></aside>
     </div>
   </div>
 </article>
 ${a.related.length ? `<section class="kv-latest kv-latest--next" aria-labelledby="kv-next-t">
-  <header class="kv-heading"><p class="kv-kicker">Lanjut berkarya</p><h2 id="kv-next-t">Bacaan terkait</h2></header>
+  <header class="kv-heading"><p class="kv-kicker">Keep creating</p><h2 id="kv-next-t">Related reading</h2></header>
   <div class="kv-grid">${a.related.map((r) => swatch(ctx, r)).join("")}</div>
 </section>` : ""}`;
   return layout(
@@ -235,7 +235,7 @@ ${a.related.length ? `<section class="kv-latest kv-latest--next" aria-labelledby
       path: a.url,
       type: "article",
       jsonld: [
-        ctx.crumbs([{ name: "Beranda", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
+        ctx.crumbs([{ name: "Home", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
         {
           "@type": "Article",
           headline: a.title,
@@ -245,7 +245,7 @@ ${a.related.length ? `<section class="kv-latest kv-latest--next" aria-labelledby
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },
@@ -261,24 +261,24 @@ export function page(ctx, p) {
   const body = `
 <article class="kv-story kv-story--page">
   <header class="kv-story__head">
-    <nav class="kv-crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
+    <nav class="kv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
     <h1 class="kv-story__title">${esc(p.title)}</h1>
-    ${p.updated ? `<p class="kv-story__meta"><span>Terakhir ditinjau</span> <time datetime="${p.updated}">${ctx.fmtDate(p.updated)}</time></p>` : ""}
+    ${p.updated ? `<p class="kv-story__meta"><span>Last reviewed</span> <time datetime="${p.updated}">${ctx.fmtDate(p.updated)}</time></p>` : ""}
   </header>
   <div class="kv-story__body kv-story__body--single"><div class="kv-prose">
 ${p.html}
   </div></div>
 </article>`;
-  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Beranda", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
+  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
 }
 
 export function notFound(ctx) {
   const body = `
 <section class="kv-lost">
   <p class="kv-lost__code">404</p>
-  <h1>Kanvas ini masih kosong</h1>
-  <p>Halaman yang Anda cari tidak ada di NFTS. Mungkin salah satu rubrik ini membantu:</p>
+  <h1>This canvas is still blank</h1>
+  <p>The page you are looking for is not on NFTS. One of these sections may help:</p>
   <ul class="kv-rubrik__grid">${ctx.categories.map((c) => `<li><a class="kv-chip" href="${c.url}" style="--hue:${hue(ctx, c)}"><span class="kv-chip__icon">${icon(c.icon)}</span><span class="kv-chip__name">${ctx.esc(c.name)}</span></a></li>`).join("")}</ul>
 </section>`;
-  return layout(ctx, { title: "Halaman tidak ditemukan", description: "Halaman yang Anda cari tidak ada di NFTS. Kembali ke beranda atau pilih salah satu rubrik seni dan kreativitas.", path: "/404.html", noindex: true }, body, "lost");
+  return layout(ctx, { title: "Page not found", description: "The page you are looking for is not on NFTS. Go back to the home page or choose one of the art and creativity sections.", path: "/404.html", noindex: true }, body, "lost");
 }

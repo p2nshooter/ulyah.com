@@ -8,62 +8,62 @@
 
 /** Every Indonesian word the theme prints, with its English twin (theme/en.json is generated from this list). */
 export const UI = [
-  ["Lewati ke konten", "Skip to content"],
-  ["Beranda", "Home"],
-  ["Navigasi utama", "Main navigation"],
-  ["Buka navigasi", "Open navigation"],
-  ["Jelajahi", "Browse"],
-  ["Rak koleksi", "Collection shelves"],
-  ["Seputar KOLEKTA", "About KOLEKTA"],
-  ["Remah roti", "Breadcrumb"],
-  ["Katalog untuk para pencinta benda lama", "A catalogue for lovers of old things"],
-  ["Setiap benda menyimpan cerita. Kami membantu Anda membacanya.", "Every object holds a story. We help you read it."],
-  ["Buka katalog", "Open the catalogue"],
-  ["Tentang redaksi", "About the editors"],
-  ["Enam rak pembahasan", "Six shelves of topics"],
-  ["Pilih rak yang ingin Anda telusuri", "Choose the shelf you want to explore"],
-  ["Katalog terbaru", "Latest in the catalogue"],
-  ["Ulasan yang baru masuk lemari", "Notes just added to the cabinet"],
-  ["Artikel pertama sedang disiapkan redaksi.", "The editors are preparing the first articles."],
-  ["Setiap ulasan kami tulis dan periksa dengan teliti, jadi katalog ini akan terisi bertahap. Sementara itu, Anda dapat membaca cara kerja kami di halaman Pedoman Redaksi.", "We write and check every note with care, so this catalogue will fill up step by step. Meanwhile, you can read how we work on our Editorial Guidelines page."],
-  ["Rak ini masih kosong.", "This shelf is still empty."],
-  ["Ulasan untuk topik ini sedang ditulis dan akan dipajang di sini begitu terbit.", "Notes on this topic are being written and will be displayed here as soon as they are published."],
-  ["Catatan kolektor", "A collector's note"],
-  ["Lima hal yang perlu diperiksa sebelum menawar", "Five things to check before you bid"],
-  ["Kondisi", "Condition"],
-  ["Lihat benda secara langsung atau minta foto detail: retak, tambalan, bagian yang diganti, dan bekas perbaikan.", "See the object in person or ask for detailed photos: cracks, repairs, replaced parts and signs of restoration."],
-  ["Asal-usul", "Provenance"],
-  ["Tanyakan riwayat kepemilikan dan dokumen pendukungnya. Benda tanpa cerita yang dapat diperiksa patut dicermati lebih hati-hati.", "Ask about the ownership history and supporting documents. An object with no story that can be checked deserves a closer look."],
-  ["Biaya tambahan", "Extra costs"],
-  ["Harga palu belum tentu harga akhir. Periksa premi pembeli, pajak, biaya pengiriman, dan biaya administrasi.", "The hammer price is not always the final price. Check the buyer's premium, taxes, shipping and administration fees."],
-  ["Syarat lelang", "Auction terms"],
-  ["Baca aturan penyelenggara: uang jaminan, batas waktu pelunasan, dan apakah benda dijual apa adanya.", "Read the organiser's rules: the deposit, the payment deadline and whether objects are sold as seen."],
-  ["Batas pribadi", "Your own limit"],
-  ["Tentukan harga tertinggi sebelum lelang dimulai dan patuhi, agar suasana ruang lelang tidak mengambil keputusan untuk Anda.", "Set your highest price before the auction starts and stick to it, so the atmosphere in the room does not decide for you."],
-  ["Lemari lengkap", "The complete cabinet"],
-  ["Semua ulasan, rak demi rak", "Every note, shelf by shelf"],
+  ["Skip to content", "Skip to content"],
+  ["Home", "Home"],
+  ["Main navigation", "Main navigation"],
+  ["Open navigation", "Open navigation"],
+  ["Browse", "Browse"],
+  ["Collection shelves", "Collection shelves"],
+  ["About KOLEKTA", "About KOLEKTA"],
+  ["Breadcrumb", "Breadcrumb"],
+  ["A catalogue for lovers of old things", "A catalogue for lovers of old things"],
+  ["Every object holds a story. We help you read it.", "Every object holds a story. We help you read it."],
+  ["Open the catalogue", "Open the catalogue"],
+  ["About the editors", "About the editors"],
+  ["Six shelves of topics", "Six shelves of topics"],
+  ["Choose the shelf you want to explore", "Choose the shelf you want to explore"],
+  ["Latest in the catalogue", "Latest in the catalogue"],
+  ["Notes just added to the cabinet", "Notes just added to the cabinet"],
+  ["The editors are preparing the first articles.", "The editors are preparing the first articles."],
+  ["We write and check every note with care, so this catalogue will fill up step by step. Meanwhile, you can read how we work on our Editorial Guidelines page.", "We write and check every note with care, so this catalogue will fill up step by step. Meanwhile, you can read how we work on our Editorial Guidelines page."],
+  ["This shelf is still empty.", "This shelf is still empty."],
+  ["Notes on this topic are being written and will be displayed here as soon as they are published.", "Notes on this topic are being written and will be displayed here as soon as they are published."],
+  ["A collector's note", "A collector's note"],
+  ["Five things to check before you bid", "Five things to check before you bid"],
+  ["Condition", "Condition"],
+  ["See the object in person or ask for detailed photos: cracks, repairs, replaced parts and signs of restoration.", "See the object in person or ask for detailed photos: cracks, repairs, replaced parts and signs of restoration."],
+  ["Provenance", "Provenance"],
+  ["Ask about the ownership history and supporting documents. An object with no story that can be checked deserves a closer look.", "Ask about the ownership history and supporting documents. An object with no story that can be checked deserves a closer look."],
+  ["Extra costs", "Extra costs"],
+  ["The hammer price is not always the final price. Check the buyer's premium, taxes, shipping and administration fees.", "The hammer price is not always the final price. Check the buyer's premium, taxes, shipping and administration fees."],
+  ["Auction terms", "Auction terms"],
+  ["Read the organiser's rules: the deposit, the payment deadline and whether objects are sold as seen.", "Read the organiser's rules: the deposit, the payment deadline and whether objects are sold as seen."],
+  ["Your own limit", "Your own limit"],
+  ["Set your highest price before the auction starts and stick to it, so the atmosphere in the room does not decide for you.", "Set your highest price before the auction starts and stick to it, so the atmosphere in the room does not decide for you."],
+  ["The complete cabinet", "The complete cabinet"],
+  ["Every note, shelf by shelf", "Every note, shelf by shelf"],
   ["ulasan", "notes"],
   ["Lot", "Lot"],
-  ["Kartu katalog", "Catalogue card"],
-  ["Rak", "Shelf"],
-  ["Terbit", "Published"],
-  ["Diperbarui", "Updated"],
-  ["Waktu baca", "Reading time"],
-  ["Penulis", "Author"],
-  ["Daftar isi", "Contents"],
-  ["Terakhir ditinjau", "Last reviewed"],
-  ["Catatan redaksi.", "Editor's note."],
-  ["KOLEKTA menyajikan informasi umum tentang benda koleksi dan lelang. Tulisan ini bukan penilaian harga, bukan sertifikat keaslian, dan bukan nasihat investasi. Untuk benda bernilai tinggi, mintalah pendapat penilai atau ahli yang berwenang dan bacalah syarat lelang secara lengkap.", "KOLEKTA provides general information about collectable objects and auctions. This note is not a valuation, not a certificate of authenticity and not investment advice. For valuable objects, ask an authorised appraiser or expert and read the auction terms in full."],
-  ["Dari lemari yang sama", "From the same cabinet"],
-  ["Ulasan lain yang layak dibaca", "Other notes worth reading"],
-  ["panduan kolektor", "a collector's guide"],
-  ["Halaman tidak ditemukan", "Page not found"],
-  ["Lot ini sudah tidak ada di lemari", "This lot is no longer in the cabinet"],
-  ["Halaman yang Anda cari tidak tersedia atau sudah dipindahkan. Silakan telusuri salah satu rak berikut:", "The page you are looking for is not available or has moved. Please browse one of these shelves:"],
-  ["Halaman yang Anda cari tidak ada di KOLEKTA.", "The page you were looking for is not on KOLEKTA."],
-  ["Informasi umum tentang benda koleksi dan lelang, bukan nasihat profesional, penilaian harga, atau nasihat investasi.", "General information about collectables and auctions, not professional advice, a valuation or investment advice."],
+  ["Catalogue card", "Catalogue card"],
+  ["Shelf", "Shelf"],
+  ["Published", "Published"],
+  ["Updated", "Updated"],
+  ["Reading time", "Reading time"],
+  ["Author", "Author"],
+  ["Contents", "Contents"],
+  ["Last reviewed", "Last reviewed"],
+  ["Editor's note.", "Editor's note."],
+  ["KOLEKTA provides general information about collectable objects and auctions. This note is not a valuation, not a certificate of authenticity and not investment advice. For valuable objects, ask an authorised appraiser or expert and read the auction terms in full.", "KOLEKTA provides general information about collectable objects and auctions. This note is not a valuation, not a certificate of authenticity and not investment advice. For valuable objects, ask an authorised appraiser or expert and read the auction terms in full."],
+  ["From the same cabinet", "From the same cabinet"],
+  ["Other notes worth reading", "Other notes worth reading"],
+  ["a collector's guide", "a collector's guide"],
+  ["Page not found", "Page not found"],
+  ["This lot is no longer in the cabinet", "This lot is no longer in the cabinet"],
+  ["The page you are looking for is not available or has moved. Please browse one of these shelves:", "The page you are looking for is not available or has moved. Please browse one of these shelves:"],
+  ["The page you were looking for is not on KOLEKTA.", "The page you were looking for is not on KOLEKTA."],
+  ["General information about collectables and auctions, not professional advice, a valuation or investment advice.", "General information about collectables and auctions, not professional advice, a valuation or investment advice."],
 ];
-/** Counted words ("3 ulasan", "7 menit baca"): English singular and plural, written to en.json as patterns. */
+/** Counted words ("3 notes", "7 min read"): English singular and plural, written to en.json as patterns. */
 export const COUNT = { "menit baca": ["min read", "min read"], "menit": ["min", "min"], ulasan: ["note", "notes"] };
 const T = new Set(UI.map(([id]) => id));
 const t = (s) => {
@@ -160,18 +160,18 @@ function layout(ctx, meta, body, kind = "") {
 ${ctx.head(meta)}
 </head>
 <body class="vit vit--${kind}">
-<a class="vit-skip" href="#konten">${t("Lewati ke konten")}</a>
+<a class="vit-skip" href="#konten">${t("Skip to content")}</a>
 <header class="vit-mast">
   <div class="vit-mast__in">
-    <a class="vit-brand" href="/" aria-label="${esc(site.name)} — ${t("Beranda")}">
+    <a class="vit-brand" href="/" aria-label="${esc(site.name)} — ${t("Home")}">
       <svg class="vit-brand__seal" viewBox="0 0 52 52" width="46" height="46" aria-hidden="true" focusable="false"><circle cx="26" cy="26" r="24" fill="#5a1a22" stroke="#c39143" stroke-width="2.5"/><circle cx="26" cy="26" r="18" fill="none" stroke="#e0b867" stroke-width="1" stroke-dasharray="2 2.5"/><path d="M19 15v22M19 26l11-11M22 24l9 13" stroke="#f3d58e" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
       <span class="vit-brand__words"><span class="vit-brand__name">${esc(site.name)}</span><span class="vit-brand__sub">${esc(site.expansion)}</span></span>
     </a>
-    <button class="vit-menu" type="button" aria-expanded="false" aria-controls="vit-nav" aria-label="${t("Buka navigasi")}"><span aria-hidden="true" class="vit-menu__icon"></span><span class="vit-menu__word">${t("Jelajahi")}</span></button>
+    <button class="vit-menu" type="button" aria-expanded="false" aria-controls="vit-nav" aria-label="${t("Open navigation")}"><span aria-hidden="true" class="vit-menu__icon"></span><span class="vit-menu__word">${t("Browse")}</span></button>
   </div>
-  <nav id="vit-nav" class="vit-nav" aria-label="${t("Navigasi utama")}">
+  <nav id="vit-nav" class="vit-nav" aria-label="${t("Main navigation")}">
     <ul>
-      <li><a href="/">${t("Beranda")}</a></li>
+      <li><a href="/">${t("Home")}</a></li>
       ${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("\n      ")}
       ${site.menu.map((m) => `<li class="vit-nav__aside"><a href="${m.href}">${esc(m.label)}</a></li>`).join("\n      ")}
     </ul>
@@ -187,18 +187,18 @@ ${body}
       <p class="vit-foot__sub">${esc(site.expansion)}</p>
       <p>${esc(site.description)}</p>
     </section>
-    <nav aria-label="${t("Rak koleksi")}">
-      <p class="vit-foot__title">${t("Rak koleksi")}</p>
+    <nav aria-label="${t("Collection shelves")}">
+      <p class="vit-foot__title">${t("Collection shelves")}</p>
       <ul>${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("")}</ul>
     </nav>
-    <nav aria-label="${t("Seputar KOLEKTA")}">
-      <p class="vit-foot__title">${t("Seputar KOLEKTA")}</p>
+    <nav aria-label="${t("About KOLEKTA")}">
+      <p class="vit-foot__title">${t("About KOLEKTA")}</p>
       <ul>${footLinks.map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
   </div>
   <div class="vit-foot__base">
     <p>© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)}</p>
-    <p>${t("Informasi umum tentang benda koleksi dan lelang, bukan nasihat profesional, penilaian harga, atau nasihat investasi.")}</p>
+    <p>${t("General information about collectables and auctions, not professional advice, a valuation or investment advice.")}</p>
   </div>
 </footer>
 ${ctx.tail()}
@@ -207,7 +207,7 @@ ${ctx.tail()}
 }
 
 const crumbs = (ctx, items) =>
-  `<nav class="vit-crumbs" aria-label="${t("Remah roti")}"><ol>${items
+  `<nav class="vit-crumbs" aria-label="${t("Breadcrumb")}"><ol>${items
     .map((it, i) => (i === items.length - 1 || !it.href ? `<li><span aria-current="page">${ctx.esc(it.name)}</span></li>` : `<li><a href="${it.href}">${ctx.esc(it.name)}</a></li>`))
     .join("")}</ol></nav>`;
 
@@ -231,28 +231,28 @@ const emptyCase = (title, text) => `<div class="vit-empty" role="status">
 export function home(ctx) {
   const { site, articles, categories, esc } = ctx;
   const checks = [
-    ["Kondisi", "Lihat benda secara langsung atau minta foto detail: retak, tambalan, bagian yang diganti, dan bekas perbaikan."],
-    ["Asal-usul", "Tanyakan riwayat kepemilikan dan dokumen pendukungnya. Benda tanpa cerita yang dapat diperiksa patut dicermati lebih hati-hati."],
-    ["Biaya tambahan", "Harga palu belum tentu harga akhir. Periksa premi pembeli, pajak, biaya pengiriman, dan biaya administrasi."],
-    ["Syarat lelang", "Baca aturan penyelenggara: uang jaminan, batas waktu pelunasan, dan apakah benda dijual apa adanya."],
-    ["Batas pribadi", "Tentukan harga tertinggi sebelum lelang dimulai dan patuhi, agar suasana ruang lelang tidak mengambil keputusan untuk Anda."],
+    ["Condition", "See the object in person or ask for detailed photos: cracks, repairs, replaced parts and signs of restoration."],
+    ["Provenance", "Ask about the ownership history and supporting documents. An object with no story that can be checked deserves a closer look."],
+    ["Extra costs", "The hammer price is not always the final price. Check the buyer's premium, taxes, shipping and administration fees."],
+    ["Auction terms", "Read the organiser's rules: the deposit, the payment deadline and whether objects are sold as seen."],
+    ["Your own limit", "Set your highest price before the auction starts and stick to it, so the atmosphere in the room does not decide for you."],
   ];
   const body = `
 <section class="vit-hero">
   <div class="vit-hero__in">
     <figure class="vit-hero__art">${vitrine()}</figure>
     <div class="vit-hero__text">
-      <p class="vit-eyebrow">${t("Katalog untuk para pencinta benda lama")}</p>
-      <h1 class="vit-hero__title">${t("Setiap benda menyimpan cerita. Kami membantu Anda membacanya.")}</h1>
+      <p class="vit-eyebrow">${t("A catalogue for lovers of old things")}</p>
+      <h1 class="vit-hero__title">${t("Every object holds a story. We help you read it.")}</h1>
       <p class="vit-hero__lead">${esc(site.tagline)}.</p>
       <p class="vit-hero__desc">${esc(site.description)}</p>
-      <p class="vit-hero__actions">${articles[0] ? `<a class="vit-btn" href="${articles[0].url}">${t("Buka katalog")}</a>` : ""}<a class="vit-btn vit-btn--ghost" href="/tentang-kami/">${t("Tentang redaksi")}</a></p>
+      <p class="vit-hero__actions">${articles[0] ? `<a class="vit-btn" href="${articles[0].url}">${t("Open the catalogue")}</a>` : ""}<a class="vit-btn vit-btn--ghost" href="/about/">${t("About the editors")}</a></p>
     </div>
   </div>
 </section>
 
 <section class="vit-shelves" aria-labelledby="vit-shelves-t">
-  <header class="vit-title"><p class="vit-eyebrow">${t("Enam rak pembahasan")}</p><h2 id="vit-shelves-t">${t("Pilih rak yang ingin Anda telusuri")}</h2></header>
+  <header class="vit-title"><p class="vit-eyebrow">${t("Six shelves of topics")}</p><h2 id="vit-shelves-t">${t("Choose the shelf you want to explore")}</h2></header>
   <ol class="vit-shelves__list">
     ${categories.map((c, i) => `<li><a class="shelf" href="${c.url}">
       <span class="shelf__num" aria-hidden="true">${["I", "II", "III", "IV", "V", "VI"][i] || i + 1}</span>
@@ -265,13 +265,13 @@ export function home(ctx) {
 </section>
 
 <section class="vit-lots" aria-labelledby="vit-lots-t">
-  <header class="vit-title"><p class="vit-eyebrow">${t("Katalog terbaru")}</p><h2 id="vit-lots-t">${t("Ulasan yang baru masuk lemari")}</h2></header>
-  ${articles.length ? `<div class="vit-lots__grid">${articles.slice(0, 9).map((a, i) => lot(ctx, a, articles.length - i, i === 0 ? "lot--lead" : "")).join("\n  ")}</div>` : emptyCase(t("Artikel pertama sedang disiapkan redaksi."), t("Setiap ulasan kami tulis dan periksa dengan teliti, jadi katalog ini akan terisi bertahap. Sementara itu, Anda dapat membaca cara kerja kami di halaman Pedoman Redaksi."))}
+  <header class="vit-title"><p class="vit-eyebrow">${t("Latest in the catalogue")}</p><h2 id="vit-lots-t">${t("Notes just added to the cabinet")}</h2></header>
+  ${articles.length ? `<div class="vit-lots__grid">${articles.slice(0, 9).map((a, i) => lot(ctx, a, articles.length - i, i === 0 ? "lot--lead" : "")).join("\n  ")}</div>` : emptyCase(t("The editors are preparing the first articles."), t("We write and check every note with care, so this catalogue will fill up step by step. Meanwhile, you can read how we work on our Editorial Guidelines page."))}
 </section>
 
 <section class="vit-note" aria-labelledby="vit-note-t">
   <div class="vit-note__card">
-    <header><p class="vit-eyebrow">${t("Catatan kolektor")}</p><h2 id="vit-note-t">${t("Lima hal yang perlu diperiksa sebelum menawar")}</h2></header>
+    <header><p class="vit-eyebrow">${t("A collector's note")}</p><h2 id="vit-note-t">${t("Five things to check before you bid")}</h2></header>
     <ol class="vit-note__list">
       ${checks.map(([h, p]) => `<li><h3>${t(h)}</h3><p>${t(p)}</p></li>`).join("\n      ")}
     </ol>
@@ -279,7 +279,7 @@ export function home(ctx) {
 </section>
 
 ${articles.length ? `<section class="vit-index" aria-labelledby="vit-index-t">
-  <header class="vit-title"><p class="vit-eyebrow">${t("Lemari lengkap")}</p><h2 id="vit-index-t">${t("Semua ulasan, rak demi rak")}</h2></header>
+  <header class="vit-title"><p class="vit-eyebrow">${t("The complete cabinet")}</p><h2 id="vit-index-t">${t("Every note, shelf by shelf")}</h2></header>
   <div class="vit-index__cols">
     ${categories.filter((c) => c.articles.length).map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3><ul>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ul></section>`).join("\n    ")}
   </div>
@@ -291,21 +291,21 @@ export function category(ctx, c) {
   const { esc, site } = ctx;
   const body = `
 <header class="vit-shelfhead">
-  ${crumbs(ctx, [{ name: t("Beranda"), href: "/" }, { name: c.name }])}
+  ${crumbs(ctx, [{ name: t("Home"), href: "/" }, { name: c.name }])}
   <div class="vit-shelfhead__row"><span class="vit-shelfhead__icon">${icon(c.icon)}</span><h1>${esc(c.name)}</h1></div>
   <p class="vit-shelfhead__lead">${esc(c.description)}</p>
   <p class="vit-shelfhead__count">${c.articles.length} ${t("ulasan")}</p>
 </header>
 <section class="vit-lots vit-lots--shelf">
-  ${c.articles.length ? `<div class="vit-lots__grid">${c.articles.map((a, i) => lot(ctx, a, c.articles.length - i)).join("\n  ")}</div>` : emptyCase(t("Rak ini masih kosong."), t("Ulasan untuk topik ini sedang ditulis dan akan dipajang di sini begitu terbit."))}
+  ${c.articles.length ? `<div class="vit-lots__grid">${c.articles.map((a, i) => lot(ctx, a, c.articles.length - i)).join("\n  ")}</div>` : emptyCase(t("This shelf is still empty."), t("Notes on this topic are being written and will be displayed here as soon as they are published."))}
 </section>`;
   return layout(
     ctx,
     {
-      title: `${c.name}: ${t("panduan kolektor")}`,
+      title: `${c.name}: ${t("a collector's guide")}`,
       description: c.description,
       path: c.url,
-      jsonld: [ctx.crumbs([{ name: t("Beranda"), path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
+      jsonld: [ctx.crumbs([{ name: t("Home"), path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
     },
     body,
     "shelf"
@@ -318,30 +318,30 @@ export function article(ctx, a) {
   const body = `
 <article class="vit-entry">
   <header class="vit-entry__head">
-    ${crumbs(ctx, [{ name: t("Beranda"), href: "/" }, { name: a.cat.name, href: a.cat.url }, { name: a.title }])}
+    ${crumbs(ctx, [{ name: t("Home"), href: "/" }, { name: a.cat.name, href: a.cat.url }, { name: a.title }])}
     <h1 class="vit-entry__title">${esc(a.title)}</h1>
     <p class="vit-entry__lead">${esc(a.description)}</p>
   </header>
   <div class="vit-entry__grid">
-    <aside class="vit-card" aria-label="${t("Kartu katalog")}">
-      <p class="vit-card__title">${t("Kartu katalog")}</p>
+    <aside class="vit-card" aria-label="${t("Catalogue card")}">
+      <p class="vit-card__title">${t("Catalogue card")}</p>
       <dl>
-        <div><dt>${t("Rak")}</dt><dd><a href="${a.cat.url}">${esc(a.cat.name)}</a></dd></div>
-        <div><dt>${t("Terbit")}</dt><dd><time datetime="${a.date}">${a.dateLabel}</time></dd></div>
-        ${a.updated !== a.date ? `<div><dt>${t("Diperbarui")}</dt><dd><time datetime="${a.updated}">${a.updatedLabel}</time></dd></div>` : ""}
-        <div><dt>${t("Waktu baca")}</dt><dd>${a.minutes} menit</dd></div>
-        <div><dt>${t("Penulis")}</dt><dd>${esc(site.author)}</dd></div>
+        <div><dt>${t("Shelf")}</dt><dd><a href="${a.cat.url}">${esc(a.cat.name)}</a></dd></div>
+        <div><dt>${t("Published")}</dt><dd><time datetime="${a.date}">${a.dateLabel}</time></dd></div>
+        ${a.updated !== a.date ? `<div><dt>${t("Updated")}</dt><dd><time datetime="${a.updated}">${a.updatedLabel}</time></dd></div>` : ""}
+        <div><dt>${t("Reading time")}</dt><dd>${a.minutes} menit</dd></div>
+        <div><dt>${t("Author")}</dt><dd>${esc(site.author)}</dd></div>
       </dl>
-      ${toc.length > 2 ? `<nav class="vit-toc" aria-label="${t("Daftar isi")}"><p class="vit-card__title">${t("Daftar isi")}</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
+      ${toc.length > 2 ? `<nav class="vit-toc" aria-label="${t("Contents")}"><p class="vit-card__title">${t("Contents")}</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
     </aside>
     <div class="vit-prose">
 ${a.html}
-      <aside class="vit-caution"><p><strong>${t("Catatan redaksi.")}</strong> ${t("KOLEKTA menyajikan informasi umum tentang benda koleksi dan lelang. Tulisan ini bukan penilaian harga, bukan sertifikat keaslian, dan bukan nasihat investasi. Untuk benda bernilai tinggi, mintalah pendapat penilai atau ahli yang berwenang dan bacalah syarat lelang secara lengkap.")}</p></aside>
+      <aside class="vit-caution"><p><strong>${t("Editor's note.")}</strong> ${t("KOLEKTA provides general information about collectable objects and auctions. This note is not a valuation, not a certificate of authenticity and not investment advice. For valuable objects, ask an authorised appraiser or expert and read the auction terms in full.")}</p></aside>
     </div>
   </div>
 </article>
 ${a.related.length ? `<section class="vit-lots vit-lots--more" aria-labelledby="vit-more-t">
-  <header class="vit-title"><p class="vit-eyebrow">${t("Dari lemari yang sama")}</p><h2 id="vit-more-t">${t("Ulasan lain yang layak dibaca")}</h2></header>
+  <header class="vit-title"><p class="vit-eyebrow">${t("From the same cabinet")}</p><h2 id="vit-more-t">${t("Other notes worth reading")}</h2></header>
   <div class="vit-lots__grid">${a.related.map((r, i) => lot(ctx, r, i + 1)).join("")}</div>
 </section>` : ""}`;
   return layout(
@@ -352,7 +352,7 @@ ${a.related.length ? `<section class="vit-lots vit-lots--more" aria-labelledby="
       path: a.url,
       type: "article",
       jsonld: [
-        ctx.crumbs([{ name: t("Beranda"), path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
+        ctx.crumbs([{ name: t("Home"), path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
         {
           "@type": "Article",
           headline: a.title,
@@ -362,7 +362,7 @@ ${a.related.length ? `<section class="vit-lots vit-lots--more" aria-labelledby="
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },
@@ -378,25 +378,25 @@ export function page(ctx, p) {
   const body = `
 <article class="vit-entry vit-entry--page">
   <header class="vit-entry__head">
-    ${crumbs(ctx, [{ name: t("Beranda"), href: "/" }, { name: p.title }])}
+    ${crumbs(ctx, [{ name: t("Home"), href: "/" }, { name: p.title }])}
     <h1 class="vit-entry__title">${esc(p.title)}</h1>
     ${p.description ? `<p class="vit-entry__lead">${esc(p.description)}</p>` : ""}
-    ${p.updated ? `<p class="vit-entry__meta"><span>${t("Terakhir ditinjau")}</span> <time datetime="${p.updated}">${ctx.fmtDate(p.updated)}</time></p>` : ""}
+    ${p.updated ? `<p class="vit-entry__meta"><span>${t("Last reviewed")}</span> <time datetime="${p.updated}">${ctx.fmtDate(p.updated)}</time></p>` : ""}
   </header>
   <div class="vit-entry__grid vit-entry__grid--single"><div class="vit-prose">
 ${p.html}
   </div></div>
 </article>`;
-  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: t("Beranda"), path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
+  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: t("Home"), path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
 }
 
 export function notFound(ctx) {
   const body = `
 <section class="vit-lost">
   <p class="vit-lost__code" aria-hidden="true">404</p>
-  <h1>${t("Lot ini sudah tidak ada di lemari")}</h1>
-  <p>${t("Halaman yang Anda cari tidak tersedia atau sudah dipindahkan. Silakan telusuri salah satu rak berikut:")}</p>
+  <h1>${t("This lot is no longer in the cabinet")}</h1>
+  <p>${t("The page you are looking for is not available or has moved. Please browse one of these shelves:")}</p>
   <ol class="vit-shelves__list">${ctx.categories.map((c) => `<li><a class="shelf" href="${c.url}"><span class="shelf__icon">${icon(c.icon)}</span><span class="shelf__name">${ctx.esc(c.name)}</span></a></li>`).join("")}</ol>
 </section>`;
-  return layout(ctx, { title: t("Halaman tidak ditemukan"), description: t("Halaman yang Anda cari tidak ada di KOLEKTA."), path: "/404.html", noindex: true }, body, "lost");
+  return layout(ctx, { title: t("Page not found"), description: t("The page you were looking for is not on KOLEKTA."), path: "/404.html", noindex: true }, body, "lost");
 }

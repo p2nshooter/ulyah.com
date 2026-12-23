@@ -1,32 +1,31 @@
 ---
 title: Disclaimer
-description: Batasan informasi di NASKARA tentang naskah, aksara, dan perawatan buku, serta mengapa koleksi yang rapuh atau bernilai sebaiknya ditangani konservator profesional.
-order: 13
+description: The limits of the information on NASKARA about manuscripts, scripts and book care, and why fragile or valuable collections belong with a professional conservator.
 ---
-NASKARA menyajikan tulisan tentang naskah kuno, aksara, sejarah buku, perpustakaan, perawatan buku, dan budaya baca untuk tujuan informasi umum dan pendidikan. Mohon baca catatan berikut sebelum menggunakan informasi dari situs ini.
+NASKARA publishes writing about old manuscripts, scripts, the history of books, libraries, book care and reading culture for general information and education. Please read the following notes before using information from this site.
 
-## Informasi umum, bukan nasihat profesional
+## General information, not professional advice
 
-Tulisan kami tidak menggantikan pendapat ahli yang melihat langsung benda yang Anda miliki. Kiat merawat buku dan kertas di NASKARA ditujukan untuk buku dan dokumen sehari-hari. Untuk naskah kuno, buku langka, arsip keluarga yang rapuh, foto bersejarah, atau benda yang bernilai tinggi secara budaya maupun materi, mintalah saran konservator kertas, pustakawan, atau arsiparis profesional sebelum melakukan tindakan apa pun.
+Our pieces do not replace the opinion of an expert who can see the object you own. The book and paper care tips on NASKARA are meant for everyday books and documents. For old manuscripts, rare books, fragile family archives, historic photographs or objects of high cultural or financial value, ask a paper conservator, librarian or professional archivist for advice before doing anything.
 
-Beberapa tindakan perbaikan sederhana, misalnya menempel sobekan dengan selotip, mencuci kertas, atau memakai bahan kimia rumah tangga, dapat menimbulkan kerusakan yang tidak dapat dipulihkan. Bila ragu, lebih baik menyimpan benda tersebut dengan aman dan menunggu saran ahli.
+Some simple repairs, such as taping a tear with sticky tape, washing paper or using household chemicals, can cause damage that cannot be undone. If in doubt, it is better to store the object safely and wait for expert advice.
 
-## Sejarah dan tafsir
+## History and interpretation
 
-Banyak hal tentang naskah dan aksara Nusantara masih diteliti. Penanggalan sebuah naskah, asal-usul sebuah aksara, atau makna sebuah teks dapat diperdebatkan oleh para ahli. Kami berusaha menyampaikan pandangan yang paling banyak diterima dan menyebut perbedaan pendapat bila ada. Pemahaman ini dapat berubah seiring temuan baru, dan tulisan kami mungkin belum sempat diperbarui.
+Much about the manuscripts and scripts of the archipelago is still being researched. The dating of a manuscript, the origin of a script or the meaning of a text may be debated by specialists. We try to present the most widely accepted view and mention differences of opinion where they exist. This understanding can change as new findings appear, and our pieces may not yet have been updated.
 
-## Penilaian dan keaslian
+## Valuation and authenticity
 
-NASKARA tidak menaksir harga, tidak menerbitkan sertifikat keaslian, dan tidak menjadi perantara jual beli naskah atau buku. Informasi tentang ciri-ciri bahan atau gaya tulisan dalam artikel kami tidak cukup untuk menentukan keaslian sebuah benda. Perlu diingat pula bahwa perdagangan benda cagar budaya diatur oleh undang-undang, sehingga bila Anda menemukan atau mewarisi naskah yang mungkin bernilai sejarah, menghubungi lembaga kebudayaan setempat adalah langkah yang bijak.
+NASKARA does not value objects, issue certificates of authenticity or act as an intermediary in buying and selling manuscripts or books. The information about materials or writing styles in our articles is not enough to establish whether an object is genuine. Bear in mind too that trade in cultural heritage objects is regulated by law, so if you find or inherit a manuscript that may have historical value, contacting your local cultural heritage office is a wise step.
 
-## Tautan dan layanan pihak ketiga
+## Third-party links and services
 
-Kami menautkan katalog, repositori, dan situs lembaga lain karena kami menilainya bermanfaat. Kami tidak bertanggung jawab atas isi, perubahan, atau ketersediaan situs-situs tersebut, termasuk perubahan aturan akses dan penggunaan gambar di lembaga penyimpan naskah.
+We link to catalogues, repositories and other institutions' sites because we find them useful. We are not responsible for the content, changes or availability of those sites, including changes to access rules and image use at institutions that hold manuscripts.
 
-## Halaman tentang jaringan kami
+## The page about our network
 
-Halaman [Museum AXTO](/museum-axto/) memperkenalkan situs lain yang dikelola oleh pengelola yang sama. Halaman tersebut bukan nasihat keuangan atau investasi. Aset digital memiliki risiko, dan setiap keputusan sepenuhnya menjadi tanggung jawab pembaca.
+The [AXTO Museum](/axto-museum/) page introduces another site run by the same operator. That page is not financial or investment advice. Digital assets carry risk, and every decision is entirely the reader's own responsibility.
 
-## Tanggung jawab
+## Liability
 
-Sejauh diizinkan oleh hukum, pengelola NASKARA tidak bertanggung jawab atas kerugian yang timbul dari penggunaan informasi di situs ini. Bila Anda menemukan kekeliruan, beri tahu kami melalui **[redaksi@7th.my.id](mailto:redaksi@7th.my.id)** agar dapat segera diperbaiki.
+To the extent permitted by law, the operator of NASKARA is not liable for any loss arising from the use of information on this site. If you find a mistake, let us know at **[redaksi@7th.my.id](mailto:redaksi@7th.my.id)** so it can be corrected promptly.

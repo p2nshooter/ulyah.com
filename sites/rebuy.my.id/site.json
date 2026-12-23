@@ -2,135 +2,99 @@
   "domain": "rebuy.my.id",
   "since": "2026-12-23",
   "name": "REBUY",
-  "expansion": "Rawat, Evaluasi, Beli Ulang, Yakin",
-  "tagline": "Panduan belanja bijak dan barang preloved: periksa dulu, rawat lebih lama, hemat lebih banyak",
-  "description": "REBUY adalah majalah daring tentang belanja bijak dan barang preloved: cara membeli barang bekas, memeriksa kualitas, reparasi dan perawatan, garansi dan hak konsumen, hidup hemat, serta ekonomi sirkular.",
-  "lang": "id",
-  "locale": "id-ID",
-  "ogLocale": "id_ID",
+  "expansion": "Repair, Evaluate, Buy again, Be sure",
+  "tagline": "A guide to smart shopping and preloved goods: check first, care for things longer, save more",
+  "description": "REBUY is an online magazine about smart shopping and preloved goods: buying second-hand, checking quality, repair and care, warranties and consumer rights, frugal living and the circular economy.",
+  "lang": "en",
+  "locale": "en-GB",
+  "ogLocale": "en_GB",
   "trackId": "rebuy-my-id",
   "worker": "rebuy-my-id",
   "themeColor": "#2f5d50",
   "email": "redaksi@rebuy.my.id",
-  "author": "Redaksi REBUY",
+  "draft": true,
+  "author": "REBUY editorial team",
   "fonts": "https://fonts.googleapis.com/css2?family=Corben:wght@400;700&family=Readex+Pro:wght@400;500;600;700&display=swap",
   "paths": {
-    "article": "/kiat/",
-    "category": "/lorong/"
+    "article": "/tips/",
+    "category": "/aisles/"
   },
   "categories": [
     {
-      "slug": "membeli-barang-bekas",
-      "name": "Membeli Barang Bekas",
+      "slug": "buying-second-hand",
+      "name": "Buying Second-hand",
       "icon": "tas",
-      "description": "Cara berburu barang preloved yang aman: memilih tempat membeli, bertanya kepada penjual, menawar dengan sopan, menghindari penipuan, dan menentukan harga wajar sebuah barang bekas."
+      "description": "Hunting for preloved goods safely: where to buy, what to ask the seller, haggling politely, avoiding scams and working out a fair price for a used item."
     },
     {
-      "slug": "memeriksa-kualitas",
-      "name": "Memeriksa Kualitas",
+      "slug": "checking-quality",
+      "name": "Checking Quality",
       "icon": "kaca",
-      "description": "Daftar periksa sebelum membayar: elektronik, ponsel, pakaian, sepatu, perabot, dan kendaraan. Apa yang harus dilihat, dicoba, dan ditanyakan agar tidak menyesal setelah membeli."
+      "description": "Checklists before you pay: electronics, phones, clothes, shoes, furniture and vehicles. What to look at, test and ask so you do not regret the purchase."
     },
     {
-      "slug": "reparasi-perawatan",
-      "name": "Reparasi & Perawatan",
+      "slug": "repair-and-care",
+      "name": "Repair & Care",
       "icon": "kunci",
-      "description": "Membuat barang lebih panjang umur: perawatan rutin, perbaikan kecil yang bisa dikerjakan sendiri, kapan harus ke tukang servis, serta cara membersihkan barang bekas sebelum dipakai."
+      "description": "Making things last longer: routine care, small repairs you can do yourself, when to see a repairer, and how to clean second-hand items before use."
     },
     {
-      "slug": "garansi-hak-konsumen",
-      "name": "Garansi & Hak Konsumen",
+      "slug": "warranty-and-consumer-rights",
+      "name": "Warranty & Consumer Rights",
       "icon": "perisai",
-      "description": "Mengenal hak Anda sebagai pembeli: garansi resmi dan garansi toko, kartu garansi, retur, bukti transaksi, UU Perlindungan Konsumen, dan ke mana mengadu bila sengketa tidak selesai."
+      "description": "Knowing your rights as a buyer: official and shop warranties, warranty cards, returns, proof of purchase, Indonesia's Consumer Protection Law, and where to complain."
     },
     {
-      "slug": "hidup-hemat",
-      "name": "Hidup Hemat",
+      "slug": "frugal-living",
+      "name": "Frugal Living",
       "icon": "celengan",
-      "description": "Kebiasaan belanja yang lebih tenang: membuat daftar belanja, menunda pembelian impulsif, membandingkan harga, memanfaatkan promo dengan wajar, dan membedakan kebutuhan dari keinginan."
+      "description": "Calmer shopping habits: writing a list, delaying impulse buys, comparing prices, using promotions sensibly and telling needs from wants."
     },
     {
-      "slug": "ekonomi-sirkular",
-      "name": "Ekonomi Sirkular",
+      "slug": "circular-economy",
+      "name": "Circular Economy",
       "icon": "putar",
-      "description": "Memperpanjang umur barang demi bumi dan dompet: menjual kembali, menukar, menyumbang, mendaur ulang dengan benar, menyewa alih-alih membeli, dan memahami jejak sampah dari barang kita."
+      "description": "Extending the life of things for the planet and your wallet: reselling, swapping, donating, recycling properly, renting instead of buying, and the waste our things leave behind."
     }
   ],
   "promo": {
-    "slug": "museum-axto",
-    "label": "✦ Museum AXTO"
+    "slug": "axto-museum",
+    "label": "✦ AXTO Museum"
   },
   "menu": [
-    { "label": "Tentang Kami", "href": "/tentang-kami/" },
-    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" },
-    { "label": "Kontak", "href": "/kontak/" }
+    {
+      "label": "About Us",
+      "href": "/about/"
+    },
+    {
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
   ],
   "legal": [
-    { "label": "Kebijakan Privasi", "href": "/kebijakan-privasi/" },
-    { "label": "Kebijakan Cookie", "href": "/kebijakan-cookie/" },
-    { "label": "Syarat dan Ketentuan", "href": "/syarat-dan-ketentuan/" },
-    { "label": "Disclaimer", "href": "/disclaimer/" },
-    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" }
-  ],
-  "draft": true,
-  "en": {
-    "since": "2026-12-23",
-    "locale": "en-GB",
-    "ogLocale": "en_GB",
-    "expansion": "Repair, Evaluate, Buy again, Be sure",
-    "tagline": "A guide to smart shopping and preloved goods: check first, care for things longer, save more",
-    "description": "REBUY is an online magazine about smart shopping and preloved goods: buying second-hand, checking quality, repair and care, warranties and consumer rights, frugal living and the circular economy.",
-    "author": "REBUY editorial team",
-    "paths": {
-      "article": "/en/tips/",
-      "category": "/en/aisles/"
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
     },
-    "categories": {
-      "membeli-barang-bekas": {
-        "slug": "buying-second-hand",
-        "name": "Buying Second-hand",
-        "description": "Hunting for preloved goods safely: where to buy, what to ask the seller, haggling politely, avoiding scams and working out a fair price for a used item."
-      },
-      "memeriksa-kualitas": {
-        "slug": "checking-quality",
-        "name": "Checking Quality",
-        "description": "Checklists before you pay: electronics, phones, clothes, shoes, furniture and vehicles. What to look at, test and ask so you do not regret the purchase."
-      },
-      "reparasi-perawatan": {
-        "slug": "repair-and-care",
-        "name": "Repair & Care",
-        "description": "Making things last longer: routine care, small repairs you can do yourself, when to see a repairer, and how to clean second-hand items before use."
-      },
-      "garansi-hak-konsumen": {
-        "slug": "warranty-and-consumer-rights",
-        "name": "Warranty & Consumer Rights",
-        "description": "Knowing your rights as a buyer: official and shop warranties, warranty cards, returns, proof of purchase, Indonesia's Consumer Protection Law, and where to complain."
-      },
-      "hidup-hemat": {
-        "slug": "frugal-living",
-        "name": "Frugal Living",
-        "description": "Calmer shopping habits: writing a list, delaying impulse buys, comparing prices, using promotions sensibly and telling needs from wants."
-      },
-      "ekonomi-sirkular": {
-        "slug": "circular-economy",
-        "name": "Circular Economy",
-        "description": "Extending the life of things for the planet and your wallet: reselling, swapping, donating, recycling properly, renting instead of buying, and the waste our things leave behind."
-      }
+    {
+      "label": "Cookie Policy",
+      "href": "/cookie-policy/"
     },
-    "promo": {
-      "label": "✦ AXTO Museum"
+    {
+      "label": "Terms and Conditions",
+      "href": "/terms/"
     },
-    "menu": [
-      { "label": "About Us", "href": "/tentang-kami/" },
-      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" },
-      { "label": "Contact", "href": "/kontak/" }
-    ],
-    "legal": [
-      { "label": "Privacy Policy", "href": "/kebijakan-privasi/" },
-      { "label": "Cookie Policy", "href": "/kebijakan-cookie/" },
-      { "label": "Terms and Conditions", "href": "/syarat-dan-ketentuan/" },
-      { "label": "Disclaimer", "href": "/disclaimer/" },
-      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" }
-    ]
-  }
+    {
+      "label": "Disclaimer",
+      "href": "/disclaimer/"
+    },
+    {
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
+    }
+  ]
 }

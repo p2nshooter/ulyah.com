@@ -2,183 +2,99 @@
   "domain": "8th.my.id",
   "since": "2026-12-23",
   "name": "KRIYALOKA",
-  "expansion": "Kriya, Tangan & Warisan Perajin Nusantara",
-  "tagline": "Mengenal keramik, ukir kayu, anyaman, dan perak Nusantara: tekniknya, sentranya, dan cara merawatnya",
-  "description": "KRIYALOKA adalah majalah daring tentang seni kriya Indonesia: keramik dan gerabah, ukir kayu, anyaman bambu dan pandan, perak dan logam. Kami membahas teknik, bahan, sentra kerajinan, cara memilih benda kriya, dan cara merawatnya agar awet.",
-  "lang": "id",
-  "locale": "id-ID",
-  "ogLocale": "id_ID",
+  "expansion": "Crafts, Hands & Heritage of Indonesian Makers",
+  "tagline": "Getting to know Indonesian ceramics, woodcarving, weaving and silverwork: the techniques, the craft centres and how to care for them",
+  "description": "KRIYALOKA is an online magazine about Indonesian crafts: ceramics and earthenware, woodcarving, bamboo and pandan weaving, silver and metalwork. We cover techniques, materials, craft centres, how to choose handmade objects and how to look after them.",
+  "lang": "en",
+  "locale": "en-GB",
+  "ogLocale": "en_GB",
   "trackId": "8th-my-id",
   "worker": "8th-my-id",
   "themeColor": "#7a3417",
   "email": "redaksi@8th.my.id",
-  "author": "Redaksi KRIYALOKA",
+  "draft": true,
+  "author": "KRIYALOKA Editorial Team",
   "fonts": "https://fonts.googleapis.com/css2?family=Rokkitt:ital,wght@0,500;0,600;0,700;1,500&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
   "paths": {
-    "article": "/ulasan/",
-    "category": "/bengkel/"
+    "article": "/notes/",
+    "category": "/workshops/"
   },
   "categories": [
     {
-      "slug": "keramik-gerabah",
-      "name": "Keramik & Gerabah",
+      "slug": "ceramics-earthenware",
+      "name": "Ceramics & Earthenware",
       "icon": "kendi",
-      "description": "Tanah liat, teknik pilin dan putar, glasir, serta pembakaran: memahami gerabah tradisional dan keramik modern, dari tungku desa hingga studio para perupa keramik."
+      "description": "Clay, coiling and throwing, glazes and firing: understanding traditional earthenware and modern ceramics, from village kilns to the studios of ceramic artists."
     },
     {
-      "slug": "ukir-kayu",
-      "name": "Ukir Kayu",
+      "slug": "woodcarving",
+      "name": "Woodcarving",
       "icon": "pahat",
-      "description": "Jenis kayu, pahat dan teknik ukir, ragam motif daerah, serta finishing: cara membaca kualitas ukiran dan mengenal tradisi ukir dari Jepara, Bali, Toraja, Asmat, dan lainnya."
+      "description": "Timbers, chisels and carving techniques, regional motifs and finishing: how to judge a carving and get to know the traditions of Jepara, Bali, Toraja, Asmat and more."
     },
     {
-      "slug": "anyaman",
-      "name": "Anyaman Bambu & Serat",
+      "slug": "bamboo-fibre-weaving",
+      "name": "Bamboo & Fibre Weaving",
       "icon": "anyam",
-      "description": "Bambu, rotan, pandan, purun, dan serat alam lain: teknik menganyam, pola dasar, kegunaan sehari-hari, dan bagaimana anyaman tetap relevan di rumah modern."
+      "description": "Bamboo, rattan, pandan, purun and other natural fibres: weaving techniques, basic patterns, everyday uses, and why woven objects still belong in a modern home."
     },
     {
-      "slug": "perak-logam",
-      "name": "Perak & Logam",
+      "slug": "silver-metalwork",
+      "name": "Silver & Metalwork",
       "icon": "cincin",
-      "description": "Filigri, tatah, cor, dan tempa: kerajinan perak, tembaga, kuningan, dan besi tempa, cara mengenali kadar dan mutu, serta merawat perhiasan dan benda logam agar tidak kusam."
+      "description": "Filigree, chasing, casting and forging: silver, copper, brass and wrought iron crafts, how to recognise purity and quality, and how to keep jewellery and metal from tarnishing."
     },
     {
-      "slug": "sentra-kerajinan",
-      "name": "Sentra Kerajinan",
+      "slug": "craft-centres",
+      "name": "Craft Centres",
       "icon": "peta",
-      "description": "Kampung dan kota perajin di seluruh Nusantara: sejarah tiap sentra, apa yang dibuat di sana, etika berkunjung ke bengkel, dan cara membeli langsung dari perajin."
+      "description": "Craft villages and towns across Indonesia: the history of each centre, what is made there, how to visit a workshop respectfully, and how to buy directly from makers."
     },
     {
-      "slug": "merawat-kriya",
-      "name": "Merawat & Memilih Kriya",
+      "slug": "care-and-choosing",
+      "name": "Caring for & Choosing Crafts",
       "icon": "lap",
-      "description": "Membersihkan, menyimpan, dan memajang benda kriya di iklim tropis, mengenali barang buatan tangan, serta menghargai kerja perajin dengan cara membeli yang adil."
+      "description": "Cleaning, storing and displaying handmade objects in a tropical climate, recognising genuine handwork, and respecting makers by buying fairly."
     }
   ],
   "promo": {
-    "slug": "museum-axto",
-    "label": "✦ Museum AXTO"
+    "slug": "axto-museum",
+    "label": "✦ AXTO Museum"
   },
   "menu": [
     {
-      "label": "Tentang Kami",
-      "href": "/tentang-kami/"
+      "label": "About Us",
+      "href": "/about/"
     },
     {
-      "label": "Pedoman Redaksi",
-      "href": "/pedoman-redaksi/"
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
     },
     {
-      "label": "Kontak",
-      "href": "/kontak/"
+      "label": "Contact",
+      "href": "/contact/"
     }
   ],
   "legal": [
     {
-      "label": "Kebijakan Privasi",
-      "href": "/kebijakan-privasi/"
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
     },
     {
-      "label": "Kebijakan Cookie",
-      "href": "/kebijakan-cookie/"
+      "label": "Cookie Policy",
+      "href": "/cookie-policy/"
     },
     {
-      "label": "Syarat dan Ketentuan",
-      "href": "/syarat-dan-ketentuan/"
+      "label": "Terms and Conditions",
+      "href": "/terms/"
     },
     {
       "label": "Disclaimer",
       "href": "/disclaimer/"
     },
     {
-      "label": "Pedoman Redaksi",
-      "href": "/pedoman-redaksi/"
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
     }
-  ],
-  "draft": true,
-  "en": {
-    "since": "2026-12-23",
-    "locale": "en-GB",
-    "ogLocale": "en_GB",
-    "expansion": "Crafts, Hands & Heritage of Indonesian Makers",
-    "tagline": "Getting to know Indonesian ceramics, woodcarving, weaving and silverwork: the techniques, the craft centres and how to care for them",
-    "description": "KRIYALOKA is an online magazine about Indonesian crafts: ceramics and earthenware, woodcarving, bamboo and pandan weaving, silver and metalwork. We cover techniques, materials, craft centres, how to choose handmade objects and how to look after them.",
-    "author": "KRIYALOKA Editorial Team",
-    "paths": {
-      "article": "/en/notes/",
-      "category": "/en/workshops/"
-    },
-    "categories": {
-      "keramik-gerabah": {
-        "slug": "ceramics-earthenware",
-        "name": "Ceramics & Earthenware",
-        "description": "Clay, coiling and throwing, glazes and firing: understanding traditional earthenware and modern ceramics, from village kilns to the studios of ceramic artists."
-      },
-      "ukir-kayu": {
-        "slug": "woodcarving",
-        "name": "Woodcarving",
-        "description": "Timbers, chisels and carving techniques, regional motifs and finishing: how to judge a carving and get to know the traditions of Jepara, Bali, Toraja, Asmat and more."
-      },
-      "anyaman": {
-        "slug": "bamboo-fibre-weaving",
-        "name": "Bamboo & Fibre Weaving",
-        "description": "Bamboo, rattan, pandan, purun and other natural fibres: weaving techniques, basic patterns, everyday uses, and why woven objects still belong in a modern home."
-      },
-      "perak-logam": {
-        "slug": "silver-metalwork",
-        "name": "Silver & Metalwork",
-        "description": "Filigree, chasing, casting and forging: silver, copper, brass and wrought iron crafts, how to recognise purity and quality, and how to keep jewellery and metal from tarnishing."
-      },
-      "sentra-kerajinan": {
-        "slug": "craft-centres",
-        "name": "Craft Centres",
-        "description": "Craft villages and towns across Indonesia: the history of each centre, what is made there, how to visit a workshop respectfully, and how to buy directly from makers."
-      },
-      "merawat-kriya": {
-        "slug": "care-and-choosing",
-        "name": "Caring for & Choosing Crafts",
-        "description": "Cleaning, storing and displaying handmade objects in a tropical climate, recognising genuine handwork, and respecting makers by buying fairly."
-      }
-    },
-    "promo": {
-      "label": "✦ AXTO Museum"
-    },
-    "menu": [
-      {
-        "label": "About Us",
-        "href": "/tentang-kami/"
-      },
-      {
-        "label": "Editorial Guidelines",
-        "href": "/pedoman-redaksi/"
-      },
-      {
-        "label": "Contact",
-        "href": "/kontak/"
-      }
-    ],
-    "legal": [
-      {
-        "label": "Privacy Policy",
-        "href": "/kebijakan-privasi/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/kebijakan-cookie/"
-      },
-      {
-        "label": "Terms and Conditions",
-        "href": "/syarat-dan-ketentuan/"
-      },
-      {
-        "label": "Disclaimer",
-        "href": "/disclaimer/"
-      },
-      {
-        "label": "Editorial Guidelines",
-        "href": "/pedoman-redaksi/"
-      }
-    ]
-  }
+  ]
 }

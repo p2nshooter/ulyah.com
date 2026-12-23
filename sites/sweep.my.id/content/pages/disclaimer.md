@@ -1,31 +1,31 @@
 ---
 title: Disclaimer
-description: Batasan informasi di KINCLONG: panduan perawatan rumah bersifat umum, bukan pengganti tenaga ahli, dan keselamatan saat memakai bahan pembersih tetap tanggung jawab pembaca.
+description: The limits of the information on KINCLONG: home-care guides are general, not a substitute for experts, and safety with cleaning products remains the reader's responsibility.
 ---
-KINCLONG menyajikan informasi umum tentang membersihkan, merapikan, dan merawat rumah. Mohon baca catatan berikut sebelum mempraktikkan panduan kami.
+KINCLONG provides general information about cleaning, tidying and caring for a home. Please read the following notes before putting our guides into practice.
 
-## Informasi umum, bukan nasihat profesional
+## General information, not professional advice
 
-Artikel di situs ini ditulis untuk membantu pembaca memahami cara-cara perawatan rumah yang lazim dan aman. Isinya bukan pengganti saran dari tukang bangunan, teknisi listrik dan gas, ahli pengendalian hama berlisensi, dokter, atau apoteker. Bila Anda menghadapi kebocoran besar, retakan struktur, kabel yang terbakar, serangan rayap yang luas, atau gangguan kesehatan, hubungi tenaga profesional.
+The articles on this site are written to help readers understand common and safe ways of looking after a home. They are not a substitute for advice from builders, electrical and gas technicians, licensed pest controllers, doctors or pharmacists. If you are dealing with a major leak, structural cracks, burnt wiring, a widespread termite infestation or a health problem, contact a professional.
 
-## Bahan pembersih dan keselamatan
+## Cleaning products and safety
 
-Sebagian bahan pembersih dapat mengiritasi kulit, mata, dan saluran napas. Beberapa campuran berbahaya bila disatukan, misalnya pemutih berbasis klorin dengan amonia atau dengan cairan asam seperti cuka. Selalu ikuti petunjuk pada label, gunakan sarung tangan dan masker bila dianjurkan, buka jendela, dan simpan produk dalam kemasan aslinya, jauh dari jangkauan anak dan hewan peliharaan. Jika terjadi keracunan, tertelan, atau terkena mata, segera cari pertolongan medis dan bawa kemasan produknya.
+Some cleaning products can irritate the skin, eyes and airways. Some mixtures are dangerous when combined, for example chlorine bleach with ammonia or with acidic liquids such as vinegar. Always follow the instructions on the label, wear gloves and a mask where recommended, open a window, and keep products in their original containers, out of the reach of children and pets. In the event of poisoning, swallowing or contact with the eyes, seek medical help immediately and take the product packaging with you.
 
-## Hasil dapat berbeda
+## Results may vary
 
-Permukaan yang tampak sama bisa bereaksi berbeda. Marmer dan batu alam mudah rusak oleh asam, kayu bisa memudar oleh air, dan kain tertentu luntur oleh pemutih. Karena itu kami selalu menganjurkan uji coba di bagian kecil yang tersembunyi sebelum membersihkan seluruh permukaan. KINCLONG tidak dapat menjamin hasil yang sama di setiap rumah.
+Surfaces that look alike can react differently. Marble and natural stone are easily damaged by acids, wood can fade from water, and some fabrics lose colour with bleach. That is why we always recommend testing on a small hidden area before cleaning a whole surface. KINCLONG cannot guarantee the same result in every home.
 
-## Pengendalian hama
+## Pest control
 
-Panduan kami mengutamakan pencegahan dan cara yang aman bagi penghuni. Pestisida hanya boleh dipakai sesuai label dan peraturan yang berlaku. Untuk infestasi berat, gunakan jasa pengendali hama yang terdaftar.
+Our guides prioritise prevention and methods that are safe for the people living in the home. Pesticides may only be used according to their label and the regulations in force. For a serious infestation, use a registered pest control service.
 
-## Produk dan merek
+## Products and brands
 
-Penyebutan jenis produk atau merek, bila ada, bertujuan memberi contoh dan bukan bentuk dukungan atau iklan. KINCLONG tidak menerima bayaran untuk menyebut merek di dalam artikel. Iklan yang tampil di situs ini dipasang oleh pihak ketiga dan terpisah dari isi redaksi.
+Where product types or brands are mentioned, it is to give an example and not an endorsement or advertisement. KINCLONG does not accept payment to mention brands in articles. Advertising shown on this site is placed by third parties and kept separate from editorial content.
 
-## Tautan luar
+## External links
 
-Tautan ke situs lain disediakan sebagai bahan rujukan. Kami tidak bertanggung jawab atas isi, ketersediaan, atau perubahan pada situs tersebut.
+Links to other sites are provided as reference material. We are not responsible for the content, availability or changes on those sites.
 
-Dengan menggunakan situs ini, Anda memahami bahwa penerapan setiap panduan menjadi keputusan dan tanggung jawab Anda sendiri. Baca juga [Syarat dan Ketentuan](/syarat-dan-ketentuan/) kami.
+By using this site you understand that applying any guide is your own decision and responsibility. Please also read our [Terms and Conditions](/terms/).

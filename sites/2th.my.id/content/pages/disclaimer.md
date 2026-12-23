@@ -1,35 +1,35 @@
 ---
 title: Disclaimer
-description: Batas isi Tinta Qalam: bacaan umum seni kaligrafi, bukan fatwa, bukan pengganti guru khat, bukan penilaian harga karya, dan informasi bisa berubah.
+description: The limits of Tinta Qalam's content: general reading on calligraphy, not a fatwa, not a substitute for a khat teacher, not a valuation, and subject to change.
 ---
-Tinta Qalam menyajikan bacaan tentang kaligrafi dan seni tulis Islam untuk masyarakat umum. Mohon baca batasan berikut sebelum memakai informasi dari situs ini.
+Tinta Qalam offers reading on calligraphy and the Islamic art of writing for a general audience. Please read the following limits before using information from this site.
 
-## Bacaan umum, bukan kajian resmi
+## General reading, not an official study
 
-Tulisan kami adalah pengantar dan ringkasan yang disusun dengan hati-hati dari sumber yang dapat diperiksa. Meski demikian, tulisan kami tidak menggantikan buku teks, katalog museum, atau penelitian akademik. Untuk skripsi, tesis, atau karya ilmiah, gunakan artikel kami sebagai titik awal, lalu rujuk sumber primer dan literatur akademik yang kami sebutkan.
+Our articles are introductions and summaries, prepared carefully from sources that can be checked. Even so, they do not replace textbooks, museum catalogues or academic research. For a thesis, dissertation or scholarly work, use our articles as a starting point and then consult the primary sources and academic literature we mention.
 
-## Bukan fatwa dan bukan rujukan bacaan ayat
+## Not a fatwa and not a reference for reciting verses
 
-Tinta Qalam membahas kaligrafi sebagai seni dan sejarah. Kami tidak memberikan fatwa atau pendapat hukum agama. Pertanyaan tentang hukum, adab, atau tata cara ibadah sebaiknya diajukan kepada ulama atau lembaga keagamaan yang Anda percayai. Bila sebuah tulisan memuat potongan ayat Al-Qur'an sebagai contoh karya, untuk bacaan dan harakat yang benar selalu rujuk mushaf yang telah ditashih oleh lembaga yang berwenang, misalnya Lajnah Pentashihan Mushaf Al-Qur'an Kementerian Agama.
+Tinta Qalam discusses calligraphy as art and history. We do not issue fatwas or opinions on religious law. Questions about law, etiquette or worship are best put to scholars or religious institutions you trust. When an article contains part of a Qur'anic verse as an example of a work, always refer to a mushaf checked by the competent authority, for example the Qur'an Mushaf Verification Board of Indonesia's Ministry of Religious Affairs, for the correct reading and vowel marks.
 
-## Bukan pengganti guru khat
+## Not a substitute for a khat teacher
 
-Panduan latihan kami menjelaskan langkah dasar, istilah, dan kebiasaan berlatih. Kaligrafi tetap keterampilan tangan yang paling baik dipelajari dengan bimbingan langsung, karena guru dapat melihat sudut pena, tekanan, dan proporsi huruf yang tidak bisa dinilai dari jauh. Hasil latihan setiap orang berbeda, dan kami tidak menjamin hasil tertentu.
+Our practice guides explain the basic steps, terms and habits of practice. Calligraphy remains a manual skill best learned under direct guidance, because a teacher can see the angle of the pen, the pressure and the proportions of the letters, which cannot be judged from afar. Everyone's results differ, and we guarantee no particular outcome.
 
-## Bukan penilaian keaslian atau harga
+## Not authentication or valuation
 
-Kami tidak menilai keaslian, umur, atau harga karya kaligrafi, mushaf lama, maupun naskah kuno. Bila Anda memiliki benda semacam itu dan ingin mengetahui nilainya, hubungi museum, perpustakaan, filolog, atau lembaga pelestarian naskah yang berkompeten.
+We do not assess the authenticity, age or price of calligraphy works, old Qur'an manuscripts or other old manuscripts. If you own such an object and want to know its value, contact a museum, a library, a philologist or a competent manuscript conservation body.
 
-## Alat dan bahan
+## Tools and materials
 
-Saran tentang alat dan bahan disampaikan sebagai pengetahuan umum. Pakailah pisau raut dengan hati-hati, jauhkan tinta dan bahan kimia dari jangkauan anak-anak, dan ikuti petunjuk keamanan pada kemasan produk. Kami tidak menerima bayaran dari merek mana pun untuk menyebut produknya.
+Advice on tools and materials is given as general knowledge. Use cutting knives with care, keep inks and chemicals out of children's reach, and follow the safety instructions on product packaging. We receive no payment from any brand for mentioning its products.
 
-## Informasi dapat berubah
+## Information can change
 
-Tahun, atribusi karya, dan keterangan sejarah dapat berubah seiring penelitian baru. Kami memperbarui tulisan ketika menemukan informasi yang lebih tepat, dan tanggal pembaruannya kami cantumkan secara terbuka.
+Dates, attributions and historical details can change as new research appears. We update articles when we find more accurate information, and we show the date of the update openly.
 
-## Tautan ke situs lain
+## Links to other sites
 
-Tautan ke situs luar kami berikan untuk memudahkan pembaca. Kami tidak bertanggung jawab atas isi, kebijakan privasi, atau ketersediaan situs-situs tersebut.
+We provide links to outside sites for our readers' convenience. We are not responsible for the content, privacy policies or availability of those sites.
 
-Pertanyaan tentang disclaimer ini dapat dikirim ke **redaksi@2th.my.id**.
+Questions about this disclaimer can be sent to **redaksi@2th.my.id**.

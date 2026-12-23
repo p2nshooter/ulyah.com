@@ -19,7 +19,7 @@ const icon = (name, cls = "") =>
 const TINTS = ["sun", "coral", "mint", "sky", "grape", "peach"];
 
 /** The drawing table: paper, a crayon drawing a house, sun and rainbow, a framed picture, a kite and confetti. */
-const table = () => `<svg class="kry-scene" viewBox="0 0 640 480" role="img" aria-label="Kertas di meja gambar keluarga: krayon menggambar rumah, matahari, dan pelangi, di samping lukisan berbingkai dan layang-layang">
+const table = () => `<svg class="kry-scene" viewBox="0 0 640 480" role="img" aria-label="Paper on a family drawing table: a crayon draws a house, a sun and a rainbow, next to a framed painting and a kite">
   <defs>
     <linearGradient id="kryWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f0ff"/><stop offset="1" stop-color="#d6e2ff"/></linearGradient>
     <linearGradient id="kryDesk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4c38a"/><stop offset="1" stop-color="#d99a5b"/></linearGradient>
@@ -49,7 +49,7 @@ const table = () => `<svg class="kry-scene" viewBox="0 0 640 480" role="img" ari
   <g class="kry-box" transform="translate(520 360)">
     <rect x="0" y="0" width="92" height="54" rx="6" fill="#2a4bb0"/>
     ${["#ff6b5b", "#ffc93c", "#3fb68b", "#8d6cf0", "#ff9f5b"].map((c, i) => `<rect x="${8 + i * 16}" y="-22" width="12" height="30" rx="2" fill="${c}"/><path d="M${8 + i * 16} -22l6 -10 6 10z" fill="${c}"/>`).join("")}
-    <text x="46" y="36" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="15" font-weight="700" fill="#fffdf7">KRAYON</text>
+    <text x="46" y="36" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="15" font-weight="700" fill="#fffdf7">CRAYONS</text>
   </g>
   <g class="kry-confetti">${Array.from({ length: 14 }, (_, i) => `<circle style="--d:${((i * 0.53) % 5).toFixed(2)}s;--x:${(i % 5) * 7 - 14}px" cx="${60 + ((i * 47) % 540)}" cy="${300 - ((i * 29) % 90)}" r="${4 + (i % 3) * 2}" fill="${["#ff6b5b", "#ffc93c", "#3fb68b", "#8d6cf0", "#2a4bb0"][i % 5]}"/>`).join("")}</g>
 </svg>`;
@@ -62,21 +62,21 @@ function layout(ctx, meta, body, kind = "") {
 ${ctx.head(meta)}
 </head>
 <body class="kry kry--${kind}">
-<a class="kry-skip" href="#mulai">Lompat ke isi</a>
+<a class="kry-skip" href="#mulai">Skip to content</a>
 <div class="kry-stripe" aria-hidden="true"></div>
 <header class="kry-top">
   <div class="kry-top__in">
-    <a class="kry-brand" href="/" aria-label="${esc(site.name)} — Beranda keluarga">
+    <a class="kry-brand" href="/" aria-label="${esc(site.name)} — Family home">
       <span class="kry-brand__mark" aria-hidden="true"><svg viewBox="0 0 48 48" width="44" height="44"><rect width="48" height="48" rx="14" fill="#2a4bb0"/><g transform="rotate(-30 24 24)"><rect x="19" y="8" width="10" height="26" rx="2" fill="#ffc93c"/><path d="M19 34h10l-5 9z" fill="#ff6b5b"/><rect x="19" y="13" width="10" height="4" fill="#fffdf7"/></g></svg></span>
       <span class="kry-brand__text"><span class="kry-brand__name" translate="no">${esc(site.name)}</span><span class="kry-brand__long">${esc(site.expansion)}</span></span>
     </a>
     <button class="kry-toggle" type="button" aria-expanded="false" aria-controls="kry-nav"><span class="kry-toggle__dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Menu</span></button>
     <div class="kry-nav" id="kry-nav">
-      <nav class="kry-nav__main" aria-label="Menu utama">
-        <a href="/">Beranda keluarga</a>
+      <nav class="kry-nav__main" aria-label="Main menu">
+        <a href="/">Family home</a>
         ${site.menu.map((m) => `<a href="${m.href}"${m.promo ? ' class="kry-nav__promo"' : ""}>${esc(m.label)}</a>`).join("\n        ")}
       </nav>
-      <nav class="kry-nav__corners" aria-label="Sudut bacaan">
+      <nav class="kry-nav__corners" aria-label="Reading corners">
         ${categories.map((c, i) => `<a class="kry-chip kry-chip--${TINTS[i % TINTS.length]}" href="${c.url}">${icon(c.icon, "kry-chip__icon")}<span>${esc(c.name)}</span></a>`).join("\n        ")}
       </nav>
     </div>
@@ -94,16 +94,16 @@ ${body}
       <p>${esc(site.description)}</p>
       <p><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></p>
     </section>
-    <nav aria-label="Sudut bacaan">
-      <p class="kry-foot__title">Sudut bacaan</p>
+    <nav aria-label="Reading corners">
+      <p class="kry-foot__title">Reading corners</p>
       <ul>${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("")}</ul>
     </nav>
-    <nav aria-label="Seputar KRAYONA">
-      <p class="kry-foot__title">Seputar KRAYONA</p>
+    <nav aria-label="More from KRAYONA">
+      <p class="kry-foot__title">More from KRAYONA</p>
       <ul>${[...site.menu, ...site.legal.filter((l) => !site.menu.some((m) => m.href === l.href))].map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
   </div>
-  <p class="kry-foot__line"><span class="kry-foot__copy">© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)}</span> <span>Informasi umum untuk keluarga dan pendidik. Dampingi anak saat berkegiatan seni dan pilih bahan yang aman sesuai usianya.</span></p>
+  <p class="kry-foot__line"><span class="kry-foot__copy">© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)}</span> <span>General information for families and educators. Stay with children during art activities and choose materials that are safe for their age.</span></p>
 </footer>
 ${ctx.tail()}
 </body>
@@ -127,17 +127,17 @@ export function home(ctx) {
   const body = `
 <section class="kry-hero">
   <div class="kry-hero__copy">
-    <p class="kry-label">Majalah seni untuk keluarga</p>
-    <h1 class="kry-hero__title">Seni itu <span class="kry-hl kry-hl--sun">dilihat</span>, <span class="kry-hl kry-hl--coral">dicoba</span>, dan <span class="kry-hl kry-hl--mint">diceritakan</span> bersama</h1>
+    <p class="kry-label">An art magazine for families</p>
+    <h1 class="kry-hero__title">Art is <span class="kry-hl kry-hl--sun">looked at</span>, <span class="kry-hl kry-hl--coral">tried out</span>, and <span class="kry-hl kry-hl--mint">talked about</span> together</h1>
     <p class="kry-hero__lead">${esc(site.tagline)}.</p>
     <p class="kry-hero__text">${esc(site.description)}</p>
-    <div class="kry-hero__cta">${first ? `<a class="kry-btn" href="${first.url}">Baca cerita terbaru</a>` : `<a class="kry-btn" href="${categories[0].url}">Mulai dari sudut pertama</a>`}<a class="kry-btn kry-btn--soft" href="/tentang-kami/">Kenalan dengan KRAYONA</a></div>
+    <div class="kry-hero__cta">${first ? `<a class="kry-btn" href="${first.url}">Read the latest story</a>` : `<a class="kry-btn" href="${categories[0].url}">Start with the first corner</a>`}<a class="kry-btn kry-btn--soft" href="/about/">Get to know KRAYONA</a></div>
   </div>
   <figure class="kry-hero__art">${table()}</figure>
 </section>
 
 <section class="kry-corners" aria-labelledby="kry-corners-t">
-  <header class="kry-head"><p class="kry-label">Enam sudut bacaan</p><h2 id="kry-corners-t">Hari ini mau berkegiatan apa?</h2></header>
+  <header class="kry-head"><p class="kry-label">Six reading corners</p><h2 id="kry-corners-t">What shall we do today?</h2></header>
   <ul class="kry-corners__grid">
     ${categories.map((c, i) => `<li><a class="kry-corner kry-corner--${TINTS[i % TINTS.length]}" href="${c.url}">
       <span class="kry-corner__icon">${icon(c.icon)}</span>
@@ -149,23 +149,23 @@ export function home(ctx) {
 </section>
 
 ${first ? `<section class="kry-board" aria-labelledby="kry-board-t">
-  <header class="kry-head"><p class="kry-label">Baru ditempel di papan</p><h2 id="kry-board-t">Cerita terbaru</h2></header>
+  <header class="kry-head"><p class="kry-label">Just pinned to the board</p><h2 id="kry-board-t">Latest stories</h2></header>
   <div class="kry-notes">${articles.slice(0, 9).map((a, i) => note(ctx, a, i, i === 0 ? "kry-note--wide" : "")).join("\n    ")}</div>
-</section>` : `<section class="kry-soon" aria-label="Kabar redaksi"><span class="kry-soon__icon" aria-hidden="true">${icon("kuas")}</span><div><p class="kry-soon__title">Artikel pertama sedang disiapkan redaksi.</p><p>Kuas sudah dicelup, kertas sudah dibentangkan. Sambil menunggu tulisan pertama, intip enam sudut bacaan di atas.</p></div></section>`}
+</section>` : `<section class="kry-soon" aria-label="News from the editors"><span class="kry-soon__icon" aria-hidden="true">${icon("kuas")}</span><div><p class="kry-soon__title">The editors are preparing the first articles.</p><p>The brush is dipped and the paper is laid out. While you wait for the first stories, take a peek at the six reading corners above.</p></div></section>`}
 
 <section class="kry-promise" aria-labelledby="kry-promise-t">
   <div class="kry-promise__in">
-    <header class="kry-head kry-head--light"><p class="kry-label">Cara kami menulis</p><h2 id="kry-promise-t">Seni yang ramah anak, tulisan yang ramah orang tua</h2></header>
+    <header class="kry-head kry-head--light"><p class="kry-label">How we write</p><h2 id="kry-promise-t">Art that suits children, writing that suits parents</h2></header>
     <ol class="kry-promise__list">
-      <li><span aria-hidden="true">${icon("tunas")}</span><h3>Sesuai usia</h3><p>Setiap kegiatan kami beri saran usia dan tingkat kesulitan, supaya anak merasa tertantang tanpa merasa gagal.</p></li>
-      <li><span aria-hidden="true">${icon("palet")}</span><h3>Bahan sederhana dan aman</h3><p>Kami mengutamakan bahan yang mudah didapat di rumah dan mengingatkan bila sebuah kegiatan perlu pendampingan khusus.</p></li>
-      <li><span aria-hidden="true">${icon("bingkai")}</span><h3>Proses lebih penting dari hasil</h3><p>Kami mengajak keluarga menikmati kegiatan bersama, bukan mengejar gambar yang sempurna.</p></li>
+      <li><span aria-hidden="true">${icon("tunas")}</span><h3>Right for their age</h3><p>Every activity comes with a suggested age and difficulty level, so children feel challenged without feeling they have failed.</p></li>
+      <li><span aria-hidden="true">${icon("palet")}</span><h3>Simple, safe materials</h3><p>We favour materials that are easy to find at home and point out when an activity needs closer supervision.</p></li>
+      <li><span aria-hidden="true">${icon("bingkai")}</span><h3>The process matters more than the result</h3><p>We encourage families to enjoy activities together rather than chase a perfect picture.</p></li>
     </ol>
   </div>
 </section>
 
 ${articles.length ? `<section class="kry-list" aria-labelledby="kry-list-t">
-  <header class="kry-head"><p class="kry-label">Daftar lengkap</p><h2 id="kry-list-t">Semua cerita menurut sudut</h2></header>
+  <header class="kry-head"><p class="kry-label">Full list</p><h2 id="kry-list-t">All stories by corner</h2></header>
   <div class="kry-list__cols">
     ${categories.filter((c) => c.articles.length).map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3><ul>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ul></section>`).join("\n    ")}
   </div>
@@ -183,26 +183,26 @@ export function category(ctx, c) {
   const tint = TINTS[categories.indexOf(c) % TINTS.length];
   const body = `
 <header class="kry-intro kry-intro--${tint}">
-  <nav class="kry-crumbs" aria-label="Remah roti"><a href="/">Beranda keluarga</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
+  <nav class="kry-crumbs" aria-label="Breadcrumb"><a href="/">Family home</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
   <div class="kry-intro__row">
     <span class="kry-intro__icon">${icon(c.icon)}</span>
     <div>
       <h1>${esc(c.name)}</h1>
       <p class="kry-intro__lead">${esc(c.description)}</p>
-      <p class="kry-intro__count">${c.articles.length} cerita di sudut ini</p>
+      <p class="kry-intro__count">${c.articles.length === 1 ? "story" : "stories"} in this corner</p>
     </div>
   </div>
 </header>
 ${c.articles.length ? `<section class="kry-board kry-board--corner" aria-label="${esc(c.name)}"><div class="kry-notes">
   ${c.articles.map((a, i) => note(ctx, a, i)).join("\n  ")}
-</div></section>` : `<section class="kry-soon" aria-label="Kabar redaksi"><span class="kry-soon__icon" aria-hidden="true">${icon(c.icon)}</span><div><p class="kry-soon__title">Cerita pertama di sudut ini sedang disiapkan redaksi.</p><p>Sementara itu, mampir ke sudut lainnya:</p><ul class="kry-soon__list">${categories.filter((x) => x !== c).map((x) => `<li><a href="${x.url}">${esc(x.name)}</a></li>`).join("")}</ul></div></section>`}`;
+</div></section>` : `<section class="kry-soon" aria-label="News from the editors"><span class="kry-soon__icon" aria-hidden="true">${icon(c.icon)}</span><div><p class="kry-soon__title">The editors are preparing the first story for this corner.</p><p>In the meantime, drop by another corner:</p><ul class="kry-soon__list">${categories.filter((x) => x !== c).map((x) => `<li><a href="${x.url}">${esc(x.name)}</a></li>`).join("")}</ul></div></section>`}`;
   return layout(
     ctx,
     {
-      title: `${c.name}: Ide Seni untuk Keluarga`,
+      title: `${c.name}: Art Ideas for Families`,
       description: c.description,
       path: c.url,
-      jsonld: [ctx.crumbs([{ name: "Beranda keluarga", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, description: c.description, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
+      jsonld: [ctx.crumbs([{ name: "Family home", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, description: c.description, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
     },
     body,
     "corner"
@@ -216,27 +216,27 @@ export function article(ctx, a) {
   const body = `
 <article class="kry-story">
   <header class="kry-story__head kry-story__head--${tint}">
-    <nav class="kry-crumbs" aria-label="Remah roti"><a href="/">Beranda keluarga</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
+    <nav class="kry-crumbs" aria-label="Breadcrumb"><a href="/">Family home</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
     <p class="kry-story__corner">${icon(a.cat.icon, "kry-story__icon")}<span>${esc(a.cat.name)}</span></p>
     <h1 class="kry-story__title">${esc(a.title)}</h1>
     <p class="kry-story__lead">${esc(a.description)}</p>
     <ul class="kry-story__meta">
-      <li>Oleh ${esc(site.author)}</li>
+      <li>By ${esc(site.author)}</li>
       <li><time datetime="${a.date}">${a.dateLabel}</time></li>
-      ${a.updated !== a.date ? `<li>Diperbarui <time datetime="${a.updated}">${a.updatedLabel}</time></li>` : ""}
+      ${a.updated !== a.date ? `<li>Updated <time datetime="${a.updated}">${a.updatedLabel}</time></li>` : ""}
       <li>${a.minutes} menit dibaca</li>
     </ul>
   </header>
   <div class="kry-story__body">
-    ${toc.length > 2 ? `<nav class="kry-map" aria-label="Peta cerita"><p class="kry-map__title">Peta cerita</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
+    ${toc.length > 2 ? `<nav class="kry-map" aria-label="Story map"><p class="kry-map__title">Story map</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
     <div class="kry-prose">
 ${a.html}
-      <aside class="kry-tip"><p><strong>Catatan untuk pendamping:</strong> saran usia dalam tulisan ini bersifat umum. Kenali kemampuan dan kebutuhan anak Anda sendiri, dampingi saat memakai gunting atau bahan kecil, dan pilih cat atau lem berlabel aman untuk anak.</p></aside>
+      <aside class="kry-tip"><p><strong>A note for grown-ups:</strong> the age suggestions in this story are general. Get to know your own child's abilities and needs, stay close when scissors or small items are used, and choose paints and glues labelled safe for children.</p></aside>
     </div>
   </div>
 </article>
 ${a.related.length ? `<section class="kry-board kry-board--more" aria-labelledby="kry-more-t">
-  <header class="kry-head"><p class="kry-label">Masih ada lagi</p><h2 id="kry-more-t">Cerita lain yang mungkin Anda suka</h2></header>
+  <header class="kry-head"><p class="kry-label">There is more</p><h2 id="kry-more-t">Other stories you may enjoy</h2></header>
   <div class="kry-notes">${a.related.map((r, i) => note(ctx, r, i)).join("")}</div>
 </section>` : ""}`;
   return layout(
@@ -247,7 +247,7 @@ ${a.related.length ? `<section class="kry-board kry-board--more" aria-labelledby
       path: a.url,
       type: "article",
       jsonld: [
-        ctx.crumbs([{ name: "Beranda keluarga", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
+        ctx.crumbs([{ name: "Family home", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
         {
           "@type": "Article",
           headline: a.title,
@@ -257,7 +257,7 @@ ${a.related.length ? `<section class="kry-board kry-board--more" aria-labelledby
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },
@@ -273,7 +273,7 @@ export function page(ctx, p) {
   const body = `
 <article class="kry-story kry-story--page">
   <header class="kry-story__head kry-story__head--sky">
-    <nav class="kry-crumbs" aria-label="Remah roti"><a href="/">Beranda keluarga</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
+    <nav class="kry-crumbs" aria-label="Breadcrumb"><a href="/">Family home</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
     <h1 class="kry-story__title">${esc(p.title)}</h1>
     ${p.description ? `<p class="kry-story__lead">${esc(p.description)}</p>` : ""}
   </header>
@@ -283,7 +283,7 @@ ${p.html}
     </div>
   </div>
 </article>`;
-  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Beranda keluarga", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
+  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Family home", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
 }
 
 export function notFound(ctx) {
@@ -291,10 +291,10 @@ export function notFound(ctx) {
   const body = `
 <section class="kry-lost">
   <span class="kry-lost__icon" aria-hidden="true">${icon("layang")}</span>
-  <h1>Layang-layangnya terbang terlalu jauh</h1>
-  <p>Halaman yang Anda cari tidak ada di sini. Mungkin alamatnya berubah atau ada huruf yang terketik keliru. Coba salah satu sudut bacaan kami:</p>
+  <h1>The kite flew too far away</h1>
+  <p>The page you are looking for is not here. The address may have changed or a letter may have been mistyped. Try one of our reading corners:</p>
   <ul class="kry-soon__list kry-soon__list--center">${ctx.categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("")}</ul>
-  <p><a class="kry-btn" href="/">Pulang ke beranda keluarga</a></p>
+  <p><a class="kry-btn" href="/">Back to the family home page</a></p>
 </section>`;
-  return layout(ctx, { title: "Halaman tidak ditemukan", description: "Halaman yang Anda cari tidak ada di KRAYONA. Pulang ke beranda keluarga atau pilih salah satu sudut bacaan tentang seni untuk anak.", path: "/404.html", noindex: true }, body, "lost");
+  return layout(ctx, { title: "Page not found", description: "The page you are looking for is not on KRAYONA. Go back to the family home page or choose one of the reading corners about art for children.", path: "/404.html", noindex: true }, body, "lost");
 }

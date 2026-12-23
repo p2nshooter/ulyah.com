@@ -71,19 +71,19 @@ function layout(ctx, meta, body, kind = "") {
 ${ctx.head(meta)}
 </head>
 <body class="lrs lrs--${kind}">
-<a class="lrs-skip" href="#isi">Lompat ke konten</a>
+<a class="lrs-skip" href="#isi">Skip to content</a>
 <div class="lrs-progress" aria-hidden="true"><span></span></div>
 <header class="lrs-mast">
   <div class="lrs-mast__in">
-    <a class="lrs-brand" href="/" aria-label="${esc(site.name)}, beranda">
+    <a class="lrs-brand" href="/" aria-label="${esc(site.name)}, home page">
       <svg class="lrs-brand__mark" viewBox="0 0 44 44" width="42" height="42" aria-hidden="true" focusable="false"><circle cx="22" cy="22" r="21" fill="#241d12"/><circle cx="22" cy="23" r="12" fill="none" stroke="#e2b04a" stroke-width="2.4"/><circle cx="22" cy="23" r="4.5" fill="#e2b04a"/><path d="M9 9h26" stroke="#faf4e6" stroke-width="2" stroke-linecap="round"/></svg>
       <span class="lrs-brand__text"><span class="lrs-brand__name">${esc(site.name)}</span><span class="lrs-brand__line">${esc(site.expansion)}</span></span>
     </a>
     <button class="lrs-toggle" type="button" aria-expanded="false" aria-controls="lrs-nav"><span class="lrs-toggle__bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="lrs-toggle__text">Menu</span></button>
   </div>
-  <nav id="lrs-nav" class="lrs-nav" aria-label="Navigasi utama">
+  <nav id="lrs-nav" class="lrs-nav" aria-label="Main navigation">
     <ul class="lrs-nav__list">
-      <li><a href="/">Beranda</a></li>
+      <li><a href="/">Home</a></li>
       ${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("\n      ")}
     </ul>
     <ul class="lrs-nav__side">
@@ -101,18 +101,18 @@ ${body}
       <p class="lrs-foot__line">${esc(site.expansion)}</p>
       <p>${esc(site.description)}</p>
     </section>
-    <nav aria-label="Ragam musik">
-      <p class="lrs-foot__head">Ragam</p>
+    <nav aria-label="Music topics">
+      <p class="lrs-foot__head">Topics</p>
       <ul>${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("")}</ul>
     </nav>
-    <nav aria-label="Tentang situs">
-      <p class="lrs-foot__head">Tentang situs</p>
+    <nav aria-label="About the site">
+      <p class="lrs-foot__head">About the site</p>
       <ul>${[...site.menu, ...site.legal.filter((l) => !site.menu.some((m) => m.href === l.href))].map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
   </div>
   <div class="lrs-foot__base">
     <p>© ${year} ${esc(site.name)} · ${esc(site.domain)}</p>
-    <p>Bacaan umum tentang musik tradisional. Hormati pemilik tradisi, guru, dan tata krama setempat ketika belajar atau memainkan alat musik.</p>
+    <p>General reading about traditional music. Respect the keepers of each tradition, your teachers and local etiquette when learning or playing an instrument.</p>
   </div>
 </footer>
 ${ctx.tail()}
@@ -130,7 +130,7 @@ const card = (ctx, a, i, extra = "") => `<article class="lrs-card ${extra}">
   </a>
 </article>`;
 
-const soon = `<p class="lrs-soon"><span class="lrs-soon__wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Artikel pertama sedang disiapkan redaksi.</p>`;
+const soon = `<p class="lrs-soon"><span class="lrs-soon__wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Our first articles are being prepared by the editors.</p>`;
 
 export function home(ctx) {
   const { site, articles, categories, esc } = ctx;
@@ -139,41 +139,41 @@ export function home(ctx) {
 <section class="lrs-hero">
   <div class="lrs-hero__in">
     <div class="lrs-hero__copy">
-      <p class="lrs-kicker">Majalah musik tradisional</p>
-      <h1 class="lrs-hero__title">Setiap bunyi <em>punya cerita</em></h1>
+      <p class="lrs-kicker">A magazine of traditional music</p>
+      <h1 class="lrs-hero__title">Every sound <em>has a story</em></h1>
       <p class="lrs-hero__lead">${esc(site.tagline)}.</p>
       <p class="lrs-hero__text">${esc(site.description)}</p>
-      <p class="lrs-hero__cta">${lead ? `<a class="lrs-btn" href="${lead.url}">Baca artikel terbaru</a>` : ""}<a class="lrs-btn lrs-btn--line" href="/tentang-kami/">Kenali LARASWARA</a></p>
+      <p class="lrs-hero__cta">${lead ? `<a class="lrs-btn" href="${lead.url}">Read the latest article</a>` : ""}<a class="lrs-btn lrs-btn--line" href="/about/">Get to know LARASWARA</a></p>
     </div>
     <figure class="lrs-hero__art">${pendopo()}</figure>
   </div>
   <p class="lrs-hero__score" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>5</span><span>6</span><span>1̇</span></p>
 </section>
 
-${lead ? `<section class="lrs-feature" aria-label="Artikel pilihan"><div class="lrs-grid lrs-grid--lead">${[lead, ...rest.slice(0, 2)].map((a, i) => card(ctx, a, i, i === 0 ? "lrs-card--lead" : "")).join("")}</div></section>` : `<div class="lrs-wrap">${soon}</div>`}
+${lead ? `<section class="lrs-feature" aria-label="Featured articles"><div class="lrs-grid lrs-grid--lead">${[lead, ...rest.slice(0, 2)].map((a, i) => card(ctx, a, i, i === 0 ? "lrs-card--lead" : "")).join("")}</div></section>` : `<div class="lrs-wrap">${soon}</div>`}
 
 <section class="lrs-ragam" aria-labelledby="lrs-ragam-t">
-  <header class="lrs-head"><p class="lrs-kicker">Enam ragam</p><h2 id="lrs-ragam-t">Pilih jalan masuk Anda ke dunia bunyi</h2></header>
+  <header class="lrs-head"><p class="lrs-kicker">Six topics</p><h2 id="lrs-ragam-t">Choose your way into the world of sound</h2></header>
   <ol class="lrs-ragam__list">
     ${categories.map((c, i) => `<li><a class="lrs-tile" href="${c.url}">
       <span class="lrs-tile__num" aria-hidden="true">${cipher(i)}</span>
       <span class="lrs-tile__ico">${icon(c.icon)}</span>
       <span class="lrs-tile__name">${esc(c.name)}</span>
       <span class="lrs-tile__desc">${esc(c.description)}</span>
-      <span class="lrs-tile__count">${c.articles.length} artikel</span>
+      <span class="lrs-tile__count">${c.articles.length === 1 ? "article" : "articles"}</span>
     </a></li>`).join("\n    ")}
   </ol>
 </section>
 
 ${rest.length > 2 ? `<section class="lrs-latest" aria-labelledby="lrs-latest-t">
-  <header class="lrs-head"><p class="lrs-kicker">Baru terdengar</p><h2 id="lrs-latest-t">Artikel terbaru</h2></header>
+  <header class="lrs-head"><p class="lrs-kicker">Just heard</p><h2 id="lrs-latest-t">Latest articles</h2></header>
   <div class="lrs-grid">${rest.slice(2, 14).map((a, i) => card(ctx, a, i + 3)).join("\n  ")}</div>
 </section>` : ""}
 
 <section class="lrs-index" aria-labelledby="lrs-index-t">
-  <header class="lrs-head lrs-head--dark"><p class="lrs-kicker">Daftar lengkap</p><h2 id="lrs-index-t">Semua artikel menurut ragam</h2></header>
+  <header class="lrs-head lrs-head--dark"><p class="lrs-kicker">Complete list</p><h2 id="lrs-index-t">Every article, topic by topic</h2></header>
   <div class="lrs-index__cols">
-    ${categories.map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3>${c.articles.length ? `<ul>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ul>` : `<p>Ragam ini masih menunggu artikel pertamanya.</p>`}</section>`).join("\n    ")}
+    ${categories.map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3>${c.articles.length ? `<ul>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ul>` : `<p>This topic is still waiting for its first article.</p>`}</section>`).join("\n    ")}
   </div>
 </section>`;
   return layout(ctx, { title: `${site.name} — ${site.tagline}`, description: site.description, path: "/" }, body, "home");
@@ -185,11 +185,11 @@ export function category(ctx, c) {
   const body = `
 <header class="lrs-band">
   <div class="lrs-band__in">
-    <nav class="lrs-crumbs" aria-label="Jejak halaman"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
+    <nav class="lrs-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
     <p class="lrs-band__num" aria-hidden="true">${cipher(n)}</p>
     <h1>${esc(c.name)}</h1>
     <p class="lrs-band__desc">${esc(c.description)}</p>
-    <p class="lrs-band__count">${c.articles.length} artikel dalam ragam ini</p>
+    <p class="lrs-band__count">${c.articles.length === 1 ? "article" : "articles"} in this topic</p>
   </div>
   <span class="lrs-band__ico">${icon(c.icon)}</span>
 </header>
@@ -197,10 +197,10 @@ export function category(ctx, c) {
   return layout(
     ctx,
     {
-      title: `${c.name}: bacaan musik tradisional`,
+      title: `${c.name}: reading on traditional music`,
       description: c.description,
       path: c.url,
-      jsonld: [ctx.crumbs([{ name: "Beranda", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
+      jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
     },
     body,
     "band"
@@ -213,26 +213,26 @@ export function article(ctx, a) {
   const body = `
 <article class="lrs-art">
   <header class="lrs-art__head">
-    <nav class="lrs-crumbs" aria-label="Jejak halaman"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
+    <nav class="lrs-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
     <h1 class="lrs-art__title">${esc(a.title)}</h1>
     <p class="lrs-art__lead">${esc(a.description)}</p>
     <ul class="lrs-art__meta">
-      <li><span>Penulis</span> ${esc(site.author)}</li>
-      <li><span>Terbit</span> <time datetime="${a.date}">${a.dateLabel}</time></li>
-      ${a.updated !== a.date ? `<li><span>Diperbarui</span> <time datetime="${a.updated}">${a.updatedLabel}</time></li>` : ""}
-      <li><span>Durasi</span> ${a.minutes} menit membaca</li>
+      <li><span>Author</span> ${esc(site.author)}</li>
+      <li><span>Published</span> <time datetime="${a.date}">${a.dateLabel}</time></li>
+      ${a.updated !== a.date ? `<li><span>Updated</span> <time datetime="${a.updated}">${a.updatedLabel}</time></li>` : ""}
+      <li><span>Length</span> ${a.minutes} menit membaca</li>
     </ul>
   </header>
   <div class="lrs-art__body">
-    ${toc.length > 2 ? `<nav class="lrs-toc" aria-label="Susunan artikel"><p class="lrs-toc__head">Susunan artikel</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
+    ${toc.length > 2 ? `<nav class="lrs-toc" aria-label="In this article"><p class="lrs-toc__head">In this article</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
     <div class="lrs-prose">
 ${a.html}
-      <aside class="lrs-note"><p><strong>Catatan redaksi.</strong> Cara memainkan, penamaan, dan laras alat musik tradisional bisa berbeda antara daerah, sanggar, dan guru. Bila Anda belajar di sebuah kelompok, ikuti petunjuk pengajar Anda dan hormati tata krama setempat.</p></aside>
+      <aside class="lrs-note"><p><strong>Editorial note.</strong> How traditional instruments are played, named and tuned can differ between regions, studios and teachers. If you learn in a group, follow your teacher's guidance and respect local etiquette.</p></aside>
     </div>
   </div>
 </article>
 ${a.related.length ? `<section class="lrs-latest lrs-latest--more" aria-labelledby="lrs-more-t">
-  <header class="lrs-head"><p class="lrs-kicker">Dengarkan juga</p><h2 id="lrs-more-t">Artikel lain yang senada</h2></header>
+  <header class="lrs-head"><p class="lrs-kicker">Listen on</p><h2 id="lrs-more-t">Other articles in the same key</h2></header>
   <div class="lrs-grid">${a.related.map((r, i) => card(ctx, r, i)).join("")}</div>
 </section>` : ""}`;
   return layout(
@@ -243,7 +243,7 @@ ${a.related.length ? `<section class="lrs-latest lrs-latest--more" aria-labelled
       path: a.url,
       type: "article",
       jsonld: [
-        ctx.crumbs([{ name: "Beranda", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
+        ctx.crumbs([{ name: "Home", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
         {
           "@type": "Article",
           headline: a.title,
@@ -253,7 +253,7 @@ ${a.related.length ? `<section class="lrs-latest lrs-latest--more" aria-labelled
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },
@@ -269,24 +269,24 @@ export function page(ctx, p) {
   const body = `
 <article class="lrs-art lrs-art--page">
   <header class="lrs-art__head">
-    <nav class="lrs-crumbs" aria-label="Jejak halaman"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
+    <nav class="lrs-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
     <h1 class="lrs-art__title">${esc(p.title)}</h1>
-    ${p.updated ? `<p class="lrs-art__stamp"><span>Terakhir ditinjau</span> ${ctx.fmtDate(p.updated)}</p>` : ""}
+    ${p.updated ? `<p class="lrs-art__stamp"><span>Last reviewed</span> ${ctx.fmtDate(p.updated)}</p>` : ""}
   </header>
   <div class="lrs-art__body lrs-art__body--one"><div class="lrs-prose">
 ${p.html}
   </div></div>
 </article>`;
-  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Beranda", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
+  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
 }
 
 export function notFound(ctx) {
   const body = `
 <section class="lrs-lost">
   <p class="lrs-lost__code" aria-hidden="true">4 · 0 · 4</p>
-  <h1>Nada ini tidak terdengar: halamannya tidak ditemukan</h1>
-  <p>Alamatnya mungkin salah ketik atau halamannya sudah dipindahkan. Silakan lanjutkan dari salah satu ragam berikut:</p>
+  <h1>This note cannot be heard: page not found</h1>
+  <p>The address may be mistyped or the page may have moved. Please carry on from one of these topics:</p>
   <ol class="lrs-ragam__list">${ctx.categories.map((c, i) => `<li><a class="lrs-tile" href="${c.url}"><span class="lrs-tile__num" aria-hidden="true">${cipher(i)}</span><span class="lrs-tile__ico">${icon(c.icon)}</span><span class="lrs-tile__name">${ctx.esc(c.name)}</span></a></li>`).join("")}</ol>
 </section>`;
-  return layout(ctx, { title: "Halaman tidak ditemukan", description: "Halaman yang Anda cari tidak ada di LARASWARA. Kembali ke beranda atau pilih salah satu ragam musik tradisional kami.", path: "/404.html", noindex: true }, body, "lost");
+  return layout(ctx, { title: "Page not found", description: "The page you are looking for does not exist on LARASWARA. Go back to the home page or choose one of our traditional music topics.", path: "/404.html", noindex: true }, body, "lost");
 }

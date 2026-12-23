@@ -71,18 +71,18 @@ function layout(ctx, meta, body, kind = "") {
 ${ctx.head(meta)}
 </head>
 <body class="lsi lsi--${kind}">
-<a class="lsi-skip" href="#isi">Lewati ke isi</a>
+<a class="lsi-skip" href="#isi">Skip to content</a>
 <div class="lsi-progress" aria-hidden="true"><span></span></div>
 <header class="lsi-head">
   <div class="lsi-head__in">
-    <a class="lsi-brand" href="/" aria-label="${esc(site.name)} — beranda">
+    <a class="lsi-brand" href="/" aria-label="${esc(site.name)} — home">
       <svg class="lsi-brand__mark" viewBox="0 0 40 40" width="38" height="38" aria-hidden="true" focusable="false"><rect x="2" y="2" width="36" height="36" rx="6" fill="#1f2a4d"/><path d="M8 20l12-12 12 12-12 12z" fill="#a23b2a"/><path d="M14 20l6-6 6 6-6 6z" fill="#efe2c4"/><circle cx="20" cy="20" r="2" fill="#c89b3c"/></svg>
       <span class="lsi-brand__name">${esc(site.name)}</span>
       <span class="lsi-brand__long">${esc(site.expansion)}</span>
     </a>
     <button class="lsi-toggle" type="button" aria-expanded="false" aria-controls="lsi-nav"><span class="lsi-toggle__bars" aria-hidden="true"></span>Menu</button>
-    <nav id="lsi-nav" class="lsi-nav" aria-label="Navigasi utama">
-      <a href="/">Beranda</a>
+    <nav id="lsi-nav" class="lsi-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
       ${categories.map((c) => `<a href="${c.url}">${esc(c.name)}</a>`).join("\n      ")}
       ${site.menu.map((m) => `<a class="lsi-nav__soft" href="${m.href}">${esc(m.label)}</a>`).join("\n      ")}
     </nav>
@@ -99,20 +99,20 @@ ${body}
       <p class="lsi-foot__long">${esc(site.expansion)}</p>
       <p>${esc(site.description)}</p>
     </section>
-    <nav aria-label="Ragam wastra">
-      <p class="lsi-foot__title">Ragam</p>
+    <nav aria-label="Textile topics">
+      <p class="lsi-foot__title">Topics</p>
       <ul>${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("")}</ul>
     </nav>
-    <nav aria-label="Tentang LUNGSI">
-      <p class="lsi-foot__title">Redaksi</p>
+    <nav aria-label="About LUNGSI">
+      <p class="lsi-foot__title">Editorial</p>
       <ul>${[...site.menu].map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
-    <nav aria-label="Kebijakan situs">
-      <p class="lsi-foot__title">Kebijakan</p>
+    <nav aria-label="Site policies">
+      <p class="lsi-foot__title">Policies</p>
       <ul>${site.legal.map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
   </div>
-  <p class="lsi-foot__note"><span>© ${year} ${esc(site.name)} · ${esc(site.domain)}</span> <span>Informasi budaya dan perawatan kain untuk umum, bukan nasihat profesional konservasi.</span></p>
+  <p class="lsi-foot__note"><span>© ${year} ${esc(site.name)} · ${esc(site.domain)}</span> <span>General information on textile culture and cloth care, not professional conservation advice.</span></p>
 </footer>
 ${ctx.tail()}
 </body>
@@ -130,7 +130,7 @@ const card = (ctx, a, extra = "") => `<article class="lsi-card lsi-card--${a.cat
   </a>
 </article>`;
 
-const empty = `<p class="lsi-empty">Artikel pertama sedang disiapkan redaksi.</p>`;
+const empty = `<p class="lsi-empty">Our first articles are being prepared by the editors.</p>`;
 
 export function home(ctx) {
   const { site, articles, categories, esc } = ctx;
@@ -138,38 +138,38 @@ export function home(ctx) {
   const body = `
 <section class="lsi-hero">
   <div class="lsi-hero__text">
-    <p class="lsi-kicker">Majalah wastra Nusantara</p>
-    <h1 class="lsi-hero__title">Setiap helai kain <em>menyimpan cerita</em></h1>
+    <p class="lsi-kicker">A magazine of Indonesian textiles</p>
+    <h1 class="lsi-hero__title">Every length of cloth <em>holds a story</em></h1>
     <p class="lsi-hero__lead">${esc(site.tagline)}.</p>
     <p class="lsi-hero__intro">${esc(site.description)}</p>
-    <p class="lsi-hero__actions">${first ? `<a class="lsi-btn" href="${first.url}">Mulai membaca</a>` : ""}<a class="lsi-btn lsi-btn--line" href="/tentang-kami/">Kenali kami</a></p>
+    <p class="lsi-hero__actions">${first ? `<a class="lsi-btn" href="${first.url}">Start reading</a>` : ""}<a class="lsi-btn lsi-btn--line" href="/about/">Get to know us</a></p>
   </div>
   <figure class="lsi-hero__art">${loom()}</figure>
 </section>
 
-${first ? `<section class="lsi-feature" aria-label="Ulasan pilihan">${card(ctx, first, "lsi-card--wide")}${rest.slice(0, 2).map((a) => card(ctx, a)).join("")}</section>` : empty}
+${first ? `<section class="lsi-feature" aria-label="Featured guides">${card(ctx, first, "lsi-card--wide")}${rest.slice(0, 2).map((a) => card(ctx, a)).join("")}</section>` : empty}
 
 <section class="lsi-shelf" aria-labelledby="lsi-shelf-t">
-  <header class="lsi-heading"><p class="lsi-kicker">Enam ragam</p><h2 id="lsi-shelf-t">Mau membuka kain yang mana?</h2></header>
+  <header class="lsi-heading"><p class="lsi-kicker">Six topics</p><h2 id="lsi-shelf-t">Which cloth shall we unfold?</h2></header>
   <ul class="lsi-shelf__grid">
     ${categories.map((c) => `<li><a class="lsi-fold lsi-fold--${c.slug}" href="${c.url}">
       <span class="lsi-fold__ico">${icon(c.icon)}</span>
       <span class="lsi-fold__name">${esc(c.name)}</span>
       <span class="lsi-fold__desc">${esc(c.description)}</span>
-      <span class="lsi-fold__count">${c.articles.length} artikel</span>
+      <span class="lsi-fold__count">${c.articles.length === 1 ? "article" : "articles"}</span>
     </a></li>`).join("\n    ")}
   </ul>
 </section>
 
 ${rest.length > 2 ? `<section class="lsi-latest" aria-labelledby="lsi-new-t">
-  <header class="lsi-heading"><p class="lsi-kicker">Terbaru di LUNGSI</p><h2 id="lsi-new-t">Ulasan terbaru</h2></header>
+  <header class="lsi-heading"><p class="lsi-kicker">New on LUNGSI</p><h2 id="lsi-new-t">Latest guides</h2></header>
   <div class="lsi-grid">${rest.slice(2, 14).map((a) => card(ctx, a)).join("\n  ")}</div>
 </section>` : ""}
 
 <section class="lsi-library" aria-labelledby="lsi-lib-t">
-  <header class="lsi-heading lsi-heading--dark"><p class="lsi-kicker">Seluruh pustaka</p><h2 id="lsi-lib-t">Semua ulasan per ragam</h2></header>
+  <header class="lsi-heading lsi-heading--dark"><p class="lsi-kicker">The whole library</p><h2 id="lsi-lib-t">Every guide, topic by topic</h2></header>
   <div class="lsi-library__cols">
-    ${categories.map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3>${c.articles.length ? `<ol>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ol>` : `<p>Belum ada ulasan di ragam ini.</p>`}</section>`).join("\n    ")}
+    ${categories.map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3>${c.articles.length ? `<ol>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ol>` : `<p>No guides in this topic yet.</p>`}</section>`).join("\n    ")}
   </div>
 </section>`;
   return layout(ctx, { title: `${site.name} — ${site.tagline}`, description: site.description, path: "/" }, body, "home");
@@ -179,20 +179,20 @@ export function category(ctx, c) {
   const { esc, site } = ctx;
   const body = `
 <header class="lsi-cathead lsi-fold--${c.slug}">
-  <nav class="lsi-crumbs" aria-label="Jejak navigasi"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
+  <nav class="lsi-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
   <span class="lsi-cathead__ico">${icon(c.icon)}</span>
   <h1>${esc(c.name)}</h1>
   <p>${esc(c.description)}</p>
-  <p class="lsi-cathead__count">${c.articles.length} artikel di ragam ini</p>
+  <p class="lsi-cathead__count">${c.articles.length === 1 ? "article" : "articles"} in this topic</p>
 </header>
 <section class="lsi-latest lsi-latest--cat">${c.articles.length ? `<div class="lsi-grid">${c.articles.map((a) => card(ctx, a)).join("\n  ")}</div>` : empty}</section>`;
   return layout(
     ctx,
     {
-      title: `${c.name}: panduan wastra Nusantara`,
+      title: `${c.name}: guides to Indonesian textiles`,
       description: c.description,
       path: c.url,
-      jsonld: [ctx.crumbs([{ name: "Beranda", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
+      jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
     },
     body,
     "cat"
@@ -205,21 +205,21 @@ export function article(ctx, a) {
   const body = `
 <article class="lsi-story">
   <header class="lsi-story__head">
-    <nav class="lsi-crumbs" aria-label="Jejak navigasi"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
+    <nav class="lsi-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
     <h1 class="lsi-story__title">${esc(a.title)}</h1>
     <p class="lsi-story__lead">${esc(a.description)}</p>
-    <p class="lsi-story__meta"><span>Oleh</span> <span>${esc(site.author)}</span> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Diperbarui</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <span>${a.minutes} menit baca</span></p>
+    <p class="lsi-story__meta"><span>By</span> <span>${esc(site.author)}</span> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Updated</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <span>${a.minutes} menit baca</span></p>
   </header>
   <div class="lsi-story__body">
-    ${toc.length > 2 ? `<nav class="lsi-toc" aria-label="Daftar isi"><p class="lsi-toc__title">Daftar isi</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
+    ${toc.length > 2 ? `<nav class="lsi-toc" aria-label="Contents"><p class="lsi-toc__title">Contents</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
     <div class="lsi-prose">
 ${a.html}
-      <aside class="lsi-note"><p><strong>Catatan redaksi.</strong> Ulasan ini berisi informasi umum tentang wastra. Cara merawat yang cocok bisa berbeda untuk setiap kain; untuk kain tua, rapuh, atau bernilai tinggi, mintalah saran konservator tekstil atau museum sebelum mencuci atau memperbaikinya.</p></aside>
+      <aside class="lsi-note"><p><strong>Editorial note.</strong> This guide gives general information about textiles. The right care can differ from cloth to cloth; for old, fragile or valuable pieces, ask a textile conservator or a museum for advice before washing or repairing them.</p></aside>
     </div>
   </div>
 </article>
 ${a.related.length ? `<section class="lsi-latest lsi-latest--next" aria-labelledby="lsi-more-t">
-  <header class="lsi-heading"><p class="lsi-kicker">Baca juga</p><h2 id="lsi-more-t">Masih dari rak yang sama</h2></header>
+  <header class="lsi-heading"><p class="lsi-kicker">Read next</p><h2 id="lsi-more-t">More from the same shelf</h2></header>
   <div class="lsi-grid">${a.related.map((r) => card(ctx, r)).join("")}</div>
 </section>` : ""}`;
   return layout(
@@ -230,7 +230,7 @@ ${a.related.length ? `<section class="lsi-latest lsi-latest--next" aria-labelled
       path: a.url,
       type: "article",
       jsonld: [
-        ctx.crumbs([{ name: "Beranda", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
+        ctx.crumbs([{ name: "Home", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
         {
           "@type": "Article",
           headline: a.title,
@@ -240,7 +240,7 @@ ${a.related.length ? `<section class="lsi-latest lsi-latest--next" aria-labelled
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },
@@ -256,24 +256,24 @@ export function page(ctx, p) {
   const body = `
 <article class="lsi-story lsi-story--page">
   <header class="lsi-story__head">
-    <nav class="lsi-crumbs" aria-label="Jejak navigasi"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
+    <nav class="lsi-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
     <h1 class="lsi-story__title">${esc(p.title)}</h1>
-    ${p.updated ? `<p class="lsi-story__meta"><span>Terakhir ditinjau</span> ${ctx.fmtDate(p.updated)}</p>` : ""}
+    ${p.updated ? `<p class="lsi-story__meta"><span>Last reviewed</span> ${ctx.fmtDate(p.updated)}</p>` : ""}
   </header>
   <div class="lsi-story__body lsi-story__body--single"><div class="lsi-prose">
 ${p.html}
   </div></div>
 </article>`;
-  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Beranda", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
+  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
 }
 
 export function notFound(ctx) {
   const body = `
 <section class="lsi-lost">
   <p class="lsi-lost__code" aria-hidden="true">404</p>
-  <h1>Benang yang Anda cari terputus di sini</h1>
-  <p>Halaman yang Anda cari tidak ada. Coba salah satu ragam berikut:</p>
+  <h1>The thread you were following breaks off here</h1>
+  <p>The page you are looking for does not exist. Try one of these topics:</p>
   <ul class="lsi-shelf__grid">${ctx.categories.map((c) => `<li><a class="lsi-fold lsi-fold--${c.slug}" href="${c.url}"><span class="lsi-fold__ico">${icon(c.icon)}</span><span class="lsi-fold__name">${ctx.esc(c.name)}</span></a></li>`).join("")}</ul>
 </section>`;
-  return layout(ctx, { title: "Halaman tidak ditemukan", description: "Halaman yang Anda cari tidak ada di LUNGSI. Kembali ke beranda atau buka salah satu ragam wastra Nusantara.", path: "/404.html", noindex: true }, body, "lost");
+  return layout(ctx, { title: "Page not found", description: "The page you are looking for is not on LUNGSI. Go back to the home page or open one of the Indonesian textile topics.", path: "/404.html", noindex: true }, body, "lost");
 }

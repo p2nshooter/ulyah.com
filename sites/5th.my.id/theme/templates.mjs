@@ -74,20 +74,20 @@ function layout(ctx, meta, body, kind = "") {
 ${ctx.head(meta)}
 </head>
 <body class="lnr lnr--${kind}">
-<a class="lnr-skip" href="#utama">Langsung ke isi</a>
+<a class="lnr-skip" href="#utama">Skip to content</a>
 <div class="lnr-meter" aria-hidden="true"><span></span></div>
 <header class="lnr-top">
   <div class="lnr-top__in">
-    <a class="lnr-logo" href="/" aria-label="${esc(site.name)} — halaman depan">
+    <a class="lnr-logo" href="/" aria-label="${esc(site.name)} — home page">
       <svg class="lnr-logo__mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="18" fill="#17161a"/><circle cx="20" cy="20" r="11" fill="none" stroke="#f2efe8" stroke-width="2"/><path d="M20 9l5 9M31 20l-9 5M20 31l-5-9M9 20l9-5" stroke="#f2efe8" stroke-width="1.6"/><circle cx="20" cy="20" r="3.4" fill="#c2352b"/></svg>
       <span class="lnr-logo__name">${esc(site.name)}</span>
     </a>
     <p class="lnr-top__line">${esc(site.expansion)}</p>
     <button class="lnr-menu" type="button" aria-expanded="false" aria-controls="lnr-nav"><span aria-hidden="true" class="lnr-menu__icon"></span><span class="lnr-menu__label">Menu</span></button>
   </div>
-  <nav id="lnr-nav" class="lnr-nav" aria-label="Menu utama">
+  <nav id="lnr-nav" class="lnr-nav" aria-label="Main menu">
     <div class="lnr-nav__in">
-      <a href="/">Depan</a>
+      <a href="/">Home</a>
       ${categories.map((c) => `<a href="${c.url}">${esc(c.name)}</a>`).join("\n      ")}
       <span class="lnr-nav__gap" aria-hidden="true"></span>
       ${site.menu.map((m) => `<a class="lnr-nav__quiet" href="${m.href}">${esc(m.label)}</a>`).join("\n      ")}
@@ -104,18 +104,18 @@ ${body}
       <p class="lnr-foot__line">${esc(site.expansion)}</p>
       <p class="lnr-foot__desc">${esc(site.description)}</p>
     </section>
-    <nav aria-label="Rubrik fotografi">
-      <p class="lnr-foot__head">Rubrik</p>
+    <nav aria-label="Photography sections">
+      <p class="lnr-foot__head">Sections</p>
       <ul>${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("")}</ul>
     </nav>
-    <nav aria-label="Informasi situs">
-      <p class="lnr-foot__head">Informasi</p>
+    <nav aria-label="Site information">
+      <p class="lnr-foot__head">Information</p>
       <ul>${[...site.menu, ...site.legal.filter((l) => !site.menu.some((m) => m.href === l.href))].map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
   </div>
   <div class="lnr-foot__base">
     <p><span>© ${year} ${esc(site.name)} · ${esc(site.domain)}</span></p>
-    <p>Panduan fotografi untuk umum. Hormati hak cipta karya orang lain dan privasi orang yang Anda potret.</p>
+    <p>General photography guidance. Respect other people's copyright and the privacy of the people you photograph.</p>
   </div>
 </footer>
 ${ctx.tail()}
@@ -134,7 +134,7 @@ const print = (ctx, a, i, extra = "") => `<article class="lnr-print ${extra}">
   </a>
 </article>`;
 
-const waiting = `<p class="lnr-wait"><span class="lnr-wait__dot" aria-hidden="true"></span>Artikel pertama sedang disiapkan redaksi.</p>`;
+const waiting = `<p class="lnr-wait"><span class="lnr-wait__dot" aria-hidden="true"></span>Our first articles are being prepared by the editors.</p>`;
 
 export function home(ctx) {
   const { site, articles, categories, esc } = ctx;
@@ -143,20 +143,20 @@ export function home(ctx) {
 <section class="lnr-hero">
   <div class="lnr-hero__in">
     <div class="lnr-hero__copy">
-      <p class="lnr-eyebrow">Majalah fotografi berbahasa Indonesia</p>
-      <h1 class="lnr-hero__title">Memotret adalah <span>belajar melihat</span></h1>
+      <p class="lnr-eyebrow">An Indonesian photography magazine</p>
+      <h1 class="lnr-hero__title">Taking pictures is <span>learning to see</span></h1>
       <p class="lnr-hero__lead">${esc(site.tagline)}.</p>
       <p class="lnr-hero__text">${esc(site.description)}</p>
-      <p class="lnr-hero__cta">${lead ? `<a class="lnr-button" href="${lead.url}">Baca catatan terbaru</a>` : ""}<a class="lnr-button lnr-button--ghost" href="/tentang-kami/">Tentang LENSARA</a></p>
+      <p class="lnr-hero__cta">${lead ? `<a class="lnr-button" href="${lead.url}">Read the latest notes</a>` : ""}<a class="lnr-button lnr-button--ghost" href="/about/">About LENSARA</a></p>
     </div>
     <figure class="lnr-hero__art">${lens()}</figure>
   </div>
 </section>
 
-${lead ? `<section class="lnr-sheet lnr-sheet--lead" aria-label="Catatan pilihan"><div class="lnr-sheet__grid">${[lead, ...rest.slice(0, 2)].map((a, i) => print(ctx, a, i, i === 0 ? "lnr-print--big" : "")).join("")}</div></section>` : `<div class="lnr-wrap">${waiting}</div>`}
+${lead ? `<section class="lnr-sheet lnr-sheet--lead" aria-label="Featured notes"><div class="lnr-sheet__grid">${[lead, ...rest.slice(0, 2)].map((a, i) => print(ctx, a, i, i === 0 ? "lnr-print--big" : "")).join("")}</div></section>` : `<div class="lnr-wrap">${waiting}</div>`}
 
 <section class="lnr-rolls" aria-labelledby="lnr-rolls-t">
-  <header class="lnr-title"><p class="lnr-eyebrow">Enam rubrik</p><h2 id="lnr-rolls-t">Mulai dari mana hari ini?</h2></header>
+  <header class="lnr-title"><p class="lnr-eyebrow">Six sections</p><h2 id="lnr-rolls-t">Where shall we start today?</h2></header>
   <ol class="lnr-rolls__list">
     ${categories.map((c, i) => `<li><a class="lnr-roll" href="${c.url}">
       <span class="lnr-roll__num" aria-hidden="true">${frame(i)}</span>
@@ -169,14 +169,14 @@ ${lead ? `<section class="lnr-sheet lnr-sheet--lead" aria-label="Catatan pilihan
 </section>
 
 ${rest.length > 2 ? `<section class="lnr-sheet" aria-labelledby="lnr-new-t">
-  <header class="lnr-title"><p class="lnr-eyebrow">Baru dicetak</p><h2 id="lnr-new-t">Catatan terbaru</h2></header>
+  <header class="lnr-title"><p class="lnr-eyebrow">Freshly printed</p><h2 id="lnr-new-t">Latest notes</h2></header>
   <div class="lnr-sheet__grid">${rest.slice(2, 14).map((a, i) => print(ctx, a, i + 3)).join("\n  ")}</div>
 </section>` : ""}
 
 <section class="lnr-index" aria-labelledby="lnr-index-t">
-  <header class="lnr-title lnr-title--light"><p class="lnr-eyebrow">Arsip lengkap</p><h2 id="lnr-index-t">Semua catatan menurut rubrik</h2></header>
+  <header class="lnr-title lnr-title--light"><p class="lnr-eyebrow">The full archive</p><h2 id="lnr-index-t">Every note, section by section</h2></header>
   <div class="lnr-index__cols">
-    ${categories.map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3>${c.articles.length ? `<ul>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ul>` : `<p>Rubrik ini masih menunggu catatan pertamanya.</p>`}</section>`).join("\n    ")}
+    ${categories.map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3>${c.articles.length ? `<ul>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ul>` : `<p>This section is still waiting for its first note.</p>`}</section>`).join("\n    ")}
   </div>
 </section>`;
   return layout(ctx, { title: `${site.name} — ${site.tagline}`, description: site.description, path: "/" }, body, "home");
@@ -188,11 +188,11 @@ export function category(ctx, c) {
   const body = `
 <header class="lnr-sec">
   <div class="lnr-sec__in">
-    <nav class="lnr-trail" aria-label="Lokasi halaman"><a href="/">Depan</a> <span aria-hidden="true">→</span> <span>${esc(c.name)}</span></nav>
+    <nav class="lnr-trail" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">→</span> <span>${esc(c.name)}</span></nav>
     <p class="lnr-sec__num" aria-hidden="true">${frame(n)}</p>
     <h1>${esc(c.name)}</h1>
     <p class="lnr-sec__desc">${esc(c.description)}</p>
-    <p class="lnr-sec__count">${c.articles.length} catatan di rubrik ini</p>
+    <p class="lnr-sec__count">${c.articles.length === 1 ? "note" : "notes"} in this section</p>
   </div>
   <span class="lnr-sec__ico">${icon(c.icon)}</span>
 </header>
@@ -200,10 +200,10 @@ export function category(ctx, c) {
   return layout(
     ctx,
     {
-      title: `${c.name}: panduan belajar fotografi`,
+      title: `${c.name}: guides to learning photography`,
       description: c.description,
       path: c.url,
-      jsonld: [ctx.crumbs([{ name: "Depan", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
+      jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
     },
     body,
     "sec"
@@ -216,26 +216,26 @@ export function article(ctx, a) {
   const body = `
 <article class="lnr-read">
   <header class="lnr-read__head">
-    <nav class="lnr-trail" aria-label="Lokasi halaman"><a href="/">Depan</a> <span aria-hidden="true">→</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
+    <nav class="lnr-trail" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">→</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
     <h1 class="lnr-read__title">${esc(a.title)}</h1>
     <p class="lnr-read__lead">${esc(a.description)}</p>
     <dl class="lnr-read__exif">
-      <div><dt>Penulis</dt><dd>${esc(site.author)}</dd></div>
-      <div><dt>Terbit</dt><dd><time datetime="${a.date}">${a.dateLabel}</time></dd></div>
-      ${a.updated !== a.date ? `<div><dt>Diperbarui</dt><dd><time datetime="${a.updated}">${a.updatedLabel}</time></dd></div>` : ""}
-      <div><dt>Waktu baca</dt><dd>${a.minutes} menit membaca</dd></div>
+      <div><dt>Author</dt><dd>${esc(site.author)}</dd></div>
+      <div><dt>Published</dt><dd><time datetime="${a.date}">${a.dateLabel}</time></dd></div>
+      ${a.updated !== a.date ? `<div><dt>Updated</dt><dd><time datetime="${a.updated}">${a.updatedLabel}</time></dd></div>` : ""}
+      <div><dt>Reading time</dt><dd>${a.minutes} menit membaca</dd></div>
     </dl>
   </header>
   <div class="lnr-read__cols">
-    ${toc.length > 2 ? `<nav class="lnr-steps" aria-label="Isi catatan"><p class="lnr-steps__head">Isi catatan</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
+    ${toc.length > 2 ? `<nav class="lnr-steps" aria-label="In this note"><p class="lnr-steps__head">In this note</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
     <div class="lnr-text">
 ${a.html}
-      <aside class="lnr-aside"><p><strong>Catatan redaksi.</strong> Pengaturan kamera dalam catatan ini adalah titik awal, bukan angka mutlak; hasilnya bergantung pada cahaya, perangkat, dan subjek Anda. Mintalah izin sebelum memotret orang, dan patuhi aturan di tempat yang Anda kunjungi.</p></aside>
+      <aside class="lnr-aside"><p><strong>Editorial note.</strong> The camera settings in this note are a starting point, not fixed numbers; results depend on your light, equipment and subject. Ask before photographing people, and follow the rules of the places you visit.</p></aside>
     </div>
   </div>
 </article>
 ${a.related.length ? `<section class="lnr-sheet lnr-sheet--more" aria-labelledby="lnr-more-t">
-  <header class="lnr-title"><p class="lnr-eyebrow">Lanjutkan membaca</p><h2 id="lnr-more-t">Dari rol film yang sama</h2></header>
+  <header class="lnr-title"><p class="lnr-eyebrow">Keep reading</p><h2 id="lnr-more-t">From the same roll of film</h2></header>
   <div class="lnr-sheet__grid">${a.related.map((r, i) => print(ctx, r, i)).join("")}</div>
 </section>` : ""}`;
   return layout(
@@ -246,7 +246,7 @@ ${a.related.length ? `<section class="lnr-sheet lnr-sheet--more" aria-labelledby
       path: a.url,
       type: "article",
       jsonld: [
-        ctx.crumbs([{ name: "Depan", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
+        ctx.crumbs([{ name: "Home", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
         {
           "@type": "Article",
           headline: a.title,
@@ -256,7 +256,7 @@ ${a.related.length ? `<section class="lnr-sheet lnr-sheet--more" aria-labelledby
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },
@@ -272,24 +272,24 @@ export function page(ctx, p) {
   const body = `
 <article class="lnr-read lnr-read--page">
   <header class="lnr-read__head">
-    <nav class="lnr-trail" aria-label="Lokasi halaman"><a href="/">Depan</a> <span aria-hidden="true">→</span> <span>${esc(p.title)}</span></nav>
+    <nav class="lnr-trail" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">→</span> <span>${esc(p.title)}</span></nav>
     <h1 class="lnr-read__title">${esc(p.title)}</h1>
-    ${p.updated ? `<p class="lnr-read__stamp"><span>Terakhir ditinjau</span> ${ctx.fmtDate(p.updated)}</p>` : ""}
+    ${p.updated ? `<p class="lnr-read__stamp"><span>Last reviewed</span> ${ctx.fmtDate(p.updated)}</p>` : ""}
   </header>
   <div class="lnr-read__cols lnr-read__cols--one"><div class="lnr-text">
 ${p.html}
   </div></div>
 </article>`;
-  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Depan", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
+  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
 }
 
 export function notFound(ctx) {
   const body = `
 <section class="lnr-lost">
   <p class="lnr-lost__code" aria-hidden="true">404</p>
-  <h1>Bingkai ini kosong: halamannya tidak ditemukan</h1>
-  <p>Mungkin alamatnya salah ketik atau halamannya sudah dipindahkan. Pilih salah satu rubrik berikut untuk melanjutkan:</p>
+  <h1>This frame is empty: the page was not found</h1>
+  <p>The address may be mistyped or the page may have moved. Choose one of these sections to carry on:</p>
   <ol class="lnr-rolls__list">${ctx.categories.map((c, i) => `<li><a class="lnr-roll" href="${c.url}"><span class="lnr-roll__num" aria-hidden="true">${frame(i)}</span><span class="lnr-roll__ico">${icon(c.icon)}</span><span class="lnr-roll__name">${ctx.esc(c.name)}</span></a></li>`).join("")}</ol>
 </section>`;
-  return layout(ctx, { title: "Halaman tidak ditemukan", description: "Halaman yang Anda cari tidak ada di LENSARA. Kembali ke halaman depan atau pilih salah satu rubrik fotografi kami.", path: "/404.html", noindex: true }, body, "lost");
+  return layout(ctx, { title: "Page not found", description: "The page you are looking for is not on LENSARA. Go back to the home page or choose one of our photography sections.", path: "/404.html", noindex: true }, body, "lost");
 }

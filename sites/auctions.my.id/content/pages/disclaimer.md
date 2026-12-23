@@ -1,30 +1,29 @@
 ---
 title: Disclaimer
-description: Batas informasi di KOLEKTA: tulisan bersifat umum, bukan taksiran harga, bukan sertifikat keaslian, dan bukan nasihat investasi atau hukum.
-order: 13
+description: The limits of KOLEKTA's information: our articles are general, not price estimates, not certificates of authenticity, and not investment or legal advice.
 ---
-KOLEKTA menulis tentang benda koleksi dan lelang untuk pembaca umum. Mohon baca catatan berikut sebelum menerapkan isi artikel kami, terutama bila menyangkut uang atau benda yang berharga.
+KOLEKTA writes about collectables and auctions for a general audience. Please read the following notes before applying what our articles describe, especially where money or valuable objects are involved.
 
-## Bukan taksiran harga
+## Not a price estimate
 
-Kisaran harga atau contoh hasil lelang yang muncul dalam tulisan hanya menggambarkan keadaan pada waktu dan tempat tertentu. Harga benda koleksi ditentukan oleh banyak hal sekaligus: kondisi, kelangkaan, asal-usul, permintaan pasar, dan bahkan suasana ruang lelang pada hari itu. Benda yang tampak serupa bisa bernilai sangat berbeda. Untuk mengetahui nilai benda milik Anda, mintalah penilaian dari penilai atau balai lelang yang dapat memeriksa benda tersebut secara langsung.
+Price ranges or example auction results that appear in our articles describe a particular time and place only. The price of a collectable depends on many things at once: condition, rarity, provenance, market demand and even the mood in the auction room on the day. Objects that look alike can be worth very different amounts. To learn what your own object is worth, ask an appraiser or auction house that can examine it in person.
 
-## Bukan sertifikat keaslian
+## Not a certificate of authenticity
 
-Panduan menilai keaslian di KOLEKTA membantu Anda mengenali tanda-tanda yang perlu diperhatikan dan pertanyaan yang perlu diajukan. Panduan itu tidak dapat memastikan bahwa sebuah benda asli atau palsu. Pemalsuan yang cermat sering hanya dapat dikenali lewat pemeriksaan laboratorium, perbandingan dengan koleksi rujukan, atau penelusuran dokumen oleh ahli.
+KOLEKTA's guides to judging authenticity help you recognise the signs to look for and the questions to ask. They cannot confirm that an object is genuine or fake. A careful forgery can often only be identified through laboratory testing, comparison with reference collections or document research by an expert.
 
-## Bukan nasihat investasi
+## Not investment advice
 
-Kami tidak menganjurkan membeli benda koleksi sebagai cara cepat mendapat untung. Nilai benda koleksi bisa naik, tetapi bisa juga turun atau sulit dijual kembali, dan biaya penyimpanan, asuransi, serta premi lelang ikut mengurangi hasil. Hal yang sama berlaku untuk aset digital yang kami sebut di halaman jaringan kami.
+We do not recommend buying collectables as a quick way to make money. The value of a collectable can rise, but it can also fall or be hard to resell, and storage, insurance and auction premiums all reduce any return. The same applies to the digital assets mentioned on our network page.
 
-## Bukan nasihat hukum
+## Not legal advice
 
-Kami menjelaskan aturan lelang resmi, ketentuan cagar budaya, dan aturan jual beli secara umum. Peraturan dapat berubah, dan penerapannya pada kasus Anda dapat berbeda. Untuk urusan hukum, rujuk sumber resmi seperti situs Direktorat Jenderal Kekayaan Negara atau berkonsultasilah dengan profesional hukum.
+We explain official auction rules, cultural heritage provisions and rules on buying and selling in general terms. Regulations can change, and how they apply to your case may differ. For legal matters, consult official sources such as the website of Indonesia's Directorate General of State Assets or speak to a legal professional.
 
-## Perawatan dan keselamatan
+## Care and safety
 
-Saran membersihkan atau menyimpan benda bersifat umum. Benda yang rapuh, bernilai tinggi, atau bersejarah sebaiknya ditangani konservator. Uji setiap cara pada bagian kecil yang tidak terlihat lebih dulu, gunakan sarung tangan dan ventilasi yang baik saat memakai bahan pembersih, dan jauhkan bahan kimia dari jangkauan anak-anak.
+Advice on cleaning or storing objects is general. Fragile, valuable or historic objects are best handled by a conservator. Test any method on a small hidden area first, wear gloves and keep the room well ventilated when using cleaning products, and keep chemicals out of children's reach.
 
-## Tautan dan perubahan
+## Links and changes
 
-Kami tidak bertanggung jawab atas isi situs pihak lain yang kami tautkan. Isi KOLEKTA dapat diperbarui tanpa pemberitahuan. Jika menemukan kekeliruan, beri tahu kami melalui [Kontak](/kontak/).
+We are not responsible for the content of other sites we link to. KOLEKTA's content may be updated without notice. If you spot an error, let us know through the [Contact](/contact/) page.
