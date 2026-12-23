@@ -15,7 +15,7 @@ All text, page layouts, illustrations and design on this site belong to Tapak La
 
 ## Images and illustrations
 
-The building pictures on this site are simple sketches and diagrams of our own that explain shape, plan or structure. They are not working drawings or technical documents, and no measurement in them may be used as a basis for building, restoring or assessing the safety of a building.
+The pictures on this site are simple sketches and diagrams of our own that explain shape, plan or structure, together with computer-generated illustrations that set the scene for an article and are not real photographs of the building discussed. They are not working drawings or technical documents, and no measurement in them may be used as a basis for building, restoring or assessing the safety of a building.
 
 ## Accuracy
 

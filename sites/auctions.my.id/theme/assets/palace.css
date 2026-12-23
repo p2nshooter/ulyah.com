@@ -12,7 +12,7 @@
   --vit-sage: #5f7563;
   --vit-rule: #e4d8c3;
   --vit-serif: "Prata", Georgia, "Times New Roman", serif;
-  --vit-sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  --vit-sans: "Lato", "Helvetica Neue", Arial, sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }

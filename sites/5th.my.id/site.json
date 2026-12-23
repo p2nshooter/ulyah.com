@@ -61,16 +61,40 @@
     "label": "✦ Museum AXTO"
   },
   "menu": [
-    { "label": "Tentang Kami", "href": "/tentang-kami/" },
-    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" },
-    { "label": "Kontak", "href": "/kontak/" }
+    {
+      "label": "Tentang Kami",
+      "href": "/tentang-kami/"
+    },
+    {
+      "label": "Pedoman Redaksi",
+      "href": "/pedoman-redaksi/"
+    },
+    {
+      "label": "Kontak",
+      "href": "/kontak/"
+    }
   ],
   "legal": [
-    { "label": "Kebijakan Privasi", "href": "/kebijakan-privasi/" },
-    { "label": "Kebijakan Cookie", "href": "/kebijakan-cookie/" },
-    { "label": "Syarat dan Ketentuan", "href": "/syarat-dan-ketentuan/" },
-    { "label": "Disclaimer", "href": "/disclaimer/" },
-    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" }
+    {
+      "label": "Kebijakan Privasi",
+      "href": "/kebijakan-privasi/"
+    },
+    {
+      "label": "Kebijakan Cookie",
+      "href": "/kebijakan-cookie/"
+    },
+    {
+      "label": "Syarat dan Ketentuan",
+      "href": "/syarat-dan-ketentuan/"
+    },
+    {
+      "label": "Disclaimer",
+      "href": "/disclaimer/"
+    },
+    {
+      "label": "Pedoman Redaksi",
+      "href": "/pedoman-redaksi/"
+    }
   ],
   "draft": true,
   "en": {
@@ -121,16 +145,41 @@
       "label": "✦ AXTO Museum"
     },
     "menu": [
-      { "label": "About us", "href": "/tentang-kami/" },
-      { "label": "Editorial policy", "href": "/pedoman-redaksi/" },
-      { "label": "Contact", "href": "/kontak/" }
+      {
+        "label": "About us",
+        "href": "/tentang-kami/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/pedoman-redaksi/"
+      },
+      {
+        "label": "Contact",
+        "href": "/kontak/"
+      }
     ],
     "legal": [
-      { "label": "Privacy policy", "href": "/kebijakan-privasi/" },
-      { "label": "Cookie policy", "href": "/kebijakan-cookie/" },
-      { "label": "Terms and conditions", "href": "/syarat-dan-ketentuan/" },
-      { "label": "Disclaimer", "href": "/disclaimer/" },
-      { "label": "Editorial policy", "href": "/pedoman-redaksi/" }
+      {
+        "label": "Privacy policy",
+        "href": "/kebijakan-privasi/"
+      },
+      {
+        "label": "Cookie policy",
+        "href": "/kebijakan-cookie/"
+      },
+      {
+        "label": "Terms and conditions",
+        "href": "/syarat-dan-ketentuan/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/disclaimer/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/pedoman-redaksi/"
+      }
     ]
-  }
+  },
+  "hold": true
 }

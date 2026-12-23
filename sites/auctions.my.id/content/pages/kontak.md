@@ -1,6 +1,7 @@
 ---
 title: Kontak
 description: Hubungi Redaksi KOLEKTA untuk koreksi, usul topik koleksi dan lelang, atau permintaan terkait data pribadi. Kami tidak melayani taksiran harga benda.
+order: 2
 ---
 Redaksi KOLEKTA dapat dihubungi melalui surel:
 

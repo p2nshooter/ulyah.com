@@ -1,6 +1,7 @@
 ---
 title: Tentang Kami
 description: Mengenal KOLEKTA, majalah daring tentang benda koleksi dan lelang: topik yang kami tulis, pembaca yang kami layani, dan prinsip kerja redaksi.
+order: 1
 ---
 KOLEKTA adalah majalah daring berbahasa Indonesia untuk siapa saja yang tertarik pada benda lama dan benda koleksi. Nama kami adalah gabungan dari kata *kolektor* dan *kisah*, karena kami yakin nilai sebuah benda tidak hanya terletak pada harganya, tetapi juga pada cerita yang dibawanya: siapa pembuatnya, bagaimana benda itu dipakai, dan bagaimana ia sampai ke tangan kita hari ini.
 

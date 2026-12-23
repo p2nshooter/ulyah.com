@@ -14,7 +14,7 @@ Seluruh teks, susunan halaman, ilustrasi, dan desain di situs ini adalah milik T
 
 ## Gambar dan ilustrasi
 
-Contoh huruf dan ornamen di situs ini adalah gambar sederhana buatan kami sendiri untuk menjelaskan bentuk dan proporsi, bukan salinan karya seorang kaligrafer. Kami berhati-hati dengan teks ayat Al-Qur'an: bila sebuah tulisan memuat ayat, kami menuliskannya dengan teliti dan meminta pembaca merujuk mushaf yang ditashih untuk bacaan yang benar.
+Contoh huruf dan ornamen di situs ini adalah gambar sederhana buatan kami sendiri untuk menjelaskan bentuk dan proporsi, bukan salinan karya seorang kaligrafer. Sebagian tulisan juga memuat gambar ilustrasi buatan komputer untuk suasana; gambar itu bukan foto karya asli. Kami berhati-hati dengan teks ayat Al-Qur'an: bila sebuah tulisan memuat ayat, kami menuliskannya dengan teliti dan meminta pembaca merujuk mushaf yang ditashih untuk bacaan yang benar.
 
 ## Akurasi informasi
 

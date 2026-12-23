@@ -15,7 +15,7 @@ All text, page layouts, illustrations and design on this site belong to Tinta Qa
 
 ## Images and illustrations
 
-The letter and ornament examples on this site are simple drawings of our own that explain shapes and proportions; they are not copies of any calligrapher's work. We take care with Qur'anic text: when an article contains a verse, we write it carefully and ask readers to refer to a verified mushaf for the correct reading.
+The letter and ornament examples on this site are simple drawings of our own that explain shapes and proportions; they are not copies of any calligrapher's work. Some articles also carry computer-generated illustrations to set the scene; these are not photographs of original works. We take care with Qur'anic text: when an article contains a verse, we write it carefully and ask readers to refer to a verified mushaf for the correct reading.
 
 ## Accuracy
 

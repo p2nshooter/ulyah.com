@@ -55,7 +55,7 @@ const stall = () => `<svg class="shelf-scene" viewBox="0 0 560 440" aria-hidden=
   </g>
   <g transform="translate(70 252)"><rect width="70" height="78" rx="6" fill="#4f6d8f" stroke="#2b2a28" stroke-width="3"/><rect x="10" y="10" width="50" height="34" rx="4" fill="#cfe3dc"/><circle cx="35" cy="60" r="8" fill="#efe4d2" stroke="#2b2a28" stroke-width="2"/></g>
   <g transform="translate(170 264)"><path d="M0 66h90V20H0z" fill="#efe4d2" stroke="#2b2a28" stroke-width="3"/><path d="M0 20l45-20 45 20" fill="#7a5c3e" stroke="#2b2a28" stroke-width="3" stroke-linejoin="round"/><path d="M20 40h50" stroke="#c8553d" stroke-width="4"/></g>
-  <g class="shelf-loop" style="transform-origin:470px 290px"><path d="M496 282a26 26 0 0 0-48-8M444 298a26 26 0 0 0 48 8" fill="none" stroke="#2f5d50" stroke-width="7" stroke-linecap="round"/><path d="M446 262v14h14M494 318v-14h-14" fill="none" stroke="#2f5d50" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(40 -168)"><g class="shelf-loop" style="transform-origin:470px 290px"><path d="M496 282a26 26 0 0 0-48-8M444 298a26 26 0 0 0 48 8" fill="none" stroke="#2f5d50" stroke-width="7" stroke-linecap="round"/><path d="M446 262v14h14M494 318v-14h-14" fill="none" stroke="#2f5d50" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>
   <g class="shelf-lens"><circle cx="300" cy="300" r="34" fill="url(#lkGlass)" stroke="#2b2a28" stroke-width="6"/><path d="M324 324l34 34" stroke="#2b2a28" stroke-width="10" stroke-linecap="round"/></g>
   <rect x="40" y="380" width="480" height="30" rx="8" fill="#2b2a28" opacity=".08"/>
 </svg>`;

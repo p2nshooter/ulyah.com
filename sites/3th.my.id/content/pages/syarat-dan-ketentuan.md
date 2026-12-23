@@ -14,7 +14,7 @@ Seluruh teks, susunan halaman, ilustrasi, dan desain di situs ini adalah milik T
 
 ## Gambar dan ilustrasi
 
-Gambar bangunan di situs ini berupa sketsa dan diagram sederhana buatan kami sendiri yang menjelaskan bentuk, denah, atau struktur. Gambar itu tidak dimaksudkan sebagai gambar kerja atau dokumen teknis, dan ukuran di dalamnya tidak boleh dipakai sebagai dasar membangun, memugar, atau menilai kelayakan sebuah bangunan.
+Gambar di situs ini berupa sketsa dan diagram sederhana buatan kami sendiri yang menjelaskan bentuk, denah, atau struktur, serta gambar ilustrasi buatan komputer yang menghidupkan suasana tulisan dan bukan foto asli bangunan yang dibahas. Gambar itu tidak dimaksudkan sebagai gambar kerja atau dokumen teknis, dan ukuran di dalamnya tidak boleh dipakai sebagai dasar membangun, memugar, atau menilai kelayakan sebuah bangunan.
 
 ## Akurasi informasi
 
