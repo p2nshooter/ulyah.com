@@ -1724,6 +1724,9 @@ jobs:
             exit 0
           fi
           blocked=""
+          # a domain served by its static copy (statis-muslim.yml) stays there: the Worker has no content data since D1 is gone
+          cur=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/domains?hostname=ulyah.com" | jq -r '.result[0].service // empty')
+          if [ "${cur#statis-}" != "$cur" ]; then echo "ulyah.com is served by its static copy ($cur) — left as it is"; exit 0; fi
           for host in ulyah.com www.ulyah.com; do
             resp=$(curl -s -X PUT -H "$AUTH" -H "$AUTH_EMAIL" -H "Content-Type: application/json" \
               -d "{\"zone_id\":\"$ZONE_ID\",\"hostname\":\"$host\",\"service\":\"ulyah-web\",\"environment\":\"production\",\"override_existing_origin\":true}" \
@@ -1789,6 +1792,9 @@ jobs:
             echo "::warning::1fr.fr zone not found on this account/token — onefaith-web stays on workers.dev until the zone is added."
             exit 0
           fi
+          # a domain served by its static copy (statis-muslim.yml) stays there: the Worker has no content data since D1 is gone
+          cur=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/domains?hostname=1fr.fr" | jq -r '.result[0].service // empty')
+          if [ "${cur#statis-}" != "$cur" ]; then echo "1fr.fr is served by its static copy ($cur) — left as it is"; exit 0; fi
           for host in 1fr.fr www.1fr.fr; do
             resp=$(curl -s -X PUT -H "$AUTH" -H "$AUTH_EMAIL" -H "Content-Type: application/json" \
               -d "{\"zone_id\":\"$ZONE_ID\",\"hostname\":\"$host\",\"service\":\"onefaith-web\",\"environment\":\"production\"}" \
@@ -1827,6 +1833,9 @@ jobs:
             echo "::warning::tilawa.de zone not found on this account/token — tilawa-web stays on workers.dev until the zone is added."
             exit 0
           fi
+          # a domain served by its static copy (statis-muslim.yml) stays there: the Worker has no content data since D1 is gone
+          cur=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/domains?hostname=tilawa.de" | jq -r '.result[0].service // empty')
+          if [ "${cur#statis-}" != "$cur" ]; then echo "tilawa.de is served by its static copy ($cur) — left as it is"; exit 0; fi
           for host in tilawa.de www.tilawa.de; do
             resp=$(curl -s -X PUT -H "$AUTH" -H "$AUTH_EMAIL" -H "Content-Type: application/json" \
               -d "{\"zone_id\":\"$ZONE_ID\",\"hostname\":\"$host\",\"service\":\"tilawa-web\",\"environment\":\"production\"}" \
@@ -1865,6 +1874,9 @@ jobs:
             echo "::warning::xad.es zone not found on this account/token — xad-web stays on workers.dev until the zone is added."
             exit 0
           fi
+          # a domain served by its static copy (statis-muslim.yml) stays there: the Worker has no content data since D1 is gone
+          cur=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/domains?hostname=xad.es" | jq -r '.result[0].service // empty')
+          if [ "${cur#statis-}" != "$cur" ]; then echo "xad.es is served by its static copy ($cur) — left as it is"; exit 0; fi
           for host in xad.es www.xad.es; do
             # override_existing_origin: xad.es was previously bound to the old
             # standalone xad-es tech-article worker. Without this flag Cloudflare
@@ -1902,6 +1914,9 @@ jobs:
             echo "::warning::dawa.im zone not found on this account/token — dawaim-web stays on workers.dev until the zone is added."
             exit 0
           fi
+          # a domain served by its static copy (statis-muslim.yml) stays there: the Worker has no content data since D1 is gone
+          cur=$(curl -s -H "$AUTH" -H "$AUTH_EMAIL" "$CF/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/domains?hostname=dawa.im" | jq -r '.result[0].service // empty')
+          if [ "${cur#statis-}" != "$cur" ]; then echo "dawa.im is served by its static copy ($cur) — left as it is"; exit 0; fi
           for host in dawa.im www.dawa.im; do
             resp=$(curl -s -X PUT -H "$AUTH" -H "$AUTH_EMAIL" -H "Content-Type: application/json" \
               -d "{\"zone_id\":\"$ZONE_ID\",\"hostname\":\"$host\",\"service\":\"dawaim-web\",\"environment\":\"production\"}" \
