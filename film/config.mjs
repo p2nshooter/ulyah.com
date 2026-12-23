@@ -40,6 +40,11 @@ function seedStories() {
 const plain = (t) => String(t || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 
 export default {
+  // Long films, about 10 minutes (owner, 23 Dec 2026): one continuous narration from the ulyah.com story, smooth
+  // camera moves over places and nature only, a theme. Never people, faces, prophets, companions or angels.
+  long: true, minutes: 10, clips: 6,
+  themes: ['patience', 'trust in Allah', 'gratitude', 'honesty', 'mercy', 'courage in truth', 'repentance', 'kindness to parents', 'justice', 'humility'],
+  longBrief: (src) => `Make a reverent narrated film about ${src.topic}, using ONLY this source text from ulyah.com:\n"""\n${src.text}\n"""\nFollow the order of the source and never add events, dates, numbers, quotations or verses that are not in it. Only the narrator speaks. Every picture shows only places, nature, sky, architecture and objects: never people, faces, prophets, companions or angels. The title names ${src.topic}.`,
   // Animated episodes (owner, 22 Dec 2026): moving scenery only, a narrator tells the story; no people, no faces.
   animated: true, shots: 18, episodesPerDay: 1, cast: [],
   voices: { narrator: { model: 'en/en_US/ryan/medium/en_US-ryan-medium', pace: 1.08 } },
