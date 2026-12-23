@@ -64,7 +64,11 @@ jobs:
     env:
       # Penulis Mitra (pemilik, 22 Des 2026): alamat Worker mitra, satu secret seperti PELUKIS_MITRA di axto.io.
       # Pelukis Mitra (23 Des 2026): PELUKIS_MITRA = Worker di akun yang menganggur, khusus gambar artikel.
-      PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }}
+      # Worker mitra yang TERPAKAI oleh mesin ini (pemilik, 23 Des 2026: „tandai terpakai“) — jangan dipakai mesin lain:
+      #   - penulis-mitra di akun Cloudflare th   (alamat dari secret PENULIS_MITRA) — teks + gambar
+      #   - penulis-mitra di akun Cloudflare axto.dev, https://mitra.axto.dev (p2nshooter/axtodev) — teks + gambar
+      #   Keduanya hanya jatah GRATIS (berhenti di 9.000 neuron/hari) dan hanya menerima job repo ini lewat token OIDC.
+      PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }} https://mitra.axto.dev
       PELUKIS_MITRA: ${{ secrets.PELUKIS_MITRA }}
       AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
@@ -111,7 +115,7 @@ jobs:
       models: read
       id-token: write
     env:
-      PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }}
+      PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }} https://mitra.axto.dev
       PELUKIS_MITRA: ${{ secrets.PELUKIS_MITRA }}
       AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
