@@ -28,6 +28,8 @@ on:
     branches: [main]
     paths:
       - 'scripts/statis-cermin.mjs'
+      - 'scripts/statis-tambal.ts'
+      - 'adsense-stack.json'
       - '.github/workflows/statis-muslim.yml'
 
 permissions:
@@ -68,7 +70,9 @@ jobs:
       - uses: actions/checkout@v7
         if: steps.pilih.outputs.jalan == 'ya'
         with:
-          sparse-checkout: scripts
+          sparse-checkout: |
+            scripts
+            packages/shared/src
       - uses: actions/setup-node@v7
         if: steps.pilih.outputs.jalan == 'ya'
         with:
@@ -85,7 +89,9 @@ jobs:
         if: steps.pilih.outputs.jalan == 'ya'
         id: asal
         run: |
-          # the account behind the origin is found from its workers.dev address; a site with no answer keeps its copy
+          # the account behind the origin is found from its workers.dev address; a site with no answer keeps its copy.
+          # 23 Dec 2026: do NOT point this at the new account (axto-70a98c45) until the content is in R2 there — without D1 its
+          # Workers answer 404 for surah pages and empty hadith pages, which would replace the good copy.
           for sub in axto; do
             url="https://${{ matrix.asal }}.$sub.workers.dev"
             code=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "$url/ads.txt" || true)
@@ -119,6 +125,13 @@ jobs:
         with:
           path: .cermin/${{ matrix.domain }}
           key: cermin-${{ matrix.domain }}-${{ github.run_id }}
+
+      - name: One AdSense code and hreflang on the copy
+        if: steps.pilih.outputs.jalan == 'ya'
+        env:
+          SITUS: ${{ matrix.domain }}
+        run: |
+          if [ -f "$KELUAR/index.html" ]; then npx -y tsx@4 scripts/statis-tambal.ts; fi
 
       - name: Ready to serve?
         if: steps.pilih.outputs.jalan == 'ya'
