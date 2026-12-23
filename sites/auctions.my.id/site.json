@@ -1,0 +1,136 @@
+{
+  "domain": "auctions.my.id",
+  "since": "2026-12-23",
+  "name": "KOLEKTA",
+  "expansion": "Kolektor, Lelang & Kisah Benda",
+  "tagline": "Panduan mengenal, menilai, dan merawat benda koleksi, dari pasar loak sampai balai lelang",
+  "description": "KOLEKTA membahas dunia koleksi dan lelang: barang antik, perangko dan uang lama, cara kerja lelang, menilai keaslian, merawat koleksi, dan sejarah benda.",
+  "lang": "id",
+  "locale": "id-ID",
+  "ogLocale": "id_ID",
+  "trackId": "auctions-my-id",
+  "worker": "auctions-my-id",
+  "themeColor": "#5a1a22",
+  "email": "redaksi@auctions.my.id",
+  "author": "Redaksi KOLEKTA",
+  "fonts": "https://fonts.googleapis.com/css2?family=Prata&family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap",
+  "paths": {
+    "article": "/ulasan/",
+    "category": "/rak/"
+  },
+  "categories": [
+    {
+      "slug": "barang-antik",
+      "name": "Barang Antik",
+      "icon": "guci",
+      "description": "Keramik, perabot kayu, lampu, jam, dan perkakas rumah tangga lama: mengenali usia, gaya, dan asal-usulnya sebelum membeli atau mewariskannya."
+    },
+    {
+      "slug": "perangko-numismatik",
+      "name": "Perangko & Numismatik",
+      "icon": "koin",
+      "description": "Filateli dan numismatik untuk pemula: perangko, sampul hari pertama, koin, dan uang kertas lama, serta istilah kondisi yang dipakai para kolektor."
+    },
+    {
+      "slug": "cara-kerja-lelang",
+      "name": "Cara Kerja Lelang",
+      "icon": "palu",
+      "description": "Dari balai lelang swasta, lelang daring, hingga lelang resmi negara melalui KPKNL: tahapan, jaminan, biaya, dan hal yang perlu dipahami sebelum menawar."
+    },
+    {
+      "slug": "menilai-keaslian",
+      "name": "Menilai Keaslian",
+      "icon": "kaca",
+      "description": "Tanda keaslian, reproduksi dan pemalsuan, pentingnya dokumen asal-usul, serta kapan perlu meminta pendapat ahli atau penilai yang berwenang."
+    },
+    {
+      "slug": "merawat-koleksi",
+      "name": "Merawat & Menyimpan Koleksi",
+      "icon": "lemari",
+      "description": "Kelembapan, cahaya, debu, serangga, dan jamur di iklim tropis: cara menyimpan, membersihkan, dan mencatat koleksi agar tetap terjaga lintas generasi."
+    },
+    {
+      "slug": "sejarah-benda",
+      "name": "Sejarah Benda",
+      "icon": "jam",
+      "description": "Kisah di balik benda sehari-hari dan benda langka: bagaimana dibuat, siapa yang memakainya, dan apa yang diceritakannya tentang zaman dan masyarakatnya."
+    }
+  ],
+  "promo": {
+    "slug": "museum-axto",
+    "label": "✦ Museum AXTO"
+  },
+  "menu": [
+    { "label": "Tentang Kami", "href": "/tentang-kami/" },
+    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" },
+    { "label": "Kontak", "href": "/kontak/" }
+  ],
+  "legal": [
+    { "label": "Kebijakan Privasi", "href": "/kebijakan-privasi/" },
+    { "label": "Kebijakan Cookie", "href": "/kebijakan-cookie/" },
+    { "label": "Syarat dan Ketentuan", "href": "/syarat-dan-ketentuan/" },
+    { "label": "Disclaimer", "href": "/disclaimer/" },
+    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" }
+  ],
+  "draft": true,
+  "en": {
+    "since": "2026-12-23",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Collectors, Auctions & the Stories of Objects",
+    "tagline": "Guides to recognising, assessing and caring for collectable objects, from flea markets to auction houses",
+    "description": "KOLEKTA covers collecting and auctions: antiques, stamps and old money, how auctions work, judging authenticity, caring for a collection and object history.",
+    "author": "KOLEKTA editorial team",
+    "paths": {
+      "article": "/en/notes/",
+      "category": "/en/shelves/"
+    },
+    "categories": {
+      "barang-antik": {
+        "slug": "antiques",
+        "name": "Antiques",
+        "description": "Ceramics, wooden furniture, lamps, clocks and old household tools: recognising their age, style and origin before buying or passing them on."
+      },
+      "perangko-numismatik": {
+        "slug": "stamps-coins",
+        "name": "Stamps & Numismatics",
+        "description": "Philately and numismatics for beginners: stamps, first day covers, coins and old banknotes, and the condition terms collectors use."
+      },
+      "cara-kerja-lelang": {
+        "slug": "how-auctions-work",
+        "name": "How Auctions Work",
+        "description": "From private auction houses and online auctions to official state auctions through KPKNL: the stages, deposits, fees and what to understand before bidding."
+      },
+      "menilai-keaslian": {
+        "slug": "judging-authenticity",
+        "name": "Judging Authenticity",
+        "description": "Signs of authenticity, reproductions and forgeries, why provenance documents matter, and when to ask an expert or an authorised appraiser."
+      },
+      "merawat-koleksi": {
+        "slug": "caring-for-collections",
+        "name": "Caring for & Storing Collections",
+        "description": "Humidity, light, dust, insects and mould in a tropical climate: how to store, clean and record a collection so it lasts for generations."
+      },
+      "sejarah-benda": {
+        "slug": "object-history",
+        "name": "The History of Objects",
+        "description": "The stories behind everyday and rare objects: how they were made, who used them, and what they tell us about their time and society."
+      }
+    },
+    "promo": {
+      "label": "✦ AXTO Museum"
+    },
+    "menu": [
+      { "label": "About Us", "href": "/tentang-kami/" },
+      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" },
+      { "label": "Contact", "href": "/kontak/" }
+    ],
+    "legal": [
+      { "label": "Privacy Policy", "href": "/kebijakan-privasi/" },
+      { "label": "Cookie Policy", "href": "/kebijakan-cookie/" },
+      { "label": "Terms and Conditions", "href": "/syarat-dan-ketentuan/" },
+      { "label": "Disclaimer", "href": "/disclaimer/" },
+      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" }
+    ]
+  }
+}

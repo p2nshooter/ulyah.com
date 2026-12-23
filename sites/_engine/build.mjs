@@ -75,6 +75,21 @@ const WORDS = {
     toolsLead: "Free calculators that run in your browser: no sign-up, and nothing you type is sent anywhere.",
     toolsOpen: "Open",
   },
+  id: {
+    sources: "Sumber dan bacaan lanjutan",
+    checked: "Terakhir diperiksa pada",
+    updatesSlug: "pembaruan",
+    updatesTitle: "Pembaruan",
+    updatesDescription: (n) => `Apa yang baru terbit di NAME dan panduan mana yang kami perbarui, lengkap dengan tanggal: ${n} catatan, yang terbaru di atas.`,
+    updatesIntro: "Halaman ini mencatat kapan setiap panduan terbit dan kapan kami memperbaruinya. Tanggalnya diambil langsung dari artikel: yang tertulis di sini juga tertulis di awal setiap tulisan.",
+    published: (n) => (n === 1 ? "Terbit" : `${n} panduan baru`),
+    updated: (n) => (n === 1 ? "Diperbarui" : `${n} panduan diperbarui`),
+    toolsKicker: "Alat bantu",
+    calcTitle: "Hitung dengan angka Anda sendiri",
+    toolsTitle: "Hitung sendiri dengan angka Anda",
+    toolsLead: "Kalkulator gratis yang berjalan di peramban Anda: tanpa mendaftar, dan tidak ada yang Anda ketik yang dikirim ke mana pun.",
+    toolsOpen: "Buka",
+  },
   fr: {
     sources: "Sources et pour aller plus loin",
     checked: "Vérifié pour la dernière fois le",
@@ -512,8 +527,8 @@ export async function build(domain, { quiet = false } = {}) {
       `@keyframes eco-glow{0%,100%{text-shadow:0 0 0 rgba(201,162,39,0)}50%{text-shadow:0 0 14px rgba(201,162,39,.55)}}</style>`;
   }
 
-  const LANG_NAME = { de: "Deutsch", es: "Español", en: "English", fr: "Français" };
-  const LANG_LABEL = { de: "Sprache", es: "Idioma", en: "Language", fr: "Langue" };
+  const LANG_NAME = { de: "Deutsch", es: "Español", en: "English", fr: "Français", id: "Bahasa Indonesia" };
+  const LANG_LABEL = { de: "Sprache", es: "Idioma", en: "Language", fr: "Langue", id: "Bahasa" };
   const langStyle =
     `<style>.engine-lang{display:flex;justify-content:flex-end;gap:10px;padding:6px 16px;font:500 14px/1.3 system-ui,sans-serif;position:relative;z-index:5}` +
     `.engine-lang a{color:inherit;text-decoration:none;border:1px solid color-mix(in srgb,currentColor 30%,transparent);border-radius:999px;padding:4px 12px;background:color-mix(in srgb,currentColor 6%,transparent)}` +

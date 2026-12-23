@@ -60,7 +60,10 @@ jobs:
       contents: write
       actions: write
       models: read # GitHub Models (tier gratis) sebagai salah satu kunci di kolam
+      id-token: write # token OIDC untuk Penulis Mitra (Worker di akun th; tidak ada kunci yang dibagi)
     env:
+      # Penulis Mitra (pemilik, 22 Des 2026): alamat Worker mitra, satu secret seperti PELUKIS_MITRA di axto.io.
+      PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }}
       AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
       AI_BARU_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
@@ -104,7 +107,9 @@ jobs:
     permissions:
       contents: read
       models: read
+      id-token: write
     env:
+      PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }}
       AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
       AI_BARU_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}

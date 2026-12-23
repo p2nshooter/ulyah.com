@@ -68,8 +68,32 @@ const AKUN = [
   ["baru", process.env.AI_BARU_ACCOUNT_ID, process.env.AI_BARU_API_KEY, process.env.AI_BARU_EMAIL],
   ["lama", process.env.AI_LAMA_ACCOUNT_ID, process.env.AI_LAMA_API_KEY, process.env.AI_LAMA_EMAIL],
 ].filter((a) => a[1] && a[2] && a[3] && BATAS[a[0]] > 0).map(([nama, acc, key, email]) => ({ nama, acc, key, email, batas: BATAS[nama], nyata: 0, kini: 0, habis: false }));
-const BAHASA = { de: "German", es: "Spanish (Spain)", en: "English", fr: "French" };
-const LANJUT = { de: "Passend dazu", es: "También te puede interesar", en: "Keep reading", fr: "À lire aussi" };
+// Penulis Mitra (pemilik, 22 Des 2026: „worker nya aja yg lu kirim kaya axto.io“): Worker di akun Cloudflare lain (th) yang
+// menulis & melukis dengan jatah GRATIS akunnya sendiri. Alamatnya dari secret PENULIS_MITRA (boleh beberapa, dipisah koma
+// atau spasi); tidak pernah dicetak. Job ini membuktikan dirinya dengan token OIDC GitHub (audience "penulis-mitra"), jadi
+// tidak ada kunci yang dibagi. Worker berhenti sendiri di 9.000 neuron/hari dan melaporkan pemakaian NYATA lewat /jatah.
+for (const [i, url] of (process.env.PENULIS_MITRA || "").split(/[\s,]+/).filter((u) => /^https:\/\/[^\s/]+$/.test(u.replace(/\/+$/, ""))).entries()) {
+  AKUN.push({ nama: `mitra${i + 1}`, url: url.replace(/\/+$/, ""), batas: BEBAS, nyata: 0, kini: 0, habis: false, mitra: true });
+}
+let tokenOidc = { nilai: "", sampai: 0 };
+async function oidc() {
+  if (tokenOidc.nilai && Date.now() < tokenOidc.sampai) return tokenOidc.nilai;
+  const u = process.env.ACTIONS_ID_TOKEN_REQUEST_URL, t = process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN;
+  if (!u || !t) throw new Error("tidak ada token identitas di job ini (permissions: id-token: write)");
+  const r = await fetch(`${u}&audience=penulis-mitra`, { headers: { Authorization: `bearer ${t}` }, signal: AbortSignal.timeout(30_000) });
+  const j = await r.json().catch(() => ({}));
+  if (!j.value) throw new Error(`token identitas ${r.status}`);
+  tokenOidc = { nilai: j.value, sampai: Date.now() + 4 * 60_000 };
+  return j.value;
+}
+/** Alamat dan kepala panggilan Workers AI: akun sendiri lewat REST Cloudflare, mitra lewat Worker-nya (OIDC). */
+async function panggilAI(a, model, body, ms) {
+  const url = a.url ? `${a.url}/ai/run/${model}` : `https://api.cloudflare.com/client/v4/accounts/${a.acc}/ai/run/${model}`;
+  const headers = a.url ? { Authorization: `Bearer ${await oidc()}`, "content-type": "application/json" } : { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" };
+  return fetch(url, { method: "POST", headers, body: JSON.stringify(body), signal: AbortSignal.timeout(ms) });
+}
+const BAHASA = { de: "German", es: "Spanish (Spain)", en: "English", fr: "French", id: "Indonesian (Bahasa Indonesia, natural and standard, addressing the reader as \"Anda\")" };
+const LANJUT = { de: "Passend dazu", es: "También te puede interesar", en: "Keep reading", fr: "À lire aussi", id: "Baca juga" };
 const MIN_KATA = (lang) => (lang === "de" ? 1350 : 1500);
 const LANTAI_EN = (lang) => (lang === "de" ? 0.95 : 0.85); // check.mjs: ≥ 90 % (de) / 78 % (es) — dengan cadangan
 const LARANGAN = /\d+(?:[.,]\d+)?\s?%|€|\$|£|laut (?:einer|neuer|aktueller) Studie|Studien (?:zeigen|belegen)|según (?:un|varios) estudios?|los estudios (?:demuestran|muestran)|studies (?:show|have shown)|according to (?:a|one) (?:study|survey)/i;
@@ -80,6 +104,12 @@ const hariIni = () => new Date().toISOString().slice(0, 10);
 
 // ───────────────────────────── rem biaya (GraphQL pemakaian nyata) ─────────────────────────────
 async function neuronHariIni(a) {
+  if (a.url) {
+    const r = await fetch(`${a.url}/jatah`, { headers: { Authorization: `Bearer ${await oidc()}` }, signal: AbortSignal.timeout(30_000) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || typeof j.terpakai !== "number") throw new Error(`jatah ${a.nama}: ${r.status}`);
+    return j.terpakai;
+  }
   const q = "query($acc:String!,$d:Date!){viewer{accounts(filter:{accountTag:$acc}){aiInferenceAdaptiveGroups(limit:1000,filter:{date:$d}){sum{totalNeurons}}}}}";
   const r = await fetch("https://api.cloudflare.com/client/v4/graphql", { method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" }, body: JSON.stringify({ query: q, variables: { acc: a.acc, d: hariIni() } }), signal: AbortSignal.timeout(30_000) });
   const j = await r.json().catch(() => ({}));
@@ -89,12 +119,14 @@ async function neuronHariIni(a) {
 }
 const perkiraan = (model, masuk, keluar) => { const [i, o] = TARIF[model] ?? [60_000, 250_000]; return (masuk * i + keluar * o) / 1e6; };
 /** Teks hanya di akun baru; foto boleh di jatah gratis akun lama dulu (aturan 2 Des), lalu akun baru. */
+const urutFoto = (a) => (a.nama === "lama" ? 0 : a.mitra ? 1 : 2);
 function akunBebas(butuh, jenis = "teks") {
-  const urut = jenis === "foto" ? [...AKUN].sort((p, r) => (p.nama === "lama" ? -1 : 0) - (r.nama === "lama" ? -1 : 0)) : AKUN.filter((a) => a.nama === "baru");
+  // teks: akun baru dan Penulis Mitra (akun lama hanya foto, aturan 2 Des); foto: akun lama dulu, lalu mitra, lalu akun baru.
+  const urut = jenis === "foto" ? [...AKUN].sort((p, r) => urutFoto(p) - urutFoto(r)) : AKUN.filter((a) => a.nama === "baru" || a.mitra).sort((p, r) => (r.mitra ? 1 : 0) - (p.mitra ? 1 : 0));
   for (const a of urut) if (!a.habis && a.nyata + a.kini + butuh <= a.batas) return a;
   return null;
 }
-const sisaNeuron = (jenis = "teks") => (jenis === "foto" ? AKUN : AKUN.filter((a) => a.nama === "baru")).reduce((n, a) => n + (a.habis ? 0 : Math.max(0, a.batas - a.nyata - a.kini)), 0);
+const sisaNeuron = (jenis = "teks") => (jenis === "foto" ? AKUN : AKUN.filter((a) => a.nama === "baru" || a.mitra)).reduce((n, a) => n + (a.habis ? 0 : Math.max(0, a.batas - a.nyata - a.kini)), 0);
 // buku neuron bersama (R2): pemakaian tercatat walau GraphQL terlambat, dan putaran berikutnya membacanya
 const kunciBuku = (d = hariIni()) => `mesin/neuron/${d}.json`;
 async function bacaBuku(d = hariIni()) {
@@ -135,10 +167,7 @@ async function tanya(a, model, messages, max_tokens, { kolam = true } = {}) {
   // Naskah induk harian (kolam:false) selalu lewat Workers AI.
   if (PUTAR && kolam) { const h = await PUTAR.tanya(messages, max_tokens); if (h) return h; }
   if (!a || a.nyata + a.kini + 400 > a.batas) throw new Error("semua kunci gratis sedang beristirahat dan jatah gratis Workers AI hari ini hampir habis");
-  const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${a.acc}/ai/run/${model}`, {
-    method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" },
-    body: JSON.stringify(/gpt-oss/.test(model) ? { input: messages, max_output_tokens: max_tokens, reasoning: { effort: "low" } } : { messages, max_tokens, temperature: 0.6, ...(/gemma-4/.test(model) ? { chat_template_kwargs: { enable_thinking: false } } : {}) }), signal: AbortSignal.timeout(240_000),
-  });
+  const r = await panggilAI(a, model, /gpt-oss/.test(model) ? { input: messages, max_output_tokens: max_tokens, reasoning: { effort: "low" } } : { messages, max_tokens, temperature: 0.6, ...(/gemma-4/.test(model) ? { chat_template_kwargs: { enable_thinking: false } } : {}) }, 240_000);
   const j = await r.json().catch(() => ({}));
   if (!j.success) {
     const m = (j.errors ?? []).map((e) => `${e.code} ${e.message}`).join("; ") || `HTTP ${r.status}`;
@@ -175,10 +204,7 @@ async function muatSharp() {
 async function foto(a, prompt) {
   let galat = "";
   for (let i = 0; i < 2; i += 1) {
-    const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${a.acc}/ai/run/${MODEL_FOTO}`, {
-      method: "POST", headers: { "X-Auth-Email": a.email, "X-Auth-Key": a.key, "content-type": "application/json" },
-      body: JSON.stringify({ prompt, steps: LANGKAH_FOTO }), signal: AbortSignal.timeout(120_000),
-    }).catch((e) => ({ json: async () => ({ errors: [{ message: e.message }] }) }));
+    const r = await panggilAI(a, MODEL_FOTO, { prompt, steps: LANGKAH_FOTO }, 120_000).catch((e) => ({ json: async () => ({ errors: [{ message: e.message }] }) }));
     const j = await r.json().catch(() => ({}));
     a.kini += NEURON_FOTO;
     const b64 = j.result?.image;
@@ -556,7 +582,7 @@ async function putaranHarian(daftar, hitung) {
       await r2Put(kunciBuku(), JSON.stringify(b2), "application/json").catch(() => {});
     } catch (e) { hitung.gagal += 1; log(`  ✗ HARIAN ${s.d}: ${String(e.message).slice(0, 200)}`); }
     await segarkan();
-    if (AKUN.find((x) => x.nama === "baru")?.habis4006) { log("- akun baru: jatah gratis harian habis (4006) — berhenti, aktif lagi setelah 00.00 UTC"); return false; }
+    if (AKUN.filter((x) => x.nama === "baru" || x.mitra).every((x) => x.habis4006 || x.habis)) { log("- akun baru dan Penulis Mitra: jatah gratis harian habis — berhenti, aktif lagi setelah 00.00 UTC"); return false; }
   }
   return true;
 }

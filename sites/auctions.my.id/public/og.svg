@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e2430"/><stop offset="1" stop-color="#2e0d12"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58e"/><stop offset=".55" stop-color="#c39143"/><stop offset="1" stop-color="#8a6022"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#24100f"/>
+  <rect x="690" y="70" width="440" height="470" rx="8" fill="url(#v)" stroke="url(#b)" stroke-width="10"/>
+  <path d="M690 300h440" stroke="url(#b)" stroke-width="5"/>
+  <circle cx="800" cy="200" r="62" fill="url(#b)"/><circle cx="800" cy="200" r="51" fill="#fbf6e9"/>
+  <path d="M800 200v-34M800 200l22 14" stroke="#3b2a1a" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="1000" cy="200" r="52" fill="url(#b)" stroke="#8a6022" stroke-width="3"/><circle cx="1000" cy="200" r="40" fill="none" stroke="#fff3c9" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="760" y="340" width="130" height="160" fill="#f6efdc"/><rect x="774" y="354" width="102" height="116" fill="#2f6b5a"/><path d="M786 456l24-38 18 24 14-18 26 32z" fill="#cfe3c2"/>
+  <path d="M1080 400L990 432" stroke="#8b5530" stroke-width="14" stroke-linecap="round"/>
+  <rect x="950" y="410" width="66" height="44" rx="8" transform="rotate(-20 983 432)" fill="#8b5530" stroke="#c39143" stroke-width="4"/>
+  <rect x="940" y="474" width="150" height="30" rx="6" fill="#3a2112" stroke="#c39143" stroke-width="3"/>
+  <text x="80" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="104" fill="#f3d58e" letter-spacing="6">KOLEKTA</text>
+  <text x="84" y="314" font-family="Georgia, serif" font-size="34" fill="#f1e4c8">Kolektor, Lelang &amp; Kisah Benda</text>
+  <path d="M84 350h420" stroke="#c39143" stroke-width="3"/>
+  <text x="84" y="406" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#e8d8b8">Mengenal, menilai, dan merawat benda koleksi,</text>
+  <text x="84" y="444" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#e8d8b8">dari pasar loak sampai balai lelang</text>
+  <text x="84" y="540" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#c39143" letter-spacing="3">auctions.my.id</text>
+</svg>

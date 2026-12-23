@@ -1,0 +1,136 @@
+{
+  "domain": "acquisition.my.id",
+  "since": "2026-12-23",
+  "name": "CAKAP",
+  "expansion": "Ruang Belajar Keterampilan Baru",
+  "tagline": "Panduan praktis untuk belajar apa saja dengan cara yang lebih cerdas, dari kebiasaan kecil sampai keahlian baru",
+  "description": "CAKAP adalah majalah daring berbahasa Indonesia tentang belajar keterampilan baru: teknik belajar efektif, bahasa asing, keterampilan digital, karier, membaca dan menulis, serta kebiasaan dan fokus.",
+  "lang": "id",
+  "locale": "id-ID",
+  "ogLocale": "id_ID",
+  "trackId": "acquisition-my-id",
+  "worker": "acquisition-my-id",
+  "themeColor": "#22262e",
+  "email": "redaksi@acquisition.my.id",
+  "author": "Redaksi CAKAP",
+  "fonts": "https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700;800&family=Bitter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
+  "paths": {
+    "article": "/pelajaran/",
+    "category": "/jalur/"
+  },
+  "categories": [
+    {
+      "slug": "teknik-belajar",
+      "name": "Teknik Belajar Efektif",
+      "icon": "lampu",
+      "description": "Cara belajar yang didukung riset: latihan mengingat, pengulangan berjarak, membuat catatan yang berguna, belajar dari kesalahan, dan menyusun jadwal belajar yang realistis untuk pelajar dan pekerja."
+    },
+    {
+      "slug": "bahasa-asing",
+      "name": "Bahasa Asing",
+      "icon": "bicara",
+      "description": "Belajar bahasa Inggris, Arab, Jepang, Mandarin, atau bahasa lain secara mandiri: menambah kosakata, melatih pelafalan, berani berbicara, memilih materi, dan mempersiapkan tes kemampuan bahasa."
+    },
+    {
+      "slug": "keterampilan-digital",
+      "name": "Keterampilan Digital",
+      "icon": "laptop",
+      "description": "Keterampilan komputer yang dicari di sekolah dan tempat kerja: mengetik cepat, mengolah dokumen dan lembar kerja, dasar pemrograman, keamanan akun, serta memakai aplikasi kerja sama tim dengan rapi."
+    },
+    {
+      "slug": "karier",
+      "name": "Karier & Dunia Kerja",
+      "icon": "tas",
+      "description": "Menyiapkan diri untuk dunia kerja: menulis CV dan surat lamaran, menghadapi wawancara, membangun portofolio, belajar di tempat kerja, berpindah bidang, dan merencanakan pengembangan diri."
+    },
+    {
+      "slug": "membaca-menulis",
+      "name": "Membaca & Menulis",
+      "icon": "buku",
+      "description": "Membangun kebiasaan membaca, memahami bacaan yang sulit, meringkas, menulis esai dan laporan yang jelas, menyunting tulisan sendiri, serta memakai ejaan bahasa Indonesia yang baik dan benar."
+    },
+    {
+      "slug": "kebiasaan-fokus",
+      "name": "Kebiasaan & Fokus",
+      "icon": "target",
+      "description": "Menjaga fokus di tengah gangguan ponsel, membangun kebiasaan kecil yang bertahan, mengatur waktu dan energi, tidur dan istirahat yang cukup, serta tetap termotivasi saat kemajuan terasa lambat."
+    }
+  ],
+  "promo": {
+    "slug": "museum-axto",
+    "label": "✦ Museum AXTO"
+  },
+  "menu": [
+    { "label": "Tentang Kami", "href": "/tentang-kami/" },
+    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" },
+    { "label": "Kontak", "href": "/kontak/" }
+  ],
+  "legal": [
+    { "label": "Kebijakan Privasi", "href": "/kebijakan-privasi/" },
+    { "label": "Kebijakan Cookie", "href": "/kebijakan-cookie/" },
+    { "label": "Syarat dan Ketentuan", "href": "/syarat-dan-ketentuan/" },
+    { "label": "Disclaimer", "href": "/disclaimer/" },
+    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" }
+  ],
+  "draft": true,
+  "en": {
+    "since": "2026-12-23",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "A Place to Learn New Skills",
+    "tagline": "Practical guides to learning anything more wisely, from small habits to brand-new skills",
+    "description": "CAKAP is an online magazine about learning new skills: effective study techniques, foreign languages, digital skills, careers, reading and writing, and habits and focus.",
+    "author": "CAKAP editorial team",
+    "paths": {
+      "article": "/en/lessons/",
+      "category": "/en/paths/"
+    },
+    "categories": {
+      "teknik-belajar": {
+        "slug": "study-techniques",
+        "name": "Effective Study Techniques",
+        "description": "Research-backed ways to learn: retrieval practice, spaced repetition, useful notes, learning from mistakes and realistic study schedules for students and working people."
+      },
+      "bahasa-asing": {
+        "slug": "foreign-languages",
+        "name": "Foreign Languages",
+        "description": "Teaching yourself English, Arabic, Japanese, Mandarin or another language: building vocabulary, practising pronunciation, speaking with confidence, choosing materials and preparing for language tests."
+      },
+      "keterampilan-digital": {
+        "slug": "digital-skills",
+        "name": "Digital Skills",
+        "description": "Computer skills that schools and workplaces look for: fast typing, documents and spreadsheets, programming basics, account security and tidy use of team collaboration apps."
+      },
+      "karier": {
+        "slug": "careers",
+        "name": "Careers & Work",
+        "description": "Getting ready for work: writing a CV and cover letter, handling interviews, building a portfolio, learning on the job, changing fields and planning long-term development."
+      },
+      "membaca-menulis": {
+        "slug": "reading-writing",
+        "name": "Reading & Writing",
+        "description": "Building a reading habit, understanding difficult texts, summarising, writing clear essays and reports, editing your own writing and using correct Indonesian spelling."
+      },
+      "kebiasaan-fokus": {
+        "slug": "habits-focus",
+        "name": "Habits & Focus",
+        "description": "Staying focused despite phone distractions, building small habits that last, managing time and energy, getting enough sleep and rest, and keeping motivated when progress feels slow."
+      }
+    },
+    "promo": {
+      "label": "✦ AXTO Museum"
+    },
+    "menu": [
+      { "label": "About Us", "href": "/tentang-kami/" },
+      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" },
+      { "label": "Contact", "href": "/kontak/" }
+    ],
+    "legal": [
+      { "label": "Privacy Policy", "href": "/kebijakan-privasi/" },
+      { "label": "Cookie Policy", "href": "/kebijakan-cookie/" },
+      { "label": "Terms and Conditions", "href": "/syarat-dan-ketentuan/" },
+      { "label": "Disclaimer", "href": "/disclaimer/" },
+      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" }
+    ]
+  }
+}

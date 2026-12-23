@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="gl" cx=".85" cy=".35" r=".7"><stop offset="0" stop-color="#f6c770" stop-opacity=".45"/><stop offset=".5" stop-color="#9b4a22" stop-opacity=".15"/><stop offset="1" stop-color="#1d120b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="lf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efdcaa"/><stop offset="1" stop-color="#d7bb7f"/></linearGradient>
+    <radialGradient id="fl" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#fff4c9"/><stop offset=".5" stop-color="#f6b445"/><stop offset="1" stop-color="#c2521e" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#1d120b"/>
+  <rect width="1200" height="630" fill="url(#gl)"/>
+  <path d="M0 530h1200v100H0z" fill="#3a2114"/>
+  <path d="M0 530h1200" stroke="#7a4a2c" stroke-width="3"/>
+  <g transform="rotate(-2 900 324)"><rect x="640" y="300" width="440" height="48" rx="24" fill="url(#lf)" stroke="#8a6a3a" stroke-width="1.5"/><circle cx="730" cy="324" r="6" fill="#3a2414"/><circle cx="1000" cy="324" r="6" fill="#3a2414"/></g><g transform="rotate(1.5 900 376)"><rect x="640" y="352" width="440" height="48" rx="24" fill="url(#lf)" stroke="#8a6a3a" stroke-width="1.5"/><circle cx="730" cy="376" r="6" fill="#3a2414"/><circle cx="1000" cy="376" r="6" fill="#3a2414"/></g><g transform="rotate(-1 900 428)"><rect x="640" y="404" width="440" height="48" rx="24" fill="url(#lf)" stroke="#8a6a3a" stroke-width="1.5"/><circle cx="730" cy="428" r="6" fill="#3a2414"/><circle cx="1000" cy="428" r="6" fill="#3a2414"/></g><g transform="rotate(0.8 900 480)"><rect x="640" y="456" width="440" height="48" rx="24" fill="url(#lf)" stroke="#8a6a3a" stroke-width="1.5"/><circle cx="730" cy="480" r="6" fill="#3a2414"/><circle cx="1000" cy="480" r="6" fill="#3a2414"/></g>
+  <path d="M730 296v208M1000 296v208" stroke="#9b2f1f" stroke-width="3"/>
+  <path d="M680 318 q10 -12 20 0 t20 0 t20 0 t20 0 m10 0 q10 -12 20 0 t20 0 t20 0 t20 0 t20 0 m10 0 q10 -12 20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#3a2414" stroke-width="3" stroke-linecap="round"/><path d="M680 334 q10 -12 20 0 t20 0 t20 0 t20 0 m10 0 q10 -12 20 0 t20 0 t20 0 t20 0 t20 0 m10 0 q10 -12 20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#3a2414" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(1110 470)"><path d="M-44 20c0 16 18 26 44 26s44-10 44-26z" fill="#8c5a2b" stroke="#c48a45" stroke-width="2"/><circle cx="0" cy="-26" r="60" fill="url(#fl)" opacity=".5"/><path d="M0 18c-14-11-13-29 0-52 13 23 14 41 0 52z" fill="url(#fl)"/></g>
+  <circle cx="1040" cy="250" r="1.5" fill="#f6dc9c" opacity=".7"/><circle cx="1077" cy="221" r="2.5" fill="#f6dc9c" opacity=".7"/><circle cx="1114" cy="192" r="3.5" fill="#f6dc9c" opacity=".7"/><circle cx="1151" cy="163" r="1.5" fill="#f6dc9c" opacity=".7"/><circle cx="1048" cy="134" r="2.5" fill="#f6dc9c" opacity=".7"/><circle cx="1085" cy="105" r="3.5" fill="#f6dc9c" opacity=".7"/><circle cx="1122" cy="246" r="1.5" fill="#f6dc9c" opacity=".7"/><circle cx="1159" cy="217" r="2.5" fill="#f6dc9c" opacity=".7"/><circle cx="1056" cy="188" r="3.5" fill="#f6dc9c" opacity=".7"/><circle cx="1093" cy="159" r="1.5" fill="#f6dc9c" opacity=".7"/><circle cx="1130" cy="130" r="2.5" fill="#f6dc9c" opacity=".7"/><circle cx="1167" cy="101" r="3.5" fill="#f6dc9c" opacity=".7"/><circle cx="1064" cy="242" r="1.5" fill="#f6dc9c" opacity=".7"/><circle cx="1101" cy="213" r="2.5" fill="#f6dc9c" opacity=".7"/>
+  <rect x="60" y="64" width="64" height="6" rx="3" fill="#9b2f1f"/>
+  <text x="60" y="190" font-family="'Sorts Mill Goudy', Georgia, 'Times New Roman', serif" font-size="112" letter-spacing="14" fill="#fff3d6">NASKARA</text>
+  <text x="62" y="250" font-family="'Libre Franklin', Arial, sans-serif" font-size="30" fill="#f0cf7f">Naskah, Aksara &amp; Ragam Pustaka Nusantara</text>
+  <text x="62" y="330" font-family="'Libre Franklin', Arial, sans-serif" font-size="26" fill="#d9c49a">Naskah kuno · Aksara daerah</text>
+  <text x="62" y="370" font-family="'Libre Franklin', Arial, sans-serif" font-size="26" fill="#d9c49a">Sejarah buku · Perpustakaan</text>
+  <text x="62" y="410" font-family="'Libre Franklin', Arial, sans-serif" font-size="26" fill="#d9c49a">Merawat buku · Budaya baca</text>
+  <text x="62" y="585" font-family="'Libre Franklin', Arial, sans-serif" font-size="24" font-weight="600" fill="#fff3d6">7th.my.id</text>
+</svg>

@@ -57,6 +57,18 @@ const COPY = {
     luaja: "LUAJA — apprendre les langues en ligne",
     ticker: ["<b>LUAJA</b> · Apprendre sans limites", "Allemand, anglais et japonais, niveau par niveau", "Préparation au TOEFL et à l'IELTS", "Leçons interactives, audio et bibliothèque numérique", "<b>Commencer sur luaja.com →</b>"],
   },
+  // The Indonesian article sites (.my.id): axto.my.id is the museum's main address (owner, 22 Dec 2026).
+  id: {
+    label: "Dari jaringan kami",
+    kicker: "AXTO · Edisi eksklusif",
+    title: "Seni hidup, lahir hanya sekali.",
+    lead: "Karya orisinal 1/1 beranimasi di jaringan Base: jam yang berdetak, perangko bergerak, kaligrafi Al-Qur'an, hadis dan figur model. Setiap karya tumbuh dari DNA matematisnya sendiri dan tidak pernah diulang.",
+    cta: "Jelajahi koleksi eksklusif di axto.my.id",
+    rail: "Pilihan acak dari edisi eksklusif AXTO",
+    names: { "ex-time": "AXTO Jam", "ex-stamp": "AXTO Perangko", "ex-quran": "AXTO Al-Qur'an", "ex-model": "AXTO Model", "ex-hadith": "AXTO Hadis" },
+    luaja: "LUAJA — belajar bahasa secara daring",
+    ticker: ["<b>LUAJA</b> · Belajar Tanpa Batas", "Bahasa Jerman, Inggris dan Jepang, tingkat demi tingkat", "Persiapan TOEFL dan IELTS", "Pelajaran interaktif, audio dan perpustakaan digital", "<b>Mulai di luaja.com →</b>"],
+  },
   // oldco.in and profity.in (Hindi + English partner sites) render the band from this copy too.
   hi: {
     label: "हमारे नेटवर्क से",
@@ -129,8 +141,8 @@ export function ecoBand(lang, asset, { script = true } = {}) {
     `<p class="eco__label">${esc(w.label)}</p>` +
     `<div class="eco-axto"><div class="eco-axto__copy"><p class="eco-axto__kicker">${esc(w.kicker)}</p>` +
     `<p class="eco-axto__title">${esc(w.title)}</p><p class="eco-axto__lead">${esc(w.lead)}</p>` +
-    `<a class="eco-axto__cta" href="https://axto.io/en/exclusive" target="_blank" rel="noopener">${esc(w.cta)} <span aria-hidden="true">→</span></a></div>` +
-    `<div class="eco-rail" data-eco-rail data-axto-lang="en" role="region" aria-label="${esc(w.rail)}" data-labels="${esc(JSON.stringify(w.names))}"></div></div>` +
+    `<a class="eco-axto__cta" href="${lang === "id" ? "https://axto.my.id/galleries/" : "https://axto.my.id/en/galleries/"}" target="_blank" rel="noopener">${esc(w.cta)} <span aria-hidden="true">→</span></a></div>` +
+    `<div class="eco-rail" data-eco-rail data-axto-lang="${lang === "id" ? "id" : "en"}" role="region" aria-label="${esc(w.rail)}" data-labels="${esc(JSON.stringify(w.names))}"></div></div>` +
     `<a class="eco-luaja" href="https://luaja.com/" target="_blank" rel="noopener" aria-label="${esc(w.luaja)}">` +
     `<span class="eco-luaja__guide"><img src="${asset("engine-luaja.svg")}" width="97" height="104" alt="" loading="lazy" decoding="async"></span>` +
     `<span class="eco-ticker"><span class="eco-ticker__track">${run(false)}${run(true)}</span></span></a>` +

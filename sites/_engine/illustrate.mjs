@@ -273,6 +273,7 @@ const ALT = {
   es: (t) => `Ilustración de la guía: ${t}`,
   en: (t) => `Illustration for the guide: ${t}`,
   fr: (t) => `Illustration du guide : ${t}`,
+  id: (t) => `Ilustrasi panduan: ${t}`,
 };
 
 /** A motif placed in the scene: its 200 × 200 box scaled, standing on the ground at x. */

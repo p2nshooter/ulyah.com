@@ -1,0 +1,136 @@
+{
+  "domain": "sweep.my.id",
+  "since": "2026-12-23",
+  "name": "KINCLONG",
+  "expansion": "Rumah Bersih, Tertata, Nyaman",
+  "tagline": "Panduan praktis merawat rumah agar bersih, rapi, dan sehat dihuni",
+  "description": "KINCLONG berbagi panduan praktis merawat rumah: teknik bersih-bersih, decluttering, dapur dan kamar mandi, perabot, kebun, serta bahan pembersih yang aman.",
+  "lang": "id",
+  "locale": "id-ID",
+  "ogLocale": "id_ID",
+  "trackId": "sweep-my-id",
+  "worker": "sweep-my-id",
+  "themeColor": "#0f6b5c",
+  "email": "redaksi@sweep.my.id",
+  "author": "Redaksi KINCLONG",
+  "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Commissioner:ital,wght@0,400;0,600;0,700;1,400&display=swap",
+  "paths": {
+    "article": "/kiat/",
+    "category": "/ruang/"
+  },
+  "categories": [
+    {
+      "slug": "teknik-membersihkan",
+      "name": "Teknik Membersihkan",
+      "icon": "spons",
+      "description": "Urutan kerja dari atas ke bawah, memilih lap dan sikat yang tepat, menghilangkan noda membandel, dan jadwal bersih-bersih harian sampai bulanan."
+    },
+    {
+      "slug": "merapikan-rumah",
+      "name": "Merapikan & Decluttering",
+      "icon": "kotak",
+      "description": "Memilah barang tanpa rasa bersalah, menata lemari dan rak, menyimpan dokumen, serta kebiasaan kecil yang membuat rumah tetap rapi setiap hari."
+    },
+    {
+      "slug": "dapur-kamar-mandi",
+      "name": "Dapur & Kamar Mandi",
+      "icon": "keran",
+      "description": "Kompor berminyak, talenan, kulkas, saluran mampet, kerak air, nat keramik, dan jamur: cara membersihkan dua ruangan paling sibuk dengan aman."
+    },
+    {
+      "slug": "perabot-lantai",
+      "name": "Perabot & Lantai",
+      "icon": "kursi",
+      "description": "Merawat kayu, rotan, sofa kain, kasur, karpet, serta lantai keramik, marmer, teraso, dan vinil supaya awet, tidak kusam, dan tetap higienis."
+    },
+    {
+      "slug": "kebun-hama",
+      "name": "Kebun & Pengendalian Hama",
+      "icon": "daun",
+      "description": "Halaman dan tanaman pot yang terawat, talang dan saluran air, serta cara mencegah nyamuk, kecoak, semut, tikus, dan rayap tanpa cara yang berbahaya."
+    },
+    {
+      "slug": "bahan-pembersih-aman",
+      "name": "Bahan Pembersih yang Aman",
+      "icon": "botol",
+      "description": "Membaca label produk, cuka, soda kue, dan sabun, campuran yang tidak boleh dicampur, ventilasi, serta menyimpan pembersih jauh dari jangkauan anak."
+    }
+  ],
+  "promo": {
+    "slug": "museum-axto",
+    "label": "✦ Museum AXTO"
+  },
+  "menu": [
+    { "label": "Tentang Kami", "href": "/tentang-kami/" },
+    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" },
+    { "label": "Kontak", "href": "/kontak/" }
+  ],
+  "legal": [
+    { "label": "Kebijakan Privasi", "href": "/kebijakan-privasi/" },
+    { "label": "Kebijakan Cookie", "href": "/kebijakan-cookie/" },
+    { "label": "Syarat dan Ketentuan", "href": "/syarat-dan-ketentuan/" },
+    { "label": "Disclaimer", "href": "/disclaimer/" },
+    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" }
+  ],
+  "draft": true,
+  "en": {
+    "since": "2026-12-23",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "A clean, orderly, comfortable home",
+    "tagline": "Practical guides to keeping a home clean, tidy and healthy to live in",
+    "description": "KINCLONG shares practical home-care guides: cleaning methods, decluttering, kitchen and bathroom, furniture, the garden, and cleaning products used safely.",
+    "author": "KINCLONG editorial team",
+    "paths": {
+      "article": "/en/tips/",
+      "category": "/en/areas/"
+    },
+    "categories": {
+      "teknik-membersihkan": {
+        "slug": "cleaning-methods",
+        "name": "Cleaning Methods",
+        "description": "Working from top to bottom, choosing the right cloth and brush, lifting stubborn stains, and cleaning routines from daily to monthly."
+      },
+      "merapikan-rumah": {
+        "slug": "tidying-decluttering",
+        "name": "Tidying & Decluttering",
+        "description": "Sorting belongings without guilt, organising wardrobes and shelves, storing papers, and small habits that keep a home tidy every day."
+      },
+      "dapur-kamar-mandi": {
+        "slug": "kitchen-bathroom",
+        "name": "Kitchen & Bathroom",
+        "description": "Greasy hobs, chopping boards, fridges, blocked drains, limescale, tile grout and mould: cleaning the two busiest rooms safely."
+      },
+      "perabot-lantai": {
+        "slug": "furniture-floors",
+        "name": "Furniture & Floors",
+        "description": "Caring for wood, rattan, fabric sofas, mattresses, rugs, and ceramic, marble, terrazzo and vinyl floors so they last and stay hygienic."
+      },
+      "kebun-hama": {
+        "slug": "garden-pests",
+        "name": "Garden & Pest Control",
+        "description": "A cared-for yard and potted plants, gutters and drains, and preventing mosquitoes, cockroaches, ants, rats and termites without dangerous methods."
+      },
+      "bahan-pembersih-aman": {
+        "slug": "safe-cleaning-products",
+        "name": "Safe Cleaning Products",
+        "description": "Reading product labels, vinegar, baking soda and soap, mixtures that must never be combined, ventilation, and storing cleaners away from children."
+      }
+    },
+    "promo": {
+      "label": "✦ AXTO Museum"
+    },
+    "menu": [
+      { "label": "About Us", "href": "/tentang-kami/" },
+      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" },
+      { "label": "Contact", "href": "/kontak/" }
+    ],
+    "legal": [
+      { "label": "Privacy Policy", "href": "/kebijakan-privasi/" },
+      { "label": "Cookie Policy", "href": "/kebijakan-cookie/" },
+      { "label": "Terms and Conditions", "href": "/syarat-dan-ketentuan/" },
+      { "label": "Disclaimer", "href": "/disclaimer/" },
+      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" }
+    ]
+  }
+}

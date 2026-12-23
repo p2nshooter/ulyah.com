@@ -1,0 +1,185 @@
+{
+  "domain": "5th.my.id",
+  "since": "2026-12-23",
+  "name": "LENSARA",
+  "expansion": "Lensa, Cahaya, dan Cerita Rana",
+  "tagline": "Belajar memotret dengan sabar: teknik, komposisi, cahaya, sejarah, dan cara merawat foto",
+  "description": "LENSARA adalah majalah fotografi berbahasa Indonesia untuk pemula dan penghobi: dasar pencahayaan dan fokus, komposisi, membaca cahaya alami dan buatan, memotret dengan ponsel maupun kamera, sejarah fotografi, serta cara menyimpan dan memindai foto keluarga lama.",
+  "lang": "id",
+  "locale": "id-ID",
+  "ogLocale": "id_ID",
+  "trackId": "5th-my-id",
+  "worker": "5th-my-id",
+  "themeColor": "#17161a",
+  "email": "redaksi@5th.my.id",
+  "author": "Redaksi LENSARA",
+  "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Onest:wght@400;500;600;700&display=swap",
+  "paths": {
+    "article": "/catatan/",
+    "category": "/rubrik/"
+  },
+  "categories": [
+    {
+      "slug": "teknik-dasar",
+      "name": "Teknik Dasar",
+      "icon": "diafragma",
+      "description": "Segitiga eksposur, diafragma, kecepatan rana, ISO, fokus, dan white balance: dasar yang membuat foto tajam dan terang, dijelaskan langkah demi langkah dengan contoh."
+    },
+    {
+      "slug": "komposisi",
+      "name": "Komposisi",
+      "icon": "kisi",
+      "description": "Aturan sepertiga, garis pengarah, bingkai alami, ruang negatif, simetri, dan sudut pandang: cara menyusun gambar agar mata pembaca tahu ke mana harus melihat."
+    },
+    {
+      "slug": "cahaya",
+      "name": "Cahaya",
+      "icon": "matahari",
+      "description": "Jam emas dan jam biru, cahaya keras dan lembut, memotret di dalam ruangan, memakai jendela sebagai sumber cahaya, reflektor sederhana, dan dasar lampu kilat."
+    },
+    {
+      "slug": "ponsel-dan-kamera",
+      "name": "Ponsel & Kamera",
+      "icon": "kamera",
+      "description": "Memaksimalkan kamera ponsel, memilih kamera dan lensa pertama, mode manual, format RAW, merawat peralatan, dan menyunting foto secukupnya tanpa berlebihan."
+    },
+    {
+      "slug": "sejarah-fotografi",
+      "name": "Sejarah Fotografi",
+      "icon": "kamera-lipat",
+      "description": "Dari camera obscura, daguerreotype, dan film gulung sampai sensor digital, termasuk jejak fotografi di Nusantara sejak abad ke-19 dan para perintisnya."
+    },
+    {
+      "slug": "merawat-foto",
+      "name": "Merawat Foto & Arsip",
+      "icon": "album",
+      "description": "Menyimpan cetakan dan negatif lama, mencegah jamur dan pudar, memindai album keluarga, memberi keterangan, dan mencadangkan arsip digital agar tidak hilang."
+    }
+  ],
+  "promo": {
+    "slug": "museum-axto",
+    "label": "✦ Museum AXTO"
+  },
+  "menu": [
+    {
+      "label": "Tentang Kami",
+      "href": "/tentang-kami/"
+    },
+    {
+      "label": "Pedoman Redaksi",
+      "href": "/pedoman-redaksi/"
+    },
+    {
+      "label": "Kontak",
+      "href": "/kontak/"
+    }
+  ],
+  "legal": [
+    {
+      "label": "Kebijakan Privasi",
+      "href": "/kebijakan-privasi/"
+    },
+    {
+      "label": "Kebijakan Cookie",
+      "href": "/kebijakan-cookie/"
+    },
+    {
+      "label": "Syarat dan Ketentuan",
+      "href": "/syarat-dan-ketentuan/"
+    },
+    {
+      "label": "Disclaimer",
+      "href": "/disclaimer/"
+    },
+    {
+      "label": "Pedoman Redaksi",
+      "href": "/pedoman-redaksi/"
+    }
+  ],
+  "draft": true,
+  "en": {
+    "since": "2026-12-23",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Lens, light and the stories a shutter keeps",
+    "tagline": "Learning photography patiently: technique, composition, light, history and caring for photos",
+    "description": "LENSARA is a photography magazine for beginners and enthusiasts: the basics of exposure and focus, composition, reading natural and artificial light, shooting with a phone or a camera, the history of photography, and how to store and scan old family photos.",
+    "author": "LENSARA editorial team",
+    "paths": {
+      "article": "/en/notes/",
+      "category": "/en/sections/"
+    },
+    "categories": {
+      "teknik-dasar": {
+        "slug": "basic-technique",
+        "name": "Basic Technique",
+        "description": "The exposure triangle, aperture, shutter speed, ISO, focus and white balance: the basics behind sharp, well-exposed photos, explained step by step with examples."
+      },
+      "komposisi": {
+        "slug": "composition",
+        "name": "Composition",
+        "description": "The rule of thirds, leading lines, natural frames, negative space, symmetry and point of view: how to arrange a picture so the eye knows where to look."
+      },
+      "cahaya": {
+        "slug": "light",
+        "name": "Light",
+        "description": "Golden and blue hour, hard and soft light, shooting indoors, using a window as your light source, simple reflectors and the basics of flash."
+      },
+      "ponsel-dan-kamera": {
+        "slug": "phones-and-cameras",
+        "name": "Phones & Cameras",
+        "description": "Getting the most from a phone camera, choosing a first camera and lens, manual mode, RAW files, looking after equipment and editing with a light touch."
+      },
+      "sejarah-fotografi": {
+        "slug": "history-of-photography",
+        "name": "History of Photography",
+        "description": "From the camera obscura, the daguerreotype and roll film to digital sensors, including photography's history in the Indonesian archipelago since the 19th century."
+      },
+      "merawat-foto": {
+        "slug": "caring-for-photos",
+        "name": "Caring for Photos & Archives",
+        "description": "Storing old prints and negatives, preventing mould and fading, scanning family albums, adding captions and backing up digital archives so they are not lost."
+      }
+    },
+    "promo": {
+      "label": "✦ AXTO Museum"
+    },
+    "menu": [
+      {
+        "label": "About us",
+        "href": "/tentang-kami/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/pedoman-redaksi/"
+      },
+      {
+        "label": "Contact",
+        "href": "/kontak/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Privacy policy",
+        "href": "/kebijakan-privasi/"
+      },
+      {
+        "label": "Cookie policy",
+        "href": "/kebijakan-cookie/"
+      },
+      {
+        "label": "Terms and conditions",
+        "href": "/syarat-dan-ketentuan/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/disclaimer/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/pedoman-redaksi/"
+      }
+    ]
+  },
+  "hold": true
+}

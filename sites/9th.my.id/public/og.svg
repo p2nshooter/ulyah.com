@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f0ff"/><stop offset="1" stop-color="#d6e2ff"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#w)"/>
+  <path d="M0 500h1200v130H0z" fill="#f4c38a"/>
+  <path d="M0 500h1200" stroke="#b97a3e" stroke-width="4"/>
+  <text x="80" y="210" font-family="'Trebuchet MS', Arial, sans-serif" font-size="128" font-weight="700" fill="#2a4bb0">KRAYONA</text>
+  <text x="84" y="282" font-family="'Trebuchet MS', Arial, sans-serif" font-size="38" fill="#1c2340">Kreasi, Rasa &amp; Apresiasi Seni untuk Keluarga</text>
+  <text x="84" y="350" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#1c2340">Ke museum bersama anak · Berkarya di rumah</text>
+  <text x="84" y="392" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#1c2340">Mengenal karya · Seni Nusantara untuk anak</text>
+  <text x="84" y="470" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#ff6b5b">9th.my.id</text>
+  <g transform="translate(860 70)">
+    <rect x="0" y="0" width="250" height="200" rx="10" fill="#2a4bb0"/>
+    <rect x="18" y="18" width="214" height="164" fill="#fffdf7"/>
+    <path d="M18 160l60-60 40 36 34-26 80 60z" fill="#3fb68b"/>
+    <circle cx="190" cy="62" r="22" fill="#ffc93c"/>
+  </g>
+  <g transform="translate(900 330)">
+    <path d="M0 160c20-120 120-180 240-180" fill="none" stroke="#ff6b5b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M30 160c20-96 100-146 210-146" fill="none" stroke="#ffc93c" stroke-width="16" stroke-linecap="round"/>
+    <path d="M60 160c20-74 80-112 180-112" fill="none" stroke="#3fb68b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M90 160c18-50 64-78 150-78" fill="none" stroke="#8d6cf0" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <g fill="#ff6b5b"><circle cx="760" cy="90" r="9"/><circle cx="820" cy="420" r="7" fill="#3fb68b"/><circle cx="700" cy="460" r="8" fill="#ffc93c"/></g>
+</svg>

@@ -58,6 +58,10 @@ jobs:
             if [ "$only" != ",," ] && [[ "$only" != *",${d#sites/},"* ]]; then continue; fi
             # The daily run only publishes what is due today; every other run deploys every site.
             if [ "${{ github.event_name }}" = "schedule" ] && ! grep -lqs "^date: *\"\?$today" "$d"/content/articles/*.md; then continue; fi
+            # "hold": true keeps a site off its domain entirely (22 Dec 2026: 1th–9th.my.id still carry the th NFT contracts'
+            # metadata routes /nft/<n>, /gambar/<n>.svg, /kontrak.json and /karya/…; their article sites go live only once
+            # those routes are served beside them).
+            if [ "$(jq -r '.hold // false' "$f")" = "true" ]; then echo "Held (not deployed): $f" >&2; continue; fi
             if [ "$(jq -r '.draft // false' "$f")" = "true" ]; then echo "Draft (noindex): $f" >&2; fi
             echo "$d" | sed 's#^sites/##'
           done | jq -R . | jq -sc .)

@@ -1,0 +1,78 @@
+{
+  "strings": {
+    "Lompat ke isi": "Skip to content",
+    "Beranda keluarga": "Family home",
+    "Menu utama": "Main menu",
+    "Sudut bacaan": "Reading corners",
+    "Seputar KRAYONA": "More from KRAYONA",
+    "Informasi umum untuk keluarga dan pendidik. Dampingi anak saat berkegiatan seni dan pilih bahan yang aman sesuai usianya.": "General information for families and educators. Stay with children during art activities and choose materials that are safe for their age.",
+    "Majalah seni untuk keluarga": "An art magazine for families",
+    "Seni itu": "Art is",
+    "dilihat": "looked at",
+    "dicoba": "tried out",
+    "dan": "and",
+    "diceritakan": "talked about",
+    "bersama": "together",
+    "Baca cerita terbaru": "Read the latest story",
+    "Mulai dari sudut pertama": "Start with the first corner",
+    "Kenalan dengan KRAYONA": "Get to know KRAYONA",
+    "Enam sudut bacaan": "Six reading corners",
+    "Hari ini mau berkegiatan apa?": "What shall we do today?",
+    "Baru ditempel di papan": "Just pinned to the board",
+    "Cerita terbaru": "Latest stories",
+    "Kabar redaksi": "News from the editors",
+    "Artikel pertama sedang disiapkan redaksi.": "The editors are preparing the first articles.",
+    "Kuas sudah dicelup, kertas sudah dibentangkan. Sambil menunggu tulisan pertama, intip enam sudut bacaan di atas.": "The brush is dipped and the paper is laid out. While you wait for the first stories, take a peek at the six reading corners above.",
+    "Cara kami menulis": "How we write",
+    "Seni yang ramah anak, tulisan yang ramah orang tua": "Art that suits children, writing that suits parents",
+    "Sesuai usia": "Right for their age",
+    "Setiap kegiatan kami beri saran usia dan tingkat kesulitan, supaya anak merasa tertantang tanpa merasa gagal.": "Every activity comes with a suggested age and difficulty level, so children feel challenged without feeling they have failed.",
+    "Bahan sederhana dan aman": "Simple, safe materials",
+    "Kami mengutamakan bahan yang mudah didapat di rumah dan mengingatkan bila sebuah kegiatan perlu pendampingan khusus.": "We favour materials that are easy to find at home and point out when an activity needs closer supervision.",
+    "Proses lebih penting dari hasil": "The process matters more than the result",
+    "Kami mengajak keluarga menikmati kegiatan bersama, bukan mengejar gambar yang sempurna.": "We encourage families to enjoy activities together rather than chase a perfect picture.",
+    "Daftar lengkap": "Full list",
+    "Semua cerita menurut sudut": "All stories by corner",
+    "Remah roti": "Breadcrumb",
+    "Cerita pertama di sudut ini sedang disiapkan redaksi.": "The editors are preparing the first story for this corner.",
+    "Sementara itu, mampir ke sudut lainnya:": "In the meantime, drop by another corner:",
+    "Ide Seni untuk Keluarga": "Art Ideas for Families",
+    "Oleh": "By",
+    "Diperbarui": "Updated",
+    "Peta cerita": "Story map",
+    "Catatan untuk pendamping:": "A note for grown-ups:",
+    "saran usia dalam tulisan ini bersifat umum. Kenali kemampuan dan kebutuhan anak Anda sendiri, dampingi saat memakai gunting atau bahan kecil, dan pilih cat atau lem berlabel aman untuk anak.": "the age suggestions in this story are general. Get to know your own child's abilities and needs, stay close when scissors or small items are used, and choose paints and glues labelled safe for children.",
+    "Masih ada lagi": "There is more",
+    "Cerita lain yang mungkin Anda suka": "Other stories you may enjoy",
+    "Layang-layangnya terbang terlalu jauh": "The kite flew too far away",
+    "Halaman yang Anda cari tidak ada di sini. Mungkin alamatnya berubah atau ada huruf yang terketik keliru. Coba salah satu sudut bacaan kami:": "The page you are looking for is not here. The address may have changed or a letter may have been mistyped. Try one of our reading corners:",
+    "Pulang ke beranda keluarga": "Back to the family home page",
+    "Halaman tidak ditemukan": "Page not found",
+    "Halaman yang Anda cari tidak ada di KRAYONA. Pulang ke beranda keluarga atau pilih salah satu sudut bacaan tentang seni untuk anak.": "The page you are looking for is not on KRAYONA. Go back to the family home page or choose one of the reading corners about art for children.",
+    "Kertas di meja gambar keluarga: krayon menggambar rumah, matahari, dan pelangi, di samping lukisan berbingkai dan layang-layang": "Paper on a family drawing table: a crayon draws a house, a sun and a rainbow, next to a framed painting and a kite",
+    "KRAYON": "CRAYONS"
+  },
+  "patterns": [
+    [
+      "(?<![\\p{L}\\p{N}])1 cerita di sudut ini(?![\\p{L}])",
+      "1 story in this corner"
+    ],
+    [
+      "(\\d+) cerita di sudut ini(?![\\p{L}])",
+      "$1 stories in this corner"
+    ],
+    [
+      "(?<![\\p{L}\\p{N}])1 cerita(?![\\p{L}])",
+      "1 story"
+    ],
+    [
+      "(\\d+) cerita(?![\\p{L}])",
+      "$1 stories"
+    ],
+    [
+      "(\\d+) menit dibaca(?![\\p{L}])",
+      "$1 min read"
+    ]
+  ],
+  "keep": []
+}

@@ -1,0 +1,185 @@
+{
+  "domain": "9th.my.id",
+  "since": "2026-12-23",
+  "name": "KRAYONA",
+  "expansion": "Kreasi, Rasa & Apresiasi Seni untuk Keluarga",
+  "tagline": "Mengajak anak menikmati seni: berkunjung ke museum, berkarya di rumah, dan mengenal karya dari Nusantara hingga dunia",
+  "description": "KRAYONA adalah majalah daring untuk orang tua, guru, dan pendamping anak yang ingin mengenalkan seni dengan cara yang menyenangkan: kiat berkunjung ke museum, kegiatan seni di rumah, mengenal karya dan seniman, serta peran seni dalam tumbuh kembang anak.",
+  "lang": "id",
+  "locale": "id-ID",
+  "ogLocale": "id_ID",
+  "trackId": "9th-my-id",
+  "worker": "9th-my-id",
+  "themeColor": "#2a4bb0",
+  "email": "redaksi@9th.my.id",
+  "author": "Redaksi KRAYONA",
+  "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Andika:ital,wght@0,400;0,700;1,400&display=swap",
+  "paths": {
+    "article": "/cerita/",
+    "category": "/sudut/"
+  },
+  "categories": [
+    {
+      "slug": "ke-museum",
+      "name": "Ke Museum Bersama Anak",
+      "icon": "museum",
+      "description": "Menyiapkan kunjungan ke museum dan galeri bersama anak: memilih tempat, durasi yang pas, permainan selama berkeliling, etika di ruang pamer, dan cara bercerita setelahnya."
+    },
+    {
+      "slug": "seni-di-rumah",
+      "name": "Berkarya di Rumah",
+      "icon": "kuas",
+      "description": "Kegiatan seni sederhana dengan bahan yang ada di rumah: menggambar, melukis, kolase, cetak, dan membentuk, lengkap dengan saran usia, persiapan, dan cara merapikannya."
+    },
+    {
+      "slug": "mengenal-karya",
+      "name": "Mengenal Karya & Seniman",
+      "icon": "bingkai",
+      "description": "Mengenalkan lukisan, patung, dan karya seni lain kepada anak lewat cerita, pertanyaan terbuka, dan permainan melihat, dari maestro Indonesia hingga seniman dunia."
+    },
+    {
+      "slug": "warna-bentuk-garis",
+      "name": "Warna, Bentuk & Garis",
+      "icon": "palet",
+      "description": "Unsur-unsur seni rupa dijelaskan dengan bahasa anak: warna primer dan campuran, bentuk, garis, tekstur, dan ruang, disertai permainan kecil untuk mencobanya sendiri."
+    },
+    {
+      "slug": "seni-tumbuh-kembang",
+      "name": "Seni & Tumbuh Kembang",
+      "icon": "tunas",
+      "description": "Bagaimana kegiatan seni mendukung motorik halus, bahasa, rasa percaya diri, dan kerja sama, serta cara menanggapi karya anak tanpa memuji atau mengkritik berlebihan."
+    },
+    {
+      "slug": "seni-nusantara-anak",
+      "name": "Seni Nusantara untuk Anak",
+      "icon": "layang",
+      "description": "Batik, wayang, topeng, layang-layang, tari, dan musik daerah dikenalkan lewat kegiatan yang bisa dicoba anak, sambil belajar menghargai keragaman budaya Indonesia."
+    }
+  ],
+  "promo": {
+    "slug": "museum-axto",
+    "label": "✦ Museum AXTO"
+  },
+  "menu": [
+    {
+      "label": "Tentang Kami",
+      "href": "/tentang-kami/"
+    },
+    {
+      "label": "Pedoman Redaksi",
+      "href": "/pedoman-redaksi/"
+    },
+    {
+      "label": "Kontak",
+      "href": "/kontak/"
+    }
+  ],
+  "legal": [
+    {
+      "label": "Kebijakan Privasi",
+      "href": "/kebijakan-privasi/"
+    },
+    {
+      "label": "Kebijakan Cookie",
+      "href": "/kebijakan-cookie/"
+    },
+    {
+      "label": "Syarat dan Ketentuan",
+      "href": "/syarat-dan-ketentuan/"
+    },
+    {
+      "label": "Disclaimer",
+      "href": "/disclaimer/"
+    },
+    {
+      "label": "Pedoman Redaksi",
+      "href": "/pedoman-redaksi/"
+    }
+  ],
+  "draft": true,
+  "en": {
+    "since": "2026-12-23",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Creativity, Feeling & Art for Families",
+    "tagline": "Helping children enjoy art: visiting museums, making things at home, and discovering works from Indonesia and the wider world",
+    "description": "KRAYONA is an online magazine for parents, teachers and carers who want to introduce children to art in an enjoyable way: tips for museum visits, art activities at home, getting to know artworks and artists, and the role of art in a child's development.",
+    "author": "KRAYONA Editorial Team",
+    "paths": {
+      "article": "/en/stories/",
+      "category": "/en/corners/"
+    },
+    "categories": {
+      "ke-museum": {
+        "slug": "museum-visits",
+        "name": "Museum Visits with Children",
+        "description": "Preparing a museum or gallery visit with children: choosing the place, the right length of visit, games along the way, gallery etiquette and talking about it afterwards."
+      },
+      "seni-di-rumah": {
+        "slug": "art-at-home",
+        "name": "Making Art at Home",
+        "description": "Simple art activities with materials you already have: drawing, painting, collage, printing and modelling, with age suggestions, preparation and how to tidy up."
+      },
+      "mengenal-karya": {
+        "slug": "artworks-and-artists",
+        "name": "Artworks & Artists",
+        "description": "Introducing paintings, sculpture and other art to children through stories, open questions and looking games, from Indonesian masters to artists around the world."
+      },
+      "warna-bentuk-garis": {
+        "slug": "colour-shape-line",
+        "name": "Colour, Shape & Line",
+        "description": "The elements of visual art explained in a child's language: primary and mixed colours, shape, line, texture and space, with small games to try them out."
+      },
+      "seni-tumbuh-kembang": {
+        "slug": "art-and-development",
+        "name": "Art & Child Development",
+        "description": "How art activities support fine motor skills, language, confidence and cooperation, and how to respond to children's work without too much praise or criticism."
+      },
+      "seni-nusantara-anak": {
+        "slug": "indonesian-arts-for-kids",
+        "name": "Indonesian Arts for Children",
+        "description": "Batik, wayang puppets, masks, kites, dance and regional music introduced through activities children can try, while learning to value Indonesia's cultural diversity."
+      }
+    },
+    "promo": {
+      "label": "✦ AXTO Museum"
+    },
+    "menu": [
+      {
+        "label": "About Us",
+        "href": "/tentang-kami/"
+      },
+      {
+        "label": "Editorial Guidelines",
+        "href": "/pedoman-redaksi/"
+      },
+      {
+        "label": "Contact",
+        "href": "/kontak/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Privacy Policy",
+        "href": "/kebijakan-privasi/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/kebijakan-cookie/"
+      },
+      {
+        "label": "Terms and Conditions",
+        "href": "/syarat-dan-ketentuan/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/disclaimer/"
+      },
+      {
+        "label": "Editorial Guidelines",
+        "href": "/pedoman-redaksi/"
+      }
+    ]
+  },
+  "hold": true
+}

@@ -85,6 +85,7 @@ export function translateScript(js, words = {}) {
 // word nobody translated. Chosen so that none is also an English word ("die", "a", "con" are not here).
 export const FOREIGN = {
   de: "und der das nicht mit für ist eine einen einem einer auch oder zum zur bei nach über werden wird sich dem den des im vom ihr ihre dein deine unser unsere unseren mehr alle allen jetzt hier zurück weiter lesen startseite ratgeber artikel kategorie kategorien themen thema minuten lesezeit aktualisiert veröffentlicht inhalt inhalte überblick kontakt datenschutz impressum zum seite seiten schließen suchen".split(" "),
+  id: "yang dengan untuk dari dalam pada adalah ini itu atau juga tidak akan bisa kami anda kita mereka beranda panduan artikel kategori topik menit baca diperbarui terbit isi daftar kontak tentang kebijakan privasi syarat ketentuan kembali berikutnya sebelumnya tutup cari halaman semua".split(" "),
   es: "y el los las del con para por una uno que más como pero sus este esta estos estas también desde hasta sobre entre cuando según inicio guías guía temas tema minutos lectura actualizado actualizada publicado contenido índice volver siguiente anterior leer cerrar buscar página aquí todas todos nuestra nuestro".split(" "),
 };
 
