@@ -143,7 +143,7 @@ export function home(ctx) {
       <span class="kry-corner__icon">${icon(c.icon)}</span>
       <span class="kry-corner__name">${esc(c.name)}</span>
       <span class="kry-corner__desc">${esc(c.description)}</span>
-      <span class="kry-corner__count">${c.articles.length} cerita</span>
+      <span class="kry-corner__count">${c.articles.length === 1 ? "story" : "stories"}</span>
     </a></li>`).join("\n    ")}
   </ul>
 </section>

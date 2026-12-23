@@ -121,7 +121,7 @@ const T = {
   catTitle: "features on historic architecture",
 };
 
-const count = (n) => `${n} ulasan`;
+const count = (n) => `${n} ${n === 1 ? "review" : "reviews"}`;
 const mins = (n) => `${n} menit baca`;
 const sheetNo = (i) => String(i + 1).padStart(2, "0");
 

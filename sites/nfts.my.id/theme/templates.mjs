@@ -126,7 +126,7 @@ export function home(ctx) {
   const body = `
 <section class="kv-hero">
   <div class="kv-hero__text">
-    <p class="kv-kicker">Majalah seni &amp; kreativitas</p>
+    <p class="kv-kicker">A magazine of art &amp; creativity</p>
     <h1 class="kv-hero__title">Create with <em>reason</em>, stay patient with <em>technique</em></h1>
     <p class="kv-hero__lead">${esc(site.tagline)}.</p>
     <p class="kv-hero__intro">${esc(site.description)}</p>

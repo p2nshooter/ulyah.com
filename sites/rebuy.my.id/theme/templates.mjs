@@ -126,7 +126,7 @@ export function home(ctx) {
   const body = `
 <section class="lk-hero">
   <div class="lk-hero__text">
-    <p class="lk-label">Belanja bijak &amp; barang preloved</p>
+    <p class="lk-label">Smart shopping &amp; preloved goods</p>
     <h1 class="lk-hero__title">Check first, <span>care for it longer</span>, shop with peace of mind</h1>
     <p class="lk-hero__lead">${esc(site.tagline)}.</p>
     <p class="lk-hero__intro">${esc(site.description)}</p>

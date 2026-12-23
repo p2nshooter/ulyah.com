@@ -117,7 +117,7 @@ const T = {
   catTitle: "a reading room on the history of painting",
 };
 
-const count = (n) => `${n} bacaan`;
+const count = (n) => `${n} ${n === 1 ? "reading" : "readings"}`;
 const mins = (n) => `${n} menit baca`;
 
 function layout(ctx, meta, body, kind = "") {
