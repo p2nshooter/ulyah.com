@@ -226,7 +226,7 @@ export function home(ctx) {
       <span class="path__icon">${icon(c.icon)}</span>
       <span class="path__name">${esc(c.name)}</span>
       <span class="path__desc">${esc(c.description)}</span>
-      <span class="path__count">${c.articles.length} pelajaran</span>
+      <span class="path__count">${c.articles.length === 1 ? "lesson" : "lessons"}</span>
     </a></li>`).join("\n    ")}
   </ol>
 </section>
@@ -261,7 +261,7 @@ export function category(ctx, c) {
   ${crumbs(ctx, [{ name: t("Home"), href: "/" }, { name: c.name }])}
   <div class="ckp-pathhead__row"><span class="ckp-pathhead__icon">${icon(c.icon)}</span><div><p class="ckp-kicker">${t("Path")}</p><h1>${esc(c.name)}</h1></div></div>
   <p class="ckp-pathhead__lead">${esc(c.description)}</p>
-  <p class="ckp-pathhead__count">${c.articles.length} pelajaran</p>
+  <p class="ckp-pathhead__count">${c.articles.length === 1 ? "lesson" : "lessons"}</p>
 </header>
 <section class="ckp-latest ckp-latest--path">
   ${c.articles.length ? `<div class="ckp-cards">${c.articles.map((a) => card(ctx, a)).join("\n  ")}</div>` : empty(t("This path is being prepared."), t("Lessons for this path are being written and will appear here as soon as they are published."))}

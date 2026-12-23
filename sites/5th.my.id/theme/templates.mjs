@@ -163,7 +163,7 @@ ${lead ? `<section class="lnr-sheet lnr-sheet--lead" aria-label="Featured notes"
       <span class="lnr-roll__ico">${icon(c.icon)}</span>
       <span class="lnr-roll__name">${esc(c.name)}</span>
       <span class="lnr-roll__desc">${esc(c.description)}</span>
-      <span class="lnr-roll__count">${c.articles.length} catatan</span>
+      <span class="lnr-roll__count">${c.articles.length === 1 ? "note" : "notes"}</span>
     </a></li>`).join("\n    ")}
   </ol>
 </section>

@@ -113,7 +113,7 @@ const T = {
   homeTitle: "calligraphy and the Islamic art of writing",
   catTitle: "a guide to Islamic calligraphy",
 };
-const count = (n) => `${n} tulisan`;
+const count = (n) => `${n} ${n === 1 ? "piece" : "pieces"}`;
 const mins = (n) => `${n} menit baca`;
 
 function layout(ctx, meta, body, kind = "") {

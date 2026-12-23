@@ -141,7 +141,7 @@ export function home(ctx) {
   const body = `
 <section class="nsk-hero">
   <div class="nsk-hero__text">
-    <p class="nsk-kicker">Majalah naskah, aksara &amp; buku</p>
+    <p class="nsk-kicker">A magazine of manuscripts, scripts &amp; books</p>
     <h1 class="nsk-hero__title">Every leaf <em>keeps a voice</em> from the past</h1>
     <p class="nsk-hero__lead">${esc(site.tagline)}.</p>
     <p class="nsk-hero__intro">${esc(site.description)}</p>
@@ -163,7 +163,7 @@ ${first ? `<section class="nsk-picks" aria-label="Editors' picks">
       <span class="nsk-shelf__icon">${icon(c.icon)}</span>
       <span class="nsk-shelf__name">${esc(c.name)}</span>
       <span class="nsk-shelf__desc">${esc(c.description)}</span>
-      <span class="nsk-shelf__count">${c.articles.length} tulisan</span>
+      <span class="nsk-shelf__count">${c.articles.length === 1 ? "piece" : "pieces"}</span>
     </a></li>`).join("\n    ")}
   </ul>
 </section>

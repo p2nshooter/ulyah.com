@@ -159,7 +159,7 @@ export function home(ctx) {
       <span class="klk-station__icon">${icon(c.icon)}</span>
       <span class="klk-station__name">${esc(c.name)}</span>
       <span class="klk-station__desc">${esc(c.description)}</span>
-      <span class="klk-station__count">${c.articles.length} ulasan</span>
+      <span class="klk-station__count">${c.articles.length === 1 ? "review" : "reviews"}</span>
     </a></li>`).join("\n    ")}
   </ul>
 </section>
