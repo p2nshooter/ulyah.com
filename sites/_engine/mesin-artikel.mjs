@@ -624,7 +624,7 @@ async function nilaiSatu(s, x) {
   let h = null;
   if (PUTAR) h = await PUTAR.tanya(msg, 300);
   if (!h) {
-    const a = akunBebas(120);
+    const a = akunBebas(450); // tanya() menyisakan 400 neuron; di bawah itu jangan coba
     if (!a) return null;
     h = await tanya(a, MODEL_NILAI, msg, 300, { kolam: false });
   }
@@ -639,7 +639,7 @@ async function nilaiManfaat(daftar, hitung) {
   // situs dengan paling sedikit artikel ternilai lebih dulu, supaya setiap situs cepat terpetakan
   const sudahPer = (s) => s.artikel.filter((x) => nilai[kunciNilai(s, x)]).length;
   belum.sort((p, r) => sudahPer(p.s) - sudahPer(r.s));
-  let n = 0;
+  let n = 0, gagalNilai = 0;
   for (const { s, x } of belum) {
     if (n >= MAKS_NILAI || waktuHabis()) break;
     try {
@@ -647,7 +647,10 @@ async function nilaiManfaat(daftar, hitung) {
       if (!r) { log("- audit manfaat: kunci gratis beristirahat dan jatah gratis habis — dilanjutkan putaran berikutnya"); break; }
       nilai[kunciNilai(s, x)] = r; n += 1; hitung.dinilai = (hitung.dinilai ?? 0) + 1;
       if (r.n <= AMBANG_GANTI) log(`  ! LEMAH ${s.d}/${x.slug} (${r.n}/5): ${r.w}`);
-    } catch (e) { log(`  ✗ nilai ${s.d}/${x.slug}: ${String(e.message).slice(0, 160)}`); }
+    } catch (e) {
+      log(`  ✗ nilai ${s.d}/${x.slug}: ${String(e.message).slice(0, 160)}`);
+      if (/beristirahat|jatah gratis|4006/.test(String(e.message)) || ++gagalNilai >= 5) { log("- audit manfaat: berhenti untuk putaran ini"); break; }
+    }
     if (n % 10 === 0) await tulisNilai(nilai);
   }
   await tulisNilai(nilai);
