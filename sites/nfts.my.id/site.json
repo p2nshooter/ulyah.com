@@ -2,135 +2,99 @@
   "domain": "nfts.my.id",
   "since": "2026-12-23",
   "name": "NFTS",
-  "expansion": "Nalar, Fokus, Teknik, Seni",
-  "tagline": "Panduan berkarya seni digital dan tradisional, dari sketsa pertama sampai karya yang terawat",
-  "description": "NFTS adalah majalah daring berbahasa Indonesia tentang seni dan kreativitas: ilustrasi digital, fotografi ponsel, desain grafis, menggambar, hak cipta kreator, dan cara merawat karya seni agar awet.",
-  "lang": "id",
-  "locale": "id-ID",
-  "ogLocale": "id_ID",
+  "expansion": "Reasoning, Focus, Technique, Art",
+  "tagline": "Guides to making digital and traditional art, from the first sketch to a well-kept finished piece",
+  "description": "NFTS is an online magazine about art and creativity: digital illustration, phone photography, graphic design, drawing, creators' copyright, and how to look after artworks so they last.",
+  "lang": "en",
+  "locale": "en-GB",
+  "ogLocale": "en_GB",
   "trackId": "nfts-my-id",
   "worker": "nfts-my-id",
   "themeColor": "#1d1b3a",
   "email": "redaksi@nfts.my.id",
-  "author": "Redaksi NFTS",
+  "draft": true,
+  "author": "NFTS editorial team",
   "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Golos+Text:wght@400;500;600;700&display=swap",
   "paths": {
-    "article": "/panduan/",
-    "category": "/rubrik/"
+    "article": "/guides/",
+    "category": "/sections/"
   },
   "categories": [
     {
-      "slug": "ilustrasi-digital",
-      "name": "Ilustrasi Digital",
+      "slug": "digital-illustration",
+      "name": "Digital Illustration",
       "icon": "pena",
-      "description": "Belajar menggambar di tablet dan ponsel: memilih aplikasi, mengatur kuas dan layer, mewarnai, membuat komposisi, hingga menyiapkan berkas ilustrasi untuk dicetak atau dibagikan."
+      "description": "Drawing on a tablet or phone: choosing an app, setting up brushes and layers, colouring, composition, and preparing illustration files for print or sharing."
     },
     {
-      "slug": "fotografi-ponsel",
-      "name": "Fotografi Ponsel",
+      "slug": "phone-photography",
+      "name": "Phone Photography",
       "icon": "lensa",
-      "description": "Memotret dengan kamera ponsel secara sadar: membaca cahaya, menyusun komposisi, memotret di dalam ruangan dan malam hari, lalu menyunting foto tanpa membuatnya tampak berlebihan."
+      "description": "Taking pictures with a phone camera on purpose: reading light, composing, shooting indoors and at night, then editing without overdoing it."
     },
     {
-      "slug": "desain-grafis",
-      "name": "Desain Grafis",
+      "slug": "graphic-design",
+      "name": "Graphic Design",
       "icon": "grid",
-      "description": "Dasar desain untuk pemula dan pelaku usaha kecil: tipografi, warna, tata letak, poster, logo sederhana, desain untuk media sosial, dan cara menyiapkan berkas cetak yang benar."
+      "description": "Design basics for beginners and small businesses: typography, colour, layout, posters, simple logos, social media graphics and print-ready files."
     },
     {
-      "slug": "menggambar",
-      "name": "Menggambar & Sketsa",
+      "slug": "drawing-and-sketching",
+      "name": "Drawing & Sketching",
       "icon": "pensil",
-      "description": "Latihan menggambar dengan pensil, tinta, dan cat air: proporsi, perspektif, gestur, bayangan, kebiasaan membuat sketsa harian, serta memilih kertas dan alat yang sesuai anggaran."
+      "description": "Practice with pencil, ink and watercolour: proportion, perspective, gesture, shading, a daily sketching habit, and choosing paper and tools on a budget."
     },
     {
-      "slug": "hak-cipta-kreator",
-      "name": "Hak Cipta Kreator",
+      "slug": "creators-copyright",
+      "name": "Creators' Copyright",
       "icon": "perisai",
-      "description": "Melindungi karya sendiri dan menghormati karya orang lain: dasar UU Hak Cipta, lisensi, pencatatan ciptaan di DJKI, watermark, kredit, dan apa yang perlu dilakukan bila karya dicuri."
+      "description": "Protecting your own work and respecting others': the basics of Indonesian copyright law, licences, registration with DJKI, watermarks, credit, and what to do if work is stolen."
     },
     {
-      "slug": "merawat-karya",
-      "name": "Merawat Karya Seni",
+      "slug": "caring-for-artworks",
+      "name": "Caring for Artworks",
       "icon": "bingkai",
-      "description": "Menjaga lukisan, gambar, cetakan, dan berkas digital tetap awet: membingkai, menyimpan, menghindari lembap dan sinar matahari, mengarsipkan file, serta mencadangkan karya dengan rapi."
+      "description": "Keeping paintings, drawings, prints and digital files in good shape: framing, storage, avoiding damp and sunlight, archiving files and making tidy backups."
     }
   ],
   "promo": {
-    "slug": "museum-axto",
-    "label": "✦ Museum AXTO"
+    "slug": "axto-museum",
+    "label": "✦ AXTO Museum"
   },
   "menu": [
-    { "label": "Tentang Kami", "href": "/tentang-kami/" },
-    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" },
-    { "label": "Kontak", "href": "/kontak/" }
+    {
+      "label": "About Us",
+      "href": "/about/"
+    },
+    {
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
   ],
   "legal": [
-    { "label": "Kebijakan Privasi", "href": "/kebijakan-privasi/" },
-    { "label": "Kebijakan Cookie", "href": "/kebijakan-cookie/" },
-    { "label": "Syarat dan Ketentuan", "href": "/syarat-dan-ketentuan/" },
-    { "label": "Disclaimer", "href": "/disclaimer/" },
-    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" }
-  ],
-  "draft": true,
-  "en": {
-    "since": "2026-12-23",
-    "locale": "en-GB",
-    "ogLocale": "en_GB",
-    "expansion": "Reasoning, Focus, Technique, Art",
-    "tagline": "Guides to making digital and traditional art, from the first sketch to a well-kept finished piece",
-    "description": "NFTS is an online magazine about art and creativity: digital illustration, phone photography, graphic design, drawing, creators' copyright, and how to look after artworks so they last.",
-    "author": "NFTS editorial team",
-    "paths": {
-      "article": "/en/guides/",
-      "category": "/en/sections/"
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
     },
-    "categories": {
-      "ilustrasi-digital": {
-        "slug": "digital-illustration",
-        "name": "Digital Illustration",
-        "description": "Drawing on a tablet or phone: choosing an app, setting up brushes and layers, colouring, composition, and preparing illustration files for print or sharing."
-      },
-      "fotografi-ponsel": {
-        "slug": "phone-photography",
-        "name": "Phone Photography",
-        "description": "Taking pictures with a phone camera on purpose: reading light, composing, shooting indoors and at night, then editing without overdoing it."
-      },
-      "desain-grafis": {
-        "slug": "graphic-design",
-        "name": "Graphic Design",
-        "description": "Design basics for beginners and small businesses: typography, colour, layout, posters, simple logos, social media graphics and print-ready files."
-      },
-      "menggambar": {
-        "slug": "drawing-and-sketching",
-        "name": "Drawing & Sketching",
-        "description": "Practice with pencil, ink and watercolour: proportion, perspective, gesture, shading, a daily sketching habit, and choosing paper and tools on a budget."
-      },
-      "hak-cipta-kreator": {
-        "slug": "creators-copyright",
-        "name": "Creators' Copyright",
-        "description": "Protecting your own work and respecting others': the basics of Indonesian copyright law, licences, registration with DJKI, watermarks, credit, and what to do if work is stolen."
-      },
-      "merawat-karya": {
-        "slug": "caring-for-artworks",
-        "name": "Caring for Artworks",
-        "description": "Keeping paintings, drawings, prints and digital files in good shape: framing, storage, avoiding damp and sunlight, archiving files and making tidy backups."
-      }
+    {
+      "label": "Cookie Policy",
+      "href": "/cookie-policy/"
     },
-    "promo": {
-      "label": "✦ AXTO Museum"
+    {
+      "label": "Terms and Conditions",
+      "href": "/terms/"
     },
-    "menu": [
-      { "label": "About Us", "href": "/tentang-kami/" },
-      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" },
-      { "label": "Contact", "href": "/kontak/" }
-    ],
-    "legal": [
-      { "label": "Privacy Policy", "href": "/kebijakan-privasi/" },
-      { "label": "Cookie Policy", "href": "/kebijakan-cookie/" },
-      { "label": "Terms and Conditions", "href": "/syarat-dan-ketentuan/" },
-      { "label": "Disclaimer", "href": "/disclaimer/" },
-      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" }
-    ]
-  }
+    {
+      "label": "Disclaimer",
+      "href": "/disclaimer/"
+    },
+    {
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
+    }
+  ]
 }

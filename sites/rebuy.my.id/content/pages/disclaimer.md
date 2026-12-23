@@ -1,32 +1,32 @@
 ---
 title: Disclaimer
-description: Batasan informasi di REBUY: kiat belanja dan reparasi bersifat umum, penjelasan hak konsumen bukan nasihat hukum, dan keselamatan barang bekas.
+description: The limits of the information on REBUY: shopping and repair tips are general, consumer rights explanations are not legal advice, and used goods safety.
 order: 13
 ---
-REBUY menyajikan informasi untuk membantu konsumen berbelanja dengan lebih bijak. Sebelum menerapkan isi artikel kami, mohon perhatikan hal-hal berikut.
+REBUY provides information to help consumers shop more wisely. Before you put anything from our articles into practice, please bear the following in mind.
 
-## Informasi umum, bukan nasihat profesional
+## General information, not professional advice
 
-Semua artikel di REBUY bersifat informasi umum. Kami menyusunnya dari pengalaman praktis, panduan produsen, dan sumber resmi, tetapi kami tidak melihat langsung barang yang akan Anda beli. Daftar periksa kami membantu mengurangi risiko, bukan menghilangkannya. Untuk barang bernilai tinggi seperti kendaraan, perhiasan, atau perangkat elektronik mahal, pertimbangkan pemeriksaan oleh teknisi atau penilai independen sebelum membayar.
+All articles on REBUY are general information. We put them together from practical experience, manufacturers' guidance and official sources, but we never see the item you are about to buy. Our checklists help reduce risk; they do not remove it. For valuable items such as vehicles, jewellery or expensive electronics, consider an inspection by an independent technician or appraiser before you pay.
 
-## Hak konsumen dan garansi
+## Consumer rights and warranties
 
-Penjelasan kami tentang Undang-Undang Nomor 8 Tahun 1999 tentang Perlindungan Konsumen, garansi, dan prosedur pengaduan dimaksudkan agar Anda memahami hak secara umum. Penjelasan tersebut **bukan nasihat hukum** untuk kasus tertentu. Ketentuan garansi setiap produk berbeda, dan peraturan dapat berubah. Untuk sengketa yang serius, hubungi Badan Penyelesaian Sengketa Konsumen (BPSK), lembaga perlindungan konsumen, atau advokat.
+Our explanations of Indonesia's Law No. 8 of 1999 on Consumer Protection, of warranties and of complaint procedures are meant to help you understand your rights in general. They are **not legal advice** for any particular case. Warranty terms differ from product to product, and regulations can change. For a serious dispute, contact the Consumer Dispute Settlement Body (BPSK), a consumer protection organisation or a lawyer.
 
-## Keselamatan saat memperbaiki dan memakai barang bekas
+## Safety when repairing and using second-hand goods
 
-Beberapa perbaikan memiliki risiko nyata. Jangan membuka perangkat yang masih tersambung listrik, jangan membongkar baterai litium yang menggembung, dan serahkan perbaikan instalasi listrik, gas, atau rem kendaraan kepada teknisi yang kompeten. Untuk barang yang berkaitan langsung dengan keselamatan, seperti helm, kursi mobil anak, atau tabung gas, kami menyarankan membeli baru atau memastikan riwayat dan kondisinya benar-benar jelas. Barang bekas yang bersentuhan dengan kulit atau makanan sebaiknya dibersihkan dengan saksama sebelum dipakai.
+Some repairs carry real risks. Never open a device that is still plugged in, never take apart a swollen lithium battery, and leave work on electrical wiring, gas systems or vehicle brakes to a competent technician. For items that bear directly on safety, such as helmets, children's car seats or gas cylinders, we suggest buying new or making sure their history and condition are completely clear. Second-hand items that touch skin or food should be cleaned thoroughly before use.
 
-## Harga dan ketersediaan
+## Prices and availability
 
-Kisaran harga yang mungkin kami sebutkan hanyalah gambaran pada saat artikel ditulis. Harga barang bekas sangat dipengaruhi kondisi, lokasi, dan permintaan. Selalu bandingkan beberapa penawaran sebelum memutuskan.
+Any price ranges we mention are only a snapshot from the time the article was written. Second-hand prices depend heavily on condition, location and demand. Always compare several offers before you decide.
 
-## Merek dan toko
+## Brands and shops
 
-Penyebutan merek, toko, atau platform tertentu tidak berarti kami merekomendasikan atau bekerja sama dengan mereka, kecuali disebutkan secara jelas.
+Mentioning a particular brand, shop or platform does not mean we recommend or work with it, unless we say so clearly.
 
-## Aset digital
+## Digital assets
 
-Halaman [Museum AXTO](/museum-axto/) memperkenalkan museum seni digital di jaringan kami. Halaman itu bukan saran investasi. NFT dan aset kripto lain berisiko tinggi, harganya bisa turun, dan tidak ada jaminan keuntungan.
+Our [AXTO Museum](/axto-museum/) page introduces a digital art museum in our network. That page is not investment advice. NFTs and other crypto assets are high-risk, their prices can fall, and there is no guarantee of any profit.
 
-Menemukan kekeliruan? Beri tahu kami melalui halaman [Kontak](/kontak/).
+Found a mistake? Let us know through our [Contact](/contact/) page.

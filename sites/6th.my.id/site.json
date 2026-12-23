@@ -2,183 +2,99 @@
   "domain": "6th.my.id",
   "since": "2026-12-23",
   "name": "LARASWARA",
-  "expansion": "Laras, Nada, dan Warisan Bunyi",
-  "tagline": "Mengenal musik dan alat musik tradisional Nusantara dan dunia: sejarah, cara memainkan, dan cara mendengarkannya",
-  "description": "LARASWARA adalah majalah musik berbahasa Indonesia tentang gamelan, angklung, sasando, kolintang, dan alat musik tradisional lain dari Nusantara maupun mancanegara: asal-usulnya, cara kerjanya, cara belajar memainkannya, dan cara menikmatinya dengan telinga yang lebih jeli.",
-  "lang": "id",
-  "locale": "id-ID",
-  "ogLocale": "id_ID",
+  "expansion": "Tuning, tone and the heritage of sound",
+  "tagline": "Getting to know traditional music and instruments from Indonesia and the world: their history, how to play them and how to listen",
+  "description": "LARASWARA is a music magazine about gamelan, angklung, sasando, kolintang and other traditional instruments from the Indonesian archipelago and beyond: where they come from, how they work, how to start playing them and how to enjoy them with a sharper ear.",
+  "lang": "en",
+  "locale": "en-GB",
+  "ogLocale": "en_GB",
   "trackId": "6th-my-id",
   "worker": "6th-my-id",
   "themeColor": "#241d12",
   "email": "redaksi@6th.my.id",
-  "author": "Redaksi LARASWARA",
+  "draft": true,
+  "author": "LARASWARA editorial team",
   "fonts": "https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,500;0,600;0,700;1,500&family=Fira+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap",
   "paths": {
-    "article": "/alunan/",
-    "category": "/ragam/"
+    "article": "/guides/",
+    "category": "/topics/"
   },
   "categories": [
     {
       "slug": "gamelan",
       "name": "Gamelan",
       "icon": "gong",
-      "description": "Gamelan Jawa, Bali, dan Sunda: instrumen perunggu dan kayunya, laras slendro dan pelog, peran tiap ricikan, gending, serta tata krama di sekitar perangkat gamelan."
+      "description": "Javanese, Balinese and Sundanese gamelan: the bronze and wooden instruments, the slendro and pelog tunings, the role of each instrument, the pieces and the etiquette around a set."
     },
     {
-      "slug": "alat-musik-nusantara",
-      "name": "Alat Musik Nusantara",
+      "slug": "indonesian-instruments",
+      "name": "Indonesian Instruments",
       "icon": "angklung",
-      "description": "Angklung, sasando, kolintang, tifa, kecapi, sape, gordang, dan banyak lagi: bahan, cara memainkan, daerah asal, dan peran alat musik itu dalam kehidupan masyarakatnya."
+      "description": "Angklung, sasando, kolintang, tifa, kecapi, sape, gordang and many more: their materials, how they are played, where they come from and their role in community life."
     },
     {
-      "slug": "alat-musik-dunia",
-      "name": "Alat Musik Dunia",
+      "slug": "world-instruments",
+      "name": "World Instruments",
       "icon": "dawai",
-      "description": "Dari oud, sitar, dan koto sampai biola, akordeon, dan kora: mengenal keluarga alat musik dunia, cara bunyinya dihasilkan, dan kemiripannya dengan alat musik kita."
+      "description": "From the oud, sitar and koto to the violin, accordion and kora: the families of the world's instruments, how they make their sound and how they resemble our own."
     },
     {
-      "slug": "sejarah-musik",
-      "name": "Sejarah Musik",
+      "slug": "music-history",
+      "name": "Music History",
       "icon": "relief",
-      "description": "Jejak musik di relief candi, naskah, dan catatan perjalanan; perkembangan alat musik dari masa ke masa; serta bagaimana musik berpindah dan bercampur antarbangsa."
+      "description": "Traces of music in temple reliefs, manuscripts and travellers' accounts; how instruments developed over time; and how music travelled and mixed between peoples."
     },
     {
-      "slug": "belajar-bermain",
-      "name": "Belajar Bermain",
+      "slug": "learning-to-play",
+      "name": "Learning to Play",
       "icon": "tabuh",
-      "description": "Langkah awal belajar alat musik tradisional, membaca notasi angka dan kepatihan, berlatih bersama kelompok, serta merawat dan menyimpan alat musik agar bunyinya terjaga."
+      "description": "First steps in learning a traditional instrument, reading cipher and kepatihan notation, practising in a group, and caring for and storing instruments so they keep their sound."
     },
     {
-      "slug": "mendengar-musik",
-      "name": "Mendengar & Memahami",
+      "slug": "listening-and-understanding",
+      "name": "Listening & Understanding",
       "icon": "gelombang",
-      "description": "Tangga nada, irama, tempo, dan warna bunyi dijelaskan dengan bahasa sederhana, ditambah panduan mendengarkan pertunjukan agar musik tradisional terasa lebih bermakna."
+      "description": "Scales, rhythm, tempo and timbre explained in plain words, with guides to listening to a performance so that traditional music becomes more meaningful."
     }
   ],
   "promo": {
-    "slug": "museum-axto",
-    "label": "✦ Museum AXTO"
+    "slug": "axto-museum",
+    "label": "✦ AXTO Museum"
   },
   "menu": [
     {
-      "label": "Tentang Kami",
-      "href": "/tentang-kami/"
+      "label": "About us",
+      "href": "/about/"
     },
     {
-      "label": "Pedoman Redaksi",
-      "href": "/pedoman-redaksi/"
+      "label": "Editorial policy",
+      "href": "/editorial-policy/"
     },
     {
-      "label": "Kontak",
-      "href": "/kontak/"
+      "label": "Contact",
+      "href": "/contact/"
     }
   ],
   "legal": [
     {
-      "label": "Kebijakan Privasi",
-      "href": "/kebijakan-privasi/"
+      "label": "Privacy policy",
+      "href": "/privacy-policy/"
     },
     {
-      "label": "Kebijakan Cookie",
-      "href": "/kebijakan-cookie/"
+      "label": "Cookie policy",
+      "href": "/cookie-policy/"
     },
     {
-      "label": "Syarat dan Ketentuan",
-      "href": "/syarat-dan-ketentuan/"
+      "label": "Terms and conditions",
+      "href": "/terms/"
     },
     {
       "label": "Disclaimer",
       "href": "/disclaimer/"
     },
     {
-      "label": "Pedoman Redaksi",
-      "href": "/pedoman-redaksi/"
+      "label": "Editorial policy",
+      "href": "/editorial-policy/"
     }
-  ],
-  "draft": true,
-  "en": {
-    "since": "2026-12-23",
-    "locale": "en-GB",
-    "ogLocale": "en_GB",
-    "expansion": "Tuning, tone and the heritage of sound",
-    "tagline": "Getting to know traditional music and instruments from Indonesia and the world: their history, how to play them and how to listen",
-    "description": "LARASWARA is a music magazine about gamelan, angklung, sasando, kolintang and other traditional instruments from the Indonesian archipelago and beyond: where they come from, how they work, how to start playing them and how to enjoy them with a sharper ear.",
-    "author": "LARASWARA editorial team",
-    "paths": {
-      "article": "/en/guides/",
-      "category": "/en/topics/"
-    },
-    "categories": {
-      "gamelan": {
-        "slug": "gamelan",
-        "name": "Gamelan",
-        "description": "Javanese, Balinese and Sundanese gamelan: the bronze and wooden instruments, the slendro and pelog tunings, the role of each instrument, the pieces and the etiquette around a set."
-      },
-      "alat-musik-nusantara": {
-        "slug": "indonesian-instruments",
-        "name": "Indonesian Instruments",
-        "description": "Angklung, sasando, kolintang, tifa, kecapi, sape, gordang and many more: their materials, how they are played, where they come from and their role in community life."
-      },
-      "alat-musik-dunia": {
-        "slug": "world-instruments",
-        "name": "World Instruments",
-        "description": "From the oud, sitar and koto to the violin, accordion and kora: the families of the world's instruments, how they make their sound and how they resemble our own."
-      },
-      "sejarah-musik": {
-        "slug": "music-history",
-        "name": "Music History",
-        "description": "Traces of music in temple reliefs, manuscripts and travellers' accounts; how instruments developed over time; and how music travelled and mixed between peoples."
-      },
-      "belajar-bermain": {
-        "slug": "learning-to-play",
-        "name": "Learning to Play",
-        "description": "First steps in learning a traditional instrument, reading cipher and kepatihan notation, practising in a group, and caring for and storing instruments so they keep their sound."
-      },
-      "mendengar-musik": {
-        "slug": "listening-and-understanding",
-        "name": "Listening & Understanding",
-        "description": "Scales, rhythm, tempo and timbre explained in plain words, with guides to listening to a performance so that traditional music becomes more meaningful."
-      }
-    },
-    "promo": {
-      "label": "✦ AXTO Museum"
-    },
-    "menu": [
-      {
-        "label": "About us",
-        "href": "/tentang-kami/"
-      },
-      {
-        "label": "Editorial policy",
-        "href": "/pedoman-redaksi/"
-      },
-      {
-        "label": "Contact",
-        "href": "/kontak/"
-      }
-    ],
-    "legal": [
-      {
-        "label": "Privacy policy",
-        "href": "/kebijakan-privasi/"
-      },
-      {
-        "label": "Cookie policy",
-        "href": "/kebijakan-cookie/"
-      },
-      {
-        "label": "Terms and conditions",
-        "href": "/syarat-dan-ketentuan/"
-      },
-      {
-        "label": "Disclaimer",
-        "href": "/disclaimer/"
-      },
-      {
-        "label": "Editorial policy",
-        "href": "/pedoman-redaksi/"
-      }
-    ]
-  }
+  ]
 }

@@ -1,4 +1,4 @@
-// TAPAK LAWAS — "Lembar Gambar Kerja" (the drawing sheet).
+// TAPAK LAWAS — "Sheet Gambar Kerja" (the drawing sheet).
 //
 // The site is laid out like an architect's set of drawings: drafting paper with a faint grid, blueprint navy, a
 // terracotta accent the colour of old roof tiles and a sandstone warmth for candi stone. Every section is a "sheet"
@@ -76,49 +76,49 @@ const blueprint = () => `<svg class="tl-plan" viewBox="0 0 440 400" aria-hidden=
 </svg>`;
 
 const T = {
-  skip: "Langsung ke isi",
-  crumbs: "Jejak halaman",
-  home: "Beranda",
-  zones: "Daftar kawasan",
+  skip: "Skip to content",
+  crumbs: "Breadcrumb",
+  home: "Home",
+  zones: "Sections",
   menu: "Menu",
-  homeLabel: "Beranda",
-  kicker: "Membaca sejarah lewat bangunan",
-  h1a: "Setiap bangunan tua",
-  h1b: "adalah arsip yang bisa dimasuki",
-  start: "Baca ulasan terbaru",
-  about: "Tentang Tapak Lawas",
-  zonesKicker: "Enam kawasan",
-  zonesTitle: "Mulai dari bangunan yang paling Anda sukai",
-  sheet: "Lembar",
-  newKicker: "Baru selesai digambar",
-  newTitle: "Ulasan terbaru",
-  empty: "Artikel pertama sedang disiapkan redaksi.",
-  emptyMore: "Sementara itu, kenali kami lebih dulu dan baca cara kami memeriksa setiap tulisan.",
-  howWeWrite: "Cara kami menulis",
-  registerKicker: "Daftar gambar",
-  registerTitle: "Semua ulasan menurut kawasan",
-  zone: "Kawasan",
-  zoneEmpty: "Belum ada ulasan di kawasan ini. Redaksi sedang menyiapkannya.",
-  otherZones: "Kawasan lainnya",
-  titleBlock: "Kepala gambar",
-  readTime: "Lama baca",
-  published: "Terbit",
-  updated: "Diperbarui",
-  by: "Penyusun",
-  contents: "Daftar isi",
-  noteTitle: "Catatan kunjungan.",
-  note: "Jam buka, aturan berkunjung, dan bagian bangunan yang boleh dimasuki dapat berubah sewaktu-waktu. Periksa dulu informasi resmi pengelola sebelum datang, hormati tempat ibadah yang masih dipakai, dan jangan memanjat, mencoret, atau mengambil bagian apa pun dari cagar budaya.",
-  moreKicker: "Lanjut menjelajah",
-  moreTitle: "Dari kawasan yang sama dan sekitarnya",
-  footZones: "Daftar kawasan",
-  footSite: "Tentang situs",
-  disclaimer: "Bacaan umum tentang arsitektur dan sejarah bangunan; jam buka, aturan kunjungan, dan status cagar budaya dapat berubah.",
-  notFoundTitle: "Halaman tidak ditemukan",
-  notFoundText: "Lahan ini masih kosong: halaman yang Anda cari tidak ada atau sudah dipindahkan. Kembalilah ke beranda atau masuk ke salah satu kawasan di bawah ini.",
-  notFoundDesc: "Halaman yang Anda cari tidak ada di Tapak Lawas. Kembali ke beranda atau pilih salah satu kawasan arsitektur.",
-  backHome: "Kembali ke beranda",
-  homeTitle: "arsitektur dan bangunan bersejarah",
-  catTitle: "ulasan arsitektur bersejarah",
+  homeLabel: "Home",
+  kicker: "Reading history through buildings",
+  h1a: "Every old building",
+  h1b: "is an archive you can walk into",
+  start: "Read the latest feature",
+  about: "About Tapak Lawas",
+  zonesKicker: "Six sections",
+  zonesTitle: "Start with the buildings you love most",
+  sheet: "Sheet",
+  newKicker: "Freshly drawn",
+  newTitle: "Latest features",
+  empty: "The editors are preparing the first article.",
+  emptyMore: "In the meantime, get to know us first and read how we check every piece we publish.",
+  howWeWrite: "How we write",
+  registerKicker: "Drawing register",
+  registerTitle: "Every feature by section",
+  zone: "Section",
+  zoneEmpty: "There are no features in this section yet. The editors are preparing them.",
+  otherZones: "Other sections",
+  titleBlock: "Title block",
+  readTime: "Reading time",
+  published: "Published",
+  updated: "Updated",
+  by: "Compiled by",
+  contents: "Contents",
+  noteTitle: "A note for visitors.",
+  note: "Opening hours, visiting rules and the parts of a building open to the public can change at any time. Check the official information from the site's managers before you go, respect places of worship that are still in use, and never climb on, write on or take any part of a heritage site.",
+  moreKicker: "Keep exploring",
+  moreTitle: "From the same section and nearby",
+  footZones: "Sections",
+  footSite: "About the site",
+  disclaimer: "General reading on architecture and building history; opening hours, visiting rules and heritage status can change.",
+  notFoundTitle: "Page not found",
+  notFoundText: "This plot is still empty: the page you are looking for does not exist or has moved. Go back to the home page or step into one of the sections below.",
+  notFoundDesc: "The page you are looking for is not on Tapak Lawas. Go back to the home page or choose one of the architecture sections.",
+  backHome: "Back to the home page",
+  homeTitle: "architecture and historic buildings",
+  catTitle: "features on historic architecture",
 };
 
 const count = (n) => `${n} ulasan`;
@@ -195,7 +195,7 @@ const card = (ctx, a) => `<article class="tl-card">
 const emptyNote = () => `<div class="tl-empty">
   <p class="tl-empty__lead">${T.empty}</p>
   <p>${T.emptyMore}</p>
-  <p class="tl-empty__links"><a class="tl-btn tl-btn--line" href="/tentang-kami/">${T.about}</a> <a class="tl-btn tl-btn--line" href="/pedoman-redaksi/">${T.howWeWrite}</a></p>
+  <p class="tl-empty__links"><a class="tl-btn tl-btn--line" href="/about/">${T.about}</a> <a class="tl-btn tl-btn--line" href="/editorial-policy/">${T.howWeWrite}</a></p>
 </div>`;
 
 export function home(ctx) {
@@ -209,7 +209,7 @@ export function home(ctx) {
       <h1 class="tl-hero__title">${T.h1a} <span>${T.h1b}</span></h1>
       <p class="tl-hero__tagline">${esc(site.tagline)}</p>
       <p class="tl-hero__intro">${esc(site.description)}</p>
-      <p class="tl-hero__actions">${first ? `<a class="tl-btn" href="${first.url}">${T.start}</a>` : ""}<a class="tl-btn tl-btn--line" href="/tentang-kami/">${T.about}</a></p>
+      <p class="tl-hero__actions">${first ? `<a class="tl-btn" href="${first.url}">${T.start}</a>` : ""}<a class="tl-btn tl-btn--line" href="/about/">${T.about}</a></p>
     </div>
     <div class="tl-hero__art">${blueprint()}</div>
   </div>
@@ -300,7 +300,7 @@ export function article(ctx, a) {
           <div><dt>${T.readTime}</dt><dd>${mins(a.minutes)}</dd></div>
           <div><dt>${T.published}</dt><dd><time datetime="${a.date}">${a.dateLabel}</time></dd></div>
           ${a.updated !== a.date ? `<div><dt>${T.updated}</dt><dd><time datetime="${a.updated}">${a.updatedLabel}</time></dd></div>` : ""}
-          <div><dt>${T.by}</dt><dd><a href="/tentang-kami/">${esc(site.author)}</a></dd></div>
+          <div><dt>${T.by}</dt><dd><a href="/about/">${esc(site.author)}</a></dd></div>
         </dl>
       </section>
       ${toc.length > 2 ? `<nav class="tl-tocbox" aria-label="${T.contents}"><p class="tl-tocbox__head">${T.contents}</p><ol class="tl-toc">${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
@@ -333,7 +333,7 @@ ${a.related.length ? `<section class="tl-latest tl-latest--more" aria-labelledby
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },

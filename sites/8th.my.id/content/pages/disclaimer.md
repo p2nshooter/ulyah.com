@@ -1,34 +1,34 @@
 ---
 title: Disclaimer
-description: Batas informasi di KRIYALOKA tentang teknik, perawatan, dan nilai benda kriya, serta alasan benda pusaka sebaiknya ditangani konservator atau perajin ahli.
+description: The limits of the information on KRIYALOKA about techniques, care and the value of crafts, and why heirlooms belong with a conservator or an expert maker.
 order: 13
 ---
-KRIYALOKA menerbitkan ulasan tentang keramik, ukir kayu, anyaman, perak dan logam, sentra kerajinan, serta perawatan benda kriya untuk tujuan informasi umum dan pendidikan. Mohon baca catatan berikut sebelum memakai informasi dari situs ini.
+KRIYALOKA publishes pieces about ceramics, woodcarving, weaving, silver and metalwork, craft centres and the care of handmade objects for general information and education. Please read the following notes before using information from this site.
 
-## Informasi umum, bukan nasihat ahli
+## General information, not expert advice
 
-Ulasan kami tidak menggantikan pemeriksaan langsung oleh konservator, kurator museum, penilai barang antik, atau perajin berpengalaman. Setiap benda kriya berbeda: umur, bahan, lapisan akhir, perbaikan lama, dan kondisi penyimpanan memengaruhi cara penanganannya. Cara membersihkan yang aman untuk gerabah baru belum tentu aman untuk tembikar tua, dan cairan pembersih perak yang cocok untuk perhiasan sehari-hari dapat merusak lapisan oksidasi yang sengaja dibuat pada karya tertentu.
+Our pieces do not replace a hands-on examination by a conservator, museum curator, antiques appraiser or experienced maker. Every handmade object is different: age, material, surface finish, old repairs and storage conditions all affect how it should be handled. A cleaning method that is safe for new earthenware is not necessarily safe for old pottery, and a silver dip that suits everyday jewellery can strip the patina deliberately applied to certain works.
 
-## Perawatan dan perbaikan
+## Care and repair
 
-Ketika kami menyampaikan kiat perawatan, kami mengutamakan cara yang lembut dan dapat dibatalkan. Meski demikian, cobalah setiap cara terlebih dahulu pada bagian yang tidak terlihat. Untuk benda pusaka keluarga, barang antik, atau karya yang bernilai tinggi secara finansial maupun emosional, mintalah pendapat ahli sebelum membersihkan, mengelem, mengamplas, atau melapisi ulang.
+When we share care tips, we favour methods that are gentle and reversible. Even so, try every method first on a part that cannot be seen. For family heirlooms, antiques or works of high financial or sentimental value, ask an expert before cleaning, gluing, sanding or refinishing.
 
-## Keselamatan kerja
+## Safety at work
 
-Sebagian ulasan menjelaskan tahap kerja perajin, seperti membakar gerabah, memahat kayu, atau melebur logam. Penjelasan tersebut dimaksudkan agar pembaca memahami prosesnya, bukan sebagai petunjuk praktik tanpa pendampingan. Pekerjaan yang melibatkan api, alat tajam, debu kayu, glasir, atau bahan kimia memerlukan pelatihan, alat pelindung, dan ruang kerja yang aman.
+Some pieces describe makers' working stages, such as firing earthenware, carving wood or melting metal. These descriptions are meant to help readers understand the process, not as instructions to follow without supervision. Work involving fire, sharp tools, wood dust, glazes or chemicals requires training, protective equipment and a safe workspace.
 
-## Harga, keaslian, dan nilai
+## Prices, authenticity and value
 
-KRIYALOKA tidak memberikan taksiran harga dan tidak menerbitkan pernyataan keaslian. Ciri-ciri yang kami uraikan untuk mengenali barang buatan tangan atau kadar logam bersifat panduan awal. Kepastian hanya dapat diperoleh melalui pemeriksaan oleh pihak yang berwenang atau berpengalaman.
+KRIYALOKA does not give price estimates and does not issue statements of authenticity. The signs we describe for recognising handmade objects or the purity of metal are a first guide only. Certainty can only come from an examination by an authorised or experienced party.
 
-## Sejarah dan asal-usul
+## History and origins
 
-Banyak tradisi kriya diwariskan secara lisan, dan versi sejarahnya dapat berbeda antara satu sumber dan sumber lain. Kami berusaha menandai mana yang terdokumentasi dan mana yang merupakan cerita turun-temurun. Bila Anda memiliki sumber yang lebih kuat, kami senang menerimanya.
+Many craft traditions are handed down orally, and versions of their history can differ from one source to another. We try to mark what is documented and what is a story passed down through generations. If you have a stronger source, we are glad to receive it.
 
-## Tautan dan iklan
+## Links and advertising
 
-Tautan ke situs lain disediakan untuk kemudahan pembaca. Kami tidak bertanggung jawab atas isi situs tersebut. Iklan yang mungkin tampil di situs ini berasal dari pihak ketiga dan tidak berarti rekomendasi dari redaksi.
+Links to other sites are provided for readers' convenience. We are not responsible for the content of those sites. Any ads that may appear on this site come from third parties and are not a recommendation from the editors.
 
-## Kesalahan dan koreksi
+## Mistakes and corrections
 
-Walaupun kami berusaha teliti, ulasan dapat mengandung kekeliruan atau informasi yang sudah tidak mutakhir. Bila Anda menemukannya, kabari kami melalui [redaksi@8th.my.id](mailto:redaksi@8th.my.id).
+Although we try to be careful, pieces may contain errors or information that is no longer current. If you find one, let us know at [redaksi@8th.my.id](mailto:redaksi@8th.my.id).

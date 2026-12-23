@@ -1,33 +1,33 @@
 ---
 title: Disclaimer
-description: Batasan isi Kanvastara: bacaan sejarah seni untuk umum, bukan penilaian keaslian atau harga karya, dengan informasi yang bisa berubah.
+description: The limits of Kanvastara's content: general reading on art history, not authentication or valuation, with information that can change.
 ---
-Kanvastara menyajikan bacaan tentang sejarah seni lukis untuk pembaca umum. Harap baca batasan berikut sebelum memakai informasi dari situs ini.
+Kanvastara offers reading on the history of painting for a general audience. Please read the following limits before using information from this site.
 
-## Bacaan umum, bukan kajian resmi
+## General reading, not an official study
 
-Artikel kami adalah pengantar dan ringkasan. Kami berusaha akurat, tetapi tulisan kami tidak menggantikan buku teks, katalog resmi museum, atau kajian akademik. Untuk tugas akhir, penelitian, atau publikasi ilmiah, gunakan tulisan kami sebagai pintu masuk lalu rujuk sumber primer dan pustaka akademik.
+Our articles are introductions and summaries. We aim to be accurate, but our writing does not replace textbooks, official museum catalogues or academic research. For a thesis, research project or scholarly publication, use our articles as a starting point and then consult primary sources and academic literature.
 
-## Bukan penilaian keaslian atau harga
+## Not authentication or valuation
 
-Kanvastara tidak menilai keaslian lukisan, tidak menaksir harga, dan tidak memberi saran jual-beli karya seni. Bila Anda memiliki lukisan yang ingin diketahui asal-usul atau nilainya, hubungi lembaga, kurator, atau penilai profesional yang kredibel. Ciri-ciri gaya yang kami jelaskan di artikel tidak cukup untuk memastikan siapa pelukis sebuah karya, karena peniru dan murid sering melukis dengan gaya yang sangat mirip.
+Kanvastara does not authenticate paintings, estimate prices or give advice on buying or selling art. If you own a painting and want to know its origin or value, contact a credible institution, curator or professional appraiser. The stylistic features we describe in our articles are not enough to establish who painted a work, because imitators and pupils often painted in a very similar style.
 
-## Informasi yang dapat berubah
+## Information that can change
 
-Sejarah seni terus diteliti. Atribusi sebuah lukisan bisa direvisi, tahun pembuatan bisa dikoreksi oleh analisis bahan, dan tafsir makna bisa berubah seiring temuan arsip baru. Lokasi karya juga berubah: lukisan bisa dipinjamkan ke pameran lain, disimpan di gudang, atau sedang direstorasi. Jam buka, harga tiket, dan aturan museum pun dapat berganti. Sebelum berkunjung, selalu periksa situs resmi museum yang bersangkutan.
+Art history is constantly being researched. The attribution of a painting can be revised, its date corrected by analysis of its materials, and its meaning reinterpreted in the light of new archival finds. The location of works changes too: a painting may be lent to another exhibition, placed in storage or undergo restoration. Opening hours, ticket prices and museum rules can also change. Before visiting, always check the official website of the museum concerned.
 
-## Ilustrasi
+## Illustrations
 
-Ilustrasi di situs ini adalah gambar sederhana buatan kami untuk menjelaskan isi tulisan. Ilustrasi itu tidak dimaksudkan sebagai reproduksi lukisan yang dibahas dan tidak menggambarkan warna atau detail karya aslinya secara tepat.
+The illustrations on this site are simple drawings of our own that explain the text. They are not intended as reproductions of the paintings discussed and do not show the colours or details of the original works accurately.
 
-## Tautan ke pihak lain
+## Links to others
 
-Tautan ke situs lain disediakan untuk memudahkan pembaca. Kami tidak bertanggung jawab atas isi, keamanan, atau kebijakan situs tersebut. Halaman [Museum AXTO](/museum-axto/) memuat informasi tentang museum karya digital dalam jaringan kami; aset digital seperti NFT memiliki risiko harga, dan tidak ada janji keuntungan apa pun.
+Links to other websites are provided for readers' convenience. We are not responsible for their content, security or policies. The [AXTO Museum](/axto-museum/) page contains information about a museum of digital works in our network; digital assets such as NFTs carry price risk, and no profit of any kind is promised.
 
-## Iklan
+## Advertising
 
-Bila situs ini menampilkan iklan, iklan tersebut berasal dari pihak ketiga dan bukan rekomendasi redaksi.
+If this site shows advertising, the ads come from third parties and are not recommendations by the editors.
 
-## Koreksi
+## Corrections
 
-Bila Anda menemukan informasi yang keliru, kirim email ke **redaksi@1th.my.id**. Kami akan memeriksa dan memperbaikinya.
+If you find incorrect information, email **redaksi@1th.my.id**. We will check and correct it.

@@ -68,13 +68,13 @@ function layout(ctx, meta, body, kind = "") {
 ${ctx.head(meta)}
 </head>
 <body class="lk lk--${kind}">
-<a class="lk-skip" href="#isi">Langsung ke isi</a>
+<a class="lk-skip" href="#isi">Skip to content</a>
 ${awning()}
 <header class="lk-head">
   <div class="lk-head__in">
-    <a class="lk-mark" href="/" aria-label="${esc(site.name)} — halaman depan">${mark()}<span class="lk-mark__text"><span class="lk-mark__word">${esc(site.name)}</span><span class="lk-mark__long">${esc(site.expansion)}</span></span></a>
-    <button class="lk-toggle" type="button" aria-expanded="false" aria-controls="lk-nav" aria-label="Buka menu"><span class="lk-toggle__lines" aria-hidden="true"><i></i><i></i><i></i></span><span>Lorong</span></button>
-    <nav id="lk-nav" class="lk-nav" aria-label="Navigasi utama">
+    <a class="lk-mark" href="/" aria-label="${esc(site.name)} — home page">${mark()}<span class="lk-mark__text"><span class="lk-mark__word">${esc(site.name)}</span><span class="lk-mark__long">${esc(site.expansion)}</span></span></a>
+    <button class="lk-toggle" type="button" aria-expanded="false" aria-controls="lk-nav" aria-label="Open menu"><span class="lk-toggle__lines" aria-hidden="true"><i></i><i></i><i></i></span><span>Aisles</span></button>
+    <nav id="lk-nav" class="lk-nav" aria-label="Main navigation">
       <ul class="lk-nav__aisles">${categories.map((c) => `<li><a href="${c.url}" style="--tint:${tint(ctx, c)}">${icon(c.icon, "lk-nav__icon")}<span>${esc(c.name)}</span></a></li>`).join("")}</ul>
       <ul class="lk-nav__more">${site.menu.map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
@@ -91,16 +91,16 @@ ${body}
       <p>${esc(site.description)}</p>
       <p><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></p>
     </section>
-    <nav aria-label="Lorong topik">
-      <p class="lk-foot__title">Lorong topik</p>
+    <nav aria-label="Topic aisles">
+      <p class="lk-foot__title">Topic aisles</p>
       <ul>${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("")}</ul>
     </nav>
-    <nav aria-label="Tentang situs">
-      <p class="lk-foot__title">Tentang situs</p>
+    <nav aria-label="About the site">
+      <p class="lk-foot__title">About the site</p>
       <ul>${[...site.menu.filter((m) => !site.legal.some((l) => l.href === m.href)), ...site.legal].map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
   </div>
-  <p class="lk-foot__note">© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)} · <span>Informasi umum untuk konsumen, bukan nasihat hukum atau nasihat profesional.</span></p>
+  <p class="lk-foot__note">© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)} · <span>General information for consumers, not legal or other professional advice.</span></p>
 </footer>
 ${ctx.tail()}
 </body>
@@ -114,11 +114,11 @@ const tag = (ctx, a, extra = "") => `<article class="tag ${extra}" style="--tint
     <span class="tag__aisle">${icon(a.cat.icon, "tag__icon")}<span>${ctx.esc(a.cat.name)}</span></span>
     <h3 class="tag__title">${ctx.esc(a.title)}</h3>
     <p class="tag__sum">${ctx.esc(a.description)}</p>
-    <span class="tag__foot"><span>Waktu baca</span> <b>${a.minutes}</b> <span>menit</span><span class="tag__go" aria-hidden="true">↗</span></span>
+    <span class="tag__foot"><span>Reading time</span> <b>${a.minutes}</b> <span>min</span><span class="tag__go" aria-hidden="true">↗</span></span>
   </a>
 </article>`;
 
-const soon = () => `<div class="lk-soon"><p class="lk-soon__title">Artikel pertama sedang disiapkan redaksi.</p><p>Rak kami masih ditata. Sambil menunggu, baca siapa kami dan bagaimana kami menulis.</p><p class="lk-soon__links"><a class="lk-btn lk-btn--line" href="/tentang-kami/">Tentang Kami</a> <a class="lk-btn lk-btn--line" href="/pedoman-redaksi/">Pedoman Redaksi</a></p></div>`;
+const soon = () => `<div class="lk-soon"><p class="lk-soon__title">Our first articles are being prepared by the editors.</p><p>Our shelves are still being arranged. While you wait, read who we are and how we write.</p><p class="lk-soon__links"><a class="lk-btn lk-btn--line" href="/about/">About Us</a> <a class="lk-btn lk-btn--line" href="/editorial-guidelines/">Editorial Guidelines</a></p></div>`;
 
 export function home(ctx) {
   const { site, articles, categories, esc } = ctx;
@@ -127,51 +127,51 @@ export function home(ctx) {
 <section class="lk-hero">
   <div class="lk-hero__text">
     <p class="lk-label">Belanja bijak &amp; barang preloved</p>
-    <h1 class="lk-hero__title">Periksa dulu, <span>rawat lebih lama</span>, belanja lebih tenang</h1>
+    <h1 class="lk-hero__title">Check first, <span>care for it longer</span>, shop with peace of mind</h1>
     <p class="lk-hero__lead">${esc(site.tagline)}.</p>
     <p class="lk-hero__intro">${esc(site.description)}</p>
-    <p class="lk-hero__buttons">${first ? `<a class="lk-btn" href="${first.url}">Mulai dari sini</a>` : `<a class="lk-btn" href="${categories[0].url}">Jelajahi lorong</a>`}<a class="lk-btn lk-btn--line" href="/tentang-kami/">Tentang Kami</a></p>
+    <p class="lk-hero__buttons">${first ? `<a class="lk-btn" href="${first.url}">Start here</a>` : `<a class="lk-btn" href="${categories[0].url}">Browse the aisles</a>`}<a class="lk-btn lk-btn--line" href="/about/">About Us</a></p>
   </div>
   <figure class="lk-hero__art">${stall()}</figure>
 </section>
 
 <section class="lk-aisles" aria-labelledby="lk-aisles-t">
-  <header class="lk-heading"><p class="lk-label">Enam lorong</p><h2 id="lk-aisles-t">Pilih lorong yang ingin Anda telusuri</h2></header>
+  <header class="lk-heading"><p class="lk-label">Six aisles</p><h2 id="lk-aisles-t">Choose the aisle you want to explore</h2></header>
   <ul class="lk-aisles__grid">
     ${categories.map((c, i) => `<li><a class="lk-aisle" href="${c.url}" style="--tint:${tint(ctx, c)}">
       <span class="lk-aisle__no">${String(i + 1).padStart(2, "0")}</span>
       <span class="lk-aisle__icon">${icon(c.icon)}</span>
       <span class="lk-aisle__name">${esc(c.name)}</span>
       <span class="lk-aisle__desc">${esc(c.description)}</span>
-      <span class="lk-aisle__count"><span>Artikel:</span> <b>${c.articles.length}</b></span>
+      <span class="lk-aisle__count"><span>Articles:</span> <b>${c.articles.length}</b></span>
     </a></li>`).join("\n    ")}
   </ul>
 </section>
 
 <section class="lk-shelf" aria-labelledby="lk-shelf-t">
-  <header class="lk-heading"><p class="lk-label">Etalase depan</p><h2 id="lk-shelf-t">Bacaan pilihan</h2></header>
+  <header class="lk-heading"><p class="lk-label">Front window</p><h2 id="lk-shelf-t">Featured reading</h2></header>
   ${first ? `<div class="lk-shelf__grid">${tag(ctx, first, "tag--big")}${[second, third].filter(Boolean).map((a) => tag(ctx, a)).join("")}</div>` : soon()}
 </section>
 
 <section class="lk-checklist" aria-labelledby="lk-check-t">
   <div class="lk-checklist__in">
-    <h2 id="lk-check-t">Tiga pertanyaan sebelum membayar</h2>
+    <h2 id="lk-check-t">Three questions before you pay</h2>
     <ol>
-      <li><strong>Apakah saya benar-benar membutuhkannya?</strong> <span>Tunda pembelian satu malam. Bila besok masih terasa perlu, lanjutkan.</span></li>
-      <li><strong>Sudahkah saya memeriksanya?</strong> <span>Lihat langsung, coba fungsinya, dan minta bukti transaksi atau kartu garansi bila ada.</span></li>
-      <li><strong>Bisakah barang ini dirawat dan diperbaiki?</strong> <span>Barang yang suku cadangnya mudah dicari biasanya lebih hemat dalam jangka panjang.</span></li>
+      <li><strong>Do I really need it?</strong> <span>Put the purchase off for one night. If it still feels necessary tomorrow, go ahead.</span></li>
+      <li><strong>Have I checked it?</strong> <span>See it in person, test that it works, and ask for proof of purchase or a warranty card if there is one.</span></li>
+      <li><strong>Can this item be maintained and repaired?</strong> <span>Items whose spare parts are easy to find usually save money in the long run.</span></li>
     </ol>
-    <p><a class="lk-btn lk-btn--sun" href="/pedoman-redaksi/">Cara kami menyusun panduan</a></p>
+    <p><a class="lk-btn lk-btn--sun" href="/editorial-guidelines/">How we put our guides together</a></p>
   </div>
 </section>
 
 ${rest.length ? `<section class="lk-shelf" aria-labelledby="lk-new-t">
-  <header class="lk-heading"><p class="lk-label">Baru di rak</p><h2 id="lk-new-t">Artikel terbaru</h2></header>
+  <header class="lk-heading"><p class="lk-label">New on the shelf</p><h2 id="lk-new-t">Latest articles</h2></header>
   <div class="lk-grid">${rest.slice(0, 12).map((a) => tag(ctx, a)).join("\n  ")}</div>
 </section>` : ""}
 
 ${articles.length ? `<section class="lk-index" aria-labelledby="lk-index-t">
-  <header class="lk-heading"><p class="lk-label">Daftar lengkap</p><h2 id="lk-index-t">Semua artikel per lorong</h2></header>
+  <header class="lk-heading"><p class="lk-label">Full list</p><h2 id="lk-index-t">All articles by aisle</h2></header>
   <div class="lk-index__cols">
     ${categories.filter((c) => c.articles.length).map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3><ul>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ul></section>`).join("\n    ")}
   </div>
@@ -183,10 +183,10 @@ export function category(ctx, c) {
   const { esc, site } = ctx;
   const body = `
 <header class="lk-cathead" style="--tint:${tint(ctx, c)}">
-  <nav class="lk-crumbs" aria-label="Breadcrumb"><a href="/">Halaman depan</a> <span aria-hidden="true">›</span> <span>${esc(c.name)}</span></nav>
+  <nav class="lk-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <span>${esc(c.name)}</span></nav>
   <div class="lk-cathead__row"><span class="lk-cathead__icon">${icon(c.icon)}</span><h1>${esc(c.name)}</h1></div>
   <p class="lk-cathead__desc">${esc(c.description)}</p>
-  <p class="lk-cathead__count"><span>Artikel:</span> <b>${c.articles.length}</b></p>
+  <p class="lk-cathead__count"><span>Articles:</span> <b>${c.articles.length}</b></p>
 </header>
 <section class="lk-shelf">
   ${c.articles.length ? `<div class="lk-grid">${c.articles.map((a) => tag(ctx, a)).join("\n  ")}</div>` : soon()}
@@ -194,10 +194,10 @@ export function category(ctx, c) {
   return layout(
     ctx,
     {
-      title: `${c.name}: kiat belanja bijak`,
+      title: `${c.name}: smart shopping tips`,
       description: c.description,
       path: c.url,
-      jsonld: [ctx.crumbs([{ name: "Halaman depan", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
+      jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
     },
     body,
     "aisle"
@@ -210,21 +210,21 @@ export function article(ctx, a) {
   const body = `
 <article class="lk-read" style="--tint:${tint(ctx, a.cat)}">
   <header class="lk-read__head">
-    <nav class="lk-crumbs" aria-label="Breadcrumb"><a href="/">Halaman depan</a> <span aria-hidden="true">›</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
+    <nav class="lk-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
     <h1 class="lk-read__title">${esc(a.title)}</h1>
     <p class="lk-read__lead">${esc(a.description)}</p>
-    <p class="lk-read__meta"><span>Ditulis oleh</span> <a href="/tentang-kami/">${esc(site.author)}</a> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Diperbarui</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <span>Waktu baca</span> <b>${a.minutes}</b> <span>menit</span></p>
+    <p class="lk-read__meta"><span>Written by</span> <a href="/about/">${esc(site.author)}</a> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Updated</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <span>Reading time</span> <b>${a.minutes}</b> <span>min</span></p>
   </header>
   <div class="lk-read__body">
-    ${toc.length > 2 ? `<details class="lk-toc" open><summary>Daftar isi</summary><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></details>` : ""}
+    ${toc.length > 2 ? `<details class="lk-toc" open><summary>Contents</summary><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></details>` : ""}
     <div class="lk-prose">
 ${a.html}
-      <aside class="lk-note"><p><strong>Perlu diingat.</strong> <span>Kondisi barang bekas, kebijakan toko, dan aturan garansi bisa berbeda-beda. Simpan bukti transaksi dan periksa ketentuan penjual sebelum membayar.</span></p></aside>
+      <aside class="lk-note"><p><strong>Worth remembering.</strong> <span>The condition of second-hand goods, shop policies and warranty rules all vary. Keep your proof of purchase and check the seller's terms before you pay.</span></p></aside>
     </div>
   </div>
 </article>
 ${a.related.length ? `<section class="lk-shelf" aria-labelledby="lk-more-t">
-  <header class="lk-heading"><p class="lk-label">Masih di lapak</p><h2 id="lk-more-t">Baca juga</h2></header>
+  <header class="lk-heading"><p class="lk-label">Still at the stall</p><h2 id="lk-more-t">Read also</h2></header>
   <div class="lk-grid">${a.related.map((r) => tag(ctx, r)).join("")}</div>
 </section>` : ""}`;
   return layout(
@@ -235,7 +235,7 @@ ${a.related.length ? `<section class="lk-shelf" aria-labelledby="lk-more-t">
       path: a.url,
       type: "article",
       jsonld: [
-        ctx.crumbs([{ name: "Halaman depan", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
+        ctx.crumbs([{ name: "Home", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
         {
           "@type": "Article",
           headline: a.title,
@@ -245,7 +245,7 @@ ${a.related.length ? `<section class="lk-shelf" aria-labelledby="lk-more-t">
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },
@@ -261,24 +261,24 @@ export function page(ctx, p) {
   const body = `
 <article class="lk-read lk-read--page">
   <header class="lk-read__head">
-    <nav class="lk-crumbs" aria-label="Breadcrumb"><a href="/">Halaman depan</a> <span aria-hidden="true">›</span> <span>${esc(p.title)}</span></nav>
+    <nav class="lk-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <span>${esc(p.title)}</span></nav>
     <h1 class="lk-read__title">${esc(p.title)}</h1>
-    ${p.updated ? `<p class="lk-read__meta"><span>Terakhir ditinjau</span> <time datetime="${p.updated}">${ctx.fmtDate(p.updated)}</time></p>` : ""}
+    ${p.updated ? `<p class="lk-read__meta"><span>Last reviewed</span> <time datetime="${p.updated}">${ctx.fmtDate(p.updated)}</time></p>` : ""}
   </header>
   <div class="lk-read__body lk-read__body--single"><div class="lk-prose">
 ${p.html}
   </div></div>
 </article>`;
-  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Halaman depan", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
+  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
 }
 
 export function notFound(ctx) {
   const body = `
 <section class="lk-lost">
   <p class="lk-lost__code">404</p>
-  <h1>Barang ini sudah tidak ada di rak</h1>
-  <p>Halaman yang Anda cari tidak ditemukan di REBUY. Silakan pilih salah satu lorong berikut:</p>
+  <h1>This item is no longer on the shelf</h1>
+  <p>The page you are looking for is not on REBUY. Please choose one of these aisles:</p>
   <ul class="lk-aisles__grid">${ctx.categories.map((c, i) => `<li><a class="lk-aisle" href="${c.url}" style="--tint:${tint(ctx, c)}"><span class="lk-aisle__no">${String(i + 1).padStart(2, "0")}</span><span class="lk-aisle__icon">${icon(c.icon)}</span><span class="lk-aisle__name">${ctx.esc(c.name)}</span></a></li>`).join("")}</ul>
 </section>`;
-  return layout(ctx, { title: "Halaman tidak ditemukan", description: "Halaman yang Anda cari tidak ada di REBUY. Kembali ke halaman depan atau telusuri lorong belanja bijak dan barang preloved.", path: "/404.html", noindex: true }, body, "lost");
+  return layout(ctx, { title: "Page not found", description: "The page you are looking for is not on REBUY. Go back to the home page or browse the smart shopping and preloved aisles.", path: "/404.html", noindex: true }, body, "lost");
 }

@@ -5,7 +5,7 @@
   if (!btn || !menu) return;
   function set(open) {
     btn.setAttribute("aria-expanded", open ? "true" : "false");
-    btn.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
+    btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     menu.classList.toggle("is-open", open);
   }
   btn.addEventListener("click", function () {

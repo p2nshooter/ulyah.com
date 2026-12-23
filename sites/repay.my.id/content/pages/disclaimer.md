@@ -1,32 +1,32 @@
 ---
 title: Disclaimer
-description: Batasan informasi di REPAY: artikel keuangan keluarga bersifat umum, bukan nasihat keuangan pribadi, hukum, atau pajak, dan cara memakai contoh angka.
+description: The limits of the information on REPAY: family finance articles are general, not personal financial, legal or tax advice, and how to use example figures.
 order: 13
 ---
-REPAY menyajikan informasi untuk membantu keluarga mengelola uang dengan lebih tenang. Karena topik keuangan menyangkut kesejahteraan keluarga, mohon baca catatan berikut sebelum menerapkan isi artikel kami.
+REPAY provides information to help families manage money with more calm. Because money matters affect a family's wellbeing, please read the following notes before putting anything from our articles into practice.
 
-## Informasi umum, bukan nasihat keuangan pribadi
+## General information, not personal financial advice
 
-Semua artikel di REPAY bersifat **informasi umum dan edukasi**. Kami tidak mengetahui penghasilan, utang, tanggungan, dan tujuan keluarga Anda, sehingga isi artikel tidak dapat menggantikan nasihat dari perencana keuangan, konsultan pajak, atau advokat yang memahami keadaan Anda secara langsung. Untuk keputusan besar, seperti mengambil kredit rumah, merestrukturisasi utang, atau memilih produk investasi, pertimbangkan untuk berkonsultasi dengan tenaga profesional yang berizin.
+All articles on REPAY are **general information and education**. We do not know your family's income, debts, dependants or goals, so our articles cannot replace advice from a financial planner, tax consultant or lawyer who understands your situation first-hand. For big decisions, such as taking out a mortgage, restructuring debt or choosing an investment product, consider consulting a licensed professional.
 
-## Contoh angka hanyalah ilustrasi
+## Example figures are only illustrations
 
-Artikel kami sering memakai contoh gaji, cicilan, atau persentase anggaran agar penjelasannya mudah dipahami. Angka-angka itu adalah ilustrasi, bukan patokan yang wajib diikuti. Biaya hidup, suku bunga, dan biaya layanan berbeda antarkota, antarlembaga, dan dari waktu ke waktu. Selalu hitung ulang dengan angka keluarga Anda sendiri.
+Our articles often use example salaries, instalments or budget percentages to make an explanation easier to follow. These figures are illustrations, not benchmarks you must follow. Living costs, interest rates and service fees differ between cities, between institutions and over time. Always redo the sums with your own family's numbers.
 
-## Aturan dan produk dapat berubah
+## Rules and products can change
 
-Ketentuan perbankan, aturan OJK, program pemerintah, dan syarat produk keuangan dapat berubah. Kami berusaha memperbarui artikel, tetapi bisa saja ada informasi yang tertinggal. Sebelum mengambil keputusan, periksa kembali ke sumber resmi seperti situs OJK, Bank Indonesia, atau lembaga terkait.
+Banking terms, OJK rules, government programmes and the conditions of financial products can change. We try to keep articles up to date, but some information may fall behind. Before you make a decision, check again with official sources such as the websites of OJK, Bank Indonesia or the relevant institution.
 
-## Tentang pinjaman daring dan penipuan
+## About online loans and scams
 
-Artikel kami tentang pinjol ilegal membantu Anda mengenali tanda bahaya dan mengetahui saluran pengaduan resmi. Kami tidak dapat memastikan legalitas sebuah aplikasi atau perusahaan atas nama Anda. Cek sendiri daftar lembaga berizin di situs resmi OJK atau melalui layanan konsumen OJK sebelum mengunduh aplikasi atau menyerahkan data.
+Our articles on illegal online lenders help you recognise warning signs and find official complaint channels. We cannot confirm on your behalf whether a particular app or company is legal. Check the list of licensed institutions on OJK's official website or through OJK's consumer service yourself before you download an app or hand over any data.
 
-## Tidak ada rekomendasi produk berbayar
+## No paid product recommendations
 
-Penyebutan bank, aplikasi, atau produk tertentu dalam artikel hanya sebagai contoh dan tidak berarti kami merekomendasikan atau bekerja sama dengan pihak tersebut, kecuali disebutkan secara jelas.
+When an article mentions a particular bank, app or product, it does so only as an example. This does not mean we recommend or work with that party, unless we say so clearly.
 
-## Aset digital
+## Digital assets
 
-Halaman [Museum AXTO](/museum-axto/) memperkenalkan museum seni digital di jaringan kami. Halaman itu bukan saran investasi. NFT dan aset kripto lain berisiko tinggi, harganya bisa turun, dan tidak ada jaminan keuntungan. Jangan memakai dana darurat atau uang cicilan untuk membeli aset seperti ini.
+Our [AXTO Museum](/axto-museum/) page introduces a digital art museum in our network. That page is not investment advice. NFTs and other crypto assets are high-risk, their prices can fall, and there is no guarantee of any profit. Never use your emergency fund or instalment money to buy assets like these.
 
-Menemukan kekeliruan? Beri tahu kami melalui halaman [Kontak](/kontak/).
+Found a mistake? Let us know through our [Contact](/contact/) page.

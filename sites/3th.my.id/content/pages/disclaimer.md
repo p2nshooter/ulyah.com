@@ -1,31 +1,31 @@
 ---
 title: Disclaimer
-description: Batas isi Tapak Lawas: bacaan umum tentang arsitektur, bukan kajian teknis, bukan panduan memugar bangunan, dan informasi kunjungan yang bisa berubah.
+description: The limits of Tapak Lawas's content: general reading on architecture, not a technical study, not a restoration guide, and visitor information that can change.
 ---
-Tapak Lawas menyajikan bacaan tentang arsitektur dan bangunan bersejarah untuk masyarakat umum. Mohon baca batasan berikut sebelum memakai informasi dari situs ini.
+Tapak Lawas offers reading on architecture and historic buildings for a general audience. Please read the following limits before using information from this site.
 
-## Bacaan umum, bukan kajian resmi
+## General reading, not an official study
 
-Tulisan kami adalah pengantar dan ringkasan yang disusun dengan cermat dari sumber yang dapat diperiksa. Meski demikian, tulisan kami tidak menggantikan laporan penelitian arkeologi, kajian pelestarian, buku teks, atau dokumen resmi lembaga cagar budaya. Untuk skripsi, tesis, atau karya ilmiah, gunakan artikel kami sebagai titik awal, lalu rujuk sumber primer dan literatur akademik.
+Our articles are introductions and summaries, prepared carefully from sources that can be checked. Even so, they do not replace archaeological research reports, conservation studies, textbooks or the official documents of heritage bodies. For a thesis, dissertation or scholarly work, use our articles as a starting point and then consult primary sources and academic literature.
 
-## Bukan nasihat teknis
+## Not technical advice
 
-Penjelasan tentang struktur, bahan, dan cara membangun disajikan sebagai pengetahuan sejarah. Isinya bukan nasihat teknik sipil atau arsitektur, dan tidak boleh dijadikan dasar untuk membangun, merenovasi, memugar, atau menilai keamanan sebuah bangunan. Sketsa dan diagram kami bersifat ilustratif dan tidak berskala tepat. Untuk pekerjaan pada bangunan, terutama bangunan cagar budaya, libatkan tenaga ahli yang berkompeten dan ikuti aturan yang berlaku, termasuk izin dari instansi yang berwenang.
+Explanations of structure, materials and building methods are presented as historical knowledge. They are not civil engineering or architectural advice, and must not be used as a basis for building, renovating, restoring or assessing the safety of any building. Our sketches and diagrams are illustrative and not drawn to an exact scale. For any work on a building, especially a listed heritage building, involve qualified professionals and follow the applicable rules, including permission from the competent authorities.
 
-## Informasi kunjungan dapat berubah
+## Visitor information can change
 
-Jam buka, harga tiket, aturan berpakaian, bagian bangunan yang boleh dimasuki, dan jadwal pemugaran dapat berubah sewaktu-waktu. Sebelum berkunjung, periksa informasi resmi dari pengelola. Hormati aturan setempat, terutama di tempat ibadah yang masih dipakai, dan jangan memanjat, mencoret, atau mengambil bagian apa pun dari cagar budaya.
+Opening hours, ticket prices, dress codes, the parts of a building open to visitors and restoration schedules can change at any time. Before you visit, check the official information from the site's managers. Respect local rules, especially in places of worship that are still in use, and never climb on, write on or take any part of a heritage site.
 
-## Sejarah yang terus diteliti
+## History that is still being researched
 
-Tahun pembangunan, nama pendiri, dan fungsi awal sebuah bangunan kadang masih diperdebatkan, dan penelitian baru dapat mengubah pemahaman kita. Bila sumber berbeda pendapat, kami berusaha menyebutkannya. Tulisan kami perbarui ketika menemukan informasi yang lebih tepat, dan tanggal pembaruannya kami cantumkan.
+The construction date, founder and original function of a building are sometimes still debated, and new research can change our understanding. When sources disagree, we try to say so. We update articles when we find more accurate information, and we show the date of the update.
 
-## Bukan penilaian harga atau keaslian
+## Not a valuation or authentication
 
-Kami tidak menilai keaslian, umur, atau harga bangunan, bagian bangunan, maupun benda antik. Untuk keperluan itu, hubungi lembaga atau tenaga ahli yang berwenang.
+We do not assess the authenticity, age or price of buildings, building parts or antiques. For that, please contact the competent institutions or experts.
 
-## Tautan ke situs lain
+## Links to other sites
 
-Tautan ke situs luar kami berikan untuk memudahkan pembaca. Kami tidak bertanggung jawab atas isi, kebijakan privasi, atau ketersediaan situs-situs tersebut.
+We provide links to outside sites for our readers' convenience. We are not responsible for the content, privacy policies or availability of those sites.
 
-Pertanyaan tentang disclaimer ini dapat dikirim ke **redaksi@3th.my.id**.
+Questions about this disclaimer can be sent to **redaksi@3th.my.id**.

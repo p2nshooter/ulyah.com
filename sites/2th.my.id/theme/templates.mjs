@@ -70,48 +70,48 @@ const lesson = () => `<svg class="tq-lesson" viewBox="0 0 420 400" aria-hidden="
 </svg>`;
 
 const T = {
-  skip: "Lompat ke isi",
-  crumbs: "Navigasi jejak",
-  home: "Beranda",
-  chapters: "Bab-bab",
+  skip: "Skip to content",
+  crumbs: "Breadcrumb",
+  home: "Home",
+  chapters: "Chapters",
   menu: "Menu",
-  homeLabel: "Beranda",
-  kicker: "Seni menulis yang sabar",
-  h1a: "Setiap huruf punya ukuran,",
-  h1b: "setiap goresan punya adab",
-  start: "Baca tulisan terbaru",
-  about: "Tentang Tinta Qalam",
-  chKicker: "Enam bab",
-  chTitle: "Dari mana Anda ingin mulai?",
-  chapter: "Bab",
-  newKicker: "Lembar terbaru",
-  newTitle: "Tulisan terbaru",
-  empty: "Artikel pertama sedang disiapkan redaksi.",
-  emptyMore: "Sementara itu, Anda dapat mengenal kami lebih dulu dan membaca pedoman yang kami pegang.",
-  principles: "Pedoman kami",
-  indexKicker: "Indeks",
-  indexTitle: "Semua tulisan menurut bab",
-  catEmpty: "Bab ini belum berisi tulisan. Redaksi sedang menyiapkannya.",
-  otherChapters: "Bab lainnya",
-  readTime: "Lama baca",
-  published: "Terbit",
-  updated: "Diperbarui",
-  by: "Oleh",
-  meta: "Tentang tulisan ini",
-  contents: "Isi tulisan",
-  noteTitle: "Catatan adab.",
-  note: "Bila tulisan ini memuat ayat Al-Qur'an atau kalimat thayyibah, perlakukan cetakannya dengan hormat. Untuk bacaan dan harakat yang benar, selalu rujuk mushaf yang telah ditashih, dan untuk teknik menulis, belajarlah langsung kepada guru khat bila memungkinkan.",
-  moreKicker: "Tulisan berikutnya",
-  moreTitle: "Masih dari meja kaligrafi",
-  footChapters: "Daftar bab",
-  footSite: "Tentang situs",
-  disclaimer: "Bacaan seni dan sejarah kaligrafi untuk umum; untuk bacaan ayat, rujuk mushaf yang telah ditashih.",
-  notFoundTitle: "Lembar ini tidak ditemukan",
-  notFoundText: "Halaman yang Anda cari tidak ada atau sudah dipindahkan. Kembalilah ke beranda atau buka salah satu bab di bawah ini.",
-  notFoundDesc: "Halaman yang Anda cari tidak ada di Tinta Qalam. Kembali ke beranda atau buka salah satu bab kaligrafi.",
-  backHome: "Kembali ke beranda",
-  homeTitle: "kaligrafi dan seni tulis Islam",
-  catTitle: "panduan kaligrafi Islam",
+  homeLabel: "Home",
+  kicker: "The patient art of writing",
+  h1a: "Every letter has its measure,",
+  h1b: "every stroke its courtesy",
+  start: "Read the latest writing",
+  about: "About Tinta Qalam",
+  chKicker: "Six chapters",
+  chTitle: "Where would you like to begin?",
+  chapter: "Chapter",
+  newKicker: "Newest leaves",
+  newTitle: "Latest writing",
+  empty: "The editors are preparing the first article.",
+  emptyMore: "In the meantime, you can get to know us first and read the principles we hold to.",
+  principles: "Our principles",
+  indexKicker: "Index",
+  indexTitle: "All writing by chapter",
+  catEmpty: "This chapter has no writing yet. The editors are preparing it.",
+  otherChapters: "Other chapters",
+  readTime: "Reading time",
+  published: "Published",
+  updated: "Updated",
+  by: "By",
+  meta: "About this piece",
+  contents: "Contents",
+  noteTitle: "A note on courtesy.",
+  note: "If this piece contains verses of the Qur'an or phrases of remembrance, treat any printout with respect. For the correct reading and vowel marks, always refer to a verified mushaf, and for writing technique, learn directly from a khat teacher whenever you can.",
+  moreKicker: "Further writing",
+  moreTitle: "More from the calligrapher's desk",
+  footChapters: "Chapter list",
+  footSite: "About the site",
+  disclaimer: "General reading on the art and history of calligraphy; for the reading of verses, refer to a verified mushaf.",
+  notFoundTitle: "This leaf could not be found",
+  notFoundText: "The page you are looking for does not exist or has moved. Go back to the home page or open one of the chapters below.",
+  notFoundDesc: "The page you are looking for is not on Tinta Qalam. Go back to the home page or open one of the calligraphy chapters.",
+  backHome: "Back to the home page",
+  homeTitle: "calligraphy and the Islamic art of writing",
+  catTitle: "a guide to Islamic calligraphy",
 };
 const count = (n) => `${n} tulisan`;
 const mins = (n) => `${n} menit baca`;
@@ -197,7 +197,7 @@ export function home(ctx) {
       ${ornament()}
       <p class="tq-hero__tagline">${esc(site.tagline)}</p>
       <p class="tq-hero__intro">${esc(site.description)}</p>
-      <p class="tq-hero__actions">${first ? `<a class="tq-btn" href="${first.url}">${T.start}</a>` : ""}<a class="tq-btn tq-btn--quiet" href="/tentang-kami/">${T.about}</a></p>
+      <p class="tq-hero__actions">${first ? `<a class="tq-btn" href="${first.url}">${T.start}</a>` : ""}<a class="tq-btn tq-btn--quiet" href="/about/">${T.about}</a></p>
     </div>
     <div class="tq-hero__art">${lesson()}</div>
   </div>
@@ -219,7 +219,7 @@ export function home(ctx) {
 
 <section class="tq-latest" aria-labelledby="tq-new-t">
   <header class="tq-sechead"><p class="tq-kicker">${T.newKicker}</p><h2 id="tq-new-t">${T.newTitle}</h2>${ornament()}</header>
-  ${articles.length ? `<div class="tq-grid">${articles.slice(0, 12).map((a) => card(ctx, a)).join("\n")}</div>` : `<div class="tq-empty"><p class="tq-empty__lead">${T.empty}</p><p>${T.emptyMore}</p><p class="tq-empty__links"><a class="tq-btn tq-btn--quiet" href="/tentang-kami/">${T.about}</a> <a class="tq-btn tq-btn--quiet" href="/pedoman-redaksi/">${T.principles}</a></p></div>`}
+  ${articles.length ? `<div class="tq-grid">${articles.slice(0, 12).map((a) => card(ctx, a)).join("\n")}</div>` : `<div class="tq-empty"><p class="tq-empty__lead">${T.empty}</p><p>${T.emptyMore}</p><p class="tq-empty__links"><a class="tq-btn tq-btn--quiet" href="/about/">${T.about}</a> <a class="tq-btn tq-btn--quiet" href="/editorial-policy/">${T.principles}</a></p></div>`}
 </section>
 ${articles.length ? `
 <section class="tq-index" aria-labelledby="tq-idx-t">
@@ -279,7 +279,7 @@ export function article(ctx, a) {
       <div><dt>${T.readTime}</dt><dd>${mins(a.minutes)}</dd></div>
       <div><dt>${T.published}</dt><dd><time datetime="${a.date}">${a.dateLabel}</time></dd></div>
       ${a.updated !== a.date ? `<div><dt>${T.updated}</dt><dd><time datetime="${a.updated}">${a.updatedLabel}</time></dd></div>` : ""}
-      <div><dt>${T.by}</dt><dd><a href="/tentang-kami/">${esc(site.author)}</a></dd></div>
+      <div><dt>${T.by}</dt><dd><a href="/about/">${esc(site.author)}</a></dd></div>
     </dl>
     ${ornament()}
   </header>
@@ -311,7 +311,7 @@ ${a.related.length ? `<section class="tq-latest tq-latest--more" aria-labelledby
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },

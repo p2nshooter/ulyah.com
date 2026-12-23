@@ -1,34 +1,34 @@
 ---
 title: Disclaimer
-description: Batas tanggung jawab LENSARA atas panduan fotografi, pengaturan kamera, perawatan arsip foto, tautan luar, dan halaman promosi dalam jaringan kami.
+description: The limits of LENSARA's responsibility for photography guides, camera settings, care of photo archives, external links and promotional pages in our network.
 order: 6
 ---
-Seluruh isi LENSARA (5th.my.id) disediakan sebagai informasi umum untuk belajar fotografi. Harap perhatikan batasan berikut.
+All content on LENSARA (5th.my.id) is provided as general information for learning photography. Please note the following limits.
 
-## Pengaturan kamera bukan jaminan hasil
+## Camera settings are not a guarantee of results
 
-Angka diafragma, kecepatan rana, dan ISO yang kami sebutkan adalah contoh dan titik awal. Hasil foto Anda dipengaruhi kondisi cahaya, jenis sensor, lensa, gerakan subjek, dan banyak hal lain. Kami mendorong Anda bereksperimen dan menilai sendiri hasilnya.
+The apertures, shutter speeds and ISO values we mention are examples and starting points. Your photos are affected by the light, the type of sensor, the lens, the movement of your subject and many other things. We encourage you to experiment and judge the results for yourself.
 
-## Perangkat dan perangkat lunak
+## Devices and software
 
-Menu dan nama fitur kamera, ponsel, maupun aplikasi penyunting berbeda antara merek, model, dan versi perangkat lunak, dan dapat berubah setelah pembaruan. Selalu baca panduan resmi perangkat Anda. Membuka bodi kamera, membersihkan sensor, atau memperbaiki lensa sendiri dapat merusak perangkat dan membatalkan garansi; serahkan pekerjaan itu kepada teknisi resmi bila Anda ragu.
+The menus and feature names of cameras, phones and editing apps differ between brands, models and software versions, and may change after an update. Always read your device's official manual. Opening a camera body, cleaning a sensor or repairing a lens yourself can damage the equipment and void the warranty; leave that work to an authorised technician if you are unsure.
 
-## Keselamatan
+## Safety
 
-Jangan memotret matahari melalui jendela bidik optik atau lensa tele tanpa filter surya yang sesuai, karena dapat merusak mata dan sensor. Utamakan keselamatan diri dan orang lain ketika memotret di jalan raya, tebing, pantai, atau tempat ramai.
+Do not photograph the sun through an optical viewfinder or a telephoto lens without a proper solar filter, as this can damage your eyes and the sensor. Put your own and other people's safety first when taking pictures on roads, cliffs, beaches or in crowded places.
 
-## Arsip foto lama
+## Old photo archives
 
-Saran kami tentang menyimpan dan memindai foto lama ditujukan untuk koleksi keluarga. Negatif berbahan nitrat atau cetakan yang sangat rapuh, berjamur parah, atau bernilai sejarah sebaiknya ditangani konservator atau lembaga arsip. Selalu buat salinan digital sebelum mencoba membersihkan foto asli, dan simpan cadangan di lebih dari satu tempat.
+Our advice on storing and scanning old photos is intended for family collections. Nitrate negatives, or prints that are very fragile, badly mouldy or of historical value, should be handled by a conservator or an archive. Always make a digital copy before trying to clean an original photo, and keep backups in more than one place.
 
-## Hukum dan etika
+## Law and ethics
 
-Aturan tentang memotret orang, gedung, dan tempat umum berbeda di setiap lokasi. Informasi kami tentang etika memotret bukan nasihat hukum. Bila Anda berencana memakai foto untuk keperluan komersial, pastikan Anda memiliki izin yang diperlukan.
+The rules on photographing people, buildings and public places differ from place to place. Our information about photography ethics is not legal advice. If you plan to use photos commercially, make sure you have the permissions required.
 
-## Tautan dan promosi
+## Links and promotion
 
-Kami menautkan sumber luar untuk melengkapi bacaan, tetapi tidak mengendalikan isinya. Halaman [Museum AXTO](/museum-axto/) adalah promosi proyek dalam jaringan kami sendiri; NFT yang dibahas di sana adalah aset digital berisiko dan halaman itu bukan nasihat keuangan.
+We link to outside sources to round out your reading, but we do not control their content. The [AXTO Museum](/axto-museum/) page promotes a project within our own network; the NFTs discussed there are risky digital assets and that page is not financial advice.
 
-## Kekeliruan
+## Mistakes
 
-Kami berusaha menjaga ketepatan setiap catatan, tetapi kekeliruan tetap mungkin terjadi. Beri tahu kami di **redaksi@5th.my.id** bila menemukannya.
+We work to keep every note accurate, but mistakes are still possible. Please let us know at **redaksi@5th.my.id** if you find one.

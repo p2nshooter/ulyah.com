@@ -2,135 +2,99 @@
   "domain": "acquisition.my.id",
   "since": "2026-12-23",
   "name": "CAKAP",
-  "expansion": "Ruang Belajar Keterampilan Baru",
-  "tagline": "Panduan praktis untuk belajar apa saja dengan cara yang lebih cerdas, dari kebiasaan kecil sampai keahlian baru",
-  "description": "CAKAP adalah majalah daring berbahasa Indonesia tentang belajar keterampilan baru: teknik belajar efektif, bahasa asing, keterampilan digital, karier, membaca dan menulis, serta kebiasaan dan fokus.",
-  "lang": "id",
-  "locale": "id-ID",
-  "ogLocale": "id_ID",
+  "expansion": "A Place to Learn New Skills",
+  "tagline": "Practical guides to learning anything more wisely, from small habits to brand-new skills",
+  "description": "CAKAP is an online magazine about learning new skills: effective study techniques, foreign languages, digital skills, careers, reading and writing, and habits and focus.",
+  "lang": "en",
+  "locale": "en-GB",
+  "ogLocale": "en_GB",
   "trackId": "acquisition-my-id",
   "worker": "acquisition-my-id",
   "themeColor": "#22262e",
   "email": "redaksi@acquisition.my.id",
-  "author": "Redaksi CAKAP",
+  "draft": true,
+  "author": "CAKAP editorial team",
   "fonts": "https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700;800&family=Bitter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
   "paths": {
-    "article": "/pelajaran/",
-    "category": "/jalur/"
+    "article": "/lessons/",
+    "category": "/paths/"
   },
   "categories": [
     {
-      "slug": "teknik-belajar",
-      "name": "Teknik Belajar Efektif",
+      "slug": "study-techniques",
+      "name": "Effective Study Techniques",
       "icon": "lampu",
-      "description": "Cara belajar yang didukung riset: latihan mengingat, pengulangan berjarak, membuat catatan yang berguna, belajar dari kesalahan, dan menyusun jadwal belajar yang realistis untuk pelajar dan pekerja."
+      "description": "Research-backed ways to learn: retrieval practice, spaced repetition, useful notes, learning from mistakes and realistic study schedules for students and working people."
     },
     {
-      "slug": "bahasa-asing",
-      "name": "Bahasa Asing",
+      "slug": "foreign-languages",
+      "name": "Foreign Languages",
       "icon": "bicara",
-      "description": "Belajar bahasa Inggris, Arab, Jepang, Mandarin, atau bahasa lain secara mandiri: menambah kosakata, melatih pelafalan, berani berbicara, memilih materi, dan mempersiapkan tes kemampuan bahasa."
+      "description": "Teaching yourself English, Arabic, Japanese, Mandarin or another language: building vocabulary, practising pronunciation, speaking with confidence, choosing materials and preparing for language tests."
     },
     {
-      "slug": "keterampilan-digital",
-      "name": "Keterampilan Digital",
+      "slug": "digital-skills",
+      "name": "Digital Skills",
       "icon": "laptop",
-      "description": "Keterampilan komputer yang dicari di sekolah dan tempat kerja: mengetik cepat, mengolah dokumen dan lembar kerja, dasar pemrograman, keamanan akun, serta memakai aplikasi kerja sama tim dengan rapi."
+      "description": "Computer skills that schools and workplaces look for: fast typing, documents and spreadsheets, programming basics, account security and tidy use of team collaboration apps."
     },
     {
-      "slug": "karier",
-      "name": "Karier & Dunia Kerja",
+      "slug": "careers",
+      "name": "Careers & Work",
       "icon": "tas",
-      "description": "Menyiapkan diri untuk dunia kerja: menulis CV dan surat lamaran, menghadapi wawancara, membangun portofolio, belajar di tempat kerja, berpindah bidang, dan merencanakan pengembangan diri."
+      "description": "Getting ready for work: writing a CV and cover letter, handling interviews, building a portfolio, learning on the job, changing fields and planning long-term development."
     },
     {
-      "slug": "membaca-menulis",
-      "name": "Membaca & Menulis",
+      "slug": "reading-writing",
+      "name": "Reading & Writing",
       "icon": "buku",
-      "description": "Membangun kebiasaan membaca, memahami bacaan yang sulit, meringkas, menulis esai dan laporan yang jelas, menyunting tulisan sendiri, serta memakai ejaan bahasa Indonesia yang baik dan benar."
+      "description": "Building a reading habit, understanding difficult texts, summarising, writing clear essays and reports, editing your own writing and using correct Indonesian spelling."
     },
     {
-      "slug": "kebiasaan-fokus",
-      "name": "Kebiasaan & Fokus",
+      "slug": "habits-focus",
+      "name": "Habits & Focus",
       "icon": "target",
-      "description": "Menjaga fokus di tengah gangguan ponsel, membangun kebiasaan kecil yang bertahan, mengatur waktu dan energi, tidur dan istirahat yang cukup, serta tetap termotivasi saat kemajuan terasa lambat."
+      "description": "Staying focused despite phone distractions, building small habits that last, managing time and energy, getting enough sleep and rest, and keeping motivated when progress feels slow."
     }
   ],
   "promo": {
-    "slug": "museum-axto",
-    "label": "✦ Museum AXTO"
+    "slug": "axto-museum",
+    "label": "✦ AXTO Museum"
   },
   "menu": [
-    { "label": "Tentang Kami", "href": "/tentang-kami/" },
-    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" },
-    { "label": "Kontak", "href": "/kontak/" }
+    {
+      "label": "About Us",
+      "href": "/about/"
+    },
+    {
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
   ],
   "legal": [
-    { "label": "Kebijakan Privasi", "href": "/kebijakan-privasi/" },
-    { "label": "Kebijakan Cookie", "href": "/kebijakan-cookie/" },
-    { "label": "Syarat dan Ketentuan", "href": "/syarat-dan-ketentuan/" },
-    { "label": "Disclaimer", "href": "/disclaimer/" },
-    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" }
-  ],
-  "draft": true,
-  "en": {
-    "since": "2026-12-23",
-    "locale": "en-GB",
-    "ogLocale": "en_GB",
-    "expansion": "A Place to Learn New Skills",
-    "tagline": "Practical guides to learning anything more wisely, from small habits to brand-new skills",
-    "description": "CAKAP is an online magazine about learning new skills: effective study techniques, foreign languages, digital skills, careers, reading and writing, and habits and focus.",
-    "author": "CAKAP editorial team",
-    "paths": {
-      "article": "/en/lessons/",
-      "category": "/en/paths/"
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
     },
-    "categories": {
-      "teknik-belajar": {
-        "slug": "study-techniques",
-        "name": "Effective Study Techniques",
-        "description": "Research-backed ways to learn: retrieval practice, spaced repetition, useful notes, learning from mistakes and realistic study schedules for students and working people."
-      },
-      "bahasa-asing": {
-        "slug": "foreign-languages",
-        "name": "Foreign Languages",
-        "description": "Teaching yourself English, Arabic, Japanese, Mandarin or another language: building vocabulary, practising pronunciation, speaking with confidence, choosing materials and preparing for language tests."
-      },
-      "keterampilan-digital": {
-        "slug": "digital-skills",
-        "name": "Digital Skills",
-        "description": "Computer skills that schools and workplaces look for: fast typing, documents and spreadsheets, programming basics, account security and tidy use of team collaboration apps."
-      },
-      "karier": {
-        "slug": "careers",
-        "name": "Careers & Work",
-        "description": "Getting ready for work: writing a CV and cover letter, handling interviews, building a portfolio, learning on the job, changing fields and planning long-term development."
-      },
-      "membaca-menulis": {
-        "slug": "reading-writing",
-        "name": "Reading & Writing",
-        "description": "Building a reading habit, understanding difficult texts, summarising, writing clear essays and reports, editing your own writing and using correct Indonesian spelling."
-      },
-      "kebiasaan-fokus": {
-        "slug": "habits-focus",
-        "name": "Habits & Focus",
-        "description": "Staying focused despite phone distractions, building small habits that last, managing time and energy, getting enough sleep and rest, and keeping motivated when progress feels slow."
-      }
+    {
+      "label": "Cookie Policy",
+      "href": "/cookie-policy/"
     },
-    "promo": {
-      "label": "✦ AXTO Museum"
+    {
+      "label": "Terms and Conditions",
+      "href": "/terms/"
     },
-    "menu": [
-      { "label": "About Us", "href": "/tentang-kami/" },
-      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" },
-      { "label": "Contact", "href": "/kontak/" }
-    ],
-    "legal": [
-      { "label": "Privacy Policy", "href": "/kebijakan-privasi/" },
-      { "label": "Cookie Policy", "href": "/kebijakan-cookie/" },
-      { "label": "Terms and Conditions", "href": "/syarat-dan-ketentuan/" },
-      { "label": "Disclaimer", "href": "/disclaimer/" },
-      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" }
-    ]
-  }
+    {
+      "label": "Disclaimer",
+      "href": "/disclaimer/"
+    },
+    {
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
+    }
+  ]
 }

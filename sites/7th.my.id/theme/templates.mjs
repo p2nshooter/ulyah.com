@@ -35,7 +35,7 @@ const scribble = (y, n, d) => {
 };
 
 /** The reading desk: shelves in the dark, the lontar bundle, a stylus writing, the lamp breathing and dust in its light. */
-const desk = () => `<svg class="nsk-scene" viewBox="0 0 640 440" role="img" aria-label="Ikat naskah lontar di meja baca, diterangi pelita">
+const desk = () => `<svg class="nsk-scene" viewBox="0 0 640 440" role="img" aria-label="A bundle of palm-leaf manuscripts on a reading desk, lit by an oil lamp">
   <defs>
     <radialGradient id="nskGlow" cx=".78" cy=".46" r=".6"><stop offset="0" stop-color="#f6c770" stop-opacity=".55"/><stop offset=".45" stop-color="#9b4a22" stop-opacity=".18"/><stop offset="1" stop-color="#1d120b" stop-opacity="0"/></radialGradient>
     <linearGradient id="nskLeaf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efdcaa"/><stop offset="1" stop-color="#d7bb7f"/></linearGradient>
@@ -76,21 +76,21 @@ function layout(ctx, meta, body, kind = "") {
 ${ctx.head(meta)}
 </head>
 <body class="nsk nsk--${kind}">
-<a class="nsk-skip" href="#isi">Langsung ke isi</a>
+<a class="nsk-skip" href="#isi">Skip to content</a>
 <div class="nsk-progress" aria-hidden="true"><span></span></div>
 <header class="nsk-top">
   <div class="nsk-top__in">
-    <a class="nsk-brand" href="/" aria-label="${esc(site.name)} — Beranda">
+    <a class="nsk-brand" href="/" aria-label="${esc(site.name)} — Home">
       <span class="nsk-brand__seal" aria-hidden="true"><svg viewBox="0 0 44 44" width="40" height="40"><circle cx="22" cy="22" r="20" fill="#9b2f1f"/><rect x="9" y="15" width="26" height="5" rx="2.5" fill="#f5ecd7"/><rect x="9" y="24" width="26" height="5" rx="2.5" fill="#f5ecd7"/><path d="M15 11v22M29 11v22" stroke="#f5ecd7" stroke-width="1.4"/></svg></span>
       <span class="nsk-brand__text"><span class="nsk-brand__name" translate="no">${esc(site.name)}</span><span class="nsk-brand__long">${esc(site.expansion)}</span></span>
     </a>
     <button class="nsk-toggle" type="button" aria-expanded="false" aria-controls="nsk-menu"><span class="nsk-toggle__bars" aria-hidden="true"></span><span class="nsk-toggle__label">Menu</span></button>
     <div class="nsk-menu" id="nsk-menu">
-      <nav class="nsk-nav" aria-label="Navigasi utama">
-        <a class="nsk-nav__link" href="/">Beranda</a>
+      <nav class="nsk-nav" aria-label="Main navigation">
+        <a class="nsk-nav__link" href="/">Home</a>
         ${site.menu.map((m) => `<a class="nsk-nav__link${m.promo ? " nsk-nav__link--promo" : ""}" href="${m.href}">${esc(m.label)}</a>`).join("\n        ")}
       </nav>
-      <nav class="nsk-shelfbar" aria-label="Rak bacaan">
+      <nav class="nsk-shelfbar" aria-label="Reading shelves">
         ${categories.map((c) => `<a href="${c.url}">${icon(c.icon, "nsk-shelfbar__icon")}<span>${esc(c.name)}</span></a>`).join("\n        ")}
       </nav>
     </div>
@@ -107,16 +107,16 @@ ${body}
       <p class="nsk-foot__desc">${esc(site.description)}</p>
       <p class="nsk-foot__mail"><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></p>
     </section>
-    <nav aria-label="Rak bacaan">
-      <p class="nsk-foot__title">Rak bacaan</p>
+    <nav aria-label="Reading shelves">
+      <p class="nsk-foot__title">Reading shelves</p>
       <ul>${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("")}</ul>
     </nav>
-    <nav aria-label="Informasi situs">
-      <p class="nsk-foot__title">Informasi situs</p>
+    <nav aria-label="Site information">
+      <p class="nsk-foot__title">Site information</p>
       <ul>${[...site.menu, ...site.legal.filter((l) => !site.menu.some((m) => m.href === l.href))].map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
   </div>
-  <p class="nsk-foot__note"><span class="nsk-foot__copy">© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)}</span> <span>Informasi umum tentang naskah, buku, dan literasi. Untuk koleksi yang rapuh atau bernilai tinggi, mintalah saran konservator profesional.</span></p>
+  <p class="nsk-foot__note"><span class="nsk-foot__copy">© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)}</span> <span>General information about manuscripts, books and literacy. For fragile or valuable collections, ask a professional conservator for advice.</span></p>
 </footer>
 ${ctx.tail()}
 </body>
@@ -142,21 +142,21 @@ export function home(ctx) {
 <section class="nsk-hero">
   <div class="nsk-hero__text">
     <p class="nsk-kicker">Majalah naskah, aksara &amp; buku</p>
-    <h1 class="nsk-hero__title">Setiap lembar <em>menyimpan suara</em> masa lalu</h1>
+    <h1 class="nsk-hero__title">Every leaf <em>keeps a voice</em> from the past</h1>
     <p class="nsk-hero__lead">${esc(site.tagline)}.</p>
     <p class="nsk-hero__intro">${esc(site.description)}</p>
-    <p class="nsk-hero__actions">${first ? `<a class="nsk-btn" href="${first.url}">Mulai membaca</a>` : `<a class="nsk-btn" href="${categories[0].url}">Buka rak pertama</a>`}<a class="nsk-btn nsk-btn--ghost" href="/tentang-kami/">Kenali kami</a></p>
+    <p class="nsk-hero__actions">${first ? `<a class="nsk-btn" href="${first.url}">Start reading</a>` : `<a class="nsk-btn" href="${categories[0].url}">Open the first shelf</a>`}<a class="nsk-btn nsk-btn--ghost" href="/about/">Get to know us</a></p>
   </div>
   <figure class="nsk-hero__art">${desk()}</figure>
 </section>
 
-${first ? `<section class="nsk-picks" aria-label="Pilihan redaksi">
+${first ? `<section class="nsk-picks" aria-label="Editors' picks">
   ${card(ctx, first, "nsk-card--lead")}
   ${[second, third].filter(Boolean).map((a) => card(ctx, a)).join("")}
-</section>` : `<section class="nsk-empty" aria-label="Kabar redaksi"><p class="nsk-empty__icon" aria-hidden="true">${icon("pelita")}</p><p class="nsk-empty__text">Tulisan pertama sedang disiapkan redaksi.</p><p class="nsk-empty__sub">Sambil menunggu, kenali enam rak bacaan kami di bawah ini.</p></section>`}
+</section>` : `<section class="nsk-empty" aria-label="News from the editors"><p class="nsk-empty__icon" aria-hidden="true">${icon("pelita")}</p><p class="nsk-empty__text">Our first pieces are being prepared by the editors.</p><p class="nsk-empty__sub">In the meantime, get to know our six reading shelves below.</p></section>`}
 
 <section class="nsk-shelves" aria-labelledby="nsk-rak-t">
-  <header class="nsk-heading"><p class="nsk-kicker">Enam rak bacaan</p><h2 id="nsk-rak-t">Mau menjelajah rak yang mana?</h2></header>
+  <header class="nsk-heading"><p class="nsk-kicker">Six reading shelves</p><h2 id="nsk-rak-t">Which shelf would you like to explore?</h2></header>
   <ul class="nsk-shelves__grid">
     ${categories.map((c, i) => `<li><a class="nsk-shelf" href="${c.url}">
       <span class="nsk-shelf__num" aria-hidden="true">${ROMAN[i] || i + 1}</span>
@@ -169,21 +169,21 @@ ${first ? `<section class="nsk-picks" aria-label="Pilihan redaksi">
 </section>
 
 ${rest.length ? `<section class="nsk-latest" aria-labelledby="nsk-new-t">
-  <header class="nsk-heading"><p class="nsk-kicker">Baru di meja baca</p><h2 id="nsk-new-t">Tulisan terbaru</h2></header>
+  <header class="nsk-heading"><p class="nsk-kicker">New on the reading desk</p><h2 id="nsk-new-t">Latest pieces</h2></header>
   <div class="nsk-grid">${rest.slice(0, 12).map((a) => card(ctx, a)).join("\n    ")}</div>
 </section>` : ""}
 
 <section class="nsk-method" aria-labelledby="nsk-cara-t">
-  <header class="nsk-heading nsk-heading--light"><p class="nsk-kicker">Cara kami bekerja</p><h2 id="nsk-cara-t">Ditulis dengan teliti, dibaca dengan tenang</h2></header>
+  <header class="nsk-heading nsk-heading--light"><p class="nsk-kicker">How we work</p><h2 id="nsk-cara-t">Written with care, read at leisure</h2></header>
   <ol class="nsk-method__list">
-    <li><span class="nsk-method__mark" aria-hidden="true">${icon("rak")}</span><h3>Berpijak pada sumber</h3><p>Kami merujuk katalog perpustakaan, terbitan ilmiah, dan lembaga resmi, lalu mencantumkan sumber yang kami pakai.</p></li>
-    <li><span class="nsk-method__mark" aria-hidden="true">${icon("aksara")}</span><h3>Bahasa yang jernih</h3><p>Istilah filologi dan perbukuan kami jelaskan dengan contoh, agar bisa dinikmati pelajar maupun pembaca umum.</p></li>
-    <li><span class="nsk-method__mark" aria-hidden="true">${icon("kuas")}</span><h3>Terbuka untuk koreksi</h3><p>Menemukan kekeliruan? Kirim kabar ke redaksi. Setiap perbaikan kami catat di halaman pembaruan.</p></li>
+    <li><span class="nsk-method__mark" aria-hidden="true">${icon("rak")}</span><h3>Grounded in sources</h3><p>We consult library catalogues, scholarly publications and official institutions, and we list the sources we use.</p></li>
+    <li><span class="nsk-method__mark" aria-hidden="true">${icon("aksara")}</span><h3>Clear language</h3><p>We explain terms from philology and the book world with examples, so that students and general readers alike can enjoy them.</p></li>
+    <li><span class="nsk-method__mark" aria-hidden="true">${icon("kuas")}</span><h3>Open to correction</h3><p>Found a mistake? Let the editors know. Every correction is recorded on our updates page.</p></li>
   </ol>
 </section>
 
 ${articles.length ? `<section class="nsk-catalogue" aria-labelledby="nsk-kat-t">
-  <header class="nsk-heading"><p class="nsk-kicker">Katalog lengkap</p><h2 id="nsk-kat-t">Semua tulisan, rak demi rak</h2></header>
+  <header class="nsk-heading"><p class="nsk-kicker">Full catalogue</p><h2 id="nsk-kat-t">Every piece, shelf by shelf</h2></header>
   <div class="nsk-catalogue__cols">
     ${categories.filter((c) => c.articles.length).map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3><ol>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ol></section>`).join("\n    ")}
   </div>
@@ -200,23 +200,23 @@ export function category(ctx, c) {
   const { esc, site } = ctx;
   const body = `
 <header class="nsk-pagehead">
-  <nav class="nsk-crumbs" aria-label="Remah roti"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
+  <nav class="nsk-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
   <span class="nsk-pagehead__icon">${icon(c.icon)}</span>
   <h1>${esc(c.name)}</h1>
   <p class="nsk-pagehead__lead">${esc(c.description)}</p>
-  <p class="nsk-pagehead__count">${c.articles.length} tulisan di rak ini</p>
+  <p class="nsk-pagehead__count">${c.articles.length === 1 ? "piece" : "pieces"} on this shelf</p>
 </header>
 ${c.articles.length ? `<section class="nsk-latest nsk-latest--shelf" aria-label="${esc(c.name)}"><div class="nsk-grid">
   ${c.articles.map((a) => card(ctx, a)).join("\n  ")}
-</div></section>` : `<section class="nsk-empty" aria-label="Kabar redaksi"><p class="nsk-empty__icon" aria-hidden="true">${icon(c.icon)}</p><p class="nsk-empty__text">Tulisan pertama di rak ini sedang disiapkan redaksi.</p><p class="nsk-empty__sub">Silakan menengok rak lain sementara kami menulis.</p>
+</div></section>` : `<section class="nsk-empty" aria-label="News from the editors"><p class="nsk-empty__icon" aria-hidden="true">${icon(c.icon)}</p><p class="nsk-empty__text">The first piece on this shelf is being prepared by the editors.</p><p class="nsk-empty__sub">Feel free to browse the other shelves while we write.</p>
   <ul class="nsk-empty__shelves">${ctx.categories.filter((x) => x !== c).map((x) => `<li><a href="${x.url}">${esc(x.name)}</a></li>`).join("")}</ul></section>`}`;
   return layout(
     ctx,
     {
-      title: `${c.name} · Rak Bacaan`,
+      title: `${c.name} · Reading Shelf`,
       description: c.description,
       path: c.url,
-      jsonld: [ctx.crumbs([{ name: "Beranda", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, description: c.description, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
+      jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, description: c.description, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
     },
     body,
     "shelf"
@@ -229,22 +229,22 @@ export function article(ctx, a) {
   const body = `
 <article class="nsk-read">
   <header class="nsk-read__head">
-    <nav class="nsk-crumbs" aria-label="Remah roti"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
+    <nav class="nsk-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
     <p class="nsk-read__shelf">${icon(a.cat.icon, "nsk-read__icon")}<span>${esc(a.cat.name)}</span></p>
     <h1 class="nsk-read__title">${esc(a.title)}</h1>
     <p class="nsk-read__lead">${esc(a.description)}</p>
-    <p class="nsk-read__meta"><span>Oleh ${esc(site.author)}</span> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Diperbarui <time datetime="${a.updated}">${a.updatedLabel}</time></span>` : ""} · <span>${a.minutes} menit baca</span></p>
+    <p class="nsk-read__meta"><span>By ${esc(site.author)}</span> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Updated <time datetime="${a.updated}">${a.updatedLabel}</time></span>` : ""} · <span>${a.minutes} menit baca</span></p>
   </header>
   <div class="nsk-read__body">
-    ${toc.length > 2 ? `<nav class="nsk-toc" aria-label="Daftar isi"><p class="nsk-toc__title">Daftar isi</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
+    ${toc.length > 2 ? `<nav class="nsk-toc" aria-label="Contents"><p class="nsk-toc__title">Contents</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
     <div class="nsk-prose">
 ${a.html}
-      <aside class="nsk-note"><p><strong>Catatan redaksi.</strong> Tulisan ini bersifat informasi umum. Untuk naskah, buku langka, atau dokumen penting yang rusak, mintalah saran pustakawan atau konservator sebelum mencoba memperbaikinya sendiri.</p></aside>
+      <aside class="nsk-note"><p><strong>Editor's note.</strong> This piece is general information. For damaged manuscripts, rare books or important documents, ask a librarian or conservator for advice before trying to repair them yourself.</p></aside>
     </div>
   </div>
 </article>
 ${a.related.length ? `<section class="nsk-latest nsk-latest--next" aria-labelledby="nsk-more-t">
-  <header class="nsk-heading"><p class="nsk-kicker">Lanjut menelusur</p><h2 id="nsk-more-t">Bacaan berikutnya</h2></header>
+  <header class="nsk-heading"><p class="nsk-kicker">Keep exploring</p><h2 id="nsk-more-t">Further reading</h2></header>
   <div class="nsk-grid">${a.related.map((r) => card(ctx, r)).join("")}</div>
 </section>` : ""}`;
   return layout(
@@ -255,7 +255,7 @@ ${a.related.length ? `<section class="nsk-latest nsk-latest--next" aria-labelled
       path: a.url,
       type: "article",
       jsonld: [
-        ctx.crumbs([{ name: "Beranda", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
+        ctx.crumbs([{ name: "Home", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
         {
           "@type": "Article",
           headline: a.title,
@@ -265,7 +265,7 @@ ${a.related.length ? `<section class="nsk-latest nsk-latest--next" aria-labelled
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },
@@ -282,18 +282,18 @@ export function page(ctx, p) {
   const body = `
 <article class="nsk-read nsk-read--page">
   <header class="nsk-read__head">
-    <nav class="nsk-crumbs" aria-label="Remah roti"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
+    <nav class="nsk-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
     <h1 class="nsk-read__title">${esc(p.title)}</h1>
     ${p.description ? `<p class="nsk-read__lead">${esc(p.description)}</p>` : ""}
   </header>
   <div class="nsk-read__body${toc.length > 3 ? "" : " nsk-read__body--single"}">
-    ${toc.length > 3 ? `<nav class="nsk-toc" aria-label="Daftar isi"><p class="nsk-toc__title">Daftar isi</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
+    ${toc.length > 3 ? `<nav class="nsk-toc" aria-label="Contents"><p class="nsk-toc__title">Contents</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}
     <div class="nsk-prose">
 ${p.html}
     </div>
   </div>
 </article>`;
-  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Beranda", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
+  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
 }
 
 export function notFound(ctx) {
@@ -301,10 +301,10 @@ export function notFound(ctx) {
   const body = `
 <section class="nsk-lost">
   <p class="nsk-lost__code" aria-hidden="true">404</p>
-  <h1>Lembar ini tidak ada di rak kami</h1>
-  <p>Halaman yang Anda cari mungkin sudah dipindahkan atau alamatnya keliru ditulis. Coba mulai lagi dari salah satu rak berikut:</p>
+  <h1>This leaf is not on our shelves</h1>
+  <p>The page you are looking for may have moved or its address may be mistyped. Start again from one of these shelves:</p>
   <ul class="nsk-shelves__grid nsk-shelves__grid--small">${ctx.categories.map((c) => `<li><a class="nsk-shelf" href="${c.url}"><span class="nsk-shelf__icon">${icon(c.icon)}</span><span class="nsk-shelf__name">${esc(c.name)}</span></a></li>`).join("")}</ul>
-  <p><a class="nsk-btn" href="/">Kembali ke beranda</a></p>
+  <p><a class="nsk-btn" href="/">Back to the home page</a></p>
 </section>`;
-  return layout(ctx, { title: "Halaman tidak ditemukan", description: "Halaman yang Anda cari tidak ada di NASKARA. Silakan kembali ke beranda atau buka salah satu rak bacaan kami.", path: "/404.html", noindex: true }, body, "lost");
+  return layout(ctx, { title: "Page not found", description: "The page you are looking for is not on NASKARA. Go back to the home page or open one of our reading shelves.", path: "/404.html", noindex: true }, body, "lost");
 }

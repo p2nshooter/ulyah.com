@@ -2,183 +2,99 @@
   "domain": "7th.my.id",
   "since": "2026-12-23",
   "name": "NASKARA",
-  "expansion": "Naskah, Aksara & Ragam Pustaka Nusantara",
-  "tagline": "Menyusuri naskah kuno, aksara Nusantara, dan perjalanan buku dari lontar hingga perpustakaan digital",
-  "description": "NASKARA adalah majalah daring tentang naskah kuno, aksara Nusantara, sejarah buku dan percetakan, perpustakaan dan arsip, cara merawat buku, serta budaya baca. Ditulis dengan bahasa yang jernih untuk pelajar, guru, pustakawan, dan pencinta buku.",
-  "lang": "id",
-  "locale": "id-ID",
-  "ogLocale": "id_ID",
+  "expansion": "Manuscripts, Scripts & Books of the Archipelago",
+  "tagline": "Exploring old manuscripts, the scripts of the Indonesian archipelago, and the journey of books from palm leaf to digital library",
+  "description": "NASKARA is an online magazine about old manuscripts, the indigenous scripts of Indonesia, the history of books and printing, libraries and archives, caring for books, and reading culture. Written in clear language for students, teachers, librarians and book lovers.",
+  "lang": "en",
+  "locale": "en-GB",
+  "ogLocale": "en_GB",
   "trackId": "7th-my-id",
   "worker": "7th-my-id",
   "themeColor": "#4a1f15",
   "email": "redaksi@7th.my.id",
-  "author": "Redaksi NASKARA",
+  "draft": true,
+  "author": "NASKARA Editorial Team",
   "fonts": "https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
   "paths": {
-    "article": "/telaah/",
-    "category": "/rak/"
+    "article": "/readings/",
+    "category": "/shelves/"
   },
   "categories": [
     {
-      "slug": "naskah-kuno",
-      "name": "Naskah Kuno & Manuskrip",
+      "slug": "old-manuscripts",
+      "name": "Old Manuscripts",
       "icon": "lontar",
-      "description": "Lontar, daluang, kertas Eropa, dan manuskrip Islam Nusantara: bahan, isi, kolofon, dan cara para filolog membaca naskah yang ditulis tangan berabad-abad lalu."
+      "description": "Palm leaf, daluang bark paper, European paper and Islamic manuscripts of the archipelago: materials, contents, colophons and how philologists read handwritten texts."
     },
     {
-      "slug": "aksara-nusantara",
-      "name": "Aksara Nusantara",
+      "slug": "indonesian-scripts",
+      "name": "Scripts of the Archipelago",
       "icon": "aksara",
-      "description": "Dari Pallawa dan Kawi ke Jawa, Bali, Sunda, Batak, Lontara, Rejang, hingga Jawi dan Pegon: asal-usul, bentuk huruf, dan upaya menghidupkan aksara daerah."
+      "description": "From Pallava and Kawi to Javanese, Balinese, Sundanese, Batak, Lontara, Rejang, Jawi and Pegon: origins, letterforms and the work of keeping regional scripts alive."
     },
     {
-      "slug": "sejarah-buku",
-      "name": "Sejarah Buku & Percetakan",
+      "slug": "history-of-books",
+      "name": "History of Books & Printing",
       "icon": "mesin",
-      "description": "Perjalanan buku dari gulungan dan kodeks ke mesin cetak, penerbit zaman kolonial, Balai Pustaka, hingga buku elektronik, beserta orang dan gagasan di baliknya."
+      "description": "How books travelled from scrolls and codices to the printing press, colonial-era publishers, Balai Pustaka and e-books, with the people and ideas behind them."
     },
     {
-      "slug": "perpustakaan-arsip",
-      "name": "Perpustakaan & Arsip",
+      "slug": "libraries-archives",
+      "name": "Libraries & Archives",
       "icon": "rak",
-      "description": "Cara kerja perpustakaan dan lembaga arsip, koleksi naskah di dalam dan luar negeri, katalog, digitalisasi, serta tips memanfaatkan layanan perpustakaan untuk riset."
+      "description": "How libraries and archives work, manuscript collections at home and abroad, catalogues, digitisation, and tips for using library services for research."
     },
     {
-      "slug": "merawat-buku",
-      "name": "Merawat Buku & Kertas",
+      "slug": "book-care",
+      "name": "Caring for Books & Paper",
       "icon": "kuas",
-      "description": "Menyimpan, membersihkan, dan memperbaiki buku serta dokumen di iklim tropis yang lembap: jamur, rayap, kertas asam, foto lama, dan kapan perlu konservator."
+      "description": "Storing, cleaning and mending books and documents in a humid tropical climate: mould, termites, acidic paper, old photographs, and when to call a conservator."
     },
     {
-      "slug": "budaya-baca",
-      "name": "Budaya Baca & Literasi",
+      "slug": "reading-culture",
+      "name": "Reading Culture & Literacy",
       "icon": "pelita",
-      "description": "Kebiasaan membaca di rumah dan sekolah, taman bacaan, sastra lisan dan tulis, serta cara memilih dan membaca buku dengan lebih dalam di tengah banjir informasi."
+      "description": "Reading habits at home and at school, community reading rooms, oral and written literature, and how to choose and read books more deeply amid a flood of information."
     }
   ],
   "promo": {
-    "slug": "museum-axto",
-    "label": "✦ Museum AXTO"
+    "slug": "axto-museum",
+    "label": "✦ AXTO Museum"
   },
   "menu": [
     {
-      "label": "Tentang Kami",
-      "href": "/tentang-kami/"
+      "label": "About Us",
+      "href": "/about/"
     },
     {
-      "label": "Pedoman Redaksi",
-      "href": "/pedoman-redaksi/"
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
     },
     {
-      "label": "Kontak",
-      "href": "/kontak/"
+      "label": "Contact",
+      "href": "/contact/"
     }
   ],
   "legal": [
     {
-      "label": "Kebijakan Privasi",
-      "href": "/kebijakan-privasi/"
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
     },
     {
-      "label": "Kebijakan Cookie",
-      "href": "/kebijakan-cookie/"
+      "label": "Cookie Policy",
+      "href": "/cookie-policy/"
     },
     {
-      "label": "Syarat dan Ketentuan",
-      "href": "/syarat-dan-ketentuan/"
+      "label": "Terms and Conditions",
+      "href": "/terms/"
     },
     {
       "label": "Disclaimer",
       "href": "/disclaimer/"
     },
     {
-      "label": "Pedoman Redaksi",
-      "href": "/pedoman-redaksi/"
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
     }
-  ],
-  "draft": true,
-  "en": {
-    "since": "2026-12-23",
-    "locale": "en-GB",
-    "ogLocale": "en_GB",
-    "expansion": "Manuscripts, Scripts & Books of the Archipelago",
-    "tagline": "Exploring old manuscripts, the scripts of the Indonesian archipelago, and the journey of books from palm leaf to digital library",
-    "description": "NASKARA is an online magazine about old manuscripts, the indigenous scripts of Indonesia, the history of books and printing, libraries and archives, caring for books, and reading culture. Written in clear language for students, teachers, librarians and book lovers.",
-    "author": "NASKARA Editorial Team",
-    "paths": {
-      "article": "/en/readings/",
-      "category": "/en/shelves/"
-    },
-    "categories": {
-      "naskah-kuno": {
-        "slug": "old-manuscripts",
-        "name": "Old Manuscripts",
-        "description": "Palm leaf, daluang bark paper, European paper and Islamic manuscripts of the archipelago: materials, contents, colophons and how philologists read handwritten texts."
-      },
-      "aksara-nusantara": {
-        "slug": "indonesian-scripts",
-        "name": "Scripts of the Archipelago",
-        "description": "From Pallava and Kawi to Javanese, Balinese, Sundanese, Batak, Lontara, Rejang, Jawi and Pegon: origins, letterforms and the work of keeping regional scripts alive."
-      },
-      "sejarah-buku": {
-        "slug": "history-of-books",
-        "name": "History of Books & Printing",
-        "description": "How books travelled from scrolls and codices to the printing press, colonial-era publishers, Balai Pustaka and e-books, with the people and ideas behind them."
-      },
-      "perpustakaan-arsip": {
-        "slug": "libraries-archives",
-        "name": "Libraries & Archives",
-        "description": "How libraries and archives work, manuscript collections at home and abroad, catalogues, digitisation, and tips for using library services for research."
-      },
-      "merawat-buku": {
-        "slug": "book-care",
-        "name": "Caring for Books & Paper",
-        "description": "Storing, cleaning and mending books and documents in a humid tropical climate: mould, termites, acidic paper, old photographs, and when to call a conservator."
-      },
-      "budaya-baca": {
-        "slug": "reading-culture",
-        "name": "Reading Culture & Literacy",
-        "description": "Reading habits at home and at school, community reading rooms, oral and written literature, and how to choose and read books more deeply amid a flood of information."
-      }
-    },
-    "promo": {
-      "label": "✦ AXTO Museum"
-    },
-    "menu": [
-      {
-        "label": "About Us",
-        "href": "/tentang-kami/"
-      },
-      {
-        "label": "Editorial Guidelines",
-        "href": "/pedoman-redaksi/"
-      },
-      {
-        "label": "Contact",
-        "href": "/kontak/"
-      }
-    ],
-    "legal": [
-      {
-        "label": "Privacy Policy",
-        "href": "/kebijakan-privasi/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/kebijakan-cookie/"
-      },
-      {
-        "label": "Terms and Conditions",
-        "href": "/syarat-dan-ketentuan/"
-      },
-      {
-        "label": "Disclaimer",
-        "href": "/disclaimer/"
-      },
-      {
-        "label": "Editorial Guidelines",
-        "href": "/pedoman-redaksi/"
-      }
-    ]
-  }
+  ]
 }

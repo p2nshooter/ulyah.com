@@ -1,34 +1,34 @@
 ---
 title: Disclaimer
-description: Batas informasi di LARASWARA tentang sejarah musik, cara bermain dan merawat alat musik, serta tautan dan halaman promosi dalam jaringan kami.
+description: The limits of the information on LARASWARA about music history, playing and caring for instruments, and links and promotional pages in our network.
 order: 6
 ---
-LARASWARA (6th.my.id) menyajikan informasi umum tentang musik dan alat musik tradisional. Mohon baca catatan berikut sebelum mempraktikkan saran dari artikel kami.
+LARASWARA (6th.my.id) provides general information about traditional music and instruments. Please read the following notes before putting advice from our articles into practice.
 
-## Tradisi yang hidup dan beragam
+## Living and varied traditions
 
-Nama instrumen, laras, teknik tabuhan, dan tata cara pertunjukan dapat berbeda antara daerah, keraton, sanggar, dan guru. Apa yang kami tulis menggambarkan praktik yang umum dikenal atau yang tercatat dalam sumber kami, bukan satu-satunya cara yang benar. Bila Anda belajar di sebuah kelompok, petunjuk pengajar Anda yang utama.
+The names of instruments, tunings, playing techniques and the conduct of performances can differ between regions, royal courts, music studios and teachers. What we write describes practice that is widely known or recorded in our sources, not the only correct way. If you are learning in a group, your teacher's guidance comes first.
 
-## Bukan pengganti guru
+## Not a substitute for a teacher
 
-Artikel tentang cara bermain adalah bekal awal. Keterampilan bermain musik, terutama dalam ansambel seperti gamelan, paling baik dipelajari langsung bersama guru dan kelompok.
+Articles about how to play are a first step. Playing music, especially in an ensemble such as a gamelan, is best learned in person with a teacher and a group.
 
-## Merawat dan memperbaiki alat musik
+## Caring for and repairing instruments
 
-Saran perawatan kami ditujukan untuk perawatan sehari-hari. Menyetel ulang bilah gamelan, mengganti kulit kendang, atau memperbaiki retakan pada kayu dan bambu sebaiknya diserahkan kepada perajin atau penyetel berpengalaman. Instrumen tua atau bernilai sejarah sebaiknya ditangani oleh ahli konservasi.
+Our care advice is meant for everyday upkeep. Retuning gamelan keys, replacing the skin of a kendang drum or repairing cracks in wood and bamboo are best left to experienced craftspeople or tuners. Old or historically valuable instruments should be handled by a conservation specialist.
 
-## Kesehatan dan keselamatan
+## Health and safety
 
-Bunyi gong dan instrumen perkusi dapat sangat keras. Jaga jarak dan lindungi pendengaran bila berlatih lama di ruang tertutup. Angkat instrumen berat bersama-sama dan dengan cara yang aman.
+Gongs and percussion instruments can be very loud. Keep your distance and protect your hearing when practising for long periods in a closed room. Lift heavy instruments together and in a safe way.
 
-## Sejarah dan sumber
+## History and sources
 
-Kami berusaha memeriksa fakta sejarah pada sumber yang dapat ditelusuri. Namun sebagian sejarah musik tradisional diwariskan secara lisan dan para ahli kadang berbeda pendapat. Bila demikian, kami menyebutkannya.
+We try to check historical facts against traceable sources. Even so, part of the history of traditional music has been handed down orally, and experts sometimes disagree. Where that happens, we say so.
 
-## Tautan dan promosi
+## Links and promotion
 
-Tautan ke situs luar kami sediakan sebagai pelengkap; kami tidak mengendalikan isinya. Halaman [Museum AXTO](/museum-axto/) mempromosikan proyek dalam jaringan kami sendiri. NFT yang dibahas di sana adalah aset digital berisiko, dan halaman itu bukan nasihat keuangan.
+We provide links to outside sites as additional reading; we do not control their content. The [AXTO Museum](/axto-museum/) page promotes a project within our own network. The NFTs discussed there are risky digital assets, and that page is not financial advice.
 
-## Kekeliruan
+## Mistakes
 
-Walau kami berhati-hati, kekeliruan tetap mungkin terjadi. Beri tahu kami melalui **redaksi@6th.my.id** agar segera kami perbaiki.
+Although we are careful, mistakes are still possible. Let us know at **redaksi@6th.my.id** so that we can correct them quickly.

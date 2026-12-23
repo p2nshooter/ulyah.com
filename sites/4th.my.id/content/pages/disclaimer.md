@@ -1,39 +1,38 @@
 ---
 title: Disclaimer
-description: Batasan informasi di LUNGSI tentang sejarah, makna motif, dan perawatan kain, serta kapan Anda sebaiknya meminta saran konservator atau ahli wastra.
-order: 6
+description: The limits of the information on LUNGSI about textile history, motif meanings and cloth care, and when you should ask a conservator or textile expert.
 ---
-LUNGSI (4th.my.id) menyajikan informasi umum tentang wastra Nusantara. Mohon baca penjelasan berikut sebelum menerapkan saran dari ulasan kami.
+LUNGSI (4th.my.id) provides general information about Indonesian textiles. Please read the following before acting on advice from our guides.
 
-## Informasi umum, bukan penilaian ahli
+## General information, not expert assessment
 
-Ulasan kami disusun dari sumber yang dapat ditelusuri dan diperiksa redaksi, tetapi tetap bersifat umum. Kami tidak dapat melihat kain Anda secara langsung. Karena itu, LUNGSI **tidak** memberikan:
+Our guides are prepared from traceable sources and checked by the editors, but they remain general. We cannot see your cloth in person. LUNGSI therefore does **not** provide:
 
-- penaksiran harga atau nilai jual kain;
-- kepastian keaslian, usia, atau daerah asal sebuah kain berdasarkan foto atau deskripsi;
-- nasihat profesional konservasi untuk benda koleksi museum atau kain pusaka.
+- valuations or estimates of what a cloth is worth;
+- confirmation of a cloth's authenticity, age or region of origin from photos or descriptions;
+- professional conservation advice for museum objects or heirloom textiles.
 
-Untuk keperluan tersebut, hubungi museum tekstil, konservator, atau pakar wastra yang dapat memeriksa kain secara langsung.
+For these, contact a textile museum, a conservator or a textile specialist who can examine the cloth in person.
 
-## Tentang makna motif dan sejarah
+## About motif meanings and history
 
-Banyak makna motif diwariskan secara lisan dan dapat berbeda antara satu daerah, keraton, atau keluarga perajin dengan yang lain. Para peneliti pun kadang berbeda pendapat tentang asal-usul sebuah teknik atau pola. Kami berusaha menyebutkan bila sebuah keterangan berasal dari tradisi lisan atau masih diperdebatkan, tetapi pemahaman tentang sejarah wastra terus berkembang seiring penelitian baru.
+Many motif meanings are passed down orally and can differ between regions, royal courts or families of makers. Researchers themselves sometimes disagree about where a technique or pattern began. We try to say when information comes from oral tradition or is still debated, but understanding of textile history keeps developing as new research appears.
 
-## Tentang saran perawatan kain
+## About cloth care advice
 
-Kain yang tampak serupa dapat dibuat dari serat, pewarna, dan benang logam yang sangat berbeda. Sebuah cara mencuci yang aman untuk batik katun modern bisa merusak batik tua berpewarna alam atau songket berbenang emas. Karena itu:
+Cloths that look alike can be made from very different fibres, dyes and metal threads. A washing method that is safe for modern cotton batik can damage old naturally dyed batik or songket woven with gold thread. Therefore:
 
-- selalu uji cara perawatan di bagian kain yang tersembunyi terlebih dahulu;
-- jangan mencuci, menyetrika, atau menjemur kain yang rapuh, robek, atau sangat tua tanpa saran ahli;
-- gunakan bahan pembersih sesuai petunjuk pada kemasannya dan jauhkan dari jangkauan anak-anak;
-- hentikan perawatan bila warna luntur atau serat tampak melemah.
+- always test a care method on a hidden part of the cloth first;
+- do not wash, iron or dry cloth that is fragile, torn or very old without expert advice;
+- use cleaning products according to the instructions on the packaging and keep them out of children's reach;
+- stop if the colour runs or the fibres appear to weaken.
 
-Risiko kerusakan akibat perawatan yang dicoba sepenuhnya menjadi tanggung jawab pembaca.
+Any risk of damage from care methods you try rests entirely with you.
 
-## Tautan dan promosi
+## Links and promotion
 
-Tautan ke situs luar disediakan untuk memudahkan pembaca; kami tidak bertanggung jawab atas isi situs tersebut. Halaman [Museum AXTO](/museum-axto/) adalah promosi proyek dalam jaringan kami sendiri. Aset digital seperti NFT memiliki risiko harga, dan isi halaman itu bukan nasihat keuangan atau ajakan berinvestasi.
+Links to outside sites are provided for convenience; we are not responsible for their content. The [AXTO Museum](/axto-museum/) page promotes a project within our own network. Digital assets such as NFTs carry price risk, and that page is not financial advice or an invitation to invest.
 
-## Kesalahan
+## Mistakes
 
-Bila Anda menemukan kekeliruan, kabari kami di **redaksi@4th.my.id** agar dapat segera diperiksa dan diperbaiki.
+If you find an error, let us know at **redaksi@4th.my.id** so that it can be checked and corrected quickly.

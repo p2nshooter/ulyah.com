@@ -11,7 +11,7 @@
     var setOpen = function (open) {
       toggle.setAttribute("aria-expanded", String(open));
       nav.classList.toggle("is-open", open);
-      toggle.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     };
     setOpen(false);
     toggle.addEventListener("click", function () { setOpen(toggle.getAttribute("aria-expanded") !== "true"); });

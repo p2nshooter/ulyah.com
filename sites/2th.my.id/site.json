@@ -2,183 +2,99 @@
   "domain": "2th.my.id",
   "since": "2026-12-23",
   "name": "Tinta Qalam",
-  "expansion": "Kaligrafi dan seni tulis Islam, dari sejarah hingga latihan pertama",
-  "tagline": "Mengenal khat, sejarahnya, alat dan bahannya, serta langkah sabar untuk mulai menulis sendiri",
-  "description": "Tinta Qalam membahas kaligrafi dan seni tulis Islam: jenis-jenis khat, sejarah para master, alat dan bahan tradisional, kaligrafi di Nusantara, seni iluminasi, serta panduan latihan bertahap bagi siapa pun yang ingin mulai menulis.",
-  "lang": "id",
-  "locale": "id-ID",
-  "ogLocale": "id_ID",
+  "expansion": "Islamic calligraphy and the art of writing, from its history to your first practice",
+  "tagline": "Getting to know khat, its history, its tools and materials, and the patient steps to start writing yourself",
+  "description": "Tinta Qalam is about calligraphy and the Islamic art of writing: the calligraphic scripts, the history of the masters, traditional tools and materials, calligraphy in Indonesia, the art of illumination and step-by-step practice for anyone who wants to start writing.",
+  "lang": "en",
+  "locale": "en-GB",
+  "ogLocale": "en_GB",
   "trackId": "2th-my-id",
   "worker": "2th-my-id",
   "themeColor": "#0e5a4e",
   "email": "redaksi@2th.my.id",
-  "author": "Redaksi Tinta Qalam",
+  "draft": true,
+  "author": "Tinta Qalam editorial team",
   "fonts": "https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Kumbh+Sans:wght@300;400;500;600;700&display=swap",
   "paths": {
-    "article": "/tulisan/",
-    "category": "/bab/"
+    "article": "/writings/",
+    "category": "/chapters/"
   },
   "categories": [
     {
-      "slug": "jenis-khat",
-      "name": "Jenis Khat",
+      "slug": "calligraphic-scripts",
+      "name": "Calligraphic Scripts",
       "icon": "pena",
-      "description": "Naskhi, Tsuluts, Diwani, Farisi, Riq'ah, dan Kufi: ciri setiap gaya khat, asal-usulnya, dan tempat kita biasa menjumpainya dalam kehidupan sehari-hari."
+      "description": "Naskh, Thuluth, Diwani, Farsi, Riqa and Kufic: the features of each calligraphic script, where it came from and where we usually come across it in daily life."
     },
     {
-      "slug": "sejarah-kaligrafi",
-      "name": "Sejarah Kaligrafi",
+      "slug": "history-of-calligraphy",
+      "name": "History of Calligraphy",
       "icon": "gulungan",
-      "description": "Perjalanan seni tulis Arab dari prasasti awal, para master seperti Ibnu Muqlah dan Yaqut al-Musta'simi, hingga tradisi kaligrafi pada masa Utsmani."
+      "description": "The journey of Arabic script from early inscriptions, through masters such as Ibn Muqla and Yaqut al-Musta'simi, to the calligraphic tradition of the Ottoman era."
     },
     {
-      "slug": "alat-dan-bahan",
-      "name": "Alat & Bahan",
+      "slug": "tools-and-materials",
+      "name": "Tools & Materials",
       "icon": "tinta",
-      "description": "Qalam bambu, kalam handam, tinta, kertas ahar, dan pisau raut: mengenal alat tradisional maupun pengganti sederhana yang mudah didapat di toko alat tulis."
+      "description": "Bamboo and reed pens, ink, sized paper and the cutting knife: getting to know the traditional tools as well as simple substitutes from an ordinary stationery shop."
     },
     {
-      "slug": "belajar-menulis",
-      "name": "Belajar Menulis",
+      "slug": "learning-to-write",
+      "name": "Learning to Write",
       "icon": "garis",
-      "description": "Latihan bertahap untuk pemula: memegang pena, mengukur huruf dengan titik, menyalin contoh dari guru, dan membangun kebiasaan berlatih setiap hari."
+      "description": "Step-by-step practice for beginners: holding the pen, measuring letters in dots, copying a teacher's models and building a habit of daily practice."
     },
     {
-      "slug": "kaligrafi-nusantara",
-      "name": "Kaligrafi Nusantara",
+      "slug": "calligraphy-in-the-archipelago",
+      "name": "Calligraphy in the Archipelago",
       "icon": "kubah",
-      "description": "Kaligrafi pada masjid, nisan, naskah kuno, dan seni rupa Indonesia modern, termasuk tradisi lomba khat di MTQ, pesantren, dan sanggar kaligrafi."
+      "description": "Calligraphy on mosques, gravestones, old manuscripts and in modern Indonesian art, including the khat competitions of the MTQ, pesantren and calligraphy studios."
     },
     {
-      "slug": "iluminasi-dan-ornamen",
-      "name": "Iluminasi & Ornamen",
+      "slug": "illumination-and-ornament",
+      "name": "Illumination & Ornament",
       "icon": "bintang",
-      "description": "Tazhib, pola geometris, arabes, dan bingkai halaman: seni hias yang menemani kaligrafi pada mushaf, naskah, dan dinding bangunan bersejarah."
+      "description": "Tazhib, geometric patterns, arabesque and page borders: the decorative arts that accompany calligraphy in Qur'an manuscripts, books and on the walls of historic buildings."
     }
   ],
   "promo": {
-    "slug": "museum-axto",
-    "label": "✦ Museum AXTO"
+    "slug": "axto-museum",
+    "label": "✦ AXTO Museum"
   },
   "menu": [
     {
-      "label": "Tentang Kami",
-      "href": "/tentang-kami/"
+      "label": "About us",
+      "href": "/about/"
     },
     {
-      "label": "Pedoman Redaksi",
-      "href": "/pedoman-redaksi/"
+      "label": "Editorial policy",
+      "href": "/editorial-policy/"
     },
     {
-      "label": "Kontak",
-      "href": "/kontak/"
+      "label": "Contact",
+      "href": "/contact/"
     }
   ],
   "legal": [
     {
-      "label": "Kebijakan Privasi",
-      "href": "/kebijakan-privasi/"
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
     },
     {
-      "label": "Kebijakan Cookie",
-      "href": "/kebijakan-cookie/"
+      "label": "Cookie Policy",
+      "href": "/cookie-policy/"
     },
     {
-      "label": "Syarat dan Ketentuan",
-      "href": "/syarat-dan-ketentuan/"
+      "label": "Terms and Conditions",
+      "href": "/terms/"
     },
     {
       "label": "Disclaimer",
       "href": "/disclaimer/"
     },
     {
-      "label": "Pedoman Redaksi",
-      "href": "/pedoman-redaksi/"
+      "label": "Editorial policy",
+      "href": "/editorial-policy/"
     }
-  ],
-  "draft": true,
-  "en": {
-    "since": "2026-12-23",
-    "locale": "en-GB",
-    "ogLocale": "en_GB",
-    "expansion": "Islamic calligraphy and the art of writing, from its history to your first practice",
-    "tagline": "Getting to know khat, its history, its tools and materials, and the patient steps to start writing yourself",
-    "description": "Tinta Qalam is about calligraphy and the Islamic art of writing: the calligraphic scripts, the history of the masters, traditional tools and materials, calligraphy in Indonesia, the art of illumination and step-by-step practice for anyone who wants to start writing.",
-    "author": "Tinta Qalam editorial team",
-    "paths": {
-      "article": "/en/writings/",
-      "category": "/en/chapters/"
-    },
-    "categories": {
-      "jenis-khat": {
-        "slug": "calligraphic-scripts",
-        "name": "Calligraphic Scripts",
-        "description": "Naskh, Thuluth, Diwani, Farsi, Riqa and Kufic: the features of each calligraphic script, where it came from and where we usually come across it in daily life."
-      },
-      "sejarah-kaligrafi": {
-        "slug": "history-of-calligraphy",
-        "name": "History of Calligraphy",
-        "description": "The journey of Arabic script from early inscriptions, through masters such as Ibn Muqla and Yaqut al-Musta'simi, to the calligraphic tradition of the Ottoman era."
-      },
-      "alat-dan-bahan": {
-        "slug": "tools-and-materials",
-        "name": "Tools & Materials",
-        "description": "Bamboo and reed pens, ink, sized paper and the cutting knife: getting to know the traditional tools as well as simple substitutes from an ordinary stationery shop."
-      },
-      "belajar-menulis": {
-        "slug": "learning-to-write",
-        "name": "Learning to Write",
-        "description": "Step-by-step practice for beginners: holding the pen, measuring letters in dots, copying a teacher's models and building a habit of daily practice."
-      },
-      "kaligrafi-nusantara": {
-        "slug": "calligraphy-in-the-archipelago",
-        "name": "Calligraphy in the Archipelago",
-        "description": "Calligraphy on mosques, gravestones, old manuscripts and in modern Indonesian art, including the khat competitions of the MTQ, pesantren and calligraphy studios."
-      },
-      "iluminasi-dan-ornamen": {
-        "slug": "illumination-and-ornament",
-        "name": "Illumination & Ornament",
-        "description": "Tazhib, geometric patterns, arabesque and page borders: the decorative arts that accompany calligraphy in Qur'an manuscripts, books and on the walls of historic buildings."
-      }
-    },
-    "promo": {
-      "label": "✦ AXTO Museum"
-    },
-    "menu": [
-      {
-        "label": "About us",
-        "href": "/tentang-kami/"
-      },
-      {
-        "label": "Editorial policy",
-        "href": "/pedoman-redaksi/"
-      },
-      {
-        "label": "Contact",
-        "href": "/kontak/"
-      }
-    ],
-    "legal": [
-      {
-        "label": "Privacy Policy",
-        "href": "/kebijakan-privasi/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/kebijakan-cookie/"
-      },
-      {
-        "label": "Terms and Conditions",
-        "href": "/syarat-dan-ketentuan/"
-      },
-      {
-        "label": "Disclaimer",
-        "href": "/disclaimer/"
-      },
-      {
-        "label": "Editorial policy",
-        "href": "/pedoman-redaksi/"
-      }
-    ]
-  }
+  ]
 }

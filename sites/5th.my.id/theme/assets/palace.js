@@ -11,7 +11,7 @@
     var show = function (open) {
       btn.setAttribute("aria-expanded", open ? "true" : "false");
       nav.classList.toggle("is-open", open);
-      if (label) label.textContent = open ? "Tutup" : "Menu";
+      if (label) label.textContent = open ? "Close" : "Menu";
     };
     show(false);
     btn.addEventListener("click", function () { show(btn.getAttribute("aria-expanded") !== "true"); });

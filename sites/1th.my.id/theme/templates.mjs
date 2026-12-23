@@ -1,4 +1,4 @@
-// KANVASTARA — "Ruang Pamer Malam" (the gallery after closing time).
+// KANVASTARA — "Gallery rooms Malam" (the gallery after closing time).
 //
 // A reading room built like a gallery at night: charcoal walls, warm spotlights,
 // gilded frames and small wall labels. The hero is an easel on which a
@@ -73,48 +73,48 @@ const easel = () => `<svg class="kv-easel" viewBox="0 0 420 400" aria-hidden="tr
 </svg>`;
 
 const T = {
-  skip: "Langsung ke isi",
-  crumbs: "Jejak halaman",
-  home: "Beranda",
-  rooms: "Ruang Pamer",
+  skip: "Skip to content",
+  crumbs: "Breadcrumb",
+  home: "Home",
+  rooms: "Gallery rooms",
   menu: "Menu",
-  homeLabel: "Beranda",
-  kicker: "Sejarah seni lukis, dibaca pelan-pelan",
-  h1a: "Setiap lukisan menyimpan",
-  h1b: "zamannya",
-  start: "Mulai membaca",
-  about: "Tentang Kanvastara",
-  roomsKicker: "Enam ruang pamer",
-  roomsTitle: "Pilih ruang yang ingin Anda kunjungi",
-  newKicker: "Baru digantung di dinding",
-  newTitle: "Bacaan terbaru",
-  empty: "Artikel pertama sedang disiapkan redaksi.",
-  emptyMore: "Sementara itu, kenali ruang-ruang kami dan cara kami menulis.",
-  howWeWrite: "Cara kami menulis",
-  catalogKicker: "Katalog lengkap",
-  catalogTitle: "Semua bacaan per ruang",
-  room: "Ruang",
-  roomEmpty: "Belum ada bacaan di ruang ini. Redaksi sedang menyiapkannya.",
-  otherRooms: "Ruang lainnya",
-  label: "Label karya",
-  readTime: "Lama baca",
-  published: "Terbit",
-  updated: "Diperbarui",
-  by: "Penulis",
-  contents: "Daftar isi",
-  noteTitle: "Catatan redaksi.",
-  note: "Tanggal, atribusi, dan lokasi sebuah lukisan dapat berubah seiring penelitian baru. Bila Anda ingin melihat karya aslinya, periksa dulu situs resmi museum pemiliknya karena karya bisa sedang dipinjamkan atau dirawat.",
-  moreKicker: "Lanjut membaca",
-  moreTitle: "Dari ruang yang sama dan ruang sebelah",
-  footRooms: "Ruang pamer",
-  footSite: "Tentang situs",
-  disclaimer: "Bacaan sejarah seni untuk umum; tanggal, atribusi, dan lokasi karya dapat berubah seiring penelitian.",
-  notFoundTitle: "Halaman tidak ditemukan",
-  notFoundText: "Dinding ini kosong: halaman yang Anda cari tidak ada atau sudah dipindahkan. Silakan kembali ke beranda atau masuk ke salah satu ruang pamer.",
-  notFoundDesc: "Halaman yang Anda cari tidak ada di Kanvastara. Kembali ke beranda atau pilih salah satu ruang pamer.",
-  backHome: "Kembali ke beranda",
-  homeTitle: "sejarah seni lukis dunia dan Indonesia",
-  catTitle: "ruang baca sejarah seni lukis",
+  homeLabel: "Home",
+  kicker: "The history of painting, read slowly",
+  h1a: "Every painting holds",
+  h1b: "its era",
+  start: "Start reading",
+  about: "About Kanvastara",
+  roomsKicker: "Six gallery rooms",
+  roomsTitle: "Choose the room you would like to visit",
+  newKicker: "Freshly hung on the wall",
+  newTitle: "Latest readings",
+  empty: "The editors are preparing the first article.",
+  emptyMore: "In the meantime, get to know our rooms and the way we write.",
+  howWeWrite: "How we write",
+  catalogKicker: "Full catalogue",
+  catalogTitle: "Every reading, room by room",
+  room: "Room",
+  roomEmpty: "There are no readings in this room yet. The editors are preparing them.",
+  otherRooms: "Other rooms",
+  label: "Wall label",
+  readTime: "Reading time",
+  published: "Published",
+  updated: "Updated",
+  by: "Written by",
+  contents: "Contents",
+  noteTitle: "Editor's note.",
+  note: "The date, attribution and location of a painting can change as new research appears. If you want to see the original, check the official website of the museum that owns it first, because works may be on loan or being conserved.",
+  moreKicker: "Keep reading",
+  moreTitle: "From the same room and the next",
+  footRooms: "Gallery rooms",
+  footSite: "About the site",
+  disclaimer: "General reading on art history; the dates, attributions and locations of works can change as research continues.",
+  notFoundTitle: "Page not found",
+  notFoundText: "This wall is empty: the page you are looking for does not exist or has moved. Go back to the home page or step into one of the gallery rooms.",
+  notFoundDesc: "The page you are looking for is not on Kanvastara. Go back to the home page or choose one of the gallery rooms.",
+  backHome: "Back to the home page",
+  homeTitle: "the history of painting in the world and Indonesia",
+  catTitle: "a reading room on the history of painting",
 };
 
 const count = (n) => `${n} bacaan`;
@@ -190,7 +190,7 @@ const card = (ctx, a) => `<article class="kv-card">
 const emptyNote = () => `<div class="kv-empty">
   <p class="kv-empty__lead">${T.empty}</p>
   <p>${T.emptyMore}</p>
-  <p class="kv-empty__links"><a class="kv-btn kv-btn--line" href="/tentang-kami/">${T.about}</a> <a class="kv-btn kv-btn--line" href="/pedoman-redaksi/">${T.howWeWrite}</a></p>
+  <p class="kv-empty__links"><a class="kv-btn kv-btn--line" href="/about/">${T.about}</a> <a class="kv-btn kv-btn--line" href="/editorial-policy/">${T.howWeWrite}</a></p>
 </div>`;
 
 export function home(ctx) {
@@ -204,7 +204,7 @@ export function home(ctx) {
       <h1 class="kv-hero__title">${T.h1a} <em>${T.h1b}</em></h1>
       <p class="kv-hero__tagline">${esc(site.tagline)}</p>
       <p class="kv-hero__intro">${esc(site.description)}</p>
-      <p class="kv-hero__actions">${first ? `<a class="kv-btn" href="${first.url}">${T.start}</a>` : ""}<a class="kv-btn kv-btn--line" href="/tentang-kami/">${T.about}</a></p>
+      <p class="kv-hero__actions">${first ? `<a class="kv-btn" href="${first.url}">${T.start}</a>` : ""}<a class="kv-btn kv-btn--line" href="/about/">${T.about}</a></p>
     </div>
     <div class="kv-hero__art">${easel()}</div>
   </div>
@@ -290,7 +290,7 @@ export function article(ctx, a) {
         <div><dt>${T.readTime}</dt><dd>${mins(a.minutes)}</dd></div>
         <div><dt>${T.published}</dt><dd><time datetime="${a.date}">${a.dateLabel}</time></dd></div>
         ${a.updated !== a.date ? `<div><dt>${T.updated}</dt><dd><time datetime="${a.updated}">${a.updatedLabel}</time></dd></div>` : ""}
-        <div><dt>${T.by}</dt><dd><a href="/tentang-kami/">${esc(site.author)}</a></dd></div>
+        <div><dt>${T.by}</dt><dd><a href="/about/">${esc(site.author)}</a></dd></div>
       </dl>
       ${toc.length > 2 ? `<p class="kv-label__title kv-label__title--toc">${T.contents}</p><ol class="kv-toc">${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol>` : ""}
     </aside>
@@ -322,7 +322,7 @@ ${a.related.length ? `<section class="kv-latest kv-latest--more" aria-labelledby
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },

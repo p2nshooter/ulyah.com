@@ -2,135 +2,99 @@
   "domain": "repay.my.id",
   "since": "2026-12-23",
   "name": "REPAY",
-  "expansion": "Rencana Pelunasan & Anggaran Keluarga",
-  "tagline": "Literasi keuangan keluarga yang membumi: atur anggaran, lunasi utang, siapkan dana darurat",
-  "description": "REPAY adalah majalah daring literasi keuangan keluarga: menyusun anggaran, melunasi utang dan cicilan, menabung dan dana darurat, mengenali pinjol ilegal, perencanaan keuangan, dan mengajari anak soal uang.",
-  "lang": "id",
-  "locale": "id-ID",
-  "ogLocale": "id_ID",
+  "expansion": "Repayment Plans & Family Budgets",
+  "tagline": "Down-to-earth family money skills: set a budget, pay off debt, build an emergency fund",
+  "description": "REPAY is an online magazine on family financial literacy: budgeting, paying off debt and instalments, saving and emergency funds, spotting illegal online lenders, financial planning and teaching children about money.",
+  "lang": "en",
+  "locale": "en-GB",
+  "ogLocale": "en_GB",
   "trackId": "repay-my-id",
   "worker": "repay-my-id",
   "themeColor": "#12355b",
   "email": "redaksi@repay.my.id",
-  "author": "Redaksi REPAY",
+  "draft": true,
+  "author": "REPAY editorial team",
   "fonts": "https://fonts.googleapis.com/css2?family=Hepta+Slab:wght@500;700;800&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
   "paths": {
-    "article": "/panduan/",
-    "category": "/topik/"
+    "article": "/guides/",
+    "category": "/topics/"
   },
   "categories": [
     {
-      "slug": "anggaran-keluarga",
-      "name": "Anggaran Keluarga",
+      "slug": "family-budget",
+      "name": "Family Budget",
       "icon": "buku",
-      "description": "Menyusun anggaran rumah tangga yang benar-benar dipakai: mencatat pemasukan dan pengeluaran, membagi pos belanja, mengatur gaji bulanan, dan membicarakan uang dengan pasangan."
+      "description": "Building a household budget you actually use: tracking income and spending, splitting it into categories, managing a monthly salary and talking about money with your partner."
     },
     {
-      "slug": "melunasi-utang",
-      "name": "Melunasi Utang & Cicilan",
+      "slug": "paying-off-debt",
+      "name": "Paying Off Debt & Instalments",
       "icon": "tangga",
-      "description": "Strategi keluar dari utang secara bertahap: mendata semua cicilan, metode bola salju dan longsoran, negosiasi keringanan, kartu kredit, paylater, dan mencegah utang baru menumpuk."
+      "description": "Getting out of debt step by step: listing every instalment, the snowball and avalanche methods, negotiating relief, credit cards, paylater, and stopping new debt from piling up."
     },
     {
-      "slug": "menabung-dana-darurat",
-      "name": "Menabung & Dana Darurat",
+      "slug": "saving-and-emergency-fund",
+      "name": "Saving & Emergency Fund",
       "icon": "toples",
-      "description": "Membangun bantalan keuangan keluarga: berapa dana darurat yang wajar, di mana menyimpannya, kebiasaan menabung otomatis, dan cara memulai walau penghasilan terasa pas-pasan."
+      "description": "Building a financial cushion for the family: a sensible emergency fund, where to keep it, automatic saving, and how to start even when income feels tight."
     },
     {
-      "slug": "waspada-pinjol-ilegal",
-      "name": "Waspada Pinjol Ilegal",
+      "slug": "illegal-online-lenders",
+      "name": "Beware of Illegal Online Lenders",
       "icon": "perisai",
-      "description": "Mengenali pinjaman daring ilegal dan modus penipuan keuangan: cara mengecek izin di OJK, tanda bahaya, hak peminjam, serta langkah melapor ke OJK dan Satgas PASTI bila menjadi korban."
+      "description": "Recognising illegal online loans and financial scams: checking a licence with OJK, warning signs, borrowers' rights, and how to report to OJK and Satgas PASTI if you are a victim."
     },
     {
-      "slug": "perencanaan-keuangan",
-      "name": "Perencanaan Keuangan",
+      "slug": "financial-planning",
+      "name": "Financial Planning",
       "icon": "kompas",
-      "description": "Menyiapkan tujuan jangka menengah dan panjang: pendidikan anak, asuransi dasar, BPJS, pensiun, mengenal produk investasi berizin, dan menghitung kebutuhan tanpa janji untung cepat."
+      "description": "Preparing medium and long-term goals: children's education, basic insurance, BPJS, retirement, licensed investment products, and working out needs without promises of quick gains."
     },
     {
-      "slug": "anak-dan-uang",
-      "name": "Mengajari Anak soal Uang",
+      "slug": "children-and-money",
+      "name": "Teaching Children about Money",
       "icon": "celengan",
-      "description": "Mengenalkan uang kepada anak sesuai usia: uang saku, celengan, membedakan kebutuhan dan keinginan, belanja daring, berbagi, serta memberi contoh kebiasaan keuangan yang sehat di rumah."
+      "description": "Introducing money to children by age: pocket money, piggy banks, needs versus wants, online shopping, sharing, and setting an example of healthy money habits at home."
     }
   ],
   "promo": {
-    "slug": "museum-axto",
-    "label": "✦ Museum AXTO"
+    "slug": "axto-museum",
+    "label": "✦ AXTO Museum"
   },
   "menu": [
-    { "label": "Tentang Kami", "href": "/tentang-kami/" },
-    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" },
-    { "label": "Kontak", "href": "/kontak/" }
+    {
+      "label": "About Us",
+      "href": "/about/"
+    },
+    {
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
   ],
   "legal": [
-    { "label": "Kebijakan Privasi", "href": "/kebijakan-privasi/" },
-    { "label": "Kebijakan Cookie", "href": "/kebijakan-cookie/" },
-    { "label": "Syarat dan Ketentuan", "href": "/syarat-dan-ketentuan/" },
-    { "label": "Disclaimer", "href": "/disclaimer/" },
-    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" }
-  ],
-  "draft": true,
-  "en": {
-    "since": "2026-12-23",
-    "locale": "en-GB",
-    "ogLocale": "en_GB",
-    "expansion": "Repayment Plans & Family Budgets",
-    "tagline": "Down-to-earth family money skills: set a budget, pay off debt, build an emergency fund",
-    "description": "REPAY is an online magazine on family financial literacy: budgeting, paying off debt and instalments, saving and emergency funds, spotting illegal online lenders, financial planning and teaching children about money.",
-    "author": "REPAY editorial team",
-    "paths": {
-      "article": "/en/guides/",
-      "category": "/en/topics/"
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
     },
-    "categories": {
-      "anggaran-keluarga": {
-        "slug": "family-budget",
-        "name": "Family Budget",
-        "description": "Building a household budget you actually use: tracking income and spending, splitting it into categories, managing a monthly salary and talking about money with your partner."
-      },
-      "melunasi-utang": {
-        "slug": "paying-off-debt",
-        "name": "Paying Off Debt & Instalments",
-        "description": "Getting out of debt step by step: listing every instalment, the snowball and avalanche methods, negotiating relief, credit cards, paylater, and stopping new debt from piling up."
-      },
-      "menabung-dana-darurat": {
-        "slug": "saving-and-emergency-fund",
-        "name": "Saving & Emergency Fund",
-        "description": "Building a financial cushion for the family: a sensible emergency fund, where to keep it, automatic saving, and how to start even when income feels tight."
-      },
-      "waspada-pinjol-ilegal": {
-        "slug": "illegal-online-lenders",
-        "name": "Beware of Illegal Online Lenders",
-        "description": "Recognising illegal online loans and financial scams: checking a licence with OJK, warning signs, borrowers' rights, and how to report to OJK and Satgas PASTI if you are a victim."
-      },
-      "perencanaan-keuangan": {
-        "slug": "financial-planning",
-        "name": "Financial Planning",
-        "description": "Preparing medium and long-term goals: children's education, basic insurance, BPJS, retirement, licensed investment products, and working out needs without promises of quick gains."
-      },
-      "anak-dan-uang": {
-        "slug": "children-and-money",
-        "name": "Teaching Children about Money",
-        "description": "Introducing money to children by age: pocket money, piggy banks, needs versus wants, online shopping, sharing, and setting an example of healthy money habits at home."
-      }
+    {
+      "label": "Cookie Policy",
+      "href": "/cookie-policy/"
     },
-    "promo": {
-      "label": "✦ AXTO Museum"
+    {
+      "label": "Terms and Conditions",
+      "href": "/terms/"
     },
-    "menu": [
-      { "label": "About Us", "href": "/tentang-kami/" },
-      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" },
-      { "label": "Contact", "href": "/kontak/" }
-    ],
-    "legal": [
-      { "label": "Privacy Policy", "href": "/kebijakan-privasi/" },
-      { "label": "Cookie Policy", "href": "/kebijakan-cookie/" },
-      { "label": "Terms and Conditions", "href": "/syarat-dan-ketentuan/" },
-      { "label": "Disclaimer", "href": "/disclaimer/" },
-      { "label": "Editorial Guidelines", "href": "/pedoman-redaksi/" }
-    ]
-  }
+    {
+      "label": "Disclaimer",
+      "href": "/disclaimer/"
+    },
+    {
+      "label": "Editorial Guidelines",
+      "href": "/editorial-guidelines/"
+    }
+  ]
 }

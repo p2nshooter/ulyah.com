@@ -29,7 +29,7 @@ const mark = () => `<svg class="kas-mark__svg" viewBox="0 0 48 48" width="40" he
 </svg>`;
 
 /** The hero: a family cash book with ticks, a shrinking debt staircase and a filling savings jar. */
-const ledger = () => `<svg class="kas-scene" viewBox="0 0 600 440" role="img" aria-label="Ilustrasi buku kas keluarga: cicilan dicentang satu per satu, sisa utang menurun, dan toples tabungan terisi koin" focusable="false">
+const ledger = () => `<svg class="kas-scene" viewBox="0 0 600 440" role="img" aria-label="Illustration of a family cash book: instalments ticked off one by one, the debt left going down and a savings jar filling with coins" focusable="false">
   <defs>
     <linearGradient id="kasDesk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbe6f1"/><stop offset="1" stop-color="#c7d6e6"/></linearGradient>
     <linearGradient id="kasGlass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity=".75"/><stop offset=".5" stop-color="#e8f3ef" stop-opacity=".35"/><stop offset="1" stop-color="#ffffff" stop-opacity=".6"/></linearGradient>
@@ -44,18 +44,18 @@ const ledger = () => `<svg class="kas-scene" viewBox="0 0 600 440" role="img" ar
     <path d="M204 14v320" stroke="#7f95ab" stroke-width="2"/>
     <g stroke="#bcd0e4" stroke-width="1.2">${Array.from({ length: 12 }, (_, i) => `<path d="M24 ${58 + i * 23}h176M208 ${58 + i * 23}h188"/>`).join("")}</g>
     <path d="M52 18v312" stroke="#e4572e" stroke-width="1.6" opacity=".7"/>
-    <text x="64" y="46" font-family="Hepta Slab, Georgia, serif" font-size="17" font-weight="700" fill="#12355b">Cicilan</text>
+    <text x="64" y="46" font-family="Hepta Slab, Georgia, serif" font-size="17" font-weight="700" fill="#12355b">Instalments</text>
     <g font-family="Be Vietnam Pro, system-ui, sans-serif" font-size="12.5" fill="#33475b">
-      <text x="64" y="77">Januari</text><text x="64" y="100">Februari</text><text x="64" y="123">Maret</text><text x="64" y="146">April</text><text x="64" y="169">Mei</text><text x="64" y="192">Juni</text>
+      <text x="64" y="77">January</text><text x="64" y="100">February</text><text x="64" y="123">March</text><text x="64" y="146">April</text><text x="64" y="169">May</text><text x="64" y="192">June</text>
     </g>
     <g class="kas-ticks" fill="none" stroke="#1f8a70" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
       ${[0, 1, 2, 3, 4, 5].map((i) => `<path class="kas-tick kas-tick--${i + 1}" pathLength="1" d="M160 ${70 + i * 23}l6 6 12-13"/>`).join("")}
     </g>
     <path d="M64 226h120" stroke="#12355b" stroke-width="1.4" stroke-dasharray="4 4"/>
-    <text x="64" y="252" font-family="Hepta Slab, Georgia, serif" font-size="13" fill="#12355b">Dana darurat</text>
+    <text x="64" y="252" font-family="Hepta Slab, Georgia, serif" font-size="13" fill="#12355b">Emergency fund</text>
     <rect x="64" y="262" width="120" height="12" rx="6" fill="#dbe6f1"/>
     <rect class="kas-fill" x="64" y="262" width="120" height="12" rx="6" fill="#f2b134"/>
-    <text x="222" y="46" font-family="Hepta Slab, Georgia, serif" font-size="17" font-weight="700" fill="#12355b">Sisa utang</text>
+    <text x="222" y="46" font-family="Hepta Slab, Georgia, serif" font-size="17" font-weight="700" fill="#12355b">Debt left</text>
     <path d="M224 292h160" stroke="#12355b" stroke-width="2"/>
     <g class="kas-stairs">
       ${[118, 100, 82, 64, 46, 28].map((h, i) => `<rect class="kas-bar kas-bar--${i + 1}" x="${230 + i * 26}" y="${292 - h * 1.8}" width="18" height="${h * 1.8}" rx="3" fill="${i < 3 ? "#c2410c" : "#1f8a70"}" opacity="${0.55 + i * 0.07}"/>`).join("")}
@@ -89,12 +89,12 @@ function layout(ctx, meta, body, kind = "") {
 ${ctx.head(meta)}
 </head>
 <body class="kas kas--${kind}">
-<a class="kas-skip" href="#konten">Lompat ke konten</a>
+<a class="kas-skip" href="#konten">Skip to content</a>
 <header class="kas-top">
   <div class="kas-top__in">
-    <a class="kas-mark" href="/" aria-label="${esc(site.name)} — beranda">${mark()}<span class="kas-mark__words"><span class="kas-mark__name">${esc(site.name)}</span><span class="kas-mark__long">${esc(site.expansion)}</span></span></a>
-    <button class="kas-burger" type="button" aria-expanded="false" aria-controls="kas-menu" aria-label="Buka menu"><span class="kas-burger__bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="kas-burger__text">Topik</span></button>
-    <nav id="kas-menu" class="kas-menu" aria-label="Menu utama">
+    <a class="kas-mark" href="/" aria-label="${esc(site.name)} — home">${mark()}<span class="kas-mark__words"><span class="kas-mark__name">${esc(site.name)}</span><span class="kas-mark__long">${esc(site.expansion)}</span></span></a>
+    <button class="kas-burger" type="button" aria-expanded="false" aria-controls="kas-menu" aria-label="Open menu"><span class="kas-burger__bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="kas-burger__text">Topics</span></button>
+    <nav id="kas-menu" class="kas-menu" aria-label="Main menu">
       <ul class="kas-menu__topics">${categories.map((c) => `<li><a href="${c.url}" style="--ink:${ink(ctx, c)}">${icon(c.icon, "kas-menu__icon")}<span>${esc(c.name)}</span></a></li>`).join("")}</ul>
       <ul class="kas-menu__site">${site.menu.map((m) => `<li><a href="${m.href}"${m.promo ? ' class="kas-menu__promo"' : ""}>${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
@@ -111,16 +111,16 @@ ${body}
       <p>${esc(site.description)}</p>
       <p><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></p>
     </section>
-    <nav aria-label="Topik keuangan">
-      <p class="kas-foot__head">Topik keuangan</p>
+    <nav aria-label="Finance topics">
+      <p class="kas-foot__head">Finance topics</p>
       <ul>${categories.map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join("")}</ul>
     </nav>
-    <nav aria-label="Tentang REPAY">
-      <p class="kas-foot__head">Tentang REPAY</p>
+    <nav aria-label="About REPAY">
+      <p class="kas-foot__head">About REPAY</p>
       <ul>${[...site.menu.filter((m) => !site.legal.some((l) => l.href === m.href)), ...site.legal].map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join("")}</ul>
     </nav>
   </div>
-  <p class="kas-foot__line">© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)} · <span>Informasi umum, bukan nasihat keuangan pribadi atau nasihat profesional.</span></p>
+  <p class="kas-foot__line">© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.domain)} · <span>General information, not personal financial or other professional advice.</span></p>
 </footer>
 ${ctx.tail()}
 </body>
@@ -133,11 +133,11 @@ const slip = (ctx, a, extra = "") => `<article class="slip ${extra}" style="--in
     <span class="slip__tab">${icon(a.cat.icon, "slip__icon")}<span>${ctx.esc(a.cat.name)}</span></span>
     <h3 class="slip__title">${ctx.esc(a.title)}</h3>
     <p class="slip__sum">${ctx.esc(a.description)}</p>
-    <span class="slip__foot"><time datetime="${a.date}">${a.dateLabel}</time><span class="slip__dot" aria-hidden="true">·</span><b>${a.minutes}</b> <span>menit baca</span></span>
+    <span class="slip__foot"><time datetime="${a.date}">${a.dateLabel}</time><span class="slip__dot" aria-hidden="true">·</span><b>${a.minutes}</b> <span>min read</span></span>
   </a>
 </article>`;
 
-const empty = () => `<div class="kas-empty"><p class="kas-empty__title">Artikel pertama sedang disiapkan redaksi.</p><p>Halaman buku kas ini masih kosong. Sambil menunggu, kenali siapa kami dan bagaimana kami memeriksa setiap informasi keuangan.</p><p class="kas-empty__links"><a class="kas-btn kas-btn--ghost" href="/tentang-kami/">Tentang Kami</a> <a class="kas-btn kas-btn--ghost" href="/pedoman-redaksi/">Pedoman Redaksi</a></p></div>`;
+const empty = () => `<div class="kas-empty"><p class="kas-empty__title">Our first articles are being prepared by the editors.</p><p>This page of the cash book is still empty. While you wait, get to know who we are and how we check every piece of financial information.</p><p class="kas-empty__links"><a class="kas-btn kas-btn--ghost" href="/about/">About Us</a> <a class="kas-btn kas-btn--ghost" href="/editorial-guidelines/">Editorial Guidelines</a></p></div>`;
 
 export function home(ctx) {
   const { site, articles, categories, esc } = ctx;
@@ -145,57 +145,57 @@ export function home(ctx) {
   const body = `
 <section class="kas-hero">
   <div class="kas-hero__text">
-    <p class="kas-kicker">Literasi keuangan keluarga</p>
-    <h1 class="kas-hero__title">Catat, rencanakan, <span>lunasi</span> — satu halaman setiap bulan</h1>
+    <p class="kas-kicker">Family financial literacy</p>
+    <h1 class="kas-hero__title">Record, plan, <span>pay it off</span> — one page every month</h1>
     <p class="kas-hero__lead">${esc(site.tagline)}.</p>
     <p class="kas-hero__intro">${esc(site.description)}</p>
-    <p class="kas-hero__actions">${lead ? `<a class="kas-btn" href="${lead.url}">Baca artikel terbaru</a>` : `<a class="kas-btn" href="${categories[0].url}">Mulai dari anggaran</a>`}<a class="kas-btn kas-btn--ghost" href="/tentang-kami/">Tentang Kami</a></p>
+    <p class="kas-hero__actions">${lead ? `<a class="kas-btn" href="${lead.url}">Read the latest article</a>` : `<a class="kas-btn" href="${categories[0].url}">Start with the budget</a>`}<a class="kas-btn kas-btn--ghost" href="/about/">About Us</a></p>
   </div>
   <figure class="kas-hero__art">${ledger()}</figure>
 </section>
 
 <section class="kas-topics" aria-labelledby="kas-topics-t">
-  <header class="kas-heading"><p class="kas-kicker">Enam topik</p><h2 id="kas-topics-t">Mulai dari bagian buku kas yang paling Anda perlukan</h2></header>
+  <header class="kas-heading"><p class="kas-kicker">Six topics</p><h2 id="kas-topics-t">Start with the part of the cash book you need most</h2></header>
   <ol class="kas-topics__list">
     ${categories.map((c, i) => `<li><a class="kas-topic" href="${c.url}" style="--ink:${ink(ctx, c)}">
       <span class="kas-topic__no">${String(i + 1).padStart(2, "0")}</span>
       <span class="kas-topic__icon">${icon(c.icon)}</span>
       <span class="kas-topic__name">${esc(c.name)}</span>
       <span class="kas-topic__desc">${esc(c.description)}</span>
-      <span class="kas-topic__count"><b>${c.articles.length}</b> <span>artikel</span></span>
+      <span class="kas-topic__count"><b>${c.articles.length}</b> <span>articles</span></span>
     </a></li>`).join("\n    ")}
   </ol>
 </section>
 
 <section class="kas-order" aria-labelledby="kas-order-t">
   <div class="kas-order__in">
-    <header><p class="kas-kicker kas-kicker--light">Urutan yang menenangkan</p><h2 id="kas-order-t">Empat lapis keuangan keluarga</h2>
-    <p>Bukan aturan baku, melainkan cara berpikir yang membantu banyak keluarga menentukan apa yang didahulukan saat uang terasa sempit.</p></header>
+    <header><p class="kas-kicker kas-kicker--light">A reassuring order</p><h2 id="kas-order-t">Four layers of family finances</h2>
+    <p>Not a fixed rule, but a way of thinking that helps many families decide what comes first when money feels tight.</p></header>
     <ol class="kas-order__steps">
-      <li><strong>Kebutuhan pokok</strong> <span>Makan, tempat tinggal, listrik, air, transportasi kerja, dan kesehatan dijaga lebih dulu.</span></li>
-      <li><strong>Cicilan tepat waktu</strong> <span>Membayar kewajiban sesuai jadwal mencegah denda dan bunga yang menumpuk.</span></li>
-      <li><strong>Dana darurat</strong> <span>Bantalan kecil yang terus ditambah agar kejadian tak terduga tidak berubah menjadi utang baru.</span></li>
-      <li><strong>Tujuan keluarga</strong> <span>Pendidikan anak, rumah, dan hari tua direncanakan dengan produk yang berizin dan dipahami.</span></li>
+      <li><strong>Essentials</strong> <span>Food, housing, electricity, water, travel to work and health come first.</span></li>
+      <li><strong>Instalments on time</strong> <span>Paying obligations on schedule prevents fines and interest from piling up.</span></li>
+      <li><strong>Emergency fund</strong> <span>A small cushion, topped up steadily, so that the unexpected does not turn into new debt.</span></li>
+      <li><strong>Family goals</strong> <span>Children's education, a home and old age are planned with licensed products you understand.</span></li>
     </ol>
   </div>
 </section>
 
 <section class="kas-shelf" aria-labelledby="kas-latest-t">
-  <header class="kas-heading"><p class="kas-kicker">Halaman terbaru</p><h2 id="kas-latest-t">Artikel terbaru</h2></header>
+  <header class="kas-heading"><p class="kas-kicker">Newest pages</p><h2 id="kas-latest-t">Latest articles</h2></header>
   ${lead ? `<div class="kas-grid kas-grid--lead">${slip(ctx, lead, "slip--lead")}${rest.slice(0, 2).map((a) => slip(ctx, a)).join("")}</div>${rest.length > 2 ? `<div class="kas-grid">${rest.slice(2, 14).map((a) => slip(ctx, a)).join("\n  ")}</div>` : ""}` : empty()}
 </section>
 
 <section class="kas-check" aria-labelledby="kas-check-t">
   <div class="kas-check__icon">${icon("perisai")}</div>
   <div>
-    <h2 id="kas-check-t">Ditawari pinjaman lewat pesan singkat?</h2>
-    <p>Jangan langsung mengunduh aplikasinya. Cek lebih dulu apakah penyelenggaranya terdaftar dan berizin di Otoritas Jasa Keuangan (OJK) melalui situs resmi atau layanan konsumen OJK. Lembaga berizin tidak menawarkan pinjaman lewat pesan pribadi yang tidak Anda minta.</p>
-    <p><a class="kas-btn kas-btn--coral" href="/pedoman-redaksi/">Cara kami memeriksa informasi</a></p>
+    <h2 id="kas-check-t">Offered a loan by text message?</h2>
+    <p>Do not download the app straight away. First check whether the provider is registered and licensed with Indonesia's Financial Services Authority (OJK) through OJK's official website or consumer service. Licensed institutions do not offer loans through private messages you never asked for.</p>
+    <p><a class="kas-btn kas-btn--coral" href="/editorial-guidelines/">How we check information</a></p>
   </div>
 </section>
 
 ${articles.length ? `<section class="kas-index" aria-labelledby="kas-index-t">
-  <header class="kas-heading"><p class="kas-kicker">Daftar isi buku kas</p><h2 id="kas-index-t">Semua artikel per topik</h2></header>
+  <header class="kas-heading"><p class="kas-kicker">The cash book's contents</p><h2 id="kas-index-t">All articles by topic</h2></header>
   <div class="kas-index__cols">
     ${categories.filter((c) => c.articles.length).map((c) => `<section><h3><a href="${c.url}">${esc(c.name)}</a></h3><ul>${c.articles.map((a) => `<li><a href="${a.url}">${esc(a.title)}</a></li>`).join("")}</ul></section>`).join("\n    ")}
   </div>
@@ -207,10 +207,10 @@ export function category(ctx, c) {
   const { esc, site } = ctx;
   const body = `
 <header class="kas-cat" style="--ink:${ink(ctx, c)}">
-  <nav class="kas-crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
+  <nav class="kas-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>${esc(c.name)}</span></nav>
   <div class="kas-cat__row"><span class="kas-cat__icon">${icon(c.icon)}</span><h1>${esc(c.name)}</h1></div>
   <p class="kas-cat__desc">${esc(c.description)}</p>
-  <p class="kas-cat__count"><b>${c.articles.length}</b> <span>artikel</span></p>
+  <p class="kas-cat__count"><b>${c.articles.length}</b> <span>articles</span></p>
 </header>
 <section class="kas-shelf">
   ${c.articles.length ? `<div class="kas-grid">${c.articles.map((a) => slip(ctx, a)).join("\n  ")}</div>` : empty()}
@@ -218,10 +218,10 @@ export function category(ctx, c) {
   return layout(
     ctx,
     {
-      title: `${c.name}: panduan keuangan keluarga`,
+      title: `${c.name}: family finance guides`,
       description: c.description,
       path: c.url,
-      jsonld: [ctx.crumbs([{ name: "Beranda", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
+      jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: c.name, path: c.url }]), { "@type": "CollectionPage", name: c.name, url: `${ctx.base}${c.url}`, inLanguage: site.lang }],
     },
     body,
     "topic"
@@ -234,22 +234,22 @@ export function article(ctx, a) {
   const body = `
 <article class="kas-article" style="--ink:${ink(ctx, a.cat)}">
   <header class="kas-article__head">
-    <nav class="kas-crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
+    <nav class="kas-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
     <p class="kas-article__topic">${icon(a.cat.icon, "kas-article__icon")}<span>${esc(a.cat.name)}</span></p>
     <h1 class="kas-article__title">${esc(a.title)}</h1>
     <p class="kas-article__lead">${esc(a.description)}</p>
-    <p class="kas-article__meta"><span>Oleh</span> <a href="/tentang-kami/">${esc(site.author)}</a> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Diperbarui</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <b>${a.minutes}</b> <span>menit baca</span></p>
+    <p class="kas-article__meta"><span>By</span> <a href="/about/">${esc(site.author)}</a> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Updated</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <b>${a.minutes}</b> <span>min read</span></p>
   </header>
   <div class="kas-article__grid">
-    ${toc.length > 2 ? `<aside class="kas-toc"><details open><summary>Isi artikel</summary><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></details></aside>` : ""}
+    ${toc.length > 2 ? `<aside class="kas-toc"><details open><summary>In this article</summary><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></details></aside>` : ""}
     <div class="kas-prose">
 ${a.html}
-      <aside class="kas-note"><p><strong>Catatan redaksi.</strong> <span>Artikel ini adalah informasi umum, bukan nasihat keuangan pribadi. Angka dalam contoh hanya ilustrasi. Periksa kembali aturan dan izin lembaga keuangan ke sumber resmi seperti OJK sebelum mengambil keputusan.</span></p></aside>
+      <aside class="kas-note"><p><strong>Editor's note.</strong> <span>This article is general information, not personal financial advice. Figures in examples are only illustrations. Check rules and financial institutions' licences again with official sources such as OJK before making a decision.</span></p></aside>
     </div>
   </div>
 </article>
 ${a.related.length ? `<section class="kas-shelf" aria-labelledby="kas-more-t">
-  <header class="kas-heading"><p class="kas-kicker">Lanjut membaca</p><h2 id="kas-more-t">Halaman lain di buku kas</h2></header>
+  <header class="kas-heading"><p class="kas-kicker">Keep reading</p><h2 id="kas-more-t">More pages from the cash book</h2></header>
   <div class="kas-grid">${a.related.map((r) => slip(ctx, r)).join("")}</div>
 </section>` : ""}`;
   return layout(
@@ -260,7 +260,7 @@ ${a.related.length ? `<section class="kas-shelf" aria-labelledby="kas-more-t">
       path: a.url,
       type: "article",
       jsonld: [
-        ctx.crumbs([{ name: "Beranda", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
+        ctx.crumbs([{ name: "Home", path: "/" }, { name: a.cat.name, path: a.cat.url }, { name: a.title, path: a.url }]),
         {
           "@type": "Article",
           headline: a.title,
@@ -270,7 +270,7 @@ ${a.related.length ? `<section class="kas-shelf" aria-labelledby="kas-more-t">
           inLanguage: site.lang,
           wordCount: a.words,
           articleSection: a.cat.name,
-          author: { "@type": "Organization", name: site.author, url: `${base}/tentang-kami/` },
+          author: { "@type": "Organization", name: site.author, url: `${base}/about/` },
           publisher: { "@id": `${base}/#org` },
           mainEntityOfPage: `${base}${a.url}`,
         },
@@ -286,24 +286,24 @@ export function page(ctx, p) {
   const body = `
 <article class="kas-article kas-article--page">
   <header class="kas-article__head">
-    <nav class="kas-crumbs" aria-label="Breadcrumb"><a href="/">Beranda</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
+    <nav class="kas-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>${esc(p.title)}</span></nav>
     <h1 class="kas-article__title">${esc(p.title)}</h1>
-    ${p.updated ? `<p class="kas-article__meta"><span>Terakhir ditinjau</span> <time datetime="${p.updated}">${ctx.fmtDate(p.updated)}</time></p>` : ""}
+    ${p.updated ? `<p class="kas-article__meta"><span>Last reviewed</span> <time datetime="${p.updated}">${ctx.fmtDate(p.updated)}</time></p>` : ""}
   </header>
   <div class="kas-article__grid kas-article__grid--single"><div class="kas-prose">
 ${p.html}
   </div></div>
 </article>`;
-  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Beranda", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
+  return layout(ctx, { title: p.title, description: p.description, path: p.url, jsonld: [ctx.crumbs([{ name: "Home", path: "/" }, { name: p.title, path: p.url }])] }, body, "page");
 }
 
 export function notFound(ctx) {
   const body = `
 <section class="kas-lost">
   <p class="kas-lost__code">404</p>
-  <h1>Halaman ini tidak tercatat di buku kas</h1>
-  <p>Halaman yang Anda cari tidak ditemukan di REPAY. Mungkin alamatnya berubah atau salah ketik. Silakan pilih salah satu topik berikut:</p>
+  <h1>This page is not in the ledger</h1>
+  <p>The page you are looking for is not on REPAY. The address may have changed or been mistyped. Please choose one of these topics:</p>
   <ol class="kas-topics__list">${ctx.categories.map((c, i) => `<li><a class="kas-topic" href="${c.url}" style="--ink:${ink(ctx, c)}"><span class="kas-topic__no">${String(i + 1).padStart(2, "0")}</span><span class="kas-topic__icon">${icon(c.icon)}</span><span class="kas-topic__name">${ctx.esc(c.name)}</span></a></li>`).join("")}</ol>
 </section>`;
-  return layout(ctx, { title: "Halaman tidak ditemukan", description: "Halaman yang Anda cari tidak ada di REPAY. Kembali ke beranda atau pilih topik literasi keuangan keluarga yang ingin Anda baca.", path: "/404.html", noindex: true }, body, "lost");
+  return layout(ctx, { title: "Page not found", description: "The page you are looking for is not on REPAY. Go back to the home page or choose a family money topic to read.", path: "/404.html", noindex: true }, body, "lost");
 }

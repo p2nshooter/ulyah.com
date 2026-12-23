@@ -11,7 +11,7 @@
   if (btn && nav) {
     var setOpen = function (open) {
       btn.setAttribute("aria-expanded", String(open));
-      btn.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
+      btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
       nav.classList.toggle("is-open", open);
     };
     btn.addEventListener("click", function () { setOpen(btn.getAttribute("aria-expanded") !== "true"); });
