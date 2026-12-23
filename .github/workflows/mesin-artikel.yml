@@ -63,7 +63,9 @@ jobs:
       id-token: write # token OIDC untuk Penulis Mitra (Worker di akun th; tidak ada kunci yang dibagi)
     env:
       # Penulis Mitra (pemilik, 22 Des 2026): alamat Worker mitra, satu secret seperti PELUKIS_MITRA di axto.io.
+      # Pelukis Mitra (23 Des 2026): PELUKIS_MITRA = Worker di akun yang menganggur, khusus gambar artikel.
       PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }}
+      PELUKIS_MITRA: ${{ secrets.PELUKIS_MITRA }}
       AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
       AI_BARU_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
@@ -110,6 +112,7 @@ jobs:
       id-token: write
     env:
       PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }}
+      PELUKIS_MITRA: ${{ secrets.PELUKIS_MITRA }}
       AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
       AI_BARU_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}

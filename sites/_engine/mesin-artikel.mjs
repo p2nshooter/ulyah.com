@@ -75,6 +75,17 @@ const AKUN = [
 for (const [i, url] of (process.env.PENULIS_MITRA || "").split(/[\s,]+/).filter((u) => /^https:\/\/[^\s/]+$/.test(u.replace(/\/+$/, ""))).entries()) {
   AKUN.push({ nama: `mitra${i + 1}`, url: url.replace(/\/+$/, ""), batas: BEBAS, nyata: 0, kini: 0, habis: false, mitra: true });
 }
+// Pelukis Mitra (pemilik, 23 Des 2026: „Bikin aja lg pelukis Mitra nya, untuk design gambar/animasi di artikel yg bagus dan
+// bermanfaat buat artikel, pake worker ai yg nganggur aja“): Worker yang sama di akun Cloudflare yang menganggur (axto.dev),
+// dari secret PELUKIS_MITRA, hanya untuk gambar artikel dan selalu didahulukan untuk gambar. Alamat yang juga ada di
+// PENULIS_MITRA tidak dihitung dua kali (satu akun = satu jatah gratis).
+{
+  const sudah = new Set(AKUN.filter((a) => a.url).map((a) => a.url));
+  for (const [i, url] of (process.env.PELUKIS_MITRA || "").split(/[\s,]+/).map((u) => u.replace(/\/+$/, "")).filter((u) => /^https:\/\/[^\s/]+$/.test(u) && !sudah.has(u)).entries()) {
+    AKUN.push({ nama: `pelukis${i + 1}`, url, batas: BEBAS, nyata: 0, kini: 0, habis: false, mitra: true, pelukis: true });
+    sudah.add(url);
+  }
+}
 let tokenOidc = { nilai: "", sampai: 0 };
 async function oidc() {
   if (tokenOidc.nilai && Date.now() < tokenOidc.sampai) return tokenOidc.nilai;
@@ -119,14 +130,14 @@ async function neuronHariIni(a) {
 }
 const perkiraan = (model, masuk, keluar) => { const [i, o] = TARIF[model] ?? [60_000, 250_000]; return (masuk * i + keluar * o) / 1e6; };
 /** Teks hanya di akun baru; foto boleh di jatah gratis akun lama dulu (aturan 2 Des), lalu akun baru. */
-const urutFoto = (a) => (a.nama === "lama" ? 0 : a.mitra ? 1 : 2);
+const urutFoto = (a) => (a.pelukis ? 0 : a.nama === "lama" ? 1 : a.mitra ? 2 : 3);
 function akunBebas(butuh, jenis = "teks") {
   // teks: akun baru dan Penulis Mitra (akun lama hanya foto, aturan 2 Des); foto: akun lama dulu, lalu mitra, lalu akun baru.
-  const urut = jenis === "foto" ? [...AKUN].sort((p, r) => urutFoto(p) - urutFoto(r)) : AKUN.filter((a) => a.nama === "baru" || a.mitra).sort((p, r) => (r.mitra ? 1 : 0) - (p.mitra ? 1 : 0));
+  const urut = jenis === "foto" ? [...AKUN].sort((p, r) => urutFoto(p) - urutFoto(r)) : AKUN.filter((a) => (a.nama === "baru" || a.mitra) && !a.pelukis).sort((p, r) => (r.mitra ? 1 : 0) - (p.mitra ? 1 : 0));
   for (const a of urut) if (!a.habis && a.nyata + a.kini + butuh <= a.batas) return a;
   return null;
 }
-const sisaNeuron = (jenis = "teks") => (jenis === "foto" ? AKUN : AKUN.filter((a) => a.nama === "baru" || a.mitra)).reduce((n, a) => n + (a.habis ? 0 : Math.max(0, a.batas - a.nyata - a.kini)), 0);
+const sisaNeuron = (jenis = "teks") => (jenis === "foto" ? AKUN : AKUN.filter((a) => (a.nama === "baru" || a.mitra) && !a.pelukis)).reduce((n, a) => n + (a.habis ? 0 : Math.max(0, a.batas - a.nyata - a.kini)), 0);
 // buku neuron bersama (R2): pemakaian tercatat walau GraphQL terlambat, dan putaran berikutnya membacanya
 const kunciBuku = (d = hariIni()) => `mesin/neuron/${d}.json`;
 async function bacaBuku(d = hariIni()) {
@@ -374,7 +385,9 @@ async function terjemah(s, a, asli) {
 
 /** Foto artikel: dibuat sekali, disimpan di R2 (kunci per situs) + public/img untuk build di runner ini. */
 async function fotoArtikel(s, a, slug, judulEn, deskEn) {
-  const bytes = await foto(a, `Editorial magazine photograph illustrating an article titled "${judulEn}". ${deskEn} Realistic, natural light, sharp focus, rich detail, tasteful composition, no text, no letters, no words, no logos, no watermark.`);
+  // Gambar yang membantu pembaca: subjek utama artikel ditampilkan jelas (benda, tempat atau langkah yang dibahas),
+  // bukan suasana umum.
+  const bytes = await foto(a, `Editorial magazine photograph for an article titled "${judulEn}". ${deskEn} Show the article's main subject clearly and concretely, the way a helpful guide would picture it: the actual object, place or hands-on step the reader is learning about, in a real setting. Realistic, natural light, sharp focus, rich detail, clean uncluttered composition, no text, no letters, no words, no logos, no watermark.`);
   const berkas = `${slug}.webp`;
   await r2Put(kunciGambar(s.d, berkas), bytes, "image/webp");
   const pub = join(SITES, s.d, "public", "img");
@@ -587,7 +600,7 @@ async function putaranHarian(daftar, hitung) {
       await r2Put(kunciBuku(), JSON.stringify(b2), "application/json").catch(() => {});
     } catch (e) { hitung.gagal += 1; log(`  ✗ HARIAN ${s.d}: ${String(e.message).slice(0, 200)}`); }
     await segarkan();
-    if (AKUN.filter((x) => x.nama === "baru" || x.mitra).every((x) => x.habis4006 || x.habis)) { log("- akun baru dan Penulis Mitra: jatah gratis harian habis — berhenti, aktif lagi setelah 00.00 UTC"); return false; }
+    if (AKUN.filter((x) => (x.nama === "baru" || x.mitra) && !x.pelukis).every((x) => x.habis4006 || x.habis)) { log("- akun baru dan Penulis Mitra: jatah gratis harian habis — berhenti, aktif lagi setelah 00.00 UTC"); return false; }
   }
   return true;
 }
