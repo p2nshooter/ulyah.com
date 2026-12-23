@@ -68,8 +68,8 @@ const AKUN = [
   ["baru", process.env.AI_BARU_ACCOUNT_ID, process.env.AI_BARU_API_KEY, process.env.AI_BARU_EMAIL],
   ["lama", process.env.AI_LAMA_ACCOUNT_ID, process.env.AI_LAMA_API_KEY, process.env.AI_LAMA_EMAIL],
 ].filter((a) => a[1] && a[2] && a[3] && BATAS[a[0]] > 0).map(([nama, acc, key, email]) => ({ nama, acc, key, email, batas: BATAS[nama], nyata: 0, kini: 0, habis: false }));
-const BAHASA = { de: "German", es: "Spanish (Spain)", en: "English", fr: "French" };
-const LANJUT = { de: "Passend dazu", es: "También te puede interesar", en: "Keep reading", fr: "À lire aussi" };
+const BAHASA = { de: "German", es: "Spanish (Spain)", en: "English", fr: "French", id: "Indonesian (Bahasa Indonesia, natural and standard, addressing the reader as \"Anda\")" };
+const LANJUT = { de: "Passend dazu", es: "También te puede interesar", en: "Keep reading", fr: "À lire aussi", id: "Baca juga" };
 const MIN_KATA = (lang) => (lang === "de" ? 1350 : 1500);
 const LANTAI_EN = (lang) => (lang === "de" ? 0.95 : 0.85); // check.mjs: ≥ 90 % (de) / 78 % (es) — dengan cadangan
 const LARANGAN = /\d+(?:[.,]\d+)?\s?%|€|\$|£|laut (?:einer|neuer|aktueller) Studie|Studien (?:zeigen|belegen)|según (?:un|varios) estudios?|los estudios (?:demuestran|muestran)|studies (?:show|have shown)|according to (?:a|one) (?:study|survey)/i;

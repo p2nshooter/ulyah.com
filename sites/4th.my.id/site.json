@@ -1,0 +1,136 @@
+{
+  "domain": "4th.my.id",
+  "since": "2026-12-23",
+  "name": "LUNGSI",
+  "expansion": "Lungsin dan Pakan Wastra Nusantara",
+  "tagline": "Membaca motif, sejarah, dan cara merawat batik, tenun, songket, dan ikat",
+  "description": "LUNGSI adalah majalah wastra Nusantara: batik, tenun, songket, dan ikat dibahas dari motif dan maknanya, sejarah dan daerah asalnya, teknik pembuatannya, sampai cara mencuci, menyimpan, dan merawat kain agar awet diwariskan.",
+  "lang": "id",
+  "locale": "id-ID",
+  "ogLocale": "id_ID",
+  "trackId": "4th-my-id",
+  "worker": "4th-my-id",
+  "themeColor": "#1f2a4d",
+  "email": "redaksi@4th.my.id",
+  "author": "Redaksi LUNGSI",
+  "fonts": "https://fonts.googleapis.com/css2?family=Rozha+One&family=Rubik:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
+  "paths": {
+    "article": "/ulasan/",
+    "category": "/ragam/"
+  },
+  "categories": [
+    {
+      "slug": "batik",
+      "name": "Batik",
+      "icon": "canting",
+      "description": "Batik tulis, cap, dan kombinasi: canting dan malam, pewarna alam dan sintetis, batik pesisir dan pedalaman, serta cara mengenali batik asli dari tiruan bermotif batik."
+    },
+    {
+      "slug": "tenun-dan-ikat",
+      "name": "Tenun & Ikat",
+      "icon": "alat-tenun",
+      "description": "Tenun gedogan dan ATBM, ikat lungsi, ikat pakan, dan ikat ganda: dari Sumba, Flores, Toraja, Sintang, hingga gringsing Tenganan, dengan proses dari benang sampai kain."
+    },
+    {
+      "slug": "songket",
+      "name": "Songket",
+      "icon": "benang-emas",
+      "description": "Songket Palembang, Minangkabau, Sambas, Bali, dan Lombok: teknik pakan tambahan, benang emas dan perak, motif bunga dan pucuk rebung, serta tempatnya dalam upacara adat."
+    },
+    {
+      "slug": "membaca-motif",
+      "name": "Membaca Motif",
+      "icon": "kawung",
+      "description": "Kawung, parang, truntum, sidomukti, megamendung, tumpal, dan motif hewan di kain timur: cara membaca pola, simbol, dan aturan pemakaian yang menyertainya."
+    },
+    {
+      "slug": "sejarah-wastra",
+      "name": "Sejarah Wastra",
+      "icon": "lontar",
+      "description": "Jejak kain dalam perdagangan rempah, keraton, dan kehidupan sehari-hari: pengaruh India, Tiongkok, Arab, dan Eropa, hingga pengakuan UNESCO untuk batik Indonesia pada 2009."
+    },
+    {
+      "slug": "merawat-kain",
+      "name": "Merawat Kain",
+      "icon": "lipatan",
+      "description": "Mencuci batik dengan lerak, menjemur tanpa sinar matahari langsung, melipat dan menggulung, mencegah ngengat dan jamur, serta menyimpan kain pusaka agar tetap awet."
+    }
+  ],
+  "promo": {
+    "slug": "museum-axto",
+    "label": "✦ Museum AXTO"
+  },
+  "menu": [
+    { "label": "Tentang Kami", "href": "/tentang-kami/" },
+    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" },
+    { "label": "Kontak", "href": "/kontak/" }
+  ],
+  "legal": [
+    { "label": "Kebijakan Privasi", "href": "/kebijakan-privasi/" },
+    { "label": "Kebijakan Cookie", "href": "/kebijakan-cookie/" },
+    { "label": "Syarat dan Ketentuan", "href": "/syarat-dan-ketentuan/" },
+    { "label": "Disclaimer", "href": "/disclaimer/" },
+    { "label": "Pedoman Redaksi", "href": "/pedoman-redaksi/" }
+  ],
+  "draft": true,
+  "en": {
+    "since": "2026-12-23",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Warp and weft of Indonesian textiles",
+    "tagline": "Reading the motifs, history and care of batik, woven cloth, songket and ikat",
+    "description": "LUNGSI is a magazine about Indonesian textiles: batik, handwoven cloth, songket and ikat, explained through their motifs and meanings, their history and home regions, how they are made, and how to wash, store and care for cloth so it lasts for generations.",
+    "author": "LUNGSI editorial team",
+    "paths": {
+      "article": "/en/guides/",
+      "category": "/en/topics/"
+    },
+    "categories": {
+      "batik": {
+        "slug": "batik",
+        "name": "Batik",
+        "description": "Hand-drawn, stamped and combined batik: the canting and wax, natural and synthetic dyes, coastal and inland styles, and how to tell real batik from printed imitations."
+      },
+      "tenun-dan-ikat": {
+        "slug": "weaving-and-ikat",
+        "name": "Weaving & Ikat",
+        "description": "Backstrap and frame looms, warp ikat, weft ikat and double ikat: from Sumba, Flores, Toraja and Sintang to the gringsing of Tenganan, from thread to finished cloth."
+      },
+      "songket": {
+        "slug": "songket",
+        "name": "Songket",
+        "description": "Songket from Palembang, Minangkabau, Sambas, Bali and Lombok: supplementary weft, gold and silver thread, flower and bamboo-shoot motifs, and its place in ceremonies."
+      },
+      "membaca-motif": {
+        "slug": "reading-motifs",
+        "name": "Reading Motifs",
+        "description": "Kawung, parang, truntum, sidomukti, megamendung, tumpal and the animal motifs of eastern cloth: how to read patterns, symbols and the rules on who may wear them."
+      },
+      "sejarah-wastra": {
+        "slug": "textile-history",
+        "name": "Textile History",
+        "description": "Cloth in the spice trade, the royal courts and daily life: Indian, Chinese, Arab and European influences, up to UNESCO's recognition of Indonesian batik in 2009."
+      },
+      "merawat-kain": {
+        "slug": "caring-for-cloth",
+        "name": "Caring for Cloth",
+        "description": "Washing batik with soapnut, drying out of direct sun, folding and rolling, keeping moths and mould away, and storing heirloom cloth so it stays in good condition."
+      }
+    },
+    "promo": {
+      "label": "✦ AXTO Museum"
+    },
+    "menu": [
+      { "label": "About us", "href": "/tentang-kami/" },
+      { "label": "Editorial policy", "href": "/pedoman-redaksi/" },
+      { "label": "Contact", "href": "/kontak/" }
+    ],
+    "legal": [
+      { "label": "Privacy policy", "href": "/kebijakan-privasi/" },
+      { "label": "Cookie policy", "href": "/kebijakan-cookie/" },
+      { "label": "Terms and conditions", "href": "/syarat-dan-ketentuan/" },
+      { "label": "Disclaimer", "href": "/disclaimer/" },
+      { "label": "Editorial policy", "href": "/pedoman-redaksi/" }
+    ]
+  }
+}

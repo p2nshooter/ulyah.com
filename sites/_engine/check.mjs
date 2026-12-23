@@ -32,6 +32,8 @@ const REQUIRED_PAGES = {
   en: [["about"], ["contact"], ["privacy-policy", "privacy"], ["terms", "terms-of-use"], ["disclaimer"]],
   // Germany: Impressum (§ 5 DDG) and Datenschutzerklärung are mandatory.
   de: [["ueber-uns"], ["kontakt"], ["impressum"], ["datenschutz"], ["cookie-richtlinie"], ["nutzungsbedingungen"], ["haftungsausschluss"]],
+  // Indonesia (.my.id): Tentang, Kontak, Kebijakan Privasi (UU PDP 27/2022), Kebijakan Cookie, Syarat & Ketentuan, Disclaimer.
+  id: [["tentang-kami", "tentang"], ["kontak"], ["kebijakan-privasi"], ["kebijakan-cookie"], ["syarat-dan-ketentuan"], ["disclaimer"]],
 };
 
 export async function check(domain) {
@@ -115,7 +117,8 @@ export async function check(domain) {
         return "";
       }
     }));
-    ok(hosts.has("axto.io") && hosts.has("xaa.es"), "ecosystem page links axto.io and xaa.es");
+    // Owner, 22 Dec 2026: „situs axto ini induknya bukan axto.io ya tapi axto.my.id“ — either address of the museum counts.
+    ok((hosts.has("axto.io") || hosts.has("axto.my.id")) && hosts.has("xaa.es"), "ecosystem page links axto.my.id (or axto.io) and xaa.es");
     ok(site.promo.label.startsWith("✦"), `ecosystem menu label starts with ✦ ("${site.promo.label}")`);
     const shingles = (t) => {
       const w = t.toLowerCase().replace(/^---[\s\S]*?---/, "").replace(/https?:\/\/\S+/g, "").split(/[^\p{L}\p{N}]+/u).filter(Boolean);
@@ -264,7 +267,7 @@ export async function check(domain) {
     for (const file of html.filter((f) => f.slice(out.length).startsWith("/en/"))) {
       for (const hit of leftovers(readFileSync(file, "utf8"), site.lang, english.ui.keep || [])) foreign.push(`${file.slice(out.length)}: …${hit}…`);
     }
-    ok(foreign.length === 0, `English edition: no ${site.lang === "de" ? "German" : "Spanish"} words left in menus, labels and footers`, [...new Set(foreign)].slice(0, 8).join("\n        "));
+    ok(foreign.length === 0, `English edition: no ${{ de: "German", es: "Spanish", fr: "French", id: "Indonesian" }[site.lang] || site.lang} words left in menus, labels and footers`, [...new Set(foreign)].slice(0, 8).join("\n        "));
     const noAlt = [...articles, ...english.articles].filter((a) => {
       const s = pageOf(a);
       return !s.includes(`hreflang="${site.lang}"`) || !s.includes('hreflang="en"') || !s.includes('hreflang="x-default"');

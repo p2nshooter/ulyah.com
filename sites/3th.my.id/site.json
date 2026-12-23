@@ -1,0 +1,184 @@
+{
+  "domain": "3th.my.id",
+  "since": "2026-12-23",
+  "name": "Tapak Lawas",
+  "expansion": "Jejak arsitektur dan bangunan bersejarah Nusantara dan dunia",
+  "tagline": "Masjid kuno, candi, rumah adat, dan kota tua: membaca sejarah lewat atap, dinding, dan tata ruangnya",
+  "description": "Tapak Lawas mengulas arsitektur dan bangunan bersejarah: masjid kuno, candi dan situs purbakala, rumah adat Nusantara, kawasan kota tua, warisan arsitektur dunia, serta istilah dan cara membaca bangunan agar setiap kunjungan terasa lebih bermakna.",
+  "lang": "id",
+  "locale": "id-ID",
+  "ogLocale": "id_ID",
+  "trackId": "3th-my-id",
+  "worker": "3th-my-id",
+  "themeColor": "#13365c",
+  "email": "redaksi@3th.my.id",
+  "author": "Redaksi Tapak Lawas",
+  "fonts": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Gelasio:ital,wght@0,400;0,500;0,600;1,400&display=swap",
+  "paths": {
+    "article": "/ulasan/",
+    "category": "/kawasan/"
+  },
+  "categories": [
+    {
+      "slug": "masjid-bersejarah",
+      "name": "Masjid Bersejarah",
+      "icon": "kubah",
+      "description": "Masjid kuno beratap tumpang, menara, dan serambi: sejarah, ciri arsitektur, serta perubahan bentuk masjid di Nusantara dan di berbagai penjuru dunia Islam."
+    },
+    {
+      "slug": "candi-dan-situs",
+      "name": "Candi & Situs Purbakala",
+      "icon": "stupa",
+      "description": "Borobudur, Prambanan, candi-candi Jawa Timur, dan situs lainnya: cara candi dibangun, makna relief yang dipahatkan, dan upaya pelestariannya hingga kini."
+    },
+    {
+      "slug": "rumah-adat",
+      "name": "Rumah Adat",
+      "icon": "atap",
+      "description": "Joglo, rumah gadang, tongkonan, honai, dan rumah panggung lain: bentuk, bahan, dan kearifan membangun yang menyesuaikan diri dengan iklim serta budaya setempat."
+    },
+    {
+      "slug": "kota-tua",
+      "name": "Kota Tua & Bangunan Kolonial",
+      "icon": "gedung",
+      "description": "Kawasan kota lama, gedung kolonial, stasiun, dan pasar bersejarah: kisah kota-kota Indonesia yang dapat dibaca dari fasad bangunan dan tata jalannya."
+    },
+    {
+      "slug": "arsitektur-dunia",
+      "name": "Arsitektur Dunia",
+      "icon": "lengkung",
+      "description": "Bangunan bersejarah di berbagai benua, dari kuil kuno, katedral, dan istana hingga karya-karya modern yang kini dilindungi sebagai warisan dunia."
+    },
+    {
+      "slug": "membaca-bangunan",
+      "name": "Membaca Bangunan",
+      "icon": "penggaris",
+      "description": "Istilah arsitektur, struktur, ornamen, dan gaya: bekal sederhana agar kunjungan ke bangunan bersejarah terasa lebih bermakna dan tidak sekadar berfoto."
+    }
+  ],
+  "promo": {
+    "slug": "museum-axto",
+    "label": "✦ Museum AXTO"
+  },
+  "menu": [
+    {
+      "label": "Tentang Kami",
+      "href": "/tentang-kami/"
+    },
+    {
+      "label": "Pedoman Redaksi",
+      "href": "/pedoman-redaksi/"
+    },
+    {
+      "label": "Kontak",
+      "href": "/kontak/"
+    }
+  ],
+  "legal": [
+    {
+      "label": "Kebijakan Privasi",
+      "href": "/kebijakan-privasi/"
+    },
+    {
+      "label": "Kebijakan Cookie",
+      "href": "/kebijakan-cookie/"
+    },
+    {
+      "label": "Syarat dan Ketentuan",
+      "href": "/syarat-dan-ketentuan/"
+    },
+    {
+      "label": "Disclaimer",
+      "href": "/disclaimer/"
+    },
+    {
+      "label": "Pedoman Redaksi",
+      "href": "/pedoman-redaksi/"
+    }
+  ],
+  "draft": true,
+  "en": {
+    "since": "2026-12-23",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Traces of historic architecture and buildings in Indonesia and the world",
+    "tagline": "Old mosques, temples, traditional houses and old towns: reading history through roofs, walls and floor plans",
+    "description": "Tapak Lawas looks at architecture and historic buildings: old mosques, temples and ancient sites, the traditional houses of the archipelago, old town quarters, world architectural heritage, and the terms that help you read a building so every visit means more.",
+    "author": "Tapak Lawas editorial team",
+    "paths": {
+      "article": "/en/features/",
+      "category": "/en/sections/"
+    },
+    "categories": {
+      "masjid-bersejarah": {
+        "slug": "historic-mosques",
+        "name": "Historic Mosques",
+        "description": "Old mosques with tiered roofs, minarets and verandas: their history, architectural features and how the form of the mosque changed in Indonesia and across the Islamic world."
+      },
+      "candi-dan-situs": {
+        "slug": "temples-and-sites",
+        "name": "Temples & Ancient Sites",
+        "description": "Borobudur, Prambanan, the temples of East Java and other sites: how the temples were built, what their carved reliefs mean and how they are preserved today."
+      },
+      "rumah-adat": {
+        "slug": "traditional-houses",
+        "name": "Traditional Houses",
+        "description": "Joglo, rumah gadang, tongkonan, honai and other houses on stilts: their forms, materials and the building wisdom that adapts to the local climate and culture."
+      },
+      "kota-tua": {
+        "slug": "old-towns",
+        "name": "Old Towns & Colonial Buildings",
+        "description": "Old town quarters, colonial buildings, stations and historic markets: the stories of Indonesian cities that can be read from their facades and street plans."
+      },
+      "arsitektur-dunia": {
+        "slug": "world-architecture",
+        "name": "World Architecture",
+        "description": "Historic buildings on every continent, from ancient temples, cathedrals and palaces to modern works that are now protected as world heritage."
+      },
+      "membaca-bangunan": {
+        "slug": "reading-buildings",
+        "name": "Reading Buildings",
+        "description": "Architectural terms, structure, ornament and style: a simple toolkit that makes a visit to a historic building more meaningful than just taking photos."
+      }
+    },
+    "promo": {
+      "label": "✦ AXTO Museum"
+    },
+    "menu": [
+      {
+        "label": "About us",
+        "href": "/tentang-kami/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/pedoman-redaksi/"
+      },
+      {
+        "label": "Contact",
+        "href": "/kontak/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Privacy Policy",
+        "href": "/kebijakan-privasi/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/kebijakan-cookie/"
+      },
+      {
+        "label": "Terms and Conditions",
+        "href": "/syarat-dan-ketentuan/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/disclaimer/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/pedoman-redaksi/"
+      }
+    ]
+  }
+}

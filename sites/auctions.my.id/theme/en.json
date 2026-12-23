@@ -1,0 +1,82 @@
+{
+  "strings": {
+    "Lewati ke konten": "Skip to content",
+    "Beranda": "Home",
+    "Navigasi utama": "Main navigation",
+    "Buka navigasi": "Open navigation",
+    "Jelajahi": "Browse",
+    "Rak koleksi": "Collection shelves",
+    "Seputar KOLEKTA": "About KOLEKTA",
+    "Remah roti": "Breadcrumb",
+    "Katalog untuk para pencinta benda lama": "A catalogue for lovers of old things",
+    "Setiap benda menyimpan cerita. Kami membantu Anda membacanya.": "Every object holds a story. We help you read it.",
+    "Buka katalog": "Open the catalogue",
+    "Tentang redaksi": "About the editors",
+    "Enam rak pembahasan": "Six shelves of topics",
+    "Pilih rak yang ingin Anda telusuri": "Choose the shelf you want to explore",
+    "Katalog terbaru": "Latest in the catalogue",
+    "Ulasan yang baru masuk lemari": "Notes just added to the cabinet",
+    "Artikel pertama sedang disiapkan redaksi.": "The editors are preparing the first articles.",
+    "Setiap ulasan kami tulis dan periksa dengan teliti, jadi katalog ini akan terisi bertahap. Sementara itu, Anda dapat membaca cara kerja kami di halaman Pedoman Redaksi.": "We write and check every note with care, so this catalogue will fill up step by step. Meanwhile, you can read how we work on our Editorial Guidelines page.",
+    "Rak ini masih kosong.": "This shelf is still empty.",
+    "Ulasan untuk topik ini sedang ditulis dan akan dipajang di sini begitu terbit.": "Notes on this topic are being written and will be displayed here as soon as they are published.",
+    "Catatan kolektor": "A collector's note",
+    "Lima hal yang perlu diperiksa sebelum menawar": "Five things to check before you bid",
+    "Kondisi": "Condition",
+    "Lihat benda secara langsung atau minta foto detail: retak, tambalan, bagian yang diganti, dan bekas perbaikan.": "See the object in person or ask for detailed photos: cracks, repairs, replaced parts and signs of restoration.",
+    "Asal-usul": "Provenance",
+    "Tanyakan riwayat kepemilikan dan dokumen pendukungnya. Benda tanpa cerita yang dapat diperiksa patut dicermati lebih hati-hati.": "Ask about the ownership history and supporting documents. An object with no story that can be checked deserves a closer look.",
+    "Biaya tambahan": "Extra costs",
+    "Harga palu belum tentu harga akhir. Periksa premi pembeli, pajak, biaya pengiriman, dan biaya administrasi.": "The hammer price is not always the final price. Check the buyer's premium, taxes, shipping and administration fees.",
+    "Syarat lelang": "Auction terms",
+    "Baca aturan penyelenggara: uang jaminan, batas waktu pelunasan, dan apakah benda dijual apa adanya.": "Read the organiser's rules: the deposit, the payment deadline and whether objects are sold as seen.",
+    "Batas pribadi": "Your own limit",
+    "Tentukan harga tertinggi sebelum lelang dimulai dan patuhi, agar suasana ruang lelang tidak mengambil keputusan untuk Anda.": "Set your highest price before the auction starts and stick to it, so the atmosphere in the room does not decide for you.",
+    "Lemari lengkap": "The complete cabinet",
+    "Semua ulasan, rak demi rak": "Every note, shelf by shelf",
+    "Kartu katalog": "Catalogue card",
+    "Rak": "Shelf",
+    "Terbit": "Published",
+    "Diperbarui": "Updated",
+    "Waktu baca": "Reading time",
+    "Penulis": "Author",
+    "Daftar isi": "Contents",
+    "Terakhir ditinjau": "Last reviewed",
+    "Catatan redaksi.": "Editor's note.",
+    "KOLEKTA menyajikan informasi umum tentang benda koleksi dan lelang. Tulisan ini bukan penilaian harga, bukan sertifikat keaslian, dan bukan nasihat investasi. Untuk benda bernilai tinggi, mintalah pendapat penilai atau ahli yang berwenang dan bacalah syarat lelang secara lengkap.": "KOLEKTA provides general information about collectable objects and auctions. This note is not a valuation, not a certificate of authenticity and not investment advice. For valuable objects, ask an authorised appraiser or expert and read the auction terms in full.",
+    "Dari lemari yang sama": "From the same cabinet",
+    "Ulasan lain yang layak dibaca": "Other notes worth reading",
+    "panduan kolektor": "a collector's guide",
+    "Halaman tidak ditemukan": "Page not found",
+    "Lot ini sudah tidak ada di lemari": "This lot is no longer in the cabinet",
+    "Halaman yang Anda cari tidak tersedia atau sudah dipindahkan. Silakan telusuri salah satu rak berikut:": "The page you are looking for is not available or has moved. Please browse one of these shelves:",
+    "Halaman yang Anda cari tidak ada di KOLEKTA.": "The page you were looking for is not on KOLEKTA.",
+    "Informasi umum tentang benda koleksi dan lelang, bukan nasihat profesional, penilaian harga, atau nasihat investasi.": "General information about collectables and auctions, not professional advice, a valuation or investment advice."
+  },
+  "patterns": [
+    [
+      "(?<![\\p{L}\\p{N}])1 menit baca(?![\\p{L}])",
+      "1 min read"
+    ],
+    [
+      "(\\d+) menit baca(?![\\p{L}])",
+      "$1 min read"
+    ],
+    [
+      "(?<![\\p{L}\\p{N}])1 menit(?![\\p{L}])",
+      "1 min"
+    ],
+    [
+      "(\\d+) menit(?![\\p{L}])",
+      "$1 min"
+    ],
+    [
+      "(?<![\\p{L}\\p{N}])1 ulasan(?![\\p{L}])",
+      "1 note"
+    ],
+    [
+      "(\\d+) ulasan(?![\\p{L}])",
+      "$1 notes"
+    ]
+  ]
+}

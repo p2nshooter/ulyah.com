@@ -3,7 +3,7 @@
  * bergulir random misal 5-10 NFT random bergulir semua stock NFT exclusive, promosikan di seluruh website artikel").
  *
  * Every page view draws 5–10 works at random from the whole exclusive stock (five collections × 10,000) and lets them
- * glide past; each opens its own page on axto.io. The images (axto.io's own animated SVG, cached for a year) are only
+ * glide past; each opens its own page on axto.my.id (the museum's main address since 22 Dec 2026; axto.io mirrors it). The images (axto.io's own animated SVG, cached for a year) are only
  * requested once the band comes near the screen, the glide stops while the band is off screen, on hover and on
  * keyboard focus, and with prefers-reduced-motion the row simply scrolls by hand.
  */
@@ -47,7 +47,7 @@
   function tile(p, copy) {
     var a = document.createElement("a");
     a.className = "eco-nft";
-    a.href = "https://axto.io/" + lang + "/nft/" + p.c + "/" + p.id;
+    a.href = "https://axto.my.id/" + lang + "/nft/" + p.c + "/" + p.id;
     a.target = "_blank";
     a.rel = "noopener";
     var name = (labels[p.c] || "AXTO") + " #" + p.id;
@@ -62,7 +62,7 @@
     img.height = 160;
     img.alt = copy ? "" : name;
     img.decoding = "async";
-    pending.push({ img: img, url: "https://axto.io/img/" + p.c + "/" + p.id + ".svg?v=9" });
+    pending.push({ img: img, url: "https://axto.my.id/img/" + p.c + "/" + p.id + ".svg?v=9" });
     var cap = document.createElement("span");
     cap.className = "eco-nft__cap";
     cap.textContent = name;

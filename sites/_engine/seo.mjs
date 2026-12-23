@@ -17,7 +17,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const OWN = /(^|\.)(axto\.io|xaa\.es|ulyah\.com|1fr\.fr|tilawa\.de|xad\.es|axto\.us|axto\.dev|jai\.lat|lie\.skin|oldco\.in|profity\.in)$/;
+const OWN = /(^|\.)(axto\.io|axto\.my\.id|xaa\.es|ulyah\.com|1fr\.fr|tilawa\.de|xad\.es|axto\.us|axto\.dev|jai\.lat|lie\.skin|oldco\.in|profity\.in)$/;
 const STOP = new Set("the and for with from your that this what how why who are was were into onto over under about your our you der die das und mit von für den dem des ein eine einer zur zum wie was warum les des une pour avec dans sur que qui los las del una para con por como que qué cómo dan yang untuk dengan dari pada ini itu cara".split(" "));
 
 export function auditSite(domain) {

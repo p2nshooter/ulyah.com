@@ -1,0 +1,184 @@
+{
+  "domain": "1th.my.id",
+  "since": "2026-12-23",
+  "name": "Kanvastara",
+  "expansion": "Kanvas Nusantara dan dunia: membaca sejarah seni lukis",
+  "tagline": "Sejarah seni lukis dunia dan Indonesia, dari dinding gua sampai galeri modern, ditulis agar enak dibaca",
+  "description": "Kanvastara adalah ruang baca tentang sejarah seni lukis: aliran dari Renaisans sampai Abstrak, pelukis dunia dan maestro Indonesia, teknik serta bahan, dan cara membaca lukisan dengan lebih teliti saat berkunjung ke museum.",
+  "lang": "id",
+  "locale": "id-ID",
+  "ogLocale": "id_ID",
+  "trackId": "1th-my-id",
+  "worker": "1th-my-id",
+  "themeColor": "#1b1917",
+  "email": "redaksi@1th.my.id",
+  "author": "Redaksi Kanvastara",
+  "fonts": "https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&family=Lexend:wght@300;400;500;600&display=swap",
+  "paths": {
+    "article": "/bacaan/",
+    "category": "/ruang/"
+  },
+  "categories": [
+    {
+      "slug": "aliran-seni-lukis",
+      "name": "Aliran & Gaya",
+      "icon": "kuas",
+      "description": "Renaisans, Barok, Romantisme, Impresionisme, Kubisme hingga Abstrak: ciri setiap aliran, latar zamannya, dan cara mengenalinya ketika berdiri di depan kanvas."
+    },
+    {
+      "slug": "pelukis-dunia",
+      "name": "Pelukis Dunia",
+      "icon": "bingkai",
+      "description": "Riwayat para pelukis yang mengubah arah seni rupa dunia, karya-karya terpenting mereka, dan alasan nama mereka masih dibicarakan hingga sekarang."
+    },
+    {
+      "slug": "seni-lukis-indonesia",
+      "name": "Seni Lukis Indonesia",
+      "icon": "gunung",
+      "description": "Dari Raden Saleh, Mooi Indië, dan PERSAGI hingga sanggar-sanggar Yogyakarta dan seni lukis Bali: perjalanan panjang seni lukis di Nusantara."
+    },
+    {
+      "slug": "membaca-lukisan",
+      "name": "Membaca Lukisan",
+      "icon": "mata",
+      "description": "Komposisi, warna, simbol, dan konteks: panduan langkah demi langkah untuk memahami sebuah lukisan, baik ketika berada di museum maupun di depan layar."
+    },
+    {
+      "slug": "teknik-dan-bahan",
+      "name": "Teknik & Bahan",
+      "icon": "palet",
+      "description": "Fresko, tempera, cat minyak, cat air, dan akrilik: bagaimana bahan dan teknik melukis berkembang, serta pengaruhnya pada tampilan sebuah karya."
+    },
+    {
+      "slug": "museum-dan-koleksi",
+      "name": "Museum & Koleksi",
+      "icon": "pilar",
+      "description": "Museum dan galeri yang menyimpan lukisan penting, cara berkunjung yang menyenangkan, serta kisah perawatan dan restorasi karya lukis dari masa ke masa."
+    }
+  ],
+  "promo": {
+    "slug": "museum-axto",
+    "label": "✦ Museum AXTO"
+  },
+  "menu": [
+    {
+      "label": "Tentang Kami",
+      "href": "/tentang-kami/"
+    },
+    {
+      "label": "Pedoman Redaksi",
+      "href": "/pedoman-redaksi/"
+    },
+    {
+      "label": "Kontak",
+      "href": "/kontak/"
+    }
+  ],
+  "legal": [
+    {
+      "label": "Kebijakan Privasi",
+      "href": "/kebijakan-privasi/"
+    },
+    {
+      "label": "Kebijakan Cookie",
+      "href": "/kebijakan-cookie/"
+    },
+    {
+      "label": "Syarat dan Ketentuan",
+      "href": "/syarat-dan-ketentuan/"
+    },
+    {
+      "label": "Disclaimer",
+      "href": "/disclaimer/"
+    },
+    {
+      "label": "Pedoman Redaksi",
+      "href": "/pedoman-redaksi/"
+    }
+  ],
+  "draft": true,
+  "en": {
+    "since": "2026-12-23",
+    "locale": "en-GB",
+    "ogLocale": "en_GB",
+    "expansion": "Canvases of the archipelago and the world: reading the history of painting",
+    "tagline": "The history of painting in the world and in Indonesia, from cave walls to modern galleries, written to be a pleasure to read",
+    "description": "Kanvastara is a reading room about the history of painting: movements from the Renaissance to Abstraction, world painters and Indonesian masters, techniques and materials, and how to look at a painting more carefully on your next museum visit.",
+    "author": "Kanvastara editorial team",
+    "paths": {
+      "article": "/en/readings/",
+      "category": "/en/rooms/"
+    },
+    "categories": {
+      "aliran-seni-lukis": {
+        "slug": "movements-and-styles",
+        "name": "Movements & Styles",
+        "description": "Renaissance, Baroque, Romanticism, Impressionism, Cubism and Abstraction: the marks of each movement, its historical setting and how to recognise it in front of a canvas."
+      },
+      "pelukis-dunia": {
+        "slug": "painters-of-the-world",
+        "name": "Painters of the World",
+        "description": "The lives of the painters who changed the course of world art, their most important works and why their names are still discussed today."
+      },
+      "seni-lukis-indonesia": {
+        "slug": "indonesian-painting",
+        "name": "Indonesian Painting",
+        "description": "From Raden Saleh, Mooi Indië and PERSAGI to the studios of Yogyakarta and Balinese painting: the long journey of painting in the archipelago."
+      },
+      "membaca-lukisan": {
+        "slug": "reading-a-painting",
+        "name": "Reading a Painting",
+        "description": "Composition, colour, symbols and context: a step-by-step guide to understanding a painting, whether you are standing in a museum or looking at a screen."
+      },
+      "teknik-dan-bahan": {
+        "slug": "techniques-and-materials",
+        "name": "Techniques & Materials",
+        "description": "Fresco, tempera, oil, watercolour and acrylic: how painting materials and techniques developed, and how they shape the way a work looks."
+      },
+      "museum-dan-koleksi": {
+        "slug": "museums-and-collections",
+        "name": "Museums & Collections",
+        "description": "The museums and galleries that hold important paintings, how to enjoy a visit, and the stories of how paintings are cared for and restored over time."
+      }
+    },
+    "promo": {
+      "label": "✦ AXTO Museum"
+    },
+    "menu": [
+      {
+        "label": "About us",
+        "href": "/tentang-kami/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/pedoman-redaksi/"
+      },
+      {
+        "label": "Contact",
+        "href": "/kontak/"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Privacy Policy",
+        "href": "/kebijakan-privasi/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/kebijakan-cookie/"
+      },
+      {
+        "label": "Terms and Conditions",
+        "href": "/syarat-dan-ketentuan/"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/disclaimer/"
+      },
+      {
+        "label": "Editorial policy",
+        "href": "/pedoman-redaksi/"
+      }
+    ]
+  }
+}
