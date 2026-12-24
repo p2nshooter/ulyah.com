@@ -33,7 +33,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
-import { dirname, join } from "node:path";
+import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { r2Get, r2Put, kunciArtikel, kunciGambar } from "./r2-gambar.mjs";
 import { ambilBerkasKolam, muatKolam, buatPemutar } from "./kolam-ai.mjs";
@@ -387,7 +387,10 @@ async function terjemah(s, a, asli) {
 async function fotoArtikel(s, a, slug, judulEn, deskEn) {
   // Gambar yang membantu pembaca: subjek utama artikel ditampilkan jelas (benda, tempat atau langkah yang dibahas),
   // bukan suasana umum.
-  const bytes = await foto(a, `Editorial magazine photograph for an article titled "${judulEn}". ${deskEn} Show the article's main subject clearly and concretely, the way a helpful guide would picture it: the actual object, place or hands-on step the reader is learning about, in a real setting. Realistic, natural light, sharp focus, rich detail, clean uncluttered composition, no text, no letters, no words, no logos, no watermark.`);
+  const bytes = await foto(a, s.site.photoStyle === "nft"
+    // Pemilik, 24 Des 2026: „setiap artikel bikin fotonya2 bikin seperti foto NFT jgn foto anak2“
+    ? `A premium one-of-a-kind digital collectible artwork, in the style of gallery-quality 1/1 NFT art, illustrating an article titled "${judulEn}". ${deskEn} Show the article's subject as a striking stylised scene or object: bold composition, luminous colour, intricate detail, rich texture, elegant lighting. No people, no children, no faces, no text, no letters, no numbers, no logos, no watermark.`
+    : `Editorial magazine photograph for an article titled "${judulEn}". ${deskEn} Show the article's main subject clearly and concretely, the way a helpful guide would picture it: the actual object, place or hands-on step the reader is learning about, in a real setting. Realistic, natural light, sharp focus, rich detail, clean uncluttered composition, no text, no letters, no words, no logos, no watermark.`);
   const berkas = `${slug}.webp`;
   await r2Put(kunciGambar(s.d, berkas), bytes, "image/webp");
   const pub = join(SITES, s.d, "public", "img");
@@ -403,9 +406,11 @@ function git(...args) { return execFileSync("git", args, { stdio: "pipe" }).toSt
 function kirim(alasan) {
   if (ARG.has("--uji") || !antreKirim.size) return;
   const daftar = [...antreKirim];
+  // jalur relatif dari akar repo: sites/<d> di ulyah.com, artikel/<d> di repo lain yang memakai mesin ini (th)
+  const isi = daftar.map((d) => relative(process.cwd(), join(SITES, d, "content")));
   try {
-    git("add", ...daftar.map((d) => `sites/${d}/content`));
-    if (!git("status", "--porcelain", ...daftar.map((d) => `sites/${d}/content`)).trim()) { antreKirim = new Set(); return; }
+    git("add", ...isi);
+    if (!git("status", "--porcelain", ...isi).trim()) { antreKirim = new Set(); return; }
     git("-c", "user.name=axto-mesin-artikel", "-c", "user.email=mesin-artikel@users.noreply.github.com", "commit", "-qm", `Mesin artikel: ${alasan} (${daftar.join(", ")})`);
     let ok = false;
     for (let i = 1; i <= 8 && !ok; i += 1) {
@@ -417,7 +422,7 @@ function kirim(alasan) {
     if (!ok) { log(`  ! kirim gagal — dicoba lagi pada kiriman berikutnya`); return; }
     log(`  → terkirim ke main: ${alasan}`);
     antreKirim = new Set(); sejakKirim = Date.now();
-    try { execFileSync("gh", ["workflow", "run", "deploy-sites.yml", "--ref", "main", "-f", `sites=${daftar.join(",")}`], { stdio: "pipe" }); log(`  → deploy dipicu: ${daftar.join(", ")}`); } catch (e) { log(`  ! deploy tidak terpicu: ${String(e.stderr ?? e.message).slice(0, 160)}`); }
+    try { execFileSync("gh", ["workflow", "run", process.env.DEPLOY_WORKFLOW || "deploy-sites.yml", "--ref", "main", "-f", `sites=${daftar.join(",")}`], { stdio: "pipe" }); log(`  → deploy dipicu: ${daftar.join(", ")}`); } catch (e) { log(`  ! deploy tidak terpicu: ${String(e.stderr ?? e.message).slice(0, 160)}`); }
   } catch (e) { log(`  ! kirim: ${String(e.stderr ?? e.message).slice(0, 200)}`); }
 }
 const mungkinKirim = (n) => { if (n % KIRIM_TIAP === 0 || Date.now() - sejakKirim > 12 * 60_000) kirim(`${n} perubahan`); };
@@ -613,7 +618,7 @@ async function putaranHarian(daftar, hitung) {
 // setelah semua situs mendapat artikel harian. Catatan nilai di R2 (`mesin/manfaat/nilai.json`), tanpa D1.
 const KUNCI_NILAI = "mesin/manfaat/nilai.json";
 const MODEL_NILAI = "@cf/meta/llama-3.1-8b-instruct-fast";
-const MAKS_NILAI = Number(process.env.MAKS_NILAI || 60);
+const MAKS_NILAI = Number(process.env.MAKS_NILAI || 30);
 const MAKS_GANTI = Number(process.env.MAKS_GANTI || 3);
 const AMBANG_GANTI = 2;
 async function bacaNilai() {
@@ -739,8 +744,10 @@ async function jalan() {
   const daftar = situs().filter((s) => !HANYA.length || HANYA.includes(s.d));
   const hitung = { baru: 0, en: 0, foto: 0, gagal: 0, harian: 0 };
   if (HARIAN) {
+    // audit dulu, sedikit (MAKS_NILAI per putaran, ±20 neuron per artikel): kalau menunggu sisa jatah sesudah artikel
+    // harian, jatahnya selalu sudah habis dan audit tidak pernah jalan (23–24 Des 2026)
+    if (process.env.AUDIT_MANFAAT !== "0") await nilaiManfaat(daftar, hitung);
     const lanjut = await putaranHarian(daftar, hitung);
-    if (process.env.AUDIT_MANFAAT !== "0") await nilaiManfaat(daftar, hitung); // kolam gratis dulu: jalan walau jatah habis
     if (!lanjut) return selesai(hitung);
     if (process.env.AUDIT_MANFAAT !== "0") await gantiLemah(daftar, hitung);
   }
