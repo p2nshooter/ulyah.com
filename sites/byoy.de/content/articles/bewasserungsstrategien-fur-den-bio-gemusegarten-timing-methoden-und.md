@@ -3,7 +3,7 @@ title: "Bewässerungsstrategien für den Bio-Gemüsegarten: Timing, Methoden und
 description: "Meistere die Kunst der ökologischen Bewässerung: Erfahre, wie du die ideale Bodenfeuchtigkeit hältst, das richtige Werkzeug wählst und Mulchen zur Wassereinsparung nutzt."
 category: gemuesegarten
 date: 2026-12-21
-sources:
+bacaan:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Bayerische Gartenakademie: Infoschrift Mischkulturen im Gemüsegarten | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/247859/index.php
   - Umweltbundesamt: Pflanzenschutz im Gemüsegarten | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/pflanzenschutz-im-gemuesegarten

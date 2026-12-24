@@ -3,7 +3,7 @@ title: "Piedras talladas a mano: tallas escultóricas, facetas cóncavas y forma
 description: "Descubre el arte de las tallas únicas, cómo se crean, qué gemas las soportan y cómo valorar estas joyas de diseño exclusivo"
 category: arte-tallado-y-artesania
 date: 2026-12-01
-sources:
+bacaan:
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
   - GIA 4Cs: Understanding the 4Cs of diamond quality | https://4cs.gia.edu/en-us/4cs-of-diamond-quality/

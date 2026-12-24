@@ -256,6 +256,8 @@ function situs() {
     return { d, site, dir, enDir, dwi, artikel: bacaDir(dir), en: dwi ? bacaDir(enDir) : [] };
   });
 }
+/** Semua tautan luar yang dicatat sebuah artikel (sources yang diperiksa manusia + bacaan lanjutan). */
+const tautan = (d) => ["sources", "bacaan"].flatMap((k) => (Array.isArray(d[k]) ? d[k] : []));
 const slugify = (s) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").split("-").slice(0, 8).join("-");
 function jsonDari(teks) {
   const bersih = String(teks ?? "").replace(/<think>[\s\S]*?<\/think>/gi, "").replace(/```(?:json)?/gi, "");
@@ -338,14 +340,15 @@ async function satuArtikel(s, a) {
   if (teman.length) body += `\n\n**${LANJUT[lang] ?? "Keep reading"}:** ${teman.map((x) => `[${x.data.title}](${s.site.paths?.article ?? "/"}${x.slug}/)`).join(" · ")}`;
   const n = kata(body);
   if (n < MIN_KATA(lang)) throw new Error(`terlalu pendek (${n} kata)`);
-  // sumber nyata dari artikel situs ini (kategori sama dulu) — mesin tidak mengarang URL
+  // Tautan dari artikel lain di situs ini (kategori sama dulu) — mesin tidak mengarang URL. Penulis AI TIDAK membacanya,
+  // jadi disimpan sebagai "bacaan" (bacaan lanjutan), bukan "sources": pembaca tidak boleh dikira artikel ini bersumber darinya.
   const hit = new Map();
-  for (const x of s.artikel) for (const src of Array.isArray(x.data.sources) ? x.data.sources : []) hit.set(src, (hit.get(src) ?? 0) + (x.data.category === kat ? 10 : 1));
+  for (const x of s.artikel) for (const src of tautan(x.data)) hit.set(src, (hit.get(src) ?? 0) + (x.data.category === kat ? 10 : 1));
   const sumber = [...hit.entries()].sort((p, r) => r[1] - p[1]).slice(0, 3).map(([src]) => src);
   let slug = slugify(rencana.title);
   const ada = new Set(s.artikel.map((x) => x.slug));
   for (let i = 2; ada.has(slug); i += 1) slug = `${slugify(rencana.title)}-${i}`;
-  const md = `---\ntitle: ${q(rencana.title)}\ndescription: ${q(rencana.description ?? "")}\ncategory: ${kat}\ndate: ${hariIni()}\n${sumber.length ? `sources:\n${sumber.map((x) => `  - ${x}`).join("\n")}\n` : ""}---\n${body.trim()}\n`;
+  const md = `---\ntitle: ${q(rencana.title)}\ndescription: ${q(rencana.description ?? "")}\ncategory: ${kat}\ndate: ${hariIni()}\n${sumber.length ? `bacaan:\n${sumber.map((x) => `  - ${x}`).join("\n")}\n` : ""}---\n${body.trim()}\n`;
   return { slug, md, kata: n, judul: rencana.title, deskripsi: rencana.description ?? "", body: body.trim() };
 }
 
@@ -552,8 +555,10 @@ async function artikelHarian(s, a, af, uji = false, ulang = null) {
     if (kata(asli.body) < nEn * lantai) throw new Error(`terjemahan ${s.site.lang} terlalu pendek (${kata(asli.body)}/${nEn} kata)`);
   }
   const sumberHit = new Map();
-  for (const x of s.artikel) for (const src of Array.isArray(x.data.sources) ? x.data.sources : []) sumberHit.set(src, (sumberHit.get(src) ?? 0) + (x.data.category === kat ? 10 : 1));
-  const sumber = [...sumberHit.entries()].sort((p, r) => r[1] - p[1]).slice(0, 3).map(([src]) => src);
+  for (const x of s.artikel) for (const src of tautan(x.data)) sumberHit.set(src, (sumberHit.get(src) ?? 0) + (x.data.category === kat ? 10 : 1));
+  // tulis ulang: tautan milik artikel itu sendiri dipertahankan (naskah barunya juga tidak membacanya → tetap "bacaan")
+  const milik = ulang ? tautan(ulang.x.data) : [];
+  const sumber = milik.length ? milik : [...sumberHit.entries()].sort((p, r) => r[1] - p[1]).slice(0, 3).map(([src]) => src);
   const teman = s.artikel.filter((x) => x.data.category === kat && x.data.title).slice(-3);
   const lanjutan = teman.length ? `\n\n**${LANJUT[s.site.lang] ?? "Keep reading"}:** ${teman.map((x) => `[${x.data.title}](${s.site.paths?.article ?? "/"}${x.slug}/)`).join(" · ")}` : "";
   const ada = new Set(s.artikel.map((x) => x.slug));
@@ -562,7 +567,7 @@ async function artikelHarian(s, a, af, uji = false, ulang = null) {
   if (ulang) slug = ulang.x.slug; // alamat tetap: artikel ditulis ulang di tempatnya
   // foto lama dipakai lagi bila ada (hemat 230 neuron); kalau belum punya, dibuatkan
   const f = ulang?.x.data.image ? { image: ulang.x.data.image } : await fotoArtikel(s, af, uji ? `_uji-${slug}` : slug, rencana.title, deskEn);
-  const md = `---\ntitle: ${q(asli.title)}\ndescription: ${q(asli.description)}\ncategory: ${kat}\ndate: ${ulang ? ulang.x.data.date : hariIni()}\n${ulang ? `updated: ${hariIni()}\n` : ""}${sumber.length ? `sources:\n${sumber.map((x) => `  - ${x}`).join("\n")}\n` : ""}image: ${f.image}\nimageAlt: ${q(asli.title)}\n---\n${asli.body.trim()}${lanjutan}\n`;
+  const md = `---\ntitle: ${q(asli.title)}\ndescription: ${q(asli.description)}\ncategory: ${kat}\ndate: ${ulang ? ulang.x.data.date : hariIni()}\n${ulang ? `updated: ${hariIni()}\n` : ""}${sumber.length ? `bacaan:\n${sumber.map((x) => `  - ${x}`).join("\n")}\n` : ""}image: ${f.image}\nimageAlt: ${q(asli.title)}\n---\n${asli.body.trim()}${lanjutan}\n`;
   let mdEn = null;
   if (s.dwi) {
     const adaEn = new Set(s.en.map((x) => x.data.slug));

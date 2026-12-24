@@ -3,7 +3,7 @@ title: "Carga de vehículos eléctricos en casa: guía completa sobre costes, eq
 description: "Aprende a instalar un cargador de VE en casa, compara velocidades de carga, entiende las tarifas eléctricas para coches y evita errores comunes de instalación."
 category: potencia-y-tarifas
 date: 2026-12-22
-sources:
+bacaan:
   - Comisión Nacional de los Mercados y la Competencia (CNMC) | https://www.cnmc.es/
   - CNMC: comparador de ofertas de energía | https://comparador.cnmc.gob.es/
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/

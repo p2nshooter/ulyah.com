@@ -3,7 +3,7 @@ title: "Die Kunst der Textilpflege: So reinigen und pflegen Sie verschiedene Sto
 description: "Meistern Sie die Textilpflege mit unserem Expertenratgeber zur Reinigung, zum Schutz und zur Erhaltung empfindlicher und robuster Stoffe in Ihrem Haushalt und Kleiderschrank."
 category: waesche-und-pflege
 date: 2026-12-22
-sources:
+bacaan:
   - Forum Waschen: Fragen und Antworten zum Wäschewaschen und Trocknen | https://forum-waschen.de/tipps/waschen/waeschewaschen-faq/
   - GINETEX Germany: Pflegesymbole | https://ginetex.de/pflegekennzeichnung/pflegesymbole/
   - Forum Waschen: Wäsche richtig waschen | https://forum-waschen.de/tipps/waschen/waesche-richtig-waschen/

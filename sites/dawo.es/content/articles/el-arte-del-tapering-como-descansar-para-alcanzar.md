@@ -3,7 +3,7 @@ title: "El arte del tapering: cómo descansar para alcanzar tu mejor marca perso
 description: "Aprende a reducir estratégicamente el volumen de entrenamiento antes de una competición para llegar con energía y listo para rendir al máximo nivel."
 category: correr
 date: 2026-12-18
-sources:
+bacaan:
   - Real Federación Española de Atletismo (RFEA) | https://www.rfea.es/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Organización Mundial de la Salud: actividad física | https://www.who.int/

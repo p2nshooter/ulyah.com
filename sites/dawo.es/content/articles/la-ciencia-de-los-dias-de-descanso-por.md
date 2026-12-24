@@ -3,7 +3,7 @@ title: "La ciencia de los días de descanso: por qué no hacer nada es parte de 
 description: "Descubre por qué el descanso programado es esencial para la reparación muscular, el equilibrio hormonal y el progreso a largo plazo, y cómo distinguir descanso de pereza."
 category: descanso-y-nutricion
 date: 2026-12-24
-sources:
+bacaan:
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) | https://www.aesan.gob.es/

@@ -3,7 +3,7 @@ title: "Fahrradreifen: Der ultimative Guide zu Profil, Gummimischung und Luftdru
 description: "Optimiere deine Fahrt durch die Wahl der richtigen Reifen. Erfahre alles über Profilmuster, Gummimischungen und die perfekte Einstellung des Reifendrucks."
 category: wartung-und-reparatur
 date: 2026-12-21
-sources:
+bacaan:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
   - Umweltbundesamt | https://www.umweltbundesamt.de/

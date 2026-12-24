@@ -3,7 +3,7 @@ title: "Der ultimative Guide zur Fahrradbeleuchtung: Von der StVZO-Konformität 
 description: "Meistere die Fahrradbeleuchtung für mehr Sicherheit und Sichtbarkeit. Erfahre alles über deutsche Rechtsvorschriften, die Wahl der richtigen Lampen und Techniken für die Nacht."
 category: sicher-unterwegs
 date: 2026-12-24
-sources:
+bacaan:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Deutscher Verkehrssicherheitsrat (DVR) | https://www.dvr.de/
   - Straßenverkehrs-Ordnung (StVO), gesetze-im-internet.de | https://www.gesetze-im-internet.de/stvo_2013/

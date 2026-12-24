@@ -3,7 +3,7 @@ title: "El arte del engaste: cómo la arquitectura de la joyería protege y real
 description: "Un análisis profundo del mundo estructural de los engastes, explorando cómo las arquitecturas metálicas protegen las piedras e influyen en su brillo visual."
 category: joyeria-y-diseno
 date: 2026-12-21
-sources:
+bacaan:
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - GIA 4Cs: Ten tips for buying jewelry | https://4cs.gia.edu/en-us/blog/ten-tips-buying-jewelry/
   - Mayo Clinic: Alergia al níquel, síntomas y causas | https://www.mayoclinic.org/es/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529

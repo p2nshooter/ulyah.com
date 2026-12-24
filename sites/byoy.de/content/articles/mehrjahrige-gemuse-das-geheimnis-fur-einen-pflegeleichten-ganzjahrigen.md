@@ -3,7 +3,7 @@ title: "Mehrjährige Gemüse: Das Geheimnis für einen pflegeleichten, ganzjähr
 description: "Entdecke, wie du mehrjährige Gemüsesorten wie Artischocken, Seekohl und mehrjährige Laucharten integrierst – für kontinuierliche Ernten und gesunde Böden."
 category: gemuesegarten
 date: 2026-12-19
-sources:
+bacaan:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Bayerische Gartenakademie: Infoschrift Mischkulturen im Gemüsegarten | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/247859/index.php
   - Umweltbundesamt: Pflanzenschutz im Gemüsegarten | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/pflanzenschutz-im-gemuesegarten

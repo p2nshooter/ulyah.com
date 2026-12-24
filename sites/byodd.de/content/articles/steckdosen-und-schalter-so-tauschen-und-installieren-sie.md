@@ -3,7 +3,7 @@ title: "Steckdosen und Schalter: So tauschen und installieren Sie sie sicher"
 description: "Ein umfassender Leitfaden zum Austausch von Steckdosen und Schaltern mit Fokus auf Sicherheitsprotokollen, Identifizierung der Verkabelung und professionellen Schritten."
 category: werkzeug-und-grundlagen
 date: 2026-12-16
-sources:
+bacaan:
   - Deutsches Institut für Bautechnik: Kunststoffdübel | https://www.dibt.de/de/bauprodukte/informationsportal-bauprodukte-und-bauarten/produktgruppen/bauprodukte-detail/bauprodukt/kunststoffduebel
   - Deutsches Institut für Bautechnik: Hinweise für die Montage von Dübelverankerungen (PDF) | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Referat/I2/Duebel_Hinweise_Montage.pdf
   - VDE und Berufsgenossenschaft: Gemeinsame Erklärung zum sicheren Umgang mit Elektrizität (PDF) | https://www.vde.com/resource/blob/857600/8b6ecc69c8d83b358396124a2cbdc7e7/vde-gemeinsame-erklaerung-zum-sicheren-umgang-mit-elektrizitaet-data.pdf

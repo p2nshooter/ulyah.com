@@ -3,7 +3,7 @@ title: "La periodización para el atleta amateur: cómo planificar tu año de en
 description: "Aprende a estructurar tus ciclos de entrenamiento para evitar estancamientos y lesiones, equilibrando la competición intensa con los periodos de descanso necesarios."
 category: fuerza-y-movilidad
 date: 2026-12-16
-sources:
+bacaan:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/

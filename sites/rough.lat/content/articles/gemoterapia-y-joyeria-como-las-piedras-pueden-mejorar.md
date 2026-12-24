@@ -3,7 +3,7 @@ title: "Gemoterapia y joyería: cómo las piedras pueden mejorar tu bienestar"
 description: "Descubre cómo las gemas y las joyas pueden influir positivamente en tu salud y equilibrio emocional."
 category: lujo-y-estilo-de-vida
 date: 2026-12-01
-sources:
+bacaan:
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
