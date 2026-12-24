@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { TENANT } from "@/lib/tenant";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import QRCode from "qrcode";
 import { api } from "@/lib/api";
 import type { Dictionary } from "@/dictionaries";
@@ -13,28 +13,61 @@ import { localePath } from "@/lib/paths";
 
 const CLICK_THRESHOLD = 5;
 const WINDOW_MS = 4000;
+// Owner, 24 Dec 2026: „ulyah.com login nya bermasalah, ketuk 5x di logonya tidak berfungsi“. Every tap on the logo is a
+// link to the home page, and following it re-renders the page (the header included), so a count kept in a ref started
+// again from zero on each tap and never reached five. The taps now live in sessionStorage, and a tap on the home page
+// itself no longer navigates at all.
+const TAPS_KEY = "ul-logo-taps";
+
+function readTaps(now: number): number[] {
+  try {
+    const raw = JSON.parse(sessionStorage.getItem(TAPS_KEY) || "[]");
+    return Array.isArray(raw) ? raw.filter((t) => typeof t === "number" && now - t <= WINDOW_MS) : [];
+  } catch {
+    return [];
+  }
+}
+
+function writeTaps(taps: number[]) {
+  try {
+    if (taps.length) sessionStorage.setItem(TAPS_KEY, JSON.stringify(taps));
+    else sessionStorage.removeItem(TAPS_KEY);
+  } catch {
+    /* storage off (private mode): the in-memory count still works on the home page, where taps no longer navigate */
+  }
+}
 
 /**
  * Wraps the header logo. No visible "Login"/"Admin" link exists anywhere in
- * the public UI (arsitektur doc §12.1/§12.3) — 5 rapid clicks (within 3s) on
+ * the public UI (arsitektur doc §12.1/§12.3) — 5 rapid clicks (within 4s) on
  * this element is the only way the auth modal ever enters the DOM.
  */
 export function AdminTrigger({ children, locale }: { children: React.ReactNode; locale: string }) {
   const clicksRef = useRef<number[]>([]);
   const [showModal, setShowModal] = useState(false);
   const router = useRouter();
+  const pathname = usePathname();
+  const home = localePath(locale);
 
   function handleClick(e: React.MouseEvent) {
     const now = Date.now();
-    clicksRef.current = [...clicksRef.current, now].filter((t) => now - t <= WINDOW_MS);
-    if (clicksRef.current.length >= CLICK_THRESHOLD) {
+    const taps = [...new Set([...readTaps(now), ...clicksRef.current.filter((t) => now - t <= WINDOW_MS)])].sort((a, b) => a - b);
+    taps.push(now);
+    clicksRef.current = taps;
+    // Already home: a tap has nowhere to go, so it only counts.
+    const onHome = pathname === home || pathname === `/${locale}` || pathname === "/";
+    if (onHome) e.preventDefault();
+    if (taps.length >= CLICK_THRESHOLD) {
       // The 5th rapid tap opens the hidden admin login instead of navigating
       // home — every tap before that behaves like an ordinary logo-to-home
       // link, so the secret trigger never gets in the way of normal use.
       e.preventDefault();
       clicksRef.current = [];
+      writeTaps([]);
       setShowModal(true);
+      return;
     }
+    writeTaps(taps);
   }
 
   return (
