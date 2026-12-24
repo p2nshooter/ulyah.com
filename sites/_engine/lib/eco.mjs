@@ -9,7 +9,7 @@
  * The partner sites outside this repository (axto.us and the five Next.js sites) carry the same band, generated from
  * this file, so every article site of the network shows it alike.
  * Owner, 24 Dec 2026: „Promosikan situs axto.io / axto.web.id , rubiy.de di seluruh website artikel“ — a row of links to
- * axto.io and rubiy.de sits under the AXTO card (axto.web.id answered nothing when checked, so it is not linked).
+ * axto.io and rubiy.de sits under the AXTO card ('axto.web.id' meant axto.my.id, which the card already links).
  * It is plainly labelled as the network's own projects, carries static links (no link scheme: the works are added
  * by the script, outside the article), and every word below is true of the two sites today.
  */
