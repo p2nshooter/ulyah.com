@@ -3,7 +3,7 @@ title: "La anatomía de una piedra preciosa: comprendiendo las inclusiones, los 
 description: "Un análisis profundo de las inclusiones: aprende a distinguir entre el carácter que realza la belleza y los defectos que restan valor en piedras preciosas y semipreciosas."
 category: piedras-preciosas
 date: 2026-12-18
-sources:
+bacaan:
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html

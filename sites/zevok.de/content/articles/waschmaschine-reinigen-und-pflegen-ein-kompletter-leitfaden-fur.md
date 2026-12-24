@@ -3,7 +3,7 @@ title: "Waschmaschine reinigen und pflegen: Ein kompletter Leitfaden für Hygien
 description: "Erfahre, wie du Trommel, Dichtungen und Einspülkammer reinigst, um Gerüche, Schimmel und Kalk zu vermeiden und die Lebensdauer deiner Maschine zu verlängern."
 category: waesche-und-pflege
 date: 2026-12-18
-sources:
+bacaan:
   - Forum Waschen: Fragen und Antworten zum Wäschewaschen und Trocknen | https://forum-waschen.de/tipps/waschen/waeschewaschen-faq/
   - GINETEX Germany: Pflegesymbole | https://ginetex.de/pflegekennzeichnung/pflegesymbole/
   - Forum Waschen: Wäsche richtig waschen | https://forum-waschen.de/tipps/waschen/waesche-richtig-waschen/

@@ -3,7 +3,7 @@ title: "Leder reinigen: So pflegst du Sofas, Jacken und Schuhe ohne Schäden"
 description: "Meistere die Kunst der Lederpflege: Erfahre, wie du verschiedene Lederarten reinigst, pflegst und vor Flecken sowie Rissen schützt, ohne die Textur zu ruinieren."
 category: flecken-entfernen
 date: 2026-12-17
-sources:
+bacaan:
   - Forum Waschen: Fragen und Antworten zum Wäschewaschen und Trocknen | https://forum-waschen.de/tipps/waschen/waeschewaschen-faq/
   - GINETEX Germany: Pflegesymbole | https://ginetex.de/pflegekennzeichnung/pflegesymbole/
   - Forum Waschen: Behandlung von Obstflecken auf Kleidungsstücken | https://forum-waschen.de/tipps-zur-behandlung-von-obstflecken-auf-kleidungsstuecken/

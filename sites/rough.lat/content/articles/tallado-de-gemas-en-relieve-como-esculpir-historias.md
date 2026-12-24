@@ -3,7 +3,7 @@ title: "Tallado de gemas en relieve: cómo esculpir historias en piedra"
 description: "Descubre el arte ancestral del tallado en relieve, sus técnicas, herramientas y cómo convertir una piedra en una obra maestra narrativa"
 category: arte-tallado-y-artesania
 date: 2026-12-01
-sources:
+bacaan:
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
   - GIA 4Cs: Understanding the 4Cs of diamond quality | https://4cs.gia.edu/en-us/4cs-of-diamond-quality/

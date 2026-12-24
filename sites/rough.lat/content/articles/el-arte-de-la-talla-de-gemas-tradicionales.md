@@ -3,7 +3,7 @@ title: "El arte de la talla de gemas tradicionales en América Latina"
 description: "Un viaje por las técnicas ancestrales y los talleres que dan vida a las piedras preciosas de la región"
 category: arte-tallado-y-artesania
 date: 2026-12-01
-sources:
+bacaan:
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
   - GIA 4Cs: Understanding the 4Cs of diamond quality | https://4cs.gia.edu/en-us/4cs-of-diamond-quality/

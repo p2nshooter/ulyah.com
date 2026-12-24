@@ -3,7 +3,7 @@ title: "The Seasonal Wardrobe Rotation: How to Store, Protect and Manage Your Cl
 description: "Learn how to properly store, clean and organize your seasonal clothing to extend its life, prevent damage and save money on replacing your wardrobe."
 category: repair-and-reuse
 date: 2026-12-21
-sources:
+bacaan:
   - U.S. EPA WaterSense: Home maintenance | https://www.epa.gov/watersense/home-maintenance
   - U.S. EPA: Lead-safe renovations for DIYers | https://www.epa.gov/lead/lead-safe-renovations-diyers
   - U.S. Department of Energy: Energy Saver guide – tips on saving money and energy at home (PDF) | https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf

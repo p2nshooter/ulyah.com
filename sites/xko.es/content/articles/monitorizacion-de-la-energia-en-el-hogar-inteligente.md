@@ -3,7 +3,7 @@ title: "Monitorización de la energía en el hogar inteligente: cómo controlar 
 description: "Aprende a usar enchufes inteligentes y domótica para monitorizar tu consumo en tiempo real, detectar vampiros energéticos y optimizar tu factura eléctrica."
 category: factura-de-la-luz
 date: 2026-12-16
-sources:
+bacaan:
   - Comisión Nacional de los Mercados y la Competencia (CNMC) | https://www.cnmc.es/
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - CNMC: comparador de ofertas de energía | https://comparador.cnmc.gob.es/

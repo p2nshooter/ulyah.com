@@ -3,7 +3,7 @@ title: "The Efficient Freezer: How to Store, Organise and Use Frozen Food to Sav
 description: "Learn how to master freezer management, from preventing freezer burn and organising for visibility to using frozen ingredients to slash your weekly grocery bill."
 category: kitchen-and-groceries
 date: 2026-12-24
-sources:
+bacaan:
   - U.S. EPA: Preventing wasted food at home | https://www.epa.gov/recycle/preventing-wasted-food-home
   - FoodSafety.gov: Cold food storage chart | https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
   - USDA Food Safety and Inspection Service: Leftovers and food safety | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety

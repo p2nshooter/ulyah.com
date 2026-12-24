@@ -3,7 +3,7 @@ title: "Ratgeber zur Trockenbau-Reparatur: So reparieren Sie Löcher, Risse und 
 description: "Meistern Sie die Kunst der Trockenbau-Reparatur mit unserem Experten-Guide – vom kleinen Nageloch bis hin zu großflächigen Schäden an Wänden und Decken."
 category: waende-und-boeden
 date: 2026-12-18
-sources:
+bacaan:
   - Umweltbundesamt: Ratgeber Gesund und umweltfreundlich renovieren (PDF) | https://www.umweltbundesamt.de/system/files/medien/479/publikationen/uba_rg_gesund_und_umweltfreundlich_renovieren_bf.pdf
   - Deutscher Mieterbund: Unwirksame Schönheitsreparaturklausel | https://mieterbund.de/aktuelles/meldungen/bgh/unverstaendlich-unwirksame-schoenheitsreparaturklausel-verursacht-mehrkosten-fuer-mieter/
   - Umweltbundesamt: Häufige Fragen bei Schimmelbefall | https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/haeufige-fragen-bei-schimmelbefall

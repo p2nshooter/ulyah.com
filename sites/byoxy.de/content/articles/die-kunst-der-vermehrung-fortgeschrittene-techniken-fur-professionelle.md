@@ -3,7 +3,7 @@ title: "Die Kunst der Vermehrung: Fortgeschrittene Techniken für professionelle
 description: "Meistern Sie fortgeschrittene Methoden wie Luftveredelung, Veredelung und die Grundlagen der Gewebekultur, um Ihre Pflanzenkollektion zu erweitern."
 category: vermehren
 date: 2026-12-24
-sources:
+bacaan:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
   - ASPCA: These houseplants can cause trouble for your pets (englisch) | https://www.aspca.org/news/these-houseplants-can-cause-trouble-your-pets

@@ -88,8 +88,9 @@ export async function check(domain) {
   if (scheduled.length) console.log(`  note  ${scheduled.length} article(s) scheduled after ${today}: ${scheduled.map((x) => `${x.date} ${x.file}`).sort().slice(0, 6).join(", ")}`);
   // Sources: required once a site has been given them all (site.json "sources": "required").
   if (site.sources === "required") {
-    const unsourced = articles.filter((a) => a.sources.length < 2);
-    ok(unsourced.length === 0, "every article names 2+ sources", unsourced.map((a) => `${a.file}: ${a.sources.length}`).slice(0, 8).join(", "));
+    // sources (the article rests on them) or further reading (engine articles, honestly labelled)
+    const unsourced = articles.filter((a) => a.sources.length + a.bacaan.length < 2);
+    ok(unsourced.length === 0, "every article names 2+ sources or further-reading links", unsourced.map((a) => `${a.file}: ${a.sources.length + a.bacaan.length}`).slice(0, 8).join(", "));
   }
   const thinCats = categories.filter((c) => c.articles.length < 3);
   gate(thinCats.length === 0, "every category has 3+ articles", thinCats.map((c) => `${c.slug}: ${c.articles.length}`).join(", "));

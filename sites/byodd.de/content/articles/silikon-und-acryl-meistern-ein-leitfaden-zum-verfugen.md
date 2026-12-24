@@ -3,7 +3,7 @@ title: "Silikon und Acryl meistern: Ein Leitfaden zum Verfugen und Abdichten"
 description: "Lerne, das richtige Dichtmittel zu wählen, alte Rückstände zu entfernen und professionelle Fugen für Bad, Küche und Fenster sauber zu ziehen."
 category: bad-und-kueche
 date: 2026-12-20
-sources:
+bacaan:
   - Umweltbundesamt: Ratgeber Gesund und umweltfreundlich renovieren (PDF) | https://www.umweltbundesamt.de/system/files/medien/479/publikationen/uba_rg_gesund_und_umweltfreundlich_renovieren_bf.pdf
   - Blauer Engel: Lacke und Lasuren | https://www.blauer-engel.de/de/produktwelt/lacke-und-lasuren
   - Umweltbundesamt: Lösemittelarme Lacke | https://www.umweltbundesamt.de/themen/wirtschaft-konsum/produkte/bauprodukte/studien-zur-messung-bewertung-von-schadstoffen/loesemittelarme-lacke
