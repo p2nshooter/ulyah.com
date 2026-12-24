@@ -8,7 +8,9 @@
  * random on every view by assets/engine-eco.js) and a LUAJA running banner (luaja.com's guide, waving, beside a ticker).
  * The partner sites outside this repository (axto.us and the five Next.js sites) carry the same band, generated from
  * this file, so every article site of the network shows it alike.
- * It is plainly labelled as the network's own projects, carries two static links (no link scheme: the works are added
+ * Owner, 24 Dec 2026: „Promosikan situs axto.io / axto.web.id , rubiy.de di seluruh website artikel“ — a row of links to
+ * axto.io and rubiy.de sits under the AXTO card ('axto.web.id' meant axto.my.id, which the card already links).
+ * It is plainly labelled as the network's own projects, carries static links (no link scheme: the works are added
  * by the script, outside the article), and every word below is true of the two sites today.
  */
 
@@ -21,6 +23,7 @@ const COPY = {
     cta: "Discover the exclusive collection",
     rail: "A random selection from the exclusive AXTO edition",
     names: { "ex-time": "AXTO Time", "ex-stamp": "AXTO Stamp", "ex-quran": "AXTO Qur'an", "ex-model": "AXTO Model", "ex-hadith": "AXTO Hadith" },
+    more: { label: "More from our network", axto: "the AXTO museum of living 1/1 works", rubiy: "fine-art prints on artist canvas, delivered in the EU" },
     luaja: "LUAJA — learn languages online",
     ticker: ["<b>LUAJA</b> · Learn Without Limits", "German, English and Japanese, level by level", "TOEFL and IELTS preparation", "Interactive lessons, audio and a digital library", "<b>Start at luaja.com →</b>"],
   },
@@ -32,6 +35,7 @@ const COPY = {
     cta: "Exklusive Kollektion entdecken",
     rail: "Eine zufällige Auswahl aus der exklusiven AXTO-Edition",
     names: { "ex-time": "AXTO Zeit", "ex-stamp": "AXTO Briefmarke", "ex-quran": "AXTO Koran", "ex-model": "AXTO Modell", "ex-hadith": "AXTO Hadith" },
+    more: { label: "Mehr aus unserem Netzwerk", axto: "das AXTO-Museum lebendiger 1/1-Werke", rubiy: "Kunstdrucke auf Künstlerleinwand, Lieferung in der EU" },
     luaja: "LUAJA – Sprachen online lernen",
     ticker: ["<b>LUAJA</b> · Lernen ohne Grenzen", "Deutsch, Englisch und Japanisch – Stufe für Stufe", "Vorbereitung auf TOEFL und IELTS", "Interaktive Lektionen, Audio und eine digitale Bibliothek", "<b>Jetzt starten auf luaja.com →</b>"],
   },
@@ -43,6 +47,7 @@ const COPY = {
     cta: "Descubrir la colección exclusiva",
     rail: "Una selección al azar de la edición exclusiva de AXTO",
     names: { "ex-time": "AXTO Tiempo", "ex-stamp": "AXTO Sello", "ex-quran": "AXTO Corán", "ex-model": "AXTO Modelo", "ex-hadith": "AXTO Hadiz" },
+    more: { label: "Más de nuestra red", axto: "el museo AXTO de obras vivas 1/1", rubiy: "láminas de arte sobre lienzo de artista, envío en la UE" },
     luaja: "LUAJA: aprende idiomas en línea",
     ticker: ["<b>LUAJA</b> · Aprende sin límites", "Alemán, inglés y japonés, nivel a nivel", "Preparación para TOEFL e IELTS", "Lecciones interactivas, audio y una biblioteca digital", "<b>Empieza en luaja.com →</b>"],
   },
@@ -54,6 +59,7 @@ const COPY = {
     cta: "Découvrir la collection exclusive",
     rail: "Une sélection au hasard de l'édition exclusive AXTO",
     names: { "ex-time": "AXTO Temps", "ex-stamp": "AXTO Timbre", "ex-quran": "AXTO Coran", "ex-model": "AXTO Modèle", "ex-hadith": "AXTO Hadith" },
+    more: { label: "Plus de notre réseau", axto: "le musée AXTO d'œuvres vivantes 1/1", rubiy: "tirages d'art sur toile d'artiste, livrés dans l'UE" },
     luaja: "LUAJA — apprendre les langues en ligne",
     ticker: ["<b>LUAJA</b> · Apprendre sans limites", "Allemand, anglais et japonais, niveau par niveau", "Préparation au TOEFL et à l'IELTS", "Leçons interactives, audio et bibliothèque numérique", "<b>Commencer sur luaja.com →</b>"],
   },
@@ -66,6 +72,7 @@ const COPY = {
     cta: "Jelajahi koleksi eksklusif di axto.my.id",
     rail: "Pilihan acak dari edisi eksklusif AXTO",
     names: { "ex-time": "AXTO Jam", "ex-stamp": "AXTO Perangko", "ex-quran": "AXTO Al-Qur'an", "ex-model": "AXTO Model", "ex-hadith": "AXTO Hadis" },
+    more: { label: "Lainnya dari jaringan kami", axto: "museum AXTO berisi karya hidup 1/1", rubiy: "cetak karya seni di kanvas pelukis, dikirim di Uni Eropa" },
     luaja: "LUAJA — belajar bahasa secara daring",
     ticker: ["<b>LUAJA</b> · Belajar Tanpa Batas", "Bahasa Jerman, Inggris dan Jepang, tingkat demi tingkat", "Persiapan TOEFL dan IELTS", "Pelajaran interaktif, audio dan perpustakaan digital", "<b>Mulai di luaja.com →</b>"],
   },
@@ -78,6 +85,7 @@ const COPY = {
     cta: "एक्सक्लूसिव संग्रह देखें",
     rail: "AXTO के एक्सक्लूसिव संस्करण से एक यादृच्छिक चयन",
     names: { "ex-time": "AXTO समय", "ex-stamp": "AXTO डाक टिकट", "ex-quran": "AXTO क़ुरआन", "ex-model": "AXTO मॉडल", "ex-hadith": "AXTO हदीस" },
+    more: { label: "हमारे नेटवर्क से और", axto: "जीवंत 1/1 कृतियों का AXTO संग्रहालय", rubiy: "कलाकार कैनवास पर कला-प्रिंट, EU में डिलीवरी" },
     luaja: "LUAJA — ऑनलाइन भाषाएँ सीखें",
     ticker: ["<b>LUAJA</b> · बिना सीमाओं के सीखें", "जर्मन, अंग्रेज़ी और जापानी — स्तर दर स्तर", "TOEFL और IELTS की तैयारी", "इंटरैक्टिव पाठ, ऑडियो और डिजिटल लाइब्रेरी", "<b>luaja.com पर शुरू करें →</b>"],
   },
@@ -126,6 +134,10 @@ const STYLE =
   ".eco-ticker__track{flex-wrap:wrap}.eco-ticker__run[aria-hidden]{display:none}.eco-ticker__run{white-space:normal;flex-wrap:wrap}.eco-luaja{height:auto;min-height:92px;padding-top:10px;padding-bottom:10px}}" +
   "@media (max-width:760px){.eco-axto{grid-template-columns:1fr;padding:24px 20px;gap:20px}.eco-nft,.eco-nft img{width:132px}.eco-nft img{height:132px}.eco-rail{min-height:170px}" +
   ".eco-luaja{height:78px;padding-right:14px}.eco-luaja__guide,.eco-luaja__guide img{width:80px;height:86px}.eco-ticker__run span{font-size:.92em}}" +
+  ".eco-more{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0}" +
+  ".eco-more__label{font-size:.74em;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.6;margin-right:4px}" +
+  ".eco-more a{display:inline-flex;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid rgba(201,154,60,.45);font-size:.88em;text-decoration:none;color:inherit;transition:background .2s}" +
+  ".eco-more a:hover,.eco-more a:focus-visible{background:rgba(201,154,60,.12)}" +
   "@media print{.eco{display:none}}" +
   "</style>";
 
@@ -143,6 +155,9 @@ export function ecoBand(lang, asset, { script = true } = {}) {
     `<p class="eco-axto__title">${esc(w.title)}</p><p class="eco-axto__lead">${esc(w.lead)}</p>` +
     `<a class="eco-axto__cta" href="${lang === "id" ? "https://axto.my.id/galleries/" : "https://axto.my.id/en/galleries/"}" target="_blank" rel="noopener">${esc(w.cta)} <span aria-hidden="true">→</span></a></div>` +
     `<div class="eco-rail" data-eco-rail data-axto-lang="${lang === "id" ? "id" : "en"}" role="region" aria-label="${esc(w.rail)}" data-labels="${esc(JSON.stringify(w.names))}"></div></div>` +
+    `<nav class="eco-more" aria-label="${esc(w.more.label)}"><span class="eco-more__label">${esc(w.more.label)}</span>` +
+    `<a href="https://axto.io/" target="_blank" rel="noopener"><b>axto.io</b> · ${esc(w.more.axto)}</a>` +
+    `<a href="https://rubiy.de/" target="_blank" rel="noopener"><b>rubiy.de</b> · ${esc(w.more.rubiy)}</a></nav>` +
     `<a class="eco-luaja" href="https://luaja.com/" target="_blank" rel="noopener" aria-label="${esc(w.luaja)}">` +
     `<span class="eco-luaja__guide"><img src="${asset("engine-luaja.svg")}" width="97" height="104" alt="" loading="lazy" decoding="async"></span>` +
     `<span class="eco-ticker"><span class="eco-ticker__track">${run(false)}${run(true)}</span></span></a>` +
