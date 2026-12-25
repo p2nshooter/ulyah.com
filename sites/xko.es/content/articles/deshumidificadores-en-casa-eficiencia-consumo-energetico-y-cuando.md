@@ -3,7 +3,7 @@ title: "Deshumidificadores en casa: eficiencia, consumo energético y cuándo me
 description: "Descubre cómo funcionan los deshumidificadores, cuánto consumen y si son una inversión inteligente para el confort y la eficiencia energética de tu hogar."
 category: climatizacion
 date: 2026-12-20
-sources:
+bacaan:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
   - Código Técnico de la Edificación (CTE) | https://www.codigotecnico.org/

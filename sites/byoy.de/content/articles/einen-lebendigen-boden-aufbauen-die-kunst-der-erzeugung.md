@@ -3,7 +3,7 @@ title: "Einen lebendigen Boden aufbauen: Die Kunst der Erzeugung und Pflege von 
 description: "Lerne, wie du ein florierendes unterirdisches Ökosystem aus Pilzen und Bakterien kultivierst, um nährstoffreichen, selbstversorgenden Boden für deinen Bio-Gemüsegarten zu schaffen."
 category: kompost-und-boden
 date: 2026-12-24
-sources:
+bacaan:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Umweltbundesamt: Pflanzenschutz im Gemüsegarten | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/pflanzenschutz-im-gemuesegarten
   - Umweltbundesamt: Nachhaltig gärtnern mit Kompost und Komposterde | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/nachhaltig-gaertnern-kompost-komposterde

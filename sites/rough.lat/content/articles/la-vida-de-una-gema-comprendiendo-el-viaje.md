@@ -3,7 +3,7 @@ title: "La vida de una gema: comprendiendo el viaje desde la mina hasta el museo
 description: "Sigue la compleja transformación de una piedra preciosa, desde su formación geológica y minería artesanal hasta el tallado lapidario y la joyería final."
 category: arte-tallado-y-artesania
 date: 2026-12-24
-sources:
+bacaan:
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
   - GIA 4Cs: Understanding the 4Cs of diamond quality | https://4cs.gia.edu/en-us/4cs-of-diamond-quality/

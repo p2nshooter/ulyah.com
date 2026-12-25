@@ -32,6 +32,7 @@ const SITES = resolve(ENGINE, "..");
 const WORDS = {
   de: {
     sources: "Quellen und weiterführende Informationen",
+    reading: "Weiterführende Links",
     checked: "Zuletzt geprüft am",
     updatesSlug: "aktualisierungen",
     updatesTitle: "Aktualisierungen",
@@ -47,6 +48,7 @@ const WORDS = {
   },
   es: {
     sources: "Fuentes y más información",
+    reading: "Para seguir leyendo",
     checked: "Revisado por última vez el",
     updatesSlug: "novedades",
     updatesTitle: "Novedades",
@@ -62,6 +64,7 @@ const WORDS = {
   },
   en: {
     sources: "Sources and further reading",
+    reading: "Further reading",
     checked: "Last checked on",
     updatesSlug: "whats-new",
     updatesTitle: "What's new",
@@ -77,6 +80,7 @@ const WORDS = {
   },
   id: {
     sources: "Sumber dan bacaan lanjutan",
+    reading: "Bacaan lanjutan",
     checked: "Terakhir diperiksa pada",
     updatesSlug: "pembaruan",
     updatesTitle: "Pembaruan",
@@ -92,6 +96,7 @@ const WORDS = {
   },
   fr: {
     sources: "Sources et pour aller plus loin",
+    reading: "Pour aller plus loin",
     checked: "Vérifié pour la dernière fois le",
     updatesSlug: "nouveautes",
     updatesTitle: "Nouveautés",
@@ -214,7 +219,10 @@ export async function build(domain, { quiet = false } = {}) {
         let { html, headings } = renderMarkdown(body);
         const sourceLines = Array.isArray(data.sources) ? data.sources : data.sources ? [data.sources] : [];
         const sources = sourceLines.map(parseSource);
-        if (sources.some((x) => !x)) throw new Error(`${file}: every source is "Title | https://…"`);
+        // "bacaan": links the article was NOT written from (the article engine attaches them) — shown as further reading.
+        const readingLines = Array.isArray(data.bacaan) ? data.bacaan : data.bacaan ? [data.bacaan] : [];
+        const reading = readingLines.map(parseSource);
+        if ([...sources, ...reading].some((x) => !x)) throw new Error(`${file}: every source is "Title | https://…"`);
         if (sources.length) {
           // Plain outbound links to where the facts come from. The heading joins the article's table of contents.
           const id = "quellen-und-informationen";
@@ -223,6 +231,14 @@ export async function build(domain, { quiet = false } = {}) {
             `\n<section class="engine-quellen" aria-labelledby="${id}">\n<h2 id="${id}">${esc(words.sources)}</h2>\n<ul>\n` +
             sources.map((x) => `<li><a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.title)}</a> <span class="engine-quellen__host">(${esc(x.host)})</span></li>`).join("\n") +
             `\n</ul>\n<p class="engine-quellen__stand">${esc(words.checked)} <time datetime="${data.updated || data.date}">${fmtDate(data.updated || data.date)}</time>.</p>\n</section>`;
+        }
+        if (reading.length) {
+          const id = "bacaan-lanjutan";
+          headings = [...headings, { level: 2, text: words.reading, id }];
+          html +=
+            `\n<section class="engine-quellen" aria-labelledby="${id}">\n<h2 id="${id}">${esc(words.reading)}</h2>\n<ul>\n` +
+            reading.map((x) => `<li><a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.title)}</a> <span class="engine-quellen__host">(${esc(x.host)})</span></li>`).join("\n") +
+            `\n</ul>\n</section>`;
         }
         const wordCount = countWords(body);
         const a = {
@@ -234,6 +250,7 @@ export async function build(domain, { quiet = false } = {}) {
           body: html,
           headings,
           sources,
+          bacaan: reading,
           words: wordCount,
           minutes: Math.max(1, Math.round(wordCount / 220)),
           dateLabel: fmtDate(data.date),

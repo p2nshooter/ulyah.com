@@ -3,7 +3,7 @@ title: "Ergonomisches Fahrrad-Setup: So stellst du dein Bike für schmerzfreies 
 description: "Schluss mit Schmerzen beim Radfahren! Erfahre, wie du Sattelhöhe, Reach und Lenkerposition optimierst, um eine perfekte, gesunde und ergonomische Passform zu erreichen."
 category: ausruestung
 date: 2026-12-17
-sources:
+bacaan:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
   - Deutscher Verkehrssicherheitsrat (DVR) | https://www.dvr.de/

@@ -3,7 +3,7 @@ title: "Auditorías energéticas domésticas: cómo encontrar el desperdicio ocu
 description: "Aprende a realizar una auditoría energética profesional en casa para identificar fugas térmicas, electrodomésticos ineficientes y hábitos que disparan tus facturas."
 category: aislamiento-y-ventanas
 date: 2026-12-18
-sources:
+bacaan:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Código Técnico de la Edificación (CTE) | https://www.codigotecnico.org/
   - Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO) | https://www.miteco.gob.es/

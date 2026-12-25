@@ -3,7 +3,7 @@ title: "Ergonomie am Fahrrad: So vermeidest du Schmerzen und optimierst deine Si
 description: "Erfahre, wie du Sattel, Lenker und Pedale richtig einstellst, um typische Schmerzen zu vermeiden und dein Setup perfekt und komfortabel anzupassen."
 category: ausruestung
 date: 2026-12-19
-sources:
+bacaan:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
   - Deutscher Verkehrssicherheitsrat (DVR) | https://www.dvr.de/

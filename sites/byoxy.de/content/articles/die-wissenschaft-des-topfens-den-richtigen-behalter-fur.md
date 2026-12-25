@@ -3,7 +3,7 @@ title: "Die Wissenschaft des Topfens: Den richtigen Behälter für jede Pflanzen
 description: "Meistere die Kunst der Topfauswahl. Erfahre, wie Material, Drainage und Größe die Wurzelgesundheit, Wasserspeicherung und das langfristige Wachstum beeinflussen."
 category: pflege-grundlagen
 date: 2026-12-19
-sources:
+bacaan:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern

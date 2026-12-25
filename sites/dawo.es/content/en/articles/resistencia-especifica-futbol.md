@@ -2,6 +2,8 @@
 slug: how-to-train-specific-resistance-for-amateur-soccer
 title: How to train specific resistance for amateur soccer
 description: Why running long and slow is not enough for soccer, how to combine the aerobic base with intervals and repeated efforts, and a weekly plan to reach the second half strong.
+image: /img/resistencia-especifica-futbol.webp
+imageAlt: "How to train specific resistance for amateur soccer"
 ---
 In amateur football there is a phrase that is repeated in every locker room: "in the second half we couldn't take it anymore." It is the logical consequence of playing a very demanding sport without adequate physical preparation. But it is also common to see players who go out for a forty-minute run at a constant pace during the week and still drown in games.
 

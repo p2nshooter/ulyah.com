@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Federación Española de Deportes de Montaña y Escalada (FEDME) | https://www.fedme.es/
   - Agencia Estatal de Meteorología (AEMET) | https://www.aemet.es/
+image: /img/senderismo-para-principiantes.webp
+imageAlt: "Senderismo para principiantes: cómo preparar tu primera ruta de montaña"
 ---
 España es uno de los países con más montaña de Europa. Desde los Pirineos hasta Sierra Nevada, pasando por los Picos de Europa, el Sistema Central, las sierras de Andalucía o los volcanes de Canarias, hay rutas para todos los niveles a pocas horas de casi cualquier ciudad. Además, existe una extensa red de senderos señalizados que permite caminar con seguridad y descubrir paisajes increíbles.
 

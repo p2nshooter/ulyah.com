@@ -3,7 +3,7 @@ title: "La ciencia de las zonas de frecuencia cardíaca: cómo entrenar de forma
 description: "Deja de adivinar tu intensidad. Aprende a usar las zonas de frecuencia cardíaca para optimizar la quema de grasa, ganar resistencia y mejorar la recuperación."
 category: fuerza-y-movilidad
 date: 2026-12-21
-sources:
+bacaan:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/

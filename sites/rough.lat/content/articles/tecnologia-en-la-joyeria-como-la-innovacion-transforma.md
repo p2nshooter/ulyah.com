@@ -3,7 +3,7 @@ title: "Tecnología en la joyería: cómo la innovación transforma el diseño y
 description: "Descubre cómo la tecnología está revolucionando el diseño y la fabricación de joyas, desde el CAD hasta la impresión 3D y la realidad aumentada."
 category: joyeria-y-diseno
 date: 2026-12-01
-sources:
+bacaan:
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - GIA 4Cs: Ten tips for buying jewelry | https://4cs.gia.edu/en-us/blog/ten-tips-buying-jewelry/
   - Mayo Clinic: Alergia al níquel, síntomas y causas | https://www.mayoclinic.org/es/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529

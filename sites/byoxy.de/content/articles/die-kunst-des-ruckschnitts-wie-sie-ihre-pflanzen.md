@@ -3,7 +3,7 @@ title: "Die Kunst des Rückschnitts: Wie Sie Ihre Pflanzen formen, stimulieren u
 description: "Meistern Sie die wichtigsten Schnitttechniken für Zimmer- und Balkonpflanzen, um üppiges Wachstum zu fördern, die Größe zu kontrollieren und beschädigtes Laub zu entfernen."
 category: pflege-grundlagen
 date: 2026-12-17
-sources:
+bacaan:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern

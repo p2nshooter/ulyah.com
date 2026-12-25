@@ -3,7 +3,7 @@ title: "Das geheime Leben des Bodens: pH-Wert, Nährstoffe und Bodenstruktur ver
 description: "Meistere die Basis für gesunde Pflanzen: Erfahre, wie pH-Wert, Nährstoffverfügbarkeit und Bodenstruktur das Wachstum deiner grünen Begleiter bestimmen."
 category: pflege-grundlagen
 date: 2026-12-21
-sources:
+bacaan:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern

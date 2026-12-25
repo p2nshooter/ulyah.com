@@ -2,6 +2,8 @@
 slug: how-many-sets-and-repetitions-to-do-practical-guide-to-gaining
 title: "How many sets and repetitions to do: practical guide to gaining strength and muscle"
 description: How to choose sets, reps, weight and rests based on your goal, what it means to train close to failure, and how to organize your weekly volume without stagnating or overloading yourself.
+image: /img/series-y-repeticiones.webp
+imageAlt: "How many sets and repetitions to do: practical guide to gaining strength and muscle"
 ---
 "How many sets and how many repetitions do I have to do?" It is probably the most asked question by anyone who starts strength training. And the most honest answer is: it depends on your goal, your level and how much time you have. Fortunately, research in sports sciences has clarified this issue a lot in recent years, and today we can give practical and simple guidelines.
 

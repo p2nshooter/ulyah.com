@@ -3,7 +3,7 @@ title: "Abflüsse reinigen und pflegen: So verhinderst du Verstopfungen und elim
 description: "Meistere die Abflusspflege: Lerne, wie du Verstopfungen vermeidest, Gerüche entfernst und Rohre mit sicheren Methoden reinigst, ohne deine Sanitäranlagen zu beschädigen."
 category: bad-und-wc
 date: 2026-12-20
-sources:
+bacaan:
   - Verbraucherzentrale: Umweltfreundliche Putzmittel – vier Mittel reichen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
   - Verbraucherzentrale: Putzmittel und Chemikalien im Haushalt – Gefahrenzeichen und UFI-Codes | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/putzmittel-und-chemikalien-im-haushalt-gefahrenzeichen-und-uficodes-7527

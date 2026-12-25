@@ -8,6 +8,8 @@ change: Fuentes añadidas y calculadoras enlazadas
 sources:
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Sociedad Española de Neurología | https://www.sen.es/
+image: /img/recuperacion-activa.webp
+imageAlt: "Recuperación activa: qué hacer el día después de un esfuerzo intenso"
 ---
 El día después de una tirada larga, un partido de fútbol intenso o una sesión dura de gimnasio, el cuerpo suele pedir sofá. Las piernas pesan, aparecen las agujetas y la idea de moverse parece absurda. Sin embargo, muchas personas descubren que, después de un paseo suave o un rato en bicicleta tranquila, se sienten mejor que si hubieran pasado el día sin moverse.
 

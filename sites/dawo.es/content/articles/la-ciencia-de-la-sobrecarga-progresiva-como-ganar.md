@@ -3,7 +3,7 @@ title: "La ciencia de la sobrecarga progresiva: cómo ganar fuerza sin estancars
 description: "Aprende a aplicar correctamente la sobrecarga progresiva para obtener resultados reales en fuerza y resistencia, evitando estancamientos y lesiones comunes."
 category: fuerza-y-movilidad
 date: 2026-12-20
-sources:
+bacaan:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/

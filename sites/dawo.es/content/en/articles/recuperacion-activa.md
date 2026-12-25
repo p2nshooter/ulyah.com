@@ -2,6 +2,8 @@
 slug: active-recovery-what-to-do-the-day-after-intense-effort
 title: "Active recovery: what to do the day after intense effort"
 description: What is active recovery, why moving gently helps more than total rest after a game or race, what activities to choose and how to combine it with sleep, food and hydration.
+image: /img/recuperacion-activa.webp
+imageAlt: "Active recovery: what to do the day after intense effort"
 ---
 The day after a long run, an intense soccer game or a hard gym session, the body usually asks for a couch. The legs are heavy, the pain appears and the idea of ​​moving seems absurd. However, many people find that after a gentle walk or a leisurely bike ride, they feel better than if they had spent the day sitting still.
 

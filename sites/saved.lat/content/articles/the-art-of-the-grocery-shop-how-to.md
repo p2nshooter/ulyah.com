@@ -3,7 +3,7 @@ title: "The Art of the Grocery Shop: How to Master Your Weekly Food Budget"
 description: "Learn how to navigate supermarkets effectively, from strategic list-making and unit pricing to managing inventory and avoiding expensive impulse purchases."
 category: kitchen-and-groceries
 date: 2026-12-18
-sources:
+bacaan:
   - U.S. EPA: Preventing wasted food at home | https://www.epa.gov/recycle/preventing-wasted-food-home
   - FoodSafety.gov: Cold food storage chart | https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
   - USDA Food Safety and Inspection Service: Leftovers and food safety | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
