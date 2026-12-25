@@ -148,20 +148,27 @@ jobs:
         run: |
           set -o pipefail
           # The copy is static. Only the admin portal (and build files the copy does not have) comes from the live app
-          # of this account, through a service binding — those requests run a Worker, every other visit does not.
+          # of this account, through a service binding. A file that exists in the copy is served without running any
+          # code; only /admin or a missing file runs the Worker (not_found_handling none — with 404-page the app's
+          # build files got the 404 page and /admin could not load: owner, 25 Dec 2026).
           cat > /tmp/statis-router.js <<'JS'
           export default {
             async fetch(request, env) {
               const { pathname } = new URL(request.url);
               if (/^\/(?:[a-z]{2}\/)?admin(?:\/|$)/.test(pathname)) return env.APP.fetch(request);
               const res = await env.ASSETS.fetch(request);
-              return res.status === 404 && pathname.startsWith("/_next/") ? env.APP.fetch(request) : res;
+              if (res.status !== 404) return res;
+              // not in the copy: the admin app's own build files come from the live app, anything else is the 404 page
+              if (pathname.startsWith("/_next/")) return env.APP.fetch(request);
+              let hal = await env.ASSETS.fetch(new URL("/404", request.url));
+              if (!hal.ok) hal = await env.ASSETS.fetch(new URL("/404.html", request.url));
+              return new Response(hal.ok ? hal.body : "404", { status: 404, headers: hal.headers });
             },
           };
           JS
           cat > /tmp/statis.jsonc <<JSON
           { "name": "$WORKER", "compatibility_date": "2025-06-01", "main": "/tmp/statis-router.js",
-            "assets": { "directory": "$GITHUB_WORKSPACE/$KELUAR", "binding": "ASSETS", "not_found_handling": "404-page",
+            "assets": { "directory": "$GITHUB_WORKSPACE/$KELUAR", "binding": "ASSETS", "not_found_handling": "none",
               "html_handling": "auto-trailing-slash", "run_worker_first": ["/admin", "/admin/*", "/*/admin", "/*/admin/*"] },
             "services": [ { "binding": "APP", "service": "$APP" } ] }
           JSON
