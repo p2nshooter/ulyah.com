@@ -667,8 +667,10 @@ export async function build(domain, { quiet = false } = {}) {
       }
       if (second) html = html.replace(/(<body\b[^>]*>)/, `$1\n${switchFor(path)}`);
       // The network's band (axto.io exclusive works + luaja.com), in this edition's language, above the footer.
-      return withEcoBand(html, ecoBand(ed.en ? "en" : site.lang, asset));
+      return withEcoBand(pasangPenghitung(html, hitungBlok, path === ed.home), ecoBand(ed.en ? "en" : site.lang, asset));
     };
+    const terbaru = articles.reduce((m, x) => ((x.date || "") > m ? x.date : m), "");
+    const hitungBlok = penghitungArtikel(ed.en ? "en" : site.lang, articles.length, terbaru ? esc(fmtDate(terbaru)) : "");
 
     emit(ed.home, toolsBand(finish(ed.home, theme.home(ctx)), ed));
     for (const c of categories) emit(c.url, finish(c.url, theme.category(ctx, c)));
@@ -692,6 +694,7 @@ export async function build(domain, { quiet = false } = {}) {
   const site = primary.site;
   const articles = primary.articles;
   if (ad) writeFileSync(join(out, "ads.txt"), adsTxt(ad.accounts));
+  writeFileSync(join(out, "jumlah-artikel.json"), JSON.stringify({ situs: domain, artikel: articles.length, edisi: Object.fromEntries(editions.map((e) => [e.en ? "en" : e.site.lang, e.articles.length])), terbaru: articles.reduce((m, x) => ((x.date || "") > m ? x.date : m), "") }));
   // The web app manifest: the icons Android, Chrome and search show for the site. A plain
   // "browser" display — these are reading sites, not apps.
   writeFileSync(
@@ -895,4 +898,29 @@ function toolsBand(html, ed) {
   const end = html.indexOf("</main>", main);
   const at = close > -1 && (end < 0 || close < end) ? close + "</section>".length : end;
   return at > -1 ? html.slice(0, at) + band + html.slice(at) : html;
+}
+
+/** Penghitung artikel (pemilik, 25 Des 2026: „bikin penghitung artikel di setiap website artikel“): jumlah artikel yang
+ *  sudah tayang di edisi ini, dengan tanggal artikel terbaru. Beranda: di awal isi; halaman lain: di akhir isi. */
+export function penghitungArtikel(lang, jumlah, terbaru) {
+  const satu = jumlah === 1;
+  const teks = {
+    de: [satu ? "Artikel veröffentlicht" : "Artikel veröffentlicht", "zuletzt neu am"],
+    es: [satu ? "artículo publicado" : "artículos publicados", "el más reciente:"],
+    en: [satu ? "article published" : "articles published", "latest:"],
+    fr: [satu ? "article publié" : "articles publiés", "le dernier :"],
+    id: ["artikel sudah terbit", "terbaru:"],
+  }[lang] ?? [satu ? "article published" : "articles published", "latest:"];
+  return `<style>.engine-hitung{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:.35em;box-sizing:border-box;width:fit-content;max-width:calc(100% - 32px);margin:14px auto;padding:7px 16px;border:1px solid color-mix(in srgb,currentColor 28%,transparent);border-radius:999px;font:500 14px/1.4 system-ui,sans-serif;text-align:center}.engine-hitung strong{font-size:1.25em;font-variant-numeric:tabular-nums}.engine-hitung span{opacity:.75}@media print{.engine-hitung{display:none}}</style>` +
+    `<p class="engine-hitung" data-artikel="${jumlah}"><strong>${jumlah}</strong> ${teks[0]}${terbaru ? ` <span>· ${teks[1]} ${terbaru}</span>` : ""}</p>`;
+}
+export function pasangPenghitung(html, blok, beranda) {
+  if (beranda) {
+    const m = /<main\b[^>]*>/.exec(html);
+    if (m) return html.slice(0, m.index + m[0].length) + "\n" + blok + html.slice(m.index + m[0].length);
+  } else {
+    const at = html.lastIndexOf("</main>");
+    if (at > -1) return html.slice(0, at) + blok + "\n" + html.slice(at);
+  }
+  return html.replace(/<\/body>/, `${blok}\n</body>`);
 }
