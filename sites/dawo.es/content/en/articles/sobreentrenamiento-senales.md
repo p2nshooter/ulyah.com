@@ -2,6 +2,8 @@
 slug: overtraining-signs-you-need-to-stop-and-how-to-recover
 title: "Overtraining: signs you need to stop and how to recover"
 description: Differences between normal fatigue, overload and overtraining syndrome, the warning signs that should be monitored, its common causes in amateur athletes and how to recover.
+image: /img/sobreentrenamiento-senales.webp
+imageAlt: "Overtraining: signs you need to stop and how to recover"
 ---
 When someone becomes interested in sports, it is easy to fall into a tempting logic: if training feels good to me, training more will feel better. Thus, the three weekly sessions become five, then six, a game, a group class and a long run on Sunday are added. For a few weeks everything goes well. Until it stops going well: the fatigue doesn't go away, the workouts that were easy before become hard, the sleep gets worse and the desire to train disappears.
 

@@ -2,6 +2,8 @@
 slug: hiking-for-beginners-how-to-prepare-your-first-mountain-route
 title: "Hiking for beginners: how to prepare your first mountain route"
 description: How to choose an appropriate route, interpret trail signs, what to pack in your backpack, how to walk uphill and downhill, and what safety measures to take before setting out.
+image: /img/senderismo-para-principiantes.webp
+imageAlt: "Hiking for beginners: how to prepare your first mountain route"
 ---
 Spain is one of the countries with the most mountains in Europe. From the Pyrenees to the Sierra Nevada, passing through the Picos de Europa, the Central System, the mountains of Andalusia or the volcanoes of the Canary Islands, there are routes for all levels just a few hours from almost any city. In addition, there is an extensive network of marked trails that allow you to walk safely and discover incredible landscapes.
 
