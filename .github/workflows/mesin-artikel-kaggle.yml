@@ -1,17 +1,19 @@
 name: Mesin artikel Kaggle (gemma4:26b, GPU + CPU)
 
 # Pemilik, 25 Des 2026: „pastiin pembuatan artikel menggunakan kaggle baik gpu/CPU … maximalin“.
-# Satu akun Kaggle (secret KAGGLE_API_TOKEN), dalam kuotanya: GPU T4×2 satu sesi per hari (250 menit ≈ 29 jam/minggu)
-# + jalur CPU tiap 6 jam. Di Kaggle tidak ada kunci apa pun; hasilnya diperiksa, diunggah ke R2 dan dikirim dari sini.
+# Satu akun Kaggle (secret KAGGLE_API_TOKEN) dipakai bersama film: menit GPU artikel dihitung dari sisa kuota setelah
+# jatah film (kaggle/jatah.py), ditambah 5 lajur CPU (batas sesi CPU akun) tiap 6 jam. Di Kaggle tidak ada kunci apa pun; hasilnya diperiksa, diunggah ke R2 dan dikirim dari sini.
 on:
   workflow_dispatch:
     inputs:
       perangkat: { description: "gpu atau cpu", default: gpu }
-      menit: { description: "menit kerja notebook (maks. 290)", default: "250" }
+      menit: { description: "menit kerja notebook (maks. 290); kosong = otomatis", default: "" }
+      pecahan: { description: "paksa bagian situs, mis. 1/2 (kosong = otomatis)", default: "" }
       situs: { description: "batasi ke situs (koma), kosong = semua", default: "" }
   schedule:
     - cron: '7 0 * * *' # GPU
     - cron: '7 1,7,13,19 * * *' # CPU
+    - cron: '7 12 * * 5' # GPU: sisa kuota minggu ini, sebelum reset Sabtu 00:00 UTC
 
 permissions:
   contents: write
@@ -26,12 +28,14 @@ jobs:
     steps:
       - id: p
         env:
-          P: ${{ inputs.perangkat || (github.event.schedule == '7 0 * * *' && 'gpu') || 'cpu' }}
+          P: ${{ inputs.perangkat || ((github.event.schedule == '7 0 * * *' || github.event.schedule == '7 12 * * 5') && 'gpu') || 'cpu' }}
+          PAKSA: ${{ inputs.pecahan }}
         run: |
-          # GPU separuh situs, 4 lajur CPU membagi separuh sisanya; bergantian tiap hari supaya foto naskah CPU
+          # GPU separuh situs, 5 lajur CPU membagi separuh sisanya; bergantian tiap hari supaya foto naskah CPU
           # dilukis GPU keesokan harinya. Tidak ada dua notebook menulis situs yang sama.
           H=$(( $(date -u +%s) / 86400 % 2 ))
-          if [ "$P" = cpu ]; then o=$((1 - H)); L="[\"$o/8\",\"$((o + 2))/8\",\"$((o + 4))/8\",\"$((o + 6))/8\"]"; else P=gpu; L="[\"$H/2\"]"; fi
+          if [ "$P" = cpu ]; then o=$((1 - H)); L="[\"$o/10\",\"$((o + 2))/10\",\"$((o + 4))/10\",\"$((o + 6))/10\",\"$((o + 8))/10\"]"; else P=gpu; L="[\"$H/2\"]"; fi
+          if [ -n "$PAKSA" ]; then L="[\"$PAKSA\"]"; fi
           printf 'perangkat=%s\npecahan=%s\n' "$P" "$L" >> "$GITHUB_OUTPUT"
 
   kaggle:
@@ -48,7 +52,6 @@ jobs:
     env:
       PERANGKAT: ${{ needs.rencana.outputs.perangkat }}
       PECAHAN: ${{ matrix.pecahan }}
-      MENIT: ${{ inputs.menit || (needs.rencana.outputs.perangkat == 'gpu' && '250') || '285' }}
       SITUS: ${{ inputs.situs }}
       REF: main
     steps:
@@ -63,7 +66,15 @@ jobs:
         with:
           node-version: 22
       - run: pip install -q 'kaggle>=2.2'
+      - name: Menit kerja notebook
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          MINTA: ${{ inputs.menit }}
+        run: |
+          if [ -n "$MINTA" ]; then m="$MINTA"; elif [ "$PERANGKAT" = cpu ]; then m=285; else m=$(python3 sites/_engine/kaggle/jatah.py); fi
+          echo "MENIT=$m" >> "$GITHUB_ENV"
       - name: Tulis artikel + foto di notebook Kaggle
+        if: env.MENIT != '0'
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: |
