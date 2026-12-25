@@ -143,11 +143,27 @@ jobs:
 
       - name: Deploy as static assets (no Worker script)
         if: steps.siap.outputs.siap == 'ya'
+        env:
+          APP: ${{ matrix.asal }}
         run: |
           set -o pipefail
+          # The copy is static. Only the admin portal (and build files the copy does not have) comes from the live app
+          # of this account, through a service binding — those requests run a Worker, every other visit does not.
+          cat > /tmp/statis-router.js <<'JS'
+          export default {
+            async fetch(request, env) {
+              const { pathname } = new URL(request.url);
+              if (/^\/(?:[a-z]{2}\/)?admin(?:\/|$)/.test(pathname)) return env.APP.fetch(request);
+              const res = await env.ASSETS.fetch(request);
+              return res.status === 404 && pathname.startsWith("/_next/") ? env.APP.fetch(request) : res;
+            },
+          };
+          JS
           cat > /tmp/statis.jsonc <<JSON
-          { "name": "$WORKER", "compatibility_date": "2025-06-01",
-            "assets": { "directory": "$GITHUB_WORKSPACE/$KELUAR", "not_found_handling": "404-page", "html_handling": "auto-trailing-slash" } }
+          { "name": "$WORKER", "compatibility_date": "2025-06-01", "main": "/tmp/statis-router.js",
+            "assets": { "directory": "$GITHUB_WORKSPACE/$KELUAR", "binding": "ASSETS", "not_found_handling": "404-page",
+              "html_handling": "auto-trailing-slash", "run_worker_first": ["/admin", "/admin/*", "/*/admin", "/*/admin/*"] },
+            "services": [ { "binding": "APP", "service": "$APP" } ] }
           JSON
           for attempt in 1 2 3; do
             if npx -y wrangler@4 deploy --config /tmp/statis.jsonc 2>&1 | tee /tmp/deploy.log; then exit 0; fi
