@@ -7,10 +7,13 @@
  *    length-prefixed page data still hydrates), and ads.txt holds that one line;
  *  · every indexable page gets <link rel="alternate" hreflang> tags in <head>, built with the same helpers the middleware
  *    uses for its Link header (static assets cannot send that header).
+ *  · every page gets a small script for the hidden admin sign-in (five taps on the logo within 4 s → /admin): the copied
+ *    bundle is frozen at the last crawl, so a fix in the app never reaches it. The workflow sends /admin to the live app.
+ *  · ulyah.com: old /id/… addresses (still indexed) redirect to the same page without the prefix, as the app does.
  *
  * Env: SITUS (domain), KELUAR (folder of the copy). Run with: npx tsx scripts/statis-tambal.ts
  */
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { LOCALE_SITE, isValidLocale, localeCanonicalUrl } from '../packages/shared/src/i18n';
 import { canonicalRoute, localizedRoute, routeLocales } from '../packages/shared/src/routes';
@@ -41,6 +44,9 @@ function hreflang(path: string): string {
   return codes.map((c) => tag(c, url(c))).join('') + tag('x-default', xDefault);
 }
 
+/** Hidden admin sign-in on the frozen copy (owner, 25 Dec 2026: „ketuk 5x ulyah.com masih blm bisa"). */
+const KETUK = `<script data-statis-ketuk="">${String.raw`(function(){var K="ul-logo-taps",W=4000,mem=[];window.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest('a[aria-label="ulyah — beranda"]');if(!a)return;var now=Date.now(),t=[];try{t=JSON.parse(sessionStorage.getItem(K)||"[]")}catch(_){}t=t.concat(mem).filter(function(x,i,s){return now-x<=W&&s.indexOf(x)===i});t.push(now);mem=t;var h=new URL(a.href,location.href).pathname.replace(/\/+$/,""),p=location.pathname.replace(/\/+$/,"");if(t.length>=5){e.preventDefault();e.stopImmediatePropagation();mem=[];try{sessionStorage.removeItem(K)}catch(_){}location.assign(h+"/admin");return}try{sessionStorage.setItem(K,JSON.stringify(t))}catch(_){}if(h===p){e.preventDefault();e.stopImmediatePropagation()}},true)})();`}</script>`;
+const KETUK_LAMA = /<script data-statis-ketuk="">[\s\S]*?<\/script>/g;
 const LAMA = /<link rel="alternate" hreflang="[^"]*" href="[^"]*" data-statis=""\/>/g;
 let berkas = 0, diganti = 0, bertag = 0;
 function jalan(dir: string): void {
@@ -52,6 +58,11 @@ function jalan(dir: string): void {
     let teks = asli.replace(/pub-\d{16}/g, PUB);
     if (teks !== asli) diganti += 1;
     const rel = relative(KELUAR, f).split(sep).join('/');
+    if (rel.endsWith('.html')) {
+      teks = teks.replace(KETUK_LAMA, '');
+      const akhir = teks.indexOf('</head>');
+      if (akhir > 0) teks = teks.slice(0, akhir) + KETUK + teks.slice(akhir);
+    }
     if (rel.endsWith('.html') && rel !== '404.html') {
       teks = teks.replace(LAMA, '');
       const kepala = teks.indexOf('</head>');
@@ -64,5 +75,10 @@ function jalan(dir: string): void {
   }
 }
 jalan(KELUAR);
+if (SITUS === 'ulyah.com') {
+  const f = join(KELUAR, '_redirects');
+  const lama = (existsSync(f) ? readFileSync(f, 'utf8') : '').split('\n').filter((b) => b && !/^\/id(\/\*)? /.test(b));
+  writeFileSync(f, [...lama, '/id / 301', '/id/* /:splat 301'].join('\n') + '\n');
+}
 writeFileSync(join(KELUAR, 'ads.txt'), `google.com, ${PUB}, DIRECT, f08c47fec0942fa0\n`);
 console.log(JSON.stringify({ situs: SITUS, akun: AKUN, berkasDiubah: berkas, kodeDiganti: diganti, halamanHreflang: bertag }));
