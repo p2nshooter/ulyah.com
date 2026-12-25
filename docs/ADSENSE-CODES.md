@@ -10,6 +10,9 @@ Situs di `sites/` juga punya salinan di `sites/<domain>/ADSENSE.txt`.
 karakter saja dari file itu. Situs lain diperiksa di browser oleh
 `.github/workflows/site-audit.yml`.
 
+> **25 Des 2026 — xdaily.xyz dan odaily.xyz beriklan lagi dengan `ca-pub-4906992051458194`** (akun yang sama dengan luaja.com):
+> 1 cuplikan, 1 tag meta, 1 baris ads.txt. Domain lain tidak berubah.
+
 > **23 Des 2026 — ulyah.com, tilawa.de dan dawa.im PINDAH ke `ca-pub-6560360898389273`.** Pemilik: „Klo ada kode
 > AdSense lain di hapus aja“. Kelima situs utama (ulyah.com, tilawa.de, dawa.im, xad.es, 1fr.fr) kini satu akun:
 > 1 cuplikan, 1 tag meta, 1 baris ads.txt. Domain lain tidak berubah.
@@ -1110,48 +1113,48 @@ Tag meta
 
 ## odaily.xyz
 
-Kode dari pemilik, 26 Okt 2026 (situs baru; sempat diberi 8991272269211824).
+Kode dari pemilik, 25 Des 2026.
 
 Cuplikan adsense
 
 ```html
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9221781326457936"
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4906992051458194"
      crossorigin="anonymous"></script>
 ```
 
 Cuplikan ads.txt (https://odaily.xyz/ads.txt)
 
 ```
-google.com, pub-9221781326457936, DIRECT, f08c47fec0942fa0
+google.com, pub-4906992051458194, DIRECT, f08c47fec0942fa0
 ```
 
 Tag meta
 
 ```html
-<meta name="google-adsense-account" content="ca-pub-9221781326457936">
+<meta name="google-adsense-account" content="ca-pub-4906992051458194">
 ```
 
 ## xdaily.xyz
 
-Kode dari pemilik, 26 Okt 2026 (situs baru; sempat diberi 8991272269211824).
+Kode dari pemilik, 25 Des 2026.
 
 Cuplikan adsense
 
 ```html
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5693981744147503"
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4906992051458194"
      crossorigin="anonymous"></script>
 ```
 
 Cuplikan ads.txt (https://xdaily.xyz/ads.txt)
 
 ```
-google.com, pub-5693981744147503, DIRECT, f08c47fec0942fa0
+google.com, pub-4906992051458194, DIRECT, f08c47fec0942fa0
 ```
 
 Tag meta
 
 ```html
-<meta name="google-adsense-account" content="ca-pub-5693981744147503">
+<meta name="google-adsense-account" content="ca-pub-4906992051458194">
 ```
 
 ## dawa.im
