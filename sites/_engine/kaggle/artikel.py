@@ -8,6 +8,10 @@ T0 = time.time()
 MENIT = int("__MENIT__") if "__MENIT__".isdigit() else 240
 HANYA = [x.strip() for x in "__SITUS__".split(",") if x.strip() and "SITUS__" not in x]
 REF = "__REF__" if "REF__" not in "__REF__" else "main"
+ASAL = "__REPO__" if "REPO__" not in "__REPO__" else "p2nshooter/ulyah.com"
+F = "__FOLDER__" if "FOLDER__" not in "__FOLDER__" else "sites"
+# PECAHAN "i/n": notebook ini hanya menulis situs ke-i dari n, supaya sesi paralel tidak menulis situs yang sama
+PECAHAN = re.fullmatch(r"(\d+)/(\d+)", "__PECAHAN__")
 MODEL, REPO, API = "gemma4:26b", "/tmp/repo", "http://127.0.0.1:11434"
 
 def log(*a): print(f"[{(time.time() - T0) / 60:6.1f}m]", *a, flush=True)
@@ -22,8 +26,11 @@ log("perangkat:", "GPU T4×2" if GPU else "CPU", "· menit:", MENIT, "· ref:", 
 sh("command -v zstd || (apt-get update -qq && apt-get install -y -qq zstd)")
 sh("curl -fsSL https://ollama.com/install.sh | sh")
 sh("mkdir -p /opt/node && V=$(curl -fsSL https://nodejs.org/dist/latest-v22.x/SHASUMS256.txt | grep -o 'node-v22[0-9.]*-linux-x64.tar.xz' | head -1) && curl -fsSL https://nodejs.org/dist/latest-v22.x/$V | tar -xJ -C /opt/node --strip-components=1")
-if sh(f"git clone -q --depth 1 --filter=blob:none --sparse --branch {REF} https://github.com/p2nshooter/ulyah.com {REPO} && git -C {REPO} sparse-checkout set sites"):
+if sh(f"git clone -q --depth 1 --filter=blob:none --sparse --branch {REF} https://github.com/{ASAL} {REPO} && git -C {REPO} sparse-checkout set {F}"):
     raise SystemExit("clone gagal")
+if ASAL != "p2nshooter/ulyah.com":  # repo lain memakai mesin ulyah.com, sama seperti workflow situsnya
+    if sh(f"git clone -q --depth 1 --filter=blob:none --sparse https://github.com/p2nshooter/ulyah.com /tmp/asal && git -C /tmp/asal sparse-checkout set sites/_engine && cp -r /tmp/asal/sites/_engine {REPO}/{F}/_engine && cp /tmp/asal/adsense-stack.json {REPO}/"):
+        raise SystemExit("mesin tidak terambil")
 os.environ.update(OLLAMA_MODELS="/tmp/ollama", OLLAMA_SCHED_SPREAD="1", OLLAMA_NUM_PARALLEL=str(PARALEL), OLLAMA_KEEP_ALIVE="30m", OLLAMA_CONTEXT_LENGTH="16384")
 srv = subprocess.Popen(["ollama", "serve"], stdout=open("/tmp/ollama.log", "w"), stderr=subprocess.STDOUT)
 for _ in range(90):
@@ -32,22 +39,23 @@ for _ in range(90):
 if sh(f"ollama pull {MODEL} > /tmp/pull.log 2>&1 || (tail -c 400 /tmp/pull.log; false)"): raise SystemExit("model tidak terunduh")
 log("model siap")
 
-def naskah(d): return glob.glob(f"{REPO}/sites/{d}/content/articles/*.md")
-situs = [d for d in os.listdir(f"{REPO}/sites") if os.path.isfile(f"{REPO}/sites/{d}/site.json")]
+def naskah(d): return glob.glob(f"{REPO}/{F}/{d}/content/articles/*.md")
+situs = sorted(d for d in os.listdir(f"{REPO}/{F}") if os.path.isfile(f"{REPO}/{F}/{d}/site.json"))
 if HANYA: situs = [d for d in situs if d in HANYA]
+if PECAHAN: situs = situs[int(PECAHAN[1])::int(PECAHAN[2])]
 situs.sort(key=lambda d: len(naskah(d)))  # yang paling sedikit artikelnya lebih dulu
 grup = [g for g in (situs[i::PARALEL] for i in range(PARALEL)) if g]
 teks = max(10, int(MENIT - (time.time() - T0) / 60 - (max(8, MENIT * 0.22) if GPU else 4)))
 log(f"{len(situs)} situs · {len(grup)} penulis paralel · {teks} menit menulis")
 mesin = []
 for i, g in enumerate(grup):
-    env = dict(os.environ, MESIN_LOKAL=API, MODEL_LOKAL=MODEL, SITUS=",".join(g), MENIT=str(teks), ANTRE_FOTO=f"/tmp/antre-{i}.jsonl", AUDIT_MANFAAT="0", TARGET_ARTIKEL="500", HARIAN="1")
-    mesin.append(subprocess.Popen(["/opt/node/bin/node", "sites/_engine/mesin-artikel.mjs"], cwd=REPO, env=env, stdout=open(f"/tmp/mesin-{i}.log", "w"), stderr=subprocess.STDOUT))
+    env = dict(os.environ, MESIN_LOKAL=API, MODEL_LOKAL=MODEL, SITUS=",".join(g), MENIT=str(teks), ANTRE_FOTO=f"/tmp/antre-{i}.jsonl", AUDIT_MANFAAT="0", TARGET_ARTIKEL="500", HARIAN="1" if GPU else "0")
+    mesin.append(subprocess.Popen(["/opt/node/bin/node", f"{F}/_engine/mesin-artikel.mjs"], cwd=REPO, env=env, stdout=open(f"/tmp/mesin-{i}.log", "w"), stderr=subprocess.STDOUT))
 
 def antrean():
     return [json.loads(l) for f in glob.glob("/tmp/antre-*.jsonl") for l in open(f) if l.strip()]
 def berubah():
-    out = subprocess.run(["git", "status", "--porcelain", "--untracked-files=all", "--", "sites"], cwd=REPO, capture_output=True, text=True).stdout.splitlines()
+    out = subprocess.run(["git", "status", "--porcelain", "--untracked-files=all", "--", F], cwd=REPO, capture_output=True, text=True).stdout.splitlines()
     return [l[3:] for l in out if l.startswith("??") and l.endswith(".md")], [l[3:] for l in out if l[:2].strip() == "M" and l.endswith(".md")]
 def kemas():
     baru, ubah = berubah()

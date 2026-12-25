@@ -9,9 +9,6 @@ on:
       perangkat: { description: "gpu atau cpu", default: gpu }
       menit: { description: "menit kerja notebook (maks. 290)", default: "250" }
       situs: { description: "batasi ke situs (koma), kosong = semua", default: "" }
-  push:
-    branches: [claude/mesin-artikel-kaggle]
-    paths: ['sites/_engine/kaggle/artikel.py', 'sites/_engine/kaggle/terapkan.mjs', '.github/workflows/mesin-artikel-kaggle.yml']
   schedule:
     - cron: '7 0 * * *' # GPU
     - cron: '7 1,7,13,19 * * *' # CPU
@@ -21,17 +18,39 @@ permissions:
   actions: write
 
 jobs:
+  rencana:
+    runs-on: ubuntu-latest
+    outputs:
+      perangkat: ${{ steps.p.outputs.perangkat }}
+      pecahan: ${{ steps.p.outputs.pecahan }}
+    steps:
+      - id: p
+        env:
+          P: ${{ inputs.perangkat || (github.event.schedule == '7 0 * * *' && 'gpu') || 'cpu' }}
+        run: |
+          # GPU separuh situs, 4 lajur CPU membagi separuh sisanya; bergantian tiap hari supaya foto naskah CPU
+          # dilukis GPU keesokan harinya. Tidak ada dua notebook menulis situs yang sama.
+          H=$(( $(date -u +%s) / 86400 % 2 ))
+          if [ "$P" = cpu ]; then o=$((1 - H)); L="[\"$o/8\",\"$((o + 2))/8\",\"$((o + 4))/8\",\"$((o + 6))/8\"]"; else P=gpu; L="[\"$H/2\"]"; fi
+          printf 'perangkat=%s\npecahan=%s\n' "$P" "$L" >> "$GITHUB_OUTPUT"
+
   kaggle:
+    needs: rencana
     runs-on: ubuntu-latest
     timeout-minutes: 358
+    strategy:
+      fail-fast: false
+      matrix:
+        pecahan: ${{ fromJSON(needs.rencana.outputs.pecahan) }}
     concurrency:
-      group: mesin-artikel-kaggle-${{ github.event_name == 'push' && 'uji' || inputs.perangkat || (github.event.schedule == '7 0 * * *' && 'gpu') || 'cpu' }}
+      group: mesin-artikel-kaggle-${{ needs.rencana.outputs.perangkat }}-${{ matrix.pecahan }}
       cancel-in-progress: false
     env:
-      PERANGKAT: ${{ github.event_name == 'push' && 'gpu' || inputs.perangkat || (github.event.schedule == '7 0 * * *' && 'gpu') || 'cpu' }}
-      MENIT: ${{ github.event_name == 'push' && '45' || inputs.menit || (github.event.schedule == '7 0 * * *' && '250') || '285' }}
-      SITUS: ${{ github.event_name == 'push' && '2th.my.id' || inputs.situs }}
-      REF: ${{ github.event_name == 'push' && github.ref_name || 'main' }}
+      PERANGKAT: ${{ needs.rencana.outputs.perangkat }}
+      PECAHAN: ${{ matrix.pecahan }}
+      MENIT: ${{ inputs.menit || (needs.rencana.outputs.perangkat == 'gpu' && '250') || '285' }}
+      SITUS: ${{ inputs.situs }}
+      REF: main
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,10 +67,10 @@ jobs:
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: |
-          sed -e "s|__MENIT__|${MENIT}|g" -e "s|__SITUS__|${SITUS}|g" -e "s|__REF__|${REF}|g" sites/_engine/kaggle/artikel.py > /tmp/artikel.py
+          sed -e "s|__MENIT__|${MENIT}|g" -e "s|__SITUS__|${SITUS}|g" -e "s|__REF__|${REF}|g" -e "s|__PECAHAN__|${PECAHAN}|g" sites/_engine/kaggle/artikel.py > /tmp/artikel.py
           cpu=""; [ "$PERANGKAT" = cpu ] && cpu=--cpu
           kode=0
-          python3 sites/_engine/kaggle/dorong.py /tmp/artikel.py out --nama "mesin-artikel-$PERANGKAT" $cpu --tunggu-slot-menit 20 --batas-menit $((MENIT + 30)) --ekor 80 || kode=$?
+          python3 sites/_engine/kaggle/dorong.py /tmp/artikel.py out --nama "mesin-artikel-$PERANGKAT-${PECAHAN%%/*}" $cpu --tunggu-slot-menit 20 --batas-menit $((MENIT + 30)) --ekor 80 || kode=$?
           if [ "$kode" = 2 ]; then echo "::notice::kuota GPU Kaggle minggu ini habis — jalur CPU tetap jalan"; exit 0; fi
           [ -f out/hasil.tar.gz ] || exit "$kode"
       - name: Terapkan, periksa, unggah ke R2
@@ -61,21 +80,11 @@ jobs:
           R2_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           R2_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
           R2_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
-          MESIN_LOKAL: ${{ github.event_name == 'push' && 'uji' || '' }} # uji dorong: tanpa unggah ke R2
         run: |
           git pull -q --rebase origin "$REF"
           node sites/_engine/kaggle/terapkan.mjs out
-      - name: Hasil uji (hanya saat uji dorong)
-        if: github.event_name == 'push' && hashFiles('out/hasil.tar.gz') != ''
-        uses: actions/upload-artifact@v4
-        with:
-          name: hasil-uji-kaggle
-          path: |
-            out/hasil.tar.gz
-            out/ringkasan.json
-          retention-days: 3
       - name: Kirim ke main + deploy
-        if: github.event_name != 'push' && steps.terapkan.outputs.situs != ''
+        if: steps.terapkan.outputs.situs != ''
         env:
           GH_TOKEN: ${{ github.token }}
           SITUS_HASIL: ${{ steps.terapkan.outputs.situs }}
