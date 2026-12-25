@@ -2,6 +2,8 @@
 slug: sylt-fohr-amrum-pellworm-and-the-halligen-correctly-assess-the-north
 title: "Sylt, Föhr, Amrum, Pellworm and the Halligen: correctly assess the North Frisian Islands"
 description: "Sylt, Föhr, Amrum, Pellworm and the Halligen in character comparison: dam or ferry, quiet and lively places, Kniepsand, Landunter and which island suits you."
+image: /img/nordfriesische-inseln.webp
+imageAlt: "Sylt, Föhr, Amrum, Pellworm and the Halligen: correctly assess the North Frisian Islands"
 ---
 Anyone who hears “North Frisian Islands” usually thinks of Sylt first: thatched roof, champagne, sports cars in the parking lot. This picture is not entirely wrong, but it only shows a small section. Even on Sylt there are quiet villages on the mudflats, and right next to them are islands that tick completely differently: the green, rural Föhr, the dune-rich Amrum with its huge sandy beach, the quiet Pellworm behind its dike and the Halligen, tiny islands without a high protective dike on which the houses stand on artificial hills. This guide will help you assess the islands based on their character so that your vacation matches what you really want.
 

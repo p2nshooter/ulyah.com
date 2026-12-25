@@ -2,6 +2,8 @@
 slug: how-to-read-your-electricity-bill
 title: How to read your electricity bill line by line and see which part you can cut
 description: A complete guide to understanding your electricity bill in Spain: power, energy, network tolls, taxes, meter rental, CUPS, time-of-use periods and the data you need in order to save.
+image: /img/como-leer-la-factura-de-la-luz.webp
+imageAlt: "How to read your electricity bill line by line and see which part you can cut"
 ---
 The electricity bill is one of the most important documents in household finances and, at the same time, one of the least understood. Many people look only at the total and the payment date, but those two or three pages hold all the information you need to spend less: how much power you have contracted, how much energy you use and at what times, what price you pay for each kilowatt-hour, and which part of the amount is taxes that do not depend on you.
 

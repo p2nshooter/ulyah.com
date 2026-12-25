@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
+image: /img/lavadora-y-lavavajillas-eficientes.webp
+imageAlt: "Lavadora y lavavajillas eficientes: programas, temperaturas y horarios que ahorran"
 ---
 La lavadora y el lavavajillas son dos de los electrodomésticos que más se usan en un hogar familiar. Juntos pueden consumir entre 350 y 550 kWh al año, además de agua y detergente. La mayor parte de esa energía no la gasta el motor, sino la **resistencia que calienta el agua**. Por eso, la temperatura y el programa elegidos tienen mucho más peso en el consumo que el propio aparato.
 

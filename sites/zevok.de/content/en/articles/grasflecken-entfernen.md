@@ -2,6 +2,8 @@
 slug: remove-grass-soil-and-mud-stains-from-children-s-trousers-jerseys
 title: "Remove grass, soil and mud stains: from children's trousers, jerseys, trainers and carpet"
 description: "Grass stains are combination stains made of dye and protein, earth is pigment: This is how green knees, muddy jerseys and dirty sneakers become clean again without smudging."
+image: /img/grasflecken-entfernen.webp
+imageAlt: "Remove grass, soil and mud stains: from children's trousers, jerseys, trainers and carpet"
 ---
 Children coming from the playground, soccer players after a rainy game, gardeners after mowing the lawn, dog owners after walking through muddy fields: grass, soil and mud constantly end up on clothes, shoes and carpets. Many of these stains are considered hopeless, especially the green knees on light-colored pants. They can usually be easily removed if you know what they are made of and follow the correct order.
 

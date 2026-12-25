@@ -2,6 +2,8 @@
 slug: fridges-and-freezers-consumption-and-tips
 title: Fridges and freezers: how much they use and tips for making them use less
 description: How much electricity fridges and freezers use, which temperature to set, where to put them, how to check the seals, when to defrost and when it pays to replace an old appliance.
+image: /img/frigorifico-y-congelador-consumo-y-trucos.webp
+imageAlt: "Fridges and freezers: how much they use and tips for making them use less"
 ---
 The fridge is the only major appliance that runs 24 hours a day, 365 days a year. Although its power is low, running continuously makes it, in many homes without electric heating, one of the biggest users of electricity, especially if it is old or used badly. An extra freezer in the garage or storeroom can add even more.
 

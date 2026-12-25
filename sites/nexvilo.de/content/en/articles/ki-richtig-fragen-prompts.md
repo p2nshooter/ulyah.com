@@ -2,6 +2,8 @@
 slug: ask-correctly-how-to-get-better-answers-from-ai-with-templates
 title: "Ask correctly: How to get better answers from AI (with templates)"
 description: "How to formulate questions for ChatGPT, Gemini or Copilot so that the answers fit: context, role, goal, format, examples and questions, with templates for typical everyday tasks."
+image: /img/ki-richtig-fragen-prompts.webp
+imageAlt: "Ask correctly: How to get better answers from AI (with templates)"
 ---
 Two people seemingly ask an AI assistant the same question. One gets a general, meaningless answer, the other gets a precise text that she can use almost unchanged. The difference is rarely due to the AI, but rather the way the question was asked. The input to an AI is called a **prompt**, and good prompts are not a secret science. With a few simple rules you will get significantly better results. This guide explains the basics, shows typical mistakes and gives you templates for everyday tasks that you can try out straight away.
 

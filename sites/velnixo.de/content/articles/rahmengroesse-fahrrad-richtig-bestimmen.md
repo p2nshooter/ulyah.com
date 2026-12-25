@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/rahmengroesse-fahrrad-richtig-bestimmen.webp
+imageAlt: "Rahmengröße richtig bestimmen: Schrittlänge messen, Formel anwenden, Probe fahren"
 ---
 Die Rahmengröße ist die wichtigste Zahl beim Fahrradkauf, und gleichzeitig die, über die am meisten Unsicherheit herrscht. Ein Rad mit zu großem Rahmen ist schwer zu kontrollieren, du kommst beim Anhalten kaum mit den Füßen auf den Boden und musst dich weit nach vorne strecken. Ein zu kleiner Rahmen wirkt zunächst wendig, führt aber auf Dauer zu einer gestauchten Haltung, zu Knieschmerzen und zu verschenkter Kraft.
 

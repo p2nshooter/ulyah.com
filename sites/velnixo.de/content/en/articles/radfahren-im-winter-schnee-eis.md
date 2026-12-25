@@ -2,6 +2,8 @@
 slug: cycling-in-winter-safe-in-cold-snow-and-slippery-conditions
 title: "Cycling in winter: safe in cold, snow and slippery conditions"
 description: "Cycling in winter: studded tires and tire pressure, driving technique on snow and slippery surfaces, clothing in layers, road salt, Pedelec battery and when to change."
+image: /img/radfahren-im-winter-schnee-eis.webp
+imageAlt: "Cycling in winter: safe in cold, snow and slippery conditions"
 ---
 Many bikes disappear into the basement in November and only come out again in March. Cycling in winter is often better than its reputation: the paths are emptier, the air is clear, and those who exercise are less cold than at the bus stop. In many cities, important cycle paths are now cleared even in winter. Nevertheless, the cold season places special demands on the rider, bike and riding technique.
 

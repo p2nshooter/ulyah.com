@@ -2,6 +2,8 @@
 slug: surveillance-camera-and-video-doorbell-at-home-what-is-allowed-and
 title: "Surveillance camera and video doorbell at home: What is allowed and how to use them safely"
 description: Where you can hang cameras on the house, in the apartment and on the door, what applies to neighbors, guests, tenants and babysitters and how to protect the camera, cloud and recordings from…
+image: /img/ueberwachungskamera-zuhause-recht.webp
+imageAlt: "Surveillance camera and video doorbell at home: What is allowed and how to use them safely"
 ---
 A camera on the front door shows who is ringing the doorbell, even if you are not at home. A camera in the living room reveals whether the dog is lying on the sofa again. A camera in the garden should deter burglars. Smart cameras and video doorbells have become inexpensive and can be set up in minutes. But hardly any other smart home topic is legally as sensitive. Anyone who films incorrectly violates the rights of neighbors, passers-by or roommates and risks warnings, injunctions or fines. There is also the question of IT security: a poorly secured camera can become a window into your home. This guide explains the most important rules and shows you how to use cameras responsibly.
 

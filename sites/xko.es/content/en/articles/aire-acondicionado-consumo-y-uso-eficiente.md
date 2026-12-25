@@ -2,6 +2,8 @@
 slug: air-conditioning-running-costs
 title: Air conditioning: how much it uses and how to run it for less
 description: What an air conditioner really costs to run, what SEER and the energy label mean, which temperature to set, tips for using it, maintenance and how to choose a new unit.
+image: /img/aire-acondicionado-consumo-y-uso-eficiente.webp
+imageAlt: "Air conditioning: how much it uses and how to run it for less"
 ---
 Air conditioning has gone from a luxury to a necessity in much of Spain. Heatwaves last longer, tropical nights are more frequent, and in many inland and southern cities it is hard to sleep in summer without cooling. At the same time, air conditioning can send the electricity bill soaring if it is used badly or if the unit is old and inefficient.
 

@@ -2,6 +2,8 @@
 slug: wash-wool-cashmere-and-silk-by-hand-or-machine-without-matting-or
 title: "Wash wool, cashmere and silk: by hand or machine, without matting or shrinking"
 description: Why wool becomes felted, when airing is enough, how to hand wash and the wool program, how to wash silk gently, how to dry sweaters correctly and how to prevent clothes moths.
+image: /img/wolle-und-seide-waschen.webp
+imageAlt: "Wash wool, cashmere and silk: by hand or machine, without matting or shrinking"
 ---
 A favorite sweater that is only a child's size after one wash. A silk scarf that is dull and stained after washing. A cashmere jacket full of little knots. Natural fibers like wool, cashmere and silk are some of the most beautiful and durable materials available, but they are less forgiving than cotton or polyester. If you know their characteristics, you can still easily care for them at home and rarely have to take them to the cleaners.
 

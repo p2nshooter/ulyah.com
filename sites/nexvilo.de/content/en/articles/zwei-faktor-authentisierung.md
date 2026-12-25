@@ -2,6 +2,8 @@
 slug: two-factor-authentication-simply-explained-the-second-key-for-your
 title: "Two-factor authentication simply explained: The second key for your accounts"
 description: What two-factor authentication is, what methods there are (SMS, app, security key, passkey), how to turn it on for email, Google, Apple and Co. and secure recovery codes.
+image: /img/zwei-faktor-authentisierung.webp
+imageAlt: "Two-factor authentication simply explained: The second key for your accounts"
 ---
 Imagine someone found out your password, through a data leak, a fake website, or just guessing. Without any further protection, he can now log into your account, read your emails, order on your behalf or transfer money. With **two-factor authentication** (often called 2FA), the password alone is not enough. The attacker would also need something that only you have, usually your smartphone. This guide explains how it works, what methods there are, which is safest and how you can set it up without locking yourself out in an emergency.
 

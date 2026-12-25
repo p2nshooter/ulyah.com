@@ -2,6 +2,8 @@
 slug: creating-images-with-ai-this-is-how-it-works-and-what-you-have-to
 title: "Creating images with AI: This is how it works and what you have to consider legally"
 description: How AI image generators work, how you describe good images, what you can use them for, when copyright, trademark and personal rights apply and how you label AI images correctly.
+image: /img/ki-bilder-erstellen-rechte.webp
+imageAlt: "Creating images with AI: This is how it works and what you have to consider legally"
 ---
 A unicorn on a combine harvester in the style of an old oil painting, a logo for the bowling club, an image for the invitation to the summer party: with AI image generators, what would previously have required a graphic designer or hours of image editing can be created in seconds. Programs like the image functions of ChatGPT, Google Gemini, Microsoft Designer and Copilot, Adobe Firefly, Midjourney or Stable Diffusion make this possible for everyone. But questions quickly arise: Can I use the image on my website? Who does it belong to? Can I have myself or other people portrayed? This guide explains how AI images are created, how you can get better results and what you should legally consider.
 

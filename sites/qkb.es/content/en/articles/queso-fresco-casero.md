@@ -2,6 +2,8 @@
 slug: how-to-make-homemade-fresh-cheese-with-rennet-step-by-step
 title: How to make homemade fresh cheese with rennet, step by step
 description: "The complete recipe for homemade Burgos-type fresh cheese with pasteurized milk and rennet: ingredients, temperatures, curd cutting, molding, salting, conservation and troubleshooting."
+image: /img/queso-fresco-casero.webp
+imageAlt: "How to make homemade fresh cheese with rennet, step by step"
 ---
 Fresh cheese is the best gateway to the world of homemade cheese making. It does not need a maturation cave or months of waiting: in one afternoon a liter of milk is transformed into a tender, white and soft cheese, similar to the Burgos cheese found in any Spanish market. All you need is milk, rennet, a little salt, a thermometer and some patience.
 

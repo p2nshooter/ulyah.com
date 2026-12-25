@@ -2,6 +2,8 @@
 slug: electricity-social-discount-bono-social
 title: The electricity social discount (bono social): who can claim it, discounts and how to apply
 description: What Spain's electricity social discount is, the income thresholds and special circumstances, the categories of vulnerable consumer, how to apply step by step and the common mistakes that delay it.
+image: /img/bono-social-electrico.webp
+imageAlt: "The electricity social discount (bono social): who can claim it, discounts and how to apply"
 ---
 The electricity social discount — the *bono social eléctrico* — is a reduction on the electricity bill for low-income households or households in especially vulnerable situations. It can save hundreds of euros a year and, in the most serious cases, protects against disconnection. Even so, many families who could benefit do not apply, either because they do not know they qualify or because the process looks complicated.
 

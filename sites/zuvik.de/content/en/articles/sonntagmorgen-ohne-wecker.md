@@ -2,6 +2,8 @@
 slug: sunday-morning-without-an-alarm-clock
 title: Sunday morning without an alarm clock
 description: During the week, the Albrecht family rushes from appointment to appointment. Then the children invent a Sunday without a plan. About free time, pancakes in your pajamas and rituals without a program.
+image: /img/sonntagmorgen-ohne-wecker.webp
+imageAlt: "Sunday morning without an alarm clock"
 ---
 The Albrecht family calendar hung on the refrigerator door, and it was colorful. Red for Lukas: football on Tuesdays and Thursdays, piano on Wednesdays. Green for Hanna: swimming on Mondays, ballet on Fridays, and the theater group on Saturday mornings. Blue for Mama Christine, who, as a tax advisor, often met clients on Saturdays. Yellow for dad Markus, who was the soccer coach of the E-youth twice a week, including Lukas' team. At the weekend there were birthdays, visits to the grandparents in Fulda, tournaments, performances.
 

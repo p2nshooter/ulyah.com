@@ -9,6 +9,8 @@ sources:
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
   - Verbraucherzentrale: Umweltfreundliche Putzmittel – vier Mittel reichen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742
   - Umweltbundesamt: Häufige Fragen bei Schimmelbefall | https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/haeufige-fragen-bei-schimmelbefall
+image: /img/fliesenfugen-reinigen.webp
+imageAlt: "Fliesenfugen reinigen: graue Fugen wieder hell und Silikon richtig pflegen"
 ---
 Fliesen selbst sind schnell abgewischt. Was ein Bad oder eine Küche alt und ungepflegt aussehen lässt, sind meist die Fugen. Aus hellem Grau wird über die Jahre ein fleckiges Dunkelgrau, in den Ecken der Dusche zeigen sich schwarze Punkte, und auf dem Küchenboden haben sich die Fugen zu dunklen Linien zwischen sauberen Fliesen verwandelt. Der Grund: Fugen sind rau und oft porös. Schmutz, Seifenreste, Fett und Feuchtigkeit setzen sich darin fest, wo ein Wischtuch kaum hinkommt.
 

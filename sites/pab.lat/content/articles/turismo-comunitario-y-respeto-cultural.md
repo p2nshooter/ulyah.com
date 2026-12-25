@@ -3,6 +3,8 @@ title: "Turismo comunitario y respeto cultural en América Latina: viajar con la
 description: "Qué es el turismo comunitario, cómo reconocer una oferta genuina, fotos con permiso, artesanías a precio justo, estancias con familias, niños y regalos, lugares sagrados y pueblos afrodescendientes."
 category: ciudades-y-cultura
 date: 2026-10-11
+image: /img/turismo-comunitario-y-respeto-cultural.webp
+imageAlt: "Turismo comunitario y respeto cultural en América Latina: viajar con las comunidades, no a costa de ellas"
 ---
 Pasar una noche en la casa de una familia en una isla del lago Titicaca, aprender a teñir lana con plantas en un pueblo maya junto al lago de Atitlán, recorrer la selva con un guía kichwa que conoce cada planta medicinal o compartir la cocina de una comunidad afrodescendiente en la costa del Pacífico: el turismo comunitario permite conocer América Latina desde dentro, a través de las personas que la habitan.
 

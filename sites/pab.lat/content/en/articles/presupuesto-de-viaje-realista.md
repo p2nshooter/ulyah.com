@@ -2,6 +2,8 @@
 slug: how-to-calculate-a-realistic-travel-budget-for-latin-america-step-by
 title: How to calculate a realistic travel budget for Latin America, step by step
 description: "A method to calculate how much your trip costs: style, fixed expenses, daily expenses, large excursions, invisible costs, unforeseen costs, seasons, inflation and how to save without risks."
+image: /img/presupuesto-de-viaje-realista.webp
+imageAlt: "How to calculate a realistic travel budget for Latin America, step by step"
 ---
 "How much does it cost to travel through Latin America?" It is one of the most frequently asked questions by those preparing a trip, and also one of the most difficult to answer. The region includes very cheap destinations and others that are surprisingly expensive, countries with stable currencies and others with high inflation, seasons in which prices double and travelers who spend ten times more than others visiting the same place. Therefore, any general figure is of little use.
 

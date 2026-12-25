@@ -2,6 +2,8 @@
 slug: citric-acid-in-the-household-decalcify-with-little-odor-dose
 title: "Citric acid in the household: decalcify with little odor, dose correctly, use safely"
 description: "Citric acid as a low-odor limescale remover: how to dose it correctly, why it shouldn't get hot, where it helps, where it hurts and why lemon juice is not a substitute."
+image: /img/zitronensaeure.webp
+imageAlt: "Citric acid in the household: decalcify with little odor, dose correctly, use safely"
 ---
 If you want to remove limescale but don't like the smell of vinegar, sooner or later you'll end up with citric acid. The white powder is almost odorless, inexpensive and easy to find in drugstores and supermarkets. Many commercially available limescale cleaners contain citric acid as an active ingredient. Nevertheless, it is not a tool that can be used everywhere without hesitation. Like any acid, it attacks sensitive materials and, if used incorrectly, can even cause new deposits.
 

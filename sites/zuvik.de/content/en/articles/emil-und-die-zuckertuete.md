@@ -2,6 +2,8 @@
 slug: emil-and-the-sugar-bag
 title: Emil and the sugar bag
 description: Emil comes to school, the sugar cone is almost as big as him, and everyone is happy - except Emil. About fears before the first day of school, a test run and the right to rest.
+image: /img/emil-und-die-zuckertuete.webp
+imageAlt: "Emil and the sugar bag"
 ---
 The sugar bag had been in the living room for a week, in a corner behind the sofa, wrapped in a bedsheet. Emil wasn't allowed to look at her, that was the agreement. But he saw her tip peeking out from under the sheet, blue with silver stars, and he knew she was almost as tall as he was.
 

@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Comisión Nacional de los Mercados y la Competencia (CNMC) | https://www.cnmc.es/
   - CNMC: comparador de ofertas de energía | https://comparador.cnmc.gob.es/
+image: /img/cambiar-la-potencia-contratada.webp
+imageAlt: "Cambiar la potencia contratada: pasos, costes y cuándo merece la pena"
 ---
 Ajustar la potencia contratada es una de las formas más sencillas de reducir la factura de la luz de forma permanente. Si tienes más potencia de la que usas, bajarla supone un ahorro cada mes sin cambiar ningún hábito. Si, por el contrario, el contador salta con frecuencia porque has instalado una bomba de calor o un cargador para el coche, subirla puede ser necesario.
 

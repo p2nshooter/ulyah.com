@@ -2,6 +2,8 @@
 slug: remove-limescale-in-the-shower-glass-wall-fittings-and-shower-head
 title: "Remove limescale in the shower: glass wall, fittings and shower head"
 description: Remove lime and lime soap from the shower wall, fittings, shower head and tiles without damaging joints, natural stone or coatings, and slow down new formation daily.
+image: /img/kalk-in-der-dusche.webp
+imageAlt: "Remove limescale in the shower: glass wall, fittings and shower head"
 ---
 In hardly any other room is hard water more evident than in the shower. After a few days, the glass wall is covered in white drip edges, the faucet loses its shine, and water suddenly sprays out of the shower head in all directions. What sticks there is usually a mixture of lime and soap residue, the so-called **lime soap**. It gets thicker with every shower and becomes increasingly difficult to remove.
 

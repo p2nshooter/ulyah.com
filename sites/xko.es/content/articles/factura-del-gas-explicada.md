@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - CNMC: comparador de ofertas de energía | https://comparador.cnmc.gob.es/
   - Comisión Nacional de los Mercados y la Competencia (CNMC) | https://www.cnmc.es/
+image: /img/factura-del-gas-explicada.webp
+imageAlt: "La factura del gas explicada: término fijo, consumo, TUR y cómo pagar menos"
 ---
 En muchas viviendas españolas, el gas natural calienta el agua, alimenta la calefacción y, a veces, la cocina. Su factura se parece a la de la luz en algunos aspectos, como la existencia de una parte fija y otra variable, pero tiene particularidades propias: el consumo se mide en metros cúbicos y se factura en kilovatios hora, existe una tarifa regulada llamada TUR con varios escalones y las revisiones de la instalación tienen sus propias normas.
 

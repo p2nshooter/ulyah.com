@@ -2,6 +2,8 @@
 slug: winterize-your-bike-and-store-it-properly-step-by-step-through-the
 title: "Winterize your bike and store it properly: step by step through the cold season"
 description: "Whether you continue riding in winter or store your bike until spring: This is how you protect the frame, chain, brakes, tires and e-bike battery from cold, moisture and road salt."
+image: /img/fahrrad-winterfest-machen-einlagern.webp
+imageAlt: "Winterize your bike and store it properly: step by step through the cold season"
 ---
 When the days get shorter and the first road salt is on the roads, cyclists are faced with a decision: keep riding or store their bikes until spring? Both are completely fine. The only important thing is that the bike is well prepared in one way or another. Cold, wet and especially salt take a toll on metal, storage and electronics. A bike that spends the winter unprotected in a damp yard or is left wet in the cellar after every salt trip often looks sad in March.
 

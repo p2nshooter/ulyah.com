@@ -10,6 +10,8 @@ sources:
   - Verbraucherzentrale: Wenn die Waschmaschine müffelt | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
   - Forum Waschen: Alternative Putzmittel – natürlich waschen und putzen? | https://forum-waschen.de/alternative-putzmittel-natuerlich-waschen-und-putzen-geht-das/
   - Verbraucherzentrale: Obst und Gemüse mit Natron waschen – bringt das was? | https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/obst-und-gemuese-mit-natron-waschen-bringt-das-wirklich-was-109996
+image: /img/essig-im-haushalt.webp
+imageAlt: "Essig im Haushalt: wo er hilft, wo er schadet und wie du ihn richtig dosierst"
 ---
 Essig gilt als Allzweckwaffe im Haushalt. Er ist günstig, steht ohnehin im Küchenschrank und soll gegen Kalk, Schlieren, Gerüche und sogar Bakterien helfen. Tatsächlich ist Essig ein wirksames Mittel, aber kein harmloses Wundermittel. Er ist eine Säure, und Säuren lösen nicht nur Kalk, sondern greifen auch Naturstein, manche Metalle und Gummi an. Wer Essig überall einsetzt, kann mehr Schaden anrichten als Nutzen bringen.
 

@@ -2,6 +2,8 @@
 slug: windows-11-slow-here-s-how-to-make-your-pc-run-fast-again-without
 title: "Windows 11 slow? Here's how to make your PC run fast again without breaking anything"
 description: "If Windows 11 is slow: clean up autostart, free up memory, check updates and drivers, rule out malware and recognize when an SSD or more RAM really helps."
+image: /img/windows-11-langsam-schneller-machen.webp
+imageAlt: "Windows 11 slow? Here's how to make your PC run fast again without breaking anything"
 ---
 The computer takes what feels like an eternity to start up in the morning, the browser stutters, and every program opens with a delay. A slow PC costs nerves and time, and a new device often seems to be the only solution. But that is rarely the case. In most cases, Windows 11 can be significantly accelerated using on-board tools. This guide goes through the causes one by one, from quick fixes to upgrades that are really worth it. You don't need any additional programs for this, and none of the measures endanger your data.
 

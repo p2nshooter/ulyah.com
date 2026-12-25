@@ -2,6 +2,8 @@
 slug: swim-safely-in-the-north-and-baltic-seas-keep-an-eye-on-flags
 title: "Swim safely in the North and Baltic Seas: keep an eye on flags, currents, jellyfish and children"
 description: What the flags on the beach mean, how to recognize currents on groynes and tidal creeks, why swimming animals are dangerous in offshore winds and what helps with jellyfish and emergencies.
+image: /img/sicher-baden-am-meer.webp
+imageAlt: "Swim safely in the North and Baltic Seas: keep an eye on flags, currents, jellyfish and children"
 ---
 A summer day by the sea, the children run into the water, the sun glitters on the waves. Most bathing days on the North and Baltic Seas go exactly the way you want them to. But the sea is not a swimming pool: there are currents that you can hardly see from the outside, wind that can blow an air mattress out in minutes, and water that is significantly colder than the air. Anyone who can read the signs on the beach will swim more relaxed and react correctly in an emergency. This guide explains the flags, the typical dangers of both coasts, how to deal with jellyfish and what to do if someone needs help. It doesn't replace a swimming course or a first aid course, but it does help you recognize the most important situations.
 

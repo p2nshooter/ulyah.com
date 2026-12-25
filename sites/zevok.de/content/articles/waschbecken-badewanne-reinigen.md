@@ -9,6 +9,8 @@ sources:
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
   - Verbraucherzentrale: Umweltfreundliche Putzmittel – vier Mittel reichen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742
   - Verbraucherzentrale: Abfälle nicht in Toilette und Waschbecken entsorgen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/abfaelle-nicht-in-toilette-und-waschbecken-entsorgen-25920
+image: /img/waschbecken-badewanne-reinigen.webp
+imageAlt: "Waschbecken und Badewanne reinigen: das passende Mittel für jedes Material"
 ---
 Waschbecken und Badewanne sehen auf den ersten Blick ähnlich aus, bestehen aber aus ganz unterschiedlichen Materialien. Ein klassisches Waschbecken aus Keramik verzeiht fast alles. Eine Acrylwanne bekommt dagegen schon von einem kratzigen Schwamm feine Spuren, und ein Waschtisch aus Mineralguss kann durch einen starken Kalkreiniger stumpf werden. Wer alles mit demselben Mittel und derselben Technik putzt, riskiert Schäden, die sich nicht mehr beheben lassen.
 

@@ -2,6 +2,8 @@
 slug: dad-s-early-shift-and-the-sandwich-secret
 title: "Dad's early shift and the sandwich secret"
 description: "When Dad has an early shift at the hospital, he's gone before the kids wake up. About shift work, little pieces of paper in the lunch box and closeness, even if you hardly see each other."
+image: /img/papas-fruehschicht.webp
+imageAlt: "Dad's early shift and the sandwich secret"
 ---
 Stefan Wagner left the house at 5:10 a.m. He worked as a nurse in the intensive care unit of a hospital in Bremen, and in the weeks with an early shift, his shift started at six. He got dressed in the dark, drank coffee standing up, and then crept past the children's rooms where Noah and Frieda were sleeping. Sometimes he would stop at the door and listen to them breathing for a while.
 

@@ -2,6 +2,8 @@
 slug: descaling-kettles-and-coffee-machines-means-instructions-and-frequency
 title: "Descaling kettles and coffee machines: means, instructions and frequency"
 description: "How to properly descale kettles, filter coffee machines and fully automatic machines: which product is suitable for what, how often it is necessary and how you can stop limescale from the outset."
+image: /img/entkalken-wasserkocher-kaffeemaschine.webp
+imageAlt: "Descaling kettles and coffee machines: means, instructions and frequency"
 ---
 White flakes in tea, a kettle that takes longer and longer, and a coffee machine that gurgles, drips and delivers lukewarm coffee: there is almost always limescale behind it. In many regions of Germany, tap water is hard, and every time it is heated, some of the dissolved minerals remain as a solid layer. This layer grows inconspicuously until it occupies heating elements, lines and valves to such an extent that devices work slower, louder and less economically.
 

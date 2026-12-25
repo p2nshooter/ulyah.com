@@ -2,6 +2,8 @@
 slug: plan-a-bike-tour-route-stages-equipment-and-accommodation-step-by-step
 title: "Plan a bike tour: route, stages, equipment and accommodation step by step"
 description: "How to plan a bike tour that suits you: realistic daily stages, route planning with map and app, altitude, weather, packing list, food, accommodation and a plan B for the journey."
+image: /img/radtour-planen-schritt-fuer-schritt.webp
+imageAlt: "Plan a bike tour: route, stages, equipment and accommodation step by step"
 ---
 A bike tour can be an afternoon on the river, a weekend from place to place or a trip lasting several weeks across Germany. As different as these tours are, the basics of planning are the same: How far can and want to go? Which route is suitable? What do you have to take with you? Where do I sleep? And what do I do if something goes wrong?
 

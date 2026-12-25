@@ -2,6 +2,8 @@
 slug: going-on-holiday-by-train-tickets-luggage-children-bike-and-what
 title: "Going on holiday by train: tickets, luggage, children, bike and what applies in the event of a delay"
 description: "Train holiday without stress: saver price or flex price, children travel, luggage, bicycle on the train, passenger rights in the event of delays and the route to accommodation."
+image: /img/mit-der-bahn-in-den-urlaub.webp
+imageAlt: "Going on holiday by train: tickets, luggage, children, bike and what applies in the event of a delay"
 ---
 Going on holiday by train has many advantages: you arrive relaxed, can read, play or sleep on the way, save yourself in traffic jams and looking for a parking space and travel is much more climate-friendly than by car or plane. At the same time, the train has its pitfalls: delays, full trains during the holidays and the question of how to get from the train station to the holiday apartment with suitcases, children and a bicycle. This guide explains how to plan a train trip so that it becomes the first nice part of your vacation.
 

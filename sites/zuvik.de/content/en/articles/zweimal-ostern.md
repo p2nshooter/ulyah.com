@@ -2,6 +2,8 @@
 slug: twice-easter
 title: Twice Easter
 description: "Lilly celebrates Easter in two apartments and doesn't say how nice it was with the other parent. A story about children of separation, loyalty and permission to love both parents."
+image: /img/zweimal-ostern.webp
+imageAlt: "Twice Easter"
 ---
 “Does the Easter Bunny even know where I am?” asked Lilly.
 

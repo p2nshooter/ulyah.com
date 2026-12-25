@@ -2,6 +2,8 @@
 slug: child-seat-or-bike-trailer-take-children-safely-on-the-bike
 title: Child seat or bike trailer? Take children safely on the bike
 description: "Child seat, trailer, cargo bike or trailer: which solution suits which age, what is allowed and how children can ride safely and comfortably."
+image: /img/kindersitz-oder-fahrradanhaenger.webp
+imageAlt: "Child seat or bike trailer? Take children safely on the bike"
 ---
 Many parents want to take their children with them on their bikes from an early age: to daycare, shopping or on a weekend trip. There are several solutions for this, and each has its strengths. A child seat is easy and quick to install, a trailer offers more protection and space, a cargo bike carries children and shopping at the same time, and a trailer allows older children to ride along.
 

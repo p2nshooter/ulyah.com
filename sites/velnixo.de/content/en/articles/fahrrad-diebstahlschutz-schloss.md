@@ -2,6 +2,8 @@
 slug: secure-your-bike-against-theft-locks-locking-coding-and-insurance
 title: "Secure your bike against theft: locks, locking, coding and insurance"
 description: "How to protect your bike and e-bike from theft: which locks are really secure, how to connect correctly, coding, GPS tracker, insurance and what to do after theft."
+image: /img/fahrrad-diebstahlschutz-schloss.webp
+imageAlt: "Secure your bike against theft: locks, locking, coding and insurance"
 ---
 In Germany, around a quarter of a million bicycle thefts are reported every year, and only around one in ten cases are solved. The number of unreported cases is high because many thefts are not even reported. High-quality bikes and Pedelecs that are easy to resell are particularly popular. There is no such thing as 100% protection, but you can make it so difficult for thieves that they move on.
 

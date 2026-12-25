@@ -2,6 +2,8 @@
 slug: swimming-in-lakes-and-rivers-finding-good-swimming-spots-and
 title: "Swimming in lakes and rivers: finding good swimming spots and correctly assessing the dangers"
 description: "How to swim safely in lakes and rivers: check official bathing areas and water quality, identify blue-green algae and cercariae, correctly assess currents, cold temperatures and quarry ponds."
+image: /img/baden-in-seen-und-fluessen.webp
+imageAlt: "Swimming in lakes and rivers: finding good swimming spots and correctly assessing the dangers"
 ---
 A lake in the late afternoon, the water soft and without salt, a jetty on the shore and a meadow for the towel: for many this is the best summer vacation. Lakes and rivers seem more peaceful than the sea, and that is precisely their pitfall. There are no waves to warn, often no lifeguards and no flags. There are currents under a smooth surface, cold water in the depths, edges where the bottom suddenly breaks away, and in midsummer sometimes algae or tiny larvae that irritate the skin. This guide will show you how to find good swimming spots, check the water quality and correctly assess the dangers on lakes, rivers and quarry ponds so that your day on the water ends as relaxed as it began.
 

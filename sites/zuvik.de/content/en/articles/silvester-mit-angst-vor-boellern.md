@@ -2,6 +2,8 @@
 slug: new-year-s-eve-with-fear-of-banging
 title: "New Year's Eve with fear of banging"
 description: "Last year on New Year's Eve, Noah hid under the bed screaming. This time the family is planning differently. About fears, good preparation and a midnight at seven in the evening."
+image: /img/silvester-mit-angst-vor-boellern.webp
+imageAlt: "New Year's Eve with fear of banging"
 ---
 It started on December 28th. Somewhere in the backyard of the apartment building in Berlin-Neukölln, a firecracker exploded, loud as a gunshot, and the echo echoed back and forth between the house walls. Noah, five years old, dropped his spoon, ran out of the kitchen and disappeared into his room. When his mother Svenja followed him, she found him under the bed, his hands on his ears, curled up like a hedgehog.
 

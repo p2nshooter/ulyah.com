@@ -2,6 +2,8 @@
 slug: the-dinner-that-no-one-wanted-to-eat
 title: The dinner that no one wanted to eat
 description: Ayşe cooks every evening, and every evening two children push the plate away. About picky eaters, power struggles at the table and the evening when the children cook for themselves.
+image: /img/das-abendbrot-das-keiner-essen-wollte.webp
+imageAlt: "The dinner that no one wanted to eat"
 ---
 “What’s that green thing in there?”
 

@@ -3,6 +3,8 @@ title: "Eine Fünf in Mathe"
 description: Tim hat eine Fünf in Mathe und versteckt sie eine Woche lang im Rucksack, bis eine E-Mail alles auffliegen lässt. Über schlechte Noten, Angst vor den Eltern und die Schulzeit des Vaters.
 category: schule-und-kita
 date: 2026-10-05
+image: /img/eine-fuenf-in-mathe.webp
+imageAlt: "Eine Fünf in Mathe"
 ---
 Die Klassenarbeit lag gefaltet in der Seitentasche von Tims Rucksack, zwischen einer zerdrückten Brotdose und einem Tennisball. Auf der ersten Seite stand, mit rotem Kugelschreiber und eingekreist: „5“. Darunter: „Bitte von den Eltern unterschreiben lassen. B. Krämer.“
 

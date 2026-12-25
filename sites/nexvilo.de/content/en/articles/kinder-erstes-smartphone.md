@@ -2,6 +2,8 @@
 slug: the-first-smartphone-for-a-child-the-right-time-secure-settings-and
 title: "The first smartphone for a child: the right time, secure settings and rules that last"
 description: When a child is ready for their own smartphone, which device and tariff are suitable, how to set up parental controls and which family rules really work.
+image: /img/kinder-erstes-smartphone.webp
+imageAlt: "The first smartphone for a child: the right time, secure settings and rules that last"
 ---
 At some point in almost every family the question comes up: “Everyone in my class already has a cell phone, why don’t I?” At the latest when they move on to secondary school, their own smartphone becomes an issue for many children. Parents are then caught between two worries. On the one hand, they don't want to exclude their child and know that class chats, bus connections and arrangements with friends are often done via smartphone these days. On the other hand, they have concerns about screen time, inappropriate content, cost traps and contact with strangers. These instructions help you make the decision calmly, set up the device sensibly and find rules together that everyone can live with.
 

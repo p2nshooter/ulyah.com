@@ -2,6 +2,8 @@
 slug: essential-museums-in-latin-america-and-how-to-visit-them-without
 title: Essential museums in Latin America and how to visit them without exhausting yourself
 description: "Great museums of archaeology, art and memory in Mexico, Colombia, Peru, Chile, Argentina or Brazil, and how to plan your visit: closing days, tickets, guides, photos, children and fatigue."
+image: /img/museos-imprescindibles-y-como-visitarlos.webp
+imageAlt: "Essential museums in Latin America and how to visit them without exhausting yourself"
 ---
 Before climbing a pyramid, touring a colonial center or traveling to an Andean community, few things help as much as spending a few hours in a good museum. The museums of Latin America keep some of the most extraordinary collections in the world: gold pieces from pre-Hispanic cultures, Mexican sculptures weighing several tons, Andean textiles thousands of years old, paintings from the viceroyalty, murals that changed the history of art and contemporary works that dialogue with all that past.
 

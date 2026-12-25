@@ -2,6 +2,8 @@
 slug: data-protection-with-ai-what-you-should-tell-chatgpt-and-co-and-what
 title: "Data protection with AI: What you should tell ChatGPT and Co. and what you shouldn't"
 description: What happens to your input with AI assistants, which data is taboo, how you switch off training and history, black out documents beforehand and also use AI locally on your own device.
+image: /img/ki-datenschutz-was-teilen.webp
+imageAlt: "Data protection with AI: What you should tell ChatGPT and Co. and what you shouldn't"
 ---
 AI assistants are surprisingly good listeners. You tell them about the dispute with the landlord, upload the doctor's note, insert the payslip or ask for help with a sensitive email to the boss. What's easy to forget is that everything you type or upload first ends up on a company's servers. There it can be saved, evaluated and, depending on the settings, even used to train future models. This guide explains what happens to your entries, which data you should never share, how to choose privacy-friendly settings and how you can still use AI for sensitive tasks.
 

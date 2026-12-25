@@ -2,6 +2,8 @@
 slug: the-first-smartphone
 title: The first smartphone
 description: Noor starts fifth grade and gets her first cell phone – with a contract. Then a chain letter keeps her from sleeping at night. About smartphone rules, agreements and trust.
+image: /img/das-erste-smartphone.webp
+imageAlt: "The first smartphone"
 ---
 “Everyone has one,” Noor said. "Really everyone. Except me and Leander, and Leander doesn't count because his parents are against everything."
 

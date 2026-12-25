@@ -2,6 +2,8 @@
 slug: home-solar-self-consumption-complete-guide
 title: Solar self-consumption at home: the complete guide to deciding whether it pays
 description: How a home solar self-consumption installation works in Spain, which arrangements exist, what it costs, how much it produces, when it pays for itself and what to ask before you sign.
+image: /img/autoconsumo-solar-guia-completa.webp
+imageAlt: "Solar self-consumption at home: the complete guide to deciding whether it pays"
 ---
 Spain is one of the sunniest countries in Europe, and in recent years solar self-consumption has gone from a rarity to thousands of roofs on detached houses, warehouses and blocks of flats. Panels are cheaper and more efficient than a decade ago, the rules have been simpler since 2019, and the price of electricity has made many families wonder whether producing their own energy would pay off.
 

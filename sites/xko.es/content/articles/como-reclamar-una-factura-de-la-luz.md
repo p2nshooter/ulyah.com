@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Comisión Nacional de los Mercados y la Competencia (CNMC) | https://www.cnmc.es/
   - Organización de Consumidores y Usuarios (OCU) | https://www.ocu.org/
+image: /img/como-reclamar-una-factura-de-la-luz.webp
+imageAlt: "Cómo reclamar una factura de la luz: pasos, plazos y dónde acudir"
 ---
 Una factura de la luz más alta de lo normal no siempre es un error: puede deberse a un invierno frío, a una regularización tras meses de lecturas estimadas o a una subida de precios. Pero los errores existen, y saber reclamar con método marca la diferencia entre recuperar el dinero en pocas semanas o perder meses en llamadas sin resultado.
 

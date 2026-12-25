@@ -2,6 +2,8 @@
 slug: adjusting-bicycle-brakes-check-and-adjust-v-brake-and-disc-brake
 title: "Adjusting bicycle brakes: Check and adjust V-brake and disc brake"
 description: "This is how you check and adjust bicycle brakes yourself: Align the brake pads, adjust the tension, center the disc brake, eliminate grinding, with a clear boundary to the workshop."
+image: /img/fahrradbremsen-einstellen.webp
+imageAlt: "Adjusting bicycle brakes: Check and adjust V-brake and disc brake"
 ---
 Well-adjusted brakes are the basis for safe cycling. Over time, brake pads wear out, cables lengthen, and brake calipers slip a little. The result: The lever can be pulled further, the brake engages later, grinds or squeaks. Many of these problems can be solved yourself in just a few minutes using simple tools.
 

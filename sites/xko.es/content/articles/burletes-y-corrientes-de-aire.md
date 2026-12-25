@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Código Técnico de la Edificación (CTE) | https://www.codigotecnico.org/
+image: /img/burletes-y-corrientes-de-aire.webp
+imageAlt: "Burletes y corrientes de aire: cómo sellar tu casa por poco dinero"
 ---
 Sentir una corriente fría junto a la ventana, notar que la puerta de la calle silba en días de viento o ver cómo se mueven las cortinas con todo cerrado son señales de un problema muy común: las **infiltraciones de aire**. Por esas rendijas se escapa el aire caliente en invierno y entra el calor en verano, y la calefacción o el aire acondicionado tienen que trabajar más para compensarlo.
 

@@ -2,6 +2,8 @@
 slug: basic-home-kitchen-utensils-what-to-buy-first-and-what-to-expect
 title: "Basic home kitchen utensils: what to buy first and what to expect"
 description: "Material for cheeses, fermented products, bread, pastries and preserves: what is essential, what is useful and what can wait, with homemade alternatives."
+image: /img/utensilios-basicos-del-obrador-casero.webp
+imageAlt: "Basic home kitchen utensils: what to buy first and what to expect"
 ---
 When someone starts making bread, cheese or fermented foods at home, it is easy to get carried away by specialized stores and fill the cupboards with utensils that are then rarely used. The reality is that most QKB recipes can be made with simple materials, much of which you already have in your kitchen. Some tools, however, make a huge difference and should be purchased from the beginning.
 

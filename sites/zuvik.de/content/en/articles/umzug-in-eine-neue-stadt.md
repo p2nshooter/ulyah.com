@@ -2,6 +2,8 @@
 slug: moving-to-a-new-city
 title: Moving to a new city
 description: Hannes is ten when his family moves from the Eifel to Frankfurt and he leaves his best friend behind. About farewell, anger, lonely first weeks and the slow arrival.
+image: /img/umzug-in-eine-neue-stadt.webp
+imageAlt: "Moving to a new city"
 ---
 Hannes found out about it on a Sunday in March, over lunch. His mother Martina put down the fork, looked at his father, then at him and his little sister Pia, and said: "We have to tell you something. We're moving to Frankfurt in the summer."
 

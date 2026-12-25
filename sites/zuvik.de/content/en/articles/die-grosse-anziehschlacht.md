@@ -2,6 +2,8 @@
 slug: the-big-dress-up-battle
 title: The big dress-up battle
 description: "Ronja is three and wants to do everything herself, preferably in a summer dress when it's frosty. A story about autonomy, power struggles over tights and the wardrobe with only two options."
+image: /img/die-grosse-anziehschlacht.webp
+imageAlt: "The big dress-up battle"
 ---
 The tights were on the floor. Ronja lay next to it, on her back, her arms spread out like a starfish, and screamed. Her mother, Julia Schneider, knelt nearby, a boot in her hand, looking at the clock. 7:42 am. Ronja had to be at daycare at eight and Julia's video conference began at half past eight.
 

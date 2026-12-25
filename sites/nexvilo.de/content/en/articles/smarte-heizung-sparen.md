@@ -2,6 +2,8 @@
 slug: smart-radiator-thermostats-this-is-how-you-save-heating-costs-without
 title: "Smart radiator thermostats: This is how you save heating costs without freezing"
 description: How smart thermostats work, how much they realistically save, which temperatures make sense, how to install them in the rented apartment and which mistakes can ruin the savings.
+image: /img/smarte-heizung-sparen.webp
+imageAlt: "Smart radiator thermostats: This is how you save heating costs without freezing"
 ---
 Heating is the largest energy consumer in most households, far ahead of lights, refrigerators or televisions. At the same time, a lot of heat is wasted: the heating is on in the office when everyone is out, the bedroom is warm during the day even though no one is in it, and when airing, the radiator heats up against the open window. This is exactly where **smart radiator thermostats** come into play. They heat according to a schedule, detect open windows and can be controlled from the sofa or while on the move. This guide explains how they work, what they realistically achieve and how to use them correctly.
 

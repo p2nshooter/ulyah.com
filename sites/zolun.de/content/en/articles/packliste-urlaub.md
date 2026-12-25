@@ -2,6 +2,8 @@
 slug: packing-list-for-your-vacation-in-germany-what-you-really-need-to
 title: "Packing list for your vacation in Germany: what you really need to take with you – for the sea, mountains, city and family"
 description: "The honest packing list for Germany: documents, clothing based on the onion principle, first aid kit, technology and extras for the beach, mountains, city, children and dog."
+image: /img/packliste-urlaub.webp
+imageAlt: "Packing list for your vacation in Germany: what you really need to take with you – for the sea, mountains, city and family"
 ---
 Most people pack too much and still forget something important. Luckily, this is rarely a problem when traveling within Germany, as almost everything can be bought on the way. Nevertheless, a well-thought-out packing list saves time, money and nerves: you carry less, find what you're looking for more quickly and don't find yourself without a jacket on the first rainy day. This guide shows you a basic list for every trip and the extras for the beach, mountains, city, family and dog.
 

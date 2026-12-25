@@ -2,6 +2,8 @@
 slug: cleaning-sinks-and-bathtubs-the-right-product-for-every-material
 title: "Cleaning sinks and bathtubs: the right product for every material"
 description: Clean ceramics, enamel, acrylic and mineral cast properly, keep overflow and drain clean, loosen edges and discoloration and avoid scratches and dullness.
+image: /img/waschbecken-badewanne-reinigen.webp
+imageAlt: "Cleaning sinks and bathtubs: the right product for every material"
 ---
 At first glance, the sink and bathtub look similar, but they are made of completely different materials. A classic ceramic sink forgives almost everything. An acrylic bathtub, on the other hand, gets fine marks from just a scratchy sponge, and a mineral cast washbasin can become dull from a strong limescale cleaner. If you clean everything with the same products and the same technique, you risk causing damage that can no longer be repaired.
 

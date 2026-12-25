@@ -2,6 +2,8 @@
 slug: archaeological-sites-in-latin-america-how-to-plan-your-visit-and
 title: "Archaeological sites in Latin America: how to plan your visit and visit them respectfully"
 description: "Machu Picchu, Teotihuacan, Chichén Itzá, Tikal, Copán, Caral, Tiwanaku or Ciudad Perdida: tickets and places, guides, schedules, heat and altitude, visiting rules and what not to do in an ancient…"
+image: /img/sitios-arqueologicos.webp
+imageAlt: "Archaeological sites in Latin America: how to plan your visit and visit them respectfully"
 ---
 Few places in the world concentrate as many traces of ancient civilizations as Latin America. The pyramids of Teotihuacan, the Mayan cities of Tikal, Palenque or Copán, the Inca citadel of Machu Picchu, the ancient Caral, the mud city of Chan Chan, Tiwanaku next to Lake Titicaca, the Lost City in the Sierra Nevada de Santa Marta or the moai of Rapa Nui are extraordinary testimonies of people who built cities, observatories and temples with knowledge that still astonishes.
 

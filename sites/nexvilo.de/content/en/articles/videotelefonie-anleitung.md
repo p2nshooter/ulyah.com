@@ -2,6 +2,8 @@
 slug: video-telephony-made-easy-the-right-app-the-first-call-and-tips-for
 title: "Video telephony made easy: the right app, the first call and tips for image and sound"
 description: Which app is suitable for video calls, how to make the first call with WhatsApp, FaceTime or via link, how the picture and sound improve and how you set up video calls for older relatives.
+image: /img/videotelefonie-anleitung.webp
+imageAlt: "Video telephony made easy: the right app, the first call and tips for image and sound"
 ---
 The grandchildren wave from across town, the friend shows off her new garden, the team discusses the week, and the family doctor takes time for a short conversation without anyone having to go into the waiting room: video telephony brings people together who would otherwise only talk on the phone or rarely see each other. What was complicated a few years ago now works with almost every smartphone, tablet or laptop. Nevertheless, there are always hurdles. Which app should you use? Why is the image jerky? Why does the other person only hear a noise? These instructions explain step by step how video calls are successful, how the picture and sound can be improved and how you can make it easy for older relatives to get started.
 

@@ -2,6 +2,8 @@
 slug: matter-and-thread-simply-explained-the-common-standard-for-the-smart
 title: "Matter and Thread simply explained: The common standard for the smart home"
 description: What Matter and Thread are, why Apple, Google, Amazon and Samsung are participating, what devices are available, what you need as a headquarters and how to set up a Matter device step by step.
+image: /img/matter-standard-erklaert.webp
+imageAlt: "Matter and Thread simply explained: The common standard for the smart home"
 ---
 Anyone who has bought smart devices in the last few years knows the problem: the lamp only works with Alexa, the thermostat only works with Google, the socket needs its own app, and the motion detector doesn't talk to any of them. Each manufacturer had their own world. That's exactly what **Matter** is supposed to change. The standard was developed jointly by the largest technology companies and is intended to ensure that smart devices work together regardless of brand. This guide explains what is behind Matter and the radio standard Thread, what you need to get started and what you should pay attention to when buying.
 

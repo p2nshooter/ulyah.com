@@ -4,6 +4,8 @@ description: "Was mit deinen Eingaben bei KI-Assistenten passiert, welche Daten 
 category: ki-im-alltag
 date: 2026-10-27
 order: 5
+image: /img/ki-datenschutz-was-teilen.webp
+imageAlt: "Datenschutz bei KI: Was du ChatGPT und Co. erzählen solltest und was besser nicht"
 ---
 KI-Assistenten sind erstaunlich gute Zuhörer. Man erzählt ihnen von der Streitigkeit mit dem Vermieter, lädt den Arztbrief hoch, fügt die Gehaltsabrechnung ein oder bittet um Hilfe bei einer heiklen E-Mail an die Chefin. Was dabei leicht vergessen wird: Alles, was du eintippst oder hochlädst, landet zunächst auf den Servern eines Unternehmens. Dort kann es gespeichert, ausgewertet und je nach Einstellung sogar zum Training künftiger Modelle verwendet werden. Diese Anleitung erklärt, was mit deinen Eingaben passiert, welche Daten du nie teilen solltest, wie du die Einstellungen datenschutzfreundlich wählst und wie du KI trotzdem für sensible Aufgaben nutzen kannst.
 

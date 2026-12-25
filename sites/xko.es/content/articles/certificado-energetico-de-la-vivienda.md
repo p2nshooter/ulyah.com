@@ -9,6 +9,8 @@ sources:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO) | https://www.miteco.gob.es/
   - Código Técnico de la Edificación (CTE) | https://www.codigotecnico.org/
+image: /img/certificado-energetico-de-la-vivienda.webp
+imageAlt: "Certificado energético de la vivienda: qué es, cuándo es obligatorio y cómo mejorarlo"
 ---
 Cualquier anuncio de venta o alquiler de una vivienda en España debe mostrar su **calificación energética**, una letra de la A a la G que resume cuánta energía necesita la casa y cuánto CO₂ emite. Para muchos propietarios es solo un trámite más, pero el certificado energético contiene información útil para saber cómo se comporta la vivienda y qué mejoras serían más eficaces. Además, es la llave de muchas ayudas y deducciones por rehabilitación energética.
 

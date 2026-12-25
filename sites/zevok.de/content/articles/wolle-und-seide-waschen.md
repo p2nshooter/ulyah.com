@@ -9,6 +9,8 @@ sources:
   - GINETEX Germany: Pflegesymbole | https://ginetex.de/pflegekennzeichnung/pflegesymbole/
   - Forum Waschen: Wäsche richtig waschen | https://forum-waschen.de/tipps/waschen/waesche-richtig-waschen/
   - Forum Waschen: Fragen und Antworten zum Wäschewaschen und Trocknen | https://forum-waschen.de/tipps/waschen/waeschewaschen-faq/
+image: /img/wolle-und-seide-waschen.webp
+imageAlt: "Wolle, Kaschmir und Seide waschen: von Hand oder in der Maschine, ohne Verfilzen und Einlaufen"
 ---
 Ein Lieblingspullover, der nach einer Wäsche nur noch Kindergröße hat. Ein Seidenschal, der nach dem Waschen stumpf und fleckig ist. Eine Kaschmirjacke voller kleiner Knötchen. Naturfasern wie Wolle, Kaschmir und Seide gehören zu den schönsten und langlebigsten Materialien, die es gibt, aber sie verzeihen weniger Fehler als Baumwolle oder Polyester. Wer ihre Eigenheiten kennt, kann sie trotzdem einfach zu Hause pflegen und muss sie nur selten in die Reinigung bringen.
 

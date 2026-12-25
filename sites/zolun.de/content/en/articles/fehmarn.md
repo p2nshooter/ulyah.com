@@ -2,6 +2,8 @@
 slug: plan-your-fehmarn-holiday-sunny-island-wind-beaches-and-the-short
 title: "Plan your Fehmarn holiday: sunny island, wind, beaches and the short route to Denmark"
 description: "Fehmarn at a glance: castle and south beach, natural beaches, kite surfing, lighthouses, bird reserve and Puttgarden ferry port. With choice of location, arrival via the Sund Bridge and tips for…"
+image: /img/fehmarn.webp
+imageAlt: "Plan your Fehmarn holiday: sunny island, wind, beaches and the short route to Denmark"
 ---
 Fehmarn is different from the large bathing islands of the Baltic Sea. There are no magnificent imperial baths and no chalk cliffs, but wide fields, a large piece of sky, small harbors and a wind that almost always blows. That's exactly what makes the island so special for many people: families like the flat beaches, surfers and kiters like the reliable breeze, cyclists like the flat paths and those seeking peace and quiet like the evenings at the lighthouse. And because the island can be reached via a bridge, the holiday begins without a ferry schedule. This guide shows you how Fehmarn is structured and which place suits your vacation.
 

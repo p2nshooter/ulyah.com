@@ -2,6 +2,8 @@
 slug: bicycle-on-vacation-long-distance-cycle-routes-daily-stages-luggage
 title: "Bicycle on vacation: long-distance cycle routes, daily stages, luggage, rental bikes and rules in Germany"
 description: "Plan a cycling holiday in Germany: well-known river and coastal cycle paths, realistic daily stages, luggage, e-bike and rental bike, cycling on the train and the most important rules."
+image: /img/fahrrad-im-urlaub.webp
+imageAlt: "Bicycle on vacation: long-distance cycle routes, daily stages, luggage, rental bikes and rules in Germany"
 ---
 Germany is an excellent country for cycling holidays. Well-signposted long-distance cycle paths follow rivers and coasts, quiet side roads connect small towns, and almost everywhere there are accommodations that are geared towards cyclists. Whether you ride along a river for a week or go on day trips from the holiday resort: by bike you can experience a landscape more intensively than in a car and still go further than on foot. This guide will help you plan, from the route to luggage to the rules of the road.
 

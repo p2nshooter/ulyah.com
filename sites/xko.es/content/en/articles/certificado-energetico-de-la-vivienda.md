@@ -2,6 +2,8 @@
 slug: energy-performance-certificate
 title: The energy performance certificate of a home: what it is, when it is required and how to improve it
 description: What the A to G energy rating means, when you need one to sell or let in Spain, who issues it, what it costs, how long it lasts and which improvements move your home up a letter.
+image: /img/certificado-energetico-de-la-vivienda.webp
+imageAlt: "The energy performance certificate of a home: what it is, when it is required and how to improve it"
 ---
 Every advert to sell or let a home in Spain must show its **energy rating**, a letter from A to G that sums up how much energy the home needs and how much CO₂ it emits. For many owners it is just another formality, but the energy certificate holds useful information about how the home behaves and which improvements would be most effective. It is also the key to many grants and tax deductions for energy renovation.
 

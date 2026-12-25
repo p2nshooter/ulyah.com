@@ -2,6 +2,8 @@
 slug: digital-estate-this-is-how-you-regulate-accounts-passwords-and-data
 title: "Digital estate: This is how you regulate accounts, passwords and data in the event of an emergency"
 description: What happens to email, social networks, cloud photos and subscriptions after death, what legally applies in Germany and how you can take precautions with an overview, power of attorney and estate…
+image: /img/digitaler-nachlass.webp
+imageAlt: "Digital estate: This is how you regulate accounts, passwords and data in the event of an emergency"
 ---
 Many people think about their own will, funeral or living will at some point. But very few people have regulated what happens to the emails, the photos in the cloud, the account on the social network, the current streaming subscriptions or the credit on the payment service. Today, almost all of us leave behind an extensive digital legacy. It can be very stressful for relatives to find out which accounts exist, how to get important documents and how to terminate contracts during an already difficult time. With a little precaution this can be made much easier. These instructions explain what belongs to the digital estate, what legally applies in Germany and how you can take precautions step by step.
 

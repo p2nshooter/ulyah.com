@@ -2,6 +2,8 @@
 slug: transporting-bicycles-and-e-bikes-by-car-rear-rack-roof-rack-and
 title: "Transporting bicycles and e-bikes by car: rear rack, roof rack and interior in comparison"
 description: "How to transport bicycles and heavy Pedelecs safely by car: trailer hitch rack, roof rack, tailgate rack and interior, support load, lighting, battery and driving behavior."
+image: /img/fahrradtraeger-auto-e-bike-transportieren.webp
+imageAlt: "Transporting bicycles and e-bikes by car: rear rack, roof rack and interior in comparison"
 ---
 For a vacation at the lake, a bike ride in a neighboring country or the way to the workshop, the bike sometimes has to go to or from the car. With light bikes this is usually uncomplicated. With Pedelecs, which often weigh 22 to 30 kilograms, transport becomes a challenge: not every carrier is approved for this, lifting is laborious and the permissible load of the car is quickly reached.
 

@@ -2,6 +2,8 @@
 slug: clean-the-washing-machine-dispenser-chamber-seal-lint-filter-and-drum
 title: "Clean the washing machine: dispenser chamber, seal, lint filter and drum to prevent odors"
 description: Musty washing machine? This is how you clean the dispenser compartment, door seal, lint filter and drum, descale safely and prevent biofilm and mold with simple habits.
+image: /img/waschmaschine-reinigen.webp
+imageAlt: "Clean the washing machine: dispenser chamber, seal, lint filter and drum to prevent odors"
 ---
 One would think that a machine that cleans laundry should itself be clean. But exactly where water, detergent and dirt constantly come together, deposits form that you can't see: in the dispenser compartment, in the folds of the door seal, in the lint filter and on the outside of the drum. The consequences are a musty smell, gray streaks on the laundry and, in the worst case, water that no longer drains properly.
 

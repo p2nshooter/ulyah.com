@@ -2,6 +2,8 @@
 slug: hot-water-electric-water-heater-and-alternatives
 title: Hot water at home: electric water heater, boiler, heat pump or solar
 description: How much energy a household's hot water uses, how to save with the electric water heater you already have, and the costs of water heaters, boilers, heat pump water heaters and solar thermal compared.
+image: /img/agua-caliente-termo-electrico-y-alternativas.webp
+imageAlt: "Hot water at home: electric water heater, boiler, heat pump or solar"
 ---
 Domestic hot water — the water for showers, basins and the kitchen sink — is one of the big invisible loads in a home. In a home without electric heating it can account for 15 to 25 % of all the energy used, and in a flat with an electric water heater (a *termo*) it is often the appliance that uses the most electricity after the fridge and heating or cooling.
 

@@ -10,6 +10,8 @@ sources:
   - Umweltbundesamt: Hygienetipps für den Alltag | https://www.umweltbundesamt.de/themen/hygienetipps-fuer-den-alltag
   - Bundeszentrum für Ernährung: Lebensmittel richtig lagern | https://www.bzfe.de/kueche-und-alltag/kochen/lebensmittel-richtig-lagern
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
+image: /img/kuechenhygiene.webp
+imageAlt: "Küchenhygiene: Spültücher, Schneidebretter, Kühlschrank und rohes Fleisch ohne Keimrisiko"
 ---
 Die Küche ist der Ort in der Wohnung, an dem Hygiene am meisten zählt. Hier treffen rohes Fleisch, Eier, Gemüse mit Erde, feuchte Tücher und warme Temperaturen aufeinander. Viele Lebensmittelinfektionen, die Menschen auf das Restaurant schieben, entstehen in Wahrheit zu Hause. Die gute Nachricht: Gegen die meisten Risiken helfen keine teuren Desinfektionsmittel, sondern ein paar einfache Gewohnheiten, die man schnell verinnerlicht.
 

@@ -2,6 +2,8 @@
 slug: homemade-cottage-cheese-how-to-make-it-with-milk-or-taking-advantage
 title: "Homemade cottage cheese: how to make it with milk or taking advantage of the cheese whey"
 description: "Two ways to make cottage cheese at home: with whole milk and an acid, or with the leftover whey from fresh cheese. Temperatures, performance, texture and uses in Spanish cuisine."
+image: /img/requeson-casero.webp
+imageAlt: "Homemade cottage cheese: how to make it with milk or taking advantage of the cheese whey"
 ---
 Cottage cheese is one of the oldest and simplest cheeses in Spanish tradition. White, soft and grainy, it appears in breakfasts, in desserts such as the famous cottage cheese with honey and in fillings for cakes and dumplings. In many rural areas it was made with the whey left over from making cheese, a perfect example of wasteful cuisine.
 

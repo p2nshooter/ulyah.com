@@ -2,6 +2,8 @@
 slug: windows-10-no-longer-receives-updates-your-options-at-a-glance
 title: "Windows 10 no longer receives updates: Your options at a glance"
 description: Support for Windows 10 has ended, and the extended updates for private users have also expired. This is how you check whether your PC can run Windows 11 and what the alternatives from Linux to…
+image: /img/windows-10-supportende-was-jetzt.webp
+imageAlt: "Windows 10 no longer receives updates: Your options at a glance"
 ---
 Many millions of computers in Germany still run Windows 10. The system is popular, familiar and often runs better on older devices than its successor. But Microsoft ended regular support for Windows 10 on October 14, 2025. Anyone who signed up for the free program with extended security updates in the European Economic Area received protection for another year. This program for private users ended in October 2026. Since then, most private Windows 10 computers have no longer received security updates. This guide explains what this means and which paths you can take now.
 

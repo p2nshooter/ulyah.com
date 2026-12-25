@@ -2,6 +2,8 @@
 slug: the-bedtime-king-how-luis-learned-to-fall-asleep
 title: "The Bedtime King: How Luis learned to fall asleep"
 description: "Every evening Luis gets out of bed five times: thirst, pee, a noise, a monster. About fears in the dark, a ritual with a crown and why children need reliability in the evening."
+image: /img/der-gutenachtkoenig.webp
+imageAlt: "The Bedtime King: How Luis learned to fall asleep"
 ---
 The first appearance usually came at 7:52 p.m. The door to the living room opened a crack and a small face poked through. "I'm thirsty." Katrin Lehmann got up, got a glass of water, took Luis back to bed and covered him up. At 8:05 p.m.: “I have to pee.” At 8:20 p.m.: “There was a noise.” At 8:41 p.m.: “I can’t sleep.” And at 9:10 p.m., when Katrin and her wife Jana were finally sitting on the sofa, Luis stood in the door again, this time with tears: “Something lives in my closet.”
 

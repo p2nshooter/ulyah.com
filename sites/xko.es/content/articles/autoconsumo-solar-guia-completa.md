@@ -9,6 +9,8 @@ sources:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Comisión Europea, Centro Común de Investigación: PVGIS, producción solar estimada | https://re.jrc.ec.europa.eu/pvg_tools/en/
   - Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO) | https://www.miteco.gob.es/
+image: /img/autoconsumo-solar-guia-completa.webp
+imageAlt: "Autoconsumo solar en casa: guía completa para decidir si te compensa"
 ---
 España es uno de los países europeos con más horas de sol, y en los últimos años el autoconsumo fotovoltaico ha pasado de ser una rareza a ocupar miles de tejados de viviendas unifamiliares, naves y comunidades de vecinos. Los paneles son más baratos y eficientes que hace una década, la normativa es más sencilla desde 2019 y el precio de la electricidad ha hecho que muchas familias se pregunten si les compensa producir su propia energía.
 

@@ -2,6 +2,8 @@
 slug: buy-a-bicycle-helmet-and-adjust-it-correctly-size-standards-mips-and
 title: "Buy a bicycle helmet and adjust it correctly: size, standards, MIPS and replacement"
 description: Which bicycle helmet is right for you? Measure head circumference, compare helmet types, understand standards and rotation protection, adjust the helmet correctly and know when it needs to be…
+image: /img/fahrradhelm-kaufen-richtig-einstellen.webp
+imageAlt: "Buy a bicycle helmet and adjust it correctly: size, standards, MIPS and replacement"
 ---
 In Germany there is no requirement to wear a helmet for normal bicycles and Pedelecs. Nevertheless, a large proportion of cyclists now wear helmets, and for good reason: head injuries are common and often serious when falls. A well-fitting helmet can significantly reduce the impact of an impact. But it only protects if it fits, is adjusted correctly and is not too old.
 

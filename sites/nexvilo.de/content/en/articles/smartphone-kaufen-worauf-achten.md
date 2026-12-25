@@ -2,6 +2,8 @@
 slug: buying-a-smartphone-what-really-matters-and-what-information-you-can
 title: "Buying a smartphone: What really matters and what information you can ignore"
 description: "Updates, battery, memory, camera, display and price: This buying guide clearly explains which smartphone features count in everyday life and how you can avoid making bad purchases."
+image: /img/smartphone-kaufen-worauf-achten.webp
+imageAlt: "Buying a smartphone: What really matters and what information you can ignore"
 ---
 Anyone looking for a new smartphone is faced with a wall of numbers: 200 megapixels, 120 Hertz, 8 GB RAM, 5,000 mAh, octa-core. Dealers and manufacturers outdo each other with data sheets that often mean little in everyday life. At the same time, the information that is most important to you is often missing from advertising: how long the device will receive updates. This buying guide will help you separate the important features from the unimportant ones and find a smartphone that fits your everyday life without paying for features you never use.
 

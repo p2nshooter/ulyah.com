@@ -2,6 +2,8 @@
 slug: standby-power-consumption
 title: Standby consumption: the invisible cost of appliances on standby and how to cut it
 description: How much appliances on standby use in a home, how to measure your home's base load, which appliances use most when "off" and which solutions work, from switched power strips to timer plugs.
+image: /img/consumo-en-standby.webp
+imageAlt: "Standby consumption: the invisible cost of appliances on standby and how to cut it"
 ---
 The television with its red light, the microwave showing the time, the set-top box, the console, the smart speaker, the charger plugged in without a phone, the printer waiting for jobs: a modern home is full of appliances that use electricity even when nobody is using them. Each one uses little, but together they run 24 hours a day, 365 days a year.
 

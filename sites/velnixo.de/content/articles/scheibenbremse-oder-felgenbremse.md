@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/scheibenbremse-oder-felgenbremse.webp
+imageAlt: "Scheibenbremse oder Felgenbremse? Was beim Fahrrad im Alltag wirklich zählt"
 ---
 Bremsen sind das wichtigste Sicherheitsbauteil am Fahrrad. Trotzdem wird bei der Kaufentscheidung oft mehr über Gänge, Farbe und Gewicht gesprochen als über die Bremsen. Dabei unterscheiden sich die verschiedenen Systeme deutlich: in der Bremskraft bei Nässe, in der Dosierbarkeit, im Pflegeaufwand und in den Kosten für Verschleißteile.
 

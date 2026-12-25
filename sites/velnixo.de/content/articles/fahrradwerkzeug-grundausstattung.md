@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/fahrradwerkzeug-grundausstattung.webp
+imageAlt: "Werkzeug für die Fahrradwerkstatt zu Hause: die sinnvolle Grundausstattung"
 ---
 Wer sein Fahrrad selbst pflegt, braucht kein vollausgestattetes Profi-Atelier. Für die meisten Arbeiten im Alltag reichen eine Handvoll guter Werkzeuge, die zusammen weniger kosten als eine einzige große Inspektion. Mit jeder weiteren Fähigkeit wächst die Werkstatt dann nach Bedarf.
 

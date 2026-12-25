@@ -3,6 +3,8 @@ title: "Mama im Homeoffice"
 description: Yasemin arbeitet von zu Hause, und Elias versteht nicht, warum Mama da ist und trotzdem keine Zeit hat. Über Homeoffice mit Kindern, eine Ampel an der Tür und eine Viertelstunde für alle.
 category: zusammenleben-zuhause
 date: 2026-10-05
+image: /img/mama-im-homeoffice.webp
+imageAlt: "Mama im Homeoffice"
 ---
 „Mama, guck mal! Ich hab einen Drachen gebaut!“
 

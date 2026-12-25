@@ -2,6 +2,8 @@
 slug: homemade-puff-pastry-palms-quick-puff-pastry-heart-shaped-and
 title: "Homemade puff pastry palms: quick puff pastry, heart-shaped and perfectly caramelized"
 description: "How to make puff pastry palm trees from scratch with a quick butter puff pastry: dough, folds, forming, cutting, baking with caramelization on both sides and a chocolate-dipped version."
+image: /img/palmeras-de-hojaldre-casero.webp
+imageAlt: "Homemade puff pastry palms: quick puff pastry, heart-shaped and perfectly caramelized"
 ---
 Palm trees are one of the classics of Spanish pastries: two spirals of puff pastry joined together in the shape of a heart, crunchy, with layers that melt and a surface of caramelized sugar. There are small ones, to accompany coffee, and giant ones, the size of a hand, sometimes dipped in chocolate. In France they are known as *palmiers* and in other countries as "elephant ears".
 

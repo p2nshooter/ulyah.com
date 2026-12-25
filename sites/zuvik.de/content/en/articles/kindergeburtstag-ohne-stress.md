@@ -2,6 +2,8 @@
 slug: a-children-s-birthday-without-stress
 title: "A children's birthday without stress"
 description: "Mats wants a pirate party, and his mother plans a picture-perfect celebration until she realizes that she's overextending herself. About expectations, guest lists and real birthday joy."
+image: /img/kindergeburtstag-ohne-stress.webp
+imageAlt: "A children's birthday without stress"
 ---
 “I want to invite everyone,” said Mats, “the whole class.”
 

@@ -2,6 +2,8 @@
 slug: an-advent-calendar-full-of-time
 title: An Advent calendar full of time
 description: Twenty-four doors full of plastic stuff – until the Berger family puts time together in their calendar for their children. A story about anticipation, consumption and what children need in Advent.
+image: /img/ein-adventskalender-voller-zeit.webp
+imageAlt: "An Advent calendar full of time"
 ---
 On December 2nd, Ole and Paula Berger's children's room already had three bouncy balls, an eraser in the shape of a unicorn, a key ring with a flashing light and two packages of glitter tattoos. The Advent calendar that Grandma Gisela had sent from Bremen like every year was a large box with twenty-four doors, each with a little something behind it. In addition, each child had a chocolate calendar from the supermarket. And, like every year, Mama Christine had hung a homemade calendar made of twenty-four cloth bags on a string over the loft bed.
 

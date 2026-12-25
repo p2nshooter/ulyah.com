@@ -2,6 +2,8 @@
 slug: coffee-routes-in-latin-america-regions-farm-visits-and-how-to
 title: "Coffee routes in Latin America: regions, farm visits and how to understand what you drink"
 description: The coffee-growing regions of Colombia, Central America, Mexico, Brazil and the Andes, when to visit a farm, how coffee is processed, how it is drunk in each country and how to buy good beans.
+image: /img/rutas-del-cafe.webp
+imageAlt: "Coffee routes in Latin America: regions, farm visits and how to understand what you drink"
 ---
 Latin America produces a good part of the coffee drunk in the world. Brazil is the largest producer on the planet, Colombia has a coffee landscape recognized as a world heritage site and highly appreciated high altitude coffees are grown in the mountains of Central America, Mexico, Peru and Bolivia. For those who travel, coffee is much more than a drink: it is a way to get to know mountain landscapes, colorful towns, producer families and a culture that sets the pace of the day.
 

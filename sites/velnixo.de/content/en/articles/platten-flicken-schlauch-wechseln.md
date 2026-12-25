@@ -2,6 +2,8 @@
 slug: patch-panels-and-change-hoses-step-by-step-even-on-the-go
 title: "Patch panels and change hoses: step by step, even on the go"
 description: "This is how you repair a flat bicycle tire: Remove the wheel, remove the tire, find the hole, patch it or change the tube, eliminate the cause and reinstall everything safely."
+image: /img/platten-flicken-schlauch-wechseln.webp
+imageAlt: "Patch panels and change hoses: step by step, even on the go"
 ---
 A flat tire is the most common breakdown when cycling. Sooner or later, it hits everyone: a shard of glass on the bike path, a sharp stone, a thorn in the dirt road or simply a tire pressure that is too low and the tube gets caught on an edge. The good news: With a little practice, a flat tire can be fixed in fifteen to twenty minutes, even on the side of the road.
 

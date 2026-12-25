@@ -2,6 +2,8 @@
 slug: use-online-banking-safely-tan-procedure-detect-fraud-and-react
 title: "Use online banking safely: TAN procedure, detect fraud and react correctly"
 description: How online banking is protected today, what TAN procedures there are, how you can recognize phishing, fake bank employees and fake apps and what you should do immediately in an emergency.
+image: /img/online-banking-sicher.webp
+imageAlt: "Use online banking safely: TAN procedure, detect fraud and react correctly"
 ---
 Making transfers on the sofa, checking your account balance during your lunch break, paying a bill directly using a photo: online banking has long been a given for most people in Germany. Bank procedures are much more secure today than they were a few years ago. Nevertheless, fraudsters still manage to withdraw money from other people's accounts. In most cases, they do not crack the bank's technology, but rather use clever tricks to get customers to reveal access data or release payments themselves. If you know the most important tricks and follow a few basic rules, you can protect your account very well. This guide shows how online banking works today, what you should pay attention to and what to do in an emergency.
 

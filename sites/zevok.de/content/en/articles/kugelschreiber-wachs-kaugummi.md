@@ -2,6 +2,8 @@
 slug: remove-ballpoint-pens-candle-wax-and-chewing-gum-step-by-step-from
 title: "Remove ballpoint pens, candle wax and chewing gum: step by step from fabric, carpet and upholstery"
 description: "Dissolve ink with alcohol, wax with cold and an iron, chewing gum in the freezer: remove three stubborn types of stains from clothing, carpets and sofas without causing damage."
+image: /img/kugelschreiber-wachs-kaugummi.webp
+imageAlt: "Remove ballpoint pens, candle wax and chewing gum: step by step from fabric, carpet and upholstery"
 ---
 Some stains do not follow any of the usual patterns. A ballpoint pen that has leaked in your trouser pocket, candle wax on the good tablecloth after Advent coffee, chewing gum that sticks to the sofa or children's trousers: neither cold water nor detergent alone can help here. Each of these messes needs its own method, and using the wrong one can often make things worse, such as wet wiping away wax or smearing chewing gum with warm water.
 

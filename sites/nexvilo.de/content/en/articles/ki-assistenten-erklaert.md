@@ -2,6 +2,8 @@
 slug: ai-assistants-simply-explained-what-chatgpt-gemini-copilot-and-co-can
 title: "AI assistants simply explained: What ChatGPT, Gemini, Copilot and Co. can and cannot do"
 description: How language models work, what AI assistants are used for in everyday life, what their limits are, what is free, what a subscription brings and how you can get started safely and sensibly.
+image: /img/ki-assistenten-erklaert.webp
+imageAlt: "AI assistants simply explained: What ChatGPT, Gemini, Copilot and Co. can and cannot do"
 ---
 A few years ago it still sounded like science fiction: you type a question into a text field and a program answers in complete sentences, writes a letter to the property manager, explains the utility bill or suggests a recipe for the leftovers in the fridge. Today millions of people in Germany use such **AI assistants**, such as ChatGPT, Google Gemini, Microsoft Copilot, Claude, Le Chat from Mistral or Meta AI. For others, the whole thing seems scary or overrated. This guide explains without technical jargon how these programs work, what they are really useful for in everyday life and where you should be careful.
 

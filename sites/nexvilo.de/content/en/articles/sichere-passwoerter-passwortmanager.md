@@ -2,6 +2,8 @@
 slug: secure-passwords-and-password-managers-how-to-protect-all-accounts
 title: "Secure passwords and password managers: How to protect all accounts without remembering a hundred passwords"
 description: What a strong password looks like, why you should never use the same one twice and how a password manager works. Explained with setup, comparison of types and passkeys.
+image: /img/sichere-passwoerter-passwortmanager.webp
+imageAlt: "Secure passwords and password managers: How to protect all accounts without remembering a hundred passwords"
 ---
 E-mail, online banking, health insurance, parcel delivery, streaming, social networks, online shops: anyone who uses the Internet today quickly has fifty, a hundred or even more accounts. No one can remember so many different, strong passwords. That's why many people use the same password everywhere or small variations of it. This is exactly what criminals take advantage of. This guide explains what makes a strong password, why a password manager is the best solution for almost everyone, how to set it up and what the new passkeys are all about.
 

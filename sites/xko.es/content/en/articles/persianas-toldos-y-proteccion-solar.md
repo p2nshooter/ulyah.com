@@ -2,6 +2,8 @@
 slug: shutters-awnings-and-sun-protection
 title: Shutters, awnings and sun protection: how to keep the house cool and spend less
 description: Why external sun protection is the cheapest way to cut heat in summer, which solutions suit each orientation, how to use them well and how much they save on air conditioning.
+image: /img/persianas-toldos-y-proteccion-solar.webp
+imageAlt: "Shutters, awnings and sun protection: how to keep the house cool and spend less"
 ---
 In much of Spain, summer has become the season that weighs most on many households' electricity bills. Heatwaves are more frequent and last longer, and more and more homes rely on air conditioning for weeks on end. Yet a large part of the heat that gets into a home comes in through the windows as direct solar radiation, and it can be stopped before it gets inside with simple, cheap solutions.
 

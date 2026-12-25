@@ -2,6 +2,8 @@
 slug: beach-chair-tourist-tax-and-beach-sections-this-is-how-a-beach-day-on
 title: "Beach chair, tourist tax and beach sections: This is how a beach day on the North and Baltic Seas works"
 description: What the tourist tax is and what you pay it for, how to rent a beach chair, which beach sections there are and what rules apply to dogs, sandcastles and barbecues.
+image: /img/strandkorb-und-kurtaxe.webp
+imageAlt: "Beach chair, tourist tax and beach sections: This is how a beach day on the North and Baltic Seas works"
 ---
 You come to the beach, the sun is shining, the sea is sparkling, and there is a small house at the entrance to the beach where someone asks for your spa card. Further back there are hundreds of beach chairs lined up, some with locks, some open. One sign shows a dog, another a crossed-out fire. For many people traveling to the German coast for the first time, the system of tourist taxes, beach chair rentals and beach sections initially seems confusing. This guide explains how a day at the beach on the North and Baltic Seas works, what it costs and what rules apply.
 

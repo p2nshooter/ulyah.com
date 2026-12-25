@@ -2,6 +2,8 @@
 slug: rain-clothing-for-the-bike-choose-the-right-jacket-trousers-cape-and
 title: "Rain clothing for the bike: choose the right jacket, trousers, cape and overshoes"
 description: "Rainwear for cycling: jacket, trousers, cape and overshoes in comparison, water column and breathability explained, plus gloves, helmet and care."
+image: /img/regenkleidung-fahrrad-trocken-ankommen.webp
+imageAlt: "Rain clothing for the bike: choose the right jacket, trousers, cape and overshoes"
 ---
 Anyone who uses a bicycle in everyday life will sooner or later get wet. In Germany it rains on many days of the year, and if you take a bus or car every time it rains, you hardly ride a bike in the fall. But with the right rain gear, rain is only a small obstacle. Good gear keeps you dry without sweating underneath, and it's quick to put on and take off.
 

@@ -2,6 +2,8 @@
 slug: smart-meters-and-estimated-readings
 title: Smart meters and estimated readings: how to read your meter and avoid nasty surprises
 description: How Spain's digital electricity meter works, how to read its screens, why bills sometimes use estimated readings, how to get your hourly consumption and what to do if the meter goes wrong.
+image: /img/lecturas-estimadas-y-contador-inteligente.webp
+imageAlt: "Smart meters and estimated readings: how to read your meter and avoid nasty surprises"
 ---
 Practically every home in Spain has had a **remotely managed digital meter** for years, popularly known as a smart meter. It measures consumption hour by hour and sends the data to the distribution company remotely, which should have put an end to estimated readings and surprise catch-up bills. In most cases it has, but there are still situations in which the bill is based on estimates, and many consumers do not know that they can look up their detailed consumption for free.
 

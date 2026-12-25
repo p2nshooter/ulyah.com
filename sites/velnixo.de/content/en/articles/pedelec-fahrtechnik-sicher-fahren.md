@@ -2,6 +2,8 @@
 slug: riding-a-pedelec-safely-driving-technique-for-starting-cornering
 title: "Riding a Pedelec safely: driving technique for starting, cornering, braking and inclines"
 description: "Pedelecs are heavier and faster than normal bicycles. This is how you get used to the engine safely: the right support level, starting, cornering technique, braking, dismounting and driving in…"
+image: /img/pedelec-fahrtechnik-sicher-fahren.webp
+imageAlt: "Riding a Pedelec safely: driving technique for starting, cornering, braking and inclines"
 ---
 Anyone who sits on a Pedelec for the first time is usually thrilled: after the first pedal stroke, the bike picks up powerfully, inclines lose their fear, and the headwind feels like a gentle breeze. At the same time, the engine changes the driving behavior. A Pedelec is heavier, accelerates faster and reaches higher speeds more often in everyday life. Many accidents with Pedelecs happen during the familiarization phase, especially for people returning to the sport and older people, especially when starting up, dismounting and cornering.
 

@@ -9,6 +9,8 @@ sources:
   - Zweirad-Industrie-Verband (ZIV) | https://www.ziv-zweirad.de/
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/fahrrad-budget-was-ein-gutes-rad-kostet.webp
+imageAlt: "Was kostet ein gutes Fahrrad? Preisklassen, Spartipps und versteckte Kosten"
 ---
 „Was muss ich für ein gutes Fahrrad ausgeben?“ ist eine der häufigsten Fragen im Fahrradladen, und die ehrlichste Antwort lautet: Es kommt darauf an, wofür du es brauchst. Trotzdem gibt es klare Preisbereiche, in denen man bestimmte Qualität erwarten darf, und einige Grenzen, unter denen ein Rad im Alltag mehr Ärger als Freude macht.
 

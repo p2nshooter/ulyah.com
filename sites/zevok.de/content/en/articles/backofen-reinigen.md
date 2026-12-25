@@ -2,6 +2,8 @@
 slug: clean-the-oven-burnt-items-baking-trays-racks-and-glass-door
 title: "Clean the oven: burnt items, baking trays, racks and glass door"
 description: "Clean the oven without causing damage: distinguish between enamel, pyrolysis and catalysis, use baking soda paste or oven cleaner safely and get the glass door, trays and racks clean."
+image: /img/backofen-reinigen.webp
+imageAlt: "Clean the oven: burnt items, baking trays, racks and glass door"
 ---
 The lasagne has overcooked, the roast has splattered violently, and the next time it is preheated the whole kitchen smells burnt. At the latest when it smokes while heating up, it is clear: the oven needs to be cleaned. Many people then reach for steel wool or the strongest spray from the supermarket and only afterwards notice that the enamel has scratches, the door seal has become brittle or the rough back wall no longer works properly after cleaning.
 

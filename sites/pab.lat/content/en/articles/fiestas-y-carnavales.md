@@ -2,6 +2,8 @@
 slug: festivals-and-carnivals-in-latin-america-when-they-are-how-to-plan
 title: "Festivals and carnivals in Latin America: when they are, how to plan them and how to live them respectfully"
 description: "Carnivals in Rio, Barranquilla and Oruro, Candelaria, Inti Raymi, Day of the Dead, Guelaguetza and Holy Week: approximate dates, reservations, crowds, security and respect for the sacred."
+image: /img/fiestas-y-carnavales.webp
+imageAlt: "Festivals and carnivals in Latin America: when they are, how to plan them and how to live them respectfully"
 ---
 Few travel experiences equal that of experiencing a great Latin American festival: thousands of dancers in dazzling costumes, bands that play for days, streets covered in flowers or colored sawdust, altars full of candles and food for the dead. The holidays are the time when a city shows what it is: its history, its faith, its mix of indigenous, African and European cultures, and its way of celebrating.
 

@@ -2,6 +2,8 @@
 slug: the-first-pocket-money
 title: The first pocket money
 description: Ronja gets pocket money for the first time. The first two euros are gone after ten minutes, then she sees a toy horse. A story about money, patience and a money box.
+image: /img/das-erste-taschengeld.webp
+imageAlt: "The first pocket money"
 ---
 It started at the checkout in the supermarket, as it often does. Ronja, seven years old, stood next to the shopping cart and held up a pack of surprise eggs. "Please, Mom. Just one."
 

@@ -2,6 +2,8 @@
 slug: what-milk-to-use-to-make-cheese-at-home-pasteurized-uht-raw-cow-goat
 title: "What milk to use to make cheese at home: pasteurized, UHT, raw, cow, goat or sheep"
 description: "How to choose milk for the home cheese factory: why UHT curdles poorly, why avoid raw milk at home, differences between cow, goat and sheep and the role of fat and calcium."
+image: /img/que-leche-usar-para-hacer-queso.webp
+imageAlt: "What milk to use to make cheese at home: pasteurized, UHT, raw, cow, goat or sheep"
 ---
 Those who start making cheese at home usually focus on rennet, temperatures and molds. However, the most important decision is made before, in the supermarket aisle: **which milk to buy**. The same recipe can give a perfect cheese or a total failure depending on the milk chosen.
 

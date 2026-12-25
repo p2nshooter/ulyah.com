@@ -2,6 +2,8 @@
 slug: small-old-towns-in-germany-half-timbered-buildings-city-walls-and
 title: "Small old towns in Germany: half-timbered buildings, city walls and world heritage sites away from the big cities"
 description: "The most beautiful little old towns: Rothenburg, Bamberg, Quedlinburg, Görlitz, Stralsund and more, with tips against bus groups, parking and where to stay overnight."
+image: /img/kleine-altstaedte.webp
+imageAlt: "Small old towns in Germany: half-timbered buildings, city walls and world heritage sites away from the big cities"
 ---
 Not every city trip has to go to Berlin, Hamburg or Munich. Some of the most beautiful places in Germany are small towns whose old town you can wander through in an afternoon and yet want to stay for days: half-timbered houses leaning over cobblestones, city walls with towers, market squares with fountains and churches that seem much larger than the city would suggest. This guide presents a selection, sorted by region, and explains how you can experience the places without crowds.
 

@@ -2,6 +2,8 @@
 slug: the-lantern-that-hung-askew
 title: The lantern that hung askew
 description: "Frieda wants a perfect fox lantern, but Dad can't make crafts, and everything goes wrong the evening before the move. About perfectionism, sharing and the meaning of Saint Martin."
+image: /img/die-laterne-die-schief-hing.webp
+imageAlt: "The lantern that hung askew"
 ---
 The note was hanging on the noticeboard at the daycare center in Cologne-Ehrenfeld at the beginning of October, with a painted horse and a man in a red coat. "Dear parents, on Thursday, October 22nd, we invite you to a lantern-making afternoon. Please bring a good mood and a pair of scissors. The St. Martin's Day parade will take place on November 11th at 5 p.m."
 

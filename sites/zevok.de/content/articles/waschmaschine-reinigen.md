@@ -9,6 +9,8 @@ sources:
   - Verbraucherzentrale: Wenn die Waschmaschine müffelt | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
   - Forum Waschen: Fragen und Antworten zum Wäschewaschen und Trocknen | https://forum-waschen.de/tipps/waschen/waeschewaschen-faq/
   - Umweltbundesamt: Waschmaschine – bei Kauf und Nutzung auf Energieeffizienz achten | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/waschmaschine-bei-kauf-nutzung-auf-energieeffizienz
+image: /img/waschmaschine-reinigen.webp
+imageAlt: "Waschmaschine reinigen: Einspülkammer, Dichtung, Flusensieb und Trommel gegen Gerüche"
 ---
 Eine Maschine, die Wäsche sauber macht, soll selbst sauber sein, möchte man meinen. Doch genau dort, wo ständig Wasser, Waschmittel und Schmutz zusammenkommen, entstehen Beläge, die man nicht sieht: in der Einspülkammer, in den Falten der Türdichtung, im Flusensieb und an der Außenseite der Trommel. Die Folgen sind ein muffiger Geruch, graue Schlieren auf der Wäsche und im schlimmsten Fall Wasser, das nicht mehr richtig abläuft.
 

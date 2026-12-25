@@ -2,6 +2,8 @@
 slug: how-much-power-to-contract
 title: How much power to contract at home: working it out without going too high or too low
 description: How to calculate the electrical power your home needs from your appliances and your meter's data, with examples by type of household and the mistakes that make the bill dearer.
+image: /img/que-potencia-contratar.webp
+imageAlt: "How much power to contract at home: working it out without going too high or too low"
 ---
 Contracted power is the part of the electricity bill you pay even if you never switch on a single bulb. Many households have more power than they need because they inherited it from the previous tenant, because someone raised it "just in case" or because it was never reviewed after the appliances changed. Each spare kilowatt costs several tens of euros a year, taxes included.
 

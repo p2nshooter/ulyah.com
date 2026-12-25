@@ -2,6 +2,8 @@
 slug: cycling-safely-with-children-from-the-balance-bike-to-the-way-to
 title: "Cycling safely with children: from the balance bike to the way to school"
 description: "How children learn to ride a bike safely: Balance bike and first bike, rules for sidewalks and roads, proper supervision, cycling training and the route to school."
+image: /img/mit-kindern-sicher-rad-fahren.webp
+imageAlt: "Cycling safely with children: from the balance bike to the way to school"
 ---
 Cycling gives children freedom, exercise and self-confidence. At the same time, road traffic is a particular challenge for them: children are smaller, are less visible and can only correctly assess speeds and distances over time. This is not a question of intelligence, but of development. Many of the skills needed in traffic do not fully develop until the age of around ten to twelve.
 

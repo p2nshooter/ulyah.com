@@ -2,6 +2,8 @@
 slug: traveling-to-the-caribbean-during-hurricane-season-when-it-is-what
 title: "Traveling to the Caribbean during hurricane season: when it is, what areas it affects and how to plan"
 description: Dates of the hurricane season in the Atlantic and Pacific, months of greatest risk, most and least exposed areas, official alerts, insurance and what to do if a storm is approaching.
+image: /img/temporada-de-huracanes-caribe.webp
+imageAlt: "Traveling to the Caribbean during hurricane season: when it is, what areas it affects and how to plan"
 ---
 The Caribbean has a reputation as paradise all year round, and to a large extent it is: warm waters, sun and white sand beaches. But between June and November comes the Atlantic hurricane season, and many travelers doubt: is it worth traveling in those months, with lower prices and fewer tourists, or is it too risky? What happens if a storm forms right during the holidays?
 

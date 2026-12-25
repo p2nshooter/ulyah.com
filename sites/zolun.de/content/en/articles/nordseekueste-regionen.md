@@ -2,6 +2,8 @@
 slug: the-north-sea-coast-at-a-glance-east-frisia-cuxhaven-dithmarschen-and
 title: "The North Sea coast at a glance: East Frisia, Cuxhaven, Dithmarschen and North Frisia"
 description: "From Greetsiel to Dagebüll: Which regions are on the German North Sea coast, how they differ, which places suit families, those seeking peace and quiet or active people and how you can reach them."
+image: /img/nordseekueste-regionen.webp
+imageAlt: "The North Sea coast at a glance: East Frisia, Cuxhaven, Dithmarschen and North Frisia"
 ---
 On the map, the German North Sea coast looks like a long, uniform line of dykes, meadows and mudflats. Anyone who travels there quickly notices how different the regions are. In East Frisia there are windmills and tea rooms, in Cuxhaven huge container ships pass by on the Elbe, in Dithmarschen cabbage fields stretch to the horizon, and in North Frisia you can see from dykes on Halligen, which lie like small ships in the sea. This guide introduces you to the regions from the mainland so that you can find the place that suits you. The islands off the coast have their own advisors.
 

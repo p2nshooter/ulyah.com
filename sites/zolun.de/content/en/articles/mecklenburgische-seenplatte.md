@@ -2,6 +2,8 @@
 slug: mecklenburg-lake-district-muritz-national-park-canoe-and-houseboat
 title: "Mecklenburg Lake District: Müritz, national park, canoe and houseboat without a license"
 description: "Vacation in the land of a thousand lakes: Waren and the Müritz, Müritz National Park, canoe tours, houseboat with charter certificate, cycle paths, bathing areas and the best travel time for…"
+image: /img/mecklenburgische-seenplatte.webp
+imageAlt: "Mecklenburg Lake District: Müritz, national park, canoe and houseboat without a license"
 ---
 Between Berlin and the Baltic Sea lies a landscape in which water is almost everywhere. Large lakes with wide horizons, small forest lakes with water lilies, rivers and canals that connect everything. The Mecklenburg Lake District is one of the largest contiguous lake areas in Central Europe and a destination for people who are looking for nature, peace and exercise: in a canoe, on a bike, on a houseboat or simply on a jetty in the evening. This guide will show you how the region is structured and how to plan your vacation there.
 

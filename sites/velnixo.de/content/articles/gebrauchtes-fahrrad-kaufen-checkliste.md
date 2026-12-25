@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Polizeiliche Kriminalprävention der Länder und des Bundes | https://www.polizei-beratung.de/
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
+image: /img/gebrauchtes-fahrrad-kaufen-checkliste.webp
+imageAlt: "Gebrauchtes Fahrrad kaufen: Die Checkliste gegen Fehlkäufe und Diebesgut"
 ---
 Ein gebrauchtes Fahrrad kann ein echter Glücksgriff sein. Ein solides Trekkingrad, das zehn Jahre alt und gut gepflegt ist, fährt oft besser als ein billiges Neurad aus dem Baumarkt. Außerdem schont der Gebrauchtkauf Ressourcen und den Geldbeutel. Gleichzeitig ist der Gebrauchtmarkt voller Fallen: verschlissene Teile, versteckte Schäden, unrealistische Preise und leider auch gestohlene Räder.
 

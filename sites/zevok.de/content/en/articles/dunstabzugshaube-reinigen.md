@@ -2,6 +2,8 @@
 slug: clean-the-extractor-hood-grease-filter-activated-carbon-filter-and
 title: "Clean the extractor hood: grease filter, activated carbon filter and housing without a lubricating film"
 description: Clean the grease filter in the dishwasher or by hand, change the activated carbon filter in a timely manner, maintain stainless steel and glass without streaks and use the hood correctly.
+image: /img/dunstabzugshaube-reinigen.webp
+imageAlt: "Clean the extractor hood: grease filter, activated carbon filter and housing without a lubricating film"
 ---
 The extractor hood works silently during every cooking and is often forgotten. It accumulates an astonishing amount of fat in a short period of time. Those who take out the filters for the first time in months often find a sticky, brown layer that not only looks unappetizing. Clogged filters reduce suction power, leave odors in the kitchen and, in the worst case, can even catch fire if a flame from the stove ignites the grease.
 

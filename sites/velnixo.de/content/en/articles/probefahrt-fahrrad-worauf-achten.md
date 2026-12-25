@@ -2,6 +2,8 @@
 slug: test-ride-at-the-bike-dealer-what-you-should-pay-attention-to-in-ten
 title: "Test ride at the bike dealer: What you should pay attention to in ten minutes"
 description: "This is how you use the test drive correctly: preparation, setup, test route, brakes, gears, seating position and the questions you should ask the dealer before buying."
+image: /img/probefahrt-fahrrad-worauf-achten.webp
+imageAlt: "Test ride at the bike dealer: What you should pay attention to in ten minutes"
 ---
 Data sheets, test reports and size tables are helpful, but they cannot replace one thing: the feeling on the bike. Two bikes with almost identical equipment can ride completely differently. One appears calm and familiar, the other nervous or sluggish. That's why the test drive is the most important step before buying, and at the same time the one that is often done most hastily: once across the parking lot, back, "feels good".
 

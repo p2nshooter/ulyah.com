@@ -2,6 +2,8 @@
 slug: the-pillow-fight-that-went-too-far
 title: The pillow fight that went too far
 description: Paul and Greta love to rage until someone cries. Every time. About wild play between siblings, a stop word that everyone respects, and why fighting is allowed.
+image: /img/die-kissenschlacht-die-zu-weit-ging.webp
+imageAlt: "The pillow fight that went too far"
 ---
 As always, it started with laughter. Paul, nine, threw a pillow at his sister Greta, six. Greta squealed with pleasure and threw back. Soon all the cushions on the sofa flew through the living room of the Weber family in Freiburg, then the blanket, then the stuffed animals. The two rolled on the carpet, tickled each other, fought, laughed so loudly that the neighbor's dog barked.
 

@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - European Tyre and Rim Technical Organisation (ETRTO) | https://www.etrto.org/
+image: /img/pannen-unterwegs-fahrrad-notreparatur.webp
+imageAlt: "Panne unterwegs: Notreparaturen am Fahrrad, die jede und jeder können sollte"
 ---
 Irgendwann passiert es jedem: Mitten auf der Tour zischt der Reifen, die Kette springt ab oder die Schaltung macht plötzlich, was sie will. Die gute Nachricht: Die meisten Pannen lassen sich mit wenig Werkzeug und etwas Übung am Straßenrand so weit beheben, dass du sicher bis zur nächsten Werkstatt, zur Unterkunft oder nach Hause kommst.
 

@@ -2,6 +2,8 @@
 slug: use-your-smartphone-battery-longer-what-really-helps-and-which-myths
 title: "Use your smartphone battery longer: What really helps and which myths you can forget"
 description: "Why cell phone batteries get weaker, which settings save the most power, how to charge correctly and when it's worth replacing the battery instead of getting a new smartphone."
+image: /img/smartphone-akku-laenger-nutzen.webp
+imageAlt: "Use your smartphone battery longer: What really helps and which myths you can forget"
 ---
 100 percent in the morning, the red warning in the early afternoon: Hardly anything is as annoying in everyday digital life as a smartphone that doesn't get through the day. The good news is that with a few adjustments and new habits, you can get amazing results without sacrificing the features you value. The not so good: Many tips that have been circulating for years hardly help or even do harm. In this guide we separate one from the other.
 

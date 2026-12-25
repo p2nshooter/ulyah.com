@@ -2,6 +2,8 @@
 slug: pvpc-or-free-market-tariff
 title: PVPC or the free market: which electricity tariff suits your consumption
 description: The real differences between Spain's regulated PVPC price and free-market offers, how each price is formed, the advantages and risks, and a simple method for comparing them with your own consumption.
+image: /img/pvpc-o-mercado-libre.webp
+imageAlt: "PVPC or the free market: which electricity tariff suits your consumption"
 ---
 In Spain, any household with contracted power of up to 10 kW can choose between two broad ways of paying for electricity: the **Voluntary Price for Small Consumers (PVPC),** known as the regulated tariff, and **free-market offers,** where each retailer sets its own prices and conditions. There is no universal answer to which is better: it depends on your consumption, your tolerance for price swings and how much you value predictability.
 

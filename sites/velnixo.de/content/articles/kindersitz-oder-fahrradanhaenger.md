@@ -9,6 +9,8 @@ sources:
   - Deutscher Verkehrssicherheitsrat (DVR) | https://www.dvr.de/
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/kindersitz-oder-fahrradanhaenger.webp
+imageAlt: "Kindersitz oder Fahrradanhänger? Kinder sicher auf dem Rad mitnehmen"
 ---
 Viele Eltern möchten ihre Kinder schon früh mit dem Rad mitnehmen: zur Kita, zum Einkaufen oder auf einen Ausflug am Wochenende. Dafür gibt es mehrere Lösungen, und jede hat ihre Stärken. Ein Kindersitz ist leicht und schnell montiert, ein Anhänger bietet mehr Schutz und Platz, ein Lastenrad trägt Kinder und Einkauf zugleich, und ein Nachläufer lässt ältere Kinder schon mittreten.
 

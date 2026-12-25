@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Deutsche Bahn | https://www.bahn.de/
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
+image: /img/fahrrad-in-der-bahn-mitnehmen.webp
+imageAlt: "Fahrrad in der Bahn mitnehmen: Regional- und Fernverkehr, Tickets, Reservierung und Tipps"
 ---
 Zug und Fahrrad sind ein ideales Paar. Mit der Bahn kommst du entspannt zum Start einer Radtour, kannst eine Etappe abkürzen, wenn das Wetter umschlägt, oder nach einer Streckentour bequem nach Hause fahren. Auch im Alltag kombinieren viele Pendler Rad und Zug, um längere Wege zur Arbeit zu bewältigen.
 

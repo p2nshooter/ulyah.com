@@ -2,6 +2,8 @@
 slug: homework-war-at-the-kitchen-table
 title: Homework war at the kitchen table
 description: Every afternoon Leonie sits in front of the math notebook, her mother next to her, and after ten minutes tears are flowing. About homework, mistakes and the question of how much parents should help.
+image: /img/hausaufgabenkrieg-am-kuechentisch.webp
+imageAlt: "Homework war at the kitchen table"
 ---
 At half past two in the afternoon in the Brinkmann family's house in Bielefeld-Schildesche there was always a tension in the air that you could almost feel. Leonie, eight years old, third grade, sat at the kitchen table in front of her math notebook. Her mother, Katja, sat next to her with a pencil and an eraser in her hand. The soup for dinner was simmering on the stove. Leonie's little brother Finn built a tower in the living room with a loud noise.
 

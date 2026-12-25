@@ -2,6 +2,8 @@
 slug: power-term-and-energy-term
 title: The power term and the energy term: what they are and how to cut each one
 description: The difference between the fixed and variable parts of the electricity bill in Spain, how each is calculated with examples, how much each weighs and which measures reduce one or the other.
+image: /img/termino-de-potencia-y-termino-de-energia.webp
+imageAlt: "The power term and the energy term: what they are and how to cut each one"
 ---
 When someone wants to cut their electricity bill, the first thing they usually do is switch off lights and unplug appliances. That is a good idea, but it only works on one of the bill's two parts. The other, contracted power, is paid even when the house is empty, and it often has the most room for saving without changing any habit.
 

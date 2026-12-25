@@ -2,6 +2,8 @@
 slug: cycling-in-rain-wind-and-darkness-safe-and-dry-through-bad-weather
 title: "Cycling in rain, wind and darkness: safe and dry through bad weather"
 description: "How to ride your bike safely in rain, storms, fog and darkness: braking and cornering on wet roads, visibility, clothing, mudguards, headwind and when to leave your bike."
+image: /img/radfahren-bei-regen-wind-dunkelheit.webp
+imageAlt: "Cycling in rain, wind and darkness: safe and dry through bad weather"
 ---
 Anyone who uses a bicycle in everyday life doesn't just ride when the sun is shining. In Germany it rains on many days of the year, in autumn and winter it is dark in the mornings and evenings, and there is often a strong wind on open stretches. But with the right equipment and a few adapted habits, that's no reason to leave your bike behind. Many commuters ride all year round, and bad weather often feels less bad from the saddle than from the window.
 

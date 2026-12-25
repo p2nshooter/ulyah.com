@@ -2,6 +2,8 @@
 slug: basic-yeast-bread-the-loaf-and-village-bread-at-home-without
 title: "Basic yeast bread: the loaf and village bread at home, without complications"
 description: "Recipe for white bread with baker's yeast for beginners: ingredients, equivalences between fresh and dry yeast, kneading, fermentations, forming bars or balls and baking with steam."
+image: /img/pan-basico-con-levadura.webp
+imageAlt: "Basic yeast bread: the loaf and village bread at home, without complications"
 ---
 Before launching into sourdough, high hydration or preferments, it is a good idea to learn how to make a simple bread, with baker's yeast, that comes out right the first time. It is the bread that allows you to understand how the dough behaves, what good fermentation looks like and how your kitchen oven reacts. With this recipe you can make bars, balls or muffins in one morning.
 

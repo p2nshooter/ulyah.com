@@ -2,6 +2,8 @@
 slug: homemade-tender-and-spongy-sliced-bread-recipe-forming-and-tricks-so
 title: "Homemade, tender and spongy sliced bread: recipe, forming and tricks so that it does not dry out"
 description: "Recipe for sliced bread with milk and butter: kneading until the membrane, forming, fermentation, baking and tricks to keep it tender."
+image: /img/pan-de-molde-casero.webp
+imageAlt: "Homemade, tender and spongy sliced bread: recipe, forming and tricks so that it does not dry out"
 ---
 Homemade sliced ​​bread is not very similar to what you buy packaged. It is more tender, more aromatic and, above all, it does not contain preservatives or an endless list of ingredients. It is perfect for toast, sandwiches, French toast or simply with olive oil, and is made in one morning with ingredients found in any pantry.
 

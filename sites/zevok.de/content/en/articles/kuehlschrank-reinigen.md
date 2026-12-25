@@ -2,6 +2,8 @@
 slug: clean-the-refrigerator-and-defrost-the-freezer-step-by-step
 title: "Clean the refrigerator and defrost the freezer: step by step"
 description: "Thoroughly clean the refrigerator, get rid of odors and defrost the freezer safely: with detergent instead of harsh products, free drainage of condensation water and without a knife in the ice."
+image: /img/kuehlschrank-reinigen.webp
+imageAlt: "Clean the refrigerator and defrost the freezer: step by step"
 ---
 An overturned yogurt cup that went under the vegetable drawer. A strange smell as soon as you open the door. A freezer compartment in which the layer of ice is so thick that the drawer only comes out by force. The refrigerator is the appliance in the kitchen that is opened most often and cleaned thoroughly the least.
 

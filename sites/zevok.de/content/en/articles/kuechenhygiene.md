@@ -2,6 +2,8 @@
 slug: kitchen-hygiene-dishcloths-cutting-boards-refrigerator-and-raw-meat
 title: "Kitchen hygiene: dishcloths, cutting boards, refrigerator and raw meat without the risk of germs"
 description: "Where germs collect in the kitchen and what helps: change dishcloths often, separate boards, do not wash poultry, adjust the refrigerator correctly and cool leftovers quickly."
+image: /img/kuechenhygiene.webp
+imageAlt: "Kitchen hygiene: dishcloths, cutting boards, refrigerator and raw meat without the risk of germs"
 ---
 The kitchen is the place in the home where hygiene matters most. Raw meat, eggs, vegetables with soil, wet cloths and warm temperatures come together here. Many foodborne illnesses that people attribute to restaurants actually occur at home. The good news: It's not expensive disinfectants that help combat most risks, but rather a few simple habits that you quickly internalize.
 

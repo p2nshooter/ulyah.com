@@ -2,6 +2,8 @@
 slug: cycling-safely-in-the-city-blind-spots-intersections-dooring-and
 title: "Cycling safely in the city: blind spots, intersections, dooring and anticipatory driving"
 description: "Cycling safely in the city: blind spots for trucks, turning accidents, car doors opening, roundabouts, tram tracks and the right position."
+image: /img/sicher-radfahren-stadtverkehr-toter-winkel.webp
+imageAlt: "Cycling safely in the city: blind spots, intersections, dooring and anticipatory driving"
 ---
 The city is both everyday life and a challenge for cyclists. Short distances, cycle paths and cycle streets often make cycling the fastest means of transport. At the same time, you share space with cars, vans, buses, trucks, trams, pedestrians and e-scooters. Most accidents involving cyclists occur in urban areas, and many of them occur at intersections and junctions.
 

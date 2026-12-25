@@ -2,6 +2,8 @@
 slug: plan-a-holiday-on-rugen-chalk-cliffs-seaside-resorts-cape-arkona-and
 title: "Plan a holiday on Rügen: chalk cliffs, seaside resorts, Cape Arkona and the quiet sides of the island"
 description: "Germany's largest island at a glance: Binz and Sellin, Jasmund National Park, Cape Arkona, Mönchgut, Rasender Roland and Hiddensee. Plus: which location is right and how you can get there without…"
+image: /img/ruegen.webp
+imageAlt: "Plan a holiday on Rügen: chalk cliffs, seaside resorts, Cape Arkona and the quiet sides of the island"
 ---
 Rügen is not an island that can be understood in a weekend. Germany's largest island has so many faces that a holiday in Binz feels completely different than a week in a fishing village on the Mönchgut or in a farmhouse in the quiet west. White chalk cliffs over turquoise water, piers with resort architecture, beech forests, bays with reed belts, a steam train and the car-free island of Hiddensee off the coast: Rügen offers something for almost every type of holiday. This guide will help you sort through the island and find the right location.
 

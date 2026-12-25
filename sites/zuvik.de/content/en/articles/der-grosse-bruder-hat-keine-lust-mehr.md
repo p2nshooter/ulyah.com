@@ -2,6 +2,8 @@
 slug: big-brother-is-tired-of-it
 title: Big brother is tired of it
 description: Jonas is twelve and is supposed to constantly look after his little sisters until he explodes. About older siblings who carry too much and parents who let them be children again.
+image: /img/der-grosse-bruder-hat-keine-lust-mehr.webp
+imageAlt: "Big brother is tired of it"
 ---
 “I’m not your babysitter!”
 

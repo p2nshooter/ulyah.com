@@ -2,6 +2,8 @@
 slug: community-tourism-and-cultural-respect-in-latin-america-traveling
 title: "Community tourism and cultural respect in Latin America: traveling with communities, not at their expense"
 description: What is community tourism, how to recognize a genuine offer, photos with permission, crafts at a fair price, stays with families, children and gifts, sacred places and Afro-descendant peoples.
+image: /img/turismo-comunitario-y-respeto-cultural.webp
+imageAlt: "Community tourism and cultural respect in Latin America: traveling with communities, not at their expense"
 ---
 Spending a night in a family's house on an island in Lake Titicaca, learning to dye wool with plants in a Mayan village next to Lake Atitlán, exploring the jungle with a Kichwa guide who knows each medicinal plant or sharing the cuisine of an Afro-descendant community on the Pacific coast: community tourism allows you to get to know Latin America from within, through the people who live there.
 

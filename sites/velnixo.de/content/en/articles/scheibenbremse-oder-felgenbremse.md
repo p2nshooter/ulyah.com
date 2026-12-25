@@ -2,6 +2,8 @@
 slug: disc-brake-or-rim-brake-what-really-counts-when-it-comes-to-everyday
 title: Disc brake or rim brake? What really counts when it comes to everyday cycling
 description: "Hydraulic disc brake, mechanical disc brake, V-brake, hydraulic rim brake or backpedal: braking performance, maintenance, costs and safety in an honest comparison."
+image: /img/scheibenbremse-oder-felgenbremse.webp
+imageAlt: "Disc brake or rim brake? What really counts when it comes to everyday cycling"
 ---
 Brakes are the most important safety component on a bicycle. Nevertheless, when making a purchase decision, people often talk more about gears, color and weight than about the brakes. The various systems differ significantly: in terms of braking power in wet conditions, controllability, maintenance requirements and the costs of wearing parts.
 

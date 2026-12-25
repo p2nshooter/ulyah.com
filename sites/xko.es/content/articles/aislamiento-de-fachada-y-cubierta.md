@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Código Técnico de la Edificación (CTE) | https://www.codigotecnico.org/
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
+image: /img/aislamiento-de-fachada-y-cubierta.webp
+imageAlt: "Aislamiento de fachada y cubierta: SATE, insuflado y trasdosado comparados"
 ---
 Una gran parte del parque de viviendas español se construyó antes de que existiera ninguna exigencia de aislamiento térmico. Hasta finales de la década de 1970 no hubo normativa, y hasta 2006, con el Código Técnico de la Edificación, las exigencias fueron modestas. El resultado son millones de viviendas con muros y cubiertas que dejan escapar el calor en invierno y lo absorben en verano, lo que se traduce en facturas de calefacción y aire acondicionado altas y en poco confort.
 

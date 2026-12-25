@@ -2,6 +2,8 @@
 slug: travel-insurance-for-latin-america-what-it-covers-what-to-check-and
 title: "Travel insurance for Latin America: what it covers, what to check and how to use it in an emergency"
 description: Differences between insurance and travel assistance, medical coverage, cancellation and luggage, exclusions due to sports, height or previous illnesses, credit cards and what to do when you get sick.
+image: /img/seguro-de-viaje.webp
+imageAlt: "Travel insurance for Latin America: what it covers, what to check and how to use it in an emergency"
 ---
 No one plans to get sick on a trip, sprain an ankle on a trail, or lose their suitcase on a layover. But it happens, and when it happens far from home, without knowing the country's health system and perhaps without speaking the language, good insurance makes the difference between a bad time and an economic catastrophe. An overnight stay or an emergency medical transfer can cost much more than the entire trip.
 

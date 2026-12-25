@@ -2,6 +2,8 @@
 slug: two-weeks-with-grandma-on-the-north-sea
 title: Two weeks with grandma on the North Sea
 description: "At Grandma's you can stay up late and walk barefoot through the mudflats. Back from vacation, Marie and Ben want to keep the grandma rules. About different rules for parents and grandparents."
+image: /img/zwei-wochen-bei-oma-an-der-nordsee.webp
+imageAlt: "Two weeks with grandma on the North Sea"
 ---
 The summer holidays for Marie, nine, and Ben, six, began like every year with a train ride. Her parents took her to the train station in Göttingen, put her on the train heading north and handed her over to Grandma Inge in Bremen, who picked her up in her old station wagon. Then we went on to Dorum on the North Sea, where grandma lived in a small house behind the dike.
 

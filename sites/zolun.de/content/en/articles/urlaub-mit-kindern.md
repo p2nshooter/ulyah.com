@@ -2,6 +2,8 @@
 slug: vacation-in-germany-with-children-destinations-according-to-age
 title: "Vacation in Germany with children: Destinations according to age, accommodation, journey and relaxing days"
 description: "Plan a family vacation in Germany: suitable destinations based on age, accommodation, journey, relaxed daily rhythm, safety on the water and ideas for rainy days."
+image: /img/urlaub-mit-kindern.webp
+imageAlt: "Vacation in Germany with children: Destinations according to age, accommodation, journey and relaxing days"
 ---
 Vacationing with children is different than vacationing for two. Demands change with each year of life: a baby needs peace and quiet and short distances, a kindergarten child needs a sandbox and animals, a school child needs adventure and a teenager needs WiFi and freedom. Germany is an ideal travel destination for families, with short journeys, safe beaches, farms, lakes and countless leisure activities. This guide will help you plan your destination, accommodation and daily routine so that everyone, including adults, can relax.
 

@@ -9,6 +9,8 @@ sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Deutscher Wetterdienst (DWD) | https://www.dwd.de/
   - Deutsche Bahn | https://www.bahn.de/
+image: /img/radtour-planen-schritt-fuer-schritt.webp
+imageAlt: "Radtour planen: Strecke, Etappen, Ausrüstung und Unterkunft Schritt für Schritt"
 ---
 Eine Radtour kann ein Nachmittag am Fluss sein, ein Wochenende von Ort zu Ort oder eine mehrwöchige Reise quer durch Deutschland. So unterschiedlich diese Touren sind, die Grundlagen der Planung sind dieselben: Wie weit kann und will ich fahren? Welche Strecke passt? Was muss mit? Wo schlafe ich? Und was mache ich, wenn etwas schiefgeht?
 

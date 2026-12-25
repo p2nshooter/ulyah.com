@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Código Técnico de la Edificación (CTE) | https://www.codigotecnico.org/
+image: /img/agua-caliente-termo-electrico-y-alternativas.webp
+imageAlt: "Agua caliente en casa: termo eléctrico, caldera, bomba de calor o solar"
 ---
 El agua caliente sanitaria, es decir, la de duchas, lavabos y fregadero, es uno de los grandes consumos invisibles de un hogar. En una vivienda sin calefacción eléctrica, puede suponer entre un 15 y un 25 % de la energía total, y en un piso con termo eléctrico es a menudo el aparato que más electricidad consume después del frigorífico y la climatización.
 

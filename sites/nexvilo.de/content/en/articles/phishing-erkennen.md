@@ -2,6 +2,8 @@
 slug: recognize-phishing-how-to-detect-fake-emails-sms-and-websites
 title: "Recognize phishing: How to detect fake emails, SMS and websites"
 description: "Fake emails from banks, parcel services or streaming services: The ten most important warning signs for phishing, how to check links and senders and what to do once you have already clicked."
+image: /img/phishing-erkennen.webp
+imageAlt: "Recognize phishing: How to detect fake emails, SMS and websites"
 ---
 “Your account has been temporarily blocked”, “Your package could not be delivered”, “Your payment has failed”: messages like this end up in mailboxes and smartphones millions of times every day. Many of them are fake. Behind them are criminals who want to get passwords, bank details or money. This scam is called **Phishing**, a portmanteau of “password” and “fishing”, i.e. fishing for access data. The good news: With a little practice, you can spot most counterfeits in just a few seconds. This guide will show you what you need to pay attention to.
 

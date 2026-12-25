@@ -2,6 +2,8 @@
 slug: the-settling-in
 title: The settling in
 description: Ida is fourteen months old and is supposed to go to daycare, and her mother has a guilty conscience even before the first day. About farewells, tears and trust in a new person.
+image: /img/die-eingewoehnung.webp
+imageAlt: "The settling in"
 ---
 Johanna had already packed the bag the evening before: a change of clothes, diapers, slippers with rubber soles, a photo of the family for the wardrobe and Snuffi, the cuddly blanket that looked like a trampled rabbit. She had checked everything three times. Nevertheless, she lay awake until half past two the night before the first day of daycare.
 

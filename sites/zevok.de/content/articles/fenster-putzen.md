@@ -9,6 +9,8 @@ sources:
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
   - Umweltbundesamt: Frühjahrsputz | https://www.umweltbundesamt.de/themen/chemikalien/wasch-reinigungsmittel/umweltbewusst-waschen-reinigen/fruehjahrsputz
   - Verbraucherzentrale: Umweltfreundliche Putzmittel – vier Mittel reichen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742
+image: /img/fenster-putzen.webp
+imageAlt: "Fenster putzen ohne Streifen: Werkzeug, Technik und die richtige Reihenfolge"
 ---
 Kaum etwas ist so frustrierend wie ein frisch geputztes Fenster, auf dem nach dem Trocknen Streifen, Wischspuren und Flusen zu sehen sind, sobald die Sonne darauf fällt. Viele greifen dann zu stärkeren Reinigern, mehr Wasser oder anderen Tüchern und machen es damit oft noch schlimmer. Dabei hängt ein streifenfreies Ergebnis vor allem von drei Dingen ab: dem richtigen Zeitpunkt, wenig Reiniger und einer sauberen Technik.
 

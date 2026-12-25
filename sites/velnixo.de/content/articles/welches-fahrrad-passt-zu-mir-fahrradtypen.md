@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Zweirad-Industrie-Verband (ZIV) | https://www.ziv-zweirad.de/
+image: /img/welches-fahrrad-passt-zu-mir-fahrradtypen.webp
+imageAlt: "Welches Fahrrad passt zu mir? Alle Fahrradtypen im Überblick"
 ---
 Wer zum ersten Mal ein Fahrrad kauft oder nach vielen Jahren ein neues sucht, steht vor einer verwirrenden Auswahl. Im Laden hängen Räder, die sich auf den ersten Blick kaum unterscheiden, aber zwischen 400 und 4.000 Euro kosten. Im Internet tauchen Begriffe wie Gravel, Urban, Fitnessbike, Crossrad oder SUV-Bike auf. Die gute Nachricht: Hinter all diesen Namen stecken nur eine Handvoll Grundideen. Wer sie kennt, kann das passende Rad mit ruhigem Kopf auswählen.
 

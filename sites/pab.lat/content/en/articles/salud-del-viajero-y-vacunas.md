@@ -2,6 +2,8 @@
 slug: traveler-s-health-in-latin-america-vaccines-mosquitoes-water-altitude
 title: "Traveler's health in Latin America: vaccines, mosquitoes, water, altitude and first aid kit"
 description: What vaccines to consider before traveling through Latin America, yellow fever, dengue and mosquitoes, water and food, altitude, first aid kit, medications and when to consult a travel doctor.
+image: /img/salud-del-viajero-y-vacunas.webp
+imageAlt: "Traveler's health in Latin America: vaccines, mosquitoes, water, altitude and first aid kit"
 ---
 Most trips through Latin America pass without any health problems other than a sunburn, a couple of days of stomach upset or the fatigue of the first days at altitude. But the region is huge and diverse: in the same itinerary you can go from a city at 2800 meters to a tropical beach, and from there to the Amazon jungle, where the risks are very different. Preparing in advance allows you to enjoy the trip with peace of mind and react well if something goes wrong.
 

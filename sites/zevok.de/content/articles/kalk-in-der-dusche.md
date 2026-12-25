@@ -9,6 +9,8 @@ sources:
   - Verbraucherzentrale: Umweltfreundliche Putzmittel – vier Mittel reichen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742
   - Verbraucherzentrale: Wasserhärte bestimmen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/wasserhaerte-bestimmen-habe-ich-weiches-oder-hartes-wasser-5532
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
+image: /img/kalk-in-der-dusche.webp
+imageAlt: "Kalk in der Dusche entfernen: Glaswand, Armaturen und Duschkopf"
 ---
 In kaum einem Raum zeigt sich hartes Wasser so deutlich wie in der Dusche. Nach wenigen Tagen ist die Glaswand von weißen Tropfenrändern übersät, die Armatur verliert ihren Glanz, und aus dem Duschkopf spritzt das Wasser plötzlich in alle Richtungen. Was dort haftet, ist meist eine Mischung aus Kalk und Seifenresten, die sogenannte **Kalkseife**. Sie wird mit jeder Dusche dicker und lässt sich immer schwerer entfernen.
 

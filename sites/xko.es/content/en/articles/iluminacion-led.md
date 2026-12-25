@@ -2,6 +2,8 @@
 slug: led-lighting-at-home
 title: LED lighting at home: how to choose bulbs, how much they save and common mistakes
 description: A practical guide to LED bulbs: lumens, colour temperature, colour rendering, bases, dimmable bulbs, the energy label and how much you save by replacing halogen and fluorescent lamps.
+image: /img/iluminacion-led.webp
+imageAlt: "LED lighting at home: how to choose bulbs, how much they save and common mistakes"
 ---
 LED lighting has completely changed how much electricity homes use for light. An LED bulb uses a fraction of what an incandescent or halogen bulb did for the same light, lasts many years and is now the only option for most uses, following the gradual phasing-out of the old technologies in the European Union.
 

@@ -9,6 +9,8 @@ sources:
   - Red Eléctrica: precios del PVPC hora a hora (e·sios) | https://www.esios.ree.es/es/pvpc
   - CNMC: comparador de ofertas de energía | https://comparador.cnmc.gob.es/
   - Comisión Nacional de los Mercados y la Competencia (CNMC) | https://www.cnmc.es/
+image: /img/pvpc-o-mercado-libre.webp
+imageAlt: "PVPC o mercado libre: qué tarifa de luz te conviene según tu consumo"
 ---
 En España, cualquier hogar con una potencia contratada de hasta 10 kW puede elegir entre dos grandes formas de pagar la electricidad: el **Precio Voluntario para el Pequeño Consumidor (PVPC)**, conocido como tarifa regulada, y las **ofertas del mercado libre**, en las que cada comercializadora fija sus propios precios y condiciones. La pregunta de cuál es mejor no tiene una respuesta universal: depende de tu consumo, de tu tolerancia a la variación de precios y de lo que valores la previsibilidad.
 

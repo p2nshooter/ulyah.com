@@ -2,6 +2,8 @@
 slug: buy-a-laptop-the-understandable-guide-for-school-office-study-and-home
 title: "Buy a laptop: The understandable guide for school, office, study and home"
 description: Which laptop is right for you? Processor, RAM, SSD, display, battery, connections and operating system explained simply, with recommendations for typical users and price ranges.
+image: /img/laptop-kaufen-ratgeber.webp
+imageAlt: "Buy a laptop: The understandable guide for school, office, study and home"
 ---
 A laptop is the most important work device for many people: for homework and applications, for the home office, for photos, tax returns and video calls with the family. The selection is correspondingly large and the data sheets are correspondingly confusing. In the electronics market there are dozens of devices next to each other that at first glance look the same but cost between 300 and 3,000 euros. This guide explains the most important components in understandable language, shows typical pitfalls and gives you recommendations for different needs.
 

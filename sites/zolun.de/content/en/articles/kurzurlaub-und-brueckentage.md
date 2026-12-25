@@ -2,6 +2,8 @@
 slug: plan-short-vacations-and-bridging-days-cleverly-more-days-off-less
 title: "Plan short vacations and bridging days cleverly: more days off, less traffic jams"
 description: "More days off from just a few vacation days: which holidays apply where, why Ascension Day and Corpus Christi are so popular, how to avoid traffic jams and which destinations are worth it."
+image: /img/kurzurlaub-und-brueckentage.webp
+imageAlt: "Plan short vacations and bridging days cleverly: more days off, less traffic jams"
 ---
 Not every vacation has to last two weeks. A long weekend on the Baltic Sea, three days in a city or four days hiking in the low mountain ranges can be surprisingly relaxing, especially if they are well planned. In Germany, the holidays help with this: If you cleverly add one or two days of vacation in between, you can get many days off in a row from just a few days of vacation. This guide explains how bridging days work, which holidays apply where and how you can plan a short vacation without spending half of the time in traffic jams.
 

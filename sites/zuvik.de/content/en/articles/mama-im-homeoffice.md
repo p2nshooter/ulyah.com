@@ -2,6 +2,8 @@
 slug: mom-in-the-home-office
 title: Mom in the home office
 description: "Yasemin works from home and Elias doesn't understand why mom is there and still doesn't have time. About home office with children, a traffic light at the door and a quarter of an hour for everyone."
+image: /img/mama-im-homeoffice.webp
+imageAlt: "Mom in the home office"
 ---
 "Mom, look! I built a kite!"
 

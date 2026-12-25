@@ -2,6 +2,8 @@
 slug: company-bike-leasing-this-is-how-the-bike-works-through-the-employer
 title: "Company bike leasing: This is how the bike works through the employer"
 description: "Company bike leasing explains: salary conversion and subsidies, taxation, costs, insurance, maintenance and what applies when changing jobs or at the end of the term."
+image: /img/dienstrad-leasing-so-funktioniert-es.webp
+imageAlt: "Company bike leasing: This is how the bike works through the employer"
 ---
 A high-quality bicycle or Pedelec can easily cost several thousand euros. When leasing a company bike, the employee does not pay this amount in one fell swoop, but rather the employer leases the bike and lets it be used, even privately. For many, this is a convenient way to get a good bike, often at a lower cost than buying one. But the model has rules, and not every offer is worth it for everyone.
 

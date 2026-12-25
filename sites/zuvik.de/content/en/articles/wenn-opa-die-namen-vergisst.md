@@ -2,6 +2,8 @@
 slug: when-grandpa-forgets-the-names
 title: When grandpa forgets the names
 description: "Grandpa Günther calls Nele by Mom's name and can no longer find his way to the bakery. How parents can explain dementia to children and how closeness remains when memories fade."
+image: /img/wenn-opa-die-namen-vergisst.webp
+imageAlt: "When grandpa forgets the names"
 ---
 Nele first noticed it on her eighth birthday. Like every year, Grandpa Günther came with a gift wrapped in newspaper because he thought wrapping paper was a waste. He hugged her and said: “All the best, Susanne!”
 

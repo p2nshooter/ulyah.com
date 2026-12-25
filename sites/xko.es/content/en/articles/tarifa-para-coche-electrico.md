@@ -2,6 +2,8 @@
 slug: electricity-tariffs-for-electric-cars
 title: Electricity tariffs for electric cars: charging at home for as little as possible
 description: What it costs to charge an electric car at home in Spain, how much off-peak power to contract, which tariff suits you, how to install a charge point and how to use your solar panels.
+image: /img/tarifa-para-coche-electrico.webp
+imageAlt: "Electricity tariffs for electric cars: charging at home for as little as possible"
 ---
 Charging an electric car at home is by far the cheapest way to cover kilometres in it. But the saving depends a great deal on how you do it: what time you charge, what power you have contracted, which tariff you are on and whether you make use of solar panels. The same car can cost less than €2 per 100 km charging at night on a good tariff, or three times as much charging at peak times or at public rapid chargers.
 

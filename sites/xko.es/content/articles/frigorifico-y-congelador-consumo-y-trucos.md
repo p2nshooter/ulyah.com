@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
+image: /img/frigorifico-y-congelador-consumo-y-trucos.webp
+imageAlt: "Frigorífico y congelador: cuánto consumen y trucos para que gasten menos"
 ---
 El frigorífico es el único gran electrodoméstico que funciona las 24 horas de los 365 días del año. Aunque su potencia es baja, ese funcionamiento continuo hace que, en muchos hogares sin calefacción eléctrica, sea uno de los mayores consumidores de electricidad, sobre todo si es antiguo o si se usa mal. Un congelador adicional en el garaje o el trastero puede sumar todavía más.
 

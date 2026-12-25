@@ -2,6 +2,8 @@
 slug: best-travel-time-for-vacation-in-germany-month-after-month-on-the
 title: "Best travel time for vacation in Germany: Month after month on the coast, lakes and in cities"
 description: When the coast, lakes and cities in Germany feel most beautiful, how school holidays, bridging days and big events change the situation and how you can choose your travel days wisely.
+image: /img/beste-reisezeit.webp
+imageAlt: "Best travel time for vacation in Germany: Month after month on the coast, lakes and in cities"
 ---
 “When is the best time to go?” This question arises as soon as the vacation request is due. The answer depends less on the weather than many people think, because no one can promise you sun in Germany. You can influence something else: whether you arrive in the middle of the high season or in a quiet week before, whether your weekend in Cologne happens to coincide with a big trade fair and whether there are still beach chairs on the Baltic Sea beach in October. This guide will show you how the coast, lakes and cities change over the course of the year, why the school holidays are different every year and how you can use a short checklist to find travel days that suit you.
 

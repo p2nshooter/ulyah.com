@@ -2,6 +2,8 @@
 slug: carry-out-administrative-procedures-online-set-up-an-online-id-card
 title: "Carry out administrative procedures online: set up an online ID card and use digital administration securely"
 description: How you set up the online ID function of your ID card with the ID card app, which administrative procedures are already digital, how secure the process is and what helps if you forget your PIN.
+image: /img/digitale-verwaltung-online-ausweis.webp
+imageAlt: "Carry out administrative procedures online: set up an online ID card and use digital administration securely"
 ---
 An appointment at the Citizens' Office, waiting marks, opening times that don't fit with everyday work, and in the end a form is missing: going to the authorities costs many people time and nerves. In Germany, many matters can now be taken care of online, from applying for a certificate of good conduct to filing tax returns to checking your score in Flensburg. Most people already have the key in their wallet: their ID card with its online ID function. Many have never set it up because they don't know how to do it or if it's safe. These instructions explain what the online ID can do, how to set it up step by step and what you should pay attention to.
 

@@ -2,6 +2,8 @@
 slug: electric-heating-which-system-uses-least
 title: Electric heating: which system uses the least and which to choose for your home
 description: An honest comparison of oil-filled radiators, electric panel heaters, storage heaters, convectors, electric underfloor heating, infrared panels and heat pumps, with consumption, costs and best uses.
+image: /img/calefaccion-electrica-que-sistema-consume-menos.webp
+imageAlt: "Electric heating: which system uses the least and which to choose for your home"
 ---
 Electric heating is common in many Spanish homes, especially in areas with mild winters, in flats without mains gas and in second homes. But very different systems hide behind that name, and the advertising does not always help: "low-consumption" radiators, "smart" heaters or panels that "save 70 %" promise figures that do not stand up.
 

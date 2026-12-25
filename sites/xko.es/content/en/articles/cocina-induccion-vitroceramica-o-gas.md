@@ -2,6 +2,8 @@
 slug: induction-ceramic-or-gas-hob
 title: Induction, ceramic or gas hob: which uses the least and which to choose
 description: Efficiency, running cost, power needed, safety and indoor air quality compared for induction, radiant ceramic and gas hobs, with tips for spending less when you cook.
+image: /img/cocina-induccion-vitroceramica-o-gas.webp
+imageAlt: "Induction, ceramic or gas hob: which uses the least and which to choose"
 ---
 The kitchen is one of the places where the technological change of recent years shows most. Gas hobs, which dominated for decades, now sit alongside radiant ceramic hobs and, more and more, induction hobs. When you refit a kitchen or move house, the question is unavoidable: which uses the least, which is cheapest to run and which should you choose?
 

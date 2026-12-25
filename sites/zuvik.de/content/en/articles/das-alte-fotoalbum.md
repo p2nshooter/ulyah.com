@@ -2,6 +2,8 @@
 slug: the-old-photo-album
 title: The old photo album
 description: "In Grandpa Werner's old photo album, Jonas finds an empty corner that no one has ever talked about. A story about family history, long silences and memories to share."
+image: /img/das-alte-fotoalbum.webp
+imageAlt: "The old photo album"
 ---
 “Something that is older than your parents,” Ms. Kühn said and wrote it on the board. “Bring it with you and tell what it has to do with your family.”
 

@@ -9,6 +9,8 @@ sources:
   - Forum Waschen: Wäsche richtig waschen | https://forum-waschen.de/tipps/waschen/waesche-richtig-waschen/
   - GINETEX Germany: Pflegesymbole | https://ginetex.de/pflegekennzeichnung/pflegesymbole/
   - Forum Waschen: Fragen und Antworten zum Wäschewaschen und Trocknen | https://forum-waschen.de/tipps/waschen/waeschewaschen-faq/
+image: /img/waesche-sortieren.webp
+imageAlt: "Wäsche richtig sortieren und die passende Temperatur wählen"
 ---
 Die neue rote Socke, die sich zwischen die weißen Hemden geschmuggelt hat. Der Lieblingspulli, der nach dem Waschen einem Kind passen würde. Die Handtücher, die einmal strahlend weiß waren und jetzt grau aussehen. Fast jedes Wäschemalheur hat seinen Ursprung schon vor dem Start der Maschine: beim Sortieren, beim Vorbereiten oder bei der Wahl von Temperatur und Programm.
 

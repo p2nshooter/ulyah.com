@@ -2,6 +2,8 @@
 slug: bikepacking-for-beginners-equipment-bags-routes-and-the-first-night
 title: "Bikepacking for beginners: equipment, bags, routes and the first night outside"
 description: "Bikepacking for beginners: suitable bike, frame, saddle and handlebar bags, light sleeping equipment, routes, overnight stays in Germany and a packing list."
+image: /img/bikepacking-einsteiger-ausruestung.webp
+imageAlt: "Bikepacking for beginners: equipment, bags, routes and the first night outside"
 ---
 Bikepacking is the light, sporty sister of the classic bike tour. Instead of large panniers on the luggage rack, the luggage hangs in narrow bags directly on the frame, saddle and handlebars. The bike remains maneuverable, even on gravel, forest paths and narrow paths. Many bikepackers ride off the main bike paths, spend the night in a tent, under a tarp or in simple accommodation and travel with as little luggage as possible.
 

@@ -2,6 +2,8 @@
 slug: buying-a-used-bike-the-checklist-to-prevent-bad-purchases-and-stolen
 title: "Buying a used bike: The checklist to prevent bad purchases and stolen goods"
 description: "What you should pay attention to when buying a used bike: frame, brakes, drive, wheels, purchase contract and the most important warning signs of stolen bikes."
+image: /img/gebrauchtes-fahrrad-kaufen-checkliste.webp
+imageAlt: "Buying a used bike: The checklist to prevent bad purchases and stolen goods"
 ---
 A used bike can be a real stroke of luck. A solid trekking bike that is ten years old and well maintained often rides better than a cheap new bike from the hardware store. Buying used also saves resources and your wallet. At the same time, the used market is full of pitfalls: worn parts, hidden damage, unrealistic prices and, unfortunately, stolen wheels.
 

@@ -2,6 +2,8 @@
 slug: the-east-frisian-islands-in-comparison-borkum-juist-norderney-baltrum
 title: "The East Frisian Islands in comparison: Borkum, Juist, Norderney, Baltrum, Langeoog, Spiekeroog and Wangerooge"
 description: "Seven inhabited islands, seven characters: This is how you find out which East Frisian island suits your family, your need for peace or your active holiday."
+image: /img/ostfriesische-inseln.webp
+imageAlt: "The East Frisian Islands in comparison: Borkum, Juist, Norderney, Baltrum, Langeoog, Spiekeroog and Wangerooge"
 ---
 Off the coast of East Frisia lies a chain of seven inhabited islands, lined up like pearls between the Ems and Jade. From a distance they look similar: dunes, a long sandy beach facing the open sea, an island village and the mudflats at the back. But once you get there, you quickly notice that each island has its own character. On one side, cars drive through a small town with a spa house and promenade, on the other you only hear wind and seagulls in the evening. Brochures are of little help when choosing because every island describes itself as the most beautiful. This comparison ranks the seven islands according to what really counts on vacation: size, hustle and bustle or silence, how to get there and the question of who feels comfortable where.
 

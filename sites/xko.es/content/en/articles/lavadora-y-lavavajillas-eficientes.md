@@ -2,6 +2,8 @@
 slug: efficient-washing-machines-and-dishwashers
 title: Efficient washing machines and dishwashers: programmes, temperatures and times that save
 description: How much energy washing machines and dishwashers use, why the eco programme takes longer but uses less, which temperature to choose, how to load them, when to run them and how to choose a new model.
+image: /img/lavadora-y-lavavajillas-eficientes.webp
+imageAlt: "Efficient washing machines and dishwashers: programmes, temperatures and times that save"
 ---
 Washing machines and dishwashers are two of the most-used appliances in a family home. Together they can use 350 to 550 kWh a year, as well as water and detergent. Most of that energy is used not by the motor but by the **element that heats the water.** That is why the temperature and programme you choose weigh far more on consumption than the appliance itself.
 

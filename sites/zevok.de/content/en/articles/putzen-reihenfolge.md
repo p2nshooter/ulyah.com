@@ -2,6 +2,8 @@
 slug: clean-efficiently-the-correct-order-saves-time-and-duplicate-work
 title: "Clean efficiently: The correct order saves time and duplicate work"
 description: "From top to bottom, from dry to wet, from clean to dirty: with the right order, exposure times and a color system for cloths, you can clean the apartment faster and more thoroughly."
+image: /img/putzen-reihenfolge.webp
+imageAlt: "Clean efficiently: The correct order saves time and duplicate work"
 ---
 Many people clean by feeling: wipe a little here, remove dust there, the kitchen in between, then the bathroom comes to mind. In the end it took a long time, and yet there is still dust from the shelf on the freshly mopped floor. This is not due to a lack of hard work, but rather due to the order. If you follow a few simple basic rules, you will not only clean faster, but also more thoroughly, because no work has to be done twice.
 

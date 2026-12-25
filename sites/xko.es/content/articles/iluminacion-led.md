@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
+image: /img/iluminacion-led.webp
+imageAlt: "Iluminación LED en casa: cómo elegir bombillas, cuánto ahorran y errores comunes"
 ---
 La iluminación LED ha cambiado por completo el consumo de luz de las viviendas. Una bombilla LED consume una fracción de lo que gastaba una incandescente o una halógena para dar la misma luz, dura muchos años y ya es la única opción disponible para la mayoría de usos, tras la retirada progresiva de las tecnologías antiguas en la Unión Europea.
 

@@ -2,6 +2,8 @@
 slug: cycling-holidays-with-children-plan-family-tours-that-are-fun-for
 title: "Cycling holidays with children: plan family tours that are fun for everyone"
 description: "Cycling holidays with children: stages for all ages, trailer, child seat or your own bike, family-friendly routes, accommodation, breaks and packing list."
+image: /img/radurlaub-mit-kindern-familie.webp
+imageAlt: "Cycling holidays with children: plan family tours that are fun for everyone"
 ---
 A cycling holiday with children is different than a tour with adults. The daily stages are shorter, the breaks are longer, and the playground by the river can be more important than the attraction in the next town. That's exactly what makes it so appealing: children experience the landscape at their own pace, are in the fresh air, and the family spends the days together instead of in the car.
 

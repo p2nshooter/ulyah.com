@@ -2,6 +2,8 @@
 slug: e-bike-pedelec-or-s-pedelec-the-differences-the-classes-and-what
 title: E-bike, Pedelec or S-Pedelec? The differences, the classes and what legally applies
 description: "Pedelecs, S-Pedelecs and e-bikes with throttle grips explained in an understandable way: speed, engine power, driving license, insurance, helmet, cycle paths and why tuning is so risky."
+image: /img/e-bike-oder-pedelec-unterschiede-recht.webp
+imageAlt: "E-bike, Pedelec or S-Pedelec? The differences, the classes and what legally applies"
 ---
 In everyday life, almost everyone says “e-bike” when they mean a bicycle with an electric motor. However, there are clear legal and technical differences, and they have consequences: for your driving license, insurance, the requirement to wear a helmet and the question of whether you are allowed to ride on the cycle path. Anyone buying a bike with a motor should know these differences before making a decision.
 

@@ -2,6 +2,8 @@
 slug: how-much-each-appliance-uses
 title: How much each appliance uses: a table of power ratings and running costs at home
 description: A practical table of the power and annual consumption of the most common appliances in a Spanish home, how to work out the cost of any appliance and which ones to watch first.
+image: /img/consumo-de-los-electrodomesticos.webp
+imageAlt: "How much each appliance uses: a table of power ratings and running costs at home"
 ---
 Knowing how much each appliance in your home uses is the first step to cutting the electricity bill sensibly. Without figures, it is easy to fret about unplugging the phone charger while the electric water heater or an old fridge quietly uses hundreds of kilowatt-hours a year.
 

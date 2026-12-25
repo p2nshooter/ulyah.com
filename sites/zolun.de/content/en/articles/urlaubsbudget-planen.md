@@ -2,6 +2,8 @@
 slug: plan-your-holiday-budget-honestly-keep-an-eye-on-all-costs-with
 title: "Plan your holiday budget honestly: keep an eye on all costs, with example calculations and savings tips"
 description: "Plan holiday costs realistically: travel, accommodation, food, excursions and hidden additional costs, with a sample calculation for a family week and savings tips."
+image: /img/urlaubsbudget-planen.webp
+imageAlt: "Plan your holiday budget honestly: keep an eye on all costs, with example calculations and savings tips"
 ---
 Many vacations turn out to be more expensive than planned. Not because something unexpected happens, but because many small items are missing from the planning: the final cleaning of the holiday apartment, the spa tax, the beach chair, the parking garage in the city, the ice cream in the afternoon. If you plan your budget honestly, you will travel more relaxed because there will be no nasty surprises in your account at the end of your vacation. This guide will show you what costs will be incurred, how to estimate them and where you can save without sacrificing relaxation.
 

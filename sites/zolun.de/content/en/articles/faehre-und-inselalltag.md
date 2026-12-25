@@ -2,6 +2,8 @@
 slug: by-ferry-to-the-island-tickets-luggage-car-and-everyday-life-on-car
 title: "By ferry to the island: tickets, luggage, car and everyday life on car-free islands"
 description: How ferries to the German islands work, why some travel depending on the tide, where to take your car and luggage, how you get around on car-free islands and what everyday life on the island means.
+image: /img/faehre-und-inselalltag.webp
+imageAlt: "By ferry to the island: tickets, luggage, car and everyday life on car-free islands"
 ---
 The ferry sets off, the mainland becomes smaller, seagulls accompany the ship, and at some point the island appears on the horizon. For many, their vacation begins at this very moment. To ensure that the crossing remains relaxed, it is worth doing some preparation. Island ferries do not work like a bus that runs every half hour. Some only go at certain times, some don't take cars, and on many islands you don't need a car anyway. This guide explains how the ferries to the German islands work, how to organize your luggage and vehicle and what to expect in everyday life on the island.
 

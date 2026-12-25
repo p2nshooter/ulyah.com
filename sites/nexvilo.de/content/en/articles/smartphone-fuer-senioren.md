@@ -2,6 +2,8 @@
 slug: smartphone-for-seniors-the-right-device-simple-settings-and-patient
 title: "Smartphone for seniors: The right device, simple settings and patient help"
 description: Which smartphone is suitable for older people, how you set up text, operation and emergency calls, which apps help in everyday life, how you protect against fraud and how relatives provide good…
+image: /img/smartphone-fuer-senioren.webp
+imageAlt: "Smartphone for seniors: The right device, simple settings and patient help"
 ---
 Video calling your grandchildren, seeing photos of the family, looking up the bus timetable, calling the pharmacy or getting help quickly in an emergency: a smartphone can make life easier and richer in old age. At the same time, it seems complicated to many older people. The font is small, the symbols are puzzling, and messages that you don't understand constantly appear. The good news: Modern smartphones can be set up to be simple, clear and secure. These instructions help with the purchase, with the most important settings and show relatives how they can provide good support.
 

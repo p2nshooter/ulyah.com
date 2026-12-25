@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Straßenverkehrs-Zulassungs-Ordnung (StVZO), gesetze-im-internet.de | https://www.gesetze-im-internet.de/stvzo_2012/
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
+image: /img/sinnvolles-fahrradzubehoer-alltag.webp
+imageAlt: "Sinnvolles Fahrradzubehör: Was im Alltag wirklich hilft und was du dir sparen kannst"
 ---
 Rund ums Fahrrad gibt es unzählige Zubehörteile, vom einfachen Klingeln bis zum vernetzten Fahrradcomputer. Manches macht den Alltag spürbar leichter, sicherer oder bequemer, anderes liegt nach einer Woche in der Schublade. Wer gezielt auswählt, spart Geld und hat ein Rad, das genau zu den eigenen Wegen passt.
 

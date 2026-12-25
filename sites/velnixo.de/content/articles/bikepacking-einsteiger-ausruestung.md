@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Deutscher Wetterdienst (DWD) | https://www.dwd.de/
+image: /img/bikepacking-einsteiger-ausruestung.webp
+imageAlt: "Bikepacking für Einsteiger: Ausrüstung, Taschen, Routen und die erste Nacht draußen"
 ---
 Bikepacking ist die leichte, sportliche Schwester der klassischen Radreise. Statt großer Packtaschen am Gepäckträger hängt das Gepäck in schmalen Taschen direkt am Rahmen, am Sattel und am Lenker. Das Rad bleibt wendig, auch auf Schotter, Waldwegen und schmalen Pfaden. Viele Bikepacker fahren abseits der großen Radwege, übernachten im Zelt, unter einem Tarp oder in einfachen Unterkünften und reisen mit so wenig Gepäck wie möglich.
 

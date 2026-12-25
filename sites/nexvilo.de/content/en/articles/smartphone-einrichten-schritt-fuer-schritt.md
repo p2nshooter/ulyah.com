@@ -2,6 +2,8 @@
 slug: setting-up-a-new-smartphone-the-first-steps-data-transfer-and
 title: "Setting up a new smartphone: The first steps, data transfer and sensible settings"
 description: New cell phone, now what? Step by step from unpacking to data migration to locking, backup, updates and the settings you should do on the first day.
+image: /img/smartphone-einrichten-schritt-fuer-schritt.webp
+imageAlt: "Setting up a new smartphone: The first steps, data transfer and sensible settings"
 ---
 Unboxing a new smartphone is a nice moment until the setup begins. Suddenly the device asks for accounts, passwords, privacy settings and whether you want to transfer data from the old device. Anyone who hastily clicks through here will later be annoyed by missing photos, lost chats or dozens of notifications. With these instructions you can set up your new smartphone in peace and quiet, whether Android or iPhone, and make the settings that will help you most in everyday life.
 

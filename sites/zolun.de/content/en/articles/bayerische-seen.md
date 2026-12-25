@@ -2,6 +2,8 @@
 slug: bavarian-lakes-chiemsee-konigssee-tegernsee-and-co-in-comparison-with
 title: "Bavarian lakes: Chiemsee, Königssee, Tegernsee and Co. in comparison - with arrival without a car"
 description: Which lake in Bavaria is right for you? Chiemsee, Königssee, Tegernsee, Starnberger See, Walchensee, Eibsee and the Franconian Lake District in comparison, with arrival by train.
+image: /img/bayerische-seen.webp
+imageAlt: "Bavarian lakes: Chiemsee, Königssee, Tegernsee and Co. in comparison - with arrival without a car"
 ---
 Bavaria has lakes for almost every taste: large bodies of water with islands and castles, crystal-clear mountain lakes between steep rock faces, swimming lakes just outside Munich and warm, shallow lakes in Franconia where children can play in the water for hours. At the same time, they differ greatly in water temperature, hustle and bustle and how to get there. This guide introduces the most famous lakes, compares them honestly and shows how you can reach many of them without a car.
 

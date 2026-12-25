@@ -2,6 +2,8 @@
 slug: hello-mom-this-is-my-new-number-recognizing-and-warding-off-messenger
 title: "“Hello mom, this is my new number”: recognizing and warding off messenger fraud"
 description: How the grandchild trick via WhatsApp and SMS works, which phrases you can use to recognize it, how to protect your family and older relatives and what to do if money has been transferred.
+image: /img/betrug-messenger-hallo-mama.webp
+imageAlt: "“Hello mom, this is my new number”: recognizing and warding off messenger fraud"
 ---
 The message comes from an unknown number: "Hello mom, my phone is broken, this is my new number. Can you delete the old one?" A few messages later, the request follows: A bill needs to be paid urgently, the new cell phone cannot yet make transfers, and whether they can help out briefly. What sounds like a harmless family situation is actually one of the most common scams in Germany. The police have been warning about this for years, and yet many people lose large sums of money every year. These instructions explain how the scam works, how you can recognize it and how you can protect your family.
 

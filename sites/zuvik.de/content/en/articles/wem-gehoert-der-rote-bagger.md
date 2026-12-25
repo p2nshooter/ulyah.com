@@ -2,6 +2,8 @@
 slug: who-owns-the-red-excavator
 title: Who owns the red excavator?
 description: "A single red excavator and two brothers who both want him. A story about sharing that isn't forced, about egg timers in the sandbox and about toys that don't have to be shared."
+image: /img/wem-gehoert-der-rote-bagger.webp
+imageAlt: "Who owns the red excavator?"
 ---
 The red excavator was not the most expensive toy in the Neumann family's children's room. It wasn't even the newest. It had a broken shovel tip, a scratch on the side and a sticker that no one could decipher. But it was, without a doubt, the most sought-after object in the world. At least for Felix, five years, and Anton, three years.
 

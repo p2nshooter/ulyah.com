@@ -2,6 +2,8 @@
 slug: buy-a-used-e-bike-check-the-battery-motor-and-software-correctly
 title: "Buy a used e-bike: check the battery, motor and software correctly"
 description: "What you need to pay attention to when buying a used Pedelec: battery condition and charging cycles, motor, error memory, frame, brakes, documents, keys and warning signs for stolen wheels."
+image: /img/gebrauchtes-e-bike-kaufen.webp
+imageAlt: "Buy a used e-bike: check the battery, motor and software correctly"
 ---
 A new Pedelec can easily cost several thousand euros. It's no wonder that many people are looking on the used market. There are actually good offers there: bikes from people who have moved, switched to a cargo bike or taken over a company bike after the end of the leasing period. At the same time, buying a used Pedelec is more demanding than buying a normal bike. The battery, motor and electronics are expensive, difficult to test and can have hidden defects.
 

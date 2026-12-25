@@ -2,6 +2,8 @@
 slug: taxes-on-the-electricity-bill
 title: Taxes on the electricity bill: VAT, the electricity tax and meter rental
 description: Which taxes and fixed items appear on an electricity bill in Spain, how they are calculated on power and energy, how much they weigh and which part depends on you.
+image: /img/impuestos-de-la-factura-de-la-luz.webp
+imageAlt: "Taxes on the electricity bill: VAT, the electricity tax and meter rental"
 ---
 When you look at the total on an electricity bill, it is easy to forget that a large part of it is neither power nor energy used, but taxes and regulated items. In a typical household these add up to more than a quarter of the final amount. Understanding how they are calculated helps you read the bill, compare offers honestly and avoid being taken in by adverts showing prices "before taxes" as if they were the real cost.
 

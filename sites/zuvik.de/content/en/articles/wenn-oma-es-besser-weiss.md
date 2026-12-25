@@ -2,6 +2,8 @@
 slug: if-grandma-knows-better
 title: If grandma knows better
 description: Grandma Renate raised three children and knows exactly how to do it. She believes it. About conflicts between parents and grandparents, advice that hurts and a conversation that brings peace.
+image: /img/wenn-oma-es-besser-weiss.webp
+imageAlt: "If grandma knows better"
 ---
 “The child is dressed much too thinly.”
 

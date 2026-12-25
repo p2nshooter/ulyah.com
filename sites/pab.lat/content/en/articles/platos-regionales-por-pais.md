@@ -2,6 +2,8 @@
 slug: regional-dishes-from-latin-america-by-country-what-to-try-and-how-to
 title: "Regional dishes from Latin America by country: what to try and how to order it"
 description: The most representative dishes of each country, from Mexico to the Caribbean, the Andes, the Southern Cone and Brazil, with native ingredients, party dishes, vocabulary and how to eat like a local.
+image: /img/platos-regionales-por-pais.webp
+imageAlt: "Regional dishes from Latin America by country: what to try and how to order it"
 ---
 Few regions in the world have a cuisine as diverse as Latin America. On the same trip you can have an arepa for breakfast in Bogotá, a ceviche for lunch in Lima, a salteña snack in La Paz and a barbecue for dinner in Buenos Aires, and each of those dishes tells a different story: that of the native peoples who domesticated corn and potatoes, that of the conquerors and immigrants who arrived later, that of the enslaved African people who brought techniques and ingredients, and that of each region that adapted all of this to its climate and its products.
 

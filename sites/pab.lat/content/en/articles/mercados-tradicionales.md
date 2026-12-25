@@ -2,6 +2,8 @@
 slug: traditional-markets-in-latin-america-how-to-visit-them-what-to-try
 title: "Traditional markets in Latin America: how to visit them, what to try and how to buy respectfully"
 description: "When to go, how to move between stalls, what fruits and dishes to try, how to haggle without offending, take care of your health and your things and what products not to buy in the region's markets."
+image: /img/mercados-tradicionales.webp
+imageAlt: "Traditional markets in Latin America: how to visit them, what to try and how to buy respectfully"
 ---
 If you really want to know a Latin American city, enter its market. There the smells of freshly ground coffee mix, the piles of fruits you didn't know, the medicinal herb stalls, the dining rooms where the workers have lunch and the lifelong conversations between sellers and customers. A market tells more about the cuisine, agriculture and daily life of a place than many museums.
 

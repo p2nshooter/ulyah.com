@@ -2,6 +2,8 @@
 slug: video-call-to-izmir
 title: Video call to Izmir
 description: "Yusuf's grandparents live in Turkey. Closeness is created through a screen, with mixed languages ​​and a fig tree between two countries. A story about grandparents far away."
+image: /img/videoanruf-nach-izmir.webp
+imageAlt: "Video call to Izmir"
 ---
 Every Sunday at four o'clock in the afternoon, the tablet rang in the Aydın family's apartment in Stuttgart. Two faces appeared on the screen, a little too close to the camera, with a fig tree in the background: Babaanne and Dede, Yusuf's paternal grandparents, in their garden in Izmir.
 

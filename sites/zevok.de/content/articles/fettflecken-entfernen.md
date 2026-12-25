@@ -9,6 +9,8 @@ sources:
   - Forum Waschen: Fragen und Antworten zum Wäschewaschen und Trocknen | https://forum-waschen.de/tipps/waschen/waeschewaschen-faq/
   - Forum Waschen: Wäsche richtig waschen | https://forum-waschen.de/tipps/waschen/waesche-richtig-waschen/
   - GINETEX Germany: Pflegesymbole | https://ginetex.de/pflegekennzeichnung/pflegesymbole/
+image: /img/fettflecken-entfernen.webp
+imageAlt: "Fettflecken entfernen: Öl, Butter, Soße, Sonnencreme und Kettenfett aus Kleidung und Polstern"
 ---
 Ein Spritzer Bratfett auf dem T-Shirt, ein Klecks Salatdressing auf der Hose, die Pizza, die auf dem Sofa gelandet ist, oder der schwarze Streifen vom Fahrradkettenöl am Hosenbein: Fettflecken gehören zu den häufigsten Flecken überhaupt. Sie sind tückisch, weil sie mit Wasser allein nicht verschwinden. Im Gegenteil, manche Fettflecken sind nach der Wäsche noch da, nur unsichtbar, und kommen Wochen später als gelblicher Rand wieder zum Vorschein.
 

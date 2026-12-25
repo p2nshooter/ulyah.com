@@ -2,6 +2,8 @@
 slug: birdwatching-in-latin-america-destinations-seasons-equipment-and
 title: "Birdwatching in Latin America: Destinations, Seasons, Equipment, and Observer Ethics"
 description: "The region with the most birds on the planet: emblematic species, destinations such as Mindo, Manu, Monteverde or the Pantanal, when to go, binoculars and applications, local guides and how to…"
+image: /img/observacion-de-aves.webp
+imageAlt: "Birdwatching in Latin America: Destinations, Seasons, Equipment, and Observer Ethics"
 ---
 A hummingbird that stops in the air in front of a flower, a quetzal with a very long tail perched on an aguacatillo tree, a flock of red macaws that arrives at dawn on a clay wall in the Amazon, a condor that hovers without moving its wings over an Andean canyon or thousands of pink flamingos in a lagoon in the highlands. For those who enjoy nature, Latin America is the place in the world with the most birds, and observing them becomes a wonderful way to travel.
 

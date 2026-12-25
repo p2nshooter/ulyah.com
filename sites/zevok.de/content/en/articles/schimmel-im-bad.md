@@ -2,6 +2,8 @@
 slug: preventing-and-removing-mold-in-the-bathroom-causes-ventilation-and
 title: "Preventing and removing mold in the bathroom: causes, ventilation and safe procedures"
 description: Why mold develops in the bathroom, how to ventilate properly and safely remove small stains, when silicone needs to be removed and when a specialist company is needed.
+image: /img/schimmel-im-bad.webp
+imageAlt: "Preventing and removing mold in the bathroom: causes, ventilation and safe procedures"
 ---
 Black dots in the shower corner, a dark edge on the silicone joint, gray spots on the ceiling above the bathtub: mold in the bathroom is one of the most common problems in apartments. No wonder, as there is hardly any other room in which so much moisture occurs in such a small area. After a hot shower, the air in the bathroom is saturated with water vapor, which settles on cool walls, tiles and windows. If this moisture regularly remains for too long, mold finds ideal conditions.
 

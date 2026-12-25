@@ -2,6 +2,8 @@
 slug: camping-in-germany-find-places-understand-the-rules-plan-costs
 title: "Camping in Germany: Find places, understand the rules, plan costs realistically"
 description: "Camping holidays in Germany: tent, caravan or motorhome, campsite or pitch, why wild camping is prohibited, trekking sites, rest times, electricity and gas, costs and tips for families."
+image: /img/camping-in-deutschland.webp
+imageAlt: "Camping in Germany: Find places, understand the rules, plan costs realistically"
 ---
 For many people, camping is the best way to spend their vacation: waking up in the morning with a view of a lake, coffee in front of the tent, children making friends on the site from day one, and the smell of barbecue and campfire in the evening. Germany has around three thousand campsites, on coasts, lakes, rivers, in the mountains and on the outskirts of cities. To make your vacation as relaxing as it sounds, it's worth a little preparation. This guide explains the most important rules, costs and tips.
 

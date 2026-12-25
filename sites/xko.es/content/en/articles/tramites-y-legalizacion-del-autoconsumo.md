@@ -3,6 +3,8 @@ slug: legalising-home-solar-paperwork
 title: Legalising home solar panels in Spain: the paperwork step by step and how long it takes
 seoTitle: "Legalising home solar in Spain: the paperwork step by step"
 description: Which permits and registrations a home self-consumption installation needs in Spain, who handles each step, how long it takes and how to avoid the most common delays.
+image: /img/tramites-y-legalizacion-del-autoconsumo.webp
+imageAlt: "Legalising home solar panels in Spain: the paperwork step by step and how long it takes"
 ---
 Installing solar panels on a home no longer involves the complex paperwork of a decade ago. Since 2019 the rules have simplified the process a great deal, especially for small installations. Even so, there are still several administrative steps, and a mistake or a delay in any of them can mean months pass before you see surplus compensation on your bill.
 

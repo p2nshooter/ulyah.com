@@ -9,6 +9,8 @@ sources:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Código Técnico de la Edificación (CTE) | https://www.codigotecnico.org/
   - Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO) | https://www.miteco.gob.es/
+image: /img/aerotermia.webp
+imageAlt: "Aerotermia en casa: cómo funciona, cuánto cuesta y cuándo compensa"
 ---
 La aerotermia se ha convertido en una de las palabras de moda en el mundo de la climatización. Se presenta como la alternativa a las calderas de gas y gasóleo, se exige en buena parte de la obra nueva y aparece en muchas ayudas a la rehabilitación energética. Pero ¿qué es exactamente, cuánto cuesta, cuánto ahorra y en qué viviendas tiene sentido?
 

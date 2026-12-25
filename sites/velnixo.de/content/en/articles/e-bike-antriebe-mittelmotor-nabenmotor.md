@@ -2,6 +2,8 @@
 slug: mid-engine-front-engine-or-rear-engine-e-bike-drives-in-an-honest
 title: Mid-engine, front-engine or rear-engine? E-bike drives in an honest comparison
 description: "Where the motor is located determines the driving experience, weight distribution, maintenance and price of a Pedelec. Here's the difference between mid-engine, front-engine and rear-engine, and…"
+image: /img/e-bike-antriebe-mittelmotor-nabenmotor.webp
+imageAlt: "Mid-engine, front-engine or rear-engine? E-bike drives in an honest comparison"
 ---
 With Pedelecs, it is not only the size of the battery that determines the driving experience, but also the position of the motor. A motor in the bottom bracket feels different than one in the front hub or rear wheel. Each design has its strengths and weaknesses, and depending on the use, budget and driving style, one or the other is a better fit.
 

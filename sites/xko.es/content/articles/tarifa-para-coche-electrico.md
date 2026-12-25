@@ -9,6 +9,8 @@ sources:
   - CNMC: comparador de ofertas de energía | https://comparador.cnmc.gob.es/
   - Red Eléctrica: precios del PVPC hora a hora (e·sios) | https://www.esios.ree.es/es/pvpc
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
+image: /img/tarifa-para-coche-electrico.webp
+imageAlt: "Tarifa de luz para coche eléctrico: cargar en casa pagando lo mínimo"
 ---
 Cargar un coche eléctrico en casa es, con diferencia, la forma más barata de recorrer kilómetros con él. Pero el ahorro depende mucho de cómo se haga: a qué hora se carga, qué potencia está contratada, qué tarifa se tiene y si se aprovechan las placas solares. Un mismo coche puede costar menos de 2 € por cada 100 km cargando de noche con una buena tarifa, o el triple si se carga en hora punta o en cargadores rápidos públicos.
 

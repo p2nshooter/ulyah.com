@@ -2,6 +2,8 @@
 slug: which-bike-is-right-for-me-all-types-of-bikes-at-a-glance
 title: Which bike is right for me? All types of bikes at a glance
 description: "City bike, trekking bike, mountain bike, gravel bike, racing bike or e-bike: which type of bike suits your everyday life, your routes and your budget? An honest overview."
+image: /img/welches-fahrrad-passt-zu-mir-fahrradtypen.webp
+imageAlt: "Which bike is right for me? All types of bikes at a glance"
 ---
 Anyone who buys a bike for the first time or is looking for a new one after many years is faced with a confusing choice. There are bikes hanging in the shop that at first glance hardly look any different, but cost between 400 and 4,000 euros. Terms like gravel, urban, fitness bike, cross bike or SUV bike appear on the Internet. The good news: There are only a handful of basic ideas behind all of these names. Anyone who knows them can choose the right bike with a calm mind.
 

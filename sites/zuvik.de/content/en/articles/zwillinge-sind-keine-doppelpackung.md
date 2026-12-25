@@ -2,6 +2,8 @@
 slug: twins-are-not-a-double-pack
 title: Twins are not a double pack
 description: Ben and Tim wear the same sweaters and are just called “the boys” – until Tim no longer wants to play football. A story about how twins are allowed to find their own paths.
+image: /img/zwillinge-sind-keine-doppelpackung.webp
+imageAlt: "Twins are not a double pack"
 ---
 The Schulze family in Münster had everything twice. Two high chairs, two child seats, two bicycles in the same color, two pairs of rubber boots in size 31. Ben and Tim were identical twins, eight years old, and anyone who didn't know them well constantly confused them. Their grandmother called them “the boys,” their teacher “the Schulzes,” and the neighbors mostly just called them “the twins.”
 

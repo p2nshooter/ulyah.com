@@ -2,6 +2,8 @@
 slug: understanding-care-symbols-what-wash-tub-triangle-square-iron-and
 title: "Understanding care symbols: What wash tub, triangle, square, iron and circle mean"
 description: "Care symbols simply explained: what wash tub, triangle, square, iron and circle with dots, lines and crosses mean and what you do if the label is missing."
+image: /img/pflegesymbole.webp
+imageAlt: "Understanding care symbols: What wash tub, triangle, square, iron and circle mean"
 ---
 The new sweater is out of the bag, the washing machine is already running, and then you look at the small label in the side seam: a tub with a hand, a crossed-out triangle, a square with a horizontal line, an iron with two dots and a circle with a letter. If you can't read these signs, you wash by feel, and that's exactly where the classic accidents happen: shrunken wool, faded colors, warped shirts and sweaters that are two sizes smaller after the dryer.
 

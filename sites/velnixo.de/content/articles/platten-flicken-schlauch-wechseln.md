@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - European Tyre and Rim Technical Organisation (ETRTO) | https://www.etrto.org/
+image: /img/platten-flicken-schlauch-wechseln.webp
+imageAlt: "Platten flicken und Schlauch wechseln: Schritt für Schritt, auch unterwegs"
 ---
 Ein platter Reifen ist die häufigste Panne beim Radfahren. Früher oder später erwischt es jeden: eine Glasscherbe auf dem Radweg, ein spitzer Stein, ein Dorn im Feldweg oder einfach ein zu niedriger Reifendruck, bei dem der Schlauch an einer Kante eingeklemmt wird. Die gute Nachricht: Mit etwas Übung ist ein Platten in fünfzehn bis zwanzig Minuten behoben, auch am Straßenrand.
 

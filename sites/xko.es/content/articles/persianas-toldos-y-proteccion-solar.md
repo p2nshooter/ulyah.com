@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Código Técnico de la Edificación (CTE) | https://www.codigotecnico.org/
+image: /img/persianas-toldos-y-proteccion-solar.webp
+imageAlt: "Persianas, toldos y protección solar: cómo mantener la casa fresca gastando menos"
 ---
 En gran parte de España, el verano se ha convertido en la estación que más pesa en la factura de la luz de muchos hogares. Las olas de calor son más frecuentes y largas, y cada vez más viviendas dependen del aire acondicionado durante semanas. Sin embargo, una parte importante del calor que entra en casa lo hace a través de las ventanas, en forma de radiación solar directa, y se puede frenar antes de que llegue al interior con soluciones sencillas y baratas.
 

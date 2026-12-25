@@ -2,6 +2,8 @@
 slug: ironing-made-easy-temperatures-order-for-the-shirt-and-how-you-can
 title: "Ironing made easy: temperatures, order for the shirt and how you can iron less"
 description: Understand ironing symbols, start with a low temperature, iron a shirt in six steps, iron dark fabrics without shiny spots and keep the soleplate free of limescale.
+image: /img/buegeln.webp
+imageAlt: "Ironing made easy: temperatures, order for the shirt and how you can iron less"
 ---
 For many people, ironing is one of the least favorite household tasks. It takes a long time, you burn your fingers, and in the end the shirt still has new wrinkles on the sleeve. You can save a lot of time if you know the correct order, work at the right temperature and treat the laundry during drying in such a way that some things no longer need to be ironed.
 

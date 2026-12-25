@@ -2,6 +2,8 @@
 slug: new-siblings-overnight
 title: New siblings overnight
 description: When mom moves in with Thomas and his children, Sophie suddenly has two stepbrothers and no room for herself. About patchwork families and the time it takes to grow together.
+image: /img/neue-geschwister-ueber-nacht.webp
+imageAlt: "New siblings overnight"
 ---
 Sophie was ten when her life changed in a single moving van. For five years she lived with her mother Anja in a three-room apartment in Hamburg-Barmbek, just the two of them. They had their rituals: pizza on Friday, TV show night on Saturday, breakfast in bed on Sunday. Sophie saw her father every other weekend.
 

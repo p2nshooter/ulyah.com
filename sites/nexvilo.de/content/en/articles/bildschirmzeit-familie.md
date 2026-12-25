@@ -2,6 +2,8 @@
 slug: screen-time-in-the-family-healthy-rules-for-children-and-adults
 title: "Screen time in the family: Healthy rules for children and adults, without daily arguments"
 description: How much screen time is okay, how do you measure it, what rules work for children, young people and parents, and how can you make the transition without constant arguments at the dinner table?
+image: /img/bildschirmzeit-familie.webp
+imageAlt: "Screen time in the family: Healthy rules for children and adults, without daily arguments"
 ---
 “Just one more episode.” “In a moment, I just have to answer briefly.” Almost all families know such sentences. Smartphones, tablets, game consoles and televisions have become an integral part of everyday life, and they have many good sides: children learn with explanatory videos, grandparents see their grandchildren via video calls, young people keep in touch with friends, parents organize appointments and shopping. At the same time, many people feel that the devices take up too much space. Conversations become shorter, sleep suffers, and arguments regularly arise over the question of when to turn off the tablet. This guide shows how families can find a healthy balance that fits their everyday life and how rules can be created that everyone can adhere to, including adults.
 

@@ -2,6 +2,8 @@
 slug: spreewald-vacation-boat-trip-paddling-on-the-river-cucumber-cycle
 title: "Spreewald vacation: boat trip, paddling on the river, cucumber cycle path and the quiet villages"
 description: "The Spreewald at a glance: Upper and Lower Spreewald, Lübbenau, Lehde, Burg and Lübben, boat trip or canoe, cycling on the Gurkenradweg, Sorbian culture, food and the best time to travel."
+image: /img/spreewald.webp
+imageAlt: "Spreewald vacation: boat trip, paddling on the river, cucumber cycle path and the quiet villages"
 ---
 An hour southeast of Berlin, the Spree branches out into a labyrinth of hundreds of small watercourses. Between them lie meadows, alder forests, gardens and villages, whose farms used to be reached almost exclusively by boat. The Spreewald is a unique landscape, a UNESCO biosphere reserve and one of the most popular excursion destinations in eastern Germany. If you want to really experience it, you should glide slowly over the water at least once, be it in a boat with a ferryman or in a canoe yourself. This guide explains how the Spreewald is structured and how to plan your visit.
 

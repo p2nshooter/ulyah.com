@@ -2,6 +2,8 @@
 slug: detecting-deepfakes-uncovering-fake-videos-photos-and-voices
 title: "Detecting deepfakes: uncovering fake videos, photos and voices"
 description: How deepfakes are created, how you can recognize manipulated images, videos and AI voices, what scams exist and how you can use reverse searches and fact checks to check what is real.
+image: /img/deepfakes-erkennen.webp
+imageAlt: "Detecting deepfakes: uncovering fake videos, photos and voices"
 ---
 A well-known politician says things in the video that he never said. A celebrity is allegedly promoting a dubious investment. On the phone, the voice sounds exactly like that of your own daughter, who urgently needs money. All of these are **deepfakes**: images, videos and sound recordings created or modified with artificial intelligence that are intended to appear real. The technology has become so good and so easily accessible in recent years that it is often no longer possible to detect counterfeits with the naked eye. Nevertheless, you are not powerless. This guide will show you how deepfakes work, what clues you can pay attention to and, above all, what habits you can use to reliably protect yourself.
 

@@ -4,6 +4,8 @@ description: "Wie ein starkes Passwort aussieht, warum du nie dasselbe zweimal n
 category: sicher-im-netz
 date: 2026-10-27
 order: 1
+image: /img/sichere-passwoerter-passwortmanager.webp
+imageAlt: "Sichere Passwörter und Passwortmanager: So schützt du alle Konten, ohne dir hundert Passwörter zu merken"
 ---
 E-Mail, Online-Banking, Krankenkasse, Paketdienst, Streaming, soziale Netzwerke, Online-Shops: Wer heute im Internet unterwegs ist, hat schnell fünfzig, hundert oder noch mehr Konten. Kein Mensch kann sich so viele unterschiedliche, starke Passwörter merken. Deshalb nutzen viele dasselbe Passwort überall oder kleine Abwandlungen davon. Genau das machen sich Kriminelle zunutze. Diese Anleitung erklärt, was ein sicheres Passwort ausmacht, warum ein Passwortmanager die beste Lösung für fast alle ist, wie du ihn einrichtest und was es mit den neuen Passkeys auf sich hat.
 

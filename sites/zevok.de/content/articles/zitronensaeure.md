@@ -9,6 +9,8 @@ sources:
   - Verbraucherzentrale: Umweltfreundliche Putzmittel – vier Mittel reichen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742
   - Verbraucherzentrale: Wasserhärte bestimmen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/wasserhaerte-bestimmen-habe-ich-weiches-oder-hartes-wasser-5532
   - Verbraucherzentrale: Putzmittel und Chemikalien im Haushalt – Gefahrenzeichen und UFI-Codes | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/putzmittel-und-chemikalien-im-haushalt-gefahrenzeichen-und-uficodes-7527
+image: /img/zitronensaeure.webp
+imageAlt: "Zitronensäure im Haushalt: geruchsarm entkalken, richtig dosieren, sicher anwenden"
 ---
 Wer Kalk lösen will, aber den Geruch von Essig nicht mag, landet früher oder später bei Zitronensäure. Das weiße Pulver ist fast geruchlos, günstig und in Drogerien und Supermärkten leicht zu bekommen. Viele Kalkreiniger aus dem Handel enthalten Zitronensäure als Wirkstoff. Trotzdem ist sie kein Mittel, das man bedenkenlos überall einsetzen kann. Wie jede Säure greift sie empfindliche Materialien an, und bei falscher Anwendung kann sie sogar neue Ablagerungen verursachen.
 

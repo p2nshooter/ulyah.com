@@ -2,6 +2,8 @@
 slug: alexa-siri-and-google-assistant-use-voice-assistants-and-protect
 title: "Alexa, Siri and Google Assistant: Use voice assistants and protect privacy"
 description: What voice assistants hear, save and evaluate, how you delete recordings, secure the microphone and purchase function and which settings are important for family, children and guests.
+image: /img/sprachassistenten-datenschutz.webp
+imageAlt: "Alexa, Siri and Google Assistant: Use voice assistants and protect privacy"
 ---
 “Alexa, what will the weather be like tomorrow?”, “Hey Siri, set a timer for ten minutes,” “Hey Google, turn off the light in the living room”: voice assistants have become a given in many households. They are found in smart speakers, smartphones, televisions, cars and headphones. They are practical, especially when your hands are full or someone has difficulty using the screen. At the same time, there is a device with a microphone in the living room waiting for a word. What is it really listening to? What is saved? And how can you reap the benefits without giving too much away? This guide explains it clearly and shows the most important settings.
 

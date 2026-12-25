@@ -2,6 +2,8 @@
 slug: remove-grease-stains-oil-butter-sauce-sunscreen-and-chain-grease-from
 title: "Remove grease stains: oil, butter, sauce, sunscreen and chain grease from clothing and upholstery"
 description: Grease does not dissolve in water, but rather with dishwashing liquid, gall soap and heat. This is how you remove fresh and old grease stains, collar edges, sunscreen and bicycle oil from fabric,…
+image: /img/fettflecken-entfernen.webp
+imageAlt: "Remove grease stains: oil, butter, sauce, sunscreen and chain grease from clothing and upholstery"
 ---
 A splash of frying grease on your T-shirt, a blob of salad dressing on your pants, the pizza that ended up on the sofa, or the black streak from bicycle chain oil on your trouser leg: grease stains are among the most common stains of all. They are tricky because they do not disappear with water alone. On the contrary, some grease stains are still there after washing, just invisible, and appear again weeks later as a yellowish edge.
 

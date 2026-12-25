@@ -2,6 +2,8 @@
 slug: traveling-to-the-amazon-gateways-river-seasons-health-and-responsible
 title: "Traveling to the Amazon: gateways, river seasons, health and responsible tourism"
 description: "How to plan a trip to the Amazon rainforest: access cities, high and low waters, lodges and cruises, vaccines and mosquitoes, what to bring and how to choose operators that respect wildlife."
+image: /img/viajar-a-la-amazonia.webp
+imageAlt: "Traveling to the Amazon: gateways, river seasons, health and responsible tourism"
 ---
 The Amazon is the largest rainforest on the planet and extends across nine countries: Brazil, Peru, Colombia, Ecuador, Bolivia, Venezuela, Guyana, Suriname and French Guiana. Immense rivers, forests that flood every year, pink dolphins, macaws, monkeys and an enormous diversity of indigenous peoples make it one of the most fascinating destinations in the world. Also one of the most delicate, for the traveler and for the ecosystem itself.
 

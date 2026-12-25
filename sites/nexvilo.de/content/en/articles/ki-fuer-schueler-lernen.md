@@ -2,6 +2,8 @@
 slug: ai-in-school-how-students-learn-with-chatgpt-instead-of-copying
 title: "AI in school: How students learn with ChatGPT instead of copying"
 description: How AI helps with learning, what schools allow, why copying is harmful, what prompts AI can use to become a tutor and what parents should know about age, data protection and rules.
+image: /img/ki-fuer-schueler-lernen.webp
+imageAlt: "AI in school: How students learn with ChatGPT instead of copying"
 ---
 For many young people, an AI assistant has long been as commonplace as a smartphone. Homework, presentations, vocabulary, math: the temptation is to just let the AI ​​do it. Teachers and parents are unsettled; some schools ban AI, others specifically promote it. Artificial intelligence can be an excellent learning companion if you use it correctly: patient, available around the clock and ready to explain the same thing ten times differently. These instructions are aimed at students as well as parents. It shows how AI helps with learning, where the limits are and which rules are important.
 

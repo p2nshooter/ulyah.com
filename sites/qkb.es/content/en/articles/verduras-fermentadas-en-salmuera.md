@@ -2,6 +2,8 @@
 slug: vegetables-fermented-in-brine-the-basic-guide-to-fermenting-any
 title: "Vegetables fermented in brine: the basic guide to fermenting any vegetable"
 description: "Principles and recipes for fermenting carrots, cauliflower, pickles, radishes and peppers in brine: what percentage of salt to use, how to keep them submerged, times, aromatics and safety."
+image: /img/verduras-fermentadas-en-salmuera.webp
+imageAlt: "Vegetables fermented in brine: the basic guide to fermenting any vegetable"
 ---
 If sauerkraut is the fermentation of dry-cut and salted cabbage, brine fermentation is its versatile cousin: whole or chopped vegetables, covered in salted water, that ferment for a few days or weeks until they become acidic and crisp. With this method you can ferment carrots, cauliflower, cucumbers, radishes, peppers, chives, turnips, asparagus and many other vegetables.
 

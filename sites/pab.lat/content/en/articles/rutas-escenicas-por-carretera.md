@@ -2,6 +2,8 @@
 slug: scenic-road-routes-in-latin-america-from-the-carretera-austral-to
 title: "Scenic road routes in Latin America: from the Carretera Austral to Ruta 40"
 description: The most beautiful roads in the region, from the Carretera Austral and Route 40 to Colca, the Avenue of the Volcanoes, Baja California and the coast of Brazil, with tips for traveling them.
+image: /img/rutas-escenicas-por-carretera.webp
+imageAlt: "Scenic road routes in Latin America: from the Carretera Austral to Ruta 40"
 ---
 There are journeys in which the destination is the path. In Latin America, some roads cross landscapes so extraordinary that traveling them becomes the main reason for the trip: routes that border fjords and glaciers in Chilean Patagonia, that climb to more than four thousand meters between colorful hills in northern Argentina, that wind along the Atlantic coast between jungle and sea or that cross the Baja California desert between giant cacti and turquoise bays.
 

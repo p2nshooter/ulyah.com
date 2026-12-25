@@ -2,6 +2,8 @@
 slug: buy-a-children-s-bike-the-right-size-the-right-weight-the-right
 title: "Buy a children's bike: the right size, the right weight, the right features"
 description: "From balance bikes to youth bikes: which bike size suits which child, why weight is so important, which brakes make sense and what you should pay attention to when buying."
+image: /img/kinderfahrrad-kaufen-groesse-alter.webp
+imageAlt: "Buy a children's bike: the right size, the right weight, the right features"
 ---
 Owning your first bike is a big step towards independence for children. To ensure that the step doesn't become a disappointment, the bike has to fit: it has to be light enough for the child to master, have the right size so that it can get on and off safely, and have equipment that is appropriate for the child's age and abilities.
 

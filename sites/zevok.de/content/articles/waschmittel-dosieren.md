@@ -10,6 +10,8 @@ sources:
   - Wasch- und Reinigungsmittelgesetz, § 9 Härtebereiche | https://www.gesetze-im-internet.de/wrmg/__9.html
   - Verbraucherzentrale: Wasserhärte bestimmen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/wasserhaerte-bestimmen-habe-ich-weiches-oder-hartes-wasser-5532
   - Forum Waschen: Erläuterung zum Verschmutzungsgrad von Textilien (PDF) | https://forum-waschen.de/wp-content/uploads/2023/09/waschmitteldosierung-verschmutzung.pdf
+image: /img/waschmittel-dosieren.webp
+imageAlt: "Waschmittel richtig dosieren: Wasserhärte, Verschmutzung und welches Mittel wofür"
 ---
 Viele Menschen kippen Waschmittel nach Gefühl in die Maschine, meist zu viel, nach dem Motto „viel hilft viel“. Andere sparen und wundern sich, warum weiße Handtücher grau werden und die Maschine muffig riecht. Beides ist ein Problem: Zu viel Waschmittel belastet Haut und Umwelt, hinterlässt Rückstände in der Wäsche und kostet Geld. Zu wenig wäscht nicht richtig sauber, lässt Kalk in der Maschine zurück und begünstigt Gerüche.
 

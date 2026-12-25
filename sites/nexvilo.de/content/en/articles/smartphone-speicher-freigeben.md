@@ -2,6 +2,8 @@
 slug: cell-phone-memory-full-this-is-how-you-can-safely-free-up-space-on
 title: "Cell phone memory full: This is how you can safely free up space on Android and iPhone"
 description: "Memory full on your smartphone? Here's how to find the biggest space hogs, tidy up photos, chats, and app data without losing anything important, and prevent it from happening again."
+image: /img/smartphone-speicher-freigeben.webp
+imageAlt: "Cell phone memory full: This is how you can safely free up space on Android and iPhone"
 ---
 “Storage almost full” – this message often appears at the most inopportune moment: when taking photos at a birthday party, downloading a ticket or when an important update is pending. But a full smartphone is not just annoying. If less than about ten percent of the memory is free, many devices become noticeably slower, updates fail and some apps crash. In this guide, you'll find out what's taking up the space, how to clean up safely, and how to prevent it from happening again in three months.
 

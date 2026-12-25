@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Deutscher Verkehrssicherheitsrat (DVR) | https://www.dvr.de/
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
+image: /img/pedelec-fahrtechnik-sicher-fahren.webp
+imageAlt: "Sicher Pedelec fahren: Fahrtechnik für Anfahren, Kurven, Bremsen und Steigungen"
 ---
 Wer zum ersten Mal auf einem Pedelec sitzt, ist meist begeistert: Schon nach dem ersten Pedaltritt zieht das Rad kraftvoll an, Steigungen verlieren ihren Schrecken, und Gegenwind fühlt sich an wie eine sanfte Brise. Gleichzeitig verändert der Motor das Fahrverhalten. Ein Pedelec ist schwerer, beschleunigt schneller und erreicht im Alltag häufiger höhere Geschwindigkeiten. Viele Unfälle mit Pedelecs passieren gerade in der Eingewöhnungsphase, bei Wiedereinsteigern und älteren Menschen besonders beim Anfahren, Absteigen und in Kurven.
 

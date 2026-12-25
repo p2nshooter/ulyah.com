@@ -4,6 +4,8 @@ description: "Der ruhige Einstieg ins vernetzte Zuhause: sinnvolle erste Geräte
 category: smart-home
 date: 2026-10-27
 order: 1
+image: /img/smart-home-einstieg.webp
+imageAlt: "Smart Home für Einsteiger: Womit du anfängst, was es kostet und welche Fehler du vermeidest"
 ---
 Das Licht geht an, wenn du nach Hause kommst, die Heizung wärmt das Bad, bevor du aufstehst, und eine Nachricht aufs Handy meldet, dass die Waschmaschine fertig ist. Ein Smart Home klingt nach Komfort und Energiesparen, aber auch nach teurer Technik, komplizierten Apps und der Sorge, dass ein Konzern im Wohnzimmer mithört. Die Wahrheit liegt dazwischen. Ein vernetztes Zuhause kann im Alltag wirklich helfen, wenn du es schrittweise und mit Plan aufbaust. Diese Anleitung zeigt dir, womit du sinnvoll beginnst, welche Technik dahintersteckt, was es kostet und welche typischen Fehler du vermeiden solltest.
 

@@ -2,6 +2,8 @@
 slug: berlin-for-the-first-time-understanding-museum-island-wall-sites
 title: "Berlin for the first time: Understanding Museum Island, Wall sites, neighborhoods and local transport"
 description: "Berlin for the first time: how to read the big city, plan Museum Island and Wall sites, register the Reichstag dome, understand tariff areas A, B and C and incorporate Potsdam."
+image: /img/berlin-erster-besuch.webp
+imageAlt: "Berlin for the first time: Understanding Museum Island, Wall sites, neighborhoods and local transport"
 ---
 Berlin is overwhelming for almost everyone on their first visit. The city is huge, it doesn't have one center, but several, and there are often more kilometers between two sights than the city map suggests. Anyone who tries to tick off Museum Island, the Wall, the Reichstag, Kreuzberg and Charlottenburg in one weekend will spend a lot of time in the subway and little time in the city. The good news: With a little orientation, Berlin becomes manageable. This guide will show you how the city is structured, how to plan Museum Island and Wall locations sensibly, why you need to register for the Reichstag dome, how local transport works with its fare zones and when it's worth taking a detour to Potsdam.
 

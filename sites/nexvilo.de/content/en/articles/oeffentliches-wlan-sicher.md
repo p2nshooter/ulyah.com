@@ -2,6 +2,8 @@
 slug: use-public-wifi-safely-cafes-hotels-trains-and-airports-without-risk
 title: "Use public WiFi safely: cafés, hotels, trains and airports without risk"
 description: How dangerous open hotspots really are, how you can recognize fake WLANs, when a VPN makes sense and which settings protect your smartphone and laptop on the go.
+image: /img/oeffentliches-wlan-sicher.webp
+imageAlt: "Use public WiFi safely: cafés, hotels, trains and airports without risk"
 ---
 Quickly check your emails in the café, upload a presentation on the ICE train, stream a film in the hotel in the evening: free Wi-Fi hotspots are practical and save mobile data volume. At the same time, we keep hearing warnings that public networks are dangerous. How big is the risk really today? And what can you do to protect yourself? This guide explains soberly what can happen on public Wi-Fi, what is no longer as easy to do as it used to be, and what settings you can use to stay safe while on the go.
 

@@ -4,6 +4,8 @@ description: "Welcher Laptop passt zu dir? Prozessor, Arbeitsspeicher, SSD, Disp
 category: computer-und-windows
 date: 2026-10-27
 order: 2
+image: /img/laptop-kaufen-ratgeber.webp
+imageAlt: "Laptop kaufen: Der verständliche Ratgeber für Schule, Büro, Studium und Zuhause"
 ---
 Ein Laptop ist für viele Menschen das wichtigste Arbeitsgerät: für Hausaufgaben und Bewerbungen, für das Homeoffice, für Fotos, Steuererklärung und Videoanrufe mit der Familie. Entsprechend groß ist die Auswahl, und entsprechend verwirrend sind die Datenblätter. Im Elektromarkt stehen Dutzende Geräte nebeneinander, die auf den ersten Blick gleich aussehen, aber zwischen 300 und 3.000 Euro kosten. Dieser Ratgeber erklärt die wichtigsten Bauteile in verständlicher Sprache, zeigt typische Fallen und gibt dir Empfehlungen für unterschiedliche Bedürfnisse.
 

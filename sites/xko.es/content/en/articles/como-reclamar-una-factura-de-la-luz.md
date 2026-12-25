@@ -2,6 +2,8 @@
 slug: how-to-complain-about-an-electricity-bill
 title: How to complain about an electricity bill: the steps, the deadlines and where to go
 description: Common mistakes on Spanish electricity bills, how to complain in writing to the retailer or the distribution company, deadlines, and how to escalate to consumer services or arbitration.
+image: /img/como-reclamar-una-factura-de-la-luz.webp
+imageAlt: "How to complain about an electricity bill: the steps, the deadlines and where to go"
 ---
 An electricity bill that is higher than usual is not always a mistake: it may be down to a cold winter, a catch-up bill after months of estimated readings or a price rise. But mistakes do happen, and knowing how to complain methodically makes the difference between getting your money back within a few weeks and losing months on calls that go nowhere.
 

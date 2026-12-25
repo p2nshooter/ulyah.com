@@ -2,6 +2,8 @@
 slug: summer-vacation-without-program
 title: Summer vacation without program
 description: Everyone is traveling, only Elif and Can are staying in Nuremberg this summer because money is tight. A story about disappointment, vacations at home and the freedom of a summer without a plan.
+image: /img/sommerferien-ohne-programm.webp
+imageAlt: "Summer vacation without program"
 ---
 “Lea is flying to Mallorca,” said Elif on the last day of school before the summer holidays. "Jonas is going to Denmark. And Mia is going to a riding stable in Bavaria for two whole weeks." She threw her satchel into the corner of the hallway. “And we don’t do anything.”
 

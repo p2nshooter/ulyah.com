@@ -2,6 +2,8 @@
 slug: architecture-for-travelers-how-to-read-pyramids-baroque-churches-and
 title: "Architecture for Travelers: How to Read Pyramids, Baroque Churches, and Modern Buildings in Latin America"
 description: "Keys to understanding the architecture of the region: pre-Hispanic techniques, the checkerboard city, the mestizo baroque, fortresses, houses with patios, theaters, modernism and traditional houses."
+image: /img/arquitectura-para-viajeros.webp
+imageAlt: "Architecture for Travelers: How to Read Pyramids, Baroque Churches, and Modern Buildings in Latin America"
 ---
 Walking through a Latin American city is to travel through several centuries of history in a few blocks. In Cusco, Inca stone walls support colonial houses; in Mexico City, a baroque cathedral stands next to the ruins of the Mexica Templo Mayor; in Buenos Aires, a European-inspired theater coexists with modernist buildings; and in Brasilia, the entire city is a manifesto of twentieth-century architecture. Buildings are documents that tell who was in charge, what was believed, how people lived and what materials were on hand.
 

@@ -2,6 +2,8 @@
 slug: a-five-in-math
 title: A five in math
 description: "Tim got an F in math and hid it in his backpack for a week until an email exposed everything. About bad grades, fear of parents and father's time at school."
+image: /img/eine-fuenf-in-mathe.webp
+imageAlt: "A five in math"
 ---
 The class work was folded in the side pocket of Tim's backpack, between a crushed lunch box and a tennis ball. On the first page, written in red ballpoint pen and circled, was “5.” Below: "Please have the parents sign it. B. Krämer."
 

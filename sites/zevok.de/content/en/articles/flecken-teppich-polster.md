@@ -2,6 +2,8 @@
 slug: remove-stains-on-carpet-sofa-and-mattress-dab-use-a-little-water-dry
 title: "Remove stains on carpet, sofa and mattress: dab, use a little water, dry well"
 description: "Remove wine, coffee, juice, grease and animal urine from carpets, sofas and mattresses: dab correctly, use little water, avoid water stains and permanently eliminate odors."
+image: /img/flecken-teppich-polster.webp
+imageAlt: "Remove stains on carpet, sofa and mattress: dab, use a little water, dry well"
 ---
 A glass of red wine on the light carpet, cocoa on the sofa, the dog having a mishap in the hallway, a child who gets sick at night: stains on carpets, upholstered furniture and mattresses are particularly annoying because you can't just put these things in the washing machine. Many people then use a lot of water and vigorous scrubbing. The result is often larger stains, light edges, wet upholstery and odors that don't go away.
 

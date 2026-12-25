@@ -2,6 +2,8 @@
 slug: home-batteries-for-solar
 title: Batteries for solar self-consumption: when they pay off and how to choose one
 description: How home batteries for solar panels work, types and capacities, what they cost, what they really save, when they are worth installing and which alternatives exist.
+image: /img/baterias-para-autoconsumo.webp
+imageAlt: "Batteries for solar self-consumption: when they pay off and how to choose one"
 ---
 Home batteries promise something very attractive: storing the solar energy left over at midday to use at night and depending as little as possible on the grid. In practice they are an expensive component whose payback depends heavily on your consumption pattern, the size of the solar installation and what you are paid for your surplus.
 

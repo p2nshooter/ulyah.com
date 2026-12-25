@@ -2,6 +2,8 @@
 slug: determine-frame-size-correctly-measure-stride-length-apply-formula
 title: "Determine frame size correctly: measure stride length, apply formula, test ride"
 description: "This is how you find the right frame size for your trekking bike, city bike, mountain bike, racing bike and gravel bike: Measure your stride length, use the formula and check the size during the…"
+image: /img/rahmengroesse-fahrrad-richtig-bestimmen.webp
+imageAlt: "Determine frame size correctly: measure stride length, apply formula, test ride"
 ---
 The frame size is the most important number when buying a bike, and at the same time the one about which there is the most uncertainty. A bike with a frame that is too large is difficult to control, you can hardly get your feet on the ground when stopping and you have to stretch far forward. A frame that is too small initially appears maneuverable, but in the long term it leads to a slouched posture, knee pain and wasted strength.
 

@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
+image: /img/consumo-de-los-electrodomesticos.webp
+imageAlt: "Cuánto consume cada electrodoméstico: tabla de potencias y costes en casa"
 ---
 Saber cuánto consume cada aparato de casa es el primer paso para reducir la factura de la luz con criterio. Sin datos, es fácil obsesionarse con apagar el cargador del móvil mientras el termo eléctrico o un frigorífico antiguo consumen cientos de kilovatios hora al año sin que nadie lo note.
 

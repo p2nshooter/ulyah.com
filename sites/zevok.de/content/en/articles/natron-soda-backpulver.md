@@ -2,6 +2,8 @@
 slug: baking-soda-soda-and-baking-powder-differences-application-and
 title: "Baking soda, soda and baking powder: differences, application and limitations"
 description: "There is a difference between baking soda, soda and baking powder: what each powder can do when cleaning, how you dose it, which materials it attacks and why caustic soda is something completely…"
+image: /img/natron-soda-backpulver.webp
+imageAlt: "Baking soda, soda and baking powder: differences, application and limitations"
 ---
 White powder, similar names, similar packages: baking soda, soda and baking powder are constantly confused. In many cleaning tips they appear as interchangeable, as if you could simply use one or the other depending on what you have on hand. In fact, they are significantly different. Baking soda is a mild home remedy, soda is a powerful degreaser that can irritate skin and eyes, and baking powder is used for baking and is usually just an expensive substitute for baking soda when cleaning.
 

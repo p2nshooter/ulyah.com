@@ -2,6 +2,8 @@
 slug: using-ai-sensibly-at-work-emails-protocols-research-and-what-is
 title: "Using AI sensibly at work: emails, protocols, research and what is allowed"
 description: How AI assistants save time in the office and in the trades, which tasks are suitable, where errors are likely to occur, which rules employers, GDPR and EU AI regulations set and how you can get…
+image: /img/ki-im-beruf-alltag-nutzen.webp
+imageAlt: "Using AI sensibly at work: emails, protocols, research and what is allowed"
 ---
 Whether in the office, in the doctor's office, in a craft business or in a club: artificial intelligence has arrived in everyday work. Many people already secretly use AI assistants for emails or summaries, others are unsure whether they are even allowed to do so. Used correctly, AI can take away tedious routine work and free up time for the tasks where people are irreplaceable. If used incorrectly, there is a risk of embarrassing mistakes, data protection violations and trouble with the employer. This guide shows what AI is suitable for in your job, how you can get good results and what rules you should know.
 

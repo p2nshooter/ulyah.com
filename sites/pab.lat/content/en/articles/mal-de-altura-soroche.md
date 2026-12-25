@@ -2,6 +2,8 @@
 slug: altitude-sickness-or-soroche-how-to-prevent-it-in-cusco-la-paz-quito
 title: "Altitude sickness or soroche: how to prevent it in Cusco, La Paz, Quito and the highlands"
 description: What is altitude sickness, at what altitude does it appear, how to acclimatize with an intelligent itinerary, what symptoms require going down immediately and what to say about the coca leaf and…
+image: /img/mal-de-altura-soroche.webp
+imageAlt: "Altitude sickness or soroche: how to prevent it in Cusco, La Paz, Quito and the highlands"
 ---
 Few travel experiences impress as much as arriving in the Andes: the Cusco plaza at dawn, Lake Titicaca under an almost violet sky, the Uyuni salt flat to the horizon. But many of those places are more than 3,000 meters above sea level, and the body notices it. Headache, tiredness, shortness of breath when climbing stairs or nights of poor sleep are common signs in the first days. In the Andes it is called **soroche**; in medical books, acute mountain sickness.
 

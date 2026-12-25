@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
+image: /img/consumo-en-standby.webp
+imageAlt: "Consumo en standby: el gasto invisible de los aparatos en espera y cómo cortarlo"
 ---
 El televisor con su piloto rojo, el microondas que muestra la hora, el descodificador, la consola, el altavoz inteligente, el cargador conectado sin móvil, la impresora que espera trabajos: una vivienda moderna está llena de aparatos que consumen electricidad aunque nadie los use. Cada uno gasta poco, pero sumados funcionan las 24 horas de los 365 días del año.
 

@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/fahrradtaschen-koerbe-gepaecktraeger.webp
+imageAlt: "Fahrradtaschen, Körbe und Gepäckträger: Was transportiert was am besten?"
 ---
 Wer das Fahrrad im Alltag nutzt, transportiert ständig etwas: den Laptop zur Arbeit, den Wocheneinkauf, die Sporttasche, ein Picknick oder das Gepäck für ein Wochenende. Mit dem Rucksack geht das eine Weile, doch auf Dauer sind ein nasser Rücken und schmerzende Schultern die Folge. Am Rad selbst ist das Gepäck viel besser aufgehoben.
 

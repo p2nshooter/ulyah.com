@@ -2,6 +2,8 @@
 slug: rainy-days-on-vacation-30-ideas-for-indoors-and-outdoors-from-thermal
 title: "Rainy days on vacation: 30 ideas for indoors and outdoors - from thermal baths to stalactite caves"
 description: What to do if it rains on vacation? 30 ideas from thermal baths and hands-on museums to stalactite caves and mines to rain hikes, with plans for families.
+image: /img/regentage-im-urlaub.webp
+imageAlt: "Rainy days on vacation: 30 ideas for indoors and outdoors - from thermal baths to stalactite caves"
 ---
 Rain is part of a holiday in Germany, on the coast as well as in the mountains. But a rainy day doesn't have to be a wasted day. With a few ideas in hand, it can often turn into one of the best days on vacation: an afternoon in the thermal baths, a tour of a mine, a walk in the drizzle followed by hot chocolate or a day of games in the holiday apartment. This guide collects ideas for indoors and outdoors and shows you how to plan with the weather instead of against it.
 

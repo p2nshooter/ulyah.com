@@ -10,6 +10,8 @@ sources:
   - Verbraucherzentrale: Umweltfreundliche Putzmittel – vier Mittel reichen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742
   - Verbraucherzentrale: Wenn die Waschmaschine müffelt | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
   - Verbraucherzentrale: Obst und Gemüse mit Natron waschen – bringt das was? | https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/obst-und-gemuese-mit-natron-waschen-bringt-das-wirklich-was-109996
+image: /img/hausmittel-mythen.webp
+imageAlt: "Hausmittel-Mythen im Check: Was hilft wirklich und was ist Unsinn?"
 ---
 Kaum ein Thema ist so voller Tipps wie der Haushalt. Sie stammen von Großeltern, aus Zeitschriften, aus Videos und Foren, und viele werden seit Jahrzehnten weitergegeben. Manche funktionieren tatsächlich, manche helfen nur ein wenig, und manche schaden mehr, als sie nützen. Das Problem: Wer einen Tipp ausprobiert, der nicht wirkt, verliert nicht nur Zeit. Ein Fleck kann sich festsetzen, eine Oberfläche Schaden nehmen, und manche Mischungen sind sogar gefährlich.
 

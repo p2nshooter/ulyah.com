@@ -2,6 +2,8 @@
 slug: efficient-windows
 title: Efficient windows: frames, glazing and how much you save by replacing them
 description: How windows affect heating and air-conditioning consumption, which frames and glazing to choose for your climate, what U and g values mean and when replacing them pays off.
+image: /img/ventanas-eficientes.webp
+imageAlt: "Efficient windows: frames, glazing and how much you save by replacing them"
 ---
 Windows are the thermal weak point of most homes. A well-built wall lets through far less heat than an old single-glazed window, and in many Spanish flats built before the 1980s the windows account for a large share of heat loss in winter and of heat gain in summer. Draughts also get in through their gaps, forcing you to keep the heating higher to feel comfortable.
 

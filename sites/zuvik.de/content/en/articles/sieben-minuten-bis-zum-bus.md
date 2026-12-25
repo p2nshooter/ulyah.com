@@ -2,6 +2,8 @@
 slug: seven-minutes-to-the-bus-how-the-brandt-family-tamed-the-morning-chaos
 title: "Seven minutes to the bus: How the Brandt family tamed the morning chaos"
 description: Every morning hectic, tears and a forgotten lunch box - until the Brandt family from Kassel paints their morning on a piece of paper. About routines that children can carry out themselves.
+image: /img/sieben-minuten-bis-zum-bus.webp
+imageAlt: "Seven minutes to the bus: How the Brandt family tamed the morning chaos"
 ---
 The bus leaves at 7:23 a.m. Everyone in the Brandt family knew this, even three-year-old Jonas, who hadn't yet taken the bus. Nevertheless, Sandra Brandt stood in the hallway almost every morning at 7:16 a.m., a shoe in her hand, her voice already two tones too high, and called up the stairs: "Lea! Where's your jacket? We still have seven minutes!"
 

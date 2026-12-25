@@ -2,6 +2,8 @@
 slug: lost-or-stolen-cell-phone-what-you-should-do-in-the-first-hour
 title: "Lost or stolen cell phone: What you should do in the first hour"
 description: "Smartphone gone? The correct order: locate, block, protect SIM card and bank accounts, change passwords, file a report and restore data. With checklist."
+image: /img/handy-verloren-was-tun.webp
+imageAlt: "Lost or stolen cell phone: What you should do in the first hour"
 ---
 I reach into my jacket pocket and there's nothing there. A lost or stolen smartphone immediately triggers panic in most people because it contains photos, messages, banking apps, emails and often access to almost all online accounts. Precisely because there is so much at stake, it helps to proceed calmly and in the right order. This guide will show you what you should do in the first minutes, the first hour, and the days after. It's best to read them before anything happens and prepare yourself with the tips at the end.
 

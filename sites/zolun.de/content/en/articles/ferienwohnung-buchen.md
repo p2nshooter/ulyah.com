@@ -2,6 +2,8 @@
 slug: book-a-holiday-apartment-without-any-unpleasant-surprises-additional
 title: "Book a holiday apartment without any unpleasant surprises: additional costs, cancellation, handover and fake offers"
 description: "Understanding final cleaning, tourist tax, deposit and cancellation, recognizing fake offers, clarifying handover and departure: This is how you book a holiday apartment without any unpleasant…"
+image: /img/ferienwohnung-buchen.webp
+imageAlt: "Book a holiday apartment without any unpleasant surprises: additional costs, cancellation, handover and fake offers"
 ---
 The apartment looks great in the photos, the price per night seems fair, and you can see the sea from the balcony. Then comes the final bill: final cleaning, laundry packages, tourist tax, dog allowance and a deposit that was never mentioned before. Or worse: the apartment doesn't even exist and the deposit is gone. For many people, a holiday apartment is the most pleasant way to holiday in Germany, especially with children, a dog or in a small group. This guide will show you how to recognize the real final price, read advertisements correctly, classify cancellation conditions, see through scams and arrange handover and departure so that no one ends up arguing. We will clarify whether a holiday apartment is the right type of accommodation for you in [Hotel, guesthouse, holiday apartment or farm?](/reisen/hotel-pension-ferienwohnung/).
 

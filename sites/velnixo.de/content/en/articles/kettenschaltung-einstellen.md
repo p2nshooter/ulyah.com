@@ -2,6 +2,8 @@
 slug: setting-the-derailleur-gear-rear-derailleur-cable-tension-and-stops
 title: "Setting the derailleur gear: rear derailleur, cable tension and stops step by step"
 description: "If the chain jumps, rattles or doesn't want to go into the next gear: This is how you adjust the rear derailleur and front derailleur correctly using the adjusting screw, stop screws and B screw."
+image: /img/kettenschaltung-einstellen.webp
+imageAlt: "Setting the derailleur gear: rear derailleur, cable tension and stops step by step"
 ---
 A well-adjusted derailleur gear works almost silently: one click and the chain jumps cleanly onto the next sprocket. A misaligned gearshift, on the other hand, rattles, jumps between gears, shifts with delay or, in the worst case, throws the chain into the spokes. The most common cause is banal: the shift cable has elongated or settled a little, especially with new bikes in the first few weeks.
 

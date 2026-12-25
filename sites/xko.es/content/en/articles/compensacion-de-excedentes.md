@@ -2,6 +2,8 @@
 slug: solar-surplus-compensation
 title: Solar surplus compensation: how it works and how to choose a tariff
 description: What simplified compensation for solar surplus is in Spain, how it is calculated on the bill, its limits, what virtual batteries are and how to compare retailers' offers for self-consumption.
+image: /img/compensacion-de-excedentes.webp
+imageAlt: "Solar surplus compensation: how it works and how to choose a tariff"
 ---
 When a solar installation produces more electricity than the home is using at that moment, the spare energy goes out to the grid. That energy has value, and the way you are paid for it goes a long way to deciding how profitable your panels are. In Spain, most homes with self-consumption are on **simplified surplus compensation**, a mechanism that deducts the value of the exported energy from the electricity bill.
 

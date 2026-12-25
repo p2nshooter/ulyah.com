@@ -2,6 +2,8 @@
 slug: plan-a-usedom-vacation-imperial-baths-amber-baths-achterland-and-a
 title: "Plan a Usedom vacation: Imperial baths, amber baths, Achterland and a detour to Poland"
 description: "Usedom at a glance: Ahlbeck, Heringsdorf and Bansin, the quieter amber baths, Peenemünde, the quiet Achterland and Świnoujście. In addition, choice of location, arrival via the bridges and travel…"
+image: /img/usedom.webp
+imageAlt: "Plan a Usedom vacation: Imperial baths, amber baths, Achterland and a detour to Poland"
 ---
 Usedom has a reputation that is older than most holiday resorts on the Baltic Sea. Berlin families traveled to this coast by train as early as the 19th century, and the white villas of the imperial baths still speak of this time today. At the same time, the island is much more than a promenade and a pier: behind the long sandy beach lie the Achterwasser, small villages with thatched roofs, lakes and forests, and in the east, after a few steps, Poland begins. This guide sorts through the island and helps you find the location that suits your vacation.
 

@@ -2,6 +2,8 @@
 slug: luggage-for-varied-climates-how-to-put-together-a-single-backpack-for
 title: "Luggage for varied climates: how to put together a single backpack for the beach, jungle, altitude and city"
 description: "How to pack for a trip through Latin America with various climates: backpack or suitcase, layering system, fabrics, shoes, rain, plugs, first aid kit, washing on the way and luggage limits."
+image: /img/equipaje-para-climas-variados.webp
+imageAlt: "Luggage for varied climates: how to put together a single backpack for the beach, jungle, altitude and city"
 ---
 A trip through Latin America can include in a few weeks a Caribbean beach at thirty degrees, an Andean city where the sunrise is close to zero, a humid jungle where it rains every afternoon and a capital where you want to have dinner in a good restaurant. Carrying clothes for each situation separately is impossible without carrying a huge suitcase, and a huge suitcase is exactly what you least want when climbing stairs in a colonial town, loading luggage on a night bus or boarding a small plane with a weight limit.
 

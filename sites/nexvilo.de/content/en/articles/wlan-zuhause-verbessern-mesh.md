@@ -2,6 +2,8 @@
 slug: better-wifi-in-every-room-set-up-the-router-correctly-mesh-repeaters
 title: "Better WiFi in every room: set up the router correctly, mesh, repeaters and powerline explained"
 description: WiFi too slow or dead spots in the bedroom? This is how you find the cause, set up the router correctly, choose between mesh, repeater, powerline and LAN cable and measure success.
+image: /img/wlan-zuhause-verbessern-mesh.webp
+imageAlt: "Better WiFi in every room: set up the router correctly, mesh, repeaters and powerline explained"
 ---
 The video runs smoothly in the living room, the video conference breaks off in the study, and the cell phone only shows a WiFi line in the bedroom. Poor WiFi is one of the most common annoyances in everyday digital life, and with every new smart device, the home network becomes more important. Often the problem is not with the Internet connection, but with how the radio signals arrive in the apartment. This guide will help you find the cause, get the most out of your router and choose the right solution for dead spots: mesh, repeater, powerline or the good old network cable.
 

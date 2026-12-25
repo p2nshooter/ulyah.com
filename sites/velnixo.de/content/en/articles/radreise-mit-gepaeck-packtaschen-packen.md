@@ -2,6 +2,8 @@
 slug: cycling-trips-with-luggage-pack-panniers-correctly-distribute-weight
 title: "Cycling trips with luggage: pack panniers correctly, distribute weight and travel light"
 description: "This is how you pack for a multi-day cycling trip: panniers, handlebar and frame bags, weight distribution, packing list for hotels and tents, packing waterproof and how to ride the bike safely…"
+image: /img/radreise-mit-gepaeck-packtaschen-packen.webp
+imageAlt: "Cycling trips with luggage: pack panniers correctly, distribute weight and travel light"
 ---
 There's something liberating about a bike trip with luggage: everything you need for the next few days is on your bike, and you arrive at a new place every evening. For this to feel good, the luggage has to be right. Too much weight makes every climb torture, incorrectly distributed weight makes the bike unsettled, and a wet sleeping bag can ruin a tour.
 

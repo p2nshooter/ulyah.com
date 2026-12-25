@@ -2,6 +2,8 @@
 slug: grandma-s-recipe-book-with-the-grease-stains
 title: "Grandma's recipe book with the grease stains"
 description: "Grandma's old recipe book contains cakes, soups and stories from sixty years ago. When Emil finds it, a summer of baking together begins for three generations."
+image: /img/omas-rezeptbuch.webp
+imageAlt: "Grandma's recipe book with the grease stains"
 ---
 The book was at the bottom of a box that Grandma Hilde had taken from the attic. She moved to a smaller apartment, closer to her daughter's family in Würzburg, and had to sort out a lot of things. Emil, nine years old, helped her clear things out, or actually he mostly rummaged around. Between old magazines, photo albums and a stack of yellowed letters, he found a thick, worn notebook with a blue cloth cover.
 

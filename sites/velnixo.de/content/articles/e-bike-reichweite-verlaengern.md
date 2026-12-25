@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Zweirad-Industrie-Verband (ZIV) | https://www.ziv-zweirad.de/
+image: /img/e-bike-reichweite-verlaengern.webp
+imageAlt: "Reichweite beim E-Bike: was sie bestimmt und wie du sie verlängerst"
 ---
 „Wie weit komme ich mit einer Akkuladung?“ ist die Frage, die fast jeder vor dem Kauf eines Pedelecs stellt. Die ehrliche Antwort: Das hängt von vielen Faktoren ab. Derselbe Akku kann an einem Tag für 120 Kilometer reichen und an einem anderen schon nach 40 Kilometern leer sein. Wer versteht, was die Reichweite beeinflusst, kann sie besser planen und mit ein paar einfachen Gewohnheiten deutlich verlängern.
 

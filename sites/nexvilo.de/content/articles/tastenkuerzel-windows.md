@@ -4,6 +4,8 @@ description: "Kopieren, Fenster anordnen, Screenshot, Zwischenablage-Verlauf und
 category: computer-und-windows
 date: 2026-10-27
 order: 7
+image: /img/tastenkuerzel-windows.webp
+imageAlt: "Die nützlichsten Tastenkürzel für Windows 11: schneller arbeiten ohne Maus"
 ---
 Wer am Computer arbeitet, greift Tausende Male am Tag zur Maus: Menü öffnen, Befehl suchen, klicken, zurück zur Tastatur. Mit ein paar Tastenkürzeln geht vieles schneller, bequemer und schont dabei Handgelenk und Nerven. Du musst nicht alle auswendig lernen. Schon zehn gut gewählte Kombinationen verändern deinen Arbeitsalltag spürbar. Diese Übersicht stellt die nützlichsten Tastenkürzel für Windows 11 vor, sortiert nach Situationen, und gibt dir einen Plan, wie du sie dir wirklich merkst.
 

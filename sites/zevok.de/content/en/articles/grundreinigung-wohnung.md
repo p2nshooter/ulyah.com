@@ -2,6 +2,8 @@
 slug: basic-cleaning-checklist-thoroughly-clean-room-by-room-from-spring
 title: "Basic cleaning checklist: Thoroughly clean room by room, from spring cleaning to moving out"
 description: "The complete checklist for basic cleaning of the apartment: what needs to be done in each room, in which order you should do it, how much time you should plan and what sweeping means when moving out."
+image: /img/grundreinigung-wohnung.webp
+imageAlt: "Basic cleaning checklist: Thoroughly clean room by room, from spring cleaning to moving out"
 ---
 Weekly cleaning keeps the apartment clean on a daily basis. But some places are regularly left out: the tops of the cupboards, the radiators from the inside, the corners behind the sofa, the drawers in the kitchen, the ventilation in the bathroom. A basic cleaning is therefore required once or twice a year, when moving in or out and after renovations. It takes time, but if you proceed systematically, you will be finished faster than expected and will have less work for months afterwards.
 

@@ -2,6 +2,8 @@
 slug: how-many-solar-panels-do-i-need
 title: How many solar panels do I need? Sizing self-consumption for your home
 description: A step-by-step method for working out the right solar capacity for your home from your consumption, your routine and your roof, with examples and the typical mistakes of oversizing.
+image: /img/cuantas-placas-solares-necesito.webp
+imageAlt: "How many solar panels do I need? Sizing self-consumption for your home"
 ---
 "How many panels do I need?" is the first question almost everyone asks when considering solar self-consumption. The intuitive answer is "enough to cover all my consumption", but that is rarely the most profitable. Because most solar output is concentrated in the middle of the day and surplus energy is paid far less than the energy you buy, an installation that is too big can add years to the payback.
 

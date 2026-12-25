@@ -9,6 +9,8 @@ sources:
   - GINETEX Germany: Pflegesymbole | https://ginetex.de/pflegekennzeichnung/pflegesymbole/
   - GINETEX Germany: Pflegekennzeichnung | https://ginetex.de/pflegekennzeichnung/
   - Forum Waschen: Fragen und Antworten zum Wäschewaschen und Trocknen | https://forum-waschen.de/tipps/waschen/waeschewaschen-faq/
+image: /img/buegeln.webp
+imageAlt: "Bügeln leicht gemacht: Temperaturen, Reihenfolge beim Hemd und wie du weniger bügeln musst"
 ---
 Bügeln gehört für viele zu den unbeliebtesten Aufgaben im Haushalt. Es dauert lange, man verbrennt sich die Finger, und am Ende hat das Hemd trotzdem neue Knitterfalten am Ärmel. Dabei lässt sich viel Zeit sparen, wenn man die richtige Reihenfolge kennt, mit der passenden Temperatur arbeitet und die Wäsche schon beim Trocknen so behandelt, dass manches gar nicht mehr gebügelt werden muss.
 

@@ -2,6 +2,8 @@
 slug: visit-heligoland-day-trip-or-overnight-stay-arrival-lange-anna-and
 title: "Visit Heligoland: day trip or overnight stay, arrival, Lange Anna and gray seals on the dune"
 description: "Helgoland explained in an understandable way: ship or plane, seasickness, main island and dune, guillemot rocks, seals at a distance, duty-free shopping and why a night on the island is worth it."
+image: /img/helgoland.webp
+imageAlt: "Visit Heligoland: day trip or overnight stay, arrival, Lange Anna and gray seals on the dune"
 ---
 Helgoland is the only German offshore island. It lies far out in the German Bight, so far that you can't see anything of it from the mainland. Anyone who goes here experiences a short sea voyage, red rocks in the middle of the sea, seabirds in the thousands, seals on the beach and an island without cars. At the same time, Heligoland is a destination that needs to be well planned: the crossing takes time, the weather is a deciding factor, and if you only stay a few hours, you can especially see the harbor. This guide will help you find the right type of visit.
 

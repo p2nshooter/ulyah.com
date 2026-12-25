@@ -2,6 +2,8 @@
 slug: bicycle-bags-baskets-and-luggage-racks-what-transports-what-best
 title: "Bicycle bags, baskets and luggage racks: What transports what best?"
 description: "Panniers, commuter bags, handlebar bags, baskets and luggage racks in comparison: what suits shopping, commuting and traveling and what is important when buying."
+image: /img/fahrradtaschen-koerbe-gepaecktraeger.webp
+imageAlt: "Bicycle bags, baskets and luggage racks: What transports what best?"
 ---
 Anyone who uses a bicycle in everyday life is constantly transporting something: a laptop to work, the weekly shop, a sports bag, a picnic or luggage for a weekend. This works for a while with a backpack, but in the long run the result is a wet back and aching shoulders. Luggage is much better stored on the bike itself.
 

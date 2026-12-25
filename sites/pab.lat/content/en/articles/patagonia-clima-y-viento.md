@@ -2,6 +2,8 @@
 slug: patagonia-climate-wind-and-seasons-to-plan-a-trip-to-the-end-of-the
 title: "Patagonia: climate, wind and seasons to plan a trip to the end of the continent"
 description: When to go to Argentine and Chilean Patagonia, what the wind and changing climate are like, what clothes to wear, how to move over enormous distances and what rules to follow in their parks and…
+image: /img/patagonia-clima-y-viento.webp
+imageAlt: "Patagonia: climate, wind and seasons to plan a trip to the end of the continent"
 ---
 Patagonia is one of those places that seem straight out of a dream: glaciers that break off with a roar, granite towers that light up red at dawn, immense steppes crossed by guanacos and rheas, turquoise lakes and forests that turn red in autumn. Shared by Argentina and Chile, it covers the southern tip of the continent to Tierra del Fuego.
 

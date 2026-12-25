@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Zweirad-Industrie-Verband (ZIV) | https://www.ziv-zweirad.de/
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
+image: /img/e-bike-antriebe-mittelmotor-nabenmotor.webp
+imageAlt: "Mittelmotor, Frontmotor oder Heckmotor? E-Bike-Antriebe im ehrlichen Vergleich"
 ---
 Bei Pedelecs entscheidet nicht nur die Größe des Akkus über das Fahrerlebnis, sondern auch die Position des Motors. Ein Motor im Tretlager fühlt sich anders an als einer in der Vorderradnabe oder im Hinterrad. Jede Bauart hat ihre Stärken und Schwächen, und je nach Einsatz, Budget und Fahrstil passt die eine oder andere besser.
 

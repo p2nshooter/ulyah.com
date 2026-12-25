@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Deutscher Verkehrssicherheitsrat (DVR) | https://www.dvr.de/
+image: /img/fahrradbremsen-einstellen.webp
+imageAlt: "Fahrradbremsen einstellen: V-Brake und Scheibenbremse prüfen und nachstellen"
 ---
 Gut eingestellte Bremsen sind die Grundlage für sicheres Radfahren. Mit der Zeit verschleißen Bremsbeläge, Züge längen sich, und Bremssättel verrutschen ein wenig. Die Folge: Der Hebel lässt sich weiter ziehen, die Bremse greift später, schleift oder quietscht. Viele dieser Probleme lassen sich mit einfachem Werkzeug in wenigen Minuten selbst beheben.
 

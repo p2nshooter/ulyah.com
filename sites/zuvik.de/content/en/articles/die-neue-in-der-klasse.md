@@ -2,6 +2,8 @@
 slug: the-new-one-in-class
 title: The new one in class
 description: Mira is new in grade 5b, and soon a sticker about her will make the rounds in the class chat. Clara just sends a smiley. About exclusion, following along and the courage to make different decisions.
+image: /img/die-neue-in-der-klasse.webp
+imageAlt: "The new one in class"
 ---
 Mira came to 5b on a Monday in October, six weeks into the school year, when the groups in the class had already found each other. Ms. Petersen, the class teacher, introduced her: "This is Mira. She moved with her family from Regensburg to Rostock. Please help her find her way."
 

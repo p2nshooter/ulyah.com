@@ -2,6 +2,8 @@
 slug: understanding-ebb-and-flow-tides-tide-calendars-and-mudflat-hiking-on
 title: "Understanding ebb and flow: tides, tide calendars and mudflat hiking on the North Sea"
 description: "Why the sea on the North Sea comes and goes twice a day, how to read a tide calendar, what spring tide means and how to go safely into the mudflats. Plus: why the Baltic Sea is different."
+image: /img/ebbe-und-flut.webp
+imageAlt: "Understanding ebb and flow: tides, tide calendars and mudflat hiking on the North Sea"
 ---
 In the evening you spread your towel out on the water, the next morning the beach is suddenly hundreds of meters wider in front of you and the boats in the harbor are sitting askew in the mud. Anyone who goes on holiday on the North Sea for the first time will experience the tides as a small miracle. They determine when you can swim, when a trip to the mudflats is possible and when the ferry leaves for the island. This guide explains how ebb and flow arise, how to read a tide calendar and what you need to pay attention to so that the mudflats remain an experience and do not become a danger.
 

@@ -2,6 +2,8 @@
 slug: clean-tile-joints-make-gray-joints-bright-again-and-properly-care-for
 title: "Clean tile joints: make gray joints bright again and properly care for silicone"
 description: Whiten gray cement joints with baking soda paste, a joint brush and steam, properly care for silicone, detect mold and keep joints clean for longer with simple habits.
+image: /img/fliesenfugen-reinigen.webp
+imageAlt: "Clean tile joints: make gray joints bright again and properly care for silicone"
 ---
 Tiles themselves are quickly wiped off. What makes a bathroom or kitchen look old and unkempt are usually the joints. Over the years, light gray has turned into a mottled dark gray, black dots appear in the corners of the shower, and the joints on the kitchen floor have turned into dark lines between clean tiles. The reason: Joints are rough and often porous. Dirt, soap residue, grease and moisture get stuck where a wipe can hardly reach.
 

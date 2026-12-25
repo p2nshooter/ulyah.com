@@ -2,6 +2,8 @@
 slug: switching-electricity-supplier-step-by-step
 title: Switching electricity supplier step by step: what you need and what to avoid
 description: How to switch electricity retailer in Spain without cuts or surprises: the details you need, how long it takes, comparing offers, checking the contract and avoiding misleading sales.
+image: /img/cambiar-de-comercializadora-paso-a-paso.webp
+imageAlt: "Switching electricity supplier step by step: what you need and what to avoid"
 ---
 Switching electricity company in Spain is free, needs no building work or new meter and does not interrupt your supply. Even so, many households stay with the same retailer and the same offer for years, often paying more than they need to because a discount ended or the price rose on renewal. Others switch after a sales call without comparing and end up with a worse contract.
 

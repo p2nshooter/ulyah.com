@@ -2,6 +2,8 @@
 slug: condensing-boilers
 title: Condensing boilers: how they work, how much they save and when to replace yours
 description: How a condensing boiler works, how much gas it saves, how to set it up so that it really condenses, its compulsory servicing and when it is better to move to a heat pump.
+image: /img/caldera-de-condensacion.webp
+imageAlt: "Condensing boilers: how they work, how much they save and when to replace yours"
 ---
 In millions of Spanish homes, heating and hot water depend on a natural-gas boiler on the kitchen or utility-room wall. Since 2015, European ecodesign rules have in practice required new boilers installed in homes to be **condensing** boilers. If your boiler is more than fifteen years old, it is probably a conventional or low-NOx model and uses a good deal more gas than a modern one.
 

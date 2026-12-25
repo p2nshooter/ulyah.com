@@ -2,6 +2,8 @@
 slug: farewell-to-grandpa-heinz
 title: Farewell to Grandpa Heinz
 description: "When Grandpa Heinz dies, Jacob's mother doesn't know whether her son should go to the funeral. A sensitive story about how children grieve and how families say goodbye together."
+image: /img/abschied-von-opa-heinz.webp
+imageAlt: "Farewell to Grandpa Heinz"
 ---
 The call came on a Tuesday evening in November. Jakob, six years old, was already in bed when the phone rang. He heard his mother Birgit speak quietly, then no longer at all. Then he heard her crying.
 

@@ -2,6 +2,8 @@
 slug: wipe-floors-properly-tiles-laminate-parquet-vinyl-and-natural-stone
 title: "Wipe floors properly: tiles, laminate, parquet, vinyl and natural stone without streaks"
 description: "Which floor should be mopped and how: damp for laminate and parquet, no vinegar on natural stone, correct dosage to prevent streaks, flat mop or bucket and the best order."
+image: /img/boden-wischen.webp
+imageAlt: "Wipe floors properly: tiles, laminate, parquet, vinyl and natural stone without streaks"
 ---
 A freshly mopped floor that has gray streaks and sticky spots after it dries. A laminate that swells at the edges. A marble floor that has dull spots after cleaning. A surprising amount goes wrong when wiping, even though it looks so simple. The reason is almost always the same: too much water, too much cleaner or a product that doesn't suit the material.
 

@@ -2,6 +2,8 @@
 slug: understanding-windows-updates-what-they-are-why-they-are-important
 title: "Understanding Windows updates: What they are, why they are important and what helps with problems"
 description: "Security updates, feature updates, optional updates and drivers: This is how Windows Update works, how you schedule restarts and what you do if an update hangs or causes problems."
+image: /img/windows-updates-verstehen.webp
+imageAlt: "Understanding Windows updates: What they are, why they are important and what helps with problems"
 ---
 "Updates are being installed. Do not turn off the computer." This message often appears when you are in a hurry. It's no wonder that many people find Windows updates annoying and put them off for as long as possible. Updates are one of the most important protective measures for your computer. This guide explains what types of updates there are, how to set them up so they don't bother you, and what to do if an update hangs or causes problems.
 

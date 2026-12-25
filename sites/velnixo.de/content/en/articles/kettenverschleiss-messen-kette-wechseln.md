@@ -2,6 +2,8 @@
 slug: measuring-chain-wear-and-changing-your-bicycle-chain-the-right-time
 title: "Measuring chain wear and changing your bicycle chain: the right time saves money"
 description: How to measure the length of your bicycle chain, when it needs to be changed, how to find the right chain, how to shorten it correctly and how to mount it with a chain lock or rivet pin.
+image: /img/kettenverschleiss-messen-kette-wechseln.webp
+imageAlt: "Measuring chain wear and changing your bicycle chain: the right time saves money"
 ---
 Bicycle chains “lengthen” over time. That sounds strange, because of course the individual metal parts don't get any longer. What this means is that the joints between the bolts and sleeves wear out. This creates a tiny amount of play in each link, and this adds up to a measurable lengthening over the entire chain. An elongated chain no longer grips the teeth of the sprockets and chainrings cleanly and wears them unevenly.
 

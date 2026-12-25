@@ -2,6 +2,8 @@
 slug: clean-and-oil-the-bicycle-chain-this-means-it-runs-quietly-easily-and
 title: "Clean and oil the bicycle chain: This means it runs quietly, easily and for a long time"
 description: "Step by step: Clean the bicycle chain correctly, choose the right chain oil, apply sparingly and avoid typical mistakes, with maintenance intervals for summer, rain and winter."
+image: /img/fahrradkette-reinigen-und-oelen.webp
+imageAlt: "Clean and oil the bicycle chain: This means it runs quietly, easily and for a long time"
 ---
 The chain is the most stressed component of a bicycle. It transfers all your power to the rear wheel with every pedal revolution, runs over gears, bends hundreds of times per minute and is exposed to rain, dust and road salt. A well-maintained chain runs quietly, shifts precisely and lasts thousands of kilometers. A neglected chain squeaks, rusts, wears out quickly and takes the sprockets and chainrings with it.
 

@@ -2,6 +2,8 @@
 slug: visiting-volcanoes-in-latin-america-hikes-ascents-alert-levels-and
 title: "Visiting volcanoes in Latin America: hikes, ascents, alert levels and safety"
 description: Volcanoes to visit in Mexico, Central America and the Andes, how to check their activity, gases, altitude and climate, guided walks and technical ascents, Acatenango, hot springs and what to bring.
+image: /img/visitar-volcanes.webp
+imageAlt: "Visiting volcanoes in Latin America: hikes, ascents, alert levels and safety"
 ---
 Latin America is a land of volcanoes. From central Mexico to southern Chile, hundreds of cones, calderas and craters are part of the landscape, history and daily life. There are volcanoes that can be seen from the capitals, such as Popocatépetl from Mexico City or Pichincha from Quito, volcanoes that can be climbed in a morning, others that require high mountain technique and some that, at night, light up the sky with their explosions.
 

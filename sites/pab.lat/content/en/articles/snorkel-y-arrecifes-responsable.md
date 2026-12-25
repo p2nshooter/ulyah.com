@@ -2,6 +2,8 @@
 slug: responsible-snorkeling-in-latin-america-reefs-equipment-technique-and
 title: "Responsible snorkeling in Latin America: reefs, equipment, technique and how to care for coral"
 description: Where to snorkel in the Caribbean, the Pacific and the rivers of Brazil, what equipment to use, how to float without touching the coral, sunscreen, marine fauna, safety and how to choose a…
+image: /img/snorkel-y-arrecifes-responsable.webp
+imageAlt: "Responsible snorkeling in Latin America: reefs, equipment, technique and how to care for coral"
 ---
 Showing your face into the water for the first time on a reef is an experience that few forget. Suddenly a world of corals appears in the shape of a brain, a fan or a deer's horn, schools of colorful fish, a turtle that comes up to breathe or a stingray that glides over the sand. Latin America has some of the best places on the planet to experience it, from the great reef of the Mexican and Central American Caribbean to the Galapagos Islands, the San Andrés archipelago or the crystalline rivers of Brazil.
 

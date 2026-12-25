@@ -2,6 +2,8 @@
 slug: hotel-guesthouse-holiday-apartment-or-farm-the-right-accommodation
 title: Hotel, guesthouse, holiday apartment or farm? The right accommodation for your Germany holiday
 description: Hotel, guesthouse, holiday apartment, farm, camping or youth hostel? The honest comparison with costs, advantages and disadvantages and a checklist before booking.
+image: /img/hotel-pension-ferienwohnung.webp
+imageAlt: "Hotel, guesthouse, holiday apartment or farm? The right accommodation for your Germany holiday"
 ---
 The accommodation determines how a vacation feels. In the hotel you are looked after, in the holiday apartment you are free, on the farm you wake up to the crow of cocks and fresh milk, and at the campsite you sleep almost under the open sky. In Germany there is a large selection of all of these options, often in the same place. This guide honestly compares the most important types of accommodation and helps you find the right one for your trip.
 

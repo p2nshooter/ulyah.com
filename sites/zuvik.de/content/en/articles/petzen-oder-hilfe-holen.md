@@ -2,6 +2,8 @@
 slug: tell-or-get-help
 title: Tell or get help?
 description: Clara runs to mom with every little thing until something really dangerous happens. A story about the difference between petting and getting help.
+image: /img/petzen-oder-hilfe-holen.webp
+imageAlt: "Tell or get help?"
 ---
 "Mom! Theo took a cookie even though you said only after dinner!"
 

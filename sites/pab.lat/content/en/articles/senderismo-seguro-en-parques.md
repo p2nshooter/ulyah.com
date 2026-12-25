@@ -2,6 +2,8 @@
 slug: safe-hiking-in-latin-american-national-parks-planning-equipment-and
 title: "Safe hiking in Latin American national parks: planning, equipment and good practices"
 description: "How to choose and prepare a hike in parks in Latin America: registration, weather, water, clothing, times, orientation, fauna, storms, what to do if you get lost and how to leave no trace."
+image: /img/senderismo-seguro-en-parques.webp
+imageAlt: "Safe hiking in Latin American national parks: planning, equipment and good practices"
 ---
 Walking through a national park is one of the best ways to get to know Latin America. A trail can take you to a turquoise lagoon in the Cordillera Blanca, to the base of the granite towers of Patagonia, to a waterfall hidden in the jungle of Costa Rica, to a mist-covered wasteland in the Ecuadorian Andes or to a viewpoint over the Chapada Diamantina canyon. They are experiences that cannot be bought with a ticket: they are gained step by step.
 

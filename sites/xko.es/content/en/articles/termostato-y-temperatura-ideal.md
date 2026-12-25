@@ -2,6 +2,8 @@
 slug: thermostat-and-ideal-home-temperature
 title: The thermostat and the ideal temperature at home: what to set and how much each degree saves
 description: Which temperature to set in winter and summer, how much each degree saves, how to programme the thermostat and what smart thermostats really add.
+image: /img/termostato-y-temperatura-ideal.webp
+imageAlt: "The thermostat and the ideal temperature at home: what to set and how much each degree saves"
 ---
 The thermostat is the cheapest part of the heating system and, at the same time, the one with the most influence on what you pay. One degree's difference in the setting is hardly noticeable in comfort, but it shows on the bill over a winter. And a thermostat that is badly placed, badly programmed or untouched since it was installed may be heating the house when nobody is in or to temperatures nobody needs.
 

@@ -2,6 +2,8 @@
 slug: go-on-holiday-with-the-deutschlandticket-what-it-covers-and-where-the
 title: "Go on holiday with the Deutschlandticket: what it covers and where the borders are"
 description: Which trains, buses and trains the Deutschlandticket covers on holiday, where long-distance trains, island ferries and bicycles cost extra and how you can plan long regional train journeys in a…
+image: /img/deutschlandticket-im-urlaub.webp
+imageAlt: "Go on holiday with the Deutschlandticket: what it covers and where the borders are"
 ---
 The idea is tempting: a ticket for buses and trains throughout the country and you're off to the Baltic Sea, Lake Constance or the Spreewald. Many people have the Germany ticket in their pocket anyway for the way to work or university and wonder whether it is also enough for their vacation. The answer: often yes, but not everywhere. Anyone who knows the limits will experience a cheap and relaxed journey. Anyone who doesn't know them stands at the ferry pier and still has to buy a ticket, or they sit on the ICE and explain to the train attendant why they thought the ticket was also valid here. This guide explains the basic rules, shows you how to realistically plan long journeys on regional trains, and tells you which special cases you should check before traveling.
 

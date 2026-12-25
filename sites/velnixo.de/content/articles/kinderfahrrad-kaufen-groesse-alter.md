@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Deutscher Verkehrssicherheitsrat (DVR) | https://www.dvr.de/
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
+image: /img/kinderfahrrad-kaufen-groesse-alter.webp
+imageAlt: "Kinderfahrrad kaufen: Die richtige Größe, das richtige Gewicht, die richtige Ausstattung"
 ---
 Das erste eigene Fahrrad ist für Kinder ein großer Schritt in die Selbstständigkeit. Damit aus dem Schritt keine Enttäuschung wird, muss das Rad passen: Es muss leicht genug sein, damit das Kind es beherrscht, die richtige Größe haben, damit es sicher auf- und absteigen kann, und eine Ausstattung, die dem Alter und den Fähigkeiten entspricht.
 

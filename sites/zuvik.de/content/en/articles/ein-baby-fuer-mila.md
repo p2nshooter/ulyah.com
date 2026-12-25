@@ -2,6 +2,8 @@
 slug: a-baby-for-mila-rather-not
 title: A baby for Mila? Rather not!
 description: Mila wanted a sibling. Then there it is, screaming at night and getting all the attention. A story about jealousy, regression and the big sister ritual.
+image: /img/ein-baby-fuer-mila.webp
+imageAlt: "A baby for Mila? Rather not!"
 ---
 Mila had been looking forward to the baby for months. She had put her hand on her mother Nadine's round stomach and felt it kick. She had suggested names, “Unicorn” and “French Fries” and, after much thought, “Paula.” She had painted a picture for the baby's room and explained to her teddy that he would soon no longer be the youngest in the family.
 

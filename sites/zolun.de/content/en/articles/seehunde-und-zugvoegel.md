@@ -2,6 +2,8 @@
 slug: seals-cranes-and-migratory-birds-observe-animals-on-the-north-and
 title: "Seals, cranes and migratory birds: observe animals on the North and Baltic Seas"
 description: Where you see seals and gray seals, when brent geese and cranes roost on the coast, how seal trips and bird tours work and what to do if you find a howler.
+image: /img/seehunde-und-zugvoegel.webp
+imageAlt: "Seals, cranes and migratory birds: observe animals on the North and Baltic Seas"
 ---
 A dark head appears between the waves, two large eyes look curiously at the beach, then it disappears again. Anyone who sees a seal on the North Sea rarely forgets this moment. And anyone standing on the Bodden coast in October, when thousands of cranes fly trumpeting to their roosts at sunset, will experience one of the most impressive natural spectacles in Europe. The German coast is a wildlife watching paradise if you know when and where to look. This guide shows you the best opportunities and explains how to observe animals without disturbing them.
 

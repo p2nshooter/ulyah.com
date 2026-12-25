@@ -9,6 +9,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO) | https://www.miteco.gob.es/
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
+image: /img/tramites-y-legalizacion-del-autoconsumo.webp
+imageAlt: "Trámites para legalizar placas solares en casa: paso a paso y plazos"
 ---
 Instalar placas solares en una vivienda ya no exige los complejos trámites de hace una década. Desde 2019, la normativa ha simplificado mucho el proceso, sobre todo para instalaciones pequeñas. Aun así, siguen existiendo varios pasos administrativos, y un error o un retraso en cualquiera de ellos puede hacer que pasen meses hasta que veas la compensación de excedentes en tu factura.
 

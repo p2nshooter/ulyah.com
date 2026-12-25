@@ -2,6 +2,8 @@
 slug: plan-a-lake-constance-vacation-shores-islands-ships-and-three
 title: "Plan a Lake Constance vacation: shores, islands, ships and three countries on one lake"
 description: Lindau, Meersburg, Konstanz or Untersee? This way you can find the right location on Lake Constance, understand ships and car ferries and plan trips to Austria and Switzerland.
+image: /img/bodensee.webp
+imageAlt: "Plan a Lake Constance vacation: shores, islands, ships and three countries on one lake"
 ---
 Anyone planning a holiday on Lake Constance for the first time will be amazed at the choice: dozens of shore towns, three islands, ships in all directions and three countries around a single lake. Everything looks equally beautiful in the brochure. Once you're there, you quickly notice that an evening in the old town of Konstanz feels completely different than a week in a village on the Höri. This guide sorts out the lake for you: which shores have which character, what distinguishes the islands of Lindau, Mainau and Reichenau, how ships and car ferries work and what you should pack for a detour to Austria and Switzerland.
 

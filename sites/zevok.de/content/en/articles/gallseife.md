@@ -2,6 +2,8 @@
 slug: use-gall-soap-correctly-pre-treat-stains-without-damaging-fabrics
 title: "Use gall soap correctly: Pre-treat stains without damaging fabrics"
 description: What gall soap is, what stains it helps with, how to use it step by step and when wool, silk, leather or sensitive colors need something else.
+image: /img/gallseife.webp
+imageAlt: "Use gall soap correctly: Pre-treat stains without damaging fabrics"
 ---
 Gall soap is one of the home remedies that many people swear by. The inconspicuous bar of soap lies next to the washing machine and is always used when a stain doesn't disappear on its own: a splash of grease on the shirt, a gray edge on the collar, grass stains on the children's trousers. In many cases, gall soap actually helps surprisingly well. But it is not a remedy for every stain and every material.
 

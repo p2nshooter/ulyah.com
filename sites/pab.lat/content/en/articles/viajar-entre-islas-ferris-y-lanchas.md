@@ -2,6 +2,8 @@
 slug: travel-between-islands-in-latin-america-ferries-boats-and-boats-safely
 title: "Travel between islands in Latin America: ferries, boats and boats safely"
 description: "How to move on ferries, catamarans, motorboats and river boats through the Caribbean, the Pacific, the lakes and the Amazon: choose an operator, life jackets, weather, motion sickness, where to…"
+image: /img/viajar-entre-islas-ferris-y-lanchas.webp
+imageAlt: "Travel between islands in Latin America: ferries, boats and boats safely"
 ---
 Many of the most memorable experiences of a trip to Latin America begin on a dock. A ferry to Isla Mujeres or Cozumel, a boat that jumps over the waves on the way to the Rosario Islands, a sailboat between the islands of Guna Yala, a boat for several days through the Chilean fjords, a boat with hammocks through the Amazon or a boat that crosses Lake Titicaca to the floating islands of the aurochs. The sea, rivers and lakes are paths as important as roads.
 

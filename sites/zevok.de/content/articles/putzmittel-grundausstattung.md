@@ -10,6 +10,8 @@ sources:
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
   - Umweltbundesamt: Umweltbewusst reinigen – nachhaltig und hygienisch (PDF) | https://www.umweltbundesamt.de/system/files/medien/publikation/long/4162.pdf
   - Verbraucherzentrale: Putzmittel und Chemikalien im Haushalt – Gefahrenzeichen und UFI-Codes | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/putzmittel-und-chemikalien-im-haushalt-gefahrenzeichen-und-uficodes-7527
+image: /img/putzmittel-grundausstattung.webp
+imageAlt: "Putzmittel-Grundausstattung: Wenige Reiniger und gutes Werkzeug reichen"
 ---
 Unter der Spüle stehen ein Badreiniger, ein Küchenspray, ein Fettlöser, ein Edelstahlpflegemittel, ein Glasreiniger, zwei angebrochene Kalkentferner und ein Duftreiniger, den jemand im Angebot mitgenommen hat. Trotzdem fehlt beim Putzen der Dusche der Abzieher, der Schwamm ist seit Wochen grau, und das einzige Mikrofasertuch hinterlässt Schlieren. So sieht es in vielen Haushalten aus: Es wird viel Mittel gekauft und wenig in gutes Werkzeug investiert.
 

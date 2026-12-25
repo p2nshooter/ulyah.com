@@ -2,6 +2,8 @@
 slug: middle-rhine-castles-loreley-and-wine-towns-between-rudesheim-and
 title: "Middle Rhine: Castles, Loreley and wine towns between Rüdesheim and Koblenz"
 description: "The Middle Rhine Valley World Heritage Site: boat trip past the Loreley, Marksburg and Pfalzgrafenstein, wine towns, Rheinsteig, ferries instead of bridges and tips on accommodation."
+image: /img/mittelrhein.webp
+imageAlt: "Middle Rhine: Castles, Loreley and wine towns between Rüdesheim and Koblenz"
 ---
 Hardly any other river landscape in Germany is as famous as the Middle Rhine Valley. The Rhine has dug deep into the slate mountains over around 65 kilometers between Bingen and Rüdesheim in the south and Koblenz in the north. Steep vineyards, cliffs, small half-timbered towns on the banks and a castle on almost every hill: this backdrop has thrilled poets, painters and travelers since the Romantic era and is now a UNESCO World Heritage Site. This guide will help you understand the valley and plan your trip, whether by boat, bike, on foot or by train.
 

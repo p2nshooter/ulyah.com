@@ -2,6 +2,8 @@
 slug: how-much-does-a-good-bike-cost-price-ranges-savings-tips-and-hidden
 title: How much does a good bike cost? Price ranges, savings tips and hidden costs
 description: "How much money you should budget for a good everyday bike, trekking bike or pedelec, where it's worth saving, where it's not, and which follow-up costs are often forgotten."
+image: /img/fahrrad-budget-was-ein-gutes-rad-kostet.webp
+imageAlt: "How much does a good bike cost? Price ranges, savings tips and hidden costs"
 ---
 “How much do I have to spend on a good bike?” is one of the most common questions in the bike shop, and the most honest answer is: it depends on what you need it for. Nevertheless, there are clear price ranges in which one can expect certain quality, and some limits under which a bike becomes more trouble than joy in everyday life.
 

@@ -9,6 +9,8 @@ sources:
   - Polizeiliche Kriminalprävention der Länder und des Bundes | https://www.polizei-beratung.de/
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/fahrrad-diebstahlschutz-schloss.webp
+imageAlt: "Fahrrad gegen Diebstahl sichern: Schlösser, Abschließen, Codierung und Versicherung"
 ---
 In Deutschland werden jedes Jahr rund eine Viertelmillion Fahrraddiebstähle angezeigt, und nur etwa jeder zehnte Fall wird aufgeklärt. Die Dunkelziffer ist hoch, denn viele Diebstähle werden gar nicht gemeldet. Besonders begehrt sind hochwertige Räder und Pedelecs, die sich gut weiterverkaufen lassen. Einen hundertprozentigen Schutz gibt es nicht, aber du kannst es Dieben so schwer machen, dass sie lieber weiterziehen.
 

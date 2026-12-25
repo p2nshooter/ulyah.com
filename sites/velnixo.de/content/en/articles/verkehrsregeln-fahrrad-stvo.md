@@ -2,6 +2,8 @@
 slug: traffic-rules-for-cyclists-the-most-important-stvo-rules-explained-in
 title: "Traffic rules for cyclists: The most important StVO rules explained in an understandable way"
 description: "Cycle path or road, driving next to each other, traffic lights, one-way streets, cycle streets, overtaking distance, cell phone and alcohol: the rules of the StVO for cyclists in Germany,…"
+image: /img/verkehrsregeln-fahrrad-stvo.webp
+imageAlt: "Traffic rules for cyclists: The most important StVO rules explained in an understandable way"
 ---
 Anyone who rides a bicycle is a full-fledged road user. This means rights, such as having sufficient distance when overtaking, but also responsibilities. Many rules for cyclists are in the Road Traffic Regulations (StVO), some in the Road Traffic Licensing Regulations (StVZO), which regulate lighting, for example. A lot has changed since the major amendment to the StVO in 2020: There are bicycle zones, a green arrow just for cyclists and fixed overtaking distances.
 

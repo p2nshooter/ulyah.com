@@ -2,6 +2,8 @@
 slug: account-hacked-what-you-need-to-do-immediately-to-save-email-social
 title: "Account Hacked: What You Need to Do Immediately to Save Email, Social Media and Money"
 description: "Stranger logins, spam emails sent, changed password? The emergency instructions: get your account back, change passwords, log out devices, warn contacts, inform the bank and file a report."
+image: /img/gehackt-was-tun.webp
+imageAlt: "Account Hacked: What You Need to Do Immediately to Save Email, Social Media and Money"
 ---
 Friends ask why you sent them strange links. There are confirmations in your inbox for orders that you never placed. Or you suddenly can't log in because someone changed your password. A hacked account is a shock, and the first reaction is often helplessness. Every minute now counts, because whoever has taken over your account will usually quickly try to exploit it further. These instructions take you step by step through the most important measures: first the emergency brake, then the clean-up and finally the precautions so that it doesn't happen again.
 

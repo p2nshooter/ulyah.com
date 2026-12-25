@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/kettenschaltung-oder-nabenschaltung.webp
+imageAlt: "Kettenschaltung oder Nabenschaltung? Vor- und Nachteile im Alltag ehrlich verglichen"
 ---
 Die Schaltung entscheidet maßgeblich darüber, wie sich ein Fahrrad fährt, wie viel Pflege es braucht und wie lange die Teile halten. Im Alltag gibt es zwei grundlegende Systeme: die Kettenschaltung, bei der die Kette außen über mehrere Zahnkränze springt, und die Nabenschaltung, bei der die Gänge im Inneren der Hinterradnabe sitzen. Dazu kommen Sonderformen wie Getriebeschaltungen im Tretlager und stufenlose Naben.
 

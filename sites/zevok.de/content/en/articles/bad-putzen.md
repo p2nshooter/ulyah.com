@@ -2,6 +2,8 @@
 slug: cleaning-the-bathroom-the-right-order-for-a-thoroughly-clean-bathroom
 title: "Cleaning the bathroom: The right order for a thoroughly clean bathroom"
 description: "Clean the bathroom in the right order: from the mirror to the sink and shower to the toilet and floor, using appropriate tools, daily steps and a weekly and monthly list."
+image: /img/bad-putzen.webp
+imageAlt: "Cleaning the bathroom: The right order for a thoroughly clean bathroom"
 ---
 The bathroom is the room where you scrub the most and still often feel like you never get done. As soon as the sink is clean, glass cleaner drips into it while cleaning the mirror. The floor is mopped and then hair and foam falls on it while cleaning the shower. And anyone who first wipes the toilet and then the toothbrush cup with the same cloth spreads germs instead of removing them.
 

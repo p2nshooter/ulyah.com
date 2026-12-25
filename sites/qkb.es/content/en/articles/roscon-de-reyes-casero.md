@@ -2,6 +2,8 @@
 slug: homemade-roscon-de-reyes-recipe-with-preferment-orange-blossom-water
 title: "Homemade Roscón de Reyes: recipe with preferment, orange blossom water and tender dough for days"
 description: "Homemade Roscón de Reyes with preferment and orange blossom water: kneading, forming the bagel, decorating, baking, cream filling and sure surprises."
+image: /img/roscon-de-reyes-casero.webp
+imageAlt: "Homemade Roscón de Reyes: recipe with preferment, orange blossom water and tender dough for days"
 ---
 The Three Kings roscón is the sweet that closes the Christmas festivities in Spain. It is eaten on January 6, the day of the Epiphany, at family breakfasts and snacks, and hides two surprises inside: a figurine, which brings luck to whoever finds it, and a dried bean, which forces whoever it is his turn to pay for the following year's roscón. Its crown shape is reminiscent of the Three Wise Men, and the colored candied fruits represent precious stones.
 

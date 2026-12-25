@@ -9,6 +9,8 @@ sources:
   - Verbraucherzentrale: Umweltfreundliche Putzmittel – vier Mittel reichen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
   - Verbraucherzentrale: Putzmittel und Chemikalien im Haushalt – Gefahrenzeichen und UFI-Codes | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/putzmittel-und-chemikalien-im-haushalt-gefahrenzeichen-und-uficodes-7527
+image: /img/ceranfeld-reinigen.webp
+imageAlt: "Ceranfeld, Induktionskochfeld und Gasherd reinigen: Eingebranntes, Kalk und Zucker richtig entfernen"
 ---
 Übergekochte Milch, Tomatensoße, die beim Rühren spritzt, eingebrannte Ränder um die Kochzone und milchige Schleier, die nach dem Abwischen bleiben: Das Kochfeld ist die Fläche in der Küche, die am schnellsten schmutzig wird. Gleichzeitig ist sie empfindlicher, als viele denken. Ein falscher Schwamm oder ein scharfes Mittel hinterlässt auf der glatten Glaskeramik Kratzer, die nie wieder verschwinden, und manche Verschmutzungen können die Oberfläche sogar dauerhaft beschädigen, wenn man sie zu lange liegen lässt.
 

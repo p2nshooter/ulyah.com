@@ -2,6 +2,8 @@
 slug: solar-panel-maintenance
 title: Solar panel maintenance: cleaning, check-ups and common faults
 description: What maintenance a home solar installation needs, how often to clean the panels, how to spot a drop in output, typical inverter faults and what the guarantees cover.
+image: /img/mantenimiento-de-placas-solares.webp
+imageAlt: "Solar panel maintenance: cleaning, check-ups and common faults"
 ---
 One of the advantages of solar panels is that they need very little maintenance: they have no moving parts, use no fuel and can run for decades. But "little maintenance" does not mean "none". Dirt, new shading, a loose connection or an inverter that switches off can cut output for months without anyone noticing, and every kilowatt-hour lost is a saving that never reaches the bill.
 

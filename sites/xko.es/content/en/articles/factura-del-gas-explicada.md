@@ -2,6 +2,8 @@
 slug: gas-bill-explained
 title: The gas bill explained: fixed charge, consumption, the regulated TUR and how to pay less
 description: How to read a natural-gas bill in Spain, what the fixed and variable terms are, how cubic metres become kWh, when the regulated TUR tariff suits you and which measures really cut the cost.
+image: /img/factura-del-gas-explicada.webp
+imageAlt: "The gas bill explained: fixed charge, consumption, the regulated TUR and how to pay less"
 ---
 In many Spanish homes, natural gas heats the water, runs the heating and sometimes the hob. Its bill is like the electricity bill in some respects, such as having a fixed part and a variable part, but it has its own peculiarities: consumption is measured in cubic metres and billed in kilowatt-hours, there is a regulated tariff called the TUR with several bands, and inspections of the installation have their own rules.
 

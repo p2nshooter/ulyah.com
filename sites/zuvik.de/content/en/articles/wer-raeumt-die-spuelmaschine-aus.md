@@ -2,6 +2,8 @@
 slug: who-unloads-the-dishwasher
 title: Who unloads the dishwasher?
 description: Anke feels like she does everything around the house alone. Then she puts a list on the table that silences everyone. About invisible work, fair division of tasks and failed spaghetti.
+image: /img/wer-raeumt-die-spuelmaschine-aus.webp
+imageAlt: "Who unloads the dishwasher?"
 ---
 The dishwasher beeped three times. The program was ready. Anke heard it from the bathroom where she was changing the towels, and she knew that no one else in the apartment had heard it. Or that everyone had heard it and decided it was none of their business.
 

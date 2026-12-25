@@ -2,6 +2,8 @@
 slug: clean-the-toilet-and-remove-urine-scale-thoroughly-hygienically-and
 title: "Clean the toilet and remove urine scale: thoroughly, hygienically and gently"
 description: Clean the toilet thoroughly, loosen urine scale and limescale with acid and patience, care for the flush rim, cistern and toilet brush and prevent new deposits.
+image: /img/toilette-reinigen-urinstein.webp
+imageAlt: "Clean the toilet and remove urine scale: thoroughly, hygienically and gently"
 ---
 The toilet is one of those places you like to do quickly. A squirt of cleaner, once with the brush, rinse, done. That's enough for everyday life, but not long-term. Deposits form under the rim of the sink, a yellowish-brown ring appears at the water line, and at some point there is a smell even though cleaning is done regularly. The reason is almost always **urine stone**: a hard, rough deposit to which bacteria and odors adhere particularly well.
 

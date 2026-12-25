@@ -2,6 +2,8 @@
 slug: homemade-yogurt-without-a-yogurt-maker-method-temperatures-and-tricks
 title: "Homemade yogurt without a yogurt maker: method, temperatures and tricks to make it firm"
 description: "How to make natural yogurt at home without a yogurt maker, with an oven, thermos or portable refrigerator: what milk to use, at what temperature to incubate, for how long, how to make it Greek and…"
+image: /img/yogur-casero-sin-yogurtera.webp
+imageAlt: "Homemade yogurt without a yogurt maker: method, temperatures and tricks to make it firm"
 ---
 Yogurt is probably the easiest fermented product to make at home and, at the same time, one of the most appreciated for precision. No machine is needed: with a pot, a thermometer, some jars and a warm place, you can get a creamy natural yogurt, without additives and for a fraction of what it costs in the supermarket. The key is two temperatures and an incubation time that you control.
 

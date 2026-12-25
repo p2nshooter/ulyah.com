@@ -2,6 +2,8 @@
 slug: curd-soap-and-soft-soap-differences-use-in-the-household-and
 title: "Curd soap and soft soap: differences, use in the household and limitations"
 description: Differentiate between curd soap and soft soap, care for floors and laundry properly, understand lime soap for hard water and know when soap is not the best choice.
+image: /img/kernseife-schmierseife.webp
+imageAlt: "Curd soap and soft soap: differences, use in the household and limitations"
 ---
 Soap is one of the oldest cleaning products ever. Long before there were liquid detergents, bathroom cleaners and spray bottles, people washed with curd soap and wiped with soft soap. Both are now back in many households because they are simple, cheap and free of unnecessary additives. But they also have properties that you should be aware of, because soap behaves differently than modern cleaners, especially with hard water.
 

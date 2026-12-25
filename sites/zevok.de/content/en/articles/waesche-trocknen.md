@@ -2,6 +2,8 @@
 slug: dry-laundry-line-drying-rack-or-dryer-without-mold-creases-or
 title: "Dry laundry: line, drying rack or dryer – without mold, creases or mustiness"
 description: "Dry laundry quickly, with few wrinkles and without odor: hang it up correctly, air the apartment without the risk of mold, understand dryer symbols and protect wool and down."
+image: /img/waesche-trocknen.webp
+imageAlt: "Dry laundry: line, drying rack or dryer – without mold, creases or mustiness"
 ---
 The laundry is clean, but then it stays on the rack in the bedroom for two days, smells musty, is full of wrinkles or has become a size smaller in the dryer. Drying determines how long clothes stay beautiful and whether they smell fresh. At the same time, it is one of the largest sources of moisture in the home: a machine load of laundry releases more than a liter of water into the room air when drying.
 

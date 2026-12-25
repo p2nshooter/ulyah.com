@@ -9,6 +9,8 @@ sources:
   - Forum Waschen: Behandlung von Obstflecken auf Kleidungsstücken | https://forum-waschen.de/tipps-zur-behandlung-von-obstflecken-auf-kleidungsstuecken/
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
   - Verbraucherzentrale: Putzmittel und Chemikalien im Haushalt – Gefahrenzeichen und UFI-Codes | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/putzmittel-und-chemikalien-im-haushalt-gefahrenzeichen-und-uficodes-7527
+image: /img/flecken-teppich-polster.webp
+imageAlt: "Flecken auf Teppich, Sofa und Matratze entfernen: tupfen, wenig Wasser, gut trocknen"
 ---
 Ein Glas Rotwein auf dem hellen Teppich, Kakao auf dem Sofa, ein Malheur des Hundes im Flur, ein Kind, das nachts krank wird: Flecken auf Teppichen, Polstermöbeln und Matratzen sind besonders ärgerlich, weil man diese Dinge nicht einfach in die Waschmaschine stecken kann. Viele Menschen greifen dann zu viel Wasser und kräftigem Schrubben. Das Ergebnis sind oft größere Flecken, helle Ränder, durchnässte Polster und Gerüche, die nicht mehr verschwinden.
 

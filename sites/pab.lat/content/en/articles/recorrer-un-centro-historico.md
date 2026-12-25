@@ -2,6 +2,8 @@
 slug: how-to-tour-a-historic-center-in-latin-america-without-rushing-and
 title: How to tour a historic center in Latin America without rushing and with your eyes open
 description: "How to visit a colonial historic center: where to start, what time to leave, how to read squares, churches and balconies, guides and museums, footwear, height, warmth and respect for your neighbors."
+image: /img/recorrer-un-centro-historico.webp
+imageAlt: "How to tour a historic center in Latin America without rushing and with your eyes open"
 ---
 Many of the most visited cities in Latin America have at their heart a historic center protected as a World Heritage Site: Quito, Cusco, Cartagena, Antigua Guatemala, Oaxaca, Puebla, Guanajuato, Salvador de Bahía, Ouro Preto, Colonia del Sacramento, Valparaíso, Old Havana or the Colonial City of Santo Domingo, among many others. They are neighborhoods where each street has centuries of history, but also places where people live and work every day.
 

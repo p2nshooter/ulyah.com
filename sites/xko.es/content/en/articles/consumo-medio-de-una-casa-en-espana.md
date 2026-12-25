@@ -2,6 +2,8 @@
 slug: average-electricity-use-of-a-home-in-spain
 title: Average electricity use of a home in Spain: figures by type of household
 description: How many kWh a Spanish household uses a year by number of people, type of home and heating, where the electricity goes and how to tell whether your consumption is high or normal.
+image: /img/consumo-medio-de-una-casa-en-espana.webp
+imageAlt: "Average electricity use of a home in Spain: figures by type of household"
 ---
 "Do I use a lot of electricity, or is this normal?" It is one of the most common questions when a high bill arrives. To answer it you need a reference: how many kilowatt-hours a year a household like yours uses. This guide brings together indicative figures for electricity consumption in Spain by household size, type of home and heating system, explains where a home's electricity goes, and helps you tell whether your consumption is reasonable and where to start cutting it.
 

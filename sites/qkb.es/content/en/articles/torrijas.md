@@ -2,6 +2,8 @@
 slug: homemade-easter-torrijas-bread-infused-milk-fried-and-baked-versions
 title: "Homemade Easter torrijas: bread, infused milk, fried and baked versions"
 description: "Holy Week French toast: what bread to use, infused milk, soaking, frying at the right temperature and finishing with sugar and cinnamon, syrup or honey."
+image: /img/torrijas.webp
+imageAlt: "Homemade Easter torrijas: bread, infused milk, fried and baked versions"
 ---
 Torrijas are the sweet of Spanish Holy Week. They were born as a way to take advantage of stale bread, in times when nothing was thrown away, and they have become a small seasonal luxury: slices of bread soaked in milk flavored with cinnamon and lemon, dipped in egg, fried in olive oil and covered in sugar and cinnamon or dipped in syrup or honey.
 

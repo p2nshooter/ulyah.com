@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
+image: /img/caldera-de-condensacion.webp
+imageAlt: "Caldera de condensación: cómo funciona, cuánto ahorra y cuándo cambiar la tuya"
 ---
 En millones de hogares españoles, la calefacción y el agua caliente dependen de una caldera de gas natural colgada en la cocina o en la galería. Desde 2015, la normativa europea de ecodiseño obliga a que las calderas nuevas que se instalan en viviendas sean, en la práctica, de **condensación**. Si tu caldera tiene más de quince años, es probable que sea convencional o de bajo NOx y que consuma bastante más gas que una moderna.
 

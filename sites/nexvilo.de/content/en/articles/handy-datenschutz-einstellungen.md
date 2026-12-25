@@ -2,6 +2,8 @@
 slug: data-protection-on-your-cell-phone-the-most-important-settings-for
 title: "Data protection on your cell phone: The most important settings for Android and iPhone"
 description: Which apps see your location, photos and microphone? How to check app permissions, stop tracking and advertising IDs, and protect your data on Android and iPhone.
+image: /img/handy-datenschutz-einstellungen.webp
+imageAlt: "Data protection on your cell phone: The most important settings for Android and iPhone"
 ---
 Your smartphone knows more about you than most people in your life: where you live and work, who you write to, what photos you take, when you sleep and what you are interested in. Many apps want to get this information, often for good reasons, but sometimes just to sell advertising. The good news: Android and iOS now give you very precise tools to control who sees what. This guide will show you which settings make the biggest difference and how to do them in half an hour.
 

@@ -2,6 +2,8 @@
 slug: dust-and-vacuum-properly-less-dust-less-allergens-more-peace-and-quiet
 title: "Dust and vacuum properly: less dust, less allergens, more peace and quiet"
 description: Where house dust comes from, why a damp microfiber cloth is better than a feather duster, how you can gently dust electronics and wood and permanently reduce dust.
+image: /img/staub-wischen.webp
+imageAlt: "Dust and vacuum properly: less dust, less allergens, more peace and quiet"
 ---
 As soon as a shelf is dusted, there is another layer of gray on it. Dust is a constant companion in every home, and it can never be completely gotten rid of. But how much of it goes around depends a lot on how you clean. A feather duster often just stirs up dust so that it settles somewhere else an hour later. A damp cloth and a good vacuum cleaner, on the other hand, will really pick it up.
 

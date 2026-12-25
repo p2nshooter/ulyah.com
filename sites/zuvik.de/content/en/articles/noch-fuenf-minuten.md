@@ -2,6 +2,8 @@
 slug: five-more-minutes-transitions-without-tears
 title: Five more minutes! Transitions without tears
 description: "From the playground to home, from the game to dinner, from the tablet to bed: every change was a drama for little Mira. A story about transitions, hourglasses and the last time trick."
+image: /img/noch-fuenf-minuten.webp
+imageAlt: "Five more minutes! Transitions without tears"
 ---
 “Mira, we’re leaving now!”
 

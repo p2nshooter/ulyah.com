@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Deutscher Wetterdienst (DWD) | https://www.dwd.de/
+image: /img/regenkleidung-fahrrad-trocken-ankommen.webp
+imageAlt: "Regenkleidung fürs Fahrrad: Jacke, Hose, Cape und Überschuhe richtig wählen"
 ---
 Wer das Fahrrad im Alltag nutzt, wird früher oder später nass. In Deutschland regnet es an vielen Tagen im Jahr, und wer bei jedem Schauer auf Bus oder Auto umsteigt, fährt im Herbst kaum noch Rad. Mit der richtigen Regenkleidung ist Regen aber nur ein kleines Hindernis. Gute Ausrüstung hält dich trocken, ohne dass du darunter im eigenen Schweiß badest, und sie lässt sich schnell an- und ausziehen.
 

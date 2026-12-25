@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Comisión Nacional de los Mercados y la Competencia (CNMC) | https://www.cnmc.es/
   - Boletín Oficial del Estado (BOE) | https://www.boe.es/
+image: /img/impuestos-de-la-factura-de-la-luz.webp
+imageAlt: "Impuestos de la factura de la luz: IVA, impuesto eléctrico y alquiler del contador"
 ---
 Cuando se mira el total de una factura de la luz, es fácil olvidar que una parte importante no corresponde ni a la potencia ni a la energía consumida, sino a impuestos y conceptos regulados. En un hogar típico, estos conceptos suman más de una cuarta parte del importe final. Entender cómo se calculan ayuda a interpretar la factura, a comparar ofertas con honestidad y a no caer en anuncios que muestran precios "sin impuestos" como si fueran el coste real.
 

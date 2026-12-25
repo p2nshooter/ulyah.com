@@ -2,6 +2,8 @@
 slug: remove-blood-stains-fresh-and-dried-from-clothing-bed-linen-mattress
 title: "Remove blood stains: fresh and dried, from clothing, bed linen, mattress and carpet"
 description: Blood is a protein stain and needs cold water. This is how you remove fresh and old blood stains from cotton, wool, silk, mattresses and upholstery without permanently fixing the stain with heat.
+image: /img/blutflecken-entfernen.webp
+imageAlt: "Remove blood stains: fresh and dried, from clothing, bed linen, mattress and carpet"
 ---
 A cut on your finger while chopping vegetables, a bruised knee, a nosebleed at night or a period that comes earlier than expected: blood stains end up on clothing, bed linen and mattresses more often than you think. The good news is that fresh blood can usually be completely removed. The bad news: A single mistake in the first minute, namely hot water, can permanently burn the stain into the fiber.
 

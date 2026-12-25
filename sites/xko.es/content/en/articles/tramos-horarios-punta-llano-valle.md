@@ -2,6 +2,8 @@
 slug: time-of-use-periods-peak-mid-peak-off-peak
 title: Electricity time-of-use periods: peak, mid-peak and off-peak explained with examples
 description: Which hours are peak, mid-peak and off-peak on Spain's 2.0TD domestic tariff, how they affect power and energy, and which loads are worth shifting to pay less without losing comfort.
+image: /img/tramos-horarios-punta-llano-valle.webp
+imageAlt: "Electricity time-of-use periods: peak, mid-peak and off-peak explained with examples"
 ---
 Since June 2021, domestic electricity bills in Spain have been governed by the 2.0TD access tariff, which divides the day into periods with different prices. Even if you have a fixed-price offer, the network tolls your retailer pays follow that structure, and on the regulated market or on time-of-use offers the price difference between hours shows clearly on the bill.
 

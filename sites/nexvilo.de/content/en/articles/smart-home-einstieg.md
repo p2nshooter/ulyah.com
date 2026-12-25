@@ -2,6 +2,8 @@
 slug: smart-home-for-beginners-where-to-start-how-much-it-costs-and-what
 title: "Smart Home for beginners: Where to start, how much it costs and what mistakes to avoid"
 description: "The quiet introduction to the networked home: useful first devices, radio standards, app or control center, data protection, costs and step-by-step planning that suits rent and home ownership."
+image: /img/smart-home-einstieg.webp
+imageAlt: "Smart Home for beginners: Where to start, how much it costs and what mistakes to avoid"
 ---
 The lights come on when you get home, the heater warms up the bathroom before you get up, and a message on your cell phone says that the washing machine is ready. A smart home sounds like comfort and energy saving, but also about expensive technology, complicated apps and the worry that a corporation is listening in in the living room. The truth lies in between. A connected home can really help in everyday life if you build it up gradually and with a plan. This guide will show you what makes sense to start with, what technology is behind it, how much it costs and what typical mistakes you should avoid.
 

@@ -2,6 +2,8 @@
 slug: securing-wifi-and-routers-the-ten-most-important-settings-for-your
 title: "Securing WiFi and routers: The ten most important settings for your home network"
 description: "How to protect your home network: Change router password, activate WPA3, set up guest WiFi, turn on updates, check WPS and remote access and see which devices are connected."
+image: /img/wlan-router-absichern.webp
+imageAlt: "Securing WiFi and routers: The ten most important settings for your home network"
 ---
 The router is the front door of your digital home. All connections to the Internet are made via it: from smartphones, laptops, televisions, games consoles and smart devices such as light bulbs, cameras or robot vacuum cleaners. If the router is set to be insecure, strangers can use your Internet, monitor your data traffic or attack devices on your network. Most routers today are much better protected from the factory than before, but you should still check a few settings. This guide shows you the ten most important ones, with examples of the devices common in Germany such as the FRITZ!Box, the Speedport routers from Telekom and the routers from the cable providers.
 

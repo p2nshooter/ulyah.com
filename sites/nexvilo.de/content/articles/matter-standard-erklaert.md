@@ -4,6 +4,8 @@ description: "Was Matter und Thread sind, warum Apple, Google, Amazon und Samsun
 category: smart-home
 date: 2026-10-27
 order: 2
+image: /img/matter-standard-erklaert.webp
+imageAlt: "Matter und Thread einfach erklärt: Der gemeinsame Standard fürs Smart Home"
 ---
 Wer in den letzten Jahren smarte Geräte gekauft hat, kennt das Problem: Die Lampe funktioniert nur mit Alexa, das Thermostat nur mit Google, die Steckdose braucht eine eigene App, und der Bewegungsmelder spricht mit keinem davon. Jeder Hersteller hatte seine eigene Welt. Genau das soll **Matter** ändern. Der Standard wurde von den größten Technikunternehmen gemeinsam entwickelt und soll dafür sorgen, dass smarte Geräte unabhängig von der Marke zusammenarbeiten. Diese Anleitung erklärt, was hinter Matter und dem Funkstandard Thread steckt, was du für den Einstieg brauchst und worauf du beim Kauf achten solltest.
 

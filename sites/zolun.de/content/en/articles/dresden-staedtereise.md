@@ -2,6 +2,8 @@
 slug: dresden-as-a-city-trip-old-town-new-town-elbe-and-excursions-to-saxon
 title: "Dresden as a city trip: old town, new town, Elbe and excursions to Saxon Switzerland"
 description: "Dresden for first-time visitors: Frauenkirche, Zwinger, Green Vault, the colorful Neustadt, paddle steamers on the Elbe, trips to the Bastei and a plan for two to three days."
+image: /img/dresden-staedtereise.webp
+imageAlt: "Dresden as a city trip: old town, new town, Elbe and excursions to Saxon Switzerland"
 ---
 Dresden is a city of great contrasts. On one side of the Elbe there is a baroque old town that was rebuilt over decades after the destruction in the Second World War, with domes, towers and palaces that glow in the warm light in the evenings. On the other side is the Neustadt with its backyards, bars, street art and one of the liveliest trendy districts in eastern Germany. In between, the Elbe flows through wide meadows where historic paddle steamers sail. And half an hour away, Saxon Switzerland begins, one of the most impressive rocky landscapes in Europe. This guide will help you combine all of this in two to three days.
 

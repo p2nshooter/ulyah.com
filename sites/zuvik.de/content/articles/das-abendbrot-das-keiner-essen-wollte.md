@@ -3,6 +3,8 @@ title: "Das Abendbrot, das keiner essen wollte"
 description: Ayşe kocht jeden Abend, und jeden Abend schieben zwei Kinder den Teller weg. Über wählerische Esser, Machtkämpfe am Tisch und den Abend, an dem die Kinder selbst kochen.
 category: morgens-und-abends
 date: 2026-10-05
+image: /img/das-abendbrot-das-keiner-essen-wollte.webp
+imageAlt: "Das Abendbrot, das keiner essen wollte"
 ---
 „Was ist das Grüne da drin?“
 

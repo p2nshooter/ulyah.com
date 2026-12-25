@@ -9,6 +9,8 @@ sources:
   - Straßenverkehrs-Ordnung (StVO), gesetze-im-internet.de | https://www.gesetze-im-internet.de/stvo_2013/
   - Deutscher Verkehrssicherheitsrat (DVR) | https://www.dvr.de/
   - Deutscher Wetterdienst (DWD) | https://www.dwd.de/
+image: /img/radfahren-im-winter-schnee-eis.webp
+imageAlt: "Radfahren im Winter: sicher bei Kälte, Schnee und Glätte"
 ---
 Viele Fahrräder verschwinden im November im Keller und kommen erst im März wieder heraus. Dabei ist Radfahren im Winter oft besser als sein Ruf: Die Wege sind leerer, die Luft ist klar, und wer sich bewegt, friert weniger als an der Bushaltestelle. In vielen Städten werden wichtige Radwege inzwischen auch im Winter geräumt. Trotzdem stellt die kalte Jahreszeit besondere Anforderungen an Fahrer, Rad und Fahrtechnik.
 

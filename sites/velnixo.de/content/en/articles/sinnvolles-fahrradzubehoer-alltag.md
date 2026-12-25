@@ -2,6 +2,8 @@
 slug: useful-bicycle-accessories-what-really-helps-in-everyday-life-and
 title: "Useful bicycle accessories: What really helps in everyday life and what you can save yourself"
 description: "Which bicycle accessories help in everyday life: stands, mudguards, pumps, mirrors, cell phone holders, chain guards and more, which are mandatory and which you can do without."
+image: /img/sinnvolles-fahrradzubehoer-alltag.webp
+imageAlt: "Useful bicycle accessories: What really helps in everyday life and what you can save yourself"
 ---
 There are countless accessories for bikes, from simple bells to networked bike computers. Some things make everyday life noticeably easier, safer or more comfortable, others are in the drawer after a week. If you choose carefully, you will save money and have a bike that is exactly the right fit for your journey.
 

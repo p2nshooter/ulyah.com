@@ -2,6 +2,8 @@
 slug: shared-solar-in-blocks-of-flats
 title: Shared solar self-consumption in blocks of flats: how it is organised and shared out
 description: How to install shared solar panels on a building in Spain, which majority the owners' meeting needs, how output and costs are shared, the paperwork, and what happens to neighbours who stay out.
+image: /img/autoconsumo-colectivo-en-comunidad-de-vecinos.webp
+imageAlt: "Shared solar self-consumption in blocks of flats: how it is organised and shared out"
 ---
 Most people in Spain live in flats, and for years that seemed to shut the door on solar self-consumption. Since 2019 the rules have allowed **collective self-consumption**, in which several neighbours share a photovoltaic installation on the roof of the building or somewhere close by and share out the energy it produces. It is one of the most effective ways of bringing solar power into cities.
 

@@ -2,6 +2,8 @@
 slug: android-or-iphone-an-honest-decision-making-aid-without-branded
 title: Android or iPhone? An honest decision-making aid without branded glasses
 description: "Android or iPhone: Updates, price, data protection, operation, accessories and family in comparison. With questions to help you find the right system for your everyday life."
+image: /img/android-oder-iphone-entscheidung.webp
+imageAlt: "Android or iPhone? An honest decision-making aid without branded glasses"
 ---
 Hardly any technology question is discussed as passionately as this one: Android or iPhone? In many families there are staunch supporters of both camps, and anyone who buys new gets a different recommendation from each. The honest answer is unspectacular: Both systems are now sophisticated, safe and suitable for everyday use. Which one suits you better depends less on the technology than on your habits, your budget and the devices you already own. This decision-making aid goes through the most important points soberly.
 

@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO) | https://www.miteco.gob.es/
+image: /img/baterias-para-autoconsumo.webp
+imageAlt: "Baterías para autoconsumo solar: cuándo compensan y cómo elegirlas"
 ---
 Las baterías domésticas prometen algo muy atractivo: guardar la energía solar que sobra al mediodía para usarla por la noche y depender lo menos posible de la red. En la práctica, son un componente caro cuya rentabilidad depende mucho del perfil de consumo, del tamaño de la instalación solar y de lo que te paguen por los excedentes.
 

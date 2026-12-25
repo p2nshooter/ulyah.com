@@ -2,6 +2,8 @@
 slug: bicycle-lighting-according-to-stvzo-what-is-mandatory-and-which-lamps
 title: "Bicycle lighting according to StVZO: What is mandatory and which lamps are worthwhile"
 description: "Bicycle lighting according to StVZO: mandatory equipment, approved lamps with K number, battery or dynamo, correct setting and how much good light costs."
+image: /img/fahrradbeleuchtung-stvzo-vorschriften.webp
+imageAlt: "Bicycle lighting according to StVZO: What is mandatory and which lamps are worthwhile"
 ---
 In autumn and winter you often drive to work and back in the dark. The lighting then determines whether you can see the road well and, more importantly, whether others can see you in time. In Germany, Section 67 of the Road Traffic Licensing Regulations (StVZO) regulates exactly which lights and reflectors a bicycle must have. Since the 2017 reform, the rules have become much more practical: battery-powered lamps are allowed and the lights can be removable.
 

@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Deutsche Bahn | https://www.bahn.de/
+image: /img/fernradwege-deutschland-ueberblick.webp
+imageAlt: "Fernradwege in Deutschland: die schönsten Routen an Flüssen, Küsten und durch die Mittelgebirge"
 ---
 Deutschland ist ein Land für Radreisende. Ein dichtes Netz von Fernradwegen führt an großen Flüssen entlang, über alte Bahntrassen, an Nord- und Ostsee vorbei und durch die Mittelgebirge. Viele dieser Routen sind durchgehend ausgeschildert, verlaufen größtenteils abseits des Autoverkehrs und haben eine gute Infrastruktur mit Unterkünften, Gasthöfen, Werkstätten und Bahnhöfen.
 

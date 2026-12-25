@@ -2,6 +2,8 @@
 slug: set-up-printers-and-solve-printing-problems-wi-fi-printers-drivers
 title: "Set up printers and solve printing problems: Wi-Fi printers, drivers, queues and paper jams"
 description: "Printer not printing? How to set up a Wi-Fi printer on Windows, Mac and smartphone and fix the most common errors: offline, stuck queue, streaks, paper jams and ink."
+image: /img/drucker-einrichten-probleme-loesen.webp
+imageAlt: "Set up printers and solve printing problems: Wi-Fi printers, drivers, queues and paper jams"
 ---
 Printers have a special reputation: They work without a problem for months and then refuse to work when the train ticket, tax return or homework urgently needs to be printed on paper. However, most printing problems have simple causes and can be solved in just a few minutes. This guide will show you how to properly set up a new printer, how to connect it to your computer and smartphone, and what to do about the most common errors.
 

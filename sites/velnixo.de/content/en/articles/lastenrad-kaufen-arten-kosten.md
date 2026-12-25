@@ -2,6 +2,8 @@
 slug: buying-a-cargo-bike-types-transporting-children-costs-support-and
 title: "Buying a cargo bike: types, transporting children, costs, support and everyday life"
 description: "Buy a cargo bike: Long John, Longtail and tricycle in comparison, transporting children, parking, costs, funding and a checklist for the test ride."
+image: /img/lastenrad-kaufen-arten-kosten.webp
+imageAlt: "Buying a cargo bike: types, transporting children, costs, support and everyday life"
 ---
 Cargo bikes have become an integral part of many cities. Parents use it to take their children to daycare, tradesmen take their tools to the construction site, and for many families they replace their second car for weekly shopping. However, a cargo bike is a larger purchase than a normal bike: it costs more, takes up more space and rides differently.
 

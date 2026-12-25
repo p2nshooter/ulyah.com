@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Bundesministerium der Finanzen | https://www.bundesfinanzministerium.de/
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
+image: /img/dienstrad-leasing-so-funktioniert-es.webp
+imageAlt: "Dienstrad-Leasing: So funktioniert das Fahrrad über den Arbeitgeber"
 ---
 Ein hochwertiges Fahrrad oder Pedelec kostet schnell mehrere Tausend Euro. Beim Dienstrad-Leasing zahlt diesen Betrag nicht der Beschäftigte auf einen Schlag, sondern der Arbeitgeber least das Rad und überlässt es zur Nutzung, auch privat. Für viele ist das ein bequemer Weg zu einem guten Rad, oft zu geringeren Kosten als beim Kauf. Doch das Modell hat Regeln, und nicht jedes Angebot lohnt sich für jeden.
 

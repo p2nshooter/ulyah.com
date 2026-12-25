@@ -2,6 +2,8 @@
 slug: tools-for-the-bicycle-workshop-at-home-the-useful-basic-equipment
 title: "Tools for the bicycle workshop at home: the useful basic equipment"
 description: "Which bicycle tools you really need: from pumps, Allen keys and tire levers to torque wrenches, chain tools and repair stands, with expansion stages and purchasing instructions."
+image: /img/fahrradwerkzeug-grundausstattung.webp
+imageAlt: "Tools for the bicycle workshop at home: the useful basic equipment"
 ---
 If you care for your bike yourself, you don't need a fully equipped professional studio. For most everyday tasks, a handful of good tools are sufficient, and together they cost less than a single major inspection. With each additional skill, the workshop grows as needed.
 

@@ -2,6 +2,8 @@
 slug: cleaning-windows-without-streaks-tools-technique-and-the-correct-order
 title: "Cleaning windows without streaks: tools, technique and the correct order"
 description: "Clean windows streak-free: why the sun and too much cleaner cause streaks, which order saves time and how squeegees, microfiber, frames and seals can be properly cleaned."
+image: /img/fenster-putzen.webp
+imageAlt: "Cleaning windows without streaks: tools, technique and the correct order"
 ---
 Few things are as frustrating as a freshly cleaned window that, after drying, shows streaks, smudges and lint as soon as the sun hits it. Many people then resort to stronger cleaners, more water or other cloths, often making things worse. A streak-free result depends primarily on three things: the right time, a small amount of cleaner and clean technology.
 

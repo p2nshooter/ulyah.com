@@ -10,6 +10,8 @@ sources:
   - Forum Waschen: Behandlung von Grasflecken auf Kleidungsstücken | https://forum-waschen.de/tipps-zur-behandlung-von-grasflecken-auf-kleidungsstuecken/
   - Forum Waschen: Fragen und Antworten zum Wäschewaschen und Trocknen | https://forum-waschen.de/tipps/waschen/waeschewaschen-faq/
   - GINETEX Germany: Pflegesymbole | https://ginetex.de/pflegekennzeichnung/pflegesymbole/
+image: /img/flecken-entfernen-grundregeln.webp
+imageAlt: "Flecken entfernen: Die Grundregeln für jede Fleckart und jedes Material"
 ---
 Ein Glas Rotwein kippt beim Geburtstagsessen um, die Tomatensoße tropft in der Kantine auf das helle Hemd, das Kind kommt mit Kakao auf dem Pulli aus der Kita. In solchen Momenten passiert fast immer dasselbe: Man greift zur Serviette und rubbelt kräftig, hält den Stoff unter heißes Wasser oder kippt das erstbeste Mittel aus dem Badschrank darauf. Genau diese erste Minute entscheidet oft darüber, ob ein Fleck später herausgeht oder für immer bleibt.
 

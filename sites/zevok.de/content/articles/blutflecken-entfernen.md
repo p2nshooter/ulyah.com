@@ -9,6 +9,8 @@ sources:
   - Forum Waschen: Fragen und Antworten zum Wäschewaschen und Trocknen | https://forum-waschen.de/tipps/waschen/waeschewaschen-faq/
   - Forum Waschen: Wäsche richtig waschen | https://forum-waschen.de/tipps/waschen/waesche-richtig-waschen/
   - GINETEX Germany: Pflegesymbole | https://ginetex.de/pflegekennzeichnung/pflegesymbole/
+image: /img/blutflecken-entfernen.webp
+imageAlt: "Blutflecken entfernen: frisch und eingetrocknet, aus Kleidung, Bettwäsche, Matratze und Teppich"
 ---
 Ein Schnitt in den Finger beim Gemüseschneiden, ein aufgeschlagenes Knie, Nasenbluten in der Nacht oder die Periode, die früher kommt als erwartet: Blutflecken landen auf Kleidung, Bettwäsche und Matratzen öfter, als man denkt. Die gute Nachricht ist, dass frisches Blut sich meist vollständig entfernen lässt. Die schlechte: Ein einziger Fehler in der ersten Minute, nämlich heißes Wasser, kann den Fleck dauerhaft in die Faser einbrennen.
 

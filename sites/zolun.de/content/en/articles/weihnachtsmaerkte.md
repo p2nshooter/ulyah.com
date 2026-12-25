@@ -2,6 +2,8 @@
 slug: visit-christmas-markets-in-germany-the-most-beautiful-markets-best
 title: "Visit Christmas markets in Germany: the most beautiful markets, best days and practical tips"
 description: "Christmas markets in Germany: Nuremberg, Dresden, Cologne and small markets with charm, the best days to avoid crowds, cup deposits, food and tips for getting there."
+image: /img/weihnachtsmaerkte.webp
+imageAlt: "Visit Christmas markets in Germany: the most beautiful markets, best days and practical tips"
 ---
 When it gets dark early, fairy lights shine in the old towns and it smells of cinnamon, roasted almonds and mulled wine, the Christmas market season begins in Germany. Almost every town and many villages have their own market, from the huge sea of ​​stalls in the big city to the small market in the castle courtyard. For many visitors from home and abroad, an Advent trip is a highlight of the year. This guide introduces well-known and lesser-known markets and explains how to enjoy them without being in the crowd.
 

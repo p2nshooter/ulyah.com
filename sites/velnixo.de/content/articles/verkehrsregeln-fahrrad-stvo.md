@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Straßenverkehrs-Ordnung (StVO), gesetze-im-internet.de | https://www.gesetze-im-internet.de/stvo_2013/
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
+image: /img/verkehrsregeln-fahrrad-stvo.webp
+imageAlt: "Verkehrsregeln für Radfahrer: Die wichtigsten StVO-Regeln verständlich erklärt"
 ---
 Wer Fahrrad fährt, ist ein vollwertiger Verkehrsteilnehmer. Das bedeutet Rechte, etwa auf ausreichend Abstand beim Überholen, aber auch Pflichten. Viele Regeln für Radfahrer stehen in der Straßenverkehrs-Ordnung (StVO), einige in der Straßenverkehrs-Zulassungs-Ordnung (StVZO), die zum Beispiel die Beleuchtung regelt. Seit der großen StVO-Novelle von 2020 hat sich einiges geändert: Es gibt Fahrradzonen, einen Grünpfeil nur für Radfahrer und feste Überholabstände.
 

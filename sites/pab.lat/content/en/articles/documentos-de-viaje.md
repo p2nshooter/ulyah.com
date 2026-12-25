@@ -2,6 +2,8 @@
 slug: documents-to-travel-through-latin-america-passport-id-visas-minors
 title: "Documents to travel through Latin America: passport, ID, visas, minors and copies"
 description: "When is an ID sufficient and when is a passport necessary, how to find out visas and entry requirements, permits for minors, driver's license, vaccinations and what to do if you lose a document."
+image: /img/documentos-de-viaje.webp
+imageAlt: "Documents to travel through Latin America: passport, ID, visas, minors and copies"
 ---
 A trip can be ruined before it begins at an airline counter: a passport that expires in a few months, a travel authorization for a minor that was missing, a vaccination certificate that the destination country required. Entry requirements change depending on the nationality, the country of destination, the means of transportation and even the age of the traveler, and they change over time.
 

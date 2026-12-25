@@ -2,6 +2,8 @@
 slug: wall-and-roof-insulation
 title: Wall and roof insulation: external insulation, cavity fill and internal lining compared
 description: The options for insulating walls and roofs in Spain — external insulation (SATE), cavity-wall fill and internal lining — with costs, savings, owners' association permission and how to choose.
+image: /img/aislamiento-de-fachada-y-cubierta.webp
+imageAlt: "Wall and roof insulation: external insulation, cavity fill and internal lining compared"
 ---
 A large part of Spain's housing stock was built before there were any thermal insulation requirements at all. There were no rules until the end of the 1970s, and until the Technical Building Code of 2006 the requirements were modest. The result is millions of homes whose walls and roofs let heat escape in winter and soak it up in summer, which means high heating and air-conditioning bills and little comfort.
 

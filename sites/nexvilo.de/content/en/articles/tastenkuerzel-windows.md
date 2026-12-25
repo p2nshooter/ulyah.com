@@ -2,6 +2,8 @@
 slug: the-most-useful-keyboard-shortcuts-for-windows-11-work-faster-without
 title: "The most useful keyboard shortcuts for Windows 11: work faster without a mouse"
 description: "Copy, arrange windows, screenshot, clipboard history and emojis: The most important Windows key combinations for everyday life, office and browser, clearly explained and sorted for practice."
+image: /img/tastenkuerzel-windows.webp
+imageAlt: "The most useful keyboard shortcuts for Windows 11: work faster without a mouse"
 ---
 Anyone who works on a computer uses the mouse thousands of times a day: open the menu, search for a command, click, go back to the keyboard. With a few keyboard shortcuts, many things are quicker, more convenient and protect your wrist and nerves. You don't have to memorize them all. Even ten well-chosen combinations will noticeably change your everyday working life. This overview presents the most useful keyboard shortcuts for Windows 11, sorted by situation and gives you a plan on how to actually remember them.
 

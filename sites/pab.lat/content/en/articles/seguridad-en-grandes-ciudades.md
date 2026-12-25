@@ -2,6 +2,8 @@
 slug: safety-in-large-cities-in-latin-america-simple-habits-to-travel
 title: "Safety in large cities in Latin America: simple habits to travel peacefully"
 description: "How to move safely through large Latin American cities: accommodation, taxis and transportation, the telephone, distraction scams, ATMs, the night, earthquakes and what to do if you are robbed."
+image: /img/seguridad-en-grandes-ciudades.webp
+imageAlt: "Safety in large cities in Latin America: simple habits to travel peacefully"
 ---
 Mexico City, Bogotá, Lima, Santiago, Buenos Aires, São Paulo or Rio de Janeiro are some of the most vibrant cities in the world: extraordinary museums, neighborhoods full of life, top-notch cuisine and a cultural offer that does not end in a trip. Millions of visitors visit them every year without any problem. But they are also enormous metropolises, with marked inequalities and crimes that, for the most part, affect those who are distracted: the theft of a phone, a purse ripped off on a corner or a well-rehearsed scam.
 

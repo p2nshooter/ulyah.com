@@ -2,6 +2,8 @@
 slug: how-to-choose-safe-accommodation-in-latin-america-location-reviews
 title: "How to choose safe accommodation in Latin America: location, reviews, scams and review upon arrival"
 description: What accommodation to choose, how to value the neighborhood, read reviews, avoid scams when booking, check the room upon arrival, gas heaters and electric showers, hostels, rentals and lodges.
+image: /img/elegir-alojamiento-seguro.webp
+imageAlt: "How to choose safe accommodation in Latin America: location, reviews, scams and review upon arrival"
 ---
 Accommodation is much more than a place to sleep. Determine how much you will walk at night, how you will get from the terminal, whether or not you will be able to rest and, to a large extent, how calm you will feel during the trip. A well-located hostel with good staff can be the best source of advice in a city; a cheap apartment in an unknown area, a source of worries.
 

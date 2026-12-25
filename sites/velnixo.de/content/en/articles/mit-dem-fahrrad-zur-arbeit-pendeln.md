@@ -2,6 +2,8 @@
 slug: commuting-to-work-by-bike-route-equipment-clothing-and-costs
 title: "Commuting to work by bike: route, equipment, clothing and costs"
 description: "Cycling to work: realistic distances, safe route, suitable bike, not arriving sweaty, costs and what the employer can contribute."
+image: /img/mit-dem-fahrrad-zur-arbeit-pendeln.webp
+imageAlt: "Commuting to work by bike: route, equipment, clothing and costs"
 ---
 Anyone who cycles to work begins and ends the working day on the move. Instead of standing in traffic or waiting for a late train, you roll past the queue, save money and do something for your health at the same time. Many who have tried the switch don't want to go back. Nevertheless, there are legitimate questions: Is the distance too far? What do I do when it rains? And how do I get there without sitting in the office drenched in sweat?
 

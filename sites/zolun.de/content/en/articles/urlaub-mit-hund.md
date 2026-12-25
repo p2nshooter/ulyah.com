@@ -2,6 +2,8 @@
 slug: holidays-with-dogs-in-germany-accommodation-dog-beaches-leash
 title: "Holidays with dogs in Germany: accommodation, dog beaches, leash requirements and safe arrival"
 description: "Traveling with your dog: dog-friendly accommodation, dog beaches on the North and Baltic Seas, leash requirements, travel by car and train, health and a packing list."
+image: /img/urlaub-mit-hund.webp
+imageAlt: "Holidays with dogs in Germany: accommodation, dog beaches, leash requirements and safe arrival"
 ---
 For many people, their dog is a member of the family and going on vacation without them is out of the question. Germany is a good travel destination for this: many holiday apartments accept dogs, the coast has its own dog beaches, in many restaurants the dog lies under the table as a matter of course, and hiking trails lead through forests and across meadows. At the same time, there are rules that you should know so that the vacation remains relaxed for people, dogs and everyone else. This guide summarizes the most important things.
 

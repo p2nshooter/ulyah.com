@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO) | https://www.miteco.gob.es/
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
+image: /img/autoconsumo-colectivo-en-comunidad-de-vecinos.webp
+imageAlt: "Autoconsumo colectivo en comunidades de vecinos: cómo se organiza y reparte"
 ---
 La mayoría de los españoles vive en pisos, y durante años eso parecía cerrar la puerta al autoconsumo solar. Desde 2019, la normativa permite el **autoconsumo colectivo**, en el que varios vecinos comparten una instalación fotovoltaica situada en la cubierta del edificio o en un lugar cercano y se reparten la energía que produce. Es una de las formas más eficaces de llevar la energía solar a las ciudades.
 

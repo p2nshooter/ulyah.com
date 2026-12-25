@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
+image: /img/etiqueta-energetica.webp
+imageAlt: "Etiqueta energética de los electrodomésticos: cómo leerla y elegir bien"
 ---
 Cualquier frigorífico, lavadora, televisor o bombilla que se vende en la Unión Europea lleva una **etiqueta energética**. Es una herramienta pensada para comparar el consumo de los aparatos de forma sencilla, pero muchos compradores solo miran la letra y se pierden la información más útil: el consumo anual en kWh, que permite calcular cuánto te costará cada aparato a lo largo de su vida.
 

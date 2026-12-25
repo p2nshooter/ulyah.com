@@ -2,6 +2,8 @@
 slug: family-council-on-friday
 title: Family council on Friday
 description: The Nguyen family argues about everything until the parents introduce a family council with a wooden spoon as a talking stick. About participation, real decisions and ice cream Fridays.
+image: /img/familienrat-am-freitag.webp
+imageAlt: "Family council on Friday"
 ---
 “I’m sitting in the front!”
 

@@ -2,6 +2,8 @@
 slug: derailleur-gears-or-hub-gears-honestly-compare-the-advantages-and
 title: Derailleur gears or hub gears? Honestly compare the advantages and disadvantages in everyday life
 description: "Derailleur gears, hub gears or belt drive: Which gears suit your routes, how much care does it need, how much does it cost and what mistakes should you avoid?"
+image: /img/kettenschaltung-oder-nabenschaltung.webp
+imageAlt: "Derailleur gears or hub gears? Honestly compare the advantages and disadvantages in everyday life"
 ---
 The gears play a key role in how a bike rides, how much care it needs and how long the parts last. There are two basic systems in everyday life: the derailleur gear, in which the chain jumps over several sprockets on the outside, and the hub gear, in which the gears are located inside the rear wheel hub. There are also special forms such as gear shifts in the bottom bracket and continuously variable hubs.
 

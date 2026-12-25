@@ -2,6 +2,8 @@
 slug: cleaning-ceramic-hobs-induction-hobs-and-gas-stoves-properly-remove
 title: "Cleaning ceramic hobs, induction hobs and gas stoves: properly remove burnt-in residues, limescale and sugar"
 description: "Clean glass ceramics and induction without scratches: place the glass scraper flat, remove sugar immediately, remove limescale and traces of metal and clean the gas stove with grates and burners."
+image: /img/ceranfeld-reinigen.webp
+imageAlt: "Cleaning ceramic hobs, induction hobs and gas stoves: properly remove burnt-in residues, limescale and sugar"
 ---
 Milk that has boiled over, tomato sauce that splatters when stirring, burnt edges around the cooking zone and milky veils that remain after wiping: the hob is the surface in the kitchen that gets dirty most quickly. At the same time, it is more sensitive than many people think. The wrong sponge or a harsh agent leaves scratches on the smooth glass ceramic that will never disappear, and some dirt can even permanently damage the surface if left for too long.
 

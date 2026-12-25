@@ -2,6 +2,8 @@
 slug: taking-your-bike-on-the-train-regional-and-long-distance-transport
 title: "Taking your bike on the train: regional and long-distance transport, tickets, reservations and tips"
 description: "Bicycles on the train: rules for local and long-distance transport, bicycle maps and reservations, Pedelecs, folding bikes and cargo bikes, closing times and tips for getting on and off."
+image: /img/fahrrad-in-der-bahn-mitnehmen.webp
+imageAlt: "Taking your bike on the train: regional and long-distance transport, tickets, reservations and tips"
 ---
 Train and bike are an ideal pair. You can take the train to the start of a bike tour in a relaxed manner, shorten a stage if the weather changes, or comfortably travel home after a long-distance tour. Many commuters also combine cycling and trains in everyday life to make longer journeys to work.
 

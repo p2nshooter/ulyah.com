@@ -2,6 +2,8 @@
 slug: tourist-trains-in-latin-america-mountain-steam-and-jungle-routes-to
 title: "Tourist trains in Latin America: mountain, steam and jungle routes to travel without rushing"
 description: "Trains to Machu Picchu, the Chepe through the Copper Canyon, the Mayan Train, the Train to the Clouds, Patagonian steamers and the Serra do Mar: how to book, what to bring, height and what to…"
+image: /img/trenes-turisticos.webp
+imageAlt: "Tourist trains in Latin America: mountain, steam and jungle routes to travel without rushing"
 ---
 In much of Latin America, the passenger train stopped being the main means of transportation decades ago, replaced by buses and airplanes. But in many countries, railway routes survive, or have been reborn, that are in themselves a destination: tracks that climb the Andes mountain range, cross canyons deeper than the Colorado, descend through the Atlantic jungle to the sea or cross the Yucatan peninsula. Traveling in them is a slow and privileged way of looking at the landscape.
 

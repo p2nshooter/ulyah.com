@@ -2,6 +2,8 @@
 slug: long-distance-cycle-paths-in-germany-the-most-beautiful-routes-on
 title: "Long-distance cycle paths in Germany: the most beautiful routes on rivers, coasts and through the low mountain ranges"
 description: "An overview of well-known long-distance cycle paths in Germany: Elbe, Weser, Danube, Main, Moselle, Rhine, Baltic and North Sea coasts, plus the Germany cycle network, ADFC quality cycle routes…"
+image: /img/fernradwege-deutschland-ueberblick.webp
+imageAlt: "Long-distance cycle paths in Germany: the most beautiful routes on rivers, coasts and through the low mountain ranges"
 ---
 Germany is a country for cyclists. A dense network of long-distance cycle paths leads along large rivers, over old railway lines, past the North and Baltic Seas and through the low mountain ranges. Many of these routes are signposted throughout, are mostly away from car traffic and have a good infrastructure with accommodation, inns, workshops and train stations.
 

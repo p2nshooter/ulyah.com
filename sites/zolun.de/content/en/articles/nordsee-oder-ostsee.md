@@ -2,6 +2,8 @@
 slug: north-sea-or-baltic-sea-the-honest-comparison-for-your-coastal
 title: North Sea or Baltic Sea? The honest comparison for your coastal vacation
 description: "Tides, landscape, water, places and journey in comparison: This is how you find out whether the North Sea or Baltic Sea suits your family, your dog or your trip as a couple better."
+image: /img/nordsee-oder-ostsee.webp
+imageAlt: "North Sea or Baltic Sea? The honest comparison for your coastal vacation"
 ---
 Anyone planning a holiday on the German coast for the first time quickly ends up with a fundamental question: North Sea or Baltic Sea? The neighbor swears by one, the colleague swears by the other. The honest answer is: both coasts are wonderful, but they feel fundamentally different. On the North Sea the sea comes and goes, on the Baltic Sea it almost always stays where it is. One coast is flat, wide and characterized by mudflats, the other alternates between cliffs, bays, fjords and forests. This comparison will help you decide not based on reputation, but rather based on your vacation days: What do you do in the morning, what in the afternoon, and what does your child, your dog or both of you need to make it feel like relaxation?
 

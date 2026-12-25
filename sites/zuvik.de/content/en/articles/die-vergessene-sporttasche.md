@@ -2,6 +2,8 @@
 slug: the-forgotten-gym-bag
 title: The forgotten gym bag
 description: For the third time this month, Jonte has forgotten his sports bag, and Dad is following it again. About forgetfulness, responsibility and the question of when parents should save.
+image: /img/die-vergessene-sporttasche.webp
+imageAlt: "The forgotten gym bag"
 ---
 The phone vibrated at 9:47 a.m., in the middle of the team meeting. Paul looked at the display: “Kiel-Wik primary school”. He knew what was coming before he picked up.
 

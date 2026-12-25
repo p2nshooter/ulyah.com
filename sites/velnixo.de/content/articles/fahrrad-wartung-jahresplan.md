@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/fahrrad-wartung-jahresplan.webp
+imageAlt: "Fahrrad-Wartung im Überblick: Der Pflegeplan für das ganze Jahr"
 ---
 Ein Fahrrad ist erstaunlich genügsam. Trotzdem verschleißen Teile, Schrauben lockern sich, Reifen verlieren Luft und Ketten werden trocken. Wer regelmäßig ein paar Minuten investiert, fährt sicherer, leichter und günstiger, weil kleine Probleme gar nicht erst zu großen Reparaturen werden. Wer sein Rad dagegen nur repariert, wenn etwas kaputt ist, zahlt am Ende meist mehr und steht öfter mit einer Panne am Straßenrand.
 

@@ -2,6 +2,8 @@
 slug: sort-laundry-correctly-and-choose-the-right-temperature
 title: Sort laundry correctly and choose the right temperature
 description: "No more pink shirts, shrunken sweaters and gray white laundry: sort laundry by color, material and dirt, prepare it correctly and select the temperature and program."
+image: /img/waesche-sortieren.webp
+imageAlt: "Sort laundry correctly and choose the right temperature"
 ---
 The new red sock that has smuggled itself between the white shirts. The favorite sweater that would fit a child after washing. The towels that were once bright white and now look gray. Almost every laundry mishap has its origins before the machine is started: when sorting, preparing or choosing the temperature and program.
 

@@ -2,6 +2,8 @@
 slug: removing-stains-the-basic-rules-for-every-type-of-stain-and-every
 title: "Removing stains: The basic rules for every type of stain and every material"
 description: "Remove stains correctly: dab instead of rubbing, recognize types of stains, treat with cold or warm water, test material beforehand and know when textile cleaning is better."
+image: /img/flecken-entfernen-grundregeln.webp
+imageAlt: "Removing stains: The basic rules for every type of stain and every material"
 ---
 A glass of red wine tips over at the birthday dinner, the tomato sauce drips onto the light-colored shirt in the canteen, the child comes out of daycare with cocoa on his sweater. In moments like this, the same thing almost always happens: you grab a napkin and rub it vigorously, hold the fabric under hot water or pour the first thing you come across from the bathroom cupboard onto it. It is precisely this first minute that often decides whether a stain will come out later or stay forever.
 

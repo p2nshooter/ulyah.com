@@ -2,6 +2,8 @@
 slug: appliance-energy-label
 title: The energy label on appliances: how to read it and choose well
 description: What the A to G scale means, what changed in 2021, which data each type of label shows, how to use the QR code and the EPREL database, and how to work out the real saving of a better class.
+image: /img/etiqueta-energetica.webp
+imageAlt: "The energy label on appliances: how to read it and choose well"
 ---
 Every fridge, washing machine, television or light bulb sold in the European Union carries an **energy label.** It is a tool designed to compare appliances' consumption simply, but many buyers look only at the letter and miss the most useful information: the annual consumption in kWh, which lets you work out what each appliance will cost you over its life.
 

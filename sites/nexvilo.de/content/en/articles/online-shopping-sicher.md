@@ -2,6 +2,8 @@
 slug: shop-safely-online-recognize-fake-shops-pay-correctly-and-know-your
 title: "Shop safely online: recognize fake shops, pay correctly and know your rights"
 description: "How you can recognize fake shops, which payment methods protect you, how cancellation and warranty work and what you do if the goods don't arrive or you've been cheated."
+image: /img/online-shopping-sicher.webp
+imageAlt: "Shop safely online: recognize fake shops, pay correctly and know your rights"
 ---
 Shopping online is convenient: around the clock, without having to look for a parking space and with a huge selection. At the same time, online trading is a popular area for fraudsters. Fake shops lure people with incredibly low prices, disappear after payment and never deliver. There are also many scams on classified ad platforms and social networks. The good news: With a few checks before purchasing and the correct payment method, you are well protected. And if something does go wrong, you have strong rights in the EU. This guide explains what you should pay attention to.
 

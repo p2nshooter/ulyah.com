@@ -2,6 +2,8 @@
 slug: munich-as-a-city-trip-old-town-english-garden-museums-and-beer
 title: "Munich as a city trip: Old Town, English Garden, museums and beer gardens in two to three days"
 description: "Munich for first-time visitors: Old Town, English Garden with Eisbachwelle, museums, Nymphenburg, beer garden rules, food, local transport and trips to the lakes."
+image: /img/muenchen-staedtereise.webp
+imageAlt: "Munich as a city trip: Old Town, English Garden, museums and beer gardens in two to three days"
 ---
 Munich is a big city that often feels like a small town. The old town is compact, the Isar flows through the middle of the city, and in just a few minutes you can be in the city's largest park or in a shady beer garden from Marienplatz. There are also world-class museums, magnificent castles and, when the weather is clear, the Alps on the horizon. This guide will help you discover the city in two to three days without rushing from sight to sight.
 

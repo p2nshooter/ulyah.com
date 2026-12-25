@@ -2,6 +2,8 @@
 slug: charge-store-and-care-for-the-e-bike-battery-correctly-this-way-it
 title: "Charge, store and care for the e-bike battery correctly: this way it will last as long as possible"
 description: How to charge your Pedelec battery carefully, store it correctly, protect it in summer and winter, recognize aging and handle lithium-ion batteries safely.
+image: /img/e-bike-akku-laden-lagern-pflegen.webp
+imageAlt: "Charge, store and care for the e-bike battery correctly: this way it will last as long as possible"
 ---
 The battery is the most expensive wearing part of a Pedelec. Depending on the manufacturer and capacity, a new battery often costs several hundred euros, or significantly more for large batteries. At the same time, its condition determines how far you get and how much fun the bike is. The good news: Modern lithium-ion batteries are robust, and with a few simple habits you can noticeably extend their lifespan.
 

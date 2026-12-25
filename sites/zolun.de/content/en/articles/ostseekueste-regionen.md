@@ -2,6 +2,8 @@
 slug: the-baltic-sea-coast-at-a-glance-from-the-flensburg-fjord-to-usedom
 title: "The Baltic Sea coast at a glance: from the Flensburg Fjord to Usedom"
 description: "Förden, Bay of Lübeck, Mecklenburg's seaside resorts, Fischland-Darß-Zingst and Western Pomerania: How the regions of the German Baltic Sea coast differ and which place suits your vacation."
+image: /img/ostseekueste-regionen.webp
+imageAlt: "The Baltic Sea coast at a glance: from the Flensburg Fjord to Usedom"
 ---
 The German Baltic Sea coast is longer and more diverse than many people think. It begins at the Danish border with fjords that cut deep into the country, leads past the lively Bay of Lübeck, white resort architecture in Mecklenburg, quiet bays and wind-blown forests on the Darß and ends at the Polish border on Usedom. In between there are Hanseatic cities with brick Gothic architecture, cliffs with chalk cliffs and countless sandy beaches. This guide introduces you to the regions so that you can find the section that suits your vacation.
 

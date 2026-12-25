@@ -2,6 +2,8 @@
 slug: ten-rainy-days-in-october
 title: Ten rainy days in October
 description: "Autumn holidays in Hamburg, and it rains every day. On the third day, dad Henrik and the children's nerves are on edge. About boredom, muddy pants and the best bad weather."
+image: /img/zehn-regentage-im-oktober.webp
+imageAlt: "Ten rainy days in October"
 ---
 On Saturday, the first day of the autumn holidays, Henrik looked out of the kitchen window of the old apartment in Hamburg-Eimsbüttel and said: “It’s definitely going away soon.” A fine, gray rain was falling outside, blurring the roofs opposite. The weather app showed ten clouds with drops for the next ten days.
 

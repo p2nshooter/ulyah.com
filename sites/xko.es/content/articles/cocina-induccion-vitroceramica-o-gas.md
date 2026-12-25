@@ -8,6 +8,8 @@ change: Fuentes oficiales añadidas y calculadoras enlazadas
 sources:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
+image: /img/cocina-induccion-vitroceramica-o-gas.webp
+imageAlt: "Cocina de inducción, vitrocerámica o gas: cuál consume menos y cuál elegir"
 ---
 La cocina es uno de los lugares donde más se nota el cambio tecnológico de los últimos años. Las placas de gas, que dominaron durante décadas, conviven con vitrocerámicas radiantes y, cada vez más, con placas de inducción. Al reformar una cocina o al cambiar de vivienda, la pregunta es inevitable: ¿cuál consume menos, cuál es más barata de usar y cuál conviene elegir?
 

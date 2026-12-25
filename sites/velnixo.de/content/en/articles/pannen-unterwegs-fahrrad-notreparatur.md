@@ -2,6 +2,8 @@
 slug: breakdown-on-the-go-emergency-bike-repairs-that-everyone-should-be
 title: "Breakdown on the go: emergency bike repairs that everyone should be able to do"
 description: What to do if you have a flat tire, a broken chain, a dragging brake, a loose handlebar or a bent derailleur hanger? Emergency roadside repairs, the right minimum tools and when to get help.
+image: /img/pannen-unterwegs-fahrrad-notreparatur.webp
+imageAlt: "Breakdown on the go: emergency bike repairs that everyone should be able to do"
 ---
 It happens to everyone at some point: in the middle of the tour the tire hisses, the chain comes off or the gears suddenly do what they want. The good news: With just a few tools and a little practice, most breakdowns can be repaired on the side of the road so that you can safely get to the nearest workshop, accommodation or home.
 

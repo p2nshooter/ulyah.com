@@ -9,6 +9,8 @@ sources:
   - Forum Waschen: Behandlung von Obstflecken auf Kleidungsstücken | https://forum-waschen.de/tipps-zur-behandlung-von-obstflecken-auf-kleidungsstuecken/
   - Forum Waschen: Fragen und Antworten zum Wäschewaschen und Trocknen | https://forum-waschen.de/tipps/waschen/waeschewaschen-faq/
   - GINETEX Germany: Pflegesymbole | https://ginetex.de/pflegekennzeichnung/pflegesymbole/
+image: /img/rotweinflecken-entfernen.webp
+imageAlt: "Rotwein-, Kaffee- und Teeflecken entfernen: Gerbstoffflecken richtig behandeln"
 ---
 Das Glas Rotwein beim Abendessen mit Freunden, der Kaffee, der in der Bahn über den Becherrand schwappt, der Tee auf der Tischdecke beim Sonntagsfrühstück, die Heidelbeeren auf dem T-Shirt des Kindes: Diese Flecken gehören zu einer Familie. Sie enthalten pflanzliche Gerb- und Farbstoffe, und sie haben eine gemeinsame Eigenschaft. Frisch gehen sie oft erstaunlich gut heraus, eingetrocknet oder durch Hitze fixiert werden sie zur Geduldsprobe.
 

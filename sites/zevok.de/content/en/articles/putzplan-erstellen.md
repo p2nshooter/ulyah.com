@@ -2,6 +2,8 @@
 slug: create-a-cleaning-schedule-what-to-do-daily-weekly-and-monthly
 title: "Create a cleaning schedule: What to do daily, weekly and monthly"
 description: "Create a cleaning plan: which tasks need to be done daily, weekly, monthly and annually, variants for singles, families and shared apartments, realistic time requirements and adapt the plan."
+image: /img/putzplan-erstellen.webp
+imageAlt: "Create a cleaning schedule: What to do daily, weekly and monthly"
 ---
 Saturday morning, the sun is shining outside and you've been standing in the apartment with the bucket for hours because the bathroom, kitchen and floors are due at the same time. Or it works the other way around: you're constantly cleaning a little, but you never know when the fridge was last cleaned. Both have the same cause: there is a lack of overview of what needs to be done and when.
 

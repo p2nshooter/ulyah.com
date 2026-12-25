@@ -2,6 +2,8 @@
 slug: dosing-detergent-correctly-water-hardness-contamination-and-which
 title: "Dosing detergent correctly: water hardness, contamination and which detergent is used for what"
 description: Too much detergent damages the skin, the machine and the environment; too little makes laundry gray. So you dose according to water hardness and dirt and choose between full-strength, color,…
+image: /img/waschmittel-dosieren.webp
+imageAlt: "Dosing detergent correctly: water hardness, contamination and which detergent is used for what"
 ---
 Many people pour detergent into the machine based on their feeling, usually too much, according to the motto “a lot helps a lot”. Others save and wonder why white towels turn gray and the machine smells musty. Both are a problem: too much detergent pollutes the skin and the environment, leaves residues in the laundry and costs money. Too little does not wash properly, leaves limescale in the machine and promotes odors.
 

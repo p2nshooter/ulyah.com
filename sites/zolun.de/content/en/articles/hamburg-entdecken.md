@@ -2,6 +2,8 @@
 slug: discover-hamburg-harbor-speicherstadt-elbphilharmonie-and-alster-in
 title: "Discover Hamburg: harbor, Speicherstadt, Elbphilharmonie and Alster in two to three days"
 description: "Hamburg for first-time visitors: harbor with the ferry at local transport rates, Speicherstadt, Elbphilharmonie, fish market, Alster, rain program and a plan for two to three days."
+image: /img/hamburg-entdecken.webp
+imageAlt: "Discover Hamburg: harbor, Speicherstadt, Elbphilharmonie and Alster in two to three days"
 ---
 Hamburg is a city that should be understood from the water. The harbor, the Elbe, the canals of the Speicherstadt and the Alster in the middle not only shape the cityscape, but also everyday life. At the same time, Hamburg is big, and if you only have one day, you quickly lose time between the districts. This guide shows you the most important places, reveals how to get on the water cheaply and suggests a plan for two to three days.
 

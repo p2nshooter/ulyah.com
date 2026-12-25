@@ -2,6 +2,8 @@
 slug: back-up-your-cell-phone-and-photos-this-way-memories-will-never-be
 title: "Back up your cell phone and photos: This way, memories will never be lost again"
 description: "Properly back up photos, chats and contacts from your smartphone: cloud, computer and hard drive in comparison, the 3-2-1 rule simply explained and how you can check whether your backup really works."
+image: /img/smartphone-backup-fotos-sichern.webp
+imageAlt: "Back up your cell phone and photos: This way, memories will never be lost again"
 ---
 The cell phone falls into the water, is stolen on the train or simply doesn't start one morning. It's always annoying, but it only gets bad when photos of children, pictures from the wedding or the last voice messages of a loved one disappear with the device. A smartphone can be replaced, but memories cannot. The good news: Setting up a reliable backup only takes half an hour and then runs itself. This guide will show you what options there are and how to combine them sensibly.
 

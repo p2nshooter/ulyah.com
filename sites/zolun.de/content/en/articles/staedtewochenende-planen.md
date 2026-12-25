@@ -2,6 +2,8 @@
 slug: plan-a-city-weekend-48-hours-in-a-new-city-without-rush
 title: "Plan a city weekend: 48 hours in a new city without rush"
 description: "Location of the accommodation, two fixed program items per day, time slot tickets, honest city cards and luggage on the day of departure: this is how your city weekend will be relaxing."
+image: /img/staedtewochenende-planen.webp
+imageAlt: "Plan a city weekend: 48 hours in a new city without rush"
 ---
 Arrival on Friday evening, three museums, two districts and a tower on Saturday, quick tour of the old town on Sunday and then onto the crowded train with aching feet. Many people come back from a city weekend more tired than when they left. This is rarely due to the city, but almost always due to the plan. Forty-eight hours is short, and if you try to see everything, you'll end up seeing little properly. This guide will show you a method that works in every city, whether in Leipzig, Bremen or Freiburg: the right location of the accommodation, a plan with two fixed anchors per day and plenty of air, honestly calculated city passes and a departure day on which you don't rush through the pedestrian zone with your suitcase.
 

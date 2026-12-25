@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Zweirad-Industrie-Verband (ZIV) | https://www.ziv-zweirad.de/
+image: /img/lastenrad-kaufen-arten-kosten.webp
+imageAlt: "Lastenrad kaufen: Bauarten, Kinder transportieren, Kosten, Förderung und Alltag"
 ---
 Lastenräder sind aus vielen Städten nicht mehr wegzudenken. Eltern bringen damit die Kinder in die Kita, Handwerker ihr Werkzeug zur Baustelle, und für den Wocheneinkauf ersetzen sie bei vielen Familien das Zweitauto. Ein Lastenrad ist aber eine größere Anschaffung als ein normales Fahrrad: Es kostet mehr, braucht mehr Platz und fährt sich anders.
 

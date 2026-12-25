@@ -2,6 +2,8 @@
 slug: thermal-bridges-and-mould
 title: Thermal bridges: what they are, where they appear and how to avoid the mould they cause
 description: What a thermal bridge is, why it causes heat loss, condensation and mould, where it usually appears in Spanish homes, how to detect it and which solutions exist.
+image: /img/puentes-termicos.webp
+imageAlt: "Thermal bridges: what they are, where they appear and how to avoid the mould they cause"
 ---
 If you have ever seen a dark patch of mould in the corner of a bedroom, a line of damp on the ceiling next to the outside wall or condensation on the metal frame of a window, you were very probably looking at a **thermal bridge.** These are parts of a home's envelope where heat escapes more easily than through the rest, and as well as increasing heating consumption, they create cold surfaces where moisture in the air condenses.
 

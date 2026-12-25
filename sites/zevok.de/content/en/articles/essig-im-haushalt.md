@@ -2,6 +2,8 @@
 slug: vinegar-in-the-household-where-it-helps-where-it-harms-and-how-to
 title: "Vinegar in the household: where it helps, where it harms and how to dose it correctly"
 description: "Properly dilute household vinegar and vinegar essence, dissolve limescale on glass and fittings and know where vinegar causes damage: natural stone, aluminum, seals and oiled surfaces."
+image: /img/essig-im-haushalt.webp
+imageAlt: "Vinegar in the household: where it helps, where it harms and how to dose it correctly"
 ---
 Vinegar is considered an all-purpose household weapon. It's cheap, is in the kitchen cupboard anyway and is supposed to help against limescale, streaks, odors and even bacteria. In fact, vinegar is an effective remedy, but not a harmless miracle cure. It is an acid, and acids not only dissolve limescale, but also attack natural stone, some metals and rubber. If you use vinegar everywhere, you can cause more harm than good.
 

@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/radreise-mit-gepaeck-packtaschen-packen.webp
+imageAlt: "Radreise mit Gepäck: Packtaschen richtig packen, Gewicht verteilen und leicht reisen"
 ---
 Eine Radreise mit Gepäck hat etwas Befreiendes: Alles, was du für die nächsten Tage brauchst, ist am Rad, und jeden Abend kommst du an einem neuen Ort an. Damit sich das gut anfühlt, muss das Gepäck stimmen. Zu viel Gewicht macht jeden Anstieg zur Qual, falsch verteiltes Gewicht macht das Rad unruhig, und ein nasser Schlafsack kann eine Tour verderben.
 

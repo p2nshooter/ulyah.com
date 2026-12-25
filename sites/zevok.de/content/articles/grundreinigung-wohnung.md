@@ -10,6 +10,8 @@ sources:
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
   - Verbraucherzentrale: Umweltfreundliche Putzmittel – vier Mittel reichen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742
   - Umweltbundesamt: Umweltbewusst reinigen – nachhaltig und hygienisch (PDF) | https://www.umweltbundesamt.de/system/files/medien/publikation/long/4162.pdf
+image: /img/grundreinigung-wohnung.webp
+imageAlt: "Checkliste für die Grundreinigung: Raum für Raum gründlich sauber, vom Frühjahrsputz bis zum Auszug"
 ---
 Der wöchentliche Putz hält die Wohnung im Alltag sauber. Doch manche Stellen bleiben dabei regelmäßig außen vor: die Oberseiten der Schränke, die Heizkörper von innen, die Ecken hinter dem Sofa, die Schubladen in der Küche, die Lüftung im Bad. Ein- bis zweimal im Jahr, beim Einzug oder Auszug und nach Renovierungen ist deshalb eine Grundreinigung fällig. Sie kostet Zeit, aber wer systematisch vorgeht, ist schneller fertig als gedacht und hat danach monatelang weniger Arbeit.
 

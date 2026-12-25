@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/kettenschaltung-einstellen.webp
+imageAlt: "Kettenschaltung einstellen: Schaltwerk, Zugspannung und Anschläge Schritt für Schritt"
 ---
 Eine gut eingestellte Kettenschaltung arbeitet fast lautlos: Ein Klick, und die Kette springt sauber auf das nächste Ritzel. Eine verstellte Schaltung dagegen rattert, springt zwischen den Gängen, schaltet verzögert oder wirft im schlimmsten Fall die Kette in die Speichen. Die häufigste Ursache ist banal: Der Schaltzug hat sich etwas gelängt oder gesetzt, besonders bei neuen Rädern in den ersten Wochen.
 

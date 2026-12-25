@@ -2,6 +2,8 @@
 slug: cleaning-the-dishwasher-strainers-spray-arms-seals-and-odors
 title: "Cleaning the dishwasher: strainers, spray arms, seals and odors"
 description: Clean the sieves, spray arms and door seal of the dishwasher, use salt and rinse aid correctly, understand odors and deposits and thus ensure clean dishes.
+image: /img/spuelmaschine-reinigen.webp
+imageAlt: "Cleaning the dishwasher: strainers, spray arms, seals and odors"
 ---
 A dishwasher cleans dishes every day, and yet many people think that it keeps itself clean. That's only partly true. Food residue ends up in the sieves, grease settles on seals and in corners, and hard water forms limescale. Most people are familiar with the consequences: glasses become milky, the dishes are no longer completely clean, and there is a musty smell when you open the door.
 

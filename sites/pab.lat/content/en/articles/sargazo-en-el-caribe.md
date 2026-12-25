@@ -2,6 +2,8 @@
 slug: sargassum-in-the-caribbean-what-it-is-when-it-arrives-and-how-to-plan
 title: "Sargassum in the Caribbean: what it is, when it arrives and how to plan your beach vacation"
 description: Why does sargassum arrive on Caribbean beaches, in what months there is usually more of it, which areas receive the least, how to consult the monitoring maps and what to do if your beach wakes up…
+image: /img/sargazo-en-el-caribe.webp
+imageAlt: "Sargassum in the Caribbean: what it is, when it arrives and how to plan your beach vacation"
 ---
 Whoever travels to the Caribbean expects white sand and turquoise water. But for more than a decade, many beaches in the region receive enormous quantities of sargassum in certain seasons: brown algae that float in the sea, reach the shore in thick strips and, when decomposed, change the color of the water and give off a strong smell. The phenomenon affects the Mexican Caribbean, several islands in the Antilles, the coast of Central America and other places, and has become another factor to take into account when planning a beach vacation.
 

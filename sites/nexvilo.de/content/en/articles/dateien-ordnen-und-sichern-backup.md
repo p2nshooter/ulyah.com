@@ -2,6 +2,8 @@
 slug: organize-and-back-up-files-on-your-pc-folder-structure-file-names-and
 title: "Organize and back up files on your PC: folder structure, file names and a backup that works"
 description: "No more chaos in the download folder: This is how you create a simple folder structure, name files sensibly and secure your Windows PC with file version history, cloud and hard drive."
+image: /img/dateien-ordnen-und-sichern-backup.webp
+imageAlt: "Organize and back up files on your PC: folder structure, file names and a backup that works"
 ---
 The desktop is full of icons, the downloads folder contains 800 files with names like “Scan_0047.pdf” and “Document(3).docx,” and last year’s tax documents are somewhere between vacation photos and applications. That's how it is for many people. Organizing your computer not only saves time when searching, it is also the basis for a good backup: If you can't find it, you often don't save it. This guide will show you a simple folder structure that works well in everyday life, rules for file names and three ways to reliably back up your files under Windows.
 

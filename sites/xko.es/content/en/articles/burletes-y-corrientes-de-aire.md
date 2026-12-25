@@ -2,6 +2,8 @@
 slug: draught-proofing-your-home
 title: Draught strips and air leaks: how to seal your home for very little money
 description: How to find air leaks around doors, windows, shutter boxes and sockets, which draught strips and sealants to use in each case and how much it saves on heating and air conditioning.
+image: /img/burletes-y-corrientes-de-aire.webp
+imageAlt: "Draught strips and air leaks: how to seal your home for very little money"
 ---
 Feeling a cold draught by the window, hearing the front door whistle on windy days or watching the curtains move with everything shut are all signs of a very common problem: **air leaks**. Through those gaps warm air escapes in winter and heat comes in during summer, and the heating or air conditioning has to work harder to make up for it.
 

@@ -2,6 +2,8 @@
 slug: basic-cleaning-supplies-a-few-cleaners-and-good-tools-are-enough
 title: "Basic cleaning supplies: A few cleaners and good tools are enough"
 description: "Acidic against limescale, alkaline against grease, neutral for everyday life: which cleaners and tools you really need and how to care for and store everything safely."
+image: /img/putzmittel-grundausstattung.webp
+imageAlt: "Basic cleaning supplies: A few cleaners and good tools are enough"
 ---
 Under the sink there is a bathroom cleaner, a kitchen spray, a degreaser, a stainless steel care product, a glass cleaner, two opened limescale removers and a scented cleaner that someone picked up on offer. Nevertheless, when cleaning the shower, the squeegee is missing, the sponge has been gray for weeks, and the only microfiber cloth leaves streaks. This is what it looks like in many households: a lot of resources are purchased and little is invested in good tools.
 

@@ -8,6 +8,8 @@ change: Quellen ergänzt und passende Rechner verlinkt
 sources:
   - Deutscher Verkehrssicherheitsrat (DVR) | https://www.dvr.de/
   - Stiftung Warentest | https://www.test.de/
+image: /img/fahrradhelm-kaufen-richtig-einstellen.webp
+imageAlt: "Fahrradhelm kaufen und richtig einstellen: Größe, Normen, MIPS und Austausch"
 ---
 In Deutschland gibt es für normale Fahrräder und Pedelecs keine Helmpflicht. Trotzdem trägt inzwischen ein großer Teil der Radfahrenden einen Helm, und das aus gutem Grund: Bei Stürzen sind Kopfverletzungen häufig und oft schwer. Ein gut sitzender Helm kann die Wucht eines Aufpralls deutlich verringern. Er schützt aber nur, wenn er passt, richtig eingestellt ist und nicht zu alt ist.
 

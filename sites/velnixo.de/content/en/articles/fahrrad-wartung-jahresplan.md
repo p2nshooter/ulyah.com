@@ -2,6 +2,8 @@
 slug: bicycle-maintenance-at-a-glance-the-care-plan-for-the-whole-year
 title: "Bicycle maintenance at a glance: The care plan for the whole year"
 description: "What you should check and care for on your bike weekly, monthly, annually and after kilometers: tires, chain, brakes, gears, lights, screws and bearings, with a clear boundary to the workshop."
+image: /img/fahrrad-wartung-jahresplan.webp
+imageAlt: "Bicycle maintenance at a glance: The care plan for the whole year"
 ---
 A bicycle is surprisingly frugal. Nevertheless, parts wear out, screws become loose, tires lose air and chains become dry. If you regularly invest a few minutes, you will drive safer, easier and cheaper because small problems do not become major repairs in the first place. On the other hand, if you only repair your bike when something is broken, you usually end up paying more and ending up on the side of the road more often with a breakdown.
 

@@ -9,6 +9,8 @@ sources:
   - CNMC: comparador de ofertas de energía | https://comparador.cnmc.gob.es/
   - Comisión Nacional de los Mercados y la Competencia (CNMC) | https://www.cnmc.es/
   - Lista Robinson: exclusión de publicidad no deseada | https://www.listarobinson.es/
+image: /img/cambiar-de-comercializadora-paso-a-paso.webp
+imageAlt: "Cambiar de compañía de luz paso a paso: qué necesitas y qué evitar"
 ---
 Cambiar de compañía de luz es gratis, no requiere obras ni cambiar el contador y no provoca cortes de suministro. Aun así, muchos hogares siguen años con la misma comercializadora y la misma oferta, a menudo pagando más de lo necesario porque un descuento terminó o porque el precio subió al renovarse. Otros cambian por una llamada comercial sin comparar y acaban con un contrato peor.
 

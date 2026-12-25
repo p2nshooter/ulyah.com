@@ -2,6 +2,8 @@
 slug: remove-red-wine-coffee-and-tea-stains-treat-tannin-stains-correctly
 title: "Remove red wine, coffee and tea stains: Treat tannin stains correctly"
 description: "Red wine, coffee, tea or berries on clothing and tablecloths: act correctly immediately, treat white and colored items appropriately and also remove dried stains."
+image: /img/rotweinflecken-entfernen.webp
+imageAlt: "Remove red wine, coffee and tea stains: Treat tannin stains correctly"
 ---
 The glass of red wine at dinner with friends, the coffee that spills over the edge of the cup on the train, the tea on the tablecloth at Sunday breakfast, the blueberries on the child's T-shirt: these stains belong to a family. They contain vegetable tanning agents and dyes, and they have one property in common. They often turn out surprisingly well when fresh, but when dried or fixed with heat they become a test of patience.
 

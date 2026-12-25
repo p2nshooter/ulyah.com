@@ -2,6 +2,8 @@
 slug: home-remedy-myths-checked-what-really-helps-and-what-is-nonsense
 title: "Home remedy myths checked: What really helps and what is nonsense?"
 description: "Baking soda with vinegar, salt on red wine, cola against urine scale, hairspray against ink: twelve popular household tips in a fact check, with an explanation and a better alternative."
+image: /img/hausmittel-mythen.webp
+imageAlt: "Home remedy myths checked: What really helps and what is nonsense?"
 ---
 Hardly any other topic is as full of tips as the household. They come from grandparents, from magazines, from videos and forums, and many have been passed down for decades. Some actually work, some help just a little, and some do more harm than good. The problem: If you try a tip that doesn't work, you're not just wasting time. A stain can set in, damage a surface, and some mixtures can even be dangerous.
 

@@ -2,6 +2,8 @@
 slug: when-the-ai-is-wrong-detect-hallucinations-and-correctly-check-answers
 title: "When the AI is wrong: detect hallucinations and correctly check answers"
 description: Why AI assistants invent facts, sources and numbers, which questions this happens most often and how you can reveal incorrect answers with five simple test steps.
+image: /img/ki-fehler-halluzinationen.webp
+imageAlt: "When the AI is wrong: detect hallucinations and correctly check answers"
 ---
 A friend asks an AI assistant about the opening times of the citizens' office and finds herself in front of a locked door the next morning. A student has literature recommended for his homework and finds that two of the five books mentioned do not exist. A man has a deadline explained to him under tenancy law and only finds out from his lawyer that the information was incorrect. Such errors happen because language models do not know what is true, but rather calculate what sounds likely. This guide explains why AI assistants invent things, when this happens most often, and how you can check their answers quickly and reliably.
 

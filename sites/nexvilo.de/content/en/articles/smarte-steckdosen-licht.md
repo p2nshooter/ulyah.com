@@ -2,6 +2,8 @@
 slug: smart-sockets-and-smart-light-find-power-guzzlers-stop-standby
 title: "Smart sockets and smart light: Find power guzzlers, stop standby, automate light"
 description: "What smart adapter plugs and lamps bring to everyday life: measuring consumption, switching off standby, schedules and scenes, choosing the right lamp and safety under high loads."
+image: /img/smarte-steckdosen-licht.webp
+imageAlt: "Smart sockets and smart light: Find power guzzlers, stop standby, automate light"
 ---
 Smart sockets and smart lamps are the first step into a smart home for many people, and for good reason. They are inexpensive, can be set up in just a few minutes and immediately bring a noticeable benefit: You can see how much electricity the old refrigerator really uses, the television is no longer on standby at night, and the light in the hallway dims itself in the evening. This guide will show you what these little helpers can do, how to use them sensibly and what you need to pay attention to when buying and when it comes to safety.
 

@@ -2,6 +2,8 @@
 slug: range-on-an-e-bike-what-determines-it-and-how-you-can-extend-it
 title: "Range on an e-bike: what determines it and how you can extend it"
 description: "Why the range of a Pedelec varies so much: battery size, support level, weight, terrain, wind, tires and temperature, with practical tips for more kilometers per charge."
+image: /img/e-bike-reichweite-verlaengern.webp
+imageAlt: "Range on an e-bike: what determines it and how you can extend it"
 ---
 “How far can I go with one battery charge?” is the question that almost everyone asks before buying a Pedelec. The honest answer: It depends on many factors. The same battery can last for 120 kilometers one day and be empty after just 40 kilometers on another. If you understand what influences the range, you can plan it better and extend it significantly with a few simple habits.
 
