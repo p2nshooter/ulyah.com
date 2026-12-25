@@ -1,5 +1,5 @@
 =====================================================================
- KODE ADSENSE SEMUA DOMAIN — data per 2026-12-23
+ KODE ADSENSE SEMUA DOMAIN — data per 2026-12-25
 =====================================================================
 
  Perintah pemilik, 7 Des 2026: „Tolong Gunakan Code ini aja … cukup 1 kode adsense aja di setiap
@@ -10,8 +10,8 @@
  Perintah pemilik, 23 Des 2026: „Klo ada kode AdSense lain di hapus aja“ — ulyah.com, tilawa.de dan
  dawa.im pindah ke ca-pub-6560360898389273.
 
- Domain beriklan : 10 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
- Domain bersih   : 33 (tanpa cuplikan, tanpa tag meta, tanpa ads.txt)
+ Domain beriklan : 12 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
+ Domain bersih   : 31 (tanpa cuplikan, tanpa tag meta, tanpa ads.txt)
 
 ---------------------------------------------------------------------
  A. DOMAIN BERIKLAN — dikelompokkan per akun
@@ -49,7 +49,7 @@
    tilawa.de       ← ulyah.com · apps/web (tenant tilawa) · src/lib/ad-config.ts
    dawa.im         ← ulyah.com · apps/web (tenant dawaim) · src/lib/ad-config.ts
 
-[luaja.com]
+[luaja.com, xdaily.xyz, odaily.xyz]
 
  Ads.txt :
  google.com, pub-4906992051458194, DIRECT, f08c47fec0942fa0
@@ -62,6 +62,8 @@
  <meta name="google-adsense-account" content="ca-pub-4906992051458194">
 
    luaja.com       ← ulyah.com · luaja/src/lib/adsense.ts (membaca adsense-stack.json)
+   xdaily.xyz      ← ulyah.com · sites/xdaily.xyz (site.json + ADSENSE.txt)
+   odaily.xyz      ← ulyah.com · sites/odaily.xyz (site.json + ADSENSE.txt)
 
 [yapida.sch.id, xaa.es, axto.io]
 
@@ -95,7 +97,6 @@
    jai.lat
    lie.skin
    nexvilo.de
-   odaily.xyz
    oldco.in
    pab.lat
    profity.in
@@ -107,7 +108,6 @@
    rough.lat
    saved.lat
    velnixo.de
-   xdaily.xyz
    xko.es
    xscan.es
    zavik.de
