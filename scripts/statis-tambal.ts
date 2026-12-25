@@ -13,7 +13,7 @@
  *
  * Env: SITUS (domain), KELUAR (folder of the copy). Run with: npx tsx scripts/statis-tambal.ts
  */
-import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { LOCALE_SITE, isValidLocale, localeCanonicalUrl } from '../packages/shared/src/i18n';
 import { canonicalRoute, localizedRoute, routeLocales } from '../packages/shared/src/routes';
@@ -77,7 +77,13 @@ function jalan(dir: string): void {
 jalan(KELUAR);
 if (SITUS === 'ulyah.com') {
   const f = join(KELUAR, '_redirects');
-  const lama = (existsSync(f) ? readFileSync(f, 'utf8') : '').split('\n').filter((b) => b && !/^\/id(\/\*)? /.test(b));
+  let isi = '';
+  try {
+    isi = readFileSync(f, 'utf8');
+  } catch {
+    /* belum ada _redirects */
+  }
+  const lama = isi.split('\n').filter((b) => b && !/^\/id(\/\*)? /.test(b));
   writeFileSync(f, [...lama, '/id / 301', '/id/* /:splat 301'].join('\n') + '\n');
 }
 writeFileSync(join(KELUAR, 'ads.txt'), `google.com, ${PUB}, DIRECT, f08c47fec0942fa0\n`);
