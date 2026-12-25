@@ -336,7 +336,7 @@ async function satuArtikel(s, a) {
   }
   let body = isi.join("\n\n").replace(/\n{3,}/g, "\n\n");
   body = body.split("\n").map((ln) => (LARANGAN.test(ln) ? ln.split(/(?<=[.!?])\s+/).filter((k) => !LARANGAN.test(k)).join(" ") : ln)).join("\n");
-  const teman = s.artikel.filter((x) => x.data.category === kat && x.data.title && x.slug !== ulang?.x.slug).slice(-3);
+  const teman = s.artikel.filter((x) => x.data.category === kat && x.data.title).slice(-3);
   if (teman.length) body += `\n\n**${LANJUT[lang] ?? "Keep reading"}:** ${teman.map((x) => `[${x.data.title}](${s.site.paths?.article ?? "/"}${x.slug}/)`).join(" · ")}`;
   const n = kata(body);
   if (n < MIN_KATA(lang)) throw new Error(`terlalu pendek (${n} kata)`);
@@ -559,7 +559,7 @@ async function artikelHarian(s, a, af, uji = false, ulang = null) {
   // tulis ulang: tautan milik artikel itu sendiri dipertahankan (naskah barunya juga tidak membacanya → tetap "bacaan")
   const milik = ulang ? tautan(ulang.x.data) : [];
   const sumber = milik.length ? milik : [...sumberHit.entries()].sort((p, r) => r[1] - p[1]).slice(0, 3).map(([src]) => src);
-  const teman = s.artikel.filter((x) => x.data.category === kat && x.data.title).slice(-3);
+  const teman = s.artikel.filter((x) => x.data.category === kat && x.data.title && x.slug !== ulang?.x.slug).slice(-3);
   const lanjutan = teman.length ? `\n\n**${LANJUT[s.site.lang] ?? "Keep reading"}:** ${teman.map((x) => `[${x.data.title}](${s.site.paths?.article ?? "/"}${x.slug}/)`).join(" · ")}` : "";
   const ada = new Set(s.artikel.map((x) => x.slug));
   let slug = slugify(asli.title);
