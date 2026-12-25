@@ -30,4 +30,4 @@ If this site shows advertising, the ads come from third parties and are not reco
 
 ## Corrections
 
-If you find incorrect information, email **redaksi@1th.my.id**. We will check and correct it.
+If you find incorrect information, email **salam@ulyah.com**. We will check and correct it.

@@ -3,7 +3,7 @@ slug: about
 title: About us
 description: Who is behind QARF, why we write about coffee and tea and how our guides are created, from the bean to the tea leaf.
 ---
-QARF stands for **Source of aromatic roasts & fine teas**. QARF is a project by **p2nshooter** and a guide for anyone who wants to brew better coffee and tea at home without needing barista training or tea ceremony school.
+QARF stands for **Source of aromatic roasts & fine teas**. QARF is a project by **Yusron Efendi** and a guide for anyone who wants to brew better coffee and tea at home without needing barista training or tea ceremony school.
 
 ## Why QARF exists
 
@@ -32,4 +32,4 @@ QARF does not sell coffee, tea or appliances. We mention device types and method
 
 ## Write to us
 
-Have you discovered an error, a question about a preparation or a desired topic? Then we look forward to receiving a message to [kontakt@qarf.de](mailto:kontakt@qarf.de). You can find all the ways to get to us on the [Contact](/kontakt/) page.
+Have you discovered an error, a question about a preparation or a desired topic? Then we look forward to receiving a message to [salam@ulyah.com](mailto:salam@ulyah.com). You can find all the ways to get to us on the [Contact](/kontakt/) page.

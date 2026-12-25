@@ -11,7 +11,7 @@ En cumplimiento de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad d
 - **Nombre del sitio:** DAWO — Deporte, Actividad, Wellness y Ocio
 - **Dominio:** dawo.es
 - **Titular:** el editor de DAWO
-- **Correo de contacto:** [contacto@dawo.es](mailto:contacto@dawo.es)
+- **Correo de contacto:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Objeto
 

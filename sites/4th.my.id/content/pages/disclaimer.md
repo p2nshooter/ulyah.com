@@ -35,4 +35,4 @@ Links to outside sites are provided for convenience; we are not responsible for 
 
 ## Mistakes
 
-If you find an error, let us know at **redaksi@4th.my.id** so that it can be checked and corrected quickly.
+If you find an error, let us know at **salam@ulyah.com** so that it can be checked and corrected quickly.

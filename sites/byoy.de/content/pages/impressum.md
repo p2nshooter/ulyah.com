@@ -8,13 +8,13 @@ updated: 2026-10-05
 
 **Website:** byoy.de, BYOY (Biologisch, ohne Gift: Garten mit Herz)
 
-**Diensteanbieter:** p2nshooter, Herausgeber von BYOY
+**Diensteanbieter:** Yusron Efendi, Herausgeber von BYOY
 
-**Kontakt:** E-Mail [kontakt@byoy.de](mailto:kontakt@byoy.de)
+**Kontakt:** E-Mail [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-p2nshooter und die BYOY Redaktion, erreichbar unter der oben genannten E-Mail-Adresse.
+Yusron Efendi und die BYOY Redaktion, erreichbar unter der oben genannten E-Mail-Adresse.
 
 ## Hinweis zu den Ratgebern
 

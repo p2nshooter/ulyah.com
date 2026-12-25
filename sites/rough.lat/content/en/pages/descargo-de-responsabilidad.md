@@ -19,4 +19,4 @@ Gems are not regulated financial products: they lack a public reference price an
 
 ## Limitation of liability
 
-The publisher is not responsible for any loss or damage arising from the use of information on the site without appropriate professional advice. If you find an error, let us know at [contacto@rough.lat](mailto:contacto@rough.lat).
+The publisher is not responsible for any loss or damage arising from the use of information on the site without appropriate professional advice. If you find an error, let us know at [salam@ulyah.com](mailto:salam@ulyah.com).

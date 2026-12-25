@@ -18,7 +18,7 @@ Our idea is simple: a good travel guide is not a list of "the ten essential plac
 
 ## Who makes PAB
 
-PAB is an editorial project of **p2nshooter**. The editorial team writes and reviews the guides and signs them collectively. We don't invent trips, testimonials or reviews of hotels we haven't been to: what we publish are planning guides based on verifiable sources, and we say it that way.
+PAB is an editorial project of **Yusron Efendi**. The editorial team writes and reviews the guides and signs them collectively. We don't invent trips, testimonials or reviews of hotels we haven't been to: what we publish are planning guides based on verifiable sources, and we say it that way.
 
 ## Independence
 

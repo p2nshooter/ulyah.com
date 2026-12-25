@@ -35,4 +35,4 @@ Almost every browser lets you view, block or delete cookies through its privacy 
 
 ## Updates
 
-This policy may change if the services we use change. Questions about cookies can be sent to [redaksi@8th.my.id](mailto:redaksi@8th.my.id).
+This policy may change if the services we use change. Questions about cookies can be sent to [salam@ulyah.com](mailto:salam@ulyah.com).

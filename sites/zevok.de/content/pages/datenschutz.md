@@ -8,7 +8,7 @@ Beim Putzen gilt: nur so viel Reiniger wie nötig. Mit Daten halten wir es genau
 
 ## Verantwortlicher
 
-Verantwortlich für die Datenverarbeitung auf dieser Website ist p2nshooter als Herausgeber von ZEVOK, wie im [Impressum](/impressum/) angegeben. Du erreichst uns per E-Mail an [kontakt@zevok.de](mailto:kontakt@zevok.de).
+Verantwortlich für die Datenverarbeitung auf dieser Website ist Yusron Efendi als Herausgeber von ZEVOK, wie im [Impressum](/impressum/) angegeben. Du erreichst uns per E-Mail an [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Was du bei uns nicht angeben musst
 
@@ -70,7 +70,7 @@ Nach der DSGVO hast du gegenüber uns folgende Rechte:
 - **Widerspruch** gegen eine Verarbeitung, die auf unserem berechtigten Interesse beruht, aus Gründen, die sich aus deiner besonderen Situation ergeben (Art. 21)
 - **Widerruf** einer Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3)
 
-Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77), zum Beispiel in dem Bundesland, in dem du wohnst oder arbeitest. Für alle Anliegen genügt eine formlose E-Mail an [kontakt@zevok.de](mailto:kontakt@zevok.de).
+Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77), zum Beispiel in dem Bundesland, in dem du wohnst oder arbeitest. Für alle Anliegen genügt eine formlose E-Mail an [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Keine automatisierten Entscheidungen
 

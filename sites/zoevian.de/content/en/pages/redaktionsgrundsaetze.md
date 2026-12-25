@@ -27,7 +27,7 @@ We do not invent studies, quotes or numbers. We only present stock figures and t
 
 ## Corrections
 
-We revise our guides regularly, for example when recommendations change. Have you discovered an error? Write to us at [kontakt@zoevian.de](mailto:kontakt@zoevian.de). We check every information and correct anything that is incorrect or misleading.
+We revise our guides regularly, for example when recommendations change. Have you discovered an error? Write to us at [salam@ulyah.com](mailto:salam@ulyah.com). We check every information and correct anything that is incorrect or misleading.
 
 ## Own projects
 

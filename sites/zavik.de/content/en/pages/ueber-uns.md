@@ -36,7 +36,7 @@ The throne of King Solomon, it is said, had six tiers of ivory, and on each tier
 
 ## Who is behind ZAVIK
 
-ZAVIK is a project by **p2nshooter**, who also publishes other independent advice and knowledge sites. The texts are written by the ZAVIK editorial team. Questions, comments and corrections can be reached via the contact page below.
+ZAVIK is a project by **Yusron Efendi**, who also publishes other independent advice and knowledge sites. The texts are written by the ZAVIK editorial team. Questions, comments and corrections can be reached via the contact page below.
 
 ## contact
 

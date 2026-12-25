@@ -6,7 +6,7 @@ updated: 2026-11-02
 ---
 BYOY steht für „Biologisch, ohne Gift: Garten mit Herz". Hinter dem Namen steckt eine einfache Überzeugung: Ein Garten, der Gemüse, Obst und Beeren liefert, braucht keine chemisch-synthetischen Spritzmittel und keinen Kunstdünger aus dem Sack. Er braucht einen lebendigen Boden, kluge Planung, passende Sorten und Menschen, die hinschauen.
 
-BYOY ist ein Projekt von **p2nshooter**. Die Texte schreibt und pflegt die BYOY Redaktion.
+BYOY ist ein Projekt von **Yusron Efendi**. Die Texte schreibt und pflegt die BYOY Redaktion.
 
 ## Was du bei uns findest
 
@@ -33,4 +33,4 @@ Das Design von BYOY greift ein altes Bild auf: den Weinberg von Baal-Hamon aus d
 
 ## Kontakt
 
-Fragen, Hinweise auf Fehler oder Themenwünsche schickst du uns am besten per E-Mail an [kontakt@byoy.de](mailto:kontakt@byoy.de). Mehr dazu auf der Seite [Kontakt](/kontakt/).
+Fragen, Hinweise auf Fehler oder Themenwünsche schickst du uns am besten per E-Mail an [salam@ulyah.com](mailto:salam@ulyah.com). Mehr dazu auf der Seite [Kontakt](/kontakt/).

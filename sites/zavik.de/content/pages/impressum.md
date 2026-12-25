@@ -8,13 +8,13 @@ updated: 2026-10-04
 
 **Website:** zavik.de, ZAVIK (Zarte Vierbeiner, kluge Katzenpflege)
 
-**Diensteanbieter:** p2nshooter, Herausgeber von ZAVIK
+**Diensteanbieter:** Yusron Efendi, Herausgeber von ZAVIK
 
-**Kontakt:** E-Mail [kontakt@zavik.de](mailto:kontakt@zavik.de)
+**Kontakt:** E-Mail [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-p2nshooter und die Redaktion von ZAVIK, erreichbar unter der oben genannten E-Mail-Adresse.
+Yusron Efendi und die Redaktion von ZAVIK, erreichbar unter der oben genannten E-Mail-Adresse.
 
 ## Hinweis zu den Ratgebern
 

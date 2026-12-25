@@ -21,4 +21,4 @@ Articles on skin, beard, shaving or fragrance are indicative. If you have a skin
 
 ## Responsibility
 
-The publisher is not responsible for any damages that may arise from the use of published information without appropriate professional advice. If you detect an error, write to us at [contacto@rough.es](mailto:contacto@rough.es) and we will review it.
+The publisher is not responsible for any damages that may arise from the use of published information without appropriate professional advice. If you detect an error, write to us at [salam@ulyah.com](mailto:salam@ulyah.com) and we will review it.

@@ -45,4 +45,4 @@ Where the rules require consent for cookies that are not strictly necessary, inc
 
 ## Questions
 
-Questions about cookies on this site? Write to us at **[redaksi@7th.my.id](mailto:redaksi@7th.my.id)**.
+Questions about cookies on this site? Write to us at **[salam@ulyah.com](mailto:salam@ulyah.com)**.

@@ -4,7 +4,7 @@ description: How to reach the NASKARA editorial team with topic ideas, correctio
 ---
 We are glad to hear from readers. The quickest way to reach the NASKARA editorial team is by email:
 
-**[redaksi@7th.my.id](mailto:redaksi@7th.my.id)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 We read every message and try to reply within a few working days. At busy times a reply may take longer, and we apologise if it does.
 
@@ -28,3 +28,5 @@ NASKARA does not accept paid pieces disguised as editorial articles. If the site
 ## Your data
 
 The email address and message you send are used only to reply to you and are not shared with anyone else. The details are in our [Privacy Policy](/privacy-policy/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

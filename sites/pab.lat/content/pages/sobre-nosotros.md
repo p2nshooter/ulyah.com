@@ -19,7 +19,7 @@ Nuestra idea es sencilla: una buena guía de viaje no es una lista de "los diez 
 
 ## Quién hace PAB
 
-PAB es un proyecto editorial de **p2nshooter**. La redacción escribe y revisa las guías y firma de manera colectiva. No inventamos viajes, testimonios ni reseñas de hoteles en los que no estuvimos: lo que publicamos son guías de planificación basadas en fuentes verificables, y lo decimos así.
+PAB es un proyecto editorial de **Yusron Efendi**. La redacción escribe y revisa las guías y firma de manera colectiva. No inventamos viajes, testimonios ni reseñas de hoteles en los que no estuvimos: lo que publicamos son guías de planificación basadas en fuentes verificables, y lo decimos así.
 
 ## Independencia
 

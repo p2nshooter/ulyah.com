@@ -28,4 +28,4 @@ No está permitido intentar acceder a partes no públicas del sitio, sobrecargar
 
 ## Cambios
 
-Podemos modificar estas condiciones o el funcionamiento del sitio. La versión vigente es siempre la publicada en esta página, con su fecha de revisión. Para cualquier duda, escríbenos a [contacto@rough.es](mailto:contacto@rough.es).
+Podemos modificar estas condiciones o el funcionamiento del sitio. La versión vigente es siempre la publicada en esta página, con su fecha de revisión. Para cualquier duda, escríbenos a [salam@ulyah.com](mailto:salam@ulyah.com).

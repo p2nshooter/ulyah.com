@@ -17,4 +17,4 @@ We do not publish material prices or construction estimates: they vary by countr
 
 ## Responsibility
 
-The publisher is not responsible for damages, losses or costs arising from applying the information on the site without appropriate professional advice. If you detect an error, write to us at [contacto@dai.lat](mailto:contacto@dai.lat).
+The publisher is not responsible for damages, losses or costs arising from applying the information on the site without appropriate professional advice. If you detect an error, write to us at [salam@ulyah.com](mailto:salam@ulyah.com).

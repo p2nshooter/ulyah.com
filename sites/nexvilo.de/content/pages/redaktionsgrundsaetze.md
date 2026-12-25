@@ -28,7 +28,7 @@ Sicherheit braucht Aufmerksamkeit, keine Panik. Wir übertreiben keine Gefahren,
 
 ## Korrekturen
 
-Wir überarbeiten unsere Anleitungen, wenn sich Menüs, Funktionen oder Empfehlungen ändern. Hast du einen Fehler entdeckt? Schreib uns an [kontakt@nexvilo.de](mailto:kontakt@nexvilo.de). Wir prüfen jeden Hinweis und korrigieren, was falsch oder veraltet ist.
+Wir überarbeiten unsere Anleitungen, wenn sich Menüs, Funktionen oder Empfehlungen ändern. Hast du einen Fehler entdeckt? Schreib uns an [salam@ulyah.com](mailto:salam@ulyah.com). Wir prüfen jeden Hinweis und korrigieren, was falsch oder veraltet ist.
 
 ## Eigene Projekte
 

@@ -12,7 +12,7 @@ In accordance with Spanish Law 34/2002 of 11 July on Information Society Service
 - **Site name:** DAWO — Deporte, Actividad, Wellness y Ocio (sport, activity, wellness and leisure)
 - **Domain:** dawo.es
 - **Owner:** the publisher of DAWO
-- **Contact email:** [contacto@dawo.es](mailto:contacto@dawo.es)
+- **Contact email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Purpose
 

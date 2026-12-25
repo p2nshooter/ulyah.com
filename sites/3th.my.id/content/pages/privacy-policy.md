@@ -6,7 +6,7 @@ This policy explains how Tapak Lawas (3th.my.id), a reading site about architect
 
 ## Who controls the data
 
-The data controller for this site is the Tapak Lawas editorial team. Questions, requests or complaints about personal data can be sent to **redaksi@3th.my.id**.
+The data controller for this site is the Tapak Lawas editorial team. Questions, requests or complaints about personal data can be sent to **salam@ulyah.com**.
 
 ## The data we collect
 
@@ -46,7 +46,7 @@ Under the UU PDP you have the right to:
 - withdraw consent you have given;
 - object to particular processing and lodge a complaint.
 
-Send your request to redaksi@3th.my.id. We will reply as quickly as we can and tell you if any step requires verification.
+Send your request to salam@ulyah.com. We will reply as quickly as we can and tell you if any step requires verification.
 
 ## Children
 

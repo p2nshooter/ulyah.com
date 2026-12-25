@@ -56,4 +56,4 @@ The ZEVOK guides remain completely readable even without cookies, as do the clea
 
 ## Questions
 
-We will be happy to answer questions about this policy at [kontakt@zevok.de](mailto:kontakt@zevok.de). Who is responsible for the website can be found in [Imprint](/impressum/).
+We will be happy to answer questions about this policy at [salam@ulyah.com](mailto:salam@ulyah.com). Who is responsible for the website can be found in [Imprint](/impressum/).

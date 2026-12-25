@@ -30,4 +30,4 @@ Los datos gemológicos (dureza, índice de refracción, composición, tratamient
 
 ## Correcciones
 
-Si un artículo contiene un error, lo corregimos y actualizamos su fecha de revisión. Puedes avisarnos en [contacto@rough.es](mailto:contacto@rough.es).
+Si un artículo contiene un error, lo corregimos y actualizamos su fecha de revisión. Puedes avisarnos en [salam@ulyah.com](mailto:salam@ulyah.com).

@@ -28,4 +28,4 @@ LARASWARA does not sell instruments and receives no payment from shops, music st
 
 ## Get in touch
 
-Corrections, questions and topic ideas are very welcome. Send them to **redaksi@6th.my.id** or see our [contact](/contact/) page.
+Corrections, questions and topic ideas are very welcome. Send them to **salam@ulyah.com** or see our [contact](/contact/) page.

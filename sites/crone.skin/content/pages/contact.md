@@ -8,7 +8,7 @@ Letters from readers are the heart of any good magazine, and CRONE is no excepti
 
 ## How to reach us
 
-Email **hello@crone.skin**. A short subject line helps us pass your message to the right editor — for example "Story idea: learning the piano at 70" or "Correction: grey hair guide".
+Email **salam@ulyah.com**. A short subject line helps us pass your message to the right editor — for example "Story idea: learning the piano at 70" or "Correction: grey hair guide".
 
 ## What we welcome
 
@@ -24,3 +24,5 @@ We aim to reply within five working days. We read every message, though we may n
 ## Please note
 
 We do not publish guest posts, sponsored articles or paid links, and we do not sell advertising directly; advertising on CRONE is provided by Google AdSense. Please never send us passwords, bank details or identity documents — we will never ask for them.
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

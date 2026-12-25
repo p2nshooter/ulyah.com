@@ -5,7 +5,7 @@ description: Write to the ROUGH.LAT editorial team to propose topics, correct a 
 ---
 We want ROUGH.LAT to be useful for readers throughout Latin America, and for that we need to know what questions you have. Write to us at:
 
-**[contact@rough.lat](mailto:contacto@rough.lat)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## Topics you can write to us about
 

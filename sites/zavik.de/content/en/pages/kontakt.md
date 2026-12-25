@@ -5,7 +5,7 @@ description: This is how you can reach the ZAVIK editorial team, what you can wr
 ---
 We welcome messages from cat people. The best way to reach us is by email:
 
-**Email:** [kontakt@zavik.de](mailto:kontakt@zavik.de)
+**Email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 We read every message and usually respond within a week. Please understand if it takes a little longer during holiday periods.
 

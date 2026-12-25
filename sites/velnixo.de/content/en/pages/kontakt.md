@@ -5,7 +5,7 @@ description: This is how you can reach the VELNIXO editorial team - for question
 ---
 We look forward to every message. The quickest way to reach us is by email:
 
-**[kontakt@velnixo.de](mailto:kontakt@velnixo.de)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## What you can write to us about
 

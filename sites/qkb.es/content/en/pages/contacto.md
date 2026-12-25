@@ -5,7 +5,7 @@ description: How to write to the QKB workshop to ask questions about a recipe, p
 ---
 We love receiving messages from those who cook with our guides. You can write to us at:
 
-**Email:** [hello@qkb.es](mailto:hola@qkb.es)
+**Email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## What can you send us
 
@@ -24,3 +24,5 @@ We usually respond within three to five business days.
 ## Your data
 
 We use your email and message only to respond to you. We do not share them with third parties nor do we include them on shipping lists. Please see our [privacy policy](/politica-de-privacidad/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

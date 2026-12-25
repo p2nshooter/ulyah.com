@@ -5,7 +5,7 @@ description: This is how you can reach the ZOEVIAN editorial team - for question
 ---
 Do you have a question about one of our guides, discovered an error or made an observation that you would like to share? Feel free to write to us:
 
-**[kontakt@zoevian.de](mailto:kontakt@zoevian.de)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## What we are happy about
 

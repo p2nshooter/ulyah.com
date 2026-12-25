@@ -37,7 +37,7 @@ Der Thron des Königs Salomo, so wird erzählt, hatte sechs Stufen aus Elfenbein
 
 ## Wer hinter ZAVIK steht
 
-ZAVIK ist ein Projekt von **p2nshooter**, der auch weitere unabhängige Ratgeber- und Wissensseiten herausgibt. Die Texte schreibt die ZAVIK-Redaktion. Fragen, Hinweise und Korrekturen erreichen uns über die unten genannte Kontaktseite.
+ZAVIK ist ein Projekt von **Yusron Efendi**, der auch weitere unabhängige Ratgeber- und Wissensseiten herausgibt. Die Texte schreibt die ZAVIK-Redaktion. Fragen, Hinweise und Korrekturen erreichen uns über die unten genannte Kontaktseite.
 
 ## Kontakt
 

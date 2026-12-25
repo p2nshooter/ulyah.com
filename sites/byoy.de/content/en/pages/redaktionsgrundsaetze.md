@@ -30,7 +30,7 @@ BYOY is financed through automatically delivered ads from Google AdSense. Advert
 
 ## Bugs and updates
 
-We revise instructions if recommendations change or if readers point out errors to us. The "As of" date in the sidebar of each guide shows the last revision. You can send information to [kontakt@byoy.de](mailto:kontakt@byoy.de).
+We revise instructions if recommendations change or if readers point out errors to us. The "As of" date in the sidebar of each guide shows the last revision. You can send information to [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## language
 

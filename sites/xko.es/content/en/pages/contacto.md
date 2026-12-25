@@ -7,7 +7,7 @@ updated: 2026-11-09
 ---
 You can write to the XKO editorial team at:
 
-**Email:** [hola@xko.es](mailto:hola@xko.es)
+**Email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 We usually reply within a few working days. You are welcome to write in English or in Spanish.
 
@@ -26,3 +26,5 @@ We usually reply within a few working days. You are welcome to write in English 
 ## Privacy
 
 We will use your email address and your message only to reply to you. We do not share them with third parties or use them to send you advertising. More in our [privacy policy](/politica-de-privacidad/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

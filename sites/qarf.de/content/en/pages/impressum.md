@@ -7,13 +7,13 @@ description: Provider identification and legal information for qarf.de in accord
 
 **Website:** qarf.de, QARF (source of aromatic roasts & fine teas)
 
-**Service provider:** p2nshooter, publisher of QARF
+**Service provider:** Yusron Efendi, publisher of QARF
 
-**Contact:** Email [kontakt@qarf.de](mailto:kontakt@qarf.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the QARF editorial team, reachable at the above email address.
+Yusron Efendi and the QARF editorial team, reachable at the above email address.
 
 ## Note on the guides
 

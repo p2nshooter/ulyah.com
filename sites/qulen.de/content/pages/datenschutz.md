@@ -8,7 +8,7 @@ Bei QULEN liest du Geschichten und Lerntipps, ohne dich anzumelden, und wir möc
 
 ## Verantwortlicher
 
-Verantwortlich für die Datenverarbeitung auf dieser Website ist der im [Impressum](/impressum/) genannte Anbieter, p2nshooter. Du erreichst uns unter [kontakt@qulen.de](mailto:kontakt@qulen.de).
+Verantwortlich für die Datenverarbeitung auf dieser Website ist der im [Impressum](/impressum/) genannte Anbieter, Yusron Efendi. Du erreichst uns unter [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Was wir nicht erheben
 
@@ -50,7 +50,7 @@ Ob die kurze Feier-Animation zur Fußball-Weltmeisterschaft 2026 schon gezeigt w
 
 ## Deine Rechte
 
-Nach der DSGVO hast du das Recht auf Auskunft über die Daten, die wir über dich verarbeiten (Art. 15), auf Berichtigung (Art. 16), auf Löschung (Art. 17), auf Einschränkung der Verarbeitung (Art. 18), auf Datenübertragbarkeit (Art. 20) und auf Widerspruch gegen eine Verarbeitung, die auf berechtigten Interessen beruht (Art. 21). Eine Einwilligung kannst du jederzeit widerrufen (Art. 7 Abs. 3). Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77), zum Beispiel bei der Behörde des Bundeslandes, in dem du wohnst. Für Anfragen genügt eine E-Mail an [kontakt@qulen.de](mailto:kontakt@qulen.de). Diese Rechte hast du unabhängig von deinem Alter.
+Nach der DSGVO hast du das Recht auf Auskunft über die Daten, die wir über dich verarbeiten (Art. 15), auf Berichtigung (Art. 16), auf Löschung (Art. 17), auf Einschränkung der Verarbeitung (Art. 18), auf Datenübertragbarkeit (Art. 20) und auf Widerspruch gegen eine Verarbeitung, die auf berechtigten Interessen beruht (Art. 21). Eine Einwilligung kannst du jederzeit widerrufen (Art. 7 Abs. 3). Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77), zum Beispiel bei der Behörde des Bundeslandes, in dem du wohnst. Für Anfragen genügt eine E-Mail an [salam@ulyah.com](mailto:salam@ulyah.com). Diese Rechte hast du unabhängig von deinem Alter.
 
 ## Änderungen
 

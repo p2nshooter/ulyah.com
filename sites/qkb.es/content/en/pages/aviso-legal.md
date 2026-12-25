@@ -10,7 +10,7 @@ In compliance with Law 34/2002, of July 11, on Information Society Services and 
 - **Site name:** QKB — Cheese, Kefir and Pastries
 - **Domain:** qkb.es
 - **Owner:** the editor of QKB
-- **Contact email:** [hola@qkb.es](mailto:hola@qkb.es)
+- **Contact email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Object
 

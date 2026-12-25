@@ -8,13 +8,13 @@ updated: 2026-11-02
 
 **Website:** zevok.de, ZEVOK (Zuverlässig erklärt, von Ofen bis Kragen)
 
-**Diensteanbieter:** p2nshooter, Herausgeber von ZEVOK
+**Diensteanbieter:** Yusron Efendi, Herausgeber von ZEVOK
 
-**Kontakt:** E-Mail [kontakt@zevok.de](mailto:kontakt@zevok.de)
+**Kontakt:** E-Mail [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-p2nshooter und die Redaktion von ZEVOK, erreichbar unter der oben genannten E-Mail-Adresse.
+Yusron Efendi und die Redaktion von ZEVOK, erreichbar unter der oben genannten E-Mail-Adresse.
 
 ## Art des Angebots
 
@@ -34,7 +34,7 @@ ZEVOK nennt unter seinen Ratgebern und Werkzeugen die Quellen, auf die sich die 
 
 ## Hinweise auf Rechtsverletzungen
 
-Wenn du der Meinung bist, dass ein Inhalt auf ZEVOK deine Rechte verletzt oder rechtswidrig ist, schreib uns bitte an [kontakt@zevok.de](mailto:kontakt@zevok.de). Nenne dabei die Adresse der betroffenen Seite und beschreibe kurz, worum es geht. Wir prüfen jeden Hinweis und reagieren so schnell wie möglich.
+Wenn du der Meinung bist, dass ein Inhalt auf ZEVOK deine Rechte verletzt oder rechtswidrig ist, schreib uns bitte an [salam@ulyah.com](mailto:salam@ulyah.com). Nenne dabei die Adresse der betroffenen Seite und beschreibe kurz, worum es geht. Wir prüfen jeden Hinweis und reagieren so schnell wie möglich.
 
 ## Urheberrecht
 

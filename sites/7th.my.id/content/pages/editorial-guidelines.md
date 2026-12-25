@@ -45,4 +45,4 @@ Manuscripts are a shared heritage, and some are sacred to the communities that o
 
 ## Feedback
 
-These guidelines may develop over time. Suggestions and criticism can be sent to **[redaksi@7th.my.id](mailto:redaksi@7th.my.id)**.
+These guidelines may develop over time. Suggestions and criticism can be sent to **[salam@ulyah.com](mailto:salam@ulyah.com)**.

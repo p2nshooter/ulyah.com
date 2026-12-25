@@ -6,7 +6,7 @@ updated: 2026-10-05
 ---
 Wir freuen uns über Nachrichten von allen, die in Deutschland Urlaub machen, planen oder davon träumen. Am einfachsten erreichst du uns per E-Mail:
 
-**E-Mail:** [kontakt@zolun.de](mailto:kontakt@zolun.de)
+**E-Mail:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 Wir lesen jede Nachricht und bemühen uns, innerhalb von etwa einer Woche zu antworten. In der Hauptreisezeit kann es manchmal etwas länger dauern. Ein Kontaktformular gibt es bewusst nicht: So bleibt nachvollziehbar, wer was geschrieben hat, und wir speichern nichts, was wir nicht brauchen.
 

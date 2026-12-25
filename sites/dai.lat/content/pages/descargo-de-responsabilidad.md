@@ -18,4 +18,4 @@ No publicamos precios de materiales ni presupuestos de obra: varían por país, 
 
 ## Responsabilidad
 
-El editor no responde de daños, pérdidas o costos derivados de aplicar la información del sitio sin la asesoría profesional adecuada. Si detectas un error, escríbenos a [contacto@dai.lat](mailto:contacto@dai.lat).
+El editor no responde de daños, pérdidas o costos derivados de aplicar la información del sitio sin la asesoría profesional adecuada. Si detectas un error, escríbenos a [salam@ulyah.com](mailto:salam@ulyah.com).

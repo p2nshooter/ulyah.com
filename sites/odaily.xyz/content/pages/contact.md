@@ -6,7 +6,7 @@ updated: 2026-10-26
 ---
 We love hearing from home cooks. Whether a guide worked beautifully, a step confused you or your bread came out flat, write to us:
 
-**[hello@odaily.xyz](mailto:hello@odaily.xyz)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## What helps us most
 
@@ -23,3 +23,5 @@ We do not publish sponsored posts, paid reviews or guest articles with advertisi
 ## Your privacy
 
 We use your email address only to answer you. Please do not send personal health information or payment details. More in our [privacy policy](/privacy-policy/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

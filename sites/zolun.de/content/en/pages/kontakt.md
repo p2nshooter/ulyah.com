@@ -5,7 +5,7 @@ description: This is how you can reach the ZOLUN editorial team, what we can hel
 ---
 We look forward to hearing from everyone who is on, planning or dreaming of a holiday in Germany. The easiest way to reach us is by email:
 
-**Email:** [kontakt@zolun.de](mailto:kontakt@zolun.de)
+**Email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 We read every message and aim to respond within about a week. During peak travel times it can sometimes take a little longer. There is deliberately no contact form: This way it is clear who wrote what and we don't save anything that we don't need.
 

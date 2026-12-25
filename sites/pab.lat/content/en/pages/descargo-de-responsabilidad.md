@@ -23,4 +23,4 @@ When we mention costs, they are indicative and may vary by season, exchange rate
 
 ## Responsibility
 
-The publisher is not responsible for any losses, damages, delays or expenses arising from the use of the information on the site. If any information has changed, notify us at [contacto@pab.lat](mailto:contacto@pab.lat).
+The publisher is not responsible for any losses, damages, delays or expenses arising from the use of the information on the site. If any information has changed, notify us at [salam@ulyah.com](mailto:salam@ulyah.com).

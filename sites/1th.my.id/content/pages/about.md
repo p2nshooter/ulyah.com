@@ -31,4 +31,4 @@ We write for students who are new to art history, teachers looking for introduct
 
 ## Get in touch
 
-Topic suggestions, corrections or questions can be sent to **redaksi@1th.my.id**. Full details are on our [Contact](/contact/) page.
+Topic suggestions, corrections or questions can be sent to **salam@ulyah.com**. Full details are on our [Contact](/contact/) page.

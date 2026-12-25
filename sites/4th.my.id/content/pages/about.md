@@ -29,4 +29,4 @@ LUNGSI is run by a small editorial team as part of a network of knowledge sites 
 
 ## Get in touch
 
-Have a question about an heirloom cloth, spotted a mistake or want to suggest a topic? Write to **redaksi@4th.my.id**. Full details are on the [contact](/contact/) page.
+Have a question about an heirloom cloth, spotted a mistake or want to suggest a topic? Write to **salam@ulyah.com**. Full details are on the [contact](/contact/) page.

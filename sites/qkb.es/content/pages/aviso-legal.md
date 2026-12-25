@@ -11,7 +11,7 @@ En cumplimiento de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad d
 - **Nombre del sitio:** QKB — Queso, Kéfir y Bollería
 - **Dominio:** qkb.es
 - **Titular:** el editor de QKB
-- **Correo de contacto:** [hola@qkb.es](mailto:hola@qkb.es)
+- **Correo de contacto:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Objeto
 

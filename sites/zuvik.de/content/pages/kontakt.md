@@ -6,7 +6,7 @@ updated: 2026-10-04
 ---
 Wir lesen jede Nachricht. Am schnellsten erreicht ihr uns per E-Mail:
 
-**[kontakt@zuvik.de](mailto:kontakt@zuvik.de)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## Worüber wir uns freuen
 

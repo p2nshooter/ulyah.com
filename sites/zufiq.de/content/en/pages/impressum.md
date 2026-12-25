@@ -7,13 +7,13 @@ description: Provider identification and legal information for zufiq.de in accor
 
 **Website:** zufiq.de, ZUFIQ (Living contentedly, organizing wisely, quality instead of quantity)
 
-**Service provider:** p2nshooter, publisher of ZUFIQ
+**Service provider:** Yusron Efendi, publisher of ZUFIQ
 
-**Contact:** Email [kontakt@zufiq.de](mailto:kontakt@zufiq.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the editorial team of ZUFIQ, reachable at the above email address.
+Yusron Efendi and the editorial team of ZUFIQ, reachable at the above email address.
 
 ## Type of offer
 
@@ -37,7 +37,7 @@ Our pages may contain links to external websites, such as Google information pag
 
 ## Notices of legal violations
 
-If you believe that any content on ZUFIQ violates your rights or is unlawful, please write to us at [kontakt@zufiq.de](mailto:kontakt@zufiq.de). Mention the address of the affected page and briefly describe what it is about. We check every tip and respond as quickly as possible.
+If you believe that any content on ZUFIQ violates your rights or is unlawful, please write to us at [salam@ulyah.com](mailto:salam@ulyah.com). Mention the address of the affected page and briefly describe what it is about. We check every tip and respond as quickly as possible.
 
 ## copyright
 

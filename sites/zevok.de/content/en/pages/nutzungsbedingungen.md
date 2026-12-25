@@ -55,4 +55,4 @@ We may amend these Terms of Use if the website, its funding or the legal situati
 
 ## Applicable Law and Contact
 
-The law of the Federal Republic of Germany applies. Mandatory consumer protection regulations of the country in which you have your habitual residence remain unaffected. We will be happy to answer any questions you may have about these conditions at [kontakt@zevok.de](mailto:kontakt@zevok.de). Further information can be found in [Imprint](/impressum/).
+The law of the Federal Republic of Germany applies. Mandatory consumer protection regulations of the country in which you have your habitual residence remain unaffected. We will be happy to answer any questions you may have about these conditions at [salam@ulyah.com](mailto:salam@ulyah.com). Further information can be found in [Imprint](/impressum/).

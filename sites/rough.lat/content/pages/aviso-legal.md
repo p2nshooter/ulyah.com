@@ -10,8 +10,8 @@ Este aviso legal identifica al responsable del sitio web rough.lat y establece l
 
 - **Sitio web:** ROUGH.LAT — Gemas, piedras preciosas y joyería de América Latina
 - **Dominio:** rough.lat
-- **Titular y editor:** p2nshooter
-- **Contacto:** [contacto@rough.lat](mailto:contacto@rough.lat)
+- **Titular y editor:** Yusron Efendi
+- **Contacto:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Objeto del sitio
 

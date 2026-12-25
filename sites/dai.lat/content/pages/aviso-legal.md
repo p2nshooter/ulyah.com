@@ -10,8 +10,8 @@ Este aviso identifica al responsable del sitio web dai.lat y fija las condicione
 
 - **Sitio web:** DAI — Diseño, Arquitectura e Interiores
 - **Dominio:** dai.lat
-- **Titular y editor:** p2nshooter
-- **Contacto:** [contacto@dai.lat](mailto:contacto@dai.lat)
+- **Titular y editor:** Yusron Efendi
+- **Contacto:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Objeto
 

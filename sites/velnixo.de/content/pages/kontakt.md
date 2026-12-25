@@ -6,7 +6,7 @@ updated: 2026-10-26
 ---
 Wir freuen uns über jede Nachricht. Am schnellsten erreichst du uns per E-Mail:
 
-**[kontakt@velnixo.de](mailto:kontakt@velnixo.de)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## Worüber du uns schreiben kannst
 

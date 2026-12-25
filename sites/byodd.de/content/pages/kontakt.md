@@ -8,7 +8,7 @@ Wir freuen uns über Rückmeldungen. Ob du einen Fehler in einer Anleitung gefun
 
 ## E-Mail
 
-**[kontakt@byodd.de](mailto:kontakt@byodd.de)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 Wir lesen jede Nachricht und antworten in der Regel innerhalb weniger Werktage.
 
@@ -29,3 +29,5 @@ Wenn du uns schreibst, verwenden wir deine Angaben nur, um deine Nachricht zu be
 ## Rechtliches
 
 Die Angaben zum Anbieter dieser Website findest du im [Impressum](/impressum/).
+
+**Verantwortlich (Herausgeber):** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

@@ -8,7 +8,7 @@ This policy describes what information is processed when you read **xdaily.xyz**
 
 ## Who is responsible
 
-XDAILY (xdaily.xyz) is responsible for this website. Privacy questions go to **hello@xdaily.xyz**.
+XDAILY (xdaily.xyz) is responsible for this website. Privacy questions go to **salam@ulyah.com**.
 
 ## Information we collect ourselves
 
@@ -37,7 +37,7 @@ Anonymous counts are stored only as totals. Emails are deleted within two years,
 
 ## Your rights
 
-Depending on your location, you may have the right to access, correct or erase personal data, to object to processing and to lodge a complaint with a data protection authority. Email **hello@xdaily.xyz** with the subject "Privacy request".
+Depending on your location, you may have the right to access, correct or erase personal data, to object to processing and to lodge a complaint with a data protection authority. Email **salam@ulyah.com** with the subject "Privacy request".
 
 ## Children
 

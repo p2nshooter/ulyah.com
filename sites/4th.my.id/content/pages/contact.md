@@ -4,7 +4,7 @@ description: How to reach the LUNGSI editors with questions about Indonesian tex
 ---
 We are glad to hear from readers, whether you are a batik lover starting a collection, a maker, a teacher or a family sorting through a cupboard of inherited cloth. The easiest way to reach us is by email:
 
-**redaksi@4th.my.id**
+**salam@ulyah.com**
 
 We read every message. Because our editorial team is small, we usually reply within a few working days. Messages that correct facts in our guides are dealt with first.
 
@@ -24,3 +24,5 @@ We do not accept paid guest posts, hidden advertising links or requests to write
 If you send photos of a cloth with your question, please make sure they are yours. We never publish readers' photos on the site without the sender's written permission. Please do not send sensitive data such as identity numbers or financial details by email.
 
 Thank you for helping LUNGSI become a better place to learn about Indonesian textiles.
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

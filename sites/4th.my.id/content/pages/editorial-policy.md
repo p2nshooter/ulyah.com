@@ -26,7 +26,7 @@ LUNGSI is not paid to publish guides, mention shops or rate products. The page t
 
 ## 6. Dates, updates and corrections
 
-Every guide shows the date it was published. When we update the content in a meaningful way, the update date appears at the top of the guide and is listed on our updates page. Factual errors are corrected as soon as they are confirmed. You can report an error to **redaksi@4th.my.id**.
+Every guide shows the date it was published. When we update the content in a meaningful way, the update date appears at the top of the guide and is listed on our updates page. Factual errors are corrected as soon as they are confirmed. You can report an error to **salam@ulyah.com**.
 
 ## 7. Language
 

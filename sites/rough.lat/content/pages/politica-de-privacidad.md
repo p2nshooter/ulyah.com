@@ -8,7 +8,7 @@ Esta política describe qué información se trata cuando lees ROUGH.LAT y cómo
 
 ## Responsable
 
-El responsable del tratamiento es p2nshooter, editor de ROUGH.LAT. Contacto: [contacto@rough.lat](mailto:contacto@rough.lat).
+El responsable del tratamiento es Yusron Efendi, editor de ROUGH.LAT. Contacto: [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Información que tratamos
 

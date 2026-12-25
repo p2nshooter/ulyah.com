@@ -9,8 +9,8 @@ In compliance with Law 34/2002, of July 11, on Information Society Services and 
 
 - **Site name:** ROUGH — Rough gems, jewelry and style with character
 - **Domain:** rough.es
-- **Owner and editor:** p2nshooter
-- **Contact email:** [contacto@rough.es](mailto:contacto@rough.es)
+- **Owner and editor:** Yusron Efendi
+- **Contact email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Object
 

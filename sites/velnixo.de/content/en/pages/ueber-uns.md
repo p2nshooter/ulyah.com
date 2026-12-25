@@ -28,4 +28,4 @@ The site is free and is funded by ads from Google AdSense. The ads are labeled a
 
 ## Contact
 
-We are happy to accept questions, tips on errors and topic requests at [kontakt@velnixo.de](mailto:kontakt@velnixo.de). Find out more on the [Contact](/kontakt/) page.
+We are happy to accept questions, tips on errors and topic requests at [salam@ulyah.com](mailto:salam@ulyah.com). Find out more on the [Contact](/kontakt/) page.

@@ -7,7 +7,7 @@ At DAI we process the minimum data possible. This policy explains what they are 
 
 ## Responsible
 
-p2nshooter, DAI editor. Contact: [contacto@dai.lat](mailto:contacto@dai.lat).
+Yusron Efendi, DAI editor. Contact: [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Data we process
 

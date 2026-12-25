@@ -4,7 +4,7 @@ description: Die Bedingungen für die Nutzung von byoy.de: Zweck der Inhalte, er
 order: 13
 updated: 2026-10-05
 ---
-Mit dem Besuch von byoy.de akzeptierst du die folgenden Bedingungen. Sie sollen fair und verständlich sein. Wenn dir etwas unklar ist, schreib uns an [kontakt@byoy.de](mailto:kontakt@byoy.de).
+Mit dem Besuch von byoy.de akzeptierst du die folgenden Bedingungen. Sie sollen fair und verständlich sein. Wenn dir etwas unklar ist, schreib uns an [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Zweck der Website
 

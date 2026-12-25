@@ -7,7 +7,7 @@ With this declaration we inform you in accordance with Art. 13 GDPR about what d
 
 ## Responsible person
 
-The provider named in [Imprint](/impressum/) is responsible. You can reach us at [kontakt@nexvilo.de](mailto:kontakt@nexvilo.de).
+The provider named in [Imprint](/impressum/) is responsible. You can reach us at [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Provision of the website
 

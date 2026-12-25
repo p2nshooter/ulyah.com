@@ -33,4 +33,4 @@ QURM shows ads from Google AdSense. Advertisers are responsible for products and
 
 ## Changes and Applicable Law
 
-We may adjust these terms and conditions; The version published here applies. German law applies. We answer questions at [kontakt@qurm.de](mailto:kontakt@qurm.de).
+We may adjust these terms and conditions; The version published here applies. German law applies. We answer questions at [salam@ulyah.com](mailto:salam@ulyah.com).

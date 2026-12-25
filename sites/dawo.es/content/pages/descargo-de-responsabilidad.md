@@ -20,7 +20,7 @@ Cuando hablamos de zapatillas, palas, botas u otro material deportivo, explicamo
 
 ## Exactitud y actualización
 
-Los reglamentos deportivos y las recomendaciones científicas cambian. Revisamos los artículos periódicamente, pero puede haber información que haya quedado desactualizada. Si detectas un error, escríbenos a [contacto@dawo.es](mailto:contacto@dawo.es) y lo revisaremos.
+Los reglamentos deportivos y las recomendaciones científicas cambian. Revisamos los artículos periódicamente, pero puede haber información que haya quedado desactualizada. Si detectas un error, escríbenos a [salam@ulyah.com](mailto:salam@ulyah.com) y lo revisaremos.
 
 ## Responsabilidad
 

@@ -8,13 +8,13 @@ updated: 2026-10-05
 
 **Website:** zolun.de, ZOLUN (Zwischen Ostsee, Land und Nordsee)
 
-**Diensteanbieter:** p2nshooter, Herausgeber von ZOLUN
+**Diensteanbieter:** Yusron Efendi, Herausgeber von ZOLUN
 
-**Kontakt:** E-Mail [kontakt@zolun.de](mailto:kontakt@zolun.de)
+**Kontakt:** E-Mail [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-p2nshooter und die Redaktion von ZOLUN, erreichbar unter der oben genannten E-Mail-Adresse.
+Yusron Efendi und die Redaktion von ZOLUN, erreichbar unter der oben genannten E-Mail-Adresse.
 
 ## Art des Angebots
 
@@ -40,7 +40,7 @@ Unsere Ratgeber nennen an vielen Stellen die zuständigen Verkehrsunternehmen, R
 
 ## Hinweise auf Rechtsverletzungen
 
-Wenn du der Meinung bist, dass ein Inhalt auf ZOLUN deine Rechte verletzt oder rechtswidrig ist, schreib uns bitte an [kontakt@zolun.de](mailto:kontakt@zolun.de). Nenne dabei die Adresse der betroffenen Seite und beschreibe kurz, worum es geht. Wir prüfen jeden Hinweis und reagieren so schnell wie möglich.
+Wenn du der Meinung bist, dass ein Inhalt auf ZOLUN deine Rechte verletzt oder rechtswidrig ist, schreib uns bitte an [salam@ulyah.com](mailto:salam@ulyah.com). Nenne dabei die Adresse der betroffenen Seite und beschreibe kurz, worum es geht. Wir prüfen jeden Hinweis und reagieren so schnell wie möglich.
 
 ## Urheberrecht
 

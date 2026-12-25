@@ -5,7 +5,7 @@ description: "This is how you can reach the QARF editorial team: Questions about
 ---
 The easiest way to reach the QARF editorial team is by email:
 
-**Email:** [kontakt@qarf.de](mailto:kontakt@qarf.de)
+**Email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 We read every message and usually respond within a few business days. Please understand if it takes a little longer during busy weeks.
 
@@ -24,4 +24,4 @@ We also do not test submitted products and do not accept paid posts, guest artic
 
 ## Provider
 
-QARF is a project by p2nshooter. You can find the complete provider details in [Imprint](/impressum/).
+QARF is a project by Yusron Efendi. You can find the complete provider details in [Imprint](/impressum/).

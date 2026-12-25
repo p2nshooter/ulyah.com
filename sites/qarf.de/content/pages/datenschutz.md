@@ -8,7 +8,7 @@ Der Schutz deiner Daten ist uns wichtig. Diese Erklärung informiert dich nach A
 
 ## Verantwortlicher
 
-Verantwortlich für die Datenverarbeitung ist der im [Impressum](/impressum/) genannte Anbieter, erreichbar unter [kontakt@qarf.de](mailto:kontakt@qarf.de).
+Verantwortlich für die Datenverarbeitung ist der im [Impressum](/impressum/) genannte Anbieter, erreichbar unter [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Hosting und Server-Protokolle
 

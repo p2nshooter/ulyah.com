@@ -6,7 +6,7 @@ updated: 2026-10-26
 ---
 Du hast eine Frage zu einer unserer Anleitungen, ein Menü sieht bei dir inzwischen anders aus oder du wünschst dir ein Thema? Schreib uns:
 
-**[kontakt@nexvilo.de](mailto:kontakt@nexvilo.de)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## Worüber wir uns freuen
 

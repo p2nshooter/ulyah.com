@@ -37,4 +37,4 @@ Im ersten Buch der Könige wird erzählt, dass König Salomo eine Flotte von Tar
 
 ## Wer hinter ZOLUN steht
 
-ZOLUN ist ein Projekt von **p2nshooter**, der auch weitere unabhängige Ratgeber- und Wissensseiten herausgibt. Die Texte schreibt die ZOLUN-Redaktion. Du erreichst uns per E-Mail an [kontakt@zolun.de](mailto:kontakt@zolun.de). Fragen, Themenwünsche und Hinweise auf veraltete Angaben sind ausdrücklich willkommen, mehr dazu auf der Seite [Kontakt](/kontakt/).
+ZOLUN ist ein Projekt von **Yusron Efendi**, der auch weitere unabhängige Ratgeber- und Wissensseiten herausgibt. Die Texte schreibt die ZOLUN-Redaktion. Du erreichst uns per E-Mail an [salam@ulyah.com](mailto:salam@ulyah.com). Fragen, Themenwünsche und Hinweise auf veraltete Angaben sind ausdrücklich willkommen, mehr dazu auf der Seite [Kontakt](/kontakt/).

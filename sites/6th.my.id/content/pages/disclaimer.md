@@ -31,4 +31,4 @@ We provide links to outside sites as additional reading; we do not control their
 
 ## Mistakes
 
-Although we are careful, mistakes are still possible. Let us know at **redaksi@6th.my.id** so that we can correct them quickly.
+Although we are careful, mistakes are still possible. Let us know at **salam@ulyah.com** so that we can correct them quickly.

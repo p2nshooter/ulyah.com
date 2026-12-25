@@ -24,4 +24,4 @@ Cuando mencionamos costos, son orientativos y pueden variar por temporada, tipo 
 
 ## Responsabilidad
 
-El editor no responde de pérdidas, daños, retrasos ni gastos derivados del uso de la información del sitio. Si un dato ha cambiado, avísanos en [contacto@pab.lat](mailto:contacto@pab.lat).
+El editor no responde de pérdidas, daños, retrasos ni gastos derivados del uso de la información del sitio. Si un dato ha cambiado, avísanos en [salam@ulyah.com](mailto:salam@ulyah.com).

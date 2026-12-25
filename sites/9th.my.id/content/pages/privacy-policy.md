@@ -6,7 +6,7 @@ This Privacy Policy explains how KRAYONA (9th.my.id) treats data when you open o
 
 ## Data controller
 
-KRAYONA is run by the KRAYONA editorial team. Questions and requests about personal data can be sent to [redaksi@9th.my.id](mailto:redaksi@9th.my.id) with the subject "Personal Data".
+KRAYONA is run by the KRAYONA editorial team. Questions and requests about personal data can be sent to [salam@ulyah.com](mailto:salam@ulyah.com) with the subject "Personal Data".
 
 ## Data we process
 

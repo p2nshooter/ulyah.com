@@ -4,7 +4,7 @@ description: Contact the KOLEKTA editors for corrections, topic ideas about coll
 ---
 The KOLEKTA editorial team can be reached by email:
 
-**[redaksi@auctions.my.id](mailto:redaksi@auctions.my.id)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 We read every message. We usually reply within a few working days, depending on how many messages arrive.
 
@@ -24,3 +24,5 @@ KOLEKTA does not give price estimates, does not check authenticity from photos a
 The KOLEKTA editors will never ask for money, bank account numbers, passwords or verification codes. We do not offer auction services on anyone's behalf. If someone claims to be KOLEKTA and asks for payment or personal data, do not respond and do not transfer anything.
 
 To help us follow up quickly, include a link to the article you mean and a short description. Please do not send identity documents or financial data.
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

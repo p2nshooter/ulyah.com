@@ -8,7 +8,7 @@ This policy explains what happens to information when you visit **odaily.xyz**. 
 
 ## Who is responsible
 
-ODAILY (odaily.xyz) is responsible for this website. Privacy questions can be sent to **hello@odaily.xyz**.
+ODAILY (odaily.xyz) is responsible for this website. Privacy questions can be sent to **salam@ulyah.com**.
 
 ## What we collect ourselves
 
@@ -37,7 +37,7 @@ Anonymous page counts are kept only as totals. Emails are deleted after two year
 
 ## Your rights
 
-Depending on where you live, you may have rights to access, correct or delete personal data about you, to object to its use and to complain to a data protection authority. Write to **hello@odaily.xyz** with the subject "Privacy request".
+Depending on where you live, you may have rights to access, correct or delete personal data about you, to object to its use and to complain to a data protection authority. Write to **salam@ulyah.com** with the subject "Privacy request".
 
 ## Children
 

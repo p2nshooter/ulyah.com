@@ -4,7 +4,7 @@ description: How to reach the Kanvastara editorial team with corrections, art hi
 ---
 We are glad to hear from readers. The only official channel for Kanvastara is email:
 
-**redaksi@1th.my.id**
+**salam@ulyah.com**
 
 We have no customer phone line, no office open to visitors and no account that sells anything in Kanvastara's name. If anyone claims to be from our editorial team and asks for money or personal data, ignore them and let us know.
 
@@ -25,3 +25,5 @@ We read every message and try to reply within a few working days. Messages with 
 ## Your data
 
 Your email address and message are used only to answer and follow up your message. Full details are in our [Privacy Policy](/privacy-policy/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

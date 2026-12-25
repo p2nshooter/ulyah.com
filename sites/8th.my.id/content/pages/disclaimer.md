@@ -31,4 +31,4 @@ Links to other sites are provided for readers' convenience. We are not responsib
 
 ## Mistakes and corrections
 
-Although we try to be careful, pieces may contain errors or information that is no longer current. If you find one, let us know at [redaksi@8th.my.id](mailto:redaksi@8th.my.id).
+Although we try to be careful, pieces may contain errors or information that is no longer current. If you find one, let us know at [salam@ulyah.com](mailto:salam@ulyah.com).

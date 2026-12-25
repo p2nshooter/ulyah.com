@@ -9,7 +9,7 @@ The name says almost everything. *Rough* is the word the gem trade uses for uncu
 
 ## Who makes ROUGH
 
-ROUGH is an editorial project of **p2nshooter**, independent publisher of several thematic magazines. The texts are written and reviewed by the ROUGH editorial team, which signs collectively. We do not invent authors, academic titles or personal experiences to give authority to a text: we prefer that the content itself, with its explanations and sources, be the one that wins it.
+ROUGH is an editorial project of **Yusron Efendi**, independent publisher of several thematic magazines. The texts are written and reviewed by the ROUGH editorial team, which signs collectively. We do not invent authors, academic titles or personal experiences to give authority to a text: we prefer that the content itself, with its explanations and sources, be the one that wins it.
 
 ## What you will find here
 

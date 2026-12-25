@@ -27,4 +27,4 @@ In regions where consent is required, Google's consent message lets you decide b
 
 Your browser's privacy settings let you view, block and delete cookies. XDAILY works normally with third-party cookies blocked; ads will simply be less personalised.
 
-Questions are welcome at **hello@xdaily.xyz**. More details are in our [privacy policy](/privacy-policy/).
+Questions are welcome at **salam@ulyah.com**. More details are in our [privacy policy](/privacy-policy/).

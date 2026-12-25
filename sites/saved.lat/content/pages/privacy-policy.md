@@ -8,7 +8,7 @@ This policy explains what information is collected when you visit **saved.lat**,
 
 ## Who is responsible
 
-SAVED (saved.lat) is responsible for this website. You can contact us about privacy at **hello@saved.lat**.
+SAVED (saved.lat) is responsible for this website. You can contact us about privacy at **salam@ulyah.com**.
 
 ## Information we collect ourselves
 
@@ -37,7 +37,7 @@ Our anonymous page statistics are kept in aggregate. Emails are kept for up to t
 
 ## Your rights
 
-Depending on where you live, you may have the right to access, correct or delete personal data about you, to object to processing and to complain to a data protection authority. To exercise these rights, write to **hello@saved.lat** with the subject "Privacy request".
+Depending on where you live, you may have the right to access, correct or delete personal data about you, to object to processing and to complain to a data protection authority. To exercise these rights, write to **salam@ulyah.com** with the subject "Privacy request".
 
 ## Children
 

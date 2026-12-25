@@ -27,4 +27,4 @@ Where consent is required, Google's consent message lets you choose before cooki
 
 All modern browsers let you view, block and delete cookies in their privacy settings. If you block third-party cookies, ODAILY still works; you will simply see less personalised advertising.
 
-Questions? Write to **hello@odaily.xyz** or read our [privacy policy](/privacy-policy/).
+Questions? Write to **salam@ulyah.com** or read our [privacy policy](/privacy-policy/).

@@ -31,4 +31,4 @@ We write to you directly, explain technical terms the first time they appear and
 
 ## Corrections and updates
 
-We revise guides when recommendations change or errors are reported to us. The date under “As of” shows the last revision. We would be grateful to receive information about errors at [kontakt@qarf.de](mailto:kontakt@qarf.de).
+We revise guides when recommendations change or errors are reported to us. The date under “As of” shows the last revision. We would be grateful to receive information about errors at [salam@ulyah.com](mailto:salam@ulyah.com).

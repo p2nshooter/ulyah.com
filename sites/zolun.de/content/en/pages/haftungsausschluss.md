@@ -35,4 +35,4 @@ Our guides name places where you can find up-to-date information. If you access 
 
 ## Liability
 
-You are responsible for decisions you make based on our content, to the extent permitted by law. Liability for intent and gross negligence as well as for damages resulting from injury to life, body or health remains unaffected. We would be grateful to receive information about errors or outdated information at [kontakt@zolun.de](mailto:kontakt@zolun.de). Our [editorial principles](/redaktionsgrundsaetze/) describe how we deal with sources and corrections.
+You are responsible for decisions you make based on our content, to the extent permitted by law. Liability for intent and gross negligence as well as for damages resulting from injury to life, body or health remains unaffected. We would be grateful to receive information about errors or outdated information at [salam@ulyah.com](mailto:salam@ulyah.com). Our [editorial principles](/redaktionsgrundsaetze/) describe how we deal with sources and corrections.

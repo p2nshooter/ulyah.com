@@ -1,12 +1,12 @@
 ---
 title: Kontakt
-description: So erreichst du die BYOY Redaktion: Fragen zum Bio-Garten, Hinweise auf Fehler, Themenwünsche und Anfragen per E-Mail an kontakt@byoy.de.
+description: So erreichst du die BYOY Redaktion: Fragen zum Bio-Garten, Hinweise auf Fehler, Themenwünsche und Anfragen per E-Mail an salam@ulyah.com.
 order: 2
 updated: 2026-10-05
 ---
 Du hast eine Frage zu einer Anleitung, einen Fehler entdeckt oder wünschst dir ein Thema, das bei BYOY noch fehlt? Schreib uns. Wir lesen jede Nachricht.
 
-**E-Mail:** [kontakt@byoy.de](mailto:kontakt@byoy.de)
+**E-Mail:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Wobei wir helfen können
 

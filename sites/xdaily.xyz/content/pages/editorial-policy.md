@@ -32,4 +32,4 @@ We are not paid by companies or institutions to cover topics. Advertising comes 
 
 ## Corrections
 
-Found an error? Write to [hello@xdaily.xyz](mailto:hello@xdaily.xyz). We review every report, correct mistakes promptly and update the review date shown on the page.
+Found an error? Write to [salam@ulyah.com](mailto:salam@ulyah.com). We review every report, correct mistakes promptly and update the review date shown on the page.

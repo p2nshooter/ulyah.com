@@ -4,7 +4,7 @@ description: Wer hinter QARF steht, warum wir über Kaffee und Tee schreiben und
 order: 1
 updated: 2026-10-05
 ---
-QARF steht für **Quelle aromatischer Röstungen & feiner Tees**. QARF ist ein Projekt von **p2nshooter** und ein Ratgeber für alle, die zu Hause besseren Kaffee und Tee aufbrühen möchten, ohne dafür eine Barista-Ausbildung oder eine Teezeremonie-Schule zu brauchen.
+QARF steht für **Quelle aromatischer Röstungen & feiner Tees**. QARF ist ein Projekt von **Yusron Efendi** und ein Ratgeber für alle, die zu Hause besseren Kaffee und Tee aufbrühen möchten, ohne dafür eine Barista-Ausbildung oder eine Teezeremonie-Schule zu brauchen.
 
 ## Warum es QARF gibt
 
@@ -33,4 +33,4 @@ QARF verkauft weder Kaffee noch Tee noch Geräte. Wir nennen Gerätetypen und Me
 
 ## Schreib uns
 
-Hast du einen Fehler entdeckt, eine Frage zu einer Zubereitung oder einen Themenwunsch? Dann freuen wir uns über eine Nachricht an [kontakt@qarf.de](mailto:kontakt@qarf.de). Alle Wege zu uns findest du auf der Seite [Kontakt](/kontakt/).
+Hast du einen Fehler entdeckt, eine Frage zu einer Zubereitung oder einen Themenwunsch? Dann freuen wir uns über eine Nachricht an [salam@ulyah.com](mailto:salam@ulyah.com). Alle Wege zu uns findest du auf der Seite [Kontakt](/kontakt/).

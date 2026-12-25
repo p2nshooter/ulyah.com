@@ -6,7 +6,7 @@ updated: 2026-10-26
 ---
 Du hast eine Frage zu einem unserer Ratgeber, einen Fehler entdeckt oder eine Beobachtung gemacht, die du teilen möchtest? Schreib uns gern:
 
-**[kontakt@zoevian.de](mailto:kontakt@zoevian.de)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## Worüber wir uns freuen
 

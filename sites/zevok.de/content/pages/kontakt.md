@@ -6,7 +6,7 @@ updated: 2026-10-05
 ---
 Wir freuen uns über Nachrichten von allen, die ihren Haushalt gern im Griff haben, oder es gern hätten. Am besten erreichst du uns per E-Mail:
 
-**E-Mail:** [kontakt@zevok.de](mailto:kontakt@zevok.de)
+**E-Mail:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 Wir lesen jede Nachricht und antworten in der Regel innerhalb einer Woche. In Ferienzeiten kann es etwas länger dauern.
 

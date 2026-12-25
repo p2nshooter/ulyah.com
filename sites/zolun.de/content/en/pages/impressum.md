@@ -7,13 +7,13 @@ description: Provider identification and legal information for zolun.de in accor
 
 **Website:** zolun.de, ZOLUN (Between the Baltic Sea, Land and North Sea)
 
-**Service Provider:** p2nshooter, publisher of ZOLUN
+**Service Provider:** Yusron Efendi, publisher of ZOLUN
 
-**Contact:** Email [kontakt@zolun.de](mailto:kontakt@zolun.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the ZOLUN editorial team, reachable at the above email address.
+Yusron Efendi and the ZOLUN editorial team, reachable at the above email address.
 
 ## Type of offer
 
@@ -39,7 +39,7 @@ In many places, our guides name the responsible transport companies, shipping co
 
 ## Notices of legal violations
 
-If you believe that any content on ZOLUN violates your rights or is unlawful, please write to us at [kontakt@zolun.de](mailto:kontakt@zolun.de). Mention the address of the affected page and briefly describe what it is about. We check every tip and respond as quickly as possible.
+If you believe that any content on ZOLUN violates your rights or is unlawful, please write to us at [salam@ulyah.com](mailto:salam@ulyah.com). Mention the address of the affected page and briefly describe what it is about. We check every tip and respond as quickly as possible.
 
 ## copyright
 

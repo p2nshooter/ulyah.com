@@ -20,4 +20,4 @@ Las gemas no son productos financieros regulados: carecen de un precio público 
 
 ## Limitación de responsabilidad
 
-El editor no se hace responsable de pérdidas o daños derivados del uso de la información del sitio sin el asesoramiento profesional adecuado. Si encuentras un error, avísanos en [contacto@rough.lat](mailto:contacto@rough.lat).
+El editor no se hace responsable de pérdidas o daños derivados del uso de la información del sitio sin el asesoramiento profesional adecuado. Si encuentras un error, avísanos en [salam@ulyah.com](mailto:salam@ulyah.com).

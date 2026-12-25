@@ -27,7 +27,7 @@ Security requires attention, not panic. We don't exaggerate threats to get click
 
 ## Corrections
 
-We revise our guides as menus, features or recommendations change. Have you discovered an error? Write to us at [kontakt@nexvilo.de](mailto:kontakt@nexvilo.de). We check every notice and correct anything that is incorrect or out of date.
+We revise our guides as menus, features or recommendations change. Have you discovered an error? Write to us at [salam@ulyah.com](mailto:salam@ulyah.com). We check every notice and correct anything that is incorrect or out of date.
 
 ## Own projects
 

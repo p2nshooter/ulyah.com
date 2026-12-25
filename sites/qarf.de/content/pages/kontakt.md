@@ -6,7 +6,7 @@ updated: 2026-10-05
 ---
 Du erreichst die QARF Redaktion am einfachsten per E-Mail:
 
-**E-Mail:** [kontakt@qarf.de](mailto:kontakt@qarf.de)
+**E-Mail:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 Wir lesen jede Nachricht und antworten in der Regel innerhalb weniger Werktage. Bitte hab Verständnis, wenn es in arbeitsreichen Wochen etwas länger dauert.
 
@@ -25,4 +25,4 @@ Wir testen außerdem keine eingesandten Produkte und nehmen keine bezahlten Beit
 
 ## Anbieter
 
-QARF ist ein Projekt von p2nshooter. Die vollständigen Anbieterangaben findest du im [Impressum](/impressum/).
+QARF ist ein Projekt von Yusron Efendi. Die vollständigen Anbieterangaben findest du im [Impressum](/impressum/).

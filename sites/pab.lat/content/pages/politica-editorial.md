@@ -23,4 +23,4 @@ Los datos prácticos se contrastan con fuentes oficiales: oficinas de turismo, a
 
 ## Correcciones
 
-Si una guía contiene un error o un dato desactualizado, la corregimos y actualizamos su fecha. Escríbenos a [contacto@pab.lat](mailto:contacto@pab.lat).
+Si una guía contiene un error o un dato desactualizado, la corregimos y actualizamos su fecha. Escríbenos a [salam@ulyah.com](mailto:salam@ulyah.com).

@@ -7,7 +7,7 @@ For us, a quiet everyday life is also part of how we handle data: we collect as 
 
 ## Responsible person
 
-The provider named in [Imprint](/impressum/) is responsible for data processing on this website. You can reach us at [kontakt@zufiq.de](mailto:kontakt@zufiq.de).
+The provider named in [Imprint](/impressum/) is responsible for data processing on this website. You can reach us at [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## No account, no forms
 
@@ -49,7 +49,7 @@ Your browser will remember in the session memory whether the short celebration a
 
 ## Your rights
 
-According to the GDPR, you have the right to information about your stored data (Article 15), to rectification (Article 16), to deletion (Article 17), to restriction of processing (Article 18), to data portability (Article 20) and to object to processing based on legitimate interests (Article 21). You can revoke your consent at any time (Art. 7 Para. 3). You also have the right to complain to a data protection supervisory authority (Article 77), for example in the federal state in which you live. For inquiries, simply send an email to [kontakt@zufiq.de](mailto:kontakt@zufiq.de).
+According to the GDPR, you have the right to information about your stored data (Article 15), to rectification (Article 16), to deletion (Article 17), to restriction of processing (Article 18), to data portability (Article 20) and to object to processing based on legitimate interests (Article 21). You can revoke your consent at any time (Art. 7 Para. 3). You also have the right to complain to a data protection supervisory authority (Article 77), for example in the federal state in which you live. For inquiries, simply send an email to [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## No automated decisions
 

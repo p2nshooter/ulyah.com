@@ -36,4 +36,4 @@ You agree not to interfere with the working of the site, for example by sending 
 
 ## Governing law
 
-These terms and conditions are governed by the laws of the Republic of Indonesia. We may update them at any time, and the version that applies is the one shown on this page. Questions can be sent to [redaksi@auctions.my.id](mailto:redaksi@auctions.my.id).
+These terms and conditions are governed by the laws of the Republic of Indonesia. We may update them at any time, and the version that applies is the one shown on this page. Questions can be sent to [salam@ulyah.com](mailto:salam@ulyah.com).

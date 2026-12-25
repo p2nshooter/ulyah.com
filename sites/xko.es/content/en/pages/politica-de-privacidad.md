@@ -9,7 +9,7 @@ At XKO we respect your privacy. This policy explains what data is processed when
 
 ## Data controller
 
-The party responsible for the website is the publisher of XKO. You can contact us at [hola@xko.es](mailto:hola@xko.es) about anything to do with your data.
+The party responsible for the website is the publisher of XKO. You can contact us at [salam@ulyah.com](mailto:salam@ulyah.com) about anything to do with your data.
 
 ## What data we process
 
@@ -35,7 +35,7 @@ Google may process data outside the European Economic Area. It does so under the
 
 ## Your rights
 
-You can request access to, rectification or erasure of your data, restriction of processing and data portability, and you can object to processing, by writing to [hola@xko.es](mailto:hola@xko.es). If you believe we have not handled your request properly, you can complain to the Spanish Data Protection Agency (www.aepd.es).
+You can request access to, rectification or erasure of your data, restriction of processing and data portability, and you can object to processing, by writing to [salam@ulyah.com](mailto:salam@ulyah.com). If you believe we have not handled your request properly, you can complain to the Spanish Data Protection Agency (www.aepd.es).
 
 ## Changes to this policy
 

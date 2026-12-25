@@ -32,7 +32,7 @@ ZUVIK ist keine Beratungsstelle und keine Arztpraxis. Wir schreiben für Eltern,
 
 ## Wer hinter ZUVIK steht
 
-ZUVIK ist ein Projekt von **p2nshooter**, der auch weitere unabhängige Ratgeber- und Wissensseiten herausgibt. Die Geschichten schreibt die ZUVIK-Redaktion. Rückmeldungen und Ideen erreichen uns über die Seite [Kontakt](/kontakt/).
+ZUVIK ist ein Projekt von **Yusron Efendi**, der auch weitere unabhängige Ratgeber- und Wissensseiten herausgibt. Die Geschichten schreibt die ZUVIK-Redaktion. Rückmeldungen und Ideen erreichen uns über die Seite [Kontakt](/kontakt/).
 
 ## Wie wir arbeiten
 
@@ -44,4 +44,4 @@ Alle Geschichten sind kostenlos. ZUVIK finanziert sich über Werbeanzeigen, die 
 
 ## Schreibt uns
 
-Ihr habt eine Situation erlebt, aus der eine gute Geschichte werden könnte? Ihr habt einen Fehler entdeckt oder eine Anregung hat bei euch gar nicht funktioniert? Wir freuen uns über jede Nachricht an [kontakt@zuvik.de](mailto:kontakt@zuvik.de). Mehr dazu auf unserer [Kontaktseite](/kontakt/).
+Ihr habt eine Situation erlebt, aus der eine gute Geschichte werden könnte? Ihr habt einen Fehler entdeckt oder eine Anregung hat bei euch gar nicht funktioniert? Wir freuen uns über jede Nachricht an [salam@ulyah.com](mailto:salam@ulyah.com). Mehr dazu auf unserer [Kontaktseite](/kontakt/).

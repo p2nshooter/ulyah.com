@@ -28,4 +28,4 @@ LENSARA does not sell cameras or accessories, and no manufacturer pays us to wri
 
 ## Let's talk
 
-Questions, corrections and topic ideas can be sent to **redaksi@5th.my.id**. See also our [contact](/contact/) page.
+Questions, corrections and topic ideas can be sent to **salam@ulyah.com**. See also our [contact](/contact/) page.

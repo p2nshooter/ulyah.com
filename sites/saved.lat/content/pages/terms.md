@@ -32,4 +32,4 @@ To the extent permitted by law, SAVED is not liable for any loss or damage arisi
 
 ## Changes
 
-We may update these terms. The date at the top of the page shows when they last changed. Questions can be sent to **hello@saved.lat**.
+We may update these terms. The date at the top of the page shows when they last changed. Questions can be sent to **salam@ulyah.com**.

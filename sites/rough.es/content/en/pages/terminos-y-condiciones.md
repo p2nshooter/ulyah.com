@@ -27,4 +27,4 @@ You are not permitted to attempt to access non-public portions of the site, over
 
 ## Changes
 
-We may modify these conditions or the operation of the site. The current version is always the one published on this page, with its revision date. For any questions, write to us at [contacto@rough.es](mailto:contacto@rough.es).
+We may modify these conditions or the operation of the site. The current version is always the one published on this page, with its revision date. For any questions, write to us at [salam@ulyah.com](mailto:salam@ulyah.com).

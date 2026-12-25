@@ -48,4 +48,4 @@ These terms and conditions are governed by the laws of the Republic of Indonesia
 
 ## Changes and contact
 
-These terms may be updated at any time; the latest version is always available on this page. Questions can be sent to [redaksi@8th.my.id](mailto:redaksi@8th.my.id).
+These terms may be updated at any time; the latest version is always available on this page. Questions can be sent to [salam@ulyah.com](mailto:salam@ulyah.com).

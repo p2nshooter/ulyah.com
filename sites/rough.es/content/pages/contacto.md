@@ -6,7 +6,7 @@ updated: 2026-10-10
 ---
 La redacción de ROUGH lee todos los mensajes que recibe. La forma más directa de escribirnos es el correo electrónico:
 
-**[contacto@rough.es](mailto:contacto@rough.es)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## Para qué puedes escribirnos
 

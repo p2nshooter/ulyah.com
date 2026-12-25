@@ -28,4 +28,4 @@ Beim ersten Besuch kannst du im Einwilligungsbanner auswählen, welchen Zwecken 
 - [Google: Werbung und Datenschutz](https://policies.google.com/technologies/ads)
 - [Google: Anzeigeneinstellungen](https://adssettings.google.com/)
 
-Bei Fragen zu Cookies erreichst du uns unter [kontakt@qurm.de](mailto:kontakt@qurm.de).
+Bei Fragen zu Cookies erreichst du uns unter [salam@ulyah.com](mailto:salam@ulyah.com).

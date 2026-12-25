@@ -6,7 +6,7 @@ updated: 2026-10-04
 ---
 Leemos todos los mensajes que llegan a la redacción. La forma más directa de escribirnos es el correo electrónico:
 
-**Correo:** [contacto@dawo.es](mailto:contacto@dawo.es)
+**Correo:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Para qué puedes escribirnos
 
@@ -25,3 +25,5 @@ Solemos responder en un plazo de tres a cinco días laborables. Los mensajes con
 ## Privacidad de tu mensaje
 
 Usamos tu dirección de correo y el contenido del mensaje únicamente para responderte. No los cedemos a terceros ni los añadimos a listas de envío. Puedes consultar los detalles en nuestra [política de privacidad](/politica-de-privacidad/).
+
+**Responsable (editor):** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

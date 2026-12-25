@@ -34,4 +34,4 @@ Wir verlinken gelegentlich auf Angebote Dritter, zum Beispiel auf Behörden oder
 
 ## Änderungen
 
-Wir können diese Nutzungsbedingungen anpassen, wenn sich die Website oder die Rechtslage ändert. Es gilt jeweils die hier veröffentlichte Fassung. Bei Fragen erreichst du uns unter [kontakt@qarf.de](mailto:kontakt@qarf.de).
+Wir können diese Nutzungsbedingungen anpassen, wenn sich die Website oder die Rechtslage ändert. Es gilt jeweils die hier veröffentlichte Fassung. Bei Fragen erreichst du uns unter [salam@ulyah.com](mailto:salam@ulyah.com).

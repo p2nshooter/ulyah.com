@@ -33,4 +33,4 @@ Refusing cookies does not stop you reading the articles on Tapak Lawas. The only
 
 ## Questions
 
-If you have any questions about cookies on this site, write to **redaksi@3th.my.id**.
+If you have any questions about cookies on this site, write to **salam@ulyah.com**.

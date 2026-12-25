@@ -8,7 +8,7 @@ En ROUGH respetamos tu privacidad. Esta política explica qué datos se tratan c
 
 ## Responsable del tratamiento
 
-El responsable es p2nshooter, editor de ROUGH. Puedes escribir a [contacto@rough.es](mailto:contacto@rough.es) para cualquier cuestión sobre tus datos.
+El responsable es Yusron Efendi, editor de ROUGH. Puedes escribir a [salam@ulyah.com](mailto:salam@ulyah.com) para cualquier cuestión sobre tus datos.
 
 ## Qué datos tratamos
 

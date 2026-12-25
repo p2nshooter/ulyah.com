@@ -46,4 +46,4 @@ These terms and conditions are governed by the law of the Republic of Indonesia.
 
 ## Contact
 
-Questions about these terms can be sent to **[redaksi@7th.my.id](mailto:redaksi@7th.my.id)**.
+Questions about these terms can be sent to **[salam@ulyah.com](mailto:salam@ulyah.com)**.

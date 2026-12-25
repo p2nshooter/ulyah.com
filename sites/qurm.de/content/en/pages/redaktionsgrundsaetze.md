@@ -27,4 +27,4 @@ We only recommend paths that are officially accessible. We point out protected a
 
 ## Updates and corrections
 
-We regularly review our guides and adapt them if paths, rules or recommendations change. The date in the summit book next to each guide shows the status. If you find an error, write to us at [kontakt@qurm.de](mailto:kontakt@qurm.de). We check every tip and correct errors quickly and without further ado.
+We regularly review our guides and adapt them if paths, rules or recommendations change. The date in the summit book next to each guide shows the status. If you find an error, write to us at [salam@ulyah.com](mailto:salam@ulyah.com). We check every tip and correct errors quickly and without further ado.

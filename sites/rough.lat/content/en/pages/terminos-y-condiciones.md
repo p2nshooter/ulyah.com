@@ -27,4 +27,4 @@ Do not attempt to access non-public areas, overload the site with automated requ
 
 ## Changes
 
-We may update these terms. The current version is the one that appears on this page, with its date. Questions: [contacto@rough.lat](mailto:contacto@rough.lat).
+We may update these terms. The current version is the one that appears on this page, with its date. Questions: [salam@ulyah.com](mailto:salam@ulyah.com).

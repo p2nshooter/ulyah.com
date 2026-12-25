@@ -7,7 +7,7 @@ PAB processes as little data as possible. This policy explains which ones and ho
 
 ## Responsible
 
-p2nshooter, PAB editor. Contact: [contacto@pab.lat](mailto:contacto@pab.lat).
+Yusron Efendi, PAB editor. Contact: [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Information we process
 

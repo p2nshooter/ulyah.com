@@ -18,7 +18,7 @@ The letter and ornament examples on this site are simple drawings of our own tha
 
 ## Accuracy
 
-We try to write carefully and check facts against reliable sources. Even so, history and art history keep moving: new findings can change dates, attributions or interpretations that were previously accepted. If you find a mistake, please tell us at redaksi@2th.my.id. More detail is on our [Disclaimer](/disclaimer/) page.
+We try to write carefully and check facts against reliable sources. Even so, history and art history keep moving: new findings can change dates, attributions or interpretations that were previously accepted. If you find a mistake, please tell us at salam@ulyah.com. More detail is on our [Disclaimer](/disclaimer/) page.
 
 ## Links to other websites
 
@@ -38,4 +38,4 @@ The content of this site is provided "as is" for general information and educati
 
 ## Governing law and changes
 
-These terms are governed by the laws of the Republic of Indonesia. We may update them at any time; the latest version is always on this page. Questions can be sent to **redaksi@2th.my.id**.
+These terms are governed by the laws of the Republic of Indonesia. We may update them at any time; the latest version is always on this page. Questions can be sent to **salam@ulyah.com**.

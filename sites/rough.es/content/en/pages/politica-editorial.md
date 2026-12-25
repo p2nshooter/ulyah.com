@@ -29,4 +29,4 @@ Gemological data (hardness, refractive index, composition, treatments) are contr
 
 ## Corrections
 
-If an article contains an error, we correct it and update its revision date. You can notify us at [contacto@rough.es](mailto:contacto@rough.es).
+If an article contains an error, we correct it and update its revision date. You can notify us at [salam@ulyah.com](mailto:salam@ulyah.com).

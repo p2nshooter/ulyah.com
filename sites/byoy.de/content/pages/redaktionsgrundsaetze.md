@@ -31,7 +31,7 @@ BYOY finanziert sich über automatisch ausgelieferte Anzeigen von Google AdSense
 
 ## Fehler und Aktualisierungen
 
-Wir überarbeiten Anleitungen, wenn sich Empfehlungen ändern oder wenn uns Leserinnen und Leser auf Fehler hinweisen. Das Datum „Stand" in der Seitenleiste jeder Anleitung zeigt die letzte Überarbeitung. Hinweise schickst du an [kontakt@byoy.de](mailto:kontakt@byoy.de).
+Wir überarbeiten Anleitungen, wenn sich Empfehlungen ändern oder wenn uns Leserinnen und Leser auf Fehler hinweisen. Das Datum „Stand" in der Seitenleiste jeder Anleitung zeigt die letzte Überarbeitung. Hinweise schickst du an [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Sprache
 

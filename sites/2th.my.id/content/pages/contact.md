@@ -4,7 +4,7 @@ description: Contact the Tinta Qalam editors with corrections, calligraphy topic
 ---
 Our door is open to every reader. The only official address of Tinta Qalam is:
 
-**redaksi@2th.my.id**
+**salam@ulyah.com**
 
 Tinta Qalam has no telephone number, office, shop or bank account in the editors' name. We do not sell calligraphy, run paid courses or ask for donations. If anyone uses our name to ask for money or personal data, please do not respond and let us know.
 
@@ -25,3 +25,5 @@ We try to reply within a few working days. We do not take up offers of disguised
 ## Your data
 
 Your email and message are used only to answer and follow them up. More in our [Privacy Policy](/privacy-policy/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

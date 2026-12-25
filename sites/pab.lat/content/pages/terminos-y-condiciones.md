@@ -24,4 +24,4 @@ El sitio muestra anuncios de Google AdSense. Que aparezca un anuncio no implica 
 
 ## Cambios
 
-Podemos actualizar estos términos. La versión vigente es la publicada aquí con su fecha. Consultas: [contacto@pab.lat](mailto:contacto@pab.lat).
+Podemos actualizar estos términos. La versión vigente es la publicada aquí con su fecha. Consultas: [salam@ulyah.com](mailto:salam@ulyah.com).

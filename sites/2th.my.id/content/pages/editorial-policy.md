@@ -26,7 +26,7 @@ Every article shows its real publication date. When the content is updated, the 
 
 ## 6. Open corrections
 
-Mistakes we learn about are corrected promptly. Important corrections are noted together with their date. Readers can send corrections to **redaksi@2th.my.id**, naming the page address and the passage concerned.
+Mistakes we learn about are corrected promptly. Important corrections are noted together with their date. Readers can send corrections to **salam@ulyah.com**, naming the page address and the passage concerned.
 
 ## 7. Pictures and illustrations
 

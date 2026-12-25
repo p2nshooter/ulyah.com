@@ -28,4 +28,4 @@ The [AXTO Museum](/axto-museum/) page introduces another site run by the same op
 
 ## Liability
 
-To the extent permitted by law, the operator of NASKARA is not liable for any loss arising from the use of information on this site. If you find a mistake, let us know at **[redaksi@7th.my.id](mailto:redaksi@7th.my.id)** so it can be corrected promptly.
+To the extent permitted by law, the operator of NASKARA is not liable for any loss arising from the use of information on this site. If you find a mistake, let us know at **[salam@ulyah.com](mailto:salam@ulyah.com)** so it can be corrected promptly.

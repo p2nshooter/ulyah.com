@@ -39,4 +39,4 @@ Blocking cookies will not stop you reading LUNGSI. Every guide can be read witho
 
 ## Questions
 
-If you have questions about cookies on this site, write to **redaksi@4th.my.id**. We will update this policy if the way we use cookies changes.
+If you have questions about cookies on this site, write to **salam@ulyah.com**. We will update this policy if the way we use cookies changes.

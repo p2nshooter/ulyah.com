@@ -18,7 +18,7 @@ A house in Monterrey is not resolved the same as one in Bogotá, Lima, Montevide
 
 ## Who does DAI
 
-DAI is an editorial project of **p2nshooter**. The editorial team writes, reviews and signs the articles collectively. We do not invent architects, designers or projects that do not exist: we explain principles, criteria and processes with reference sources, and we warn when a job requires a licensed professional.
+DAI is an editorial project of **Yusron Efendi**. The editorial team writes, reviews and signs the articles collectively. We do not invent architects, designers or projects that do not exist: we explain principles, criteria and processes with reference sources, and we warn when a job requires a licensed professional.
 
 ## Independence
 

@@ -6,7 +6,7 @@ This policy explains how LUNGSI (4th.my.id) handles readers' personal data. It f
 
 ## Data controller
 
-The site is run by the LUNGSI editorial team. For all questions about personal data, contact **redaksi@4th.my.id**.
+The site is run by the LUNGSI editorial team. For all questions about personal data, contact **salam@ulyah.com**.
 
 ## Data we process
 
@@ -44,7 +44,7 @@ As a data subject, you have the right to:
 - withdraw consent you have given;
 - object to certain processing.
 
-Send your request to **redaksi@4th.my.id**. We will respond within the time limits set by the regulations.
+Send your request to **salam@ulyah.com**. We will respond within the time limits set by the regulations.
 
 ## Security and children
 

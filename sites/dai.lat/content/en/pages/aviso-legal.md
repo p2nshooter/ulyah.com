@@ -9,8 +9,8 @@ This notice identifies the person responsible for the dai.lat website and establ
 
 - **Website:** DAI — Design, Architecture and Interiors
 - **Domain:** dai.lat
-- **Owner and editor:** p2nshooter
-- **Contact:** [contacto@dai.lat](mailto:contacto@dai.lat)
+- **Owner and editor:** Yusron Efendi
+- **Contact:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Object
 

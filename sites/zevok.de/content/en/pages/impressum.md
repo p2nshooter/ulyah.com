@@ -7,13 +7,13 @@ description: Provider identification and legal information for zevok.de in accor
 
 **Website:** zevok.de, ZEVOK (Reliably explained, from oven to collar)
 
-**Service provider:** p2nshooter, publisher of ZEVOK
+**Service provider:** Yusron Efendi, publisher of ZEVOK
 
-**Contact:** Email [kontakt@zevok.de](mailto:kontakt@zevok.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the editorial team of ZEVOK, reachable at the above email address.
+Yusron Efendi and the editorial team of ZEVOK, reachable at the above email address.
 
 ## Type of offer
 
@@ -33,7 +33,7 @@ Among its guides and tools, ZEVOK names the sources on which the information is 
 
 ## Notices of legal violations
 
-If you believe that any content on ZEVOK violates your rights or is unlawful, please write to us at [kontakt@zevok.de](mailto:kontakt@zevok.de). Mention the address of the affected page and briefly describe what it is about. We check every tip and respond as quickly as possible.
+If you believe that any content on ZEVOK violates your rights or is unlawful, please write to us at [salam@ulyah.com](mailto:salam@ulyah.com). Mention the address of the affected page and briefly describe what it is about. We check every tip and respond as quickly as possible.
 
 ## Copyright
 

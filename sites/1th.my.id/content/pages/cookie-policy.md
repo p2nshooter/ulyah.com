@@ -33,4 +33,4 @@ Refusing cookies does not stop you reading the articles on Kanvastara. The only 
 
 ## Questions
 
-If you have any questions about cookies on this site, write to **redaksi@1th.my.id**.
+If you have any questions about cookies on this site, write to **salam@ulyah.com**.

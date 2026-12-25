@@ -6,7 +6,7 @@ This Privacy Policy explains how KOLEKTA (auctions.my.id) handles data when you 
 
 ## Who is responsible
 
-The site is run by the KOLEKTA editorial team. Any questions or requests concerning personal data can be sent to [redaksi@auctions.my.id](mailto:redaksi@auctions.my.id) with the subject "Personal Data".
+The site is run by the KOLEKTA editorial team. Any questions or requests concerning personal data can be sent to [salam@ulyah.com](mailto:salam@ulyah.com) with the subject "Personal Data".
 
 ## Data that is processed
 

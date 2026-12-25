@@ -54,4 +54,4 @@ In den Einstellungen deines Browsers kannst du gespeicherte Cookies ansehen und 
 
 ## Fragen
 
-Fragen zu dieser Richtlinie beantworten wir gern unter [kontakt@zolun.de](mailto:kontakt@zolun.de). Wer für die Website verantwortlich ist, steht im [Impressum](/impressum/).
+Fragen zu dieser Richtlinie beantworten wir gern unter [salam@ulyah.com](mailto:salam@ulyah.com). Wer für die Website verantwortlich ist, steht im [Impressum](/impressum/).

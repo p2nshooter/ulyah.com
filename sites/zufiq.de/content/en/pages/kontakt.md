@@ -5,7 +5,7 @@ description: "This is how you can reach the ZUFIQ editorial team, what you can w
 ---
 We look forward to receiving messages from readers. The easiest way to reach us is by email:
 
-**Email:** [kontakt@zufiq.de](mailto:kontakt@zufiq.de)
+**Email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 We read every message and respond as soon as we can. In keeping with our topic, we answer emails in batches and not every minute. So it may take a few days, and a little longer during holiday periods. Thank you for your patience.
 

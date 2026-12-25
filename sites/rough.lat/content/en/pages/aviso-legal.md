@@ -9,8 +9,8 @@ This legal notice identifies the person responsible for the rough.lat website an
 
 - **Website:** ROUGH.LAT — Gems, precious stones and jewelry from Latin America
 - **Domain:** rough.lat
-- **Owner and editor:** p2nshooter
-- **Contact:** [contacto@rough.lat](mailto:contacto@rough.lat)
+- **Owner and editor:** Yusron Efendi
+- **Contact:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Site object
 

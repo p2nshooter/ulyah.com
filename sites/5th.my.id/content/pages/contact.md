@@ -5,7 +5,7 @@ order: 2
 ---
 The LENSARA editors can be reached at a single email address:
 
-**redaksi@5th.my.id**
+**salam@ulyah.com**
 
 Every message is read by the editorial team. We try to reply within a few working days; messages containing factual corrections are read first, because they affect other readers too.
 
@@ -28,3 +28,5 @@ If you attach a photo with your question, for example to ask why it came out gra
 We will not respond to offers of sponsored articles, link exchanges or product promotions. We also do not accept requests to write positive reviews in return for payment.
 
 Thank you for reading and for helping to make LENSARA better.
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

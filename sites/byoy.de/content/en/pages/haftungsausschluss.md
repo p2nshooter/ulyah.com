@@ -29,4 +29,4 @@ The operators of external websites to which we refer are solely responsible for 
 
 Ads on BYOY are automatically served by Google AdSense. We have no influence on the products advertised and assume no liability for them.
 
-We will be happy to answer questions about individual information at [kontakt@byoy.de](mailto:kontakt@byoy.de).
+We will be happy to answer questions about individual information at [salam@ulyah.com](mailto:salam@ulyah.com).

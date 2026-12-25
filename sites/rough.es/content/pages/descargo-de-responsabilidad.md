@@ -22,4 +22,4 @@ Los artículos sobre piel, barba, afeitado o fragancia son orientativos. Si tien
 
 ## Responsabilidad
 
-El editor no se hace responsable de los daños que puedan derivarse del uso de la información publicada sin el asesoramiento profesional adecuado. Si detectas un error, escríbenos a [contacto@rough.es](mailto:contacto@rough.es) y lo revisaremos.
+El editor no se hace responsable de los daños que puedan derivarse del uso de la información publicada sin el asesoramiento profesional adecuado. Si detectas un error, escríbenos a [salam@ulyah.com](mailto:salam@ulyah.com) y lo revisaremos.

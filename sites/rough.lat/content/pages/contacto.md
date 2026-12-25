@@ -6,7 +6,7 @@ updated: 2026-10-10
 ---
 Queremos que ROUGH.LAT sea útil para lectores de toda América Latina, y para eso necesitamos saber qué preguntas tienes. Escríbenos a:
 
-**[contacto@rough.lat](mailto:contacto@rough.lat)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## Temas sobre los que puedes escribirnos
 

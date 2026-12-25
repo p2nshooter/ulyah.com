@@ -5,7 +5,7 @@ description: This is how you can reach the ZEVOK editorial team, what you can wr
 ---
 We welcome messages from everyone who would like to have their household under control, or would like to. The best way to reach us is by email:
 
-**Email:** [kontakt@zevok.de](mailto:kontakt@zevok.de)
+**Email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 We read every message and usually respond within a week. During holiday periods it may take a little longer.
 

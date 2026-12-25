@@ -7,7 +7,7 @@ This declaration informs you in accordance with Art. 13 GDPR about which data is
 
 ## Responsible person
 
-The provider named in [Imprint](/impressum/) is responsible for data processing and can be reached at [kontakt@velnixo.de](mailto:kontakt@velnixo.de).
+The provider named in [Imprint](/impressum/) is responsible for data processing and can be reached at [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Hosting and server protocols
 

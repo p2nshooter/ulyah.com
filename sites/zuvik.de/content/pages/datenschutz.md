@@ -8,7 +8,7 @@ Der Schutz deiner Daten ist uns wichtig. Diese Erklärung informiert dich nach A
 
 ## Verantwortlicher
 
-Verantwortlich für die Datenverarbeitung ist der im [Impressum](/impressum/) genannte Anbieter, erreichbar unter [kontakt@zuvik.de](mailto:kontakt@zuvik.de).
+Verantwortlich für die Datenverarbeitung ist der im [Impressum](/impressum/) genannte Anbieter, erreichbar unter [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Hosting und Server-Protokolle
 

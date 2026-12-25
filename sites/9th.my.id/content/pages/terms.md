@@ -30,4 +30,4 @@ To the extent permitted by law, the KRAYONA editorial team is not liable for any
 
 ## Changes and governing law
 
-These terms may be updated at any time. These terms and conditions are governed by the laws of the Republic of Indonesia. Questions can be sent to [redaksi@9th.my.id](mailto:redaksi@9th.my.id).
+These terms may be updated at any time. These terms and conditions are governed by the laws of the Republic of Indonesia. Questions can be sent to [salam@ulyah.com](mailto:salam@ulyah.com).

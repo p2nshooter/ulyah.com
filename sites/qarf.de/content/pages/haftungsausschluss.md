@@ -30,4 +30,4 @@ Wenn wir Gerätetypen, Sorten oder Siegel nennen, ist das keine Kaufempfehlung f
 
 Für die Inhalte verlinkter externer Seiten sind ausschließlich deren Betreiber verantwortlich. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar.
 
-Fragen und Hinweise nehmen wir gern unter [kontakt@qarf.de](mailto:kontakt@qarf.de) entgegen.
+Fragen und Hinweise nehmen wir gern unter [salam@ulyah.com](mailto:salam@ulyah.com) entgegen.

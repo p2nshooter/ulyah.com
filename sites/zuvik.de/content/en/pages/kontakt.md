@@ -5,7 +5,7 @@ description: "This is how you can reach the ZUVIK editorial team: requests for t
 ---
 We read every message. The quickest way to reach us is by email:
 
-**[kontakt@zuvik.de](mailto:kontakt@zuvik.de)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## What we are happy about
 

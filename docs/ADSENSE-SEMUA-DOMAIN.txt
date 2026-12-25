@@ -1,23 +1,19 @@
 =====================================================================
- KODE ADSENSE SEMUA DOMAIN — data per 2026-12-25
+ KODE ADSENSE SEMUA DOMAIN — data per 2026-12-07
 =====================================================================
 
  Perintah pemilik, 7 Des 2026: „Tolong Gunakan Code ini aja … cukup 1 kode adsense aja di setiap
  domain yg tercantum … Sisa domain yg lain yg tidak di cantumkan kode adsense nya di bersihkan total
  untuk nunggu di berikan kode baru“.
- Perintah pemilik, 16 Des 2026: „Masukin ini untuk verifikasi ads.txt AdSense axto.io“ — axto.io kini beriklan
- (akun ca-pub-5928074389292014). app-ads.txt AdMob & toko Amazon tidak ditaruh di website (untuk SDK/APK/AAB).
- Perintah pemilik, 23 Des 2026: „Klo ada kode AdSense lain di hapus aja“ — ulyah.com, tilawa.de dan
- dawa.im pindah ke ca-pub-6560360898389273.
 
- Domain beriklan : 12 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
- Domain bersih   : 31 (tanpa cuplikan, tanpa tag meta, tanpa ads.txt)
+ Domain beriklan : 15 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
+ Domain bersih   : 28 (tanpa cuplikan, tanpa tag meta, tanpa ads.txt)
 
 ---------------------------------------------------------------------
  A. DOMAIN BERIKLAN — dikelompokkan per akun
 ---------------------------------------------------------------------
 
-[jenius.es]
+[jenius.es, zevok.de]
 
  Ads.txt :
  google.com, pub-6701063918838796, DIRECT, f08c47fec0942fa0
@@ -30,8 +26,9 @@
  <meta name="google-adsense-account" content="ca-pub-6701063918838796">
 
    jenius.es       ← ulyah.com · jenius/src/lib/adsense.ts
+   zevok.de        ← ulyah.com
 
-[1fr.fr, xad.es, ulyah.com, tilawa.de, dawa.im]
+[dawa.im, 1fr.fr, xad.es, tilawa.de, ulyah.com]
 
  Ads.txt :
  google.com, pub-6560360898389273, DIRECT, f08c47fec0942fa0
@@ -43,11 +40,11 @@
  Tag meta :
  <meta name="google-adsense-account" content="ca-pub-6560360898389273">
 
+   dawa.im         ← ulyah.com · apps/web (tenant dawaim) · src/lib/ad-config.ts
    1fr.fr          ← ulyah.com · apps/web (tenant 1fr) · src/lib/ad-config.ts
    xad.es          ← ulyah.com · apps/web (tenant xad) · src/lib/ad-config.ts + repo xad
-   ulyah.com       ← ulyah.com · apps/web (tenant ulyah) · src/lib/ad-config.ts
    tilawa.de       ← ulyah.com · apps/web (tenant tilawa) · src/lib/ad-config.ts
-   dawa.im         ← ulyah.com · apps/web (tenant dawaim) · src/lib/ad-config.ts
+   ulyah.com       ← ulyah.com · apps/web (tenant ulyah) · src/lib/ad-config.ts
 
 [luaja.com, xdaily.xyz, odaily.xyz]
 
@@ -62,8 +59,23 @@
  <meta name="google-adsense-account" content="ca-pub-4906992051458194">
 
    luaja.com       ← ulyah.com · luaja/src/lib/adsense.ts (membaca adsense-stack.json)
-   xdaily.xyz      ← ulyah.com · sites/xdaily.xyz (site.json + ADSENSE.txt)
-   odaily.xyz      ← ulyah.com · sites/odaily.xyz (site.json + ADSENSE.txt)
+   xdaily.xyz      ← ulyah.com
+   odaily.xyz      ← ulyah.com
+
+[velnixo.de, byoy.de]
+
+ Ads.txt :
+ google.com, pub-9666205248809954, DIRECT, f08c47fec0942fa0
+
+ Cuplikan adsense :
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9666205248809954"
+      crossorigin="anonymous"></script>
+
+ Tag meta :
+ <meta name="google-adsense-account" content="ca-pub-9666205248809954">
+
+   velnixo.de      ← ulyah.com
+   byoy.de         ← ulyah.com
 
 [yapida.sch.id, xaa.es, axto.io]
 
@@ -79,7 +91,7 @@
 
    yapida.sch.id   ← alhuda · adsense-stack.json (salinan)
    xaa.es          ← xaa · src/lib/site.ts + public/ads.txt
-   axto.io         ← axto · ops/statis/adsense.mjs
+   axto.io         ← ulyah.com
 
 ---------------------------------------------------------------------
  B. DOMAIN YANG ADSENSE-NYA DIBERSIHKAN (menunggu kode baru dari pemilik)
@@ -90,7 +102,6 @@
    axto.us
    byodd.de
    byoxy.de
-   byoy.de
    crone.skin
    dai.lat
    dawo.es
@@ -107,11 +118,9 @@
    rough.es
    rough.lat
    saved.lat
-   velnixo.de
    xko.es
    xscan.es
    zavik.de
-   zevok.de
    zoevian.de
    zolun.de
    zufiq.de

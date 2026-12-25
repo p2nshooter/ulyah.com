@@ -8,7 +8,7 @@ En DAI tratamos los mínimos datos posibles. Esta política explica cuáles son 
 
 ## Responsable
 
-p2nshooter, editor de DAI. Contacto: [contacto@dai.lat](mailto:contacto@dai.lat).
+Yusron Efendi, editor de DAI. Contacto: [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Datos que tratamos
 

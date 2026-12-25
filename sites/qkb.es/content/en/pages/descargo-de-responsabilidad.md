@@ -29,4 +29,4 @@ When we talk about utensils or ingredients, we explain general criteria. We do n
 
 ## Responsibility
 
-Your use of the recipes is your responsibility. QKB is not responsible for damages or losses resulting from applying the contents without adequate precautions. If you detect an error, write to us at [hola@qkb.es](mailto:hola@qkb.es).
+Your use of the recipes is your responsibility. QKB is not responsible for damages or losses resulting from applying the contents without adequate precautions. If you detect an error, write to us at [salam@ulyah.com](mailto:salam@ulyah.com).

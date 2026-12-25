@@ -31,7 +31,7 @@ ZUVIK is not an advice center or a doctor’s office. We write for parents, gran
 
 ## Who is behind ZUVIK
 
-ZUVIK is a project by **p2nshooter**, who also publishes other independent advice and knowledge sites. The ZUVIK editorial team writes the stories. Feedback and ideas can be reached via the [Contact](/kontakt/) page.
+ZUVIK is a project by **Yusron Efendi**, who also publishes other independent advice and knowledge sites. The ZUVIK editorial team writes the stories. Feedback and ideas can be reached via the [Contact](/kontakt/) page.
 
 ## How we work
 
@@ -43,4 +43,4 @@ All stories are free. ZUVIK is financed through advertisements that are recogniz
 
 ## Write to us
 
-Have you experienced a situation that could become a good story? Have you discovered an error or a suggestion that didn't work for you? We look forward to any message to [kontakt@zuvik.de](mailto:kontakt@zuvik.de). Find out more on our [contact page](/kontakt/).
+Have you experienced a situation that could become a good story? Have you discovered an error or a suggestion that didn't work for you? We look forward to any message to [salam@ulyah.com](mailto:salam@ulyah.com). Find out more on our [contact page](/kontakt/).
