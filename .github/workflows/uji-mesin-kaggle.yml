@@ -1,0 +1,27 @@
+name: Uji mesin Kaggle (kecepatan model + gambar)
+on:
+  push:
+    branches: [claude/mesin-artikel-kaggle]
+    paths: ['sites/_engine/kaggle/uji_model.py', '.github/workflows/uji-mesin-kaggle.yml']
+permissions:
+  contents: read
+jobs:
+  gpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: sites/_engine/kaggle
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q 'kaggle>=2.2' pillow
+      - run: python3 sites/_engine/kaggle/dorong.py sites/_engine/kaggle/uji_model.py out --nama uji-model --tunggu-slot-menit 40 --batas-menit 60 --ekor 40
+      - name: Tampilkan contoh gambar (kecil, base64)
+        if: always()
+        run: |
+          [ -f out/contoh.webp ] || exit 0
+          python3 -c "from PIL import Image; import base64,io; b=io.BytesIO(); Image.open('out/contoh.webp').resize((480,270)).save(b,'JPEG',quality=70); print('GAMBAR '+base64.b64encode(b.getvalue()).decode())"

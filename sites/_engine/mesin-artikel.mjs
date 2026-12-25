@@ -31,7 +31,7 @@
  *   Satu job saja (tanpa matriks) — satu anggaran, tidak pernah dibagi diam-diam. Galat 4006 = jatah habis → berhenti.
  */
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, appendFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -86,6 +86,29 @@ for (const [i, url] of (process.env.PENULIS_MITRA || "").split(/[\s,]+/).filter(
     sudah.add(url);
   }
 }
+// Mesin lokal di Kaggle (pemilik, 25 Des 2026: „pastiin pembuatan artikel menggunakan kaggle baik gpu/CPU“).
+// MESIN_LOKAL = alamat ollama di mesin yang sama: semua naskah dari model lokal, tanpa kunci apa pun, tanpa R2, tanpa
+// git push. Foto diantre ke ANTRE_FOTO (dilukis sesudahnya); job GitHub yang mengunggah dan mengirim hasilnya.
+const LOKAL = (process.env.MESIN_LOKAL || "").replace(/\/+$/, "");
+const MODEL_LOKAL = process.env.MODEL_LOKAL || "gemma4:26b";
+if (LOKAL) AKUN.splice(0, AKUN.length, { nama: "lokal", lokal: true, batas: Number.POSITIVE_INFINITY, nyata: 0, kini: 0, habis: false });
+const penulis = (a) => (a.nama === "baru" || a.mitra || a.lokal) && !a.pelukis;
+async function tanyaLokal(messages, max_tokens) {
+  // node:http, bukan fetch: di CPU satu jawaban bisa lebih lama dari batas 300 detik bawaan fetch.
+  const { request } = await import("node:http");
+  const { status, isi } = await new Promise((ok, gagal) => {
+    const req = request(`${LOKAL}/api/chat`, { method: "POST", headers: { "content-type": "application/json" } }, (res) => {
+      let d = ""; res.setEncoding("utf8"); res.on("data", (c) => { d += c; }); res.on("end", () => ok({ status: res.statusCode, isi: d }));
+    });
+    req.setTimeout(3_600_000, () => req.destroy(new Error("model lokal: batas waktu")));
+    req.on("error", gagal);
+    req.end(JSON.stringify({ model: MODEL_LOKAL, messages, stream: false, think: false, options: { num_predict: max_tokens, temperature: 0.6 } }));
+  });
+  let j = {}; try { j = JSON.parse(isi); } catch { /* bukan JSON */ }
+  const teks = String(j.message?.content ?? "").replace(/<think>[\s\S]*?<\/think>/gi, "");
+  if (status !== 200 || !teks.trim()) throw new Error(`${MODEL_LOKAL}: ${String(j.error ?? `jawaban kosong (HTTP ${status})`).slice(0, 160)}`);
+  return { teks, masuk: Number(j.prompt_eval_count ?? 0), keluar: Number(j.eval_count ?? 0) };
+}
 let tokenOidc = { nilai: "", sampai: 0 };
 async function oidc() {
   if (tokenOidc.nilai && Date.now() < tokenOidc.sampai) return tokenOidc.nilai;
@@ -133,19 +156,20 @@ const perkiraan = (model, masuk, keluar) => { const [i, o] = TARIF[model] ?? [60
 const urutFoto = (a) => (a.pelukis ? 0 : a.nama === "lama" ? 1 : a.mitra ? 2 : 3);
 function akunBebas(butuh, jenis = "teks") {
   // teks: akun baru dan Penulis Mitra (akun lama hanya foto, aturan 2 Des); foto: akun lama dulu, lalu mitra, lalu akun baru.
-  const urut = jenis === "foto" ? [...AKUN].sort((p, r) => urutFoto(p) - urutFoto(r)) : AKUN.filter((a) => (a.nama === "baru" || a.mitra) && !a.pelukis).sort((p, r) => (r.mitra ? 1 : 0) - (p.mitra ? 1 : 0));
+  const urut = jenis === "foto" ? [...AKUN].sort((p, r) => urutFoto(p) - urutFoto(r)) : AKUN.filter((a) => penulis(a)).sort((p, r) => (r.mitra ? 1 : 0) - (p.mitra ? 1 : 0));
   for (const a of urut) if (!a.habis && a.nyata + a.kini + butuh <= a.batas) return a;
   return null;
 }
-const sisaNeuron = (jenis = "teks") => (jenis === "foto" ? AKUN : AKUN.filter((a) => (a.nama === "baru" || a.mitra) && !a.pelukis)).reduce((n, a) => n + (a.habis ? 0 : Math.max(0, a.batas - a.nyata - a.kini)), 0);
+const sisaNeuron = (jenis = "teks") => (jenis === "foto" ? AKUN : AKUN.filter(penulis)).reduce((n, a) => n + (a.habis ? 0 : Math.max(0, a.batas - a.nyata - a.kini)), 0);
 // buku neuron bersama (R2): pemakaian tercatat walau GraphQL terlambat, dan putaran berikutnya membacanya
 const kunciBuku = (d = hariIni()) => `mesin/neuron/${d}.json`;
 async function bacaBuku(d = hariIni()) {
+  if (LOKAL) return {};
   const b = await r2Get(kunciBuku(d)).catch(() => null);
   try { return b ? JSON.parse(b.toString("utf8")) : {}; } catch { return {}; }
 }
 async function tulisBuku() {
-  if (ARG.has("--uji")) return;
+  if (ARG.has("--uji") || LOKAL) return;
   const d = hariIni();
   const buku = await bacaBuku(d);
   for (const a of AKUN) if (a.hari === d) buku[a.nama] = Math.round(Math.max(Number(buku[a.nama] || 0), a.nyata + a.kini, a.habis4006 ? a.batas : 0));
@@ -153,6 +177,7 @@ async function tulisBuku() {
   await r2Put(kunciBuku(d), JSON.stringify(buku), "application/json").catch((e) => log(`  ! buku neuron: ${String(e.message).slice(0, 120)}`));
 }
 async function segarkan() {
+  if (LOKAL) return;
   const d = hariIni();
   const buku = await bacaBuku(d);
   for (const a of AKUN) {
@@ -167,6 +192,7 @@ let PUTAR = null;
 /** Akun semu untuk teks lewat kolam saat jatah Workers AI habis — tidak pernah dipakai untuk memanggil Workers AI. */
 const TANPA_AKUN = { nama: "kolam", nyata: Number.POSITIVE_INFINITY, kini: 0, batas: 0 };
 async function siapkanKolam() {
+  if (LOKAL) return;
   const berkas = await ambilBerkasKolam().catch(() => null);
   const kolam = await muatKolam({ berkas, githubToken: process.env.GITHUB_TOKEN || process.env.GH_TOKEN || "", log });
   PUTAR = kolam.length ? buatPemutar(kolam, { log }) : null;
@@ -174,6 +200,7 @@ async function siapkanKolam() {
 
 // ───────────────────────────── Workers AI ─────────────────────────────
 async function tanya(a, model, messages, max_tokens, { kolam = true } = {}) {
+  if (LOKAL) return tanyaLokal(messages, max_tokens);
   // teks: kolam kunci gratis dulu (bergantian); Workers AI hanya bila semua kunci beristirahat DAN jatah gratisnya cukup.
   // Naskah induk harian (kolam:false) selalu lewat Workers AI.
   if (PUTAR && kolam) { const h = await PUTAR.tanya(messages, max_tokens); if (h) return h; }
@@ -390,11 +417,16 @@ async function terjemah(s, a, asli) {
 async function fotoArtikel(s, a, slug, judulEn, deskEn) {
   // Gambar yang membantu pembaca: subjek utama artikel ditampilkan jelas (benda, tempat atau langkah yang dibahas),
   // bukan suasana umum.
-  const bytes = await foto(a, s.site.photoStyle === "nft"
+  const prompt = s.site.photoStyle === "nft"
     // Pemilik, 24 Des 2026: „setiap artikel bikin fotonya2 bikin seperti foto NFT jgn foto anak2“
     ? `A premium one-of-a-kind digital collectible artwork, in the style of gallery-quality 1/1 NFT art, illustrating an article titled "${judulEn}". ${deskEn} Show the article's subject as a striking stylised scene or object: bold composition, luminous colour, intricate detail, rich texture, elegant lighting. No people, no children, no faces, no text, no letters, no numbers, no logos, no watermark.`
-    : `Editorial magazine photograph for an article titled "${judulEn}". ${deskEn} Show the article's main subject clearly and concretely, the way a helpful guide would picture it: the actual object, place or hands-on step the reader is learning about, in a real setting. Realistic, natural light, sharp focus, rich detail, clean uncluttered composition, no text, no letters, no words, no logos, no watermark.`);
+    : `Editorial magazine photograph for an article titled "${judulEn}". ${deskEn} Show the article's main subject clearly and concretely, the way a helpful guide would picture it: the actual object, place or hands-on step the reader is learning about, in a real setting. Realistic, natural light, sharp focus, rich detail, clean uncluttered composition, no text, no letters, no words, no logos, no watermark.`;
   const berkas = `${slug}.webp`;
+  if (LOKAL) {
+    appendFileSync(process.env.ANTRE_FOTO, `${JSON.stringify({ ke: join(SITES, s.d, "public", "img", berkas), prompt })}\n`);
+    return { image: `/img/${berkas}`, alt: judulEn };
+  }
+  const bytes = await foto(a, prompt);
   await r2Put(kunciGambar(s.d, berkas), bytes, "image/webp");
   const pub = join(SITES, s.d, "public", "img");
   mkdirSync(pub, { recursive: true });
@@ -407,7 +439,7 @@ let antreKirim = new Set();
 let sejakKirim = Date.now();
 function git(...args) { return execFileSync("git", args, { stdio: "pipe" }).toString(); }
 function kirim(alasan) {
-  if (ARG.has("--uji") || !antreKirim.size) return;
+  if (ARG.has("--uji") || LOKAL || !antreKirim.size) return;
   const daftar = [...antreKirim];
   // jalur relatif dari akar repo: sites/<d> di ulyah.com, artikel/<d> di repo lain yang memakai mesin ini (th)
   const isi = daftar.map((d) => relative(process.cwd(), join(SITES, d, "content")));
@@ -610,7 +642,7 @@ async function putaranHarian(daftar, hitung) {
       await r2Put(kunciBuku(), JSON.stringify(b2), "application/json").catch(() => {});
     } catch (e) { hitung.gagal += 1; log(`  ✗ HARIAN ${s.d}: ${String(e.message).slice(0, 200)}`); }
     await segarkan();
-    if (AKUN.filter((x) => (x.nama === "baru" || x.mitra) && !x.pelukis).every((x) => x.habis4006 || x.habis)) { log("- akun baru dan Penulis Mitra: jatah gratis harian habis — berhenti, aktif lagi setelah 00.00 UTC"); return false; }
+    if (AKUN.filter(penulis).every((x) => x.habis4006 || x.habis)) { log("- akun baru dan Penulis Mitra: jatah gratis harian habis — berhenti, aktif lagi setelah 00.00 UTC"); return false; }
   }
   return true;
 }

@@ -1,0 +1,100 @@
+name: Mesin artikel Kaggle (gemma4:26b, GPU + CPU)
+
+# Pemilik, 25 Des 2026: „pastiin pembuatan artikel menggunakan kaggle baik gpu/CPU … maximalin“.
+# Satu akun Kaggle (secret KAGGLE_API_TOKEN), dalam kuotanya: GPU T4×2 satu sesi per hari (250 menit ≈ 29 jam/minggu)
+# + jalur CPU tiap 6 jam. Di Kaggle tidak ada kunci apa pun; hasilnya diperiksa, diunggah ke R2 dan dikirim dari sini.
+on:
+  workflow_dispatch:
+    inputs:
+      perangkat: { description: "gpu atau cpu", default: gpu }
+      menit: { description: "menit kerja notebook (maks. 290)", default: "250" }
+      situs: { description: "batasi ke situs (koma), kosong = semua", default: "" }
+  schedule:
+    - cron: '7 0 * * *' # GPU
+    - cron: '7 1,7,13,19 * * *' # CPU
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  rencana:
+    runs-on: ubuntu-latest
+    outputs:
+      perangkat: ${{ steps.p.outputs.perangkat }}
+      pecahan: ${{ steps.p.outputs.pecahan }}
+    steps:
+      - id: p
+        env:
+          P: ${{ inputs.perangkat || (github.event.schedule == '7 0 * * *' && 'gpu') || 'cpu' }}
+        run: |
+          # GPU separuh situs, 4 lajur CPU membagi separuh sisanya; bergantian tiap hari supaya foto naskah CPU
+          # dilukis GPU keesokan harinya. Tidak ada dua notebook menulis situs yang sama.
+          H=$(( $(date -u +%s) / 86400 % 2 ))
+          if [ "$P" = cpu ]; then o=$((1 - H)); L="[\"$o/8\",\"$((o + 2))/8\",\"$((o + 4))/8\",\"$((o + 6))/8\"]"; else P=gpu; L="[\"$H/2\"]"; fi
+          printf 'perangkat=%s\npecahan=%s\n' "$P" "$L" >> "$GITHUB_OUTPUT"
+
+  kaggle:
+    needs: rencana
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    strategy:
+      fail-fast: false
+      matrix:
+        pecahan: ${{ fromJSON(needs.rencana.outputs.pecahan) }}
+    concurrency:
+      group: mesin-artikel-kaggle-${{ needs.rencana.outputs.perangkat }}-${{ matrix.pecahan }}
+      cancel-in-progress: false
+    env:
+      PERANGKAT: ${{ needs.rencana.outputs.perangkat }}
+      PECAHAN: ${{ matrix.pecahan }}
+      MENIT: ${{ inputs.menit || (needs.rencana.outputs.perangkat == 'gpu' && '250') || '285' }}
+      SITUS: ${{ inputs.situs }}
+      REF: main
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.REF }}
+          fetch-depth: 50
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pip install -q 'kaggle>=2.2'
+      - name: Tulis artikel + foto di notebook Kaggle
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          sed -e "s|__MENIT__|${MENIT}|g" -e "s|__SITUS__|${SITUS}|g" -e "s|__REF__|${REF}|g" -e "s|__PECAHAN__|${PECAHAN}|g" sites/_engine/kaggle/artikel.py > /tmp/artikel.py
+          cpu=""; [ "$PERANGKAT" = cpu ] && cpu=--cpu
+          kode=0
+          python3 sites/_engine/kaggle/dorong.py /tmp/artikel.py out --nama "mesin-artikel-$PERANGKAT-${PECAHAN%%/*}" $cpu --tunggu-slot-menit 20 --batas-menit $((MENIT + 30)) --ekor 80 || kode=$?
+          if [ "$kode" = 2 ]; then echo "::notice::kuota GPU Kaggle minggu ini habis — jalur CPU tetap jalan"; exit 0; fi
+          [ -f out/hasil.tar.gz ] || exit "$kode"
+      - name: Terapkan, periksa, unggah ke R2
+        id: terapkan
+        if: hashFiles('out/hasil.tar.gz') != ''
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          R2_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+          R2_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+        run: |
+          git pull -q --rebase origin "$REF"
+          node sites/_engine/kaggle/terapkan.mjs out
+      - name: Kirim ke main + deploy
+        if: steps.terapkan.outputs.situs != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SITUS_HASIL: ${{ steps.terapkan.outputs.situs }}
+        run: |
+          git config user.name axto-mesin-artikel
+          git config user.email mesin-artikel@users.noreply.github.com
+          for d in ${SITUS_HASIL//,/ }; do git add "sites/$d/content"; done
+          git diff --cached --quiet && exit 0
+          git commit -qm "Mesin artikel Kaggle ($PERANGKAT): $SITUS_HASIL"
+          ok=0
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase origin main && git push -q origin HEAD:main && ok=1 && break; git rebase --abort 2>/dev/null; sleep $((i * 7)); done
+          [ "$ok" = 1 ] || exit 1
+          gh workflow run deploy-sites.yml --ref main -f sites="$SITUS_HASIL"
