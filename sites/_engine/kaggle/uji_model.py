@@ -7,6 +7,7 @@ def sh(c, t=1500):
     log(f"$ {c[:80]} → {p.returncode} " + (p.stdout + p.stderr).strip()[-600:].replace("\n", " ⏎ "))
     return p.returncode
 sh("nproc; free -g | sed -n 2p; df -h /tmp /kaggle/working | tail -2; nvidia-smi -L | cut -c1-30")
+sh("command -v zstd || (apt-get update -qq && apt-get install -y -qq zstd)", 600)
 sh("curl -fsSL https://ollama.com/install.sh | sh", 900)
 os.environ.update(OLLAMA_MODELS="/tmp/ollama", OLLAMA_SCHED_SPREAD="1", OLLAMA_NUM_PARALLEL="3", OLLAMA_KEEP_ALIVE="60m", OLLAMA_CONTEXT_LENGTH="12288")
 srv = subprocess.Popen(["ollama", "serve"], stdout=open("/tmp/ollama.log", "w"), stderr=subprocess.STDOUT)
