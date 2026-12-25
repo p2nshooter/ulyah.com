@@ -26,6 +26,7 @@ export const kunciArtikel = (domain, bahasa, berkas) => `situs/${domain}/artikel
 
 /** Tulis satu objek (R2 menerima 1 tulis/detik per kunci — tiap kunci di sini hanya ditulis sekali per artikel). */
 export async function r2Put(key, bytes, type) {
+  if (process.env.MESIN_LOKAL) return; // di Kaggle tanpa kunci: job GitHub yang mengunggah
   const c = R2();
   if (!c.acc || !c.key) throw new Error("kredensial R2 tidak ada");
   let pesan = "";
