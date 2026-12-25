@@ -423,7 +423,13 @@ async function fotoArtikel(s, a, slug, judulEn, deskEn) {
     : `Editorial magazine photograph for an article titled "${judulEn}". ${deskEn} Show the article's main subject clearly and concretely, the way a helpful guide would picture it: the actual object, place or hands-on step the reader is learning about, in a real setting. Realistic, natural light, sharp focus, rich detail, clean uncluttered composition, no text, no letters, no words, no logos, no watermark.`;
   const berkas = `${slug}.webp`;
   if (LOKAL) {
-    appendFileSync(process.env.ANTRE_FOTO, `${JSON.stringify({ ke: join(SITES, s.d, "public", "img", berkas), prompt })}\n`);
+    // SDXL di Kaggle hanya membaca ±77 token, dan judul dalam tanda kutip sering muncul sebagai tulisan di gambar.
+    // Jadi notebook mendapat versi pendek: subjek lebih dulu, tanpa kata "titled", gaya situs di belakangnya.
+    const subjek = String(judulEn).replace(/["“”]/g, "").replace(/(\s*[:|]\s*|\s+[–—-]\s+).*$/, "").slice(0, 110);
+    const pendek = s.site.photoStyle === "nft"
+      ? `${subjek}, gallery-quality digital collectible artwork, stylised scene, luminous colour, intricate detail, elegant lighting, no people`
+      : `${subjek}, editorial photograph, real setting, natural light, sharp focus, rich detail, clean composition`;
+    appendFileSync(process.env.ANTRE_FOTO, `${JSON.stringify({ ke: join(SITES, s.d, "public", "img", berkas), prompt, pendek })}\n`);
     return { image: `/img/${berkas}`, alt: judulEn };
   }
   const bytes = await foto(a, prompt);

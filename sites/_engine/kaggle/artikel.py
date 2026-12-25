@@ -103,7 +103,7 @@ if GPU and antre:
         for j, q in enumerate(antre):
             if time.time() - T0 > (MENIT - 3) * 60: log("waktu foto habis"); break
             try:
-                img = pipe(q["prompt"], num_inference_steps=4, guidance_scale=0, width=1344, height=768).images[0]
+                img = pipe(q.get("pendek") or q["prompt"], num_inference_steps=4, guidance_scale=0, width=1344, height=768).images[0]
                 os.makedirs(os.path.dirname(q["ke"]), exist_ok=True)
                 img.resize((1200, 686)).crop((0, 5, 1200, 680)).save(q["ke"], "WEBP", quality=75)
             except Exception as e:
