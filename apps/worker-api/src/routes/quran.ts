@@ -10,6 +10,8 @@ import { checkRateLimitLocal } from "../lib/rate-limit.js";
 import { globalAyahNumber } from "../lib/murottal-sources.js";
 import { translateText } from "../lib/mt.js";
 import { trustedSurah, creditLine, type TrustedSurah } from "../lib/quran-r2.js";
+import { hasD1, D1OffError } from "../lib/d1-off.js";
+import { surahList, surahAyat } from "../lib/quran-teks.js";
 
 /**
  * The trusted translation for a request (lib/quran-r2.ts): the reader's OWN language when QuranEnc has a reviewed
@@ -37,6 +39,11 @@ quranRoute.get("/surah", async (c) => {
   const cached = await safeKvGet(c.env, "quran:surah:all");
   if (cached) return c.body(cached, 200, { "Content-Type": "application/json" });
 
+  if (!hasD1(c.env.DB)) {
+    const list = await surahList(c.env);
+    if (!list) throw new D1OffError();
+    return c.json({ surah: list });
+  }
   const { results } = await c.env.DB.prepare("SELECT * FROM surah ORDER BY id").all();
   const body = JSON.stringify({ surah: results });
   await safeKvPut(c.env, "quran:surah:all", body, { expirationTtl: 60 * 60 * 24 * 7 });
@@ -60,6 +67,12 @@ quranRoute.get("/surah/:id", async (c) => {
   const cacheKey = `quran:surah:${id}:full:v2:${requested}:${trustedTag(trusted)}`;
   const cached = await safeKvGet(c.env, cacheKey);
   if (cached) return c.body(cached, 200, { "Content-Type": "application/json" });
+
+  if (!hasD1(c.env.DB)) {
+    const body = await surahWithoutD1(c.env, id, lang, requested, trusted);
+    if (!body) throw new D1OffError();
+    return c.body(body, 200, { "Content-Type": "application/json" });
+  }
 
   const surah = await c.env.DB.prepare("SELECT * FROM surah WHERE id = ?").bind(id).first();
   if (!surah) return c.json({ error: "Surah not found" }, 404);
@@ -93,6 +106,35 @@ quranRoute.get("/surah/:id", async (c) => {
   await safeKvPut(c.env, cacheKey, body, { expirationTtl: 60 * 60 * 24 * 30 });
   return c.body(body, 200, { "Content-Type": "application/json" });
 });
+
+/** Terjemahan terbitan di alquran.cloud untuk satu surah (bahasa tanpa terjemahan tepercaya di R2), atau null. */
+async function terjemahanSurah(id: number, lang: string | null): Promise<Map<number, string> | null> {
+  const edition = lang ? AQC_TRANSLATION[lang] : undefined;
+  if (!edition) return null;
+  try {
+    const res = await fetch(`https://api.alquran.cloud/v1/surah/${id}/${edition}`, { signal: AbortSignal.timeout(6000) });
+    if (!res.ok) return null;
+    const data = (await res.json()) as { data?: { ayahs?: { numberInSurah: number; text: string }[] } };
+    return new Map((data.data?.ayahs ?? []).map((a) => [a.numberInSurah, a.text]));
+  } catch {
+    return null;
+  }
+}
+
+/** /surah/:id tanpa D1: teks dari R2 (lib/quran-teks.ts); terjemahan tepercaya tetap menang seperti biasa. */
+async function surahWithoutD1(env: Env, id: number, lang: string | null, requested: string, trusted: Awaited<ReturnType<typeof trustedFor>>): Promise<string | null> {
+  const [list, ayat] = await Promise.all([surahList(env), surahAyat(env, id)]);
+  const surah = list?.find((x) => x.id === id);
+  if (!surah || !ayat) return null;
+  const lain = lang && lang !== "id" && !trusted ? await terjemahanSurah(id, lang) : null;
+  const rows = ayat.map(({ translation_id, ...a }) => {
+    const x = trusted?.t.byAyah.get(a.number);
+    if (x) return { ...a, translation: x.t, translation_footnotes: x.f ?? null };
+    return { ...a, translation: lang === "id" ? translation_id : (lain?.get(a.number) ?? null) };
+  });
+  const translationSource = trusted ? { ...trusted.t.meta, credit: creditLine(trusted.t.meta), lang: trusted.lang } : null;
+  return JSON.stringify({ surah, ayat: rows, lang: requested, translationLang: trusted?.lang ?? lang, translationSource });
+}
 
 // GET /quran/ayah/:surah/:number?lang= — full "satu ayat terpadu" bundle (§6.1)
 /**
@@ -456,25 +498,34 @@ quranRoute.get("/mushaf/page/:number", async (c) => {
 
   const surahIds = [...new Set(mushafAyat.map((a) => a.surahNumber))];
   const placeholders = surahIds.map(() => "?").join(",");
-  const { results: surahRows } = await c.env.DB.prepare(
-    `SELECT id, name_ar, name_transliteration FROM surah WHERE id IN (${placeholders})`
-  )
-    .bind(...surahIds)
-    .all<{ id: number; name_ar: string; name_transliteration: string }>();
+  const d1 = hasD1(c.env.DB);
+  const semua = d1 ? null : await surahList(c.env);
+  if (!d1 && !semua) throw new D1OffError();
+  const surahRows = d1
+    ? (
+        await c.env.DB.prepare(`SELECT id, name_ar, name_transliteration FROM surah WHERE id IN (${placeholders})`)
+          .bind(...surahIds)
+          .all<{ id: number; name_ar: string; name_transliteration: string }>()
+      ).results
+    : semua!.filter((s) => surahIds.includes(s.id));
   const surahById = new Map(surahRows.map((s) => [s.id, s]));
 
-  const translationRows = lang
-    ? (
-        await c.env.DB.prepare(
-          `SELECT a.surah_id, a.number, t.text AS translation
-           FROM ayah a
-           JOIN translation t ON t.ayah_id = a.id AND t.lang = ?
-           WHERE a.surah_id IN (${placeholders})`
-        )
-          .bind(lang, ...surahIds)
-          .all<{ surah_id: number; number: number; translation: string }>()
-      ).results
-    : [];
+  const translationRows = !lang
+    ? []
+    : d1
+      ? (
+          await c.env.DB.prepare(
+            `SELECT a.surah_id, a.number, t.text AS translation
+             FROM ayah a
+             JOIN translation t ON t.ayah_id = a.id AND t.lang = ?
+             WHERE a.surah_id IN (${placeholders})`
+          )
+            .bind(lang, ...surahIds)
+            .all<{ surah_id: number; number: number; translation: string }>()
+        ).results
+      : lang === "id"
+        ? (await Promise.all(surahIds.map(async (sid) => ((await surahAyat(c.env, sid)) ?? []).map((a) => ({ surah_id: sid, number: a.number, translation: a.translation_id ?? "" }))))).flat()
+        : [];
   const translationByKey = new Map(translationRows.map((r) => [`${r.surah_id}:${r.number}`, r.translation]));
   // Trusted translations override, surah by surah (lib/quran-r2.ts).
   let pageSource: string | null = null;
