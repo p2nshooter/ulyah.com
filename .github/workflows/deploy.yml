@@ -1550,6 +1550,11 @@ jobs:
             fi
           fi
 
+      - name: Teks Al-Qur'an untuk Worker tanpa D1 (seed → R2, idempoten)
+        run: python3 scripts/quran-teks-r2.py
+        env:
+          R2_BUCKET: ulyah-media
+
       # Each site's admin portal needs an API host of its OWN site (docs/ADSENSE-BLUEPRINT.md
       # §18): the admin session cookie is SameSite=Strict, so a browser on 1fr.fr never
       # sends it to api.ulyah.com and the login there could not hold. Same Worker, four
