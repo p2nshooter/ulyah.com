@@ -5,7 +5,7 @@ description: Who is behind BYOY, why we write about organic gardening without po
 ---
 BYOY stands for “Organic, without poison: garden with heart”. There is a simple belief behind the name: A garden that produces vegetables, fruit and berries does not need chemical-synthetic sprays or artificial fertilizers from the bag. It needs living soil, clever planning, suitable varieties and people who look.
 
-BYOY is a project by **p2nshooter**. The BYOY editorial team writes and maintains the texts.
+BYOY is a project by **Yusron Efendi**. The BYOY editorial team writes and maintains the texts.
 
 ## What you will find with us
 
@@ -32,4 +32,4 @@ BYOY's design draws on an ancient image: the vineyard of Baal-Hamon from the Son
 
 ## Contact
 
-It is best to send us questions, information about errors or topic requests by email to [kontakt@byoy.de](mailto:kontakt@byoy.de). Find out more on the [Contact](/kontakt/) page.
+It is best to send us questions, information about errors or topic requests by email to [salam@ulyah.com](mailto:salam@ulyah.com). Find out more on the [Contact](/kontakt/) page.

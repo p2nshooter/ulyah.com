@@ -36,4 +36,4 @@ In the first book of Kings it is told that King Solomon had a fleet of Tarshish 
 
 ## Who is behind ZOLUN?
 
-ZOLUN is a project by **p2nshooter**, who also publishes other independent advice and knowledge sites. The ZOLUN editorial team writes the texts. You can reach us by email at [kontakt@zolun.de](mailto:kontakt@zolun.de). Questions, topic requests and information about outdated information are expressly welcome; more information can be found on the [Contact](/kontakt/) page.
+ZOLUN is a project by **Yusron Efendi**, who also publishes other independent advice and knowledge sites. The ZOLUN editorial team writes the texts. You can reach us by email at [salam@ulyah.com](mailto:salam@ulyah.com). Questions, topic requests and information about outdated information are expressly welcome; more information can be found on the [Contact](/kontakt/) page.

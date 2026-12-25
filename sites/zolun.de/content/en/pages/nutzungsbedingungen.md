@@ -41,4 +41,4 @@ We will endeavor to provide the website without interruption, but we cannot guar
 
 ## Changes and Applicable Law
 
-We may revise the Guide and these Terms at any time, including if rules or legislation change. The version published here applies. German law applies unless there are mandatory consumer protection regulations to the contrary. Our [Disclaimer](/haftungsausschluss/), the [Data Protection Declaration](/datenschutz/) and the [Imprint](/impressum/) also apply. We are happy to answer questions at [kontakt@zolun.de](mailto:kontakt@zolun.de).
+We may revise the Guide and these Terms at any time, including if rules or legislation change. The version published here applies. German law applies unless there are mandatory consumer protection regulations to the contrary. Our [Disclaimer](/haftungsausschluss/), the [Data Protection Declaration](/datenschutz/) and the [Imprint](/impressum/) also apply. We are happy to answer questions at [salam@ulyah.com](mailto:salam@ulyah.com).

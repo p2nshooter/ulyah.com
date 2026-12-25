@@ -23,4 +23,4 @@ The site displays Google AdSense ads. The appearance of an advertisement does no
 
 ## Changes
 
-We may update these terms. The current version is the one published here with its date. Inquiries: [contacto@pab.lat](mailto:contacto@pab.lat).
+We may update these terms. The current version is the one published here with its date. Inquiries: [salam@ulyah.com](mailto:salam@ulyah.com).

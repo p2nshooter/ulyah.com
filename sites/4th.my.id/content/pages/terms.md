@@ -40,4 +40,4 @@ As far as the law allows, the operator of LUNGSI is not liable for direct or ind
 
 ## 8. Changes and governing law
 
-These terms may be updated at any time; the latest version is always available on this page. These terms are governed by the laws of the Republic of Indonesia. Questions can be sent to **redaksi@4th.my.id**.
+These terms may be updated at any time; the latest version is always available on this page. These terms are governed by the laws of the Republic of Indonesia. Questions can be sent to **salam@ulyah.com**.

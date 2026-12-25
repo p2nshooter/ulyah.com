@@ -27,7 +27,7 @@ We do not invent test results, quotes or statistics. If a question doesn't have 
 
 ## Review and corrections
 
-We regularly revise our articles, especially when there are changes to the law and new technologies. Did you find an error? Write to us at [kontakt@velnixo.de](mailto:kontakt@velnixo.de). We check every reference and correct the text if it is incorrect or misleading.
+We regularly revise our articles, especially when there are changes to the law and new technologies. Did you find an error? Write to us at [salam@ulyah.com](mailto:salam@ulyah.com). We check every reference and correct the text if it is incorrect or misleading.
 
 ## Own projects
 

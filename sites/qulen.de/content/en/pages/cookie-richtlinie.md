@@ -47,4 +47,4 @@ In your browser settings you can view and delete stored cookies, generally block
 
 ## Questions
 
-We will be happy to answer questions about this policy at [kontakt@qulen.de](mailto:kontakt@qulen.de). Further information can be found in the [Data protection declaration](/datenschutz/) and the [Imprint](/impressum/).
+We will be happy to answer questions about this policy at [salam@ulyah.com](mailto:salam@ulyah.com). Further information can be found in the [Data protection declaration](/datenschutz/) and the [Imprint](/impressum/).

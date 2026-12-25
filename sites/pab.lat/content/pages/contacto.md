@@ -6,7 +6,7 @@ updated: 2026-10-10
 ---
 La redacción de PAB lee todos los mensajes. Escríbenos a:
 
-**[contacto@pab.lat](mailto:contacto@pab.lat)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## Por qué escribirnos
 

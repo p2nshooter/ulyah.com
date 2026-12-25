@@ -7,13 +7,13 @@ description: Provider identification and legal information for zavik.de in accor
 
 **Website:** zavik.de, ZAVIK (delicate four-legged friends, clever cat care)
 
-**Service provider:** p2nshooter, publisher of ZAVIK
+**Service provider:** Yusron Efendi, publisher of ZAVIK
 
-**Contact:** Email [kontakt@zavik.de](mailto:kontakt@zavik.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the editorial team of ZAVIK, reachable at the above email address.
+Yusron Efendi and the editorial team of ZAVIK, reachable at the above email address.
 
 ## Note on the guides
 

@@ -6,7 +6,7 @@ This policy explains what data is processed when you visit 7th.my.id (NASKARA), 
 
 ## Data controller
 
-The data controller for this site is the operator of NASKARA. For any question about privacy, contact us at **[redaksi@7th.my.id](mailto:redaksi@7th.my.id)**.
+The data controller for this site is the operator of NASKARA. For any question about privacy, contact us at **[salam@ulyah.com](mailto:salam@ulyah.com)**.
 
 ## Data we process
 

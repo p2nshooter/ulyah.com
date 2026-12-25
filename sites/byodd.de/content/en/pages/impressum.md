@@ -9,7 +9,7 @@ description: Provider identification and legal information for byodd.de in accor
 
 **Service Provider:** Publisher of BYODD
 
-**Contact:** Email [kontakt@byodd.de](mailto:kontakt@byodd.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 

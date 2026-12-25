@@ -27,4 +27,4 @@ During your first visit, you can select which purposes you agree to in the conse
 - [Google: Advertising and Privacy](https://policies.google.com/technologies/ads)
 - [Google: Ad Settings](https://adssettings.google.com/)
 
-If you have any questions about cookies, you can reach us at [kontakt@qurm.de](mailto:kontakt@qurm.de).
+If you have any questions about cookies, you can reach us at [salam@ulyah.com](mailto:salam@ulyah.com).

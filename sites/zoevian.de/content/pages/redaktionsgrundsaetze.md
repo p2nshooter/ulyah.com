@@ -28,7 +28,7 @@ Wir erfinden keine Studien, keine Zitate und keine Zahlen. Bestandszahlen und Tr
 
 ## Korrekturen
 
-Wir überarbeiten unsere Ratgeber regelmäßig, etwa wenn sich Empfehlungen ändern. Hast du einen Fehler entdeckt? Schreib uns an [kontakt@zoevian.de](mailto:kontakt@zoevian.de). Wir prüfen jeden Hinweis und korrigieren, was falsch oder missverständlich ist.
+Wir überarbeiten unsere Ratgeber regelmäßig, etwa wenn sich Empfehlungen ändern. Hast du einen Fehler entdeckt? Schreib uns an [salam@ulyah.com](mailto:salam@ulyah.com). Wir prüfen jeden Hinweis und korrigieren, was falsch oder missverständlich ist.
 
 ## Eigene Projekte
 

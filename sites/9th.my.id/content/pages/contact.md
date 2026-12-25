@@ -4,7 +4,7 @@ description: How to reach the KRAYONA editorial team by email with ideas for chi
 ---
 The KRAYONA editorial team can be reached by email:
 
-**[redaksi@9th.my.id](mailto:redaksi@9th.my.id)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 We read every message carefully. We try to reply within a few working days, although during the school holidays a reply may take a little longer.
 
@@ -26,3 +26,5 @@ KRAYONA does not run drawing classes, does not sell art supplies, does not act a
 ## Beware of scams
 
 We never ask for competition entry fees, bank account numbers, passwords or verification codes. If someone claiming to be from KRAYONA asks for money or for children's data, ignore the message. How we handle emails is described in our [Privacy Policy](/privacy-policy/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

@@ -28,7 +28,7 @@ We write for home cooks of every level, with measurements in cups and grams wher
 
 ## Corrections
 
-If you find a mistake, write to [hello@odaily.xyz](mailto:hello@odaily.xyz). We check every report and update the guide, noting the review date at the top.
+If you find a mistake, write to [salam@ulyah.com](mailto:salam@ulyah.com). We check every report and update the guide, noting the review date at the top.
 
 ## Our other projects
 

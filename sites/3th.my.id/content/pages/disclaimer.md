@@ -28,4 +28,4 @@ We do not assess the authenticity, age or price of buildings, building parts or 
 
 We provide links to outside sites for our readers' convenience. We are not responsible for the content, privacy policies or availability of those sites.
 
-Questions about this disclaimer can be sent to **redaksi@3th.my.id**.
+Questions about this disclaimer can be sent to **salam@ulyah.com**.

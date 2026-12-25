@@ -6,7 +6,7 @@ updated: 2026-10-04
 ---
 Wir freuen uns über Nachrichten von Katzenmenschen. Am besten erreichst du uns per E-Mail:
 
-**E-Mail:** [kontakt@zavik.de](mailto:kontakt@zavik.de)
+**E-Mail:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 Wir lesen jede Nachricht und antworten in der Regel innerhalb einer Woche. Bitte hab Verständnis, wenn es in Ferienzeiten etwas länger dauert.
 

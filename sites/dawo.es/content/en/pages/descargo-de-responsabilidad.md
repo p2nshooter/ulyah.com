@@ -21,7 +21,7 @@ When we talk about running shoes, padel rackets, football boots or other sports 
 
 ## Accuracy and updates
 
-Sports rules and scientific recommendations change. We review the articles regularly, but some information may have become out of date. If you spot a mistake, write to us at [contacto@dawo.es](mailto:contacto@dawo.es) and we will look into it.
+Sports rules and scientific recommendations change. We review the articles regularly, but some information may have become out of date. If you spot a mistake, write to us at [salam@ulyah.com](mailto:salam@ulyah.com) and we will look into it.
 
 ## Responsibility
 

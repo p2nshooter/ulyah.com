@@ -30,4 +30,4 @@ Cuando hablamos de utensilios o ingredientes, explicamos criterios generales. No
 
 ## Responsabilidad
 
-El uso que hagas de las recetas es responsabilidad tuya. QKB no se hace responsable de daños o perjuicios derivados de aplicar los contenidos sin las precauciones adecuadas. Si detectas un error, escríbenos a [hola@qkb.es](mailto:hola@qkb.es).
+El uso que hagas de las recetas es responsabilidad tuya. QKB no se hace responsable de daños o perjuicios derivados de aplicar los contenidos sin las precauciones adecuadas. Si detectas un error, escríbenos a [salam@ulyah.com](mailto:salam@ulyah.com).

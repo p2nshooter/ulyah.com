@@ -7,13 +7,13 @@ description: Provider identification for qulen.de according to § 5 DDG and § 1
 
 **Website:** qulen.de, QULEN (source of learning)
 
-**Service provider:** p2nshooter, publisher of QULEN
+**Service provider:** Yusron Efendi, publisher of QULEN
 
-**Contact:** Email [kontakt@qulen.de](mailto:kontakt@qulen.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the QULEN editorial team, reachable at the above email address.
+Yusron Efendi and the QULEN editorial team, reachable at the above email address.
 
 ## Note on the stories
 

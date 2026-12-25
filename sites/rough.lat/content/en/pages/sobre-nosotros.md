@@ -13,7 +13,7 @@ Latin America is one of the great gemological regions of the world. Some of the 
 
 ## Who edits the magazine
 
-ROUGH.LAT is a project by **p2nshooter**, independent publisher of thematic magazines. The articles are prepared by the ROUGH.LAT editorial team, which signs collectively, with the help of artificial intelligence tools, and reviews them before publishing them against reference sources that we cite at the end of each guide. The editorial tools (ring size, carat, metal grade, and gem care) are in [Tools](/herramientas/), and each publication and review appears with its date in [News](/novedades/). We do not attribute the texts to invented experts nor do we present experiences that we have not lived.
+ROUGH.LAT is a project by **Yusron Efendi**, independent publisher of thematic magazines. The articles are prepared by the ROUGH.LAT editorial team, which signs collectively, with the help of artificial intelligence tools, and reviews them before publishing them against reference sources that we cite at the end of each guide. The editorial tools (ring size, carat, metal grade, and gem care) are in [Tools](/herramientas/), and each publication and review appears with its date in [News](/novedades/). We do not attribute the texts to invented experts nor do we present experiences that we have not lived.
 
 ## Five themed rooms
 

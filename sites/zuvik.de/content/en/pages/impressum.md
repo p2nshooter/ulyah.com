@@ -7,13 +7,13 @@ description: Provider identification and legal information for zuvik.de in accor
 
 **Website:** zuvik.de, ZUVIK (at home, lots of children's laughter)
 
-**Service provider:** p2nshooter, publisher of ZUVIK
+**Service provider:** Yusron Efendi, publisher of ZUVIK
 
-**Contact:** Email [kontakt@zuvik.de](mailto:kontakt@zuvik.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the editorial team of ZUVIK, reachable at the above email address.
+Yusron Efendi and the editorial team of ZUVIK, reachable at the above email address.
 
 ## Note on the stories
 

@@ -8,13 +8,13 @@ updated: 2026-10-05
 
 **Website:** qulen.de, QULEN (Quelle des Lernens)
 
-**Diensteanbieter:** p2nshooter, Herausgeber von QULEN
+**Diensteanbieter:** Yusron Efendi, Herausgeber von QULEN
 
-**Kontakt:** E-Mail [kontakt@qulen.de](mailto:kontakt@qulen.de)
+**Kontakt:** E-Mail [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-p2nshooter und die Redaktion von QULEN, erreichbar unter der oben genannten E-Mail-Adresse.
+Yusron Efendi und die Redaktion von QULEN, erreichbar unter der oben genannten E-Mail-Adresse.
 
 ## Hinweis zu den Geschichten
 

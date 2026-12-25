@@ -7,13 +7,13 @@ description: Provider identification and legal information for velnixo.de in acc
 
 **Website:** velnixo.de, VELNIXO (Velo · Nature · Infrastructure · X-Routes · Order)
 
-**Service provider:** p2nshooter, publisher of VELNIXO
+**Service provider:** Yusron Efendi, publisher of VELNIXO
 
-**Contact:** Email [kontakt@velnixo.de](mailto:kontakt@velnixo.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the VELNIXO editorial team, reachable at the above email address.
+Yusron Efendi and the VELNIXO editorial team, reachable at the above email address.
 
 ## Note on the guides
 

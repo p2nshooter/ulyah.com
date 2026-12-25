@@ -7,13 +7,13 @@ description: Provider identification for zoevian.de according to § 5 DDG and §
 
 **Website:** zoevian.de, ZOEVIAN (Zoë · Avian – Living with Birds)
 
-**Service provider:** p2nshooter, publisher of ZOEVIAN
+**Service provider:** Yusron Efendi, publisher of ZOEVIAN
 
-**Contact:** Email [kontakt@zoevian.de](mailto:kontakt@zoevian.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the ZOEVIAN editorial team, reachable at the above email address.
+Yusron Efendi and the ZOEVIAN editorial team, reachable at the above email address.
 
 ## About the content of this website
 

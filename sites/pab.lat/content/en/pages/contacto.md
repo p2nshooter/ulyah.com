@@ -5,7 +5,7 @@ description: Write to the PAB editorial office to correct a travel information, 
 ---
 The PAB editorial team reads all messages. Write to us at:
 
-**[contacto@pab.lat](mailto:contacto@pab.lat)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## Why write to us?
 

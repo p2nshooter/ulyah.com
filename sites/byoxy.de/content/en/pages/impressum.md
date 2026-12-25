@@ -9,7 +9,7 @@ description: Provider identification and legal information for byoxy.de in accor
 
 **Service Provider:** Publisher of BYOXY
 
-**Contact:** Email [kontakt@byoxy.de](mailto:kontakt@byoxy.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 

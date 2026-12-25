@@ -7,7 +7,7 @@ Anyone planning a vacation often reveals a lot about themselves online: travel d
 
 ## Responsible person
 
-The provider named in [Imprint](/impressum/), p2nshooter as the publisher of ZOLUN, is responsible for data processing on this website. You can reach us at [kontakt@zolun.de](mailto:kontakt@zolun.de).
+The provider named in [Imprint](/impressum/), Yusron Efendi as the publisher of ZOLUN, is responsible for data processing on this website. You can reach us at [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## What ZOLUN does not raise
 
@@ -53,7 +53,7 @@ In our guides we refer to transport companies, shipping companies, municipalitie
 
 ## Your rights
 
-According to the GDPR, you have the right to information about the data stored about you (Article 15), to rectification (Article 16), to deletion (Article 17), to restriction of processing (Article 18), to data portability (Article 20) and to object to processing based on legitimate interests (Article 21). You can revoke your consent at any time (Art. 7 Para. 3). You also have the right to complain to a data protection supervisory authority (Article 77), for example the authority of the federal state in which you live. For all inquiries, send an email to [kontakt@zolun.de](mailto:kontakt@zolun.de).
+According to the GDPR, you have the right to information about the data stored about you (Article 15), to rectification (Article 16), to deletion (Article 17), to restriction of processing (Article 18), to data portability (Article 20) and to object to processing based on legitimate interests (Article 21). You can revoke your consent at any time (Art. 7 Para. 3). You also have the right to complain to a data protection supervisory authority (Article 77), for example the authority of the federal state in which you live. For all inquiries, send an email to [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## No automated decisions
 

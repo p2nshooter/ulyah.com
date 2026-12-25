@@ -34,4 +34,4 @@ KRIYALOKA is run by an operator who also runs several other sites, including the
 
 ## Get in touch
 
-Do you have a topic idea, a correction or a question? We would be glad to hear it. Email [redaksi@8th.my.id](mailto:redaksi@8th.my.id) or see our [Contact](/contact/) page.
+Do you have a topic idea, a correction or a question? We would be glad to hear it. Email [salam@ulyah.com](mailto:salam@ulyah.com) or see our [Contact](/contact/) page.

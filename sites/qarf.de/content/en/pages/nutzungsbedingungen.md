@@ -33,4 +33,4 @@ We occasionally link to offers from third parties, for example to authorities or
 
 ## Changes
 
-We may amend these Terms of Use if the website or the law changes. The version published here applies. If you have any questions, you can reach us at [kontakt@qarf.de](mailto:kontakt@qarf.de).
+We may amend these Terms of Use if the website or the law changes. The version published here applies. If you have any questions, you can reach us at [salam@ulyah.com](mailto:salam@ulyah.com).

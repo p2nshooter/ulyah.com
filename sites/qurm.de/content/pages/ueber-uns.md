@@ -4,7 +4,7 @@ description: Wer hinter QURM steht, wofür der Name steht und warum wir über da
 order: 1
 updated: 2026-10-05
 ---
-QURM ist ein Projekt von **p2nshooter**. Der Name steht für vier Dinge, die eine gute Wanderung ausmachen: **Quellen, Urwald, Rucksack, Morgenrot**. Die Quelle, an der du deine Flasche auffüllst. Der alte Wald, durch den der Weg führt. Der Rucksack, in dem alles steckt, was du für den Tag brauchst. Und das Morgenrot, in dem du losgehst, weil die frühen Stunden die ruhigsten und meist auch die sichersten sind.
+QURM ist ein Projekt von **Yusron Efendi**. Der Name steht für vier Dinge, die eine gute Wanderung ausmachen: **Quellen, Urwald, Rucksack, Morgenrot**. Die Quelle, an der du deine Flasche auffüllst. Der alte Wald, durch den der Weg führt. Der Rucksack, in dem alles steckt, was du für den Tag brauchst. Und das Morgenrot, in dem du losgehst, weil die frühen Stunden die ruhigsten und meist auch die sichersten sind.
 
 ## Was du bei uns findest
 

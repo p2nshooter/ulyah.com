@@ -5,7 +5,7 @@ order: 2
 ---
 The LARASWARA editors can be reached by email:
 
-**redaksi@6th.my.id**
+**salam@ulyah.com**
 
 Every message is read by the editorial team. We try to reply within a few working days. Messages containing factual corrections come first, because a mistake in an article is read by other readers too.
 
@@ -32,3 +32,5 @@ We do not respond to offers of sponsored articles, link exchanges or requests fo
 You may write in Indonesian, in English, or in a regional language with a short translation. Local terms for instruments or playing techniques actually help us understand what you mean.
 
 Thank you for reading and for helping to keep LARASWARA accurate.
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

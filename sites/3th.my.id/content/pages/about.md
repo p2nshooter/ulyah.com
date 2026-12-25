@@ -31,4 +31,4 @@ We write for school and university students, teachers, tour guides, travellers, 
 
 ## Get in touch
 
-Suggestions, corrections and questions can be sent to **redaksi@3th.my.id**. See also our [Contact](/contact/) page.
+Suggestions, corrections and questions can be sent to **salam@ulyah.com**. See also our [Contact](/contact/) page.

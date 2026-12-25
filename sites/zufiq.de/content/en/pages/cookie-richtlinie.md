@@ -47,4 +47,4 @@ In your browser settings you can view and delete stored cookies, generally block
 - [Google: Advertising and Privacy](https://policies.google.com/technologies/ads)
 - [Google: Ad Settings](https://adssettings.google.com/)
 
-We will be happy to answer questions about this policy at [kontakt@zufiq.de](mailto:kontakt@zufiq.de).
+We will be happy to answer questions about this policy at [salam@ulyah.com](mailto:salam@ulyah.com).

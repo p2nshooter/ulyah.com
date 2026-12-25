@@ -30,4 +30,4 @@ Für die Inhalte externer Websites, auf die wir verweisen, sind ausschließlich 
 
 Anzeigen auf BYOY werden von Google AdSense automatisch ausgeliefert. Wir haben keinen Einfluss auf die beworbenen Produkte und übernehmen für sie keine Gewähr.
 
-Fragen zu einzelnen Angaben beantworten wir gern unter [kontakt@byoy.de](mailto:kontakt@byoy.de).
+Fragen zu einzelnen Angaben beantworten wir gern unter [salam@ulyah.com](mailto:salam@ulyah.com).

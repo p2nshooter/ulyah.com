@@ -8,7 +8,7 @@ We would like to hear from you. SAVED is written for real households, and the mo
 
 ## Email
 
-Write to **hello@saved.lat**. Please put a short subject line on your message, for example "Correction: laundry guide" or "Topic idea: saving on school trips", so that it reaches the right person quickly.
+Write to **salam@ulyah.com**. Please put a short subject line on your message, for example "Correction: laundry guide" or "Topic idea: saving on school trips", so that it reaches the right person quickly.
 
 ## What to write to us about
 
@@ -24,3 +24,5 @@ We aim to reply within five working days. Because we are a small team, we may no
 ## What we do not do
 
 We do not accept guest posts, paid links or sponsored articles, and we do not sell advertising directly. Advertising on SAVED is provided by Google AdSense. Please do not send us confidential personal information such as bank details, passwords or identity documents; we will never ask for them.
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

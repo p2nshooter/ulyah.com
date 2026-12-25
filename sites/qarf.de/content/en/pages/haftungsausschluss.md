@@ -29,4 +29,4 @@ When we mention device types, varieties or seals, this is not a recommendation t
 
 Their operators are solely responsible for the content of linked external sites. At the time of linking, no legal violations were apparent.
 
-We are happy to accept questions and tips at [kontakt@qarf.de](mailto:kontakt@qarf.de).
+We are happy to accept questions and tips at [salam@ulyah.com](mailto:salam@ulyah.com).

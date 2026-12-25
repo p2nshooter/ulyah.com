@@ -8,7 +8,7 @@ Wer einen Urlaub plant, gibt im Netz oft viel von sich preis: Reisedaten, Wohnor
 
 ## Verantwortlicher
 
-Verantwortlich für die Datenverarbeitung auf dieser Website ist der im [Impressum](/impressum/) genannte Anbieter, p2nshooter als Herausgeber von ZOLUN. Du erreichst uns unter [kontakt@zolun.de](mailto:kontakt@zolun.de).
+Verantwortlich für die Datenverarbeitung auf dieser Website ist der im [Impressum](/impressum/) genannte Anbieter, Yusron Efendi als Herausgeber von ZOLUN. Du erreichst uns unter [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Was ZOLUN nicht erhebt
 
@@ -54,7 +54,7 @@ In unseren Ratgebern verweisen wir auf Verkehrsunternehmen, Reedereien, Gemeinde
 
 ## Deine Rechte
 
-Nach der DSGVO hast du das Recht auf Auskunft über die zu dir gespeicherten Daten (Art. 15), auf Berichtigung (Art. 16), auf Löschung (Art. 17), auf Einschränkung der Verarbeitung (Art. 18), auf Datenübertragbarkeit (Art. 20) und auf Widerspruch gegen eine Verarbeitung, die auf berechtigten Interessen beruht (Art. 21). Eine Einwilligung kannst du jederzeit widerrufen (Art. 7 Abs. 3). Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77), zum Beispiel bei der Behörde des Bundeslandes, in dem du wohnst. Für alle Anfragen genügt eine E-Mail an [kontakt@zolun.de](mailto:kontakt@zolun.de).
+Nach der DSGVO hast du das Recht auf Auskunft über die zu dir gespeicherten Daten (Art. 15), auf Berichtigung (Art. 16), auf Löschung (Art. 17), auf Einschränkung der Verarbeitung (Art. 18), auf Datenübertragbarkeit (Art. 20) und auf Widerspruch gegen eine Verarbeitung, die auf berechtigten Interessen beruht (Art. 21). Eine Einwilligung kannst du jederzeit widerrufen (Art. 7 Abs. 3). Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77), zum Beispiel bei der Behörde des Bundeslandes, in dem du wohnst. Für alle Anfragen genügt eine E-Mail an [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Keine automatisierten Entscheidungen
 

@@ -11,7 +11,7 @@ En cumplimiento de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad d
 - **Nombre del sitio:** XKO — eXpertos en Kilovatios y Optimización
 - **Dominio:** xko.es
 - **Titular:** el editor de XKO
-- **Correo de contacto:** [hola@xko.es](mailto:hola@xko.es)
+- **Correo de contacto:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Objeto
 

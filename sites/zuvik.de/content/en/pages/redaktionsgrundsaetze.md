@@ -37,4 +37,4 @@ ZUVIK is financed through advertising. Ads are recognizable as such. Companies c
 
 ## Corrections
 
-If we make a mistake, we will correct it and update the date of the story. We accept information at any time at [kontakt@zuvik.de](mailto:kontakt@zuvik.de).
+If we make a mistake, we will correct it and update the date of the story. We accept information at any time at [salam@ulyah.com](mailto:salam@ulyah.com).

@@ -43,8 +43,8 @@ QULEN is not a tutoring service, a school or an advice center. We do not correct
 
 ## Who is behind QULEN?
 
-QULEN is a project by **p2nshooter**, which publishes other independent advice and knowledge sites. The QULEN editorial team writes the stories and practical parts. All articles are free and can be read without registration. The website is financed by Google advertisements, which are recognizable as advertisements and have no influence on our topics. We do not sell courses, learning apps or tutoring sessions. The legal information can be found in [Imprint](/impressum/).
+QULEN is a project by **Yusron Efendi**, which publishes other independent advice and knowledge sites. The QULEN editorial team writes the stories and practical parts. All articles are free and can be read without registration. The website is financed by Google advertisements, which are recognizable as advertisements and have no influence on our topics. We do not sell courses, learning apps or tutoring sessions. The legal information can be found in [Imprint](/impressum/).
 
 ## Write to us
 
-Are you missing a topic, have you discovered an error or a method didn't work for you at all? Then we look forward to receiving a message to [kontakt@qulen.de](mailto:kontakt@qulen.de). What you should keep in mind can be found on the [Contact](/kontakt/) page.
+Are you missing a topic, have you discovered an error or a method didn't work for you at all? Then we look forward to receiving a message to [salam@ulyah.com](mailto:salam@ulyah.com). What you should keep in mind can be found on the [Contact](/kontakt/) page.

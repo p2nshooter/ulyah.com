@@ -6,7 +6,7 @@ updated: 2026-10-05
 ---
 Wir freuen uns über Nachrichten von Leserinnen und Lesern. Am einfachsten erreichst du uns per E-Mail:
 
-**E-Mail:** [kontakt@zufiq.de](mailto:kontakt@zufiq.de)
+**E-Mail:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 Wir lesen jede Nachricht und antworten, so bald es uns möglich ist. Passend zu unserem Thema beantworten wir E-Mails gebündelt und nicht im Minutentakt. Es kann also ein paar Tage dauern, und in Ferienzeiten auch etwas länger. Danke für deine Geduld.
 

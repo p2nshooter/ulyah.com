@@ -22,4 +22,4 @@ This policy explains how we work so that you know what to expect from each ROUGH
 
 ## Review and corrections
 
-Before publishing, each article is reviewed for accuracy, clarity and structure. If we later detect an error, we correct it and update the article's revision date. You can report errors to us at [contacto@rough.lat](mailto:contacto@rough.lat).
+Before publishing, each article is reviewed for accuracy, clarity and structure. If we later detect an error, we correct it and update the article's revision date. You can report errors to us at [salam@ulyah.com](mailto:salam@ulyah.com).

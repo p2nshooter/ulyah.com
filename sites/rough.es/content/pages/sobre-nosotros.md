@@ -10,7 +10,7 @@ El nombre lo dice casi todo. *Rough* es la palabra que el comercio de gemas usa 
 
 ## Quién hace ROUGH
 
-ROUGH es un proyecto editorial de **p2nshooter**, editor independiente de varias revistas temáticas. Los textos los escribe y revisa la redacción de ROUGH, que firma de forma colectiva. No inventamos autores, títulos académicos ni experiencias personales para dar autoridad a un texto: preferimos que sea el propio contenido, con sus explicaciones y sus fuentes, el que la gane.
+ROUGH es un proyecto editorial de **Yusron Efendi**, editor independiente de varias revistas temáticas. Los textos los escribe y revisa la redacción de ROUGH, que firma de forma colectiva. No inventamos autores, títulos académicos ni experiencias personales para dar autoridad a un texto: preferimos que sea el propio contenido, con sus explicaciones y sus fuentes, el que la gane.
 
 ## Lo que encontrarás aquí
 

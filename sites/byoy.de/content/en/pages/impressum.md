@@ -7,13 +7,13 @@ description: Provider identification and legal information for byoy.de in accord
 
 **Website:** byoy.de, BYOY (organic, without poison: garden with heart)
 
-**Service provider:** p2nshooter, publisher of BYOY
+**Service provider:** Yusron Efendi, publisher of BYOY
 
-**Contact:** Email [kontakt@byoy.de](mailto:kontakt@byoy.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the BYOY editorial team, reachable at the above email address.
+Yusron Efendi and the BYOY editorial team, reachable at the above email address.
 
 ## Note on the guides
 

@@ -36,4 +36,4 @@ Unsere Ratgeber nennen Stellen, bei denen du aktuelle Angaben findest. Rufst du 
 
 ## Haftung
 
-Für Entscheidungen, die du auf Grundlage unserer Inhalte triffst, bist du selbst verantwortlich, soweit das gesetzlich zulässig ist. Unberührt bleibt die Haftung für Vorsatz und grobe Fahrlässigkeit sowie für Schäden aus der Verletzung von Leben, Körper oder Gesundheit. Hinweise auf Fehler oder veraltete Angaben nehmen wir dankbar unter [kontakt@zolun.de](mailto:kontakt@zolun.de) entgegen. Wie wir mit Quellen und Korrekturen umgehen, beschreiben unsere [Redaktionsgrundsätze](/redaktionsgrundsaetze/).
+Für Entscheidungen, die du auf Grundlage unserer Inhalte triffst, bist du selbst verantwortlich, soweit das gesetzlich zulässig ist. Unberührt bleibt die Haftung für Vorsatz und grobe Fahrlässigkeit sowie für Schäden aus der Verletzung von Leben, Körper oder Gesundheit. Hinweise auf Fehler oder veraltete Angaben nehmen wir dankbar unter [salam@ulyah.com](mailto:salam@ulyah.com) entgegen. Wie wir mit Quellen und Korrekturen umgehen, beschreiben unsere [Redaktionsgrundsätze](/redaktionsgrundsaetze/).

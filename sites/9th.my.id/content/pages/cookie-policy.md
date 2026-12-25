@@ -32,4 +32,4 @@ Almost every browser on computers and phones lets you view, block and delete coo
 
 ## Questions
 
-Questions about cookies can be sent to [redaksi@9th.my.id](mailto:redaksi@9th.my.id).
+Questions about cookies can be sent to [salam@ulyah.com](mailto:salam@ulyah.com).

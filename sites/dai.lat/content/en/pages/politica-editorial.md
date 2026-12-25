@@ -24,4 +24,4 @@ We contrast the technical data with reference sources: manufacturers' sheets, te
 
 ## Corrections
 
-If an article contains an error, we correct it and update the review date. You can notify us at [contacto@dai.lat](mailto:contacto@dai.lat).
+If an article contains an error, we correct it and update the review date. You can notify us at [salam@ulyah.com](mailto:salam@ulyah.com).

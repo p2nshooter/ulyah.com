@@ -27,7 +27,7 @@ Every care tip is chosen on safety principles: gentle, reversible and tested fir
 
 ## Corrections and updates
 
-When we find, or are told about, a mistake, we fix it as quickly as possible. Updated pieces show the date of the update, and important changes are recorded. Corrections can be sent to [redaksi@8th.my.id](mailto:redaksi@8th.my.id).
+When we find, or are told about, a mistake, we fix it as quickly as possible. Updated pieces show the date of the update, and important changes are recorded. Corrections can be sent to [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Advertising and independence
 

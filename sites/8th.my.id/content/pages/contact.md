@@ -5,7 +5,7 @@ order: 3
 ---
 We are always glad to hear from readers. The only official way to reach the KRIYALOKA editorial team is by email:
 
-**[redaksi@8th.my.id](mailto:redaksi@8th.my.id)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 We have no customer phone line, no office open to visitors and no official instant-messaging account. If anyone claims to represent KRIYALOKA through another channel, please be careful.
 
@@ -28,3 +28,5 @@ Email is read by the editorial team on working days. We try to answer every mess
 ## The privacy of your message
 
 We use your email address and the content of your message only to reply and to follow up your request. We do not share them with others and do not use them to send promotions. Full details of how data is handled are in our [Privacy Policy](/privacy-policy/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

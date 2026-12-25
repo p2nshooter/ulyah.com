@@ -35,4 +35,4 @@ We may use software to help with early research, spelling checks or drafting an 
 
 Mistakes are corrected as quickly as possible, and significant changes are recorded with an update date. The editors choose topics independently and accept no payment to promote museums, attractions or brands of art supplies. If ads appear in future, they will be clearly separated from the articles. The only page about the operator's own project is the [AXTO Museum](/axto-museum/), which is labelled as promotion.
 
-Suggestions for these guidelines can be sent to **[redaksi@9th.my.id](mailto:redaksi@9th.my.id)**.
+Suggestions for these guidelines can be sent to **[salam@ulyah.com](mailto:salam@ulyah.com)**.

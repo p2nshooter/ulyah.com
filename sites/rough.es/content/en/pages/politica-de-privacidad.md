@@ -7,7 +7,7 @@ At ROUGH we respect your privacy. This policy explains what data is processed wh
 
 ## Responsible for the treatment
 
-The person responsible is p2nshooter, editor of ROUGH. You can write to [contacto@rough.es](mailto:contacto@rough.es) for any questions about your data.
+The person responsible is Yusron Efendi, editor of ROUGH. You can write to [salam@ulyah.com](mailto:salam@ulyah.com) for any questions about your data.
 
 ## What data we process
 

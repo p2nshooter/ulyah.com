@@ -28,4 +28,4 @@ We try to present facts about artworks and artists accurately. Where experts dis
 
 The [AXTO Museum](/axto-museum/) page introduces a project of this site's operator. It is meant for adult readers, is not one of the children's activities and is not an invitation to buy digital assets.
 
-Questions about this disclaimer can be sent to [redaksi@9th.my.id](mailto:redaksi@9th.my.id).
+Questions about this disclaimer can be sent to [salam@ulyah.com](mailto:salam@ulyah.com).

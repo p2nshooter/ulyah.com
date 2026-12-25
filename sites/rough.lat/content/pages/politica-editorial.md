@@ -23,4 +23,4 @@ Esta política explica cómo trabajamos para que sepas qué esperar de cada art�
 
 ## Revisión y correcciones
 
-Antes de publicar, cada artículo se revisa en cuanto a exactitud, claridad y estructura. Si después detectamos un error, lo corregimos y actualizamos la fecha de revisión del artículo. Puedes señalarnos errores en [contacto@rough.lat](mailto:contacto@rough.lat).
+Antes de publicar, cada artículo se revisa en cuanto a exactitud, claridad y estructura. Si después detectamos un error, lo corregimos y actualizamos la fecha de revisión del artículo. Puedes señalarnos errores en [salam@ulyah.com](mailto:salam@ulyah.com).

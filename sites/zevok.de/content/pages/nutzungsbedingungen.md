@@ -56,4 +56,4 @@ Wir können diese Nutzungsbedingungen anpassen, wenn sich die Website, ihre Fina
 
 ## Anwendbares Recht und Kontakt
 
-Es gilt das Recht der Bundesrepublik Deutschland. Zwingende Verbraucherschutzvorschriften des Landes, in dem du deinen gewöhnlichen Aufenthalt hast, bleiben unberührt. Fragen zu diesen Bedingungen beantworten wir gern unter [kontakt@zevok.de](mailto:kontakt@zevok.de). Weitere Angaben findest du im [Impressum](/impressum/).
+Es gilt das Recht der Bundesrepublik Deutschland. Zwingende Verbraucherschutzvorschriften des Landes, in dem du deinen gewöhnlichen Aufenthalt hast, bleiben unberührt. Fragen zu diesen Bedingungen beantworten wir gern unter [salam@ulyah.com](mailto:salam@ulyah.com). Weitere Angaben findest du im [Impressum](/impressum/).

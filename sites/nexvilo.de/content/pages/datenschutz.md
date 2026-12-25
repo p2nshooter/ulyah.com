@@ -8,7 +8,7 @@ Mit dieser Erklärung informieren wir dich nach Art. 13 DSGVO darüber, welche D
 
 ## Verantwortlicher
 
-Verantwortlich ist der im [Impressum](/impressum/) genannte Anbieter. Du erreichst uns unter [kontakt@nexvilo.de](mailto:kontakt@nexvilo.de).
+Verantwortlich ist der im [Impressum](/impressum/) genannte Anbieter. Du erreichst uns unter [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Bereitstellung der Website
 

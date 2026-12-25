@@ -19,7 +19,7 @@ Una casa en Monterrey no se resuelve igual que una en Bogotá, Lima, Montevideo 
 
 ## Quién hace DAI
 
-DAI es un proyecto editorial de **p2nshooter**. La redacción escribe, revisa y firma los artículos de manera colectiva. No inventamos arquitectos, diseñadores ni proyectos que no existen: explicamos principios, criterios y procesos con fuentes de referencia, y advertimos cuando un trabajo exige un profesional con licencia.
+DAI es un proyecto editorial de **Yusron Efendi**. La redacción escribe, revisa y firma los artículos de manera colectiva. No inventamos arquitectos, diseñadores ni proyectos que no existen: explicamos principios, criterios y procesos con fuentes de referencia, y advertimos cuando un trabajo exige un profesional con licencia.
 
 ## Independencia
 

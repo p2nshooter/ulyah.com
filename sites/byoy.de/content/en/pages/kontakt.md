@@ -1,11 +1,11 @@
 ---
 slug: contact
 title: Contact
-description: "This is how you can reach the BYOY editorial team: Questions about the organic garden, tips on errors, topic requests and inquiries by email to kontakt@byoy.de."
+description: "This is how you can reach the BYOY editorial team: Questions about the organic garden, tips on errors, topic requests and inquiries by email to salam@ulyah.com."
 ---
 Do you have a question about a guide, discovered an error or would you like a topic that is still missing from BYOY? Write to us. We read every message.
 
-**Email:** [kontakt@byoy.de](mailto:kontakt@byoy.de)
+**Email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## What we can help with
 

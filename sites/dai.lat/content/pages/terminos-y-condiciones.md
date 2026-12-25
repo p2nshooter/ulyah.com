@@ -24,4 +24,4 @@ El sitio muestra anuncios de Google AdSense, seleccionados por Google. Que apare
 
 ## Cambios
 
-Podemos modificar estos términos; la versión vigente es la publicada aquí con su fecha. Para cualquier consulta: [contacto@dai.lat](mailto:contacto@dai.lat).
+Podemos modificar estos términos; la versión vigente es la publicada aquí con su fecha. Para cualquier consulta: [salam@ulyah.com](mailto:salam@ulyah.com).

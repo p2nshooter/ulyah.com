@@ -3,7 +3,7 @@ slug: terms
 title: Terms of Use
 description: "The conditions for using byoy.de: purpose of the content, permitted use of the instructions, copyright, external links and changes."
 ---
-By visiting byoy.de you accept the following conditions. They should be fair and understandable. If something is unclear to you, write to us at [kontakt@byoy.de](mailto:kontakt@byoy.de).
+By visiting byoy.de you accept the following conditions. They should be fair and understandable. If something is unclear to you, write to us at [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Purpose of the website
 

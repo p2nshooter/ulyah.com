@@ -31,4 +31,4 @@ We link to outside sources to round out your reading, but we do not control thei
 
 ## Mistakes
 
-We work to keep every note accurate, but mistakes are still possible. Please let us know at **redaksi@5th.my.id** if you find one.
+We work to keep every note accurate, but mistakes are still possible. Please let us know at **salam@ulyah.com** if you find one.

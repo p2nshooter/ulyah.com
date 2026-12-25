@@ -8,13 +8,13 @@ updated: 2026-10-05
 
 **Website:** qurm.de, QURM (Quellen, Urwald, Rucksack, Morgenrot)
 
-**Diensteanbieter:** p2nshooter, Herausgeber von QURM
+**Diensteanbieter:** Yusron Efendi, Herausgeber von QURM
 
-**Kontakt:** E-Mail [kontakt@qurm.de](mailto:kontakt@qurm.de)
+**Kontakt:** E-Mail [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-p2nshooter und die Redaktion von QURM, erreichbar unter der oben genannten E-Mail-Adresse.
+Yusron Efendi und die Redaktion von QURM, erreichbar unter der oben genannten E-Mail-Adresse.
 
 ## Hinweis zu den Ratgebern
 

@@ -6,7 +6,7 @@ updated: 2026-10-26
 ---
 Curiosity is the reason this site exists, so your questions matter to us. Write to:
 
-**[hello@xdaily.xyz](mailto:hello@xdaily.xyz)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## What helps us most
 
@@ -23,3 +23,5 @@ We do not publish sponsored articles, paid product reviews or guest posts with a
 ## Your privacy
 
 We use your email address only to answer you. Please do not send personal health information. More in our [privacy policy](/privacy-policy/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

@@ -6,7 +6,7 @@ updated: 2026-10-04
 ---
 Nos encanta recibir mensajes de quienes cocinan con nuestras guías. Puedes escribirnos a:
 
-**Correo:** [hola@qkb.es](mailto:hola@qkb.es)
+**Correo:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Qué puedes enviarnos
 
@@ -25,3 +25,5 @@ Respondemos normalmente en un plazo de tres a cinco días laborables.
 ## Tus datos
 
 Usamos tu correo y tu mensaje solo para responderte. No los compartimos con terceros ni los incluimos en listas de envío. Consulta nuestra [política de privacidad](/politica-de-privacidad/).
+
+**Responsable (editor):** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

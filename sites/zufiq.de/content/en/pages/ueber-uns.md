@@ -36,8 +36,8 @@ We do not provide any medical, psychotherapeutic, legal or financial advice in i
 
 ## Who is behind ZUFIQ
 
-ZUFIQ is a project by **p2nshooter**. Other independent advice and knowledge sites on completely different topics also appear under this name. The ZUFIQ editorial team writes the texts. The website is financed through advertisements, which are recognizable as such and have no influence on our content.
+ZUFIQ is a project by **Yusron Efendi**. Other independent advice and knowledge sites on completely different topics also appear under this name. The ZUFIQ editorial team writes the texts. The website is financed through advertisements, which are recognizable as such and have no influence on our content.
 
 ## contact
 
-Do you have a question, a topic request or discovered an error? Write to us at [kontakt@zufiq.de](mailto:kontakt@zufiq.de) or read the [Contact](/kontakt/) page first.
+Do you have a question, a topic request or discovered an error? Write to us at [salam@ulyah.com](mailto:salam@ulyah.com) or read the [Contact](/kontakt/) page first.

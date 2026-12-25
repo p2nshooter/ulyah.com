@@ -8,13 +8,13 @@ updated: 2026-10-05
 
 **Website:** qarf.de, QARF (Quelle aromatischer Röstungen & feiner Tees)
 
-**Diensteanbieter:** p2nshooter, Herausgeber von QARF
+**Diensteanbieter:** Yusron Efendi, Herausgeber von QARF
 
-**Kontakt:** E-Mail [kontakt@qarf.de](mailto:kontakt@qarf.de)
+**Kontakt:** E-Mail [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-p2nshooter und die Redaktion von QARF, erreichbar unter der oben genannten E-Mail-Adresse.
+Yusron Efendi und die Redaktion von QARF, erreichbar unter der oben genannten E-Mail-Adresse.
 
 ## Hinweis zu den Ratgebern
 

@@ -4,7 +4,7 @@ description: Contact the Tapak Lawas editors with corrections, historic building
 ---
 We are glad to hear from readers. The only official channel for Tapak Lawas is email:
 
-**redaksi@3th.my.id**
+**salam@ulyah.com**
 
 Tapak Lawas has no phone number, no office that receives visitors, no travel agency and no bank account in the editors' name. We sell no tour packages and charge readers nothing. If anyone claims to be from our team and asks for money or personal data, please ignore them and let us know.
 
@@ -25,3 +25,5 @@ We try to reply within a few working days. Messages offering paid articles, plac
 ## Your data
 
 Your email address and the content of your message are used only to reply and follow up on your message. More details are in our [Privacy Policy](/privacy-policy/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

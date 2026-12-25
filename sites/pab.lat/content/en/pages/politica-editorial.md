@@ -22,4 +22,4 @@ Practical data is compared with official sources: tourist offices, immigration a
 
 ## Corrections
 
-If a guide contains an error or outdated information, we correct it and update its date. Write to us at [contacto@pab.lat](mailto:contacto@pab.lat).
+If a guide contains an error or outdated information, we correct it and update its date. Write to us at [salam@ulyah.com](mailto:salam@ulyah.com).

@@ -8,7 +8,7 @@ En QKB respetamos tu privacidad. Esta política explica qué datos se tratan cua
 
 ## Responsable del tratamiento
 
-El responsable del sitio web es el editor de QKB. Puedes contactar con nosotros en [hola@qkb.es](mailto:hola@qkb.es) para cualquier cuestión relacionada con tus datos.
+El responsable del sitio web es el editor de QKB. Puedes contactar con nosotros en [salam@ulyah.com](mailto:salam@ulyah.com) para cualquier cuestión relacionada con tus datos.
 
 ## Qué datos tratamos
 
@@ -32,7 +32,7 @@ Google puede tratar datos fuera del Espacio Económico Europeo. Lo hace al ampar
 
 ## Tus derechos
 
-Puedes solicitar el acceso, la rectificación, la supresión, la limitación del tratamiento, la portabilidad de tus datos y oponerte a su tratamiento escribiendo a [hola@qkb.es](mailto:hola@qkb.es). Si consideras que no hemos atendido correctamente tu solicitud, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es).
+Puedes solicitar el acceso, la rectificación, la supresión, la limitación del tratamiento, la portabilidad de tus datos y oponerte a su tratamiento escribiendo a [salam@ulyah.com](mailto:salam@ulyah.com). Si consideras que no hemos atendido correctamente tu solicitud, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es).
 
 ## Cambios en esta política
 

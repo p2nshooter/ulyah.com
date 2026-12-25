@@ -23,7 +23,7 @@ Basamos las explicaciones en fuentes de referencia: las recomendaciones de la Or
 
 ## Revisión y correcciones
 
-Cada artículo se revisa antes de publicarse y se vuelve a revisar cuando cambian las normas o las recomendaciones. Si detectamos o nos señalan un error, lo corregimos y actualizamos la fecha de revisión. Puedes avisarnos en [contacto@dawo.es](mailto:contacto@dawo.es).
+Cada artículo se revisa antes de publicarse y se vuelve a revisar cuando cambian las normas o las recomendaciones. Si detectamos o nos señalan un error, lo corregimos y actualizamos la fecha de revisión. Puedes avisarnos en [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Lenguaje
 

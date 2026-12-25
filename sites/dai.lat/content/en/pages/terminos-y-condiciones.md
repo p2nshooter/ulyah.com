@@ -23,4 +23,4 @@ The site displays Google AdSense ads, selected by Google. The appearance of an a
 
 ## Changes
 
-We may modify these terms; The current version is the one published here with its date. For any questions: [contacto@dai.lat](mailto:contacto@dai.lat).
+We may modify these terms; The current version is the one published here with its date. For any questions: [salam@ulyah.com](mailto:salam@ulyah.com).

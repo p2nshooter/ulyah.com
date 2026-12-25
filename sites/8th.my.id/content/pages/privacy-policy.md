@@ -7,7 +7,7 @@ This page explains what data is processed when you open 8th.my.id (KRIYALOKA), f
 
 ## Who the data controller is
 
-The data controller for this site is the operator of KRIYALOKA. All questions and requests about privacy can be sent to **[redaksi@8th.my.id](mailto:redaksi@8th.my.id)**.
+The data controller for this site is the operator of KRIYALOKA. All questions and requests about privacy can be sent to **[salam@ulyah.com](mailto:salam@ulyah.com)**.
 
 ## Data that is processed
 

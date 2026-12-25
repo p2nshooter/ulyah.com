@@ -8,13 +8,13 @@ updated: 2026-10-26
 
 **Website:** velnixo.de, VELNIXO (Velo · Natur · Infrastruktur · X-Strecken · Ordnung)
 
-**Diensteanbieter:** p2nshooter, Herausgeber von VELNIXO
+**Diensteanbieter:** Yusron Efendi, Herausgeber von VELNIXO
 
-**Kontakt:** E-Mail [kontakt@velnixo.de](mailto:kontakt@velnixo.de)
+**Kontakt:** E-Mail [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-p2nshooter und die VELNIXO Redaktion, erreichbar unter der oben genannten E-Mail-Adresse.
+Yusron Efendi und die VELNIXO Redaktion, erreichbar unter der oben genannten E-Mail-Adresse.
 
 ## Hinweis zu den Ratgebern
 

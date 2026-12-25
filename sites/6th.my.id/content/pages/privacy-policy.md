@@ -7,7 +7,7 @@ This policy explains how LARASWARA (6th.my.id) treats readers' personal data, in
 
 ## Data controller
 
-The data controller for this site is the LARASWARA editorial team. All questions about privacy can be sent to **redaksi@6th.my.id**.
+The data controller for this site is the LARASWARA editorial team. All questions about privacy can be sent to **salam@ulyah.com**.
 
 ## Reading without registering
 
@@ -37,7 +37,7 @@ We process data on the basis of your consent for non-essential cookies, our legi
 
 ## Your rights under the PDP Law
 
-You have the right to information about the processing of your data, to access it and obtain a copy, to correct inaccurate data, to request deletion, to withdraw consent and to object to certain processing. Send your request to **redaksi@6th.my.id**. We respond within the time limits set by the applicable regulations.
+You have the right to information about the processing of your data, to access it and obtain a copy, to correct inaccurate data, to request deletion, to withdraw consent and to object to certain processing. Send your request to **salam@ulyah.com**. We respond within the time limits set by the applicable regulations.
 
 ## Security and retention
 

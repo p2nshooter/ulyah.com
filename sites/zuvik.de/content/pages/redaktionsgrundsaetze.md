@@ -38,4 +38,4 @@ ZUVIK finanziert sich über Werbung. Anzeigen sind als solche erkennbar. Unterne
 
 ## Korrekturen
 
-Wenn wir einen Fehler machen, korrigieren wir ihn und aktualisieren das Datum der Geschichte. Hinweise nehmen wir jederzeit unter [kontakt@zuvik.de](mailto:kontakt@zuvik.de) entgegen.
+Wenn wir einen Fehler machen, korrigieren wir ihn und aktualisieren das Datum der Geschichte. Hinweise nehmen wir jederzeit unter [salam@ulyah.com](mailto:salam@ulyah.com) entgegen.

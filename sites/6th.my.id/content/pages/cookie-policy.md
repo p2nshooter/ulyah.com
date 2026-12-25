@@ -34,4 +34,4 @@ Blocking cookies takes nothing away from our articles. Everything on LARASWARA c
 
 ## Questions
 
-Questions about cookies can be sent to **redaksi@6th.my.id**. Any change in our use of cookies will be written on this page first.
+Questions about cookies can be sent to **salam@ulyah.com**. Any change in our use of cookies will be written on this page first.

@@ -5,7 +5,7 @@ description: How to write to the ROUGH editorial staff to propose topics, point 
 ---
 The ROUGH editorial team reads all the messages it receives. The most direct way to write to us is by email:
 
-**[contacto@rough.es](mailto:contacto@rough.es)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## Why can you write to us?
 

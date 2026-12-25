@@ -34,4 +34,4 @@ Every LENSARA note can still be read in full even if you block all cookies. Cook
 
 ## Questions
 
-Send questions about cookies to **redaksi@5th.my.id**. If the use of cookies on this site changes, this page will be updated first.
+Send questions about cookies to **salam@ulyah.com**. If the use of cookies on this site changes, this page will be updated first.

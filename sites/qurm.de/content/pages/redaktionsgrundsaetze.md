@@ -28,4 +28,4 @@ Wir empfehlen nur Wege, die offiziell begehbar sind. Wir weisen auf Schutzgebiet
 
 ## Aktualisierung und Korrekturen
 
-Wir überprüfen unsere Ratgeber regelmäßig und passen sie an, wenn sich Wege, Regeln oder Empfehlungen ändern. Das Datum im Gipfelbuch neben jedem Ratgeber zeigt den Stand. Wenn du einen Fehler findest, schreib uns an [kontakt@qurm.de](mailto:kontakt@qurm.de). Wir prüfen jeden Hinweis und korrigieren Fehler zügig und ohne Umschweife.
+Wir überprüfen unsere Ratgeber regelmäßig und passen sie an, wenn sich Wege, Regeln oder Empfehlungen ändern. Das Datum im Gipfelbuch neben jedem Ratgeber zeigt den Stand. Wenn du einen Fehler findest, schreib uns an [salam@ulyah.com](mailto:salam@ulyah.com). Wir prüfen jeden Hinweis und korrigieren Fehler zügig und ohne Umschweife.

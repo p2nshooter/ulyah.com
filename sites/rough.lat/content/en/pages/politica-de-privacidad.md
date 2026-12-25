@@ -7,7 +7,7 @@ This policy describes what information is processed when you read ROUGH.LAT and 
 
 ## Responsible
 
-The data controller is p2nshooter, editor of ROUGH.LAT. Contact: [contacto@rough.lat](mailto:contacto@rough.lat).
+The data controller is Yusron Efendi, editor of ROUGH.LAT. Contact: [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Information we process
 

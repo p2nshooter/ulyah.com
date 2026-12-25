@@ -7,7 +7,7 @@ We look forward to feedback. Whether you have found an error in a guide, missed 
 
 ## Email
 
-**[kontakt@byodd.de](mailto:kontakt@byodd.de)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 We read every message and usually respond within a few business days.
 
@@ -28,3 +28,5 @@ If you write to us, we will only use your information to answer your message. Pl
 ## Legal
 
 You can find the information about the provider of this website in [Imprint](/impressum/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

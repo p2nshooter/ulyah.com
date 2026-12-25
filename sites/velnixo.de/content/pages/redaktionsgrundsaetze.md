@@ -28,7 +28,7 @@ Wir erfinden keine Testergebnisse, keine Zitate und keine Statistiken. Wenn eine
 
 ## Überprüfung und Korrekturen
 
-Wir überarbeiten unsere Beiträge regelmäßig, besonders bei Gesetzesänderungen und neuen Techniken. Hast du einen Fehler gefunden? Schreib uns an [kontakt@velnixo.de](mailto:kontakt@velnixo.de). Wir prüfen jeden Hinweis und korrigieren den Text, wenn er falsch oder missverständlich ist.
+Wir überarbeiten unsere Beiträge regelmäßig, besonders bei Gesetzesänderungen und neuen Techniken. Hast du einen Fehler gefunden? Schreib uns an [salam@ulyah.com](mailto:salam@ulyah.com). Wir prüfen jeden Hinweis und korrigieren den Text, wenn er falsch oder missverständlich ist.
 
 ## Eigene Projekte
 

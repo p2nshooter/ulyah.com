@@ -36,4 +36,4 @@ To the fullest extent allowed by law, CRONE is not liable for loss or damage ari
 
 ## Changes to these terms
 
-We may update these terms from time to time; the date at the top of the page shows the latest version. Questions are welcome at **hello@crone.skin**.
+We may update these terms from time to time; the date at the top of the page shows the latest version. Questions are welcome at **salam@ulyah.com**.

@@ -8,7 +8,7 @@ Diese Erklärung informiert dich nach Art. 13 DSGVO darüber, welche Daten beim 
 
 ## Verantwortlicher
 
-Verantwortlich für die Datenverarbeitung ist der im [Impressum](/impressum/) genannte Anbieter, erreichbar unter [kontakt@velnixo.de](mailto:kontakt@velnixo.de).
+Verantwortlich für die Datenverarbeitung ist der im [Impressum](/impressum/) genannte Anbieter, erreichbar unter [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Hosting und Server-Protokolle
 

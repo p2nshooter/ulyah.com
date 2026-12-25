@@ -7,7 +7,7 @@ At QULEN, you read stories and learning tips without logging in, and we want to 
 
 ## Responsible person
 
-The provider named in [Imprint](/impressum/), p2nshooter, is responsible for data processing on this website. You can reach us at [kontakt@qulen.de](mailto:kontakt@qulen.de).
+The provider named in [Imprint](/impressum/), Yusron Efendi, is responsible for data processing on this website. You can reach us at [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## What we don't collect
 
@@ -49,7 +49,7 @@ Your browser will remember in the session memory whether the short celebration a
 
 ## Your rights
 
-According to the GDPR, you have the right to information about the data we process about you (Article 15), to rectification (Article 16), to deletion (Article 17), to restriction of processing (Article 18), to data portability (Article 20) and to object to processing based on legitimate interests (Article 21). You can revoke your consent at any time (Art. 7 Para. 3). You can also complain to a data protection supervisory authority (Article 77), for example the authority of the federal state in which you live. For inquiries, send an email to [kontakt@qulen.de](mailto:kontakt@qulen.de). You have these rights regardless of your age.
+According to the GDPR, you have the right to information about the data we process about you (Article 15), to rectification (Article 16), to deletion (Article 17), to restriction of processing (Article 18), to data portability (Article 20) and to object to processing based on legitimate interests (Article 21). You can revoke your consent at any time (Art. 7 Para. 3). You can also complain to a data protection supervisory authority (Article 77), for example the authority of the federal state in which you live. For inquiries, send an email to [salam@ulyah.com](mailto:salam@ulyah.com). You have these rights regardless of your age.
 
 ## Changes
 

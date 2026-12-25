@@ -28,4 +28,4 @@ No intentes acceder a zonas no públicas, sobrecargar el sitio con peticiones au
 
 ## Cambios
 
-Podemos actualizar estos términos. La versión vigente es la que aparece en esta página, con su fecha. Dudas: [contacto@rough.lat](mailto:contacto@rough.lat).
+Podemos actualizar estos términos. La versión vigente es la que aparece en esta página, con su fecha. Dudas: [salam@ulyah.com](mailto:salam@ulyah.com).

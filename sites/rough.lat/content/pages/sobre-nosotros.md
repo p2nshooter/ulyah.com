@@ -14,7 +14,7 @@ América Latina es una de las grandes regiones gemológicas del mundo. De Colomb
 
 ## Quién edita la revista
 
-ROUGH.LAT es un proyecto de **p2nshooter**, editor independiente de revistas temáticas. Los artículos los prepara la redacción de ROUGH.LAT, que firma de manera colectiva, con ayuda de herramientas de inteligencia artificial, y los revisa antes de publicarlos contra fuentes de referencia que citamos al final de cada guía. Las herramientas de la redacción (talla de anillo, quilates, ley de los metales y cuidado de las gemas) están en [Herramientas](/herramientas/), y cada publicación y revisión aparece con su fecha en [Novedades](/novedades/). No atribuimos los textos a expertos inventados ni presentamos experiencias que no hemos vivido.
+ROUGH.LAT es un proyecto de **Yusron Efendi**, editor independiente de revistas temáticas. Los artículos los prepara la redacción de ROUGH.LAT, que firma de manera colectiva, con ayuda de herramientas de inteligencia artificial, y los revisa antes de publicarlos contra fuentes de referencia que citamos al final de cada guía. Las herramientas de la redacción (talla de anillo, quilates, ley de los metales y cuidado de las gemas) están en [Herramientas](/herramientas/), y cada publicación y revisión aparece con su fecha en [Novedades](/novedades/). No atribuimos los textos a expertos inventados ni presentamos experiencias que no hemos vivido.
 
 ## Cinco salas temáticas
 

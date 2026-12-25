@@ -42,4 +42,4 @@ Wir bemühen uns, die Website ohne Unterbrechung bereitzustellen, können das ab
 
 ## Änderungen und anwendbares Recht
 
-Wir können Ratgeber und diese Bedingungen jederzeit überarbeiten, etwa wenn sich Regeln oder Rechtsvorschriften ändern. Es gilt die jeweils hier veröffentlichte Fassung. Es gilt deutsches Recht, soweit dem keine zwingenden Verbraucherschutzvorschriften entgegenstehen. Ergänzend gelten unser [Haftungsausschluss](/haftungsausschluss/), die [Datenschutzerklärung](/datenschutz/) und das [Impressum](/impressum/). Fragen beantworten wir gern unter [kontakt@zolun.de](mailto:kontakt@zolun.de).
+Wir können Ratgeber und diese Bedingungen jederzeit überarbeiten, etwa wenn sich Regeln oder Rechtsvorschriften ändern. Es gilt die jeweils hier veröffentlichte Fassung. Es gilt deutsches Recht, soweit dem keine zwingenden Verbraucherschutzvorschriften entgegenstehen. Ergänzend gelten unser [Haftungsausschluss](/haftungsausschluss/), die [Datenschutzerklärung](/datenschutz/) und das [Impressum](/impressum/). Fragen beantworten wir gern unter [salam@ulyah.com](mailto:salam@ulyah.com).

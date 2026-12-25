@@ -25,4 +25,4 @@ Besides the AXTO Museum, our operator also runs [xaa.es](https://xaa.es/) as ano
 
 ## Back to the workshop
 
-This page is deliberately kept apart from our craft pieces. All of KRIYALOKA's writing remains independent, and the AXTO Museum has no influence on our topics or content. Questions about this page can be sent to [redaksi@8th.my.id](mailto:redaksi@8th.my.id).
+This page is deliberately kept apart from our craft pieces. All of KRIYALOKA's writing remains independent, and the AXTO Museum has no influence on our topics or content. Questions about this page can be sent to [salam@ulyah.com](mailto:salam@ulyah.com).

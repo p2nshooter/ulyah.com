@@ -8,7 +8,7 @@ Ein ruhiger Alltag gehört für uns auch zum Umgang mit Daten: Wir erheben so we
 
 ## Verantwortlicher
 
-Verantwortlich für die Datenverarbeitung auf dieser Website ist der im [Impressum](/impressum/) genannte Anbieter. Du erreichst uns unter [kontakt@zufiq.de](mailto:kontakt@zufiq.de).
+Verantwortlich für die Datenverarbeitung auf dieser Website ist der im [Impressum](/impressum/) genannte Anbieter. Du erreichst uns unter [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Kein Konto, keine Formulare
 
@@ -50,7 +50,7 @@ Ob die kurze Feier-Animation zur Fußball-Weltmeisterschaft 2026 schon gezeigt w
 
 ## Deine Rechte
 
-Nach der DSGVO hast du das Recht auf Auskunft über deine gespeicherten Daten (Art. 15), auf Berichtigung (Art. 16), auf Löschung (Art. 17), auf Einschränkung der Verarbeitung (Art. 18), auf Datenübertragbarkeit (Art. 20) und auf Widerspruch gegen eine Verarbeitung, die auf berechtigten Interessen beruht (Art. 21). Eine Einwilligung kannst du jederzeit widerrufen (Art. 7 Abs. 3). Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77), zum Beispiel in dem Bundesland, in dem du wohnst. Für Anfragen genügt eine E-Mail an [kontakt@zufiq.de](mailto:kontakt@zufiq.de).
+Nach der DSGVO hast du das Recht auf Auskunft über deine gespeicherten Daten (Art. 15), auf Berichtigung (Art. 16), auf Löschung (Art. 17), auf Einschränkung der Verarbeitung (Art. 18), auf Datenübertragbarkeit (Art. 20) und auf Widerspruch gegen eine Verarbeitung, die auf berechtigten Interessen beruht (Art. 21). Eine Einwilligung kannst du jederzeit widerrufen (Art. 7 Abs. 3). Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77), zum Beispiel in dem Bundesland, in dem du wohnst. Für Anfragen genügt eine E-Mail an [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Keine automatisierten Entscheidungen
 

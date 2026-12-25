@@ -25,4 +25,4 @@ Contrastamos los datos técnicos con fuentes de referencia: fichas de fabricante
 
 ## Correcciones
 
-Si un artículo contiene un error, lo corregimos y actualizamos la fecha de revisión. Puedes avisarnos en [contacto@dai.lat](mailto:contacto@dai.lat).
+Si un artículo contiene un error, lo corregimos y actualizamos la fecha de revisión. Puedes avisarnos en [salam@ulyah.com](mailto:salam@ulyah.com).

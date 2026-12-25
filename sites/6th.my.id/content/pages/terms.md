@@ -37,4 +37,4 @@ Our articles may link to other sites, including the [AXTO Museum](/axto-museum/)
 
 ## 7. Changes and governing law
 
-We may change these terms at any time; the version that applies is the one shown on this page. These terms and conditions are governed by the law of the Republic of Indonesia. Questions can be sent to **redaksi@6th.my.id**.
+We may change these terms at any time; the version that applies is the one shown on this page. These terms and conditions are governed by the law of the Republic of Indonesia. Questions can be sent to **salam@ulyah.com**.

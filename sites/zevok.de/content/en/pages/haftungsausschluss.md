@@ -41,4 +41,4 @@ ZEVOK only links to its own pages in its guides. If we refer to external offers 
 
 ## Notes and corrections
 
-If you notice something in a guide that is incorrect or misleading, write to us at [kontakt@zevok.de](mailto:kontakt@zevok.de). Our [editorial principles](/redaktionsgrundsaetze/) describe how we deal with tips.
+If you notice something in a guide that is incorrect or misleading, write to us at [salam@ulyah.com](mailto:salam@ulyah.com). Our [editorial principles](/redaktionsgrundsaetze/) describe how we deal with tips.

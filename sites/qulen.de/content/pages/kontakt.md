@@ -6,7 +6,7 @@ updated: 2026-10-05
 ---
 Du möchtest uns etwas sagen? Wir freuen uns über Post von Schülerinnen und Schülern, Auszubildenden, Studierenden, Eltern, Lehrkräften und allen anderen, die unsere Geschichten lesen. Am einfachsten erreichst du die Redaktion per E-Mail:
 
-**E-Mail:** [kontakt@qulen.de](mailto:kontakt@qulen.de)
+**E-Mail:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 Wir lesen jede Nachricht. Eine Antwort kann allerdings einige Tage dauern, in Ferienzeiten auch etwas länger. Wir bitten dich um Geduld.
 

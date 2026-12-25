@@ -48,4 +48,4 @@ In den Einstellungen deines Browsers kannst du gespeicherte Cookies ansehen und 
 
 ## Fragen
 
-Fragen zu dieser Richtlinie beantworten wir gern unter [kontakt@qulen.de](mailto:kontakt@qulen.de). Weitere Informationen findest du in der [Datenschutzerklärung](/datenschutz/) und im [Impressum](/impressum/).
+Fragen zu dieser Richtlinie beantworten wir gern unter [salam@ulyah.com](mailto:salam@ulyah.com). Weitere Informationen findest du in der [Datenschutzerklärung](/datenschutz/) und im [Impressum](/impressum/).

@@ -7,13 +7,13 @@ description: Provider identification for nexvilo.de according to § 5 DDG and §
 
 **Website:** nexvilo.de, NEXVILO (Next · virtual · local – everyday digital life understandable)
 
-**Service provider:** p2nshooter, publisher of NEXVILO
+**Service provider:** Yusron Efendi, publisher of NEXVILO
 
-**Contact:** Email [kontakt@nexvilo.de](mailto:kontakt@nexvilo.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the NEXVILO editorial team, reachable at the above email address.
+Yusron Efendi and the NEXVILO editorial team, reachable at the above email address.
 
 ## About the content of this website
 

@@ -8,7 +8,7 @@ PAB trata los menos datos posibles. Esta política explica cuáles y cómo puede
 
 ## Responsable
 
-p2nshooter, editor de PAB. Contacto: [contacto@pab.lat](mailto:contacto@pab.lat).
+Yusron Efendi, editor de PAB. Contacto: [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Información que tratamos
 

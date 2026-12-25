@@ -3,7 +3,7 @@ slug: about
 title: About us
 description: Who is behind QURM, what the name stands for and why we write about hiking in Germany the way we do.
 ---
-QURM is a project by **p2nshooter**. The name stands for four things that make a good hike: **springs, jungle, backpack, dawn**. The source where you refill your bottle. The old forest through which the path leads. The backpack that contains everything you need for the day. And the dawn when you set off because the early hours are the quietest and usually the safest.
+QURM is a project by **Yusron Efendi**. The name stands for four things that make a good hike: **springs, jungle, backpack, dawn**. The source where you refill your bottle. The old forest through which the path leads. The backpack that contains everything you need for the day. And the dawn when you set off because the early hours are the quietest and usually the safest.
 
 ## What you will find with us
 

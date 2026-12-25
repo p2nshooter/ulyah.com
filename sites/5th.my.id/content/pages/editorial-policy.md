@@ -31,7 +31,7 @@ The illustrations on this site are made by us or used in line with their licence
 
 ## Updates and corrections
 
-Every note shows its publication date. Significant updates are given a new date at the top of the note and recorded on the updates page. Factual errors are corrected as soon as they are confirmed. Reports can be sent to **redaksi@5th.my.id**.
+Every note shows its publication date. Significant updates are given a new date at the top of the note and recorded on the updates page. Factual errors are corrected as soon as they are confirmed. Reports can be sent to **salam@ulyah.com**.
 
 ## Two languages
 

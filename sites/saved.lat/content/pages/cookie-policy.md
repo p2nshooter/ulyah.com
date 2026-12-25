@@ -29,4 +29,4 @@ Every modern browser lets you see, block and delete cookies. Look for "Privacy" 
 
 ## Questions
 
-If you have questions about cookies on this site, write to **hello@saved.lat**. See also our [privacy policy](/privacy-policy/).
+If you have questions about cookies on this site, write to **salam@ulyah.com**. See also our [privacy policy](/privacy-policy/).

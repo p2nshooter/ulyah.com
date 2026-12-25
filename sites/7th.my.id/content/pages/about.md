@@ -31,4 +31,4 @@ NASKARA is run by the same operator as several other sites, including the AXTO M
 
 ## Get in touch
 
-Topic suggestions, corrections and questions can be sent by email to **[redaksi@7th.my.id](mailto:redaksi@7th.my.id)**. More information is on our [Contact](/contact/) page.
+Topic suggestions, corrections and questions can be sent by email to **[salam@ulyah.com](mailto:salam@ulyah.com)**. More information is on our [Contact](/contact/) page.

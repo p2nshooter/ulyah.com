@@ -3,7 +3,7 @@ slug: contact
 title: Contact
 description: "This is how you can reach the QURM editorial team: Information about errors, path closures, topic requests and questions about hiking in Germany."
 ---
-You can reach the QURM editorial team by email at **[kontakt@qurm.de](mailto:kontakt@qurm.de)**. We read every message and usually respond within a few days. In the main hiking season between May and October it may take a little longer.
+You can reach the QURM editorial team by email at **[salam@ulyah.com](mailto:salam@ulyah.com)**. We read every message and usually respond within a few days. In the main hiking season between May and October it may take a little longer.
 
 ## What we can help you with
 

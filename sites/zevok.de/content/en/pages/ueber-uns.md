@@ -38,4 +38,4 @@ In the first book of Kings a huge basin is described, cast entirely of bronze an
 
 ## Who is behind ZEVOK
 
-ZEVOK is a project by **p2nshooter**, who also publishes other independent advice and knowledge sites. The ZEVOK editorial team writes the texts. Questions, comments and corrections can be reached by email at [kontakt@zevok.de](mailto:kontakt@zevok.de) or via the [Contact](/kontakt/) page.
+ZEVOK is a project by **Yusron Efendi**, who also publishes other independent advice and knowledge sites. The ZEVOK editorial team writes the texts. Questions, comments and corrections can be reached by email at [salam@ulyah.com](mailto:salam@ulyah.com) or via the [Contact](/kontakt/) page.

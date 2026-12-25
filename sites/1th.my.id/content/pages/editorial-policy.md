@@ -18,7 +18,7 @@ Every article shows its real date of publication. When the content is updated, t
 
 ## 4. Open corrections
 
-When we make a mistake, we correct it as quickly as possible. Corrections that change the meaning of an article, such as the wrong painter or the wrong museum, are recorded as updates. Readers can send corrections to redaksi@1th.my.id.
+When we make a mistake, we correct it as quickly as possible. Corrections that change the meaning of an article, such as the wrong painter or the wrong museum, are recorded as updates. Readers can send corrections to salam@ulyah.com.
 
 ## 5. No paid content
 

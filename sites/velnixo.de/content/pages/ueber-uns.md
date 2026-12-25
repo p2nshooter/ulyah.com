@@ -29,4 +29,4 @@ Die Seite ist kostenlos und wird durch Anzeigen von Google AdSense finanziert. D
 
 ## Kontakt
 
-Fragen, Hinweise auf Fehler und Themenwünsche nehmen wir gern unter [kontakt@velnixo.de](mailto:kontakt@velnixo.de) entgegen. Mehr dazu auf der Seite [Kontakt](/kontakt/).
+Fragen, Hinweise auf Fehler und Themenwünsche nehmen wir gern unter [salam@ulyah.com](mailto:salam@ulyah.com) entgegen. Mehr dazu auf der Seite [Kontakt](/kontakt/).

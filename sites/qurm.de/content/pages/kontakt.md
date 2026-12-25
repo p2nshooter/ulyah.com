@@ -4,7 +4,7 @@ description: So erreichst du die Redaktion von QURM: Hinweise auf Fehler, Wegspe
 order: 2
 updated: 2026-10-05
 ---
-Du erreichst die Redaktion von QURM per E-Mail unter **[kontakt@qurm.de](mailto:kontakt@qurm.de)**. Wir lesen jede Nachricht und antworten in der Regel innerhalb weniger Tage. In der Hauptwandersaison zwischen Mai und Oktober kann es etwas länger dauern.
+Du erreichst die Redaktion von QURM per E-Mail unter **[salam@ulyah.com](mailto:salam@ulyah.com)**. Wir lesen jede Nachricht und antworten in der Regel innerhalb weniger Tage. In der Hauptwandersaison zwischen Mai und Oktober kann es etwas länger dauern.
 
 ## Wobei wir dir helfen können
 

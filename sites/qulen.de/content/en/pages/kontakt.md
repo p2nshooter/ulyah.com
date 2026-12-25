@@ -5,7 +5,7 @@ description: "This is how you can reach the QULEN editorial team by email, what 
 ---
 Would you like to tell us something? We welcome mail from pupils, trainees, students, parents, teachers and everyone else who reads our stories. The easiest way to reach the editorial team is by email:
 
-**Email:** [kontakt@qulen.de](mailto:kontakt@qulen.de)
+**Email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 We read every message. However, a response may take a few days, or a little longer during holiday periods. We ask you for patience.
 

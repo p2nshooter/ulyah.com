@@ -28,4 +28,4 @@ Almost every browser lets you view, block and delete cookies. The settings are u
 
 ## Questions
 
-If you have questions about cookies on this site, email [redaksi@auctions.my.id](mailto:redaksi@auctions.my.id). More about how data is processed can be found in our [Privacy Policy](/privacy-policy/).
+If you have questions about cookies on this site, email [salam@ulyah.com](mailto:salam@ulyah.com). More about how data is processed can be found in our [Privacy Policy](/privacy-policy/).

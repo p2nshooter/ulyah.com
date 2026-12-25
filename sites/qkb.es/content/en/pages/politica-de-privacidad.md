@@ -7,7 +7,7 @@ At QKB we respect your privacy. This policy explains what data is processed when
 
 ## Responsible for the treatment
 
-The person responsible for the website is the editor of QKB. You can contact us at [hola@qkb.es](mailto:hola@qkb.es) for any question related to your data.
+The person responsible for the website is the editor of QKB. You can contact us at [salam@ulyah.com](mailto:salam@ulyah.com) for any question related to your data.
 
 ## What data we process
 
@@ -31,7 +31,7 @@ Google may process data outside the European Economic Area. It does so under the
 
 ## Your rights
 
-You can request access, rectification, deletion, limitation of processing, portability of your data and oppose its processing by writing to [hola@qkb.es](mailto:hola@qkb.es). If you consider that we have not responded correctly to your request, you can file a claim with the Spanish Data Protection Agency (www.aepd.es).
+You can request access, rectification, deletion, limitation of processing, portability of your data and oppose its processing by writing to [salam@ulyah.com](mailto:salam@ulyah.com). If you consider that we have not responded correctly to your request, you can file a claim with the Spanish Data Protection Agency (www.aepd.es).
 
 ## Changes to this policy
 

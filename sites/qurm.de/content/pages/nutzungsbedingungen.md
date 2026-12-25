@@ -34,4 +34,4 @@ QURM zeigt Anzeigen von Google AdSense. Für Produkte und Dienstleistungen in An
 
 ## Änderungen und anwendbares Recht
 
-Wir können diese Bedingungen anpassen; es gilt jeweils die hier veröffentlichte Fassung. Es gilt deutsches Recht. Fragen beantworten wir unter [kontakt@qurm.de](mailto:kontakt@qurm.de).
+Wir können diese Bedingungen anpassen; es gilt jeweils die hier veröffentlichte Fassung. Es gilt deutsches Recht. Fragen beantworten wir unter [salam@ulyah.com](mailto:salam@ulyah.com).

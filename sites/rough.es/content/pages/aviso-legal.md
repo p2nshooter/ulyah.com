@@ -10,8 +10,8 @@ En cumplimiento de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad d
 
 - **Nombre del sitio:** ROUGH — Gemas en bruto, joyería y estilo con carácter
 - **Dominio:** rough.es
-- **Titular y editor:** p2nshooter
-- **Correo de contacto:** [contacto@rough.es](mailto:contacto@rough.es)
+- **Titular y editor:** Yusron Efendi
+- **Correo de contacto:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Objeto
 

@@ -10,8 +10,8 @@ Este aviso identifica al responsable de pab.lat y establece las condiciones gene
 
 - **Sitio web:** PAB — Paisajes, Aventuras y Bitácoras
 - **Dominio:** pab.lat
-- **Titular y editor:** p2nshooter
-- **Contacto:** [contacto@pab.lat](mailto:contacto@pab.lat)
+- **Titular y editor:** Yusron Efendi
+- **Contacto:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Objeto
 

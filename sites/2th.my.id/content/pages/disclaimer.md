@@ -32,4 +32,4 @@ Dates, attributions and historical details can change as new research appears. W
 
 We provide links to outside sites for our readers' convenience. We are not responsible for the content, privacy policies or availability of those sites.
 
-Questions about this disclaimer can be sent to **redaksi@2th.my.id**.
+Questions about this disclaimer can be sent to **salam@ulyah.com**.

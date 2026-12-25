@@ -57,4 +57,4 @@ Die Ratgeber von ZEVOK bleiben auch ohne Cookies vollständig lesbar, die Putzpl
 
 ## Fragen
 
-Fragen zu dieser Richtlinie beantworten wir gern unter [kontakt@zevok.de](mailto:kontakt@zevok.de). Wer für die Website verantwortlich ist, steht im [Impressum](/impressum/).
+Fragen zu dieser Richtlinie beantworten wir gern unter [salam@ulyah.com](mailto:salam@ulyah.com). Wer für die Website verantwortlich ist, steht im [Impressum](/impressum/).

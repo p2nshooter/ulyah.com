@@ -10,7 +10,7 @@ updated: 2026-10-04
 
 **Diensteanbieter:** Herausgeber von BYOXY
 
-**Kontakt:** E-Mail [kontakt@byoxy.de](mailto:kontakt@byoxy.de)
+**Kontakt:** E-Mail [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 

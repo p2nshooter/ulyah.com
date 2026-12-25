@@ -48,4 +48,4 @@ In den Einstellungen deines Browsers kannst du gespeicherte Cookies ansehen und 
 - [Google: Werbung und Datenschutz](https://policies.google.com/technologies/ads)
 - [Google: Anzeigeneinstellungen](https://adssettings.google.com/)
 
-Fragen zu dieser Richtlinie beantworten wir gern unter [kontakt@zufiq.de](mailto:kontakt@zufiq.de).
+Fragen zu dieser Richtlinie beantworten wir gern unter [salam@ulyah.com](mailto:salam@ulyah.com).

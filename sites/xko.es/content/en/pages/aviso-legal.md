@@ -12,7 +12,7 @@ In accordance with Spanish Law 34/2002 of 11 July on Information Society Service
 - **Site name:** XKO — eXperts in Kilowatts and Optimisation (eXpertos en Kilovatios y Optimización)
 - **Domain:** xko.es
 - **Owner:** the publisher of XKO
-- **Contact email:** [hola@xko.es](mailto:hola@xko.es)
+- **Contact email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Purpose
 

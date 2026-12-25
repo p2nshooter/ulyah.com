@@ -5,7 +5,7 @@ description: This is how you can reach the NEXVILO editorial team - for question
 ---
 Do you have a question about one of our instructions, a menu that now looks different for you or you would like a topic? Write to us:
 
-**[kontakt@nexvilo.de](mailto:kontakt@nexvilo.de)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## What we are happy about
 

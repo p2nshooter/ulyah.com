@@ -5,7 +5,7 @@ description: Write to the DAI editorial team to propose architecture and interio
 ---
 You can write to the DAI editorial office at:
 
-**[contact@dai.lat](mailto:contacto@dai.lat)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## When to write to us
 

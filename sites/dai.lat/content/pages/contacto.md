@@ -6,7 +6,7 @@ updated: 2026-10-10
 ---
 Puedes escribir a la redacción de DAI en:
 
-**[contacto@dai.lat](mailto:contacto@dai.lat)**
+**[salam@ulyah.com](mailto:salam@ulyah.com)**
 
 ## Cuándo escribirnos
 

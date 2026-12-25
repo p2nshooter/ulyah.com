@@ -7,7 +7,7 @@ With this declaration we inform you in accordance with Art. 13 GDPR what data is
 
 ## Responsible person
 
-The provider named in [Imprint](/impressum/) is responsible. You can reach us at [kontakt@zoevian.de](mailto:kontakt@zoevian.de).
+The provider named in [Imprint](/impressum/) is responsible. You can reach us at [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Provision of the website
 

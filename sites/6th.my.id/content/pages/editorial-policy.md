@@ -31,7 +31,7 @@ The illustrations on LARASWARA are made by us or used in line with their licence
 
 ## 7. Updates and corrections
 
-Every article shows its publication date. Important updates are given a new date at the top of the article and recorded on the updates page. Factual errors are corrected as soon as they are confirmed. Correction reports can be sent to **redaksi@6th.my.id**.
+Every article shows its publication date. Important updates are given a new date at the top of the article and recorded on the updates page. Factual errors are corrected as soon as they are confirmed. Correction reports can be sent to **salam@ulyah.com**.
 
 ## 8. Two languages
 

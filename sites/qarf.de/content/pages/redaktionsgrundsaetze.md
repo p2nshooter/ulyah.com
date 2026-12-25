@@ -32,4 +32,4 @@ Wir schreiben dich direkt an, erklären Fachbegriffe beim ersten Auftreten und v
 
 ## Korrekturen und Aktualisierung
 
-Wir überarbeiten Ratgeber, wenn sich Empfehlungen ändern oder uns Fehler gemeldet werden. Das Datum unter „Stand“ zeigt die letzte Überarbeitung. Hinweise auf Fehler nehmen wir dankbar unter [kontakt@qarf.de](mailto:kontakt@qarf.de) entgegen.
+Wir überarbeiten Ratgeber, wenn sich Empfehlungen ändern oder uns Fehler gemeldet werden. Das Datum unter „Stand“ zeigt die letzte Überarbeitung. Hinweise auf Fehler nehmen wir dankbar unter [salam@ulyah.com](mailto:salam@ulyah.com) entgegen.

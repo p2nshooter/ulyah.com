@@ -7,13 +7,13 @@ description: Provider identification and legal information for qurm.de in accord
 
 **Website:** qurm.de, QURM (springs, jungle, backpack, dawn)
 
-**Service provider:** p2nshooter, publisher of QURM
+**Service provider:** Yusron Efendi, publisher of QURM
 
-**Contact:** Email [kontakt@qurm.de](mailto:kontakt@qurm.de)
+**Contact:** Email [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Responsible for the content according to Section 18 Paragraph 2 MStV
 
-p2nshooter and the QURM editorial team, reachable at the above email address.
+Yusron Efendi and the QURM editorial team, reachable at the above email address.
 
 ## Note on the guides
 

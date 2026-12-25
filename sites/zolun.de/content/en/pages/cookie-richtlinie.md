@@ -53,4 +53,4 @@ In your browser settings you can view and delete stored cookies, generally block
 
 ## Questions
 
-We will be happy to answer questions about this policy at [kontakt@zolun.de](mailto:kontakt@zolun.de). Who is responsible for the website can be found in [Imprint](/impressum/).
+We will be happy to answer questions about this policy at [salam@ulyah.com](mailto:salam@ulyah.com). Who is responsible for the website can be found in [Imprint](/impressum/).

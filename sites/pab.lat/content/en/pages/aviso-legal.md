@@ -9,8 +9,8 @@ This notice identifies the person responsible for pab.lat and establishes the ge
 
 - **Website:** PAB — Landscapes, Adventures and Logs
 - **Domain:** pab.lat
-- **Owner and editor:** p2nshooter
-- **Contact:** [contacto@pab.lat](mailto:contacto@pab.lat)
+- **Owner and editor:** Yusron Efendi
+- **Contact:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Object
 

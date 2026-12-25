@@ -37,8 +37,8 @@ Wir geben keine ärztlichen, psychotherapeutischen, rechtlichen oder finanzielle
 
 ## Wer hinter ZUFIQ steht
 
-ZUFIQ ist ein Projekt von **p2nshooter**. Unter diesem Namen erscheinen auch weitere unabhängige Ratgeber- und Wissensseiten zu ganz anderen Themen. Die Texte schreibt die ZUFIQ-Redaktion. Die Website finanziert sich über Werbeanzeigen, die als solche erkennbar sind und keinen Einfluss auf unsere Inhalte haben.
+ZUFIQ ist ein Projekt von **Yusron Efendi**. Unter diesem Namen erscheinen auch weitere unabhängige Ratgeber- und Wissensseiten zu ganz anderen Themen. Die Texte schreibt die ZUFIQ-Redaktion. Die Website finanziert sich über Werbeanzeigen, die als solche erkennbar sind und keinen Einfluss auf unsere Inhalte haben.
 
 ## Kontakt
 
-Du hast eine Frage, einen Themenwunsch oder einen Fehler entdeckt? Schreib uns an [kontakt@zufiq.de](mailto:kontakt@zufiq.de) oder lies vorher die Seite [Kontakt](/kontakt/).
+Du hast eine Frage, einen Themenwunsch oder einen Fehler entdeckt? Schreib uns an [salam@ulyah.com](mailto:salam@ulyah.com) oder lies vorher die Seite [Kontakt](/kontakt/).

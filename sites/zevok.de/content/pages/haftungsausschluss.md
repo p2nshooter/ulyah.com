@@ -42,4 +42,4 @@ ZEVOK verlinkt in seinen Ratgebern nur auf eigene Seiten. Sollten wir künftig a
 
 ## Hinweise und Korrekturen
 
-Ist dir in einem Ratgeber etwas aufgefallen, das nicht stimmt oder missverständlich ist, schreib uns an [kontakt@zevok.de](mailto:kontakt@zevok.de). Wie wir mit Hinweisen umgehen, beschreiben unsere [Redaktionsgrundsätze](/redaktionsgrundsaetze/).
+Ist dir in einem Ratgeber etwas aufgefallen, das nicht stimmt oder missverständlich ist, schreib uns an [salam@ulyah.com](mailto:salam@ulyah.com). Wie wir mit Hinweisen umgehen, beschreiben unsere [Redaktionsgrundsätze](/redaktionsgrundsaetze/).

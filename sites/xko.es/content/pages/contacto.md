@@ -6,7 +6,7 @@ updated: 2026-10-04
 ---
 Puedes escribir a la redacción de XKO en:
 
-**Correo:** [hola@xko.es](mailto:hola@xko.es)
+**Correo:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 Respondemos normalmente en unos días laborables.
 
@@ -25,3 +25,5 @@ Respondemos normalmente en unos días laborables.
 ## Privacidad
 
 Usaremos tu dirección de correo y tu mensaje solo para responderte. No los compartimos con terceros ni los usamos para enviarte publicidad. Más información en nuestra [política de privacidad](/politica-de-privacidad/).
+
+**Responsable (editor):** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

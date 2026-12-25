@@ -7,7 +7,7 @@ updated: 2026-11-09
 ---
 We read every message that reaches the editorial team. The most direct way to write to us is by email:
 
-**Email:** [contacto@dawo.es](mailto:contacto@dawo.es)
+**Email:** [salam@ulyah.com](mailto:salam@ulyah.com)
 
 You are welcome to write in English or in Spanish.
 
@@ -28,3 +28,5 @@ We usually reply within three to five working days. Messages with corrections ta
 ## Privacy of your message
 
 We use your email address and the content of your message only to reply to you. We do not pass them to third parties or add them to mailing lists. You can read the details in our [privacy policy](/politica-de-privacidad/).
+
+**Publisher:** Yusron Efendi · [salam@ulyah.com](mailto:salam@ulyah.com)

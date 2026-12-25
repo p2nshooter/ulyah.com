@@ -8,13 +8,13 @@ updated: 2026-10-26
 
 **Website:** zoevian.de, ZOEVIAN (Zoë · Avian – Leben mit Vögeln)
 
-**Diensteanbieter:** p2nshooter, Herausgeber von ZOEVIAN
+**Diensteanbieter:** Yusron Efendi, Herausgeber von ZOEVIAN
 
-**Kontakt:** E-Mail [kontakt@zoevian.de](mailto:kontakt@zoevian.de)
+**Kontakt:** E-Mail [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-p2nshooter und die ZOEVIAN Redaktion, erreichbar unter der oben genannten E-Mail-Adresse.
+Yusron Efendi und die ZOEVIAN Redaktion, erreichbar unter der oben genannten E-Mail-Adresse.
 
 ## Zum Inhalt dieser Website
 

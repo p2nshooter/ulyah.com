@@ -8,13 +8,13 @@ updated: 2026-10-26
 
 **Website:** nexvilo.de, NEXVILO (Next · virtuell · lokal – Digital-Alltag verständlich)
 
-**Diensteanbieter:** p2nshooter, Herausgeber von NEXVILO
+**Diensteanbieter:** Yusron Efendi, Herausgeber von NEXVILO
 
-**Kontakt:** E-Mail [kontakt@nexvilo.de](mailto:kontakt@nexvilo.de)
+**Kontakt:** E-Mail [salam@ulyah.com](mailto:salam@ulyah.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-p2nshooter und die NEXVILO Redaktion, erreichbar unter der oben genannten E-Mail-Adresse.
+Yusron Efendi und die NEXVILO Redaktion, erreichbar unter der oben genannten E-Mail-Adresse.
 
 ## Zum Inhalt dieser Website
 

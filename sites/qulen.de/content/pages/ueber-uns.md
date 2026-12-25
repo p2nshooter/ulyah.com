@@ -44,8 +44,8 @@ QULEN ist keine Nachhilfe, keine Schule und keine Beratungsstelle. Wir korrigier
 
 ## Wer hinter QULEN steht
 
-QULEN ist ein Projekt von **p2nshooter**, der weitere unabhängige Ratgeber- und Wissensseiten herausgibt. Die Geschichten und Praxisteile schreibt die QULEN-Redaktion. Alle Beiträge sind kostenlos und ohne Anmeldung lesbar. Die Website finanziert sich über Werbeanzeigen von Google, die als Anzeige erkennbar sind und keinen Einfluss auf unsere Themen haben. Wir verkaufen keine Kurse, keine Lern-Apps und keine Nachhilfestunden. Die rechtlichen Angaben stehen im [Impressum](/impressum/).
+QULEN ist ein Projekt von **Yusron Efendi**, der weitere unabhängige Ratgeber- und Wissensseiten herausgibt. Die Geschichten und Praxisteile schreibt die QULEN-Redaktion. Alle Beiträge sind kostenlos und ohne Anmeldung lesbar. Die Website finanziert sich über Werbeanzeigen von Google, die als Anzeige erkennbar sind und keinen Einfluss auf unsere Themen haben. Wir verkaufen keine Kurse, keine Lern-Apps und keine Nachhilfestunden. Die rechtlichen Angaben stehen im [Impressum](/impressum/).
 
 ## Schreib uns
 
-Dir fehlt ein Thema, du hast einen Fehler entdeckt oder eine Methode hat bei dir überhaupt nicht funktioniert? Dann freuen wir uns über eine Nachricht an [kontakt@qulen.de](mailto:kontakt@qulen.de). Was du dabei beachten solltest, steht auf der Seite [Kontakt](/kontakt/).
+Dir fehlt ein Thema, du hast einen Fehler entdeckt oder eine Methode hat bei dir überhaupt nicht funktioniert? Dann freuen wir uns über eine Nachricht an [salam@ulyah.com](mailto:salam@ulyah.com). Was du dabei beachten solltest, steht auf der Seite [Kontakt](/kontakt/).

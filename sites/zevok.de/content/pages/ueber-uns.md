@@ -39,4 +39,4 @@ Im ersten Buch der Könige wird ein gewaltiges Becken beschrieben, ganz aus Bron
 
 ## Wer hinter ZEVOK steht
 
-ZEVOK ist ein Projekt von **p2nshooter**, der auch weitere unabhängige Ratgeber- und Wissensseiten herausgibt. Die Texte schreibt die ZEVOK-Redaktion. Fragen, Hinweise und Korrekturen erreichen uns per E-Mail an [kontakt@zevok.de](mailto:kontakt@zevok.de) oder über die Seite [Kontakt](/kontakt/).
+ZEVOK ist ein Projekt von **Yusron Efendi**, der auch weitere unabhängige Ratgeber- und Wissensseiten herausgibt. Die Texte schreibt die ZEVOK-Redaktion. Fragen, Hinweise und Korrekturen erreichen uns per E-Mail an [salam@ulyah.com](mailto:salam@ulyah.com) oder über die Seite [Kontakt](/kontakt/).

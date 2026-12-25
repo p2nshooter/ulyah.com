@@ -7,7 +7,7 @@ When cleaning: only use as much cleaner as necessary. We do the same thing with 
 
 ## Responsible person
 
-Responsible for data processing on this website is p2nshooter as the publisher of ZEVOK, as stated in [Imprint](/impressum/). You can reach us by email at [kontakt@zevok.de](mailto:kontakt@zevok.de).
+Responsible for data processing on this website is Yusron Efendi as the publisher of ZEVOK, as stated in [Imprint](/impressum/). You can reach us by email at [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## What you don't have to specify to us
 
@@ -69,7 +69,7 @@ According to the GDPR you have the following rights towards us:
 - **Objection** to processing based on our legitimate interest, for reasons arising from your particular situation (Article 21)
 - **Revocation** of consent with effect for the future (Art. 7 Para. 3)
 
-You can also complain to a data protection supervisory authority (Article 77), for example in the federal state in which you live or work. For all concerns, an informal email to [kontakt@zevok.de](mailto:kontakt@zevok.de) is sufficient.
+You can also complain to a data protection supervisory authority (Article 77), for example in the federal state in which you live or work. For all concerns, an informal email to [salam@ulyah.com](mailto:salam@ulyah.com) is sufficient.
 
 ## No automated decisions
 

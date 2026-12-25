@@ -24,7 +24,7 @@ We base our explanations on reference sources: the World Health Organization's r
 
 ## Review and corrections
 
-Every article is reviewed before publication and reviewed again when rules or recommendations change. If we find, or are told about, a mistake, we correct it and update the review date. You can let us know at [contacto@dawo.es](mailto:contacto@dawo.es).
+Every article is reviewed before publication and reviewed again when rules or recommendations change. If we find, or are told about, a mistake, we correct it and update the review date. You can let us know at [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Language
 

@@ -7,7 +7,7 @@ LENSARA (5th.my.id) respects its readers' privacy. This page explains what data 
 
 ## Who is responsible
 
-The data controller for this site is the LENSARA editorial team, which can be contacted at **redaksi@5th.my.id**.
+The data controller for this site is the LENSARA editorial team, which can be contacted at **salam@ulyah.com**.
 
 ## In short
 
@@ -37,7 +37,7 @@ Processing takes place on the basis of your consent for non-essential cookies, o
 
 ## Your rights
 
-Under the PDP Law you have the right to be informed about the processing of your data, to access it and obtain a copy, to correct inaccurate data, to request deletion, to withdraw consent and to object to certain processing. Send your request to **redaksi@5th.my.id**; we will respond within the time limits set by the applicable regulations.
+Under the PDP Law you have the right to be informed about the processing of your data, to access it and obtain a copy, to correct inaccurate data, to request deletion, to withdraw consent and to object to certain processing. Send your request to **salam@ulyah.com**; we will respond within the time limits set by the applicable regulations.
 
 ## Children
 

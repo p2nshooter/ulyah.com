@@ -7,7 +7,7 @@ Protecting your data is important to us. This declaration informs you in accorda
 
 ## Responsible person
 
-The provider named in [Imprint](/impressum/) is responsible for data processing and can be reached at [kontakt@qurm.de](mailto:kontakt@qurm.de).
+The provider named in [Imprint](/impressum/) is responsible for data processing and can be reached at [salam@ulyah.com](mailto:salam@ulyah.com).
 
 ## Hosting and server protocols
 
