@@ -31,7 +31,8 @@ const URUTAN = ("quran_seed quran_seed_bn quran_seed_de quran_seed_en quran_seed
   + "wali_songo ulama_nusantara kitab_library pesantren_kitab pesantren_desc_upgrade pesantren_aqidatul_full pesantren_full_texts pesantren_balaghah pesantren_faraidh_mantiq pesantren_full_texts_2 amalan_harian asmaul_husna kisah_anak kisah_anak_batch2 audiobook_library "
   + "kisah_person_nabi kisah_person_sahabat kisah_person_ulama kisah_person_tabiin pesantren_full_texts_3 pesantren_full_texts_4 pesantren_sullamtaufiq amalan_doa_mustajab kisah_nabi_full kisah_nabi_full_v2 kisah_tokoh_full nasakh_mansukh").split(" ").map((n) => `${n}.sql`);
 const jalankan = (path: string) => {
-  try { db.exec(readFileSync(path, "utf8")); } catch (e) { console.log(`! ${path.split("/").pop()}: ${String((e as Error).message).slice(0, 120)}`); }
+  // INSERT OR IGNORE: baris ganda antar-seed (mis. ebooks Nabi Nuh) tidak boleh menghentikan sisa berkas
+  try { db.exec(readFileSync(path, "utf8").replace(/^(\s*)INSERT INTO\b/gm, "$1INSERT OR IGNORE INTO")); } catch (e) { console.log(`! ${path.split("/").pop()}: ${String((e as Error).message).slice(0, 120)}`); }
 };
 for (const f of readdirSync(join(SKEMA, "migrations")).filter((f) => f.endsWith(".sql")).sort()) jalankan(join(SKEMA, "migrations", f));
 const seed = readdirSync(join(SKEMA, "seed")).filter((f) => f.endsWith(".sql"));
