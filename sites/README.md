@@ -142,9 +142,8 @@ banner berjalan".
   - Gerak berhenti di luar layar, saat disorot atau difokus keyboard.
   - Dengan `prefers-reduced-motion`, barisan cukup digeser dengan tangan.
 - **Banner berjalan LUAJA**: pemandu luaja.com (pose „sapa", melambai) dan teks berjalan.
-  - Pemandu dibuat dari `luaja/src/pages/figure.ts` oleh `scripts/build-eco-luaja.ts`, menjadi satu SVG mandiri
-    (`_engine/assets/engine-luaja.svg`, potret tertanam). Tidak ada permintaan ke luaja.com.
-  - CI memastikan file ini sama dengan yang digambar luaja.com hari ini.
+  - Pemandu adalah berkas SVG mandiri (`_engine/assets/engine-luaja.svg`, potret tertanam). Tidak ada permintaan ke luaja.com.
+    Kode luaja.com ada di repo `p2nshooter/luaja.com`.
 - Hanya dua tautan statis (AXTO, LUAJA). Karya-karya ditambahkan oleh skrip, dengan `data-nosnippet`, sehingga tidak
   ada skema tautan. Tautan tidak pernah berada di dalam artikel.
 - Ini satu-satunya gaya bersama antar-situs. Gayanya berdiri sendiri (latar dan warna sendiri), sehingga tidak

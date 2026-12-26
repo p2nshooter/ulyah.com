@@ -13,11 +13,13 @@ const REPO = {
   "dawa.im": "ulyah.com · apps/web (tenant dawaim) · src/lib/ad-config.ts",
   "1fr.fr": "ulyah.com · apps/web (tenant 1fr) · src/lib/ad-config.ts",
   "xad.es": "ulyah.com · apps/web (tenant xad) · src/lib/ad-config.ts + repo xad",
-  "luaja.com": "ulyah.com · luaja/src/lib/adsense.ts (membaca adsense-stack.json)",
   "tilawa.de": "ulyah.com · apps/web (tenant tilawa) · src/lib/ad-config.ts",
   "yapida.sch.id": "alhuda · adsense-stack.json (salinan)",
   "ulyah.com": "ulyah.com · apps/web (tenant ulyah) · src/lib/ad-config.ts",
   "xaa.es": "xaa · src/lib/site.ts + public/ads.txt",
+  "axto.io": "axto · ops/statis/adsense.mjs",
+  "xdaily.xyz": "ulyah.com · sites/xdaily.xyz (site.json + ADSENSE.txt)",
+  "odaily.xyz": "ulyah.com · sites/odaily.xyz (site.json + ADSENSE.txt)",
 };
 const pub = (c) => c.replace(/^ca-/, "");
 const rule = "=".repeat(69);

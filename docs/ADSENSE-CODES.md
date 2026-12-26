@@ -10,7 +10,7 @@ Situs di `sites/` juga punya salinan di `sites/<domain>/ADSENSE.txt`.
 karakter saja dari file itu. Situs lain diperiksa di browser oleh
 `.github/workflows/site-audit.yml`.
 
-> **25 Des 2026 — xdaily.xyz dan odaily.xyz beriklan lagi dengan `ca-pub-4906992051458194`** (akun yang sama dengan luaja.com):
+> **25 Des 2026 — xdaily.xyz dan odaily.xyz beriklan lagi dengan `ca-pub-4906992051458194`** (akun yang sama dengan luaja.com, yang kini di repo `p2nshooter/luaja.com`):
 > 1 cuplikan, 1 tag meta, 1 baris ads.txt. Domain lain tidak berubah.
 
 > **23 Des 2026 — ulyah.com, tilawa.de dan dawa.im PINDAH ke `ca-pub-6560360898389273`.** Pemilik: „Klo ada kode
@@ -33,7 +33,6 @@ karakter saja dari file itu. Situs lain diperiksa di browser oleh
 > |---|---|
 > | jenius.es | `ca-pub-6701063918838796` |
 > | 1fr.fr, xad.es, ulyah.com, tilawa.de, dawa.im | `ca-pub-6560360898389273` ¹ |
-> | luaja.com | `ca-pub-4906992051458194` |
 > | yapida.sch.id, xaa.es | `ca-pub-5928074389292014` |
 >
 > ¹ Di berkas pemilik, baris ads.txt kelompok ini `pub-6560360898389273`, tetapi cuplikan & tag meta di bawahnya menyalin
