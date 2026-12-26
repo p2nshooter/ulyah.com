@@ -3,6 +3,8 @@ title: "The Rhythm of the Hand: Mastering Breath Control and Physical Posture in
 description: "Discover how breath, sitting posture, and muscular relaxation influence the fluidity and precision of your calligraphic strokes and long-term practice."
 category: learning-to-write
 date: 2026-12-25
+image: /img/the-rhythm-of-the-hand-mastering-breath-control.webp
+imageAlt: "The Rhythm of the Hand: Mastering Breath Control and Physical Posture in Khat"
 ---
 Many beginners approach the *qalam* as if it were merely an extension of the fingertips, believing that the secret to a perfect *nuqta* lies solely in the dexterity of the hand. They spend hours refining their grip, yet they find themselves frustrated by a line that wavers or a stroke that lacks the intended weight. This frustration often stems from a fundamental misunderstanding of the medium. Calligraphy is not a localized task of the digits; it is a kinetic dialogue between the mind, the breath, and the entire physical frame.
 

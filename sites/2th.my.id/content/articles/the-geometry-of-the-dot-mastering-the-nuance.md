@@ -3,6 +3,8 @@ title: "The Geometry of the Dot: Mastering the Nuance of Proportional Measuremen
 description: "Learn how the 'nuqta' serves as the fundamental unit of measurement to ensure mathematical precision and aesthetic harmony in classical Arabic calligraphy."
 category: learning-to-write
 date: 2026-12-25
+image: /img/the-geometry-of-the-dot-mastering-the-nuance.webp
+imageAlt: "The Geometry of the Dot: Mastering the Nuance of Proportional Measurement"
 ---
 The transition from a mere sketcher to a calligrapher occurs when you stop drawing shapes and start calculating space. In the beginning, your eyes may tell you that a curve looks "right" or that a stroke feels balanced, but the eye is a deceptive instrument, easily swayed by the white space surrounding a letter or the darkness of the ink. Relying on intuition alone leads to a script that lacks structural integrity, where letters may look beautiful in isolation but fail to harmonize when brought together in a line.
 

@@ -3,6 +3,8 @@ title: "The Art of the Cut: Mastering the Qalam and the Geometry of the Nib"
 description: "Learn the precise techniques of shaping a reed pen, from selecting the right bamboo to the critical angles required for different calligraphic scripts."
 category: tools-and-materials
 date: 2026-12-25
+image: /img/the-art-of-the-cut-mastering-the-qalam.webp
+imageAlt: "The Art of the Cut: Mastering the Qalam and the Geometry of the Nib"
 ---
 The journey of a calligrapher does not begin with the movement of the hand, but with the preparation of the instrument. Before a single drop of ink touches the paper, there is a silent, meditative dialogue between the practitioner and the material. To hold a *qalam* is to hold a piece of nature that has been disciplined by human intent. It is a tool that demands respect, not merely because of its tradition, but because its physical properties dictate the very limits of what your hand can achieve.
 

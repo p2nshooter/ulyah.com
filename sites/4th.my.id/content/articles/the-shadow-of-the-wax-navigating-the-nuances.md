@@ -3,6 +3,8 @@ title: "The Shadow of the Wax: Navigating the Nuances of Batik Canting and Cap"
 description: "A deep dive into the technical distinctions between hand-drawn tulis and stamped cap batik, teaching collectors how to identify the artist's hand."
 category: batik
 date: 2026-12-25
+image: /img/the-shadow-of-the-wax-navigating-the-nuances.webp
+imageAlt: "The Shadow of the Wax: Navigating the Nuances of Batik Canting and Cap"
 ---
 To the casual observer, the distinction between different types of batik may seem subtle, often relegated to the mere repetition of a pattern. Yet, the true essence of a batik piece is defined by the method of its resistance. The application of hot wax is not merely a decorative step; it is a physical intervention that dictates how color will penetrate the fibers. The way the wax sits upon the cloth, how it flows, and how it resists the dye reveals the fundamental nature of the textile's creation.
 
