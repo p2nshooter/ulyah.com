@@ -30,6 +30,7 @@
  *   berikutnya tidak tertipu GraphQL yang terlambat beberapa menit (8 Des: job paralel sempat membaca „0“ bersamaan).
  *   Satu job saja (tanpa matriks) — satu anggaran, tidak pernah dibagi diam-diam. Galat 4006 = jatah habis → berhenti.
  */
+import { judulKembar } from "./lib/judul.mjs";
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, appendFileSync } from "node:fs";
 import { createRequire } from "node:module";
@@ -349,6 +350,7 @@ async function satuArtikel(s, a) {
   if (!rencana.title || !Array.isArray(rencana.sections) || rencana.sections.length < 6) throw new Error("rencana tidak lengkap");
   const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   if (s.artikel.some((x) => norm(x.data.title) === norm(rencana.title))) throw new Error(`judul sudah ada: ${rencana.title}`);
+  { const k = judulKembar(rencana.title, [...s.artikel, ...(s.en || [])].map((x) => x.data.title)); if (k) throw new Error(`judul kembar dengan "${k}": ${rencana.title}`); }
   const kat = (s.site.categories ?? []).find((c) => c.slug === rencana.category)?.slug ?? s.site.categories?.[0]?.slug;
   const garis = rencana.sections.map((x, i) => `${i + 1}. ${x.heading} — ${x.notes ?? ""}`).join("\n");
   // 2) isi: tiga bagian (pengantar + bagian 1–3, 4–6, 7–8)
@@ -561,6 +563,7 @@ async function artikelHarian(s, a, af, uji = false, ulang = null) {
   if (!rencana.title || !Array.isArray(rencana.sections) || rencana.sections.length < 7) throw new Error("rencana tidak lengkap");
   const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   if (!ulang && [...s.artikel, ...s.en].some((x) => norm(x.data.title) === norm(rencana.title))) throw new Error(`judul sudah ada: ${rencana.title}`);
+  if (!ulang) { const k = judulKembar(rencana.title, [...s.artikel, ...s.en].map((x) => x.data.title)); if (k) throw new Error(`judul kembar dengan "${k}": ${rencana.title}`); }
   const kat = (ulang && ulang.x.data.category) || ((s.site.categories ?? []).find((c) => c.slug === rencana.category)?.slug ?? s.site.categories?.[0]?.slug);
   const garis = rencana.sections.map((x, i) => `${i + 1}. ${x.heading} — ${x.notes ?? ""}`).join("\n");
   const isi = [];
