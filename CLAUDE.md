@@ -27,6 +27,10 @@ Owner, 28 Oct 2026: „Ingat, selalu dahulukan sampe live dulu kode adsense, ads
   `scripts/site-audit.mjs`, `docs/ADSENSE-CODES.md` and `docs/ADSENSE-SEMUA-DOMAIN.txt` in step.
 - Every report to the owner about it includes the three snippets: the loader script, the `google-adsense-account` meta tag
   and the ads.txt line (`docs/ADSENSE-BLUEPRINT.md` §1 no. 14).
+- **Locked** (owner, 26 Dec 2026: „kunci kode AdSense biar jgn pernah kelepas lg, biar ga kesentuh“): a domain that has an
+  account in `adsense-stack.json` "primary" keeps it. Never remove it, move it to "none" or change its account unless the
+  owner asked for exactly that; then name the domain and the word "pemilik" in the commit or PR, or `kunci-adsense.yml`
+  fails. Adding a new domain is always fine.
 
 ## Biaya: hanya layanan GRATIS — dikunci
 
