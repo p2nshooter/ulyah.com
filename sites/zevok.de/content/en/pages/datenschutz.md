@@ -41,7 +41,7 @@ You can revoke your consent at any time with future effect or change your select
 
 ## Storage in the browser
 
-For the 2026 Football World Cup, ZEVOK will show a short animation with soap bubbles once per visit. So that it doesn't accompany you every time you change pages, your browser remembers in the session memory that it was already visible. This information does not leave your device, contains nothing about you and disappears as soon as you close the browser. It is technically necessary for the desired display (Section 25 Para. 2 TDDDG).
+ZEVOK sets no cookies of its own to recognise you and keeps nothing about you in your browser for that. Our calculators and planners may keep what you enter in your browser so you do not have to type it again; it never leaves your device.
 
 ## Encrypted connection
 

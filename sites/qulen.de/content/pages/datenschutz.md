@@ -46,7 +46,7 @@ Wenn du uns eine E-Mail schreibst, verarbeiten wir deine E-Mail-Adresse und den 
 
 ## Speicherung im Browser
 
-Ob die kurze Feier-Animation zur Fußball-Weltmeisterschaft 2026 schon gezeigt wurde, merkt sich dein Browser im Sitzungsspeicher. Diese Angabe verlässt dein Gerät nicht und wird gelöscht, wenn du den Browser schließt. Darüber hinaus speichert QULEN selbst nichts auf deinem Gerät.
+QULEN selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser.
 
 ## Deine Rechte
 

@@ -26,12 +26,6 @@ const granatapfel = (cls = "") => `<svg class="${cls}" viewBox="0 0 64 64" aria-
   <g fill="#f8d9de"><circle cx="30" cy="40" r="2.2"/><circle cx="36" cy="44" r="2.2"/><circle cx="38" cy="37" r="2.2"/><circle cx="31" cy="47" r="2.2"/></g>
 </svg>`;
 
-/** Spanien, Weltmeister 2026 — bunting across the courtyard in rojigualda,
- * swinging in the evening breeze, with a small gold cup. */
-const champions = () => `<aside class="hof-wimpel" role="note" aria-label="Spanien, Fußball-Weltmeister 2026">
-  <div class="hof-wimpel__schnur" aria-hidden="true">${Array.from({ length: 9 }, (_, i) => `<i style="--i:${i}"></i>`).join("")}</div>
-  <p class="hof-wimpel__text"><span class="hof-wimpel__pokal" aria-hidden="true">🏆</span> <strong>Spanien</strong> ist Fußball-Weltmeister 2026 <span class="hof-wimpel__ball" aria-hidden="true">⚽</span></p>
-</aside>`;
 
 function layout(ctx, meta, body, kind = "") {
   const { site, categories, esc } = ctx;
@@ -42,7 +36,7 @@ ${ctx.head(meta)}
 </head>
 <body class="hof hof--${kind}">
 <a class="hof-sprung" href="#inhalt">Zum Inhalt springen</a>
-${champions()}
+<!--banner-berguna-->
 <header class="hof-kopf">
   <div class="hof-kopf__innen">
     <a class="hof-marke" href="/" aria-label="${esc(site.name)} — Startseite">

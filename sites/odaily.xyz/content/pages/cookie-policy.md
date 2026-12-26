@@ -8,7 +8,7 @@ A cookie is a small text file that a website or a third party saves in your brow
 
 ## What ODAILY stores itself
 
-ODAILY does not set its own cookies. Our page counts work without them. The only thing the site keeps in your browser is a short note in session storage that the little shower of red and gold sprinkles, our salute to Spain's 2026 World Cup title, has already played, so it does not repeat on every page. That note disappears when you close the browser tab.
+ODAILY sets no cookies of its own to recognise you and keeps nothing about you in your browser for that. Our page view counting works without cookies and without identifiers.
 
 ## Cookies from third parties
 

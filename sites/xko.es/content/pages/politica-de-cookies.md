@@ -10,7 +10,7 @@ Una cookie es un pequeño archivo que un sitio web guarda en tu navegador para r
 
 XKO no instala cookies propias para identificarte. Las estadísticas de visitas que usamos se calculan sin cookies y de forma agregada, y el sitio funciona igual aunque bloquees todas las cookies.
 
-Solo guardamos en el almacenamiento de sesión del navegador una marca técnica para no repetir la animación de celebración en cada página. Se borra automáticamente al cerrar la pestaña y no contiene datos personales.
+XKO no usa cookies propias para reconocerte ni guarda nada sobre ti en tu navegador.
 
 ## Cookies de terceros: publicidad
 

@@ -19,18 +19,6 @@ const ICONS = {
 const icon = (name, cls = "") =>
   `<svg class="${cls}" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">${ICONS[name] || ICONS.ledger}</svg>`;
 
-/** Spain, 2026 world champions — a wax seal pressed into the steward's ledger. */
-const champions = () => `<aside class="granary-seal" role="note" aria-label="Spain, 2026 World Cup champions">
-  <span class="granary-seal__wax" aria-hidden="true">
-    <svg viewBox="0 0 64 64" width="38" height="38" focusable="false">
-      <path d="M32 3l6 5 8-1 3 7 7 3-1 8 5 6-5 6 1 8-7 3-3 7-8-1-6 5-6-5-8 1-3-7-7-3 1-8-5-6 5-6-1-8 7-3 3-7 8 1z" fill="#a8141f"/>
-      <circle cx="32" cy="32" r="17" fill="none" stroke="#f3c64a" stroke-width="2"/>
-      <path d="M32 20l3.6 7.6 8.2 1-6 5.8 1.6 8.2L32 38.6l-7.4 4 1.6-8.2-6-5.8 8.2-1z" fill="#f3c64a"/>
-    </svg>
-  </span>
-  <p><strong>Spain</strong>, world champions <span class="granary-seal__year">2026</span> <span class="granary-seal__note">· sealed in the ledger of great years</span></p>
-  <span class="granary-seal__ribbon" aria-hidden="true"><i></i><i></i><i></i></span>
-</aside>`;
 
 /** One clay jar on the shelf; it fills (CSS) a little after the one before it. */
 const jar = (x, y, s, d, fill) => `<g class="jar" transform="translate(${x} ${y}) scale(${s})" style="--d:${d}s">
@@ -96,7 +84,7 @@ ${ctx.head(meta)}
 <body class="granary granary--${kind}">
 <a class="granary-skip" href="#main">Skip to content</a>
 <div class="granary-progress" aria-hidden="true"><span></span></div>
-${champions()}
+<!--banner-berguna-->
 <header class="granary-head">
   <div class="granary-head__beam" aria-hidden="true"></div>
   <div class="granary-head__in">

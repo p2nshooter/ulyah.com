@@ -17,17 +17,6 @@ const ICONS = {
 const icon = (name, cls = "") =>
   `<svg class="${cls}" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">${ICONS[name] || ICONS.hammer}</svg>`;
 
-/** Spanien, Weltmeister 2026 — a folding carpenter's rule that unfolds to
- * 2026, a small rojigualda pennant and a ball rolling along the rule. */
-const champions = () => `<aside class="marmor-zollstock" role="note" aria-label="Spanien, Fußball-Weltmeister 2026">
-  <div class="marmor-zollstock__innen">
-    <span class="marmor-zollstock__wimpel" aria-hidden="true"></span>
-    <span class="marmor-zollstock__lineal" aria-hidden="true"><i></i><i></i><i></i><i></i><b>2026</b></span>
-    <p class="marmor-zollstock__text"><strong>Spanien</strong> ist Fußball-Weltmeister 2026</p>
-    <span class="marmor-zollstock__ball" aria-hidden="true">⚽</span>
-    <span class="marmor-zollstock__pokal" aria-hidden="true">🏆</span>
-  </div>
-</aside>`;
 
 function layout(ctx, meta, body, kind = "") {
   const { site, categories, esc } = ctx;
@@ -38,7 +27,7 @@ ${ctx.head(meta)}
 </head>
 <body class="zeder zeder--${kind}">
 <a class="zeder-sprung" href="#inhalt">Zum Inhalt springen</a>
-${champions()}
+<!--banner-berguna-->
 <header class="zeder-kopf">
   <div class="zeder-kopf__balken" aria-hidden="true"></div>
   <div class="zeder-kopf__innen">

@@ -16,21 +16,6 @@ const ICONS = {
 const icon = (name, cls = "") =>
   `<svg class="${cls}" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">${ICONS[name] || ICONS.pan}</svg>`;
 
-/** España, campeona del mundo 2026 — a hammered-copper plaque with a red-gold sash. */
-const champions = () => `<aside class="cobre-placa" role="note" aria-label="España, campeona del mundo 2026">
-  <div class="cobre-placa__dentro">
-    <span class="cobre-placa__faja" aria-hidden="true"><i></i><i></i><i></i></span>
-    <svg class="cobre-placa__copa" viewBox="0 0 64 72" width="30" height="34" aria-hidden="true" focusable="false">
-      <defs><linearGradient id="cobreOro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9b0"/><stop offset=".5" stop-color="#e3a94f"/><stop offset="1" stop-color="#8f5320"/></linearGradient></defs>
-      <path d="M17 6h30v13c0 11-7 19-15 20-8-1-15-9-15-20z" fill="url(#cobreOro)"/>
-      <path d="M17 10H8c0 9 4 14 11 15M47 10h9c0 9-4 14-11 15" fill="none" stroke="url(#cobreOro)" stroke-width="4"/>
-      <path d="M28 39h8v11h-8zM16 52h32l3 12H13z" fill="url(#cobreOro)"/>
-      <circle cx="32" cy="20" r="5" fill="#c60b1e"/><circle cx="32" cy="20" r="2.4" fill="#ffc400"/>
-    </svg>
-    <p class="cobre-placa__texto"><em>España</em> campeona del mundo <strong>2026</strong></p>
-    <span class="cobre-placa__riel" aria-hidden="true"><span class="cobre-placa__rueda"><svg viewBox="0 0 40 40" width="20" height="20"><circle cx="20" cy="20" r="18" fill="#fffaf0" stroke="#3b2414" stroke-width="2"/><path d="M20 12l7 5-2.7 8h-8.6L13 17z" fill="#3b2414"/><path d="M20 12V3M27 17l8-3M24.3 25l5 7M15.7 25l-5 7M13 17l-8-3" stroke="#3b2414" stroke-width="1.6"/></svg></span></span>
-  </div>
-</aside>`;
 
 function layout(ctx, meta, body, kind = "") {
   const { site, categories, esc } = ctx;
@@ -42,7 +27,7 @@ ${ctx.head(meta)}
 <body class="cobre cobre--${kind}">
 <a class="cobre-salto" href="#principal">Ir al contenido</a>
 <div class="cobre-termometro" aria-hidden="true"><span></span></div>
-${champions()}
+<!--banner-berguna-->
 <header class="cobre-cabecera">
   <div class="cobre-cabecera__fundido" aria-hidden="true"></div>
   <div class="cobre-cabecera__dentro">

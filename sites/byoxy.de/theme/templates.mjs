@@ -16,16 +16,6 @@ const ICONS = {
 const icon = (name, cls = "") =>
   `<svg class="${cls}" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">${ICONS[name] || ICONS.monstera}</svg>`;
 
-/** Spanien, Weltmeister 2026 — a balcony box where red and gold flowers
- * bloom one after another and spell 2026, with a ball rolling along the rim. */
-const champions = () => `<aside class="ranke-blumenkasten" role="note" aria-label="Spanien, Fußball-Weltmeister 2026">
-  <div class="ranke-blumenkasten__innen">
-    <span class="ranke-blumenkasten__beet" aria-hidden="true"><i></i><i></i><i></i><i></i><b>2026</b></span>
-    <p class="ranke-blumenkasten__text"><strong>Spanien</strong> ist Fußball-Weltmeister 2026</p>
-    <span class="ranke-blumenkasten__ball" aria-hidden="true">⚽</span>
-    <span class="ranke-blumenkasten__pokal" aria-hidden="true">🏆</span>
-  </div>
-</aside>`;
 
 function layout(ctx, meta, body, kind = "") {
   const { site, categories, esc } = ctx;
@@ -36,7 +26,7 @@ ${ctx.head(meta)}
 </head>
 <body class="garten garten--${kind}">
 <a class="garten-sprung" href="#inhalt">Zum Inhalt springen</a>
-${champions()}
+<!--banner-berguna-->
 <header class="garten-kopf">
   <div class="garten-kopf__ranken" aria-hidden="true"></div>
   <div class="garten-kopf__innen">

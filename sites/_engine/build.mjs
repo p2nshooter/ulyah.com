@@ -22,6 +22,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { countWords, esc, parseFrontmatter, renderMarkdown, slugify } from "./lib/markdown.mjs";
 import { adsenseFor, adsTxt, loaderTag, metaTag } from "./adsense.mjs";
 import { translateHtml, translateJson, translateScript, translator } from "./lib/i18n.mjs";
+import { pasangBanner } from "./banner-darurat.mjs";
 import { illustration } from "./illustrate.mjs";
 import { ecoBand, withEcoBand } from "./lib/eco.mjs";
 
@@ -559,7 +560,7 @@ export async function build(domain, { quiet = false } = {}) {
   const emit = (path, html) => {
     const file = path.endsWith("/") ? join(out, path, "index.html") : join(out, path);
     mkdirSync(dirname(file), { recursive: true });
-    writeFileSync(file, html);
+    writeFileSync(file, pasangBanner(html, primary.site.lang, domain, path));
     files.push(path);
   };
   let theme = null;
@@ -685,7 +686,7 @@ export async function build(domain, { quiet = false } = {}) {
       }
       emit(p.url, html);
     }
-    if (!ed.en) writeFileSync(join(out, "404.html"), theme.notFound(ctx));
+    if (!ed.en) writeFileSync(join(out, "404.html"), pasangBanner(theme.notFound(ctx), ed.site.lang, domain, "/"));
     ed.extras = (theme.extraFiles?.(ctx) ?? []).map((e) => ({ ...e, path: ed.en && !e.path.startsWith("/en/") ? `/en${e.path}` : e.path }));
     for (const extra of ed.extras) emit(extra.path, ed.en && extra.path.endsWith("/") ? finish(extra.path, extra.content) : extra.content);
   }

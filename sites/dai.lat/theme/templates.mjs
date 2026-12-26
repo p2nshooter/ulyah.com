@@ -17,20 +17,6 @@ const ICONS = {
 const icon = (name, cls = "") =>
   `<svg class="${cls}" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">${ICONS[name] || ICONS.casa}</svg>`;
 
-/** España, campeona del mundo 2026 — a hand-painted azulejo in red and gold. */
-const champions = () => `<aside class="cedro-azulejo" role="note" aria-label="España, campeona del mundo 2026">
-  <svg class="cedro-azulejo__baldosa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" focusable="false">
-    <rect x="1" y="1" width="38" height="38" rx="3" fill="#fff8e6" stroke="#c60b1e" stroke-width="2"/>
-    <path d="M20 5l5 10 10 5-10 5-5 10-5-10-10-5 10-5z" fill="#ffc400" stroke="#c60b1e" stroke-width="1.5"/>
-    <circle cx="20" cy="20" r="4" fill="#c60b1e"/>
-  </svg>
-  <p><strong>España</strong>, campeona del mundo <span>2026</span></p>
-  <svg class="cedro-azulejo__baldosa" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" focusable="false">
-    <rect x="1" y="1" width="38" height="38" rx="3" fill="#fff8e6" stroke="#c60b1e" stroke-width="2"/>
-    <path d="M20 5l5 10 10 5-10 5-5 10-5-10-10-5 10-5z" fill="#ffc400" stroke="#c60b1e" stroke-width="1.5"/>
-    <circle cx="20" cy="20" r="4" fill="#c60b1e"/>
-  </svg>
-</aside>`;
 
 /**
  * The House of the Forest of Lebanon: four rows of cedar pillars under cedar
@@ -82,7 +68,7 @@ ${ctx.head(meta)}
 <body class="cedro cedro--${kind}">
 <a class="cedro-saltar" href="#cuerpo">Ir al contenido</a>
 <div class="cedro-avance" aria-hidden="true"><span><i></i></span></div>
-${champions()}
+<!--banner-berguna-->
 <header class="cedro-encabezado">
   <div class="cedro-encabezado__dentro">
     <a class="cedro-logo" href="/" aria-label="${esc(site.name)} — inicio">

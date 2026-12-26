@@ -77,24 +77,4 @@
     }, { rootMargin: "-20% 0px -70% 0px" });
     Object.keys(map).forEach(function (id) { var h = document.getElementById(id); if (h) spy.observe(h); });
   }
-
-  var shown = false;
-  try { shown = sessionStorage.getItem("nexvilo-feier") === "1"; } catch (e) { shown = true; }
-  if (!still && !shown) {
-    try { sessionStorage.setItem("nexvilo-feier", "1"); } catch (e) {}
-    var box = document.createElement("div");
-    box.className = "pfad-feier";
-    box.setAttribute("aria-hidden", "true");
-    for (var i = 0; i < 26; i++) {
-      var g = document.createElement("i");
-      g.style.left = Math.round(35 + Math.random() * 30) + "vw";
-      g.style.setProperty("--x", Math.round(Math.random() * 300 - 150) + "px");
-      g.style.setProperty("--h", Math.round(45 + Math.random() * 40));
-      g.style.setProperty("--d", (Math.random() * 0.7).toFixed(2) + "s");
-      g.style.setProperty("--t", (2.2 + Math.random() * 1.2).toFixed(2) + "s");
-      box.appendChild(g);
-    }
-    document.body.appendChild(box);
-    setTimeout(function () { box.remove(); }, 4400);
-  }
 })();

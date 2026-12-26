@@ -20,16 +20,6 @@ const ICONS = {
 const icon = (name, cls = "") =>
   `<svg class="${cls}" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">${ICONS[name] || ICONS.camino}</svg>`;
 
-/** España, campeona del mundo 2026 — an entry stamp in red and gold ink. */
-const champions = () => `<aside class="tadmor-sellado" role="note" aria-label="España, campeona del mundo 2026">
-  <svg class="tadmor-sellado__sello" viewBox="0 0 80 80" width="44" height="44" aria-hidden="true" focusable="false">
-    <circle cx="40" cy="40" r="35" fill="none" stroke="#c60b1e" stroke-width="3"/>
-    <circle cx="40" cy="40" r="27" fill="none" stroke="#c60b1e" stroke-width="1.5" stroke-dasharray="3 3"/>
-    <path d="M40 22l4 9 10 1-7.5 6.5 2.5 9.5-9-5-9 5 2.5-9.5L26 32l10-1z" fill="#ffc400" stroke="#c60b1e" stroke-width="1.2"/>
-    <text x="40" y="60" text-anchor="middle" font-size="9" font-weight="700" fill="#c60b1e" font-family="Arial, sans-serif">2026</text>
-  </svg>
-  <p><strong>España</strong> campeona del mundo 2026 <span>· ¡sello de honor en el pasaporte!</span></p>
-</aside>`;
 
 /** One camel of the caravan, facing right, feet on y = 0; `rider` adds a robed traveller. */
 const camel = (x, rider = false, d = 0) => `<g class="tadmor-camello" transform="translate(${x} 0)"><g class="tadmor-camello__paso" style="--d:${d}s">
@@ -146,7 +136,7 @@ ${ctx.head(meta)}
 <body class="tadmor tadmor--${kind}">
 <a class="tadmor-salta" href="#viaje">Saltar al contenido</a>
 <div class="tadmor-ruta" aria-hidden="true"><span><i></i></span></div>
-${champions()}
+<!--banner-berguna-->
 <header class="tadmor-barra">
   <div class="tadmor-barra__dentro">
     <a class="tadmor-logo" href="/" aria-label="${esc(site.name)} — inicio">

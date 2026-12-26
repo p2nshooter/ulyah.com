@@ -67,45 +67,4 @@
   }
 
   if (calm) return;
-
-  // España, campeona del mundo 2026: once per visit, a firework of amber,
-  // red and gold sparks with trails bursts from the trophy and falls away.
-  try {
-    if (sessionStorage.getItem("xko-copa26")) return;
-    sessionStorage.setItem("xko-copa26", "1");
-  } catch (e) { /* storage blocked: show it anyway */ }
-  var cup = document.querySelector(".ambar-contador__copa");
-  var cv = document.createElement("canvas");
-  cv.setAttribute("aria-hidden", "true");
-  cv.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90";
-  document.body.appendChild(cv);
-  var g = cv.getContext("2d");
-  if (!g) { cv.remove(); return; }
-  var k = Math.min(2, window.devicePixelRatio || 1);
-  var W = (cv.width = innerWidth * k), H = (cv.height = innerHeight * k);
-  var box = cup ? cup.getBoundingClientRect() : { left: innerWidth / 2, top: 10, width: 0, height: 0 };
-  var ox = (box.left + box.width / 2) * k, oy = (box.top + box.height / 2) * k;
-  var tones = ["#c60b1e", "#ffc400", "#ffd28a", "#f2a33a", "#ffffff"];
-  var sparks = [];
-  for (var i = 0; i < 140; i++) {
-    var ang = Math.random() * Math.PI * 2, sp = (3 + Math.random() * 9) * k;
-    sparks.push({ x: ox, y: oy, px: ox, py: oy, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp * 0.7 + 2 * k, c: tones[i % tones.length], w: (1.2 + Math.random() * 2) * k });
-  }
-  var t0 = performance.now();
-  (function frame(t) {
-    var age = t - t0;
-    g.globalCompositeOperation = "destination-out";
-    g.fillStyle = "rgba(0,0,0,0.28)";
-    g.fillRect(0, 0, W, H);
-    g.globalCompositeOperation = "lighter";
-    g.globalAlpha = age > 1900 ? Math.max(0, 1 - (age - 1900) / 700) : 1;
-    sparks.forEach(function (s) {
-      s.px = s.x; s.py = s.y;
-      s.vx *= 0.985; s.vy = s.vy * 0.985 + 0.16 * k;
-      s.x += s.vx; s.y += s.vy;
-      g.strokeStyle = s.c; g.lineWidth = s.w; g.lineCap = "round";
-      g.beginPath(); g.moveTo(s.px, s.py); g.lineTo(s.x, s.y); g.stroke();
-    });
-    if (age < 2600) requestAnimationFrame(frame); else cv.remove();
-  })(t0);
 })();

@@ -12,7 +12,7 @@ Cookies sind kleine Textdateien, die eine Website im Browser speichert. Ähnlich
 
 ## Technisch notwendige Speicherung
 
-BYODD selbst setzt keine Cookies zur Wiedererkennung. Wir speichern im Sitzungsspeicher deines Browsers lediglich, ob die kurze Feier-Animation zur Fußball-WM 2026 bereits gezeigt wurde, damit sie dich nicht bei jedem Seitenaufruf erneut stört. Diese Information verlässt deinen Browser nicht.
+BYODD selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser. Unsere Rechner und Planer können deine Eingaben lokal in deinem Browser speichern, damit du sie nicht neu eintippen musst; diese Angaben verlassen dein Gerät nicht.
 
 ## Werbe-Cookies von Google AdSense
 

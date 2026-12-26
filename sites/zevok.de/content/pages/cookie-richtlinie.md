@@ -14,14 +14,13 @@ Cookies sind kleine Textdateien, die eine Website über deinen Browser auf deine
 
 | Was | Wer | Wofür | Wie lange |
 |---|---|---|---|
-| Eintrag im Sitzungsspeicher | ZEVOK | merkt sich, dass die kurze WM-Animation schon gezeigt wurde | bis du den Browser schließt |
 | Deine Auswahl in der Einwilligungsnachricht | Einwilligungsnachricht | damit du nicht bei jedem Seitenaufruf erneut gefragt wirst | begrenzte Zeit, danach fragen wir neu |
 | Werbe-Cookies und Kennungen | Google und Drittanbieter | Anzeigen ausliefern, begrenzen, messen, Betrug erkennen, mit Einwilligung personalisieren | von der Sitzung bis zu mehreren Monaten |
 | Besucherzählung | Herausgeber von ZEVOK | Aufrufe je Seite und Tag zählen | speichert nichts auf deinem Gerät |
 
 ## Was ZEVOK selbst speichert
 
-ZEVOK setzt keine eigenen Cookies, um dich wiederzuerkennen. Zur Fußball-Weltmeisterschaft 2026 steigen einmal je Besuch für ein paar Sekunden Seifenblasen über die Seite. Damit das nicht bei jedem Seitenwechsel erneut passiert, legt dein Browser im Sitzungsspeicher den Eintrag „zevok-wm26“ ab. Er enthält nur den Wert „1“, verlässt dein Gerät nicht und verschwindet, sobald du den Browser schließt. Dieser Eintrag ist für die Darstellung technisch erforderlich (§ 25 Abs. 2 TDDDG) und braucht deshalb keine Einwilligung.
+ZEVOK selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser. Unsere Rechner und Planer können deine Eingaben lokal in deinem Browser speichern, damit du sie nicht neu eintippen musst; diese Angaben verlassen dein Gerät nicht.
 
 Unsere Besucherzählung kommt ganz ohne Speicherung auf deinem Gerät aus. Sie übermittelt nur das Kürzel der Website und den Pfad der aufgerufenen Seite. Wie sie im Einzelnen funktioniert, steht in der [Datenschutzerklärung](/datenschutz/).
 
@@ -53,7 +52,7 @@ Du kannst deine Entscheidung jederzeit ändern. Nutze dazu den Link zu den Daten
 
 In den Einstellungen deines Browsers kannst du gespeicherte Cookies ansehen und löschen, Cookies von Drittanbietern grundsätzlich blockieren oder festlegen, dass Cookies beim Schließen des Browsers gelöscht werden. Ein privates Fenster vergisst Cookies und Sitzungsspeicher, sobald du es schließt. Wie das bei deinem Browser geht, steht in dessen Hilfe.
 
-Die Ratgeber von ZEVOK bleiben auch ohne Cookies vollständig lesbar, die Putzpläne und Fleck-Übersichten ebenso. Wenn du den Sitzungsspeicher blockierst, siehst du höchstens die Seifenblasen etwas öfter.
+Die Ratgeber von ZEVOK bleiben auch ohne Cookies vollständig lesbar, die Putzpläne und Fleck-Übersichten ebenso.
 
 ## Fragen
 

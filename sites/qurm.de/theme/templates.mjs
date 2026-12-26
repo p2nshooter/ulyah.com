@@ -87,25 +87,6 @@ const marke = (cls = "") => `<svg class="${cls}" viewBox="0 0 64 64" aria-hidden
   <path d="M39.5 7h7l-2 2.2 2 2.2h-7z" fill="#f2a65a"/>
 </svg>`;
 
-/** Spanien, Weltmeister 2026: a summit flag in rojigualda on a little tower,
- * with a garland of red and yellow pennants along the banner. */
-const wm = () => `<aside class="warte-wm" role="note" aria-label="Spanien ist Fußball-Weltmeister 2026">
-  <span class="warte-wm__kette" aria-hidden="true"></span>
-  <p class="warte-wm__text">
-    <svg class="warte-wm__turm" viewBox="0 0 46 40" width="46" height="40" aria-hidden="true" focusable="false">
-      <defs><linearGradient id="qmRojigualda" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c60b1e"/><stop offset=".25" stop-color="#c60b1e"/><stop offset=".25" stop-color="#ffc400"/><stop offset=".75" stop-color="#ffc400"/><stop offset=".75" stop-color="#c60b1e"/><stop offset="1" stop-color="#c60b1e"/></linearGradient></defs>
-      <path d="M2 40c6-5 12-7 18-6s12 1 24-4v10z" fill="#1f4d3a"/>
-      <path d="M9 38V20h12v18z" fill="#8a979e"/>
-      <path d="M7 20v-5h3v2.4h3V15h4v2.4h3V15h3v5z" fill="#8a979e"/>
-      <path d="M13.5 28a1.5 1.5 0 0 1 3 0v4h-3z" fill="#f2a65a"/>
-      <path d="M15 15V2" stroke="#f8f9f7" stroke-width="1.3"/>
-      <path class="warte-wm__fahne" d="M15 3C20 1 25 5 33 3v10c-8 2-13-2-18 0z" fill="url(#qmRojigualda)">
-        <animate attributeName="d" dur="1.8s" repeatCount="indefinite" values="M15 3C20 1 25 5 33 3v10c-8 2-13-2-18 0z;M15 3C20 5 26 1 33 4v10c-7-3-13 1-18-1z;M15 3C20 1 25 5 33 3v10c-8 2-13-2-18 0z"/>
-      </path>
-    </svg>
-    <span><strong>Spanien</strong> ist Fußball-Weltmeister 2026</span>
-  </p>
-</aside>`;
 
 /** A wooden trail signpost for the menu, with its own elevation profile. */
 const pfosten = (href, label, extra = "") => {
@@ -133,7 +114,7 @@ ${ctx.head(meta)}
 </head>
 <body class="warte warte--${kind}">
 <a class="warte-sprung" href="#inhalt">Zum Inhalt springen</a>
-${wm()}
+<!--banner-berguna-->
 <header class="warte-kopf">
   <div class="warte-kopf__innen">
     <a class="warte-marke" href="/" aria-label="${esc(site.name)}, zur Startseite">

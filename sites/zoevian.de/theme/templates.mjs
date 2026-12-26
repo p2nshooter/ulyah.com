@@ -34,18 +34,6 @@ const cedar = (x, base, h) => {
   return `<g class="flug-zeder"><path d="M${x - 5} ${base}l3-${h * 0.85}h4l3 ${h * 0.85}z" fill="#3b2b1c"/><g fill="#2f4d34">${tiers}</g></g>`;
 };
 
-/** Spain, 2026 world champions — a red-gold feather drifting along a ribbon. */
-const champions = () => `<aside class="zedern-meister" role="note" aria-label="Spanien, Weltmeister 2026">
-  <span class="zedern-meister__feder" aria-hidden="true">
-    <svg viewBox="0 0 40 40" width="28" height="28" focusable="false">
-      <path d="M33 5C19 7 10 18 9 33c8-1 18-8 22-18" fill="#c60b1e"/>
-      <path d="M33 5c-4 9-11 19-24 28" fill="none" stroke="#ffc400" stroke-width="2.4" stroke-linecap="round"/>
-      <path d="M17 24l7-1M20 19l7-2" stroke="#ffc400" stroke-width="1.6" stroke-linecap="round"/>
-    </svg>
-  </span>
-  <p><strong>Spanien</strong> ist Fußball-Weltmeister <em>2026</em> <span class="zedern-meister__aside">· ein Gruß aus dem Zedernhof</span></p>
-  <span class="zedern-meister__band" aria-hidden="true"></span>
-</aside>`;
 
 /**
  * The hero: an ivory palace wall with a pointed lattice window, a cedar on
@@ -105,7 +93,7 @@ ${ctx.head(meta)}
 <body class="zedern zedern--${kind}">
 <a class="zedern-sprung" href="#main">Zum Inhalt springen</a>
 <div class="zedern-flugbahn" aria-hidden="true"><span><i></i></span></div>
-${champions()}
+<!--banner-berguna-->
 <header class="zedern-kopf">
   <div class="zedern-kopf__in">
     <a class="zedern-marke" href="/" aria-label="${esc(site.name)} – Startseite">

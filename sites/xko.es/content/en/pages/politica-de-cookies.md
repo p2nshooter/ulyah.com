@@ -11,7 +11,7 @@ A cookie is a small file that a website stores in your browser to remember infor
 
 XKO sets no cookies of its own to identify you. The visit statistics we use are calculated without cookies and in aggregate, and the site works just the same if you block all cookies.
 
-We only keep a technical marker in the browser's session storage so that the celebration animation is not repeated on every page, and your reading settings (speed, voice, whether to go on to the next article) in its local storage. Neither contains personal data, and both stay on your device.
+XKO sets no cookies of its own to recognise you and keeps nothing about you in your browser for that.
 
 ## Third-party cookies: advertising
 

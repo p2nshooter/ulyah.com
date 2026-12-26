@@ -38,7 +38,7 @@ Du kannst eine erteilte Einwilligung jederzeit mit Wirkung für die Zukunft wide
 
 ## Speicherung im Browser
 
-Ob die kurze Feier-Animation zur Fußball-Weltmeisterschaft 2026 im Kopf der Seite schon gezeigt wurde, merkt sich dein Browser im Sitzungsspeicher. Diese Angabe verlässt dein Gerät nicht und wird gelöscht, wenn du den Browser schließt.
+ZOLUN selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser.
 
 ## Verschlüsselte Verbindung
 

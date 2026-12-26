@@ -12,7 +12,7 @@ Cookies sind kleine Textdateien, die eine Website im Browser speichert. Ähnlich
 
 ## Technisch notwendige Speicherung
 
-QURM selbst setzt keine Cookies, um dich wiederzuerkennen. Wir speichern im Sitzungsspeicher deines Browsers lediglich, ob die kurze Wimpel-Animation zur Fußball-WM 2026 bereits gezeigt wurde, damit sie nicht bei jedem Seitenaufruf erneut erscheint. Diese Information verlässt deinen Browser nicht und wird gelöscht, sobald du den Tab oder das Fenster schließt. Unsere Besucherzählung arbeitet ohne Cookies und ohne Kennung.
+QURM selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser. Unsere Zählung der Seitenaufrufe funktioniert ohne Cookies und ohne Kennung.
 
 ## Werbe-Cookies von Google AdSense
 

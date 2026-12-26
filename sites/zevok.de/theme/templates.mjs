@@ -47,35 +47,8 @@ const siegel = (cls = "", k = "K") => `<svg class="${cls}" viewBox="0 0 64 64" w
   <circle cx="35.4" cy="13.6" r="1.6" fill="none" stroke="#9fe3dc" stroke-width="1.1"/>
 </svg>`;
 
-/** The golden trophy for the Spain 2026 banner, with a shine that passes over it. */
-const pokal = () => `<svg class="erz-wm__pokal" viewBox="0 0 32 40" width="26" height="32" aria-hidden="true" focusable="false">
-  <defs>
-    <linearGradient id="erzPkGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1b8"/><stop offset=".45" stop-color="#f2c230"/><stop offset="1" stop-color="#b9831a"/></linearGradient>
-    <linearGradient id="erzPkGlanz" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <clipPath id="erzPkForm"><path d="M8 3h16v9.5C24 18.6 20.6 23 16 23s-8-4.4-8-10.5zM14 23h4v5.5h-4zM10 28.5h12l1.2 4.5H8.8zM7.6 33h16.8v4.4H7.6z"/></clipPath>
-  </defs>
-  <path d="M8.4 6.4H4.2c0 5.6 2.2 8.8 5.6 9.8M23.6 6.4h4.2c0 5.6-2.2 8.8-5.6 9.8" fill="none" stroke="#e2ae2c" stroke-width="2.2" stroke-linecap="round"/>
-  <g clip-path="url(#erzPkForm)">
-    <rect width="32" height="40" fill="url(#erzPkGold)"/>
-    <rect class="erz-wm__glanz" x="-14" y="-4" width="9" height="48" fill="url(#erzPkGlanz)" transform="skewX(-18)"/>
-  </g>
-  <path d="M7.6 33h16.8v4.4H7.6z" fill="#7a4f12" opacity=".55"/>
-  <path d="M12 7.5v5.6" stroke="#fff6d6" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
-</svg>`;
 
-const ball = () => `<svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="9" fill="#fbf8f1" stroke="#0f1f36" stroke-width="1.2"/><path d="M10 6.2l3.4 2.5-1.3 4H7.9l-1.3-4z" fill="#0f1f36"/><path d="M10 1v5.2M13.4 8.7l4.9-1.6M12.1 12.7l3 4.2M7.9 12.7l-3 4.2M6.6 8.7 1.7 7.1" stroke="#0f1f36" stroke-width="1"/></svg>`;
 
-/** Spanien, Weltmeister 2026: a golden trophy with a shine, a ball rolling in
- * its bronze groove, a red-yellow-red ribbon and soap bubbles in red and gold. */
-const weltmeister = () => `<div class="erz-wm" role="note" aria-label="Spanien ist Fußball-Weltmeister 2026">
-  <span class="erz-wm__seifen" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
-  <div class="erz-wm__innen">
-    ${pokal()}
-    <span class="erz-wm__band" aria-hidden="true"></span>
-    <p class="erz-wm__text"><strong>Spanien</strong> ist Fußball-Weltmeister 2026</p>
-    <span class="erz-wm__bahn" aria-hidden="true"><span class="erz-wm__ball">${ball()}</span></span>
-  </div>
-</div>`;
 
 /** Points on the basin's lip, for petals and the two rows of gourds. */
 const rund = (cx, cy, rx, ry, from, to, step, fn) => {
@@ -190,7 +163,7 @@ ${ctx.head(meta)}
 <script>document.documentElement.classList.add("erz-js")</script>
 <a class="erz-tauchsprung" href="#erz-inhalt">Zum Inhalt springen</a>
 <header class="erz-haupt">
-  ${weltmeister()}
+  <!--banner-berguna-->
   <div class="erz-haupt__leiste">
     <a class="erz-siegel" href="/" aria-label="${esc(site.name)}: zur Startseite">
       ${siegel("erz-siegel__bild")}

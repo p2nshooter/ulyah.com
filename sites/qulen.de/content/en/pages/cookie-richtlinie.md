@@ -13,7 +13,7 @@ Cookies are small text files that a website stores on your device via your brows
 
 QULEN does not set its own cookies to recognize you. Our page view count works without cookies and without profiles.
 
-We only store a single entry in your browser's session memory: a marker indicating whether the short celebration animation for the 2026 World Cup has already been shown. This means it doesn't appear anew every time you change pages. This entry contains no information about you, does not leave your device and disappears as soon as you close the browser. It is technically necessary for the desired display of the page (§ 25 Para. 2 TDDDG).
+QULEN sets no cookies of its own to recognise you and keeps nothing about you in your browser for that.
 
 ## Google AdSense and third party cookies
 

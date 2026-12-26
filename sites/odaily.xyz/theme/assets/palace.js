@@ -73,24 +73,4 @@
     }, { rootMargin: "-20% 0px -70% 0px" });
     Object.keys(map).forEach(function (id) { var h = document.getElementById(id); if (h) spy.observe(h); });
   }
-
-  var shown = false;
-  try { shown = sessionStorage.getItem("odaily-party") === "1"; } catch (e) { shown = true; }
-  if (!still && !shown) {
-    try { sessionStorage.setItem("odaily-party", "1"); } catch (e) {}
-    var box = document.createElement("div");
-    box.className = "hearth-party";
-    box.setAttribute("aria-hidden", "true");
-    for (var i = 0; i < 34; i++) {
-      var s = document.createElement("i");
-      s.style.left = Math.round(Math.random() * 100) + "vw";
-      s.style.setProperty("--x", Math.round(Math.random() * 120 - 60) + "px");
-      s.style.setProperty("--r", Math.round(Math.random() * 180) + "deg");
-      s.style.setProperty("--d", (Math.random() * 0.9).toFixed(2) + "s");
-      s.style.setProperty("--t", (2.3 + Math.random() * 1.2).toFixed(2) + "s");
-      box.appendChild(s);
-    }
-    document.body.appendChild(box);
-    setTimeout(function () { box.remove(); }, 4600);
-  }
 })();

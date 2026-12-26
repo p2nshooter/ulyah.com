@@ -11,7 +11,7 @@ Cookies are small text files that a website stores in your browser. Similar tech
 
 ## Technically necessary storage
 
-BYOY itself does not set any cookies that recognize you. We only save in your browser's session memory whether the short celebration animation with tomatoes for the 2026 World Cup has already been shown so that it doesn't bother you again every time you view the page. This information does not leave your browser and is deleted as soon as you close the browser window.
+BYOY sets no cookies of its own to recognise you and keeps nothing about you in your browser for that.
 
 ## Anonymous counting of page views
 

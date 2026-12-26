@@ -60,50 +60,7 @@ const rosette = (cls = "") => `<svg class="${cls}" viewBox="0 0 64 64" aria-hidd
   <path d="M32 37.4c-1-1.2-5.2-3.3-5.2-6.4a2.7 2.7 0 0 1 5.2-1.1 2.7 2.7 0 0 1 5.2 1.1c0 3.1-4.2 5.2-5.2 6.4z" fill="#cf4a2c" stroke="#fbf7ec" stroke-width=".9"/>
 </svg>`;
 
-/** Ein rot-gelb-rotes Band, dessen Wellen in einer Endlosschleife wehen. */
-function bandWelle() {
-  const W = 2400;
-  const P = 150;
-  const welle = (y0, dicke, amp, phase) => {
-    const oben = [];
-    const unten = [];
-    for (let x = 0; x <= W; x += 15) {
-      const y = y0 + amp * Math.sin(((x + phase) / P) * Math.PI * 2);
-      oben.push(`${x} ${y.toFixed(2)}`);
-      unten.unshift(`${x} ${(y + dicke).toFixed(2)}`);
-    }
-    return `M${oben.join("L")}L${unten.join("L")}Z`;
-  };
-  return `<svg class="hh-wm__band" viewBox="0 0 1200 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="hh-wm__wehen">
-    <path d="${welle(1.6, 3, 1.4, 0)}" fill="#b3141c"/>
-    <path d="${welle(4.4, 3.6, 1.4, 0)}" fill="#f2bf1a"/>
-    <path d="${welle(7.8, 3, 1.4, 0)}" fill="#b3141c"/>
-  </g></svg>`;
-}
 
-/** Spanien, Fußball-Weltmeister 2026: ein rot-gelber Papierflieger gleitet
- * über das Band, der Pokal glänzt, der Ball läuft auf seiner Bahn. */
-const weltmeister = () => `<aside class="hh-wm" role="note" aria-label="Spanien ist Fußball-Weltmeister 2026">
-  <span class="hh-wm__himmel" aria-hidden="true"><span class="hh-wm__flugbahn"><svg class="hh-wm__flieger" viewBox="0 0 52 30" aria-hidden="true" focusable="false"><path d="M2 15.5 50 2 22 19.5z" fill="#f2bf1a"/><path d="M22 19.5 50 2 30 28z" fill="#b3141c"/><path d="M22 19.5 24.5 27.5 30 28z" fill="#7d0d13"/><path d="M2 15.5 50 2" stroke="#fff4c9" stroke-width=".8" opacity=".7"/></svg></span></span>
-  <p class="hh-wm__zeile">
-    <svg class="hh-wm__pokal" viewBox="0 0 32 40" aria-hidden="true" focusable="false">
-      <defs>
-        <linearGradient id="hhPokalGold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6420"/><stop offset=".42" stop-color="#f3d68a"/><stop offset=".68" stop-color="#c69a3e"/><stop offset="1" stop-color="#7a561a"/></linearGradient>
-        <clipPath id="hhPokalForm"><path d="M8 3h16v9c0 6-3.5 10-8 10S8 18 8 12zM14 22h4v6h-4zM10 28h12l2 6H8z"/></clipPath>
-      </defs>
-      <path d="M8.5 6.5H4.5c0 6 2.2 9.3 5.5 9.8M23.5 6.5h4c0 6-2.2 9.3-5.5 9.8" fill="none" stroke="#c69a3e" stroke-width="2"/>
-      <path d="M8 3h16v9c0 6-3.5 10-8 10S8 18 8 12z" fill="url(#hhPokalGold)"/>
-      <path d="M14 22h4v6h-4z" fill="#b8892f"/>
-      <path d="M10 28h12l2 6H8z" fill="url(#hhPokalGold)"/>
-      <rect x="6.5" y="34" width="19" height="3.4" rx="1.2" fill="#7a561a"/>
-      <path d="M16 7.2l1.2 2.5 2.7.3-2 1.8.6 2.7-2.5-1.4-2.5 1.4.6-2.7-2-1.8 2.7-.3z" fill="#fbf7ec" opacity=".85"/>
-      <g clip-path="url(#hhPokalForm)"><g transform="skewX(-18)"><rect class="hh-wm__glanz" x="0" y="0" width="5" height="40" fill="#fffbe8" opacity=".75"/></g></g>
-    </svg>
-    <span class="hh-wm__text"><strong>Spanien</strong> ist Fußball-Weltmeister 2026</span>
-    <span class="hh-wm__bahn" aria-hidden="true"><span class="hh-wm__ball"><svg viewBox="0 0 20 20" focusable="false"><circle cx="10" cy="10" r="9" fill="#fbf7ec" stroke="#0b2c30" stroke-width="1"/><path d="M10 5.6l3.3 2.4-1.3 3.9H8l-1.3-3.9z" fill="#0b2c30"/><path d="M10 5.6V1.4M13.3 8l3.9-1.3M12 11.9l2.4 3.3M8 11.9l-2.4 3.3M6.7 8 2.8 6.7" stroke="#0b2c30" stroke-width=".9"/></svg></span></span>
-  </p>
-  ${bandWelle()}
-</aside>`;
 
 /** Kurzname eines Kapitels für den Registerreiter. */
 const kurz = (name) => name.split(" & ")[0];
@@ -125,7 +82,7 @@ ${ctx.head(meta)}
 <body class="hh hh--${kind}">
 <script>document.documentElement.className+=" hh-js"</script>
 <a class="hh-sprung" href="#inhalt">Zum Inhalt springen</a>
-${weltmeister()}
+<!--banner-berguna-->
 <header class="hh-kopf">
   <div class="hh-kopf__zeile">
     <a class="hh-marke" href="/" aria-label="${esc(site.name)}, ${esc(site.expansion)}: zur Startseite">

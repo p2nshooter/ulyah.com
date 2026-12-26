@@ -12,7 +12,7 @@ Ein Cookie ist eine kleine Textdatei, die eine Website in deinem Browser ablegt 
 
 ## Was NEXVILO selbst speichert
 
-NEXVILO setzt keine Cookies, mit denen du wiedererkannt werden könntest. Im Sitzungsspeicher deines Browsers merken wir uns nur, ob die kleine Animation mit roten und goldenen Körnern zum spanischen WM-Titel 2026 schon gelaufen ist, damit sie nicht auf jeder Seite erneut erscheint. Dieser Vermerk bleibt in deinem Browser und verschwindet, sobald du das Fenster schließt.
+NEXVILO selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser.
 
 ## Zählung der Seitenaufrufe
 

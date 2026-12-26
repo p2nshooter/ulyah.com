@@ -95,12 +95,6 @@ const terrace = () => `<svg class="ameise-szene" viewBox="0 0 640 440" preserveA
   </g>
 </svg>`;
 
-/** Spain, 2026 world champions — an ant carries a red-gold grain along the ribbon. */
-const champions = () => `<aside class="pfad-meister" role="note" aria-label="Spanien, Weltmeister 2026">
-  <p><strong>Spanien</strong> ist Fußball-Weltmeister <em>2026</em> <span class="pfad-meister__aside">· ein Gruß von den Wegen der Ameise</span></p>
-  <span class="pfad-meister__weg" aria-hidden="true"><svg viewBox="-18 -9 36 18" width="34" height="17" focusable="false" fill="#e9814f" stroke="#e9814f" stroke-width="1.4" stroke-linecap="round">${ant("url(#pfadSpanien)").replace('<g class="ameise-tier">', '<defs><linearGradient id="pfadSpanien" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c60b1e"/><stop offset=".3" stop-color="#c60b1e"/><stop offset=".3" stop-color="#ffc400"/><stop offset=".7" stop-color="#ffc400"/><stop offset=".7" stop-color="#c60b1e"/></linearGradient></defs><g class="ameise-tier">')}</svg></span>
-  <span class="pfad-meister__band" aria-hidden="true"></span>
-</aside>`;
 
 function layout(ctx, meta, body, kind = "") {
   const { site, categories, esc } = ctx;
@@ -111,7 +105,7 @@ ${ctx.head(meta)}
 </head>
 <body class="pfad pfad--${kind}">
 <a class="pfad-sprung" href="#main">Zum Inhalt springen</a>
-${champions()}
+<!--banner-berguna-->
 <header class="pfad-kopf">
   <div class="pfad-kopf__in">
     <a class="pfad-marke" href="/" aria-label="${esc(site.name)} – Startseite">

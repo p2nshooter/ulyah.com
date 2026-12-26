@@ -78,12 +78,6 @@ const divider = () => `<svg class="granada-divisor" viewBox="0 0 260 28" aria-hi
   <path class="granada-divisor__corona" d="M124 6l3-4 3 3 3-3 3 4"/>
 </svg>`;
 
-/** España, campeona del mundo 2026 — a pomegranate of Granada with a red-gold sash. */
-const champions = () => `<aside class="granada-campeona" role="note" aria-label="España, campeona del mundo 2026">
-  ${pomegranate("granada-campeona__fruto", "grCampeona")}
-  <p>¡Felicidades, <em>España</em>! Campeona del mundo <strong>2026</strong></p>
-  <span class="granada-campeona__faja" aria-hidden="true"></span>
-</aside>`;
 
 const sectionHead = (id, ante, title, extra = "") => `<header class="granada-encabezado ${extra}" data-revelar>
   <p class="granada-encabezado__ante"><span>${ante}</span></p>
@@ -102,7 +96,7 @@ ${ctx.head(meta)}
 <body class="granada granada--${kind}">
 <a class="granada-salto" href="#contenido">Saltar al contenido</a>
 <div class="granada-lectura" aria-hidden="true"><span><i></i></span></div>
-${champions()}
+<!--banner-berguna-->
 <header class="granada-cabecera">
   <div class="granada-cabecera__dentro">
     <a class="granada-marca" href="/" aria-label="${esc(site.name)} — inicio">
