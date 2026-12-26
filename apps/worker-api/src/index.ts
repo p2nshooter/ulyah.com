@@ -21,6 +21,7 @@ import { orchestraMaintenance } from "./lib/orchestra.js";
 import { contentBotTick } from "./lib/content-bot.js";
 import { gpuCheckTick } from "./lib/gpu-check.js";
 import { d1Off, isD1Off } from "./lib/d1-off.js";
+import { bacaCuplikan } from "./lib/cuplikan.js";
 
 export { KeyPoolCoordinator } from "./durable-objects/KeyPoolCoordinator.js";
 
@@ -162,9 +163,14 @@ app.get("/keypool/connect", async (c) => {
 });
 
 app.notFound((c) => c.json({ error: "Not found" }, 404));
-app.onError((err, c) => {
-  // A module that still reads D1 while ulyah-db is absent (R2 only): say so plainly, it is not a crash.
+app.onError(async (err, c) => {
+  // A module that still reads D1 while ulyah-db is absent (R2 only): serve the R2 snapshot of this answer when there is
+  // one (lib/cuplikan.ts), else say so plainly, it is not a crash.
   if (isD1Off(err)) {
+    if (c.req.method === "GET") {
+      const isi = await bacaCuplikan(c.env, c.req.url).catch(() => null);
+      if (isi) return c.body(isi, 200, { "Content-Type": "application/json; charset=utf-8", "X-Cuplikan": "r2", "Cache-Control": "public, max-age=300" });
+    }
     return c.json({ error: "Modul ini sedang dipindahkan ke penyimpanan baru.", code: "d1_off" }, 503);
   }
   console.error(err);

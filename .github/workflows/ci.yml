@@ -344,6 +344,10 @@ jobs:
       - name: Check the admin portal of every site (demo logins, scopes, promotions)
         run: npx tsx scripts/check-admin-portal.ts
 
+      # Modul D1 dilayani dari cuplikan R2 (src/lib/cuplikan.ts): pastikan rute-rutenya bisa dijalankan dari migrasi + seed.
+      - name: Check the D1-module API snapshot builds from the seeds
+        run: npx tsx apps/worker-api/scripts/api-cuplikan.ts --cek
+
       - name: Typecheck worker-api
         run: pnpm --filter @ulyah/worker-api typecheck
 

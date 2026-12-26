@@ -1555,6 +1555,12 @@ jobs:
         env:
           R2_BUCKET: ulyah-media
 
+      - name: Cuplikan jawaban API modul D1 (hadits, kisah, kitab, pesantren, amalan → R2)
+        continue-on-error: true
+        run: npx tsx apps/worker-api/scripts/api-cuplikan.ts
+        env:
+          R2_BUCKET: ulyah-media
+
       # Each site's admin portal needs an API host of its OWN site (docs/ADSENSE-BLUEPRINT.md
       # §18): the admin session cookie is SameSite=Strict, so a browser on 1fr.fr never
       # sends it to api.ulyah.com and the login there could not hold. Same Worker, four
