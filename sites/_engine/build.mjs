@@ -22,7 +22,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { countWords, esc, parseFrontmatter, renderMarkdown, slugify } from "./lib/markdown.mjs";
 import { adsenseFor, adsTxt, loaderTag, metaTag } from "./adsense.mjs";
 import { translateHtml, translateJson, translateScript, translator } from "./lib/i18n.mjs";
-import { pasangBanner } from "./banner-darurat.mjs";
+import { pasangBanner } from "./banner-situs.mjs";
 import { illustration } from "./illustrate.mjs";
 import { ecoBand, withEcoBand } from "./lib/eco.mjs";
 
