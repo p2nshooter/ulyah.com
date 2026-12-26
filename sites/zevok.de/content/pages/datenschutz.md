@@ -42,7 +42,7 @@ Du kannst eine erteilte Einwilligung jederzeit mit Wirkung für die Zukunft wide
 
 ## Speicherung im Browser
 
-Zur Fußball-Weltmeisterschaft 2026 zeigt ZEVOK einmal je Besuch eine kurze Animation mit Seifenblasen. Damit sie dich nicht bei jedem Seitenwechsel erneut begleitet, merkt sich dein Browser im Sitzungsspeicher, dass sie schon zu sehen war. Diese Angabe verlässt dein Gerät nicht, enthält nichts über dich und verschwindet, sobald du den Browser schließt. Sie ist für die gewünschte Darstellung technisch erforderlich (§ 25 Abs. 2 TDDDG).
+ZEVOK selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser. Unsere Rechner und Planer können deine Eingaben lokal in deinem Browser speichern, damit du sie nicht neu eintippen musst; diese Angaben verlassen dein Gerät nicht.
 
 ## Verschlüsselte Verbindung
 

@@ -12,7 +12,7 @@ Cookies sind kleine Textdateien, die eine Website in deinem Browser ablegt. Ähn
 
 ## Technisch notwendige Speicherung
 
-VELNIXO selbst setzt keine Cookies, die dich wiedererkennen. Im Sitzungsspeicher deines Browsers merken wir uns lediglich, ob die kurze Feier-Animation zum spanischen WM-Titel 2026 bereits gezeigt wurde und ob du das Menü auf dem Smartphone geöffnet hast. Diese Angaben verlassen deinen Browser nicht und verschwinden, sobald du das Fenster schließt.
+VELNIXO selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser.
 
 ## Anonyme Zählung von Seitenaufrufen
 

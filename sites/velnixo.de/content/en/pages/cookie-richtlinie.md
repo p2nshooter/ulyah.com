@@ -11,7 +11,7 @@ Cookies are small text files that a website stores in your browser. Similar tech
 
 ## Technically necessary storage
 
-VELNIXO itself does not set any cookies that recognize you. In your browser's session memory, we only remember whether the short celebration animation for Spain's 2026 World Cup title has already been shown and whether you have opened the menu on your smartphone. This information does not leave your browser and disappears as soon as you close the window.
+VELNIXO sets no cookies of its own to recognise you and keeps nothing about you in your browser for that.
 
 ## Anonymous counting of page views
 

@@ -13,14 +13,13 @@ Cookies are small text files that a website stores on your device via your brows
 
 | What | Who | For what | How long |
 |---|---|---|---|
-| Entry in the session memory | ZEVOK | remembers that the short World Cup animation has already been shown | until you close the browser |
 | Your choices in the consent message | Consent message | so that you are not asked again every time you view the page | limited time, then we'll ask again |
 | Advertising Cookies and Identifiers | Google and third parties | Serve ads, limit, measure, detect fraud, personalize with consent | from the session to several months |
 | Visitor counting | Publisher of ZEVOK | Count views per page and day | does not save anything to your device |
 
 ## What ZEVOK itself stores
 
-ZEVOK does not set its own cookies to recognize you. For the 2026 FIFA World Cup, soap bubbles will rise over the page for a few seconds once per visit. To prevent this from happening again every time you change pages, your browser stores the entry “zevok-wm26” in the session memory. It only contains the value “1”, does not leave your device and disappears as soon as you close the browser. This entry is technically necessary for the presentation (Section 25 Para. 2 TDDDG) and therefore does not require consent.
+ZEVOK sets no cookies of its own to recognise you and keeps nothing about you in your browser for that. Our calculators and planners may keep what you enter in your browser so you do not have to type it again; it never leaves your device.
 
 Our visitor counting does not require any storage on your device. It only transmits the website abbreviation and the path to the page accessed. How it works in detail can be found in the [data protection declaration](/datenschutz/).
 
@@ -52,7 +51,7 @@ You can change your decision at any time. To do this, use the link to the privac
 
 In your browser settings you can view and delete stored cookies, generally block third-party cookies or set cookies to be deleted when you close the browser. A private window forgets cookies and session storage as soon as you close it. How to do this with your browser is explained in its help.
 
-The ZEVOK guides remain completely readable even without cookies, as do the cleaning plans and stain overviews. If you block the session memory, you will only see the soap bubbles a little more often.
+ZEVOK sets no cookies of its own to recognise you and keeps nothing about you in your browser for that. Our calculators and planners may keep what you enter in your browser so you do not have to type it again; it never leaves your device.
 
 ## Questions
 

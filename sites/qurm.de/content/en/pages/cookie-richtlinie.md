@@ -11,7 +11,7 @@ Cookies are small text files that a website stores in the browser. Similar techn
 
 ## Technically necessary storage
 
-QURM itself does not set cookies to recognize you. We only store in your browser's session memory whether the short pennant animation for the 2026 World Cup has already been shown, so that it does not appear again every time the page is accessed. This information does not leave your browser and is deleted as soon as you close the tab or window. Our visitor counting works without cookies and without identification.
+QURM sets no cookies of its own to recognise you and keeps nothing about you in your browser for that. Our page view counting works without cookies and without identifiers.
 
 ## Advertising cookies from Google AdSense
 

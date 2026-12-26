@@ -17,14 +17,6 @@ const ICONS = {
 const icon = (name, cls = "") =>
   `<svg class="${cls}" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">${ICONS[name] || ICONS.talla}</svg>`;
 
-/** España, campeona del mundo 2026 — a cut ruby set in gold on a felt band. */
-const champions = () => `<aside class="lapida-campeona" role="note" aria-label="España, campeona del mundo 2026">
-  <svg class="lapida-campeona__gema" viewBox="0 0 40 34" width="26" height="22" aria-hidden="true" focusable="false">
-    <path d="M4 12l7-9h18l7 9-16 20z" fill="#c60b1e"/><path d="M4 12h32M11 3l5 9 4-9 4 9 5-9M16 12l4 20 4-20" fill="none" stroke="#ffc400" stroke-width="1.4" stroke-linejoin="round"/>
-  </svg>
-  <p><em>España</em> campeona del mundo <strong>2026</strong></p>
-  <span class="lapida-campeona__brillo" aria-hidden="true"></span>
-</aside>`;
 
 function layout(ctx, meta, body, kind = "") {
   const { site, categories, esc } = ctx;
@@ -37,7 +29,7 @@ ${ctx.head(meta)}
 <body class="lapida lapida--${kind}">
 <a class="lapida-salto" href="#principal">Ir al contenido</a>
 <div class="lapida-progreso" aria-hidden="true"><span><i></i></span></div>
-${champions()}
+<!--banner-berguna-->
 <header class="lapida-cabecera">
   <div class="lapida-cabecera__dentro">
     <a class="lapida-marca" href="/" aria-label="${esc(site.name)} — portada">

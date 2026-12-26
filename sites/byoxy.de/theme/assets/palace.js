@@ -60,48 +60,4 @@
       steig.observe(el);
     });
   }
-
-  // Spanien, Weltmeister 2026: once per visit, red and gold petals drift
-  // down from the terraces, tumbling as they fall.
-  try {
-    if (sessionStorage.getItem("byoxy-wm26")) return;
-    sessionStorage.setItem("byoxy-wm26", "1");
-  } catch (e) { /* storage blocked: show it anyway */ }
-  var cv = document.createElement("canvas");
-  cv.setAttribute("aria-hidden", "true");
-  cv.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90";
-  document.body.appendChild(cv);
-  var g = cv.getContext("2d");
-  if (!g) { cv.remove(); return; }
-  var k = Math.min(2, window.devicePixelRatio || 1);
-  var W = (cv.width = innerWidth * k), H = (cv.height = innerHeight * k);
-  var farben = ["#c60b1e", "#ffc400", "#7cc576", "#c60b1e", "#ffc400", "#f0d899"];
-  var spaene = [];
-  for (var i = 0; i < 64; i++) {
-    spaene.push({
-      x: Math.random() * W, y: -Math.random() * H * 0.5 - 20 * k,
-      r: (6 + Math.random() * 7) * k, vy: (1.4 + Math.random() * 2) * k,
-      dreh: Math.random() * Math.PI * 2, drehV: 0.05 + Math.random() * 0.08,
-      wind: Math.random() * Math.PI * 2, c: farben[i % farben.length],
-    });
-  }
-  var t0 = performance.now();
-  (function bild(t) {
-    var alter = t - t0;
-    g.clearRect(0, 0, W, H);
-    g.globalAlpha = alter > 2300 ? Math.max(0, 1 - (alter - 2300) / 700) : 1;
-    spaene.forEach(function (s) {
-      s.wind += 0.03; s.dreh += s.drehV;
-      s.y += s.vy; s.x += Math.sin(s.wind) * 1.3 * k;
-      g.save();
-      g.translate(s.x, s.y);
-      g.rotate(s.dreh);
-      g.fillStyle = s.c;
-      g.beginPath();
-      g.ellipse(0, 0, s.r, s.r * 0.5, 0, 0, Math.PI * 2);
-      g.fill();
-      g.restore();
-    });
-    if (alter < 3000) requestAnimationFrame(bild); else cv.remove();
-  })(t0);
 })();

@@ -16,17 +16,6 @@ const ICONS = {
 const icon = (name, cls = "") =>
   `<svg class="${cls}" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">${ICONS[name] || ICONS.rayo}</svg>`;
 
-/** España, campeona del mundo 2026 — an electricity meter whose wheels roll
- * up to 2026, a red-gold pylon flag and a ball running along the wire. */
-const champions = () => `<aside class="ambar-contador" role="note" aria-label="España, campeona del mundo 2026">
-  <div class="ambar-contador__dentro">
-    <span class="ambar-contador__torre" aria-hidden="true"><i class="ambar-contador__bandera"></i></span>
-    <span class="ambar-contador__lcd" aria-hidden="true"><span class="ambar-contador__cifras"></span><small>kWh de gloria</small></span>
-    <p class="ambar-contador__texto"><strong>España</strong>, campeona del mundo 2026</p>
-    <span class="ambar-contador__cable" aria-hidden="true"><span class="ambar-contador__balon">⚽</span></span>
-    <span class="ambar-contador__copa" aria-hidden="true">🏆</span>
-  </div>
-</aside>`;
 
 function layout(ctx, meta, body, kind = "") {
   const { site, categories, esc } = ctx;
@@ -37,7 +26,7 @@ ${ctx.head(meta)}
 </head>
 <body class="kilo kilo--${kind}">
 <a class="kilo-salto" href="#contenido">Saltar al contenido</a>
-${champions()}
+<!--banner-berguna-->
 <header class="kilo-cabecera">
   <div class="kilo-cabecera__sol" aria-hidden="true"></div>
   <div class="kilo-cabecera__dentro">

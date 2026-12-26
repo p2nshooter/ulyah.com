@@ -61,42 +61,4 @@
       rise.observe(el);
     });
   }
-
-  // España, campeona del mundo 2026: once per visit, copper and gold sparks
-  // fly up from the hearth, the way they leave a forge. Never clickable,
-  // gone in under three seconds.
-  try {
-    if (sessionStorage.getItem("qkb-copa26")) return;
-    sessionStorage.setItem("qkb-copa26", "1");
-  } catch (e) { /* storage blocked */ }
-  var cv = document.createElement("canvas");
-  cv.setAttribute("aria-hidden", "true");
-  cv.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90";
-  document.body.appendChild(cv);
-  var g = cv.getContext("2d");
-  var k = Math.min(2, devicePixelRatio || 1);
-  var W = (cv.width = innerWidth * k), H = (cv.height = innerHeight * k);
-  var tones = ["#c60b1e", "#ffc400", "#e39b5c", "#ffcf94", "#b8642f"];
-  var sparks = [];
-  for (var i = 0; i < 120; i++) {
-    sparks.push({
-      x: W * (0.2 + Math.random() * 0.6), y: H + Math.random() * 40 * k,
-      vx: (Math.random() - 0.5) * 6 * k, vy: -(7 + Math.random() * 9) * k,
-      w: (3 + Math.random() * 5) * k, h: (6 + Math.random() * 8) * k,
-      a: Math.random() * Math.PI, va: (Math.random() - 0.5) * 0.3, c: tones[i % tones.length],
-    });
-  }
-  var t0 = performance.now();
-  (function draw(t) {
-    var age = t - t0;
-    g.clearRect(0, 0, W, H);
-    g.globalAlpha = age > 2100 ? Math.max(0, 1 - (age - 2100) / 700) : 1;
-    sparks.forEach(function (s) {
-      s.vy += 0.22 * k; s.x += s.vx; s.y += s.vy; s.a += s.va;
-      g.save(); g.translate(s.x, s.y); g.rotate(s.a);
-      g.fillStyle = s.c; g.fillRect(-s.w / 2, -s.h / 2, s.w, s.h);
-      g.restore();
-    });
-    if (age < 2800) requestAnimationFrame(draw); else cv.remove();
-  })(t0);
 })();

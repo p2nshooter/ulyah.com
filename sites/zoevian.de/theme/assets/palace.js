@@ -72,23 +72,4 @@
     }, { rootMargin: "-20% 0px -70% 0px" });
     Object.keys(map).forEach(function (id) { var h = document.getElementById(id); if (h) spy.observe(h); });
   }
-
-  var shown = false;
-  try { shown = sessionStorage.getItem("zoevian-feier") === "1"; } catch (e) { shown = true; }
-  if (!still && !shown) {
-    try { sessionStorage.setItem("zoevian-feier", "1"); } catch (e) {}
-    var box = document.createElement("div");
-    box.className = "zedern-feier";
-    box.setAttribute("aria-hidden", "true");
-    for (var i = 0; i < 24; i++) {
-      var f = document.createElement("i");
-      f.style.left = Math.round(Math.random() * 100) + "vw";
-      f.style.setProperty("--x", Math.round(Math.random() * 90 - 45) + "px");
-      f.style.setProperty("--d", (Math.random() * 0.9).toFixed(2) + "s");
-      f.style.setProperty("--t", (2.4 + Math.random() * 1.4).toFixed(2) + "s");
-      box.appendChild(f);
-    }
-    document.body.appendChild(box);
-    setTimeout(function () { box.remove(); }, 4600);
-  }
 })();

@@ -11,7 +11,7 @@ Cookies are small text files that a website stores in the browser. Similar techn
 
 ## Technically necessary storage
 
-BYODD itself does not set cookies for recognition. We only save in your browser's session memory whether the short celebration animation for the 2026 World Cup has already been shown so that it doesn't bother you again every time you view the page. This information does not leave your browser.
+BYODD sets no cookies of its own to recognise you and keeps nothing about you in your browser for that. Our calculators and planners may keep what you enter in your browser so you do not have to type it again; it never leaves your device.
 
 ## Advertising cookies from Google AdSense
 

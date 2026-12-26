@@ -11,7 +11,7 @@ A cookie is a small text file that a website stores in your browser and reads ag
 
 ## What NEXVILO stores itself
 
-NEXVILO does not set any cookies that could be used to recognize you. In your browser's session memory, we only remember whether the little animation with red and gold grains of Spain's 2026 World Cup title has already run, so that it doesn't appear again on every page. This notice remains in your browser and disappears as soon as you close the window.
+NEXVILO sets no cookies of its own to recognise you and keeps nothing about you in your browser for that.
 
 ## Counting page views
 

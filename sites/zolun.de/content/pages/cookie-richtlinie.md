@@ -14,13 +14,12 @@ Cookies sind kleine Textdateien, die eine Website über deinen Browser auf deine
 
 ZOLUN setzt keine eigenen Cookies, um dich wiederzuerkennen. Unsere Zählung der Seitenaufrufe funktioniert vollständig ohne Cookies und ohne Kennungen. Wir merken uns weder, welche Reiseziele du dir angesehen hast, noch wann du wiederkommst.
 
-Eine einzige Angabe legt die Website im Sitzungsspeicher deines Browsers ab: ob die kurze Feier-Animation zur Fußball-Weltmeisterschaft 2026 im Kopf der Seite bereits gezeigt wurde. So erscheint sie nur einmal pro Besuch und nicht bei jedem Seitenwechsel. Die Angabe verlässt dein Gerät nicht und verschwindet, wenn du den Browser schließt. Sie ist für die gewünschte Darstellung technisch notwendig (§ 25 Abs. 2 TDDDG).
+ZOLUN selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser.
 
 ## Übersicht
 
 | Was | Von wem | Wofür | Wie lange |
 |---|---|---|---|
-| Hinweis auf die Feier-Animation im Sitzungsspeicher | ZOLUN | die Animation nur einmal pro Besuch zeigen | bis du den Browser schließt |
 | deine Auswahl in der Einwilligungsnachricht | Google | deine Entscheidung merken, damit du nicht bei jedem Aufruf neu gefragt wirst | begrenzte Zeit, danach wirst du erneut gefragt |
 | Cookies und Kennungen für Anzeigen | Google und Drittanbieter | Anzeigen ausliefern, messen und, nur mit Einwilligung, personalisieren | je nach Cookie von der Sitzung bis zu vielen Monaten |
 

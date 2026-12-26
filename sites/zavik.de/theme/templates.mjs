@@ -33,13 +33,6 @@ const augenmedaillon = (cls = "") => `<svg class="${cls}" viewBox="0 0 64 64" ar
   <path d="M6 40l15-2M6 45l15-4M58 40l-15-2M58 45l-15-4" stroke="#dfe3ea" stroke-width="1.2" stroke-linecap="round" opacity=".8"/>
 </svg>`;
 
-/** Spanien, Weltmeister 2026 — a ball of yarn in rojigualda rolls along the
- * banner and leaves a red-and-yellow thread behind. */
-const champions = () => `<aside class="thr-wm" role="note" aria-label="Spanien, Fußball-Weltmeister 2026">
-  <span class="thr-wm__faden" aria-hidden="true"></span>
-  <span class="thr-wm__knaeuel" aria-hidden="true"></span>
-  <p class="thr-wm__text"><span class="thr-wm__pokal" aria-hidden="true">🏆</span> <strong>Spanien</strong> ist Fußball-Weltmeister 2026 <span aria-hidden="true">⚽</span></p>
-</aside>`;
 
 function layout(ctx, meta, body, kind = "") {
   const { site, categories, esc } = ctx;
@@ -50,7 +43,7 @@ ${ctx.head(meta)}
 </head>
 <body class="thr thr--${kind}">
 <a class="thr-sprung" href="#inhalt">Zum Inhalt springen</a>
-${champions()}
+<!--banner-berguna-->
 <header class="thr-kopf">
   <div class="thr-kopf__innen">
     <a class="thr-marke" href="/" aria-label="${esc(site.name)} — Startseite">

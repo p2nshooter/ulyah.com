@@ -11,7 +11,7 @@ A cookie is a small text file that a website stores in the browser. The browser'
 
 ## What ZOEVIAN stores itself
 
-ZOEVIAN does not create any cookies that could be used to recognize you. We only note in your browser's session memory whether the little feather animation for Spain's 2026 World Cup title has already run before, so that it doesn't greet you again on every page. This notice remains in your browser and is deleted as soon as you close the window.
+ZOEVIAN sets no cookies of its own to recognise you and keeps nothing about you in your browser for that.
 
 ## Counting page views
 

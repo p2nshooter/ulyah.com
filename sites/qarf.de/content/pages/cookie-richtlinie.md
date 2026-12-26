@@ -12,7 +12,7 @@ Cookies sind kleine Textdateien, die eine Website im Browser speichert. Ähnlich
 
 ## Technisch notwendige Speicherung
 
-QARF selbst setzt keine Cookies zur Wiedererkennung. Wir speichern im Sitzungsspeicher deines Browsers lediglich, ob die kurze Feier-Animation zur Fußball-WM 2026 mit den roten und gelben Kaffeebohnen bereits gezeigt wurde, damit sie dich nicht bei jedem Seitenaufruf erneut stört. Diese Information verlässt deinen Browser nicht und wird gelöscht, sobald du das Browserfenster schließt.
+QARF selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser.
 
 Unsere Besucherzählung kommt ganz ohne Cookies aus. Sie übermittelt nur den Namen der Website und den aufgerufenen Pfad.
 

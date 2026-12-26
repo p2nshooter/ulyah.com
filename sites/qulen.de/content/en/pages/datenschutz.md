@@ -45,7 +45,7 @@ If you write us an email, we process your email address and the content of your 
 
 ## Storage in the browser
 
-Your browser will remember in the session memory whether the short celebration animation for the 2026 World Cup has already been shown. This information does not leave your device and is deleted when you close the browser. Furthermore, QULEN itself does not store anything on your device.
+QULEN sets no cookies of its own to recognise you and keeps nothing about you in your browser for that.
 
 ## Your rights
 

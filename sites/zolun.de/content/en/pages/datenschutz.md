@@ -37,7 +37,7 @@ You can revoke or change your consent at any time with future effect: via the li
 
 ## Storage in the browser
 
-Your browser will remember in the session memory whether the short celebration animation for the 2026 World Cup has already been shown in the top of the page. This information does not leave your device and is deleted when you close the browser.
+ZOLUN sets no cookies of its own to recognise you and keeps nothing about you in your browser for that.
 
 ## Encrypted connection
 

@@ -60,29 +60,6 @@ const nadel = `<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><ci
 /** A ship for the voyage-progress line of an article. */
 const schiffchen = `<svg viewBox="0 0 40 30" aria-hidden="true" focusable="false"><path d="M20 3v20" stroke="#0a2233" stroke-width="1.6"/><path d="M11 5.5h18l-2 13H13z" fill="#f3e6cc" stroke="#b88a3e" stroke-width="1.2"/><path d="M16 5.5v13M24 5.5v13" stroke="#e8735a" stroke-width="2"/><path d="M20 2.5l7 2.4-7 1.6z" fill="#e8735a"/><path d="M3 22h34c-2 4-6 6-15 6S5 26 3 22z" fill="#5a3b28"/><path d="M3 22h34" stroke="#e2c27a" stroke-width="1.2"/></svg>`;
 
-/** Spanien, Fußball-Weltmeister 2026 — dressed overall like a ship in
- * harbour: a line of red-yellow-red signal pennants flutters above, a brass
- * trophy catches the light, a ball rolls along its rope and back. */
-const flaggengala = () => `<aside class="tar-wm" role="note" aria-label="Spanien ist Fußball-Weltmeister 2026">
-  <div class="tar-wm__leine" aria-hidden="true">${Array.from({ length: 30 }, (_, i) => `<i style="--w:${i}"></i>`).join("")}</div>
-  <div class="tar-wm__innen">
-    <svg class="tar-wm__pokal" viewBox="0 0 40 48" aria-hidden="true" focusable="false">
-      <defs>
-        <linearGradient id="zlPokal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a87422"/><stop offset=".45" stop-color="#ffe08a"/><stop offset=".7" stop-color="#e9b543"/><stop offset="1" stop-color="#9c6a1d"/></linearGradient>
-        <clipPath id="zlPokalForm"><path d="M9 4h22v8c0 8-4 14-11 15C13 26 9 20 9 12zM17 27h6v7h-6zM12 34h16l2 6H10zM8 40h24v5H8z"/></clipPath>
-      </defs>
-      <path d="M9 7H4c0 7 3 11 7 12M31 7h5c0 7-3 11-7 12" fill="none" stroke="#e9b543" stroke-width="2.2" stroke-linecap="round"/>
-      <path d="M9 4h22v8c0 8-4 14-11 15C13 26 9 20 9 12zM17 27h6v7h-6zM12 34h16l2 6H10z" fill="url(#zlPokal)"/>
-      <path d="M8 40h24v5H8z" fill="#5a3b28"/>
-      <path d="M8 42h24" stroke="#c60b1e" stroke-width="1.6"/><path d="M8 43.6h24" stroke="#ffc400" stroke-width="1"/>
-      <g clip-path="url(#zlPokalForm)"><g transform="rotate(18 20 24)"><rect class="tar-wm__glanz" x="-14" y="-4" width="7" height="56" fill="#fffbe8" opacity=".85"/></g></g>
-      <path d="M20 9.5l1.5 3 3.3.5-2.4 2.3.6 3.3-3-1.6-3 1.6.6-3.3-2.4-2.3 3.3-.5z" fill="#fff6d6" opacity=".9"/>
-    </svg>
-    <span class="tar-wm__band" aria-hidden="true"></span>
-    <p class="tar-wm__text"><strong>Spanien</strong> ist Fußball-Weltmeister 2026</p>
-    <span class="tar-wm__bahn" aria-hidden="true"><span class="tar-wm__ball"><svg viewBox="0 0 20 20" focusable="false"><circle cx="10" cy="10" r="9" fill="#fffdf6" stroke="#0a2233" stroke-width="1.2"/><path d="M10 6.2l3.4 2.5-1.3 4h-4.2l-1.3-4z" fill="#0a2233"/><path d="M10 6.2V1.6M13.4 8.7l4.3-1.3M12.1 12.7l2.6 3.7M7.9 12.7l-2.6 3.7M6.6 8.7 2.3 7.4" stroke="#0a2233" stroke-width="1"/></svg></span></span>
-  </div>
-</aside>`;
 
 function layout(ctx, meta, body, kind = "", aktiv = meta.path) {
   const { site, categories, esc } = ctx;
@@ -97,7 +74,7 @@ ${ctx.head(meta)}
 <body class="tar tar--${kind}">
 <a class="tar-sprung" href="#inhalt">Zum Inhalt springen</a>
 <div class="tar-oben">
-${flaggengala()}
+<!--banner-berguna-->
 <header class="tar-deck">
   <div class="tar-deck__innen">
     <a class="tar-marke" href="/" aria-label="${esc(site.name)}, Startseite">

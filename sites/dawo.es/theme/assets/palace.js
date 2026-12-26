@@ -82,44 +82,4 @@
       rise.observe(el);
     });
   }
-
-  // España, campeona del mundo 2026: once per visit, a short rain of gold and
-  // red drops falls through the hall. It cannot be clicked and never covers
-  // anything for more than three seconds.
-  try {
-    if (sessionStorage.getItem("dawo-copa26")) return;
-    sessionStorage.setItem("dawo-copa26", "1");
-  } catch (e) { /* storage blocked: celebrate anyway */ }
-  var canvas = document.createElement("canvas");
-  canvas.setAttribute("aria-hidden", "true");
-  canvas.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:70";
-  document.body.appendChild(canvas);
-  var ctx = canvas.getContext("2d");
-  var dpr = Math.min(2, window.devicePixelRatio || 1);
-  var W = (canvas.width = innerWidth * dpr), H = (canvas.height = innerHeight * dpr);
-  var colors = ["#c60b1e", "#ffc400", "#e2bd63", "#6fe3e1", "#fff2c4"];
-  var drops = [];
-  for (var i = 0; i < 110; i++) {
-    drops.push({
-      x: Math.random() * W, y: -Math.random() * H * 0.6,
-      r: (3 + Math.random() * 5) * dpr, vy: (2.2 + Math.random() * 3.2) * dpr,
-      sway: Math.random() * Math.PI * 2, c: colors[i % colors.length],
-    });
-  }
-  var start = performance.now();
-  (function frame(t) {
-    var age = t - start;
-    ctx.clearRect(0, 0, W, H);
-    ctx.globalAlpha = age > 2200 ? Math.max(0, 1 - (age - 2200) / 700) : 1;
-    drops.forEach(function (d) {
-      d.y += d.vy; d.sway += 0.05; d.x += Math.sin(d.sway) * 0.8 * dpr;
-      // A drop of water: round below, pointed above.
-      ctx.beginPath();
-      ctx.moveTo(d.x, d.y - d.r * 1.8);
-      ctx.bezierCurveTo(d.x + d.r, d.y - d.r * 0.4, d.x + d.r, d.y + d.r, d.x, d.y + d.r);
-      ctx.bezierCurveTo(d.x - d.r, d.y + d.r, d.x - d.r, d.y - d.r * 0.4, d.x, d.y - d.r * 1.8);
-      ctx.fillStyle = d.c; ctx.fill();
-    });
-    if (age < 2900) requestAnimationFrame(frame); else canvas.remove();
-  })(start);
 })();

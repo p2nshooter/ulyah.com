@@ -71,23 +71,4 @@
     }, { rootMargin: "-20% 0px -70% 0px" });
     Object.keys(map).forEach(function (id) { var h = document.getElementById(id); if (h) spy.observe(h); });
   }
-
-  var shown = false;
-  try { shown = sessionStorage.getItem("velnixo-feier") === "1"; } catch (e) { shown = true; }
-  if (!still && !shown) {
-    try { sessionStorage.setItem("velnixo-feier", "1"); } catch (e) {}
-    var box = document.createElement("div");
-    box.className = "nabe-feier";
-    box.setAttribute("aria-hidden", "true");
-    for (var i = 0; i < 28; i++) {
-      var s = document.createElement("i");
-      s.style.left = Math.round(Math.random() * 100) + "vw";
-      s.style.setProperty("--x", Math.round(Math.random() * 120 - 60) + "px");
-      s.style.setProperty("--d", (Math.random() * 0.8).toFixed(2) + "s");
-      s.style.setProperty("--t", (1.8 + Math.random() * 1.2).toFixed(2) + "s");
-      box.appendChild(s);
-    }
-    document.body.appendChild(box);
-    setTimeout(function () { box.remove(); }, 3400);
-  }
 })();

@@ -13,13 +13,12 @@ Cookies are small text files that a website stores on your device via your brows
 
 ZOLUN does not set its own cookies to recognize you. Our page view count works completely without cookies and without identifiers. We don't remember which destinations you've visited or when you'll be back.
 
-The website stores a single piece of information in your browser's session memory: whether the short celebration animation for the 2026 World Cup has already been shown in the head of the page. This means it only appears once per visit and not every time you change pages. The information does not leave your device and disappears when you close the browser. It is technically necessary for the desired display (Section 25 Para. 2 TDDDG).
+ZOLUN sets no cookies of its own to recognise you and keeps nothing about you in your browser for that.
 
 ## Overview
 
 | What | From whom | For what | How long |
 |---|---|---|---|
-| Note on the celebration animation in the session memory | ZOLUN | only show the animation once per visit | until you close the browser |
 | your choices in the consent message | Google | Remember your decision so that you are not asked again every time you call up | limited time, after which you will be asked again |
 | Cookies and identifiers for ads | Google and third parties | Deliver, measure and, only with consent, personalize ads | depending on the cookie, from session to many months |
 

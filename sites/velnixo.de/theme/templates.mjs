@@ -34,19 +34,6 @@ const wheel = (cx, cy, r, n = 16, cls = "") => {
   </g>`;
 };
 
-/** Spain, 2026 world champions — a red-and-gold wheel rolling along a ribbon. */
-const champions = () => `<aside class="nabe-meister" role="note" aria-label="Spanien, Weltmeister 2026">
-  <span class="nabe-meister__rad" aria-hidden="true">
-    <svg viewBox="0 0 40 40" width="30" height="30" focusable="false">
-      <circle cx="20" cy="20" r="17" fill="none" stroke="#c60b1e" stroke-width="4"/>
-      <circle cx="20" cy="20" r="12" fill="none" stroke="#ffc400" stroke-width="2"/>
-      <g stroke="#ffc400" stroke-width="1.6">${Array.from({ length: 8 }, (_, i) => { const a = (i / 8) * Math.PI * 2; return `<path d="M20 20L${(20 + Math.cos(a) * 12).toFixed(1)} ${(20 + Math.sin(a) * 12).toFixed(1)}"/>`; }).join("")}</g>
-      <circle cx="20" cy="20" r="3" fill="#c60b1e"/>
-    </svg>
-  </span>
-  <p><strong>Spanien</strong> – Fußball-Weltmeister <em>2026</em> <span class="nabe-meister__aside">· Glückwunsch aus der Speichenwerkstatt</span></p>
-  <span class="nabe-meister__band" aria-hidden="true"></span>
-</aside>`;
 
 /**
  * The hero: two bronze wheels on a paved road that winds into patina hills,
@@ -89,7 +76,7 @@ ${ctx.head(meta)}
 <body class="nabe nabe--${kind}">
 <a class="nabe-skip" href="#main">Zum Inhalt springen</a>
 <div class="nabe-kette" aria-hidden="true"><span></span></div>
-${champions()}
+<!--banner-berguna-->
 <header class="nabe-kopf">
   <div class="nabe-kopf__in">
     <a class="nabe-marke" href="/" aria-label="${esc(site.name)} – Startseite">

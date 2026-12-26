@@ -80,25 +80,4 @@
     }, { rootMargin: "-20% 0px -70% 0px" });
     Object.keys(map).forEach(function (id) { var h = document.getElementById(id); if (h) spy.observe(h); });
   }
-
-  var shown = false;
-  try { shown = sessionStorage.getItem("xdaily-burst") === "1"; } catch (e) { shown = true; }
-  if (!still && !shown) {
-    try { sessionStorage.setItem("xdaily-burst", "1"); } catch (e) {}
-    var box = document.createElement("div");
-    box.className = "orbit-party";
-    box.setAttribute("aria-hidden", "true");
-    for (var i = 0; i < 30; i++) {
-      var s = document.createElement("i");
-      var angle = (i / 30) * Math.PI * 2 + Math.random() * 0.3;
-      var dist = 140 + Math.random() * 220;
-      s.style.setProperty("--x", Math.round(Math.cos(angle) * dist) + "px");
-      s.style.setProperty("--y", Math.round(Math.sin(angle) * dist) + "px");
-      s.style.setProperty("--d", (Math.random() * 0.3).toFixed(2) + "s");
-      s.style.setProperty("--t", (1.3 + Math.random() * 0.8).toFixed(2) + "s");
-      box.appendChild(s);
-    }
-    document.body.appendChild(box);
-    setTimeout(function () { box.remove(); }, 2800);
-  }
 })();

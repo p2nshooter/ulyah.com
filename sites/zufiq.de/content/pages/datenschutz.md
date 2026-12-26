@@ -46,7 +46,7 @@ Wenn du uns eine E-Mail schreibst, verarbeiten wir deine E-Mail-Adresse und den 
 
 ## Speicherung im Browser
 
-Ob die kurze Feier-Animation zur Fußball-Weltmeisterschaft 2026 schon gezeigt wurde, merkt sich dein Browser im Sitzungsspeicher. Diese Information verlässt dein Gerät nicht und wird beim Schließen des Browsers gelöscht.
+ZUFIQ selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser.
 
 ## Deine Rechte
 

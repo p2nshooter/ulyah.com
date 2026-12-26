@@ -77,11 +77,6 @@ const circuits = () => `<svg class="vane-szene" viewBox="0 0 520 520" aria-hidde
   ${armillary(250, 410, 30)}
 </svg>`;
 
-/** Spain, 2026 world champions — a red-gold comet crosses the ribbon. */
-const champions = () => `<aside class="orbit-champions" role="note" aria-label="Spain, 2026 world champions">
-  <p><strong>Spain</strong> are the <em>2026</em> World Cup champions <span class="orbit-champions__aside">· congratulations from the observatory</span></p>
-  <span class="orbit-champions__comet" aria-hidden="true"></span>
-</aside>`;
 
 function layout(ctx, meta, body, kind = "") {
   const { site, categories, esc } = ctx;
@@ -92,7 +87,7 @@ ${ctx.head(meta)}
 </head>
 <body class="orbit orbit--${kind}">
 <a class="orbit-skip" href="#main">Skip to content</a>
-${champions()}
+<!--banner-berguna-->
 <header class="orbit-head">
   <div class="orbit-head__in">
     <a class="orbit-brand" href="/" aria-label="${esc(site.name)} – home">

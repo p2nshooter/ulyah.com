@@ -12,7 +12,7 @@ Cookies sind kleine Textdateien, die eine Website in deinem Browser ablegt. Ähn
 
 ## Technisch notwendige Speicherung
 
-BYOY selbst setzt keine Cookies, die dich wiedererkennen. Wir speichern im Sitzungsspeicher deines Browsers lediglich, ob die kurze Feier-Animation mit Tomaten zur Fußball-Weltmeisterschaft 2026 bereits gezeigt wurde, damit sie dich nicht bei jedem Seitenaufruf erneut stört. Diese Information verlässt deinen Browser nicht und wird gelöscht, sobald du das Browserfenster schließt.
+BYOY selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser.
 
 ## Anonyme Zählung von Seitenaufrufen
 

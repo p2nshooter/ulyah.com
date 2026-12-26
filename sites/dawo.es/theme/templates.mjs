@@ -16,24 +16,7 @@ const ICONS = {
 const icon = (name, cls = "") =>
   `<svg class="${cls}" viewBox="0 0 44 44" width="44" height="44" aria-hidden="true" focusable="false">${ICONS[name] || ICONS.balon}</svg>`;
 
-const TROPHY = `<svg class="copa26__trofeo" viewBox="0 0 64 72" width="34" height="38" aria-hidden="true" focusable="false">
-  <defs><linearGradient id="oroDawo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2c4"/><stop offset=".45" stop-color="#e6bf5c"/><stop offset="1" stop-color="#a87a1f"/></linearGradient></defs>
-  <path d="M18 6h28v14c0 10-6 18-14 19-8-1-14-9-14-19z" fill="url(#oroDawo)"/>
-  <path d="M18 10H8c0 9 4 14 11 15M46 10h10c0 9-4 14-11 15" fill="none" stroke="url(#oroDawo)" stroke-width="4"/>
-  <path d="M28 39h8v11h-8z" fill="url(#oroDawo)"/><path d="M18 52h28l3 12H15z" fill="url(#oroDawo)"/>
-  <path d="M32 13l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="#fffbe9"/>
-</svg>`;
-const BALL = `<svg viewBox="0 0 40 40" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="18" fill="#fdfdfd" stroke="#0b2240" stroke-width="2"/><path d="M20 12l7 5-2.7 8h-8.6L13 17z" fill="#0b2240"/><path d="M20 12V3M27 17l8-3M24.3 25l5 7M15.7 25l-5 7M13 17l-8-3" stroke="#0b2240" stroke-width="1.6"/></svg>`;
 
-/** España, campeona del mundo 2026 — trophy, bouncing ball, red-gold ribbon. */
-const champions = () => `<div class="copa26" role="note" aria-label="España, campeona del mundo 2026">
-  <span class="copa26__cinta" aria-hidden="true"></span>
-  <div class="copa26__dentro">
-    ${TROPHY}
-    <p class="copa26__texto"><span>España, campeona del mundo</span> <b>2026</b></p>
-    <span class="copa26__carril" aria-hidden="true"><span class="copa26__x"><span class="copa26__y">${BALL}</span></span></span>
-  </div>
-</div>`;
 
 function layout(ctx, meta, body, bodyClass = "") {
   const { site, categories, esc } = ctx;
@@ -45,7 +28,7 @@ ${ctx.head(meta)}
 <body class="vidrio ${bodyClass}">
 <a class="salta" href="#contenido">Saltar al contenido</a>
 <div class="nivel-agua" aria-hidden="true"><span></span></div>
-${champions()}
+<!--banner-berguna-->
 <header class="cupula">
   <div class="cupula__agua" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="cupula__dentro">

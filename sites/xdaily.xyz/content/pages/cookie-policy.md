@@ -8,7 +8,7 @@ Cookies are small files that websites and third parties store in your browser. H
 
 ## What XDAILY itself stores
 
-XDAILY sets no cookies of its own, and our statistics work without them. The only thing our pages keep in your browser is a short note in session storage recording that the small burst of red and gold stars, our nod to Spain's 2026 World Cup title, has already been shown, so it does not repeat on every page. The note vanishes when you close the tab.
+XDAILY sets no cookies of its own to recognise you and keeps nothing about you in your browser for that. Our page view counting works without cookies and without identifiers.
 
 ## Third-party cookies
 

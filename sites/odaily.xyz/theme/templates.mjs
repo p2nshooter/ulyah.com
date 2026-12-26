@@ -105,12 +105,6 @@ const kitchen = () => `<svg class="ember-szene" viewBox="0 0 640 400" preserveAs
   </g>
 </svg>`;
 
-/** Spain, 2026 world champions — a red-gold flame on a striped table runner. */
-const champions = () => `<aside class="hearth-champions" role="note" aria-label="Spain, 2026 world champions">
-  <span class="hearth-champions__flame" aria-hidden="true"><svg viewBox="0 0 24 32" width="16" height="22" focusable="false"><path d="M12 31C4 29 2 22 5 15c2 4 4 5 5 5-1-7 2-14 8-19 0 8 6 11 6 19 0 7-5 11-12 11z" fill="#c60b1e"/><path d="M12 29c-4-1-5-5-3-9 1 2 2 3 3 3 0-4 2-7 4-9 0 5 3 6 3 10 0 3-3 5-7 5z" fill="#ffc400"/></svg></span>
-  <p><strong>Spain</strong> are the <em>2026</em> World Cup champions <span class="hearth-champions__aside">· a toast from our kitchen</span></p>
-  <span class="hearth-champions__runner" aria-hidden="true"></span>
-</aside>`;
 
 function layout(ctx, meta, body, kind = "") {
   const { site, categories, esc } = ctx;
@@ -121,7 +115,7 @@ ${ctx.head(meta)}
 </head>
 <body class="hearth hearth--${kind}">
 <a class="hearth-skip" href="#main">Skip to content</a>
-${champions()}
+<!--banner-berguna-->
 <header class="hearth-head">
   <div class="hearth-head__in">
     <a class="hearth-brand" href="/" aria-label="${esc(site.name)} – home">

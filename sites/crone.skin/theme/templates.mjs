@@ -20,19 +20,6 @@ const ICONS = {
 const icon = (name, cls = "") =>
   `<svg class="${cls}" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">${ICONS[name] || ICONS.lantern}</svg>`;
 
-/** Spain, 2026 world champions — a rose-gold medallion turning on a ribbon. */
-const champions = () => `<aside class="sheba-medal" role="note" aria-label="Spain, 2026 World Cup champions">
-  <span class="sheba-medal__coin" aria-hidden="true">
-    <svg viewBox="0 0 60 60" width="34" height="34" focusable="false">
-      <defs><linearGradient id="shebaGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0c2"/><stop offset=".5" stop-color="#e2b45a"/><stop offset="1" stop-color="#9c6a28"/></linearGradient></defs>
-      <circle cx="30" cy="30" r="27" fill="url(#shebaGold)" stroke="#c60b1e" stroke-width="3"/>
-      <path d="M21 17h18v8c0 7-4 12-9 13-5-1-9-6-9-13z" fill="#c60b1e"/><path d="M27 38h6v6h-6zM22 46h16v3H22z" fill="#c60b1e"/>
-      <path d="M21 20h-5c0 5 2 8 6 8M39 20h5c0 5-2 8-6 8" fill="none" stroke="#c60b1e" stroke-width="2"/>
-    </svg>
-  </span>
-  <p><strong>Spain</strong> — world champions <em>2026</em> <span class="sheba-medal__aside">· a toast from the hall of glass</span></p>
-  <span class="sheba-medal__ribbon" aria-hidden="true"></span>
-</aside>`;
 
 /** One slender arch of the hall, with a lantern swinging from its keystone. */
 const arch = (x, w, d) => `<g class="glass-arch">
@@ -81,7 +68,7 @@ ${ctx.head(meta)}
 <body class="sheba sheba--${kind}">
 <a class="sheba-skip" href="#main">Skip to content</a>
 <div class="sheba-thread" aria-hidden="true"><span></span></div>
-${champions()}
+<!--banner-berguna-->
 <header class="sheba-head">
   <div class="sheba-head__in">
     <a class="sheba-mark" href="/" aria-label="${esc(site.name)} — home">

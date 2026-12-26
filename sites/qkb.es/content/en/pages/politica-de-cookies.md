@@ -9,7 +9,7 @@ A cookie is a small file that a website saves on your browser to remember inform
 
 QKB does not install its own cookies to identify you. The visit statistics we use are calculated without cookies and on an aggregate basis, and the site works the same even if you block all cookies.
 
-We only save a technical flag in the browser's session storage so as not to repeat the celebration animation on each page. It is automatically deleted when you close the tab and contains no personal data.
+QKB sets no cookies of its own to recognise you and keeps nothing about you in your browser for that.
 
 ## Third party cookies: advertising
 

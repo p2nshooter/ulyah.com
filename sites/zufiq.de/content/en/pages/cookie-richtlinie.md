@@ -11,7 +11,7 @@ Cookies are small text files that a website stores on your device via your brows
 
 ## What ZUFIQ stores itself
 
-ZUFIQ does not set its own cookies to recognize you. Our page view count works entirely without cookies. In your browser's session memory, we only remember whether the short celebration animation for the 2026 World Cup has already been shown, so that it does not appear again every time you change pages. This information does not leave your device and disappears when you close the browser. It is technically necessary for the desired display (Section 25 Para. 2 TDDDG).
+ZUFIQ sets no cookies of its own to recognise you and keeps nothing about you in your browser for that. Our page view counting works without cookies and without identifiers.
 
 ## Google AdSense and third party cookies
 

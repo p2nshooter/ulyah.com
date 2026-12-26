@@ -12,7 +12,7 @@ Cookies sind kleine Textdateien, die eine Website über deinen Browser auf deine
 
 ## Was ZUFIQ selbst speichert
 
-ZUFIQ setzt keine eigenen Cookies, um dich wiederzuerkennen. Unsere Zählung der Seitenaufrufe funktioniert ganz ohne Cookies. Im Sitzungsspeicher deines Browsers merken wir uns lediglich, ob die kurze Feier-Animation zur Fußball-Weltmeisterschaft 2026 bereits gezeigt wurde, damit sie nicht bei jedem Seitenwechsel erneut erscheint. Diese Angabe verlässt dein Gerät nicht und verschwindet, wenn du den Browser schließt. Sie ist technisch notwendig für die gewünschte Darstellung (§ 25 Abs. 2 TDDDG).
+ZUFIQ selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser. Unsere Zählung der Seitenaufrufe funktioniert ohne Cookies und ohne Kennung.
 
 ## Cookies von Google AdSense und Drittanbietern
 

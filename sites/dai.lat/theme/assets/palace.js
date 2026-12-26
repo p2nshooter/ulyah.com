@@ -82,37 +82,4 @@
     }, { rootMargin: "-20% 0px -70% 0px" });
     Object.keys(refs).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
   }
-
-  var KEY = "dai-lat-wm26";
-  var shown = true;
-  try { shown = sessionStorage.getItem(KEY) === "1"; sessionStorage.setItem(KEY, "1"); } catch (e) { shown = true; }
-  if (shown || reduce) return;
-  var c = document.createElement("canvas");
-  c.className = "cedro-confeti";
-  c.setAttribute("aria-hidden", "true");
-  document.body.appendChild(c);
-  var x = c.getContext("2d");
-  var dpr = Math.min(2, window.devicePixelRatio || 1), W, H;
-  var size = function () { W = window.innerWidth; H = window.innerHeight; c.width = W * dpr; c.height = H * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0); };
-  size();
-  var tiles = [];
-  for (var i = 0; i < 70; i++) tiles.push({ x: Math.random() * W, y: -30 - Math.random() * H * 0.6, s: 8 + Math.random() * 7, vy: 2 + Math.random() * 2.5, vx: -0.6 + Math.random() * 1.2, a: Math.random() * 6.28, va: -0.06 + Math.random() * 0.12, red: i % 2 === 0 });
-  var tile = function (t) {
-    x.save(); x.translate(t.x, t.y); x.rotate(t.a);
-    x.fillStyle = t.red ? "#c60b1e" : "#ffc400";
-    x.fillRect(-t.s / 2, -t.s / 2, t.s, t.s);
-    x.fillStyle = t.red ? "#ffc400" : "#c60b1e";
-    x.beginPath(); x.moveTo(0, -t.s * 0.38); x.lineTo(t.s * 0.38, 0); x.lineTo(0, t.s * 0.38); x.lineTo(-t.s * 0.38, 0); x.closePath(); x.fill();
-    x.restore();
-  };
-  var st = performance.now();
-  var loop = function (now) {
-    var el = now - st;
-    x.clearRect(0, 0, W, H);
-    x.globalAlpha = el > 2200 ? Math.max(0, 1 - (el - 2200) / 800) : 1;
-    tiles.forEach(function (t) { t.x += t.vx; t.y += t.vy; t.a += t.va; tile(t); });
-    if (el < 3000) requestAnimationFrame(loop); else c.remove();
-  };
-  window.addEventListener("resize", size);
-  requestAnimationFrame(loop);
 })();

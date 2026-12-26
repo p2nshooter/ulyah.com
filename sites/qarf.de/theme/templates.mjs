@@ -42,14 +42,7 @@ const medaillon = (cls = "") => `<svg class="${cls}" viewBox="0 0 64 64" aria-hi
   <path d="M23 49.4h18" stroke="#6b7d4a" stroke-width="2" stroke-linecap="round"/>
 </svg>`;
 
-const pokal = `<svg class="krw-wm__pokal" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M7 3h10v5a5 5 0 0 1-10 0z" fill="#ffc400"/><path d="M7 5H4c0 3 1.4 4.6 3.4 5M17 5h3c0 3-1.4 4.6-3.4 5" fill="none" stroke="#ffc400" stroke-width="1.6"/><path d="M11 13h2v4h-2z" fill="#ffc400"/><path d="M8 21h8l-1-3H9z" fill="#c60b1e"/></svg>`;
 
-/** Spanien, Weltmeister 2026 — red and yellow coffee beans travel along the
- * banner like a caravan along the horizon; two beans flank the words. */
-const champions = () => `<aside class="krw-wm" role="note" aria-label="Spanien ist Fußball-Weltmeister 2026">
-  <p class="krw-wm__text"><span class="krw-wm__bohne" aria-hidden="true"></span>${pokal} <strong>Spanien</strong> ist Fußball-Weltmeister 2026 <span class="krw-wm__bohne krw-wm__bohne--gelb" aria-hidden="true"></span></p>
-  <span class="krw-wm__reihe" aria-hidden="true"></span>
-</aside>`;
 
 /** One tulip tea glass in the menu. */
 const glas = (href, label, extra = "") => `<a class="krw-glas${extra}" href="${href}"><span class="krw-glas__gefaess" aria-hidden="true"><span class="krw-glas__dampf"><i></i><i></i><i></i></span><span class="krw-glas__innen"><span class="krw-glas__tee"></span></span><svg class="krw-glas__umriss" viewBox="0 0 16 24" focusable="false"><path d="M1.4 1.2h13.2l-2.5 8.4c1.6 1.9 2.2 4 2.2 6.3 0 2.5-1 4.4-2.7 5.2H4.4c-1.7-.8-2.7-2.7-2.7-5.2 0-2.3.6-4.4 2.2-6.3z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M.6 23h14.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><span class="krw-glas__wort">${label}</span></a>`;
@@ -63,7 +56,7 @@ ${ctx.head(meta)}
 </head>
 <body class="krw krw--${kind}">
 <a class="krw-sprung" href="#inhalt">Zum Inhalt springen</a>
-${champions()}
+<!--banner-berguna-->
 <header class="krw-kopf">
   <div class="krw-kopf__innen">
     <a class="krw-marke" href="/" aria-label="${esc(site.name)} — Startseite">

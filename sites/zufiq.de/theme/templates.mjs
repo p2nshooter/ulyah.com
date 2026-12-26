@@ -59,36 +59,6 @@ const lotmarke = (cls = "") => `<svg class="${cls}" viewBox="0 0 64 64" aria-hid
   <path d="M27 7h10" stroke="#5b6534" stroke-width="2.4" stroke-linecap="round"/>
 </svg>`;
 
-/** Spanien, Weltmeister 2026 — a slow red-and-gold ribbon drifts through an
- * ink-black inscription band; the cup catches the light and a ball rolls
- * quietly along its groove in the stone. No scores, no names, no match. */
-const weltmeister = () => `<aside class="still-wm" role="note" aria-label="Spanien ist Fußball-Weltmeister 2026">
-  <div class="still-wm__innen">
-    <svg class="still-wm__pokal" viewBox="0 0 40 48" aria-hidden="true" focusable="false">
-      <defs>
-        <linearGradient id="zfPokalGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c4"/><stop offset=".45" stop-color="#e2b54a"/><stop offset="1" stop-color="#9b6f1c"/></linearGradient>
-        <clipPath id="zfPokalForm"><path d="M11 4h18v9c0 6-3.6 10.6-7 12v6h5l2 5H11l2-5h5v-6c-3.4-1.4-7-6-7-12z"/><path d="M9 42h22v4H9z"/></clipPath>
-      </defs>
-      <path d="M11 7H5c0 6 3 9 7 9.5M29 7h6c0 6-3 9-7 9.5" fill="none" stroke="url(#zfPokalGold)" stroke-width="2.4" stroke-linecap="round"/>
-      <path d="M11 4h18v9c0 6-3.6 10.6-7 12v6h5l2 5H11l2-5h5v-6c-3.4-1.4-7-6-7-12z" fill="url(#zfPokalGold)"/>
-      <path d="M9 42h22v4H9z" fill="#5b6534"/><path d="M9 42h22" stroke="#e2b54a" stroke-width="1.4"/>
-      <g clip-path="url(#zfPokalForm)"><path class="still-wm__glanz" d="M-4-2h6L-8 50h-6z" fill="#fffaf0" opacity=".85"/></g>
-      <path d="M20 9l1.3 2.7 3 .4-2.2 2 .6 3-2.7-1.5-2.7 1.5.6-3-2.2-2 3-.4z" fill="#fff6d8" opacity=".9"/>
-    </svg>
-    <p class="still-wm__text"><strong>Spanien</strong> ist Fußball-Weltmeister 2026</p>
-    <svg class="still-wm__band" viewBox="0 0 96 24" aria-hidden="true" focusable="false">
-      <defs><clipPath id="zfBandFenster"><rect x="0" y="0" width="96" height="24" rx="3"/></clipPath></defs>
-      <g clip-path="url(#zfBandFenster)">
-        <g class="still-wm__welle">
-          <path d="M-96 8c12-6 24-6 36 0s24 6 36 0 24-6 36 0 24 6 36 0 24-6 36 0 24 6 36 0" fill="none" stroke="#b0151e" stroke-width="4.2"/>
-          <path d="M-96 12.5c12-6 24-6 36 0s24 6 36 0 24-6 36 0 24 6 36 0 24-6 36 0 24 6 36 0" fill="none" stroke="#f1bf00" stroke-width="5"/>
-          <path d="M-96 17c12-6 24-6 36 0s24 6 36 0 24-6 36 0 24 6 36 0 24-6 36 0 24 6 36 0" fill="none" stroke="#b0151e" stroke-width="4.2"/>
-        </g>
-      </g>
-    </svg>
-    <span class="still-wm__bahn" aria-hidden="true"><span class="still-wm__lauf"><svg class="still-wm__ball" viewBox="0 0 20 20" focusable="false"><circle cx="10" cy="10" r="9" fill="#fbf8f0" stroke="#1d2129" stroke-width="1.2"/><path d="M10 6.2l3.4 2.5-1.3 4H7.9l-1.3-4z" fill="#1d2129"/><path d="M10 6.2V1.4M13.4 8.7l4.4-1.6M12.1 12.7l2.6 4.2M7.9 12.7l-2.6 4.2M6.6 8.7 2.2 7.1" stroke="#1d2129" stroke-width="1"/></svg></span></span>
-  </div>
-</aside>`;
 
 function layout(ctx, meta, body, opts = {}) {
   const { site, categories, esc } = ctx;
@@ -105,7 +75,7 @@ ${ctx.head(meta)}
 <body class="still still--${kind}">
 <script>document.documentElement.classList.add("js")</script>
 <a class="still-sprung" href="#inhalt">Zum Inhalt springen</a>
-${weltmeister()}
+<!--banner-berguna-->
 <header class="still-kopf">
   <div class="still-kopf__zeile">
     <a class="still-marke" href="/" aria-label="${esc(site.name)} — Startseite">

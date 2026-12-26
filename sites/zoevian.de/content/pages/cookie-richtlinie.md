@@ -12,7 +12,7 @@ Ein Cookie ist eine kleine Textdatei, die eine Website im Browser hinterlegt. Ä
 
 ## Was ZOEVIAN selbst speichert
 
-ZOEVIAN legt keine Cookies an, mit denen du wiedererkannt werden könntest. Im Sitzungsspeicher deines Browsers vermerken wir nur, ob die kleine Federn-Animation zum spanischen WM-Titel 2026 schon einmal gelaufen ist, damit sie dich nicht auf jeder Seite erneut begrüßt. Dieser Vermerk bleibt in deinem Browser und ist gelöscht, sobald du das Fenster schließt.
+ZOEVIAN selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser.
 
 ## Zählung der Seitenaufrufe
 

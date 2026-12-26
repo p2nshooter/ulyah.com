@@ -14,7 +14,7 @@ Cookies sind kleine Textdateien, die eine Website über deinen Browser auf deine
 
 QULEN setzt keine eigenen Cookies, um dich wiederzuerkennen. Unsere Zählung der Seitenaufrufe funktioniert ganz ohne Cookies und ohne Profile.
 
-Im Sitzungsspeicher deines Browsers legen wir nur einen einzigen Eintrag ab: einen Merker, ob die kurze Feier-Animation zur Fußball-Weltmeisterschaft 2026 schon gezeigt wurde. So erscheint sie nicht bei jedem Seitenwechsel neu. Dieser Eintrag enthält keine Angaben über dich, verlässt dein Gerät nicht und verschwindet, sobald du den Browser schließt. Er ist für die gewünschte Darstellung der Seite technisch notwendig (§ 25 Abs. 2 TDDDG).
+QULEN selbst setzt keine Cookies, um dich wiederzuerkennen, und speichert dafür auch nichts in deinem Browser.
 
 ## Cookies von Google AdSense und Drittanbietern
 
