@@ -469,11 +469,8 @@ body {
   width: clamp(62px, 17vw, 88px);
   height: clamp(46px, 12vw, 54px);
 }
-/* The Spain 2026 festoon as one small medallion — trophy, ball and chip in a
-   single gilded pill instead of three loose pieces. */
-.hdr-ornaments .wc26-header {
-  margin-left: 0;
-  translate: 0 0;
+/* The tenant ornament sits in one small gilded pill. */
+.hdr-ornaments .orn {
   align-items: center;
   gap: 4px;
   padding: 4px 9px 4px 7px;
