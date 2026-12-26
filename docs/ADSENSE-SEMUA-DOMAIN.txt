@@ -1,12 +1,12 @@
 =====================================================================
- KODE ADSENSE SEMUA DOMAIN — data per 2026-12-07
+ KODE ADSENSE SEMUA DOMAIN — data per 2026-12-25
 =====================================================================
 
  Perintah pemilik, 7 Des 2026: „Tolong Gunakan Code ini aja … cukup 1 kode adsense aja di setiap
  domain yg tercantum … Sisa domain yg lain yg tidak di cantumkan kode adsense nya di bersihkan total
  untuk nunggu di berikan kode baru“.
 
- Domain beriklan : 15 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
+ Domain beriklan : 14 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
  Domain bersih   : 28 (tanpa cuplikan, tanpa tag meta, tanpa ads.txt)
 
 ---------------------------------------------------------------------
@@ -46,7 +46,7 @@
    tilawa.de       ← ulyah.com · apps/web (tenant tilawa) · src/lib/ad-config.ts
    ulyah.com       ← ulyah.com · apps/web (tenant ulyah) · src/lib/ad-config.ts
 
-[luaja.com, xdaily.xyz, odaily.xyz]
+[xdaily.xyz, odaily.xyz]
 
  Ads.txt :
  google.com, pub-4906992051458194, DIRECT, f08c47fec0942fa0
@@ -58,9 +58,8 @@
  Tag meta :
  <meta name="google-adsense-account" content="ca-pub-4906992051458194">
 
-   luaja.com       ← ulyah.com · luaja/src/lib/adsense.ts (membaca adsense-stack.json)
-   xdaily.xyz      ← ulyah.com
-   odaily.xyz      ← ulyah.com
+   xdaily.xyz      ← ulyah.com · sites/xdaily.xyz (site.json + ADSENSE.txt)
+   odaily.xyz      ← ulyah.com · sites/odaily.xyz (site.json + ADSENSE.txt)
 
 [velnixo.de, byoy.de]
 
@@ -91,7 +90,7 @@
 
    yapida.sch.id   ← alhuda · adsense-stack.json (salinan)
    xaa.es          ← xaa · src/lib/site.ts + public/ads.txt
-   axto.io         ← ulyah.com
+   axto.io         ← axto · ops/statis/adsense.mjs
 
 ---------------------------------------------------------------------
  B. DOMAIN YANG ADSENSE-NYA DIBERSIHKAN (menunggu kode baru dari pemilik)

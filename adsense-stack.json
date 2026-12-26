@@ -1,5 +1,6 @@
 {
   "_comment": [
+    "25 Dec 2026 (owner): luaja.com has its own repository (p2nshooter/luaja.com) — its code, workflows and AdSense entry are removed from this one; older notes below stay as history.",
     "26 Dec 2026 (owner): zevok.de on ca-pub-6701063918838796; byoy.de and velnixo.de on ca-pub-9666205248809954 (one loader, one meta tag, one ads.txt line each).",
     "25 Dec 2026 (owner): 'Tolong input kode adsense luaja.com, xdaily.xyz dan odaily.xyz' with google.com, pub-4906992051458194, DIRECT, f08c47fec0942fa0 — xdaily.xyz and odaily.xyz join luaja.com on ca-pub-4906992051458194 (one loader, one meta tag, one ads.txt line each).",
     "23 Dec 2026 (owner): 'google.com, pub-6560360898389273, DIRECT, f08c47fec0942fa0' and 'Klo ada kode AdSense lain di hapus aja' — ulyah.com, tilawa.de and dawa.im move to ca-pub-6560360898389273 (one loader, one meta tag, one ads.txt line), joining 1fr.fr and xad.es. Every other domain is unchanged.",
@@ -21,7 +22,7 @@
     "14 Nov 2026 (owner): 'Masukin kode adsense ini juga di semua website google.com, pub-6701063918838796, DIRECT, f08c47fec0942fa0' — ca-pub-6701063918838796 joins as stacked account 22 (own meta tag + ads.txt line on every domain, loader unchanged). Same day: yapida.sch.id (Yayasan Al-Huda Yapida, folder yapida/, Worker yapida-sch-id) joins the list — owner: 'kode adsense make yg tumpuk yg sudah ada'; its primary is the first stacked account that is no other domain's primary (ca-pub-8212039662308316, the 17th), and the owner can move it by changing that one line.",
     "14 Nov 2026 (owner): 'Gunakan website luaja.com … untuk pendaftaran adsense' — luaja.com (LUAJA, folder luaja/, Worker luaja-com) joins the list with ca-pub-6701063918838796 as its primary (the account the owner named that day, primary of no other domain); every stacked account keeps its own meta tag and ads.txt line."
   ],
-  "since": "2026-12-07",
+  "since": "2026-12-25",
   "loaders": "primary",
   "stack": [],
   "keep": [],
@@ -30,7 +31,6 @@
     "dawa.im": "ca-pub-6560360898389273",
     "1fr.fr": "ca-pub-6560360898389273",
     "xad.es": "ca-pub-6560360898389273",
-    "luaja.com": "ca-pub-4906992051458194",
     "xdaily.xyz": "ca-pub-4906992051458194",
     "odaily.xyz": "ca-pub-4906992051458194",
     "velnixo.de": "ca-pub-9666205248809954",
