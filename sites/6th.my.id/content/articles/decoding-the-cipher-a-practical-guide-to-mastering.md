@@ -3,6 +3,8 @@ title: "Decoding the Cipher: A Practical Guide to Mastering Kepatihan Notation"
 description: "Learn to navigate the numerical system of Kepatihan notation to read, interpret, and perform traditional Indonesian compositions with precision and soul."
 category: learning-to-play
 date: 2026-12-25
+image: /img/decoding-the-cipher-a-practical-guide-to-mastering.webp
+imageAlt: "Decoding the Cipher: A Practical Guide to Mastering Kepatihan Notation"
 ---
 To the uninitiated, a musical score often resembles a complex web of five horizontal lines, where black dots dance in precise mathematical relationships to define pitch and duration. This Western staff notation is designed for a world of tempered scales and fixed frequencies. However, when you encounter the notation used for Javanese gamelan, you will find something fundamentally different: a system of numbers. This is the Kepatihan notation, a cipher that strips away the visual density of the staff to reveal the skeletal essence of the melody.
 
