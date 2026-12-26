@@ -374,7 +374,7 @@ async function satuArtikel(s, a) {
   const sumber = [...hit.entries()].sort((p, r) => r[1] - p[1]).slice(0, 3).map(([src]) => src);
   let slug = slugify(rencana.title);
   const ada = new Set(s.artikel.map((x) => x.slug));
-  for (let i = 2; ada.has(slug); i += 1) slug = `${slugify(rencana.title)}-${i}`;
+  if (ada.has(slug)) throw new Error(`judul sudah ada: ${rencana.title}`); // jangan terbitkan kembaran ber-akhiran -2
   const md = `---\ntitle: ${q(rencana.title)}\ndescription: ${q(rencana.description ?? "")}\ncategory: ${kat}\ndate: ${hariIni()}\n${sumber.length ? `bacaan:\n${sumber.map((x) => `  - ${x}`).join("\n")}\n` : ""}---\n${body.trim()}\n`;
   return { slug, md, kata: n, judul: rencana.title, deskripsi: rencana.description ?? "", body: body.trim() };
 }
@@ -592,6 +592,8 @@ async function artikelHarian(s, a, af, uji = false, ulang = null) {
     const lantai = s.site.lang === "de" ? 0.78 : 0.9;
     if (kata(asli.body) < nEn * lantai) throw new Error(`terjemahan ${s.site.lang} terlalu pendek (${kata(asli.body)}/${nEn} kata)`);
   }
+  // judul AKHIR (bahasa situs) juga harus baru; dulu hanya judul rencana yang dicek, lalu kembarannya terbit ber-akhiran -2
+  if (s.artikel.some((x) => x.slug !== ulang?.x.slug && norm(x.data.title) === norm(asli.title))) throw new Error(`judul sudah ada: ${asli.title}`);
   const sumberHit = new Map();
   for (const x of s.artikel) for (const src of tautan(x.data)) sumberHit.set(src, (sumberHit.get(src) ?? 0) + (x.data.category === kat ? 10 : 1));
   // tulis ulang: tautan milik artikel itu sendiri dipertahankan (naskah barunya juga tidak membacanya → tetap "bacaan")
@@ -601,7 +603,7 @@ async function artikelHarian(s, a, af, uji = false, ulang = null) {
   const lanjutan = teman.length ? `\n\n**${LANJUT[s.site.lang] ?? "Keep reading"}:** ${teman.map((x) => `[${x.data.title}](${s.site.paths?.article ?? "/"}${x.slug}/)`).join(" · ")}` : "";
   const ada = new Set(s.artikel.map((x) => x.slug));
   let slug = slugify(asli.title);
-  for (let i = 2; !ulang && ada.has(slug); i += 1) slug = `${slugify(asli.title)}-${i}`;
+  if (!ulang && ada.has(slug)) throw new Error(`judul sudah ada: ${asli.title}`);
   if (ulang) slug = ulang.x.slug; // alamat tetap: artikel ditulis ulang di tempatnya
   // foto lama dipakai lagi bila ada (hemat 230 neuron); kalau belum punya, dibuatkan
   const f = ulang?.x.data.image ? { image: ulang.x.data.image } : await fotoArtikel(s, af, uji ? `_uji-${slug}` : slug, rencana.title, deskEn);
