@@ -6,8 +6,8 @@
  domain yg tercantum … Sisa domain yg lain yg tidak di cantumkan kode adsense nya di bersihkan total
  untuk nunggu di berikan kode baru“.
 
- Domain beriklan : 15 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
- Domain bersih   : 28 (tanpa cuplikan, tanpa tag meta, tanpa ads.txt)
+ Domain beriklan : 17 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
+ Domain bersih   : 26 (tanpa cuplikan, tanpa tag meta, tanpa ads.txt)
 
 ---------------------------------------------------------------------
  A. DOMAIN BERIKLAN — dikelompokkan per akun
@@ -62,7 +62,7 @@
    xdaily.xyz      ← ulyah.com
    odaily.xyz      ← ulyah.com
 
-[velnixo.de, byoy.de]
+[velnixo.de, byoy.de, crone.skin]
 
  Ads.txt :
  google.com, pub-9666205248809954, DIRECT, f08c47fec0942fa0
@@ -76,8 +76,9 @@
 
    velnixo.de      ← ulyah.com
    byoy.de         ← ulyah.com
+   crone.skin      ← ulyah.com
 
-[yapida.sch.id, xaa.es, axto.io]
+[yapida.sch.id, xaa.es, axto.io, rough.lat]
 
  Ads.txt :
  google.com, pub-5928074389292014, DIRECT, f08c47fec0942fa0
@@ -92,6 +93,7 @@
    yapida.sch.id   ← alhuda · adsense-stack.json (salinan)
    xaa.es          ← xaa · src/lib/site.ts + public/ads.txt
    axto.io         ← ulyah.com
+   rough.lat       ← ulyah.com
 
 ---------------------------------------------------------------------
  B. DOMAIN YANG ADSENSE-NYA DIBERSIHKAN (menunggu kode baru dari pemilik)
@@ -102,7 +104,6 @@
    axto.us
    byodd.de
    byoxy.de
-   crone.skin
    dai.lat
    dawo.es
    jai.lat
@@ -116,7 +117,6 @@
    qulen.de
    qurm.de
    rough.es
-   rough.lat
    saved.lat
    xko.es
    xscan.es
