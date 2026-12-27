@@ -3,6 +3,8 @@ title: "The Rhythm of the Brush: Decoding the Physicality of Mark-Making"
 description: "Learn to identify how the speed, pressure, and direction of a painter's hand create a visual language that communicates emotion and movement on the canvas."
 category: reading-a-painting
 date: 2026-12-26
+image: /img/the-rhythm-of-the-brush-decoding-the-physicality.webp
+imageAlt: "The Rhythm of the Brush: Decoding the Physicality of Mark-Making"
 ---
 When we stand before a masterpiece in a quiet gallery, we often focus on the artist's vision, the composition, or the emotional weight of the subject. However, beneath the surface of every brushstroke lies a complex material reality that dictates how a painting ages, how it reflects light, and how it was even possible to create. To understand the history of art is to understand the history of matter; every hue on a canvas is a physical substance with a specific weight, a unique chemical signature, and a distinct origin story.
 

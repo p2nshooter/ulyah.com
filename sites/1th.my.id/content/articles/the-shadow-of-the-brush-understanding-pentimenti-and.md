@@ -3,6 +3,8 @@ title: "The Shadow of the Brush: Understanding Pentimenti and the Artist's Corre
 description: "Discover how hidden layers, erased sketches, and structural changes beneath the paint reveal the true creative process and evolution of a masterpiece."
 category: reading-a-painting
 date: 2026-12-26
+image: /img/the-shadow-of-the-brush-understanding-pentimenti-and.webp
+imageAlt: "The Shadow of the Brush: Understanding Pentimenti and the Artist's Corrections"
 ---
 When we stand before a masterpiece in a quiet gallery, we often focus on the artist's vision, the composition, or the emotional weight of the subject. However, beneath the surface of every brushstroke lies a complex material reality that dictates how a painting ages, how it reflects light, and how it was even possible to create. To understand the history of art is to understand the history of matter; every hue on a canvas is a physical substance with a specific weight, a unique chemical signature, and a distinct origin story.
 

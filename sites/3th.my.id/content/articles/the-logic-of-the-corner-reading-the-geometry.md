@@ -3,6 +3,8 @@ title: "The Logic of the Corner: Reading the Geometry of Intersection and Transi
 description: "Discover how the meeting of walls, pillars, and angles defines the movement, privacy, and structural integrity of historic architectural spaces."
 category: reading-buildings
 date: 2026-12-26
+image: /img/the-logic-of-the-corner-reading-the-geometry.webp
+imageAlt: "The Logic of the Corner: Reading the Geometry of Intersection and Transition"
 ---
 When we walk through a historic courtyard or navigate the narrow alleys of an old town, our eyes are naturally drawn to the vastness of a facade or the height of a dome. We tend to perceive space as a series of continuous planes—walls that stretch, floors that extend, and ceilings that soar. In this way of seeing, the corner is often dismissed as a mere termination point, a mathematical necessity where two lines happen to meet. We treat the angle as a void, a silent boundary that simply marks the end of one direction and the beginning of another.
 

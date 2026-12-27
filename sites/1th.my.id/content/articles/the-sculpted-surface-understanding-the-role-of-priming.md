@@ -3,6 +3,8 @@ title: "The Sculpted Surface: Understanding the Role of Priming and Ground in Pa
 description: "Discover how the hidden layers beneath the paint dictate adhesion, light reflection, and the long-term survival of a masterpiece on canvas or wood."
 category: techniques-and-materials
 date: 2026-12-26
+image: /img/the-sculpted-surface-understanding-the-role-of-priming.webp
+imageAlt: "The Sculpted Surface: Understanding the Role of Priming and Ground in Painting"
 ---
 When we stand before a masterpiece in a quiet gallery, we often focus on the artist's vision, the composition, or the emotional weight of the subject. However, beneath the surface of every brushstroke lies a complex material reality that dictates how a painting ages, how it reflects light, and how it was even possible to create. To understand the history of art is to understand the history of matter; every hue on a canvas is a physical substance with a specific weight, a unique chemical signature, and a distinct origin story.
 

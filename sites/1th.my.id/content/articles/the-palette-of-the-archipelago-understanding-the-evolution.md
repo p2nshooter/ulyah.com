@@ -3,6 +3,8 @@ title: "The Palette of the Archipelago: Understanding the Evolution of Pigments 
 description: "Discover how Indonesian artists transitioned from natural earth pigments and organic dyes to imported oils, shaping the visual identity of the islands."
 category: indonesian-painting
 date: 2026-12-26
+image: /img/the-palette-of-the-archipelago-understanding-the-evolution.webp
+imageAlt: "The Palette of the Archipelago: Understanding the Evolution of Pigments in Indonesian Painting"
 ---
 To look at an Indonesian painting is to witness a dialogue between a vibrant landscape and the physical substances used to capture it. While we often discuss the spirit of the archipelago through its motifs and subjects, the true story of its visual evolution is written in the chemistry of its colors. The pigments used by an artist are never neutral choices; they are shaped by geography, trade routes, and the varying availability of raw materials.
 

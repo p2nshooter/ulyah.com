@@ -3,6 +3,8 @@ title: "The Geometry of the Gaze: How Brushwork and Directional Mark-Making Guid
 description: "Discover how artists use the physical direction, rhythm, and energy of brushstrokes to direct your vision and create movement across a static canvas."
 category: reading-a-painting
 date: 2026-12-26
+image: /img/the-geometry-of-the-gaze-how-brushwork-and.webp
+imageAlt: "The Geometry of the Gaze: How Brushwork and Directional Mark-Making Guide the Eye"
 ---
 When we stand before a masterpiece in a quiet gallery, we often focus on the artist's vision, the composition, or the emotional weight of the subject. However, beneath the surface of every brushstroke lies a complex material reality that dictates how a painting ages, how it reflects light, and how it was even possible to create. To understand the history of art is to understand the history of matter; every hue on a canvas is a physical substance with a specific weight, a unique chemical signature, and a distinct origin story.
 

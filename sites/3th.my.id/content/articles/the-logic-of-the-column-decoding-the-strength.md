@@ -3,6 +3,8 @@ title: "The Logic of the Column: Decoding the Strength and Symbolism of Vertical
 description: "Learn to interpret the structural necessity and cultural meaning behind pillars, posts, and columns in heritage architecture, from timber to masonry."
 category: reading-buildings
 date: 2026-12-27
+image: /img/the-logic-of-the-column-decoding-the-strength.webp
+imageAlt: "The Logic of the Column: Decoding the Strength and Symbolism of Vertical Supports"
 ---
 When we walk through the corridors of an old town or enter the prayer hall of a centuries-old mosque, our eyes are often drawn upward toward the intricate carvings of the ceiling or the sweeping curves of the roof. We perceive the ceiling as a floating canopy, a weightless expanse of timber or plaster. Yet, this perceived lightness is a carefully orchestrated illusion maintained by the vertical elements that rise from the floor to meet it. To ignore the column is to miss the very skeleton of the building, the invisible logic that prevents the entire structure from succumbing to gravity.
 
