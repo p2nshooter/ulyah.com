@@ -3,6 +3,8 @@ title: "The Logic of the Plinth: Reading the Groundwork and Elevation of Heritag
 description: "Learn to interpret the subtle language of bases, pedestals, and raised platforms that define a building's relationship with the earth and its status."
 category: reading-buildings
 date: 2026-12-27
+image: /img/the-logic-of-the-plinth-reading-the-groundwork.webp
+imageAlt: "The Logic of the Plinth: Reading the Groundwork and Elevation of Heritage Structures"
 ---
 When we walk through an old town or approach a centuries-old temple, our gaze instinctively travels upward, drawn by the intricate carvings of a roofline or the soaring height of a minaret. We admire the silhouette against the sky, treating the building as a sculpture that begins where the pavement ends. Yet, this upward focus often causes us to overlook the most critical part of the architectural dialogue: the point of contact between the earth and the edifice. To ignore the base is to miss the very logic that allows a structure to exist in its specific environment and social context.
 

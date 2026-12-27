@@ -3,6 +3,8 @@ title: "The Memory of the Hearth: Reading the Social and Ritual Logic of the Kit
 description: "Beyond the grand halls, the kitchen and service areas reveal the true social hierarchy, gendered spaces, and domestic rhythms of historic heritage buildings."
 category: reading-buildings
 date: 2026-12-26
+image: /img/the-memory-of-the-hearth-reading-the-social.webp
+imageAlt: "The Memory of the Hearth: Reading the Social and Ritual Logic of the Kitchen and Service Quarters"
 ---
 When we walk through the grand halls of a colonial manor or the ornate reception rooms of a traditional aristocratic house, we are often seduced by the theater of the front of house. We admire the intricate carvings, the polished floorboards, and the deliberate arrangement of furniture meant to impress a guest. In these moments, we are participating in the building's public performance. We see the architecture as it was intended to be seen—a curated image of wealth, status, and aesthetic grace.
 

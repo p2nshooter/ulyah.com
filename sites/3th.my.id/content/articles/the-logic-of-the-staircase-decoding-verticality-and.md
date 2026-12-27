@@ -3,6 +3,8 @@ title: "The Logic of the Staircase: Decoding Verticality and Movement in Heritag
 description: "Explore how stairs, steps, and ramps in historic buildings serve as more than mere transit, acting as tools for social hierarchy, ritual, and spatial transition."
 category: reading-buildings
 date: 2026-12-26
+image: /img/the-logic-of-the-staircase-decoding-verticality-and.webp
+imageAlt: "The Logic of the Staircase: Decoding Verticality and Movement in Heritage Spaces"
 ---
 When we navigate a historic building, our gaze is naturally drawn to the expansive vistas—the soaring vaulted ceilings, the intricate carvings on a lintel, or the sprawling layout of a courtyard. We tend to treat the act of moving between levels as a mere necessity, a functional interval between moments of observation. We walk up steps to reach a balcony or descend a flight to enter a prayer hall, viewing the staircase as a neutral tool of transit. Yet, to overlook the staircase is to miss one of the most profound instruments of architectural intent.
 

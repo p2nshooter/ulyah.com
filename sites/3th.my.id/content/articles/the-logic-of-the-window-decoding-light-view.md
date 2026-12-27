@@ -3,6 +3,8 @@ title: "The Logic of the Window: Decoding Light, View, and Privacy in Heritage O
 description: "Learn to read the architectural intent behind historical windows, from the social control of apertures to the thermal management of traditional openings."
 category: reading-buildings
 date: 2026-12-26
+image: /img/the-logic-of-the-window-decoding-light-view.webp
+imageAlt: "The Logic of the Window: Decoding Light, View, and Privacy in Heritage Openings"
 ---
 When we walk through the corridors of a historic manor or the prayer halls of an ancient mosque, our gaze is instinctively drawn to the light. We notice the way a sunbeam cuts through the dust or how a shadow softens a corner, often treating these moments as mere accidents of timing or weather. We see the window as a functional necessity—a way to let in air or see the street—yet this narrow view misses the sophisticated dialogue occurring between the structure and its environment.
 
