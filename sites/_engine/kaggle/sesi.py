@@ -8,7 +8,7 @@ melepas slot adalah menghapus notebook-nya. Yang dihapus di sini hanya notebook 
 
   python3 sesi.py lihat                    daftar 7 hari terakhir + kuota
   python3 sesi.py bersih --jam 3 [--ya]    hapus yang antre lebih dari 3 jam (tanpa --ya hanya menampilkan)
-  python3 sesi.py coba --menit 20          satu sesi GPU 1 menit: berapa lama antre sampai mulai
+  python3 sesi.py coba --menit 5 --ulang 3 satu sesi GPU 1 menit; yang antre 5 menit dihapus dan dikirim lagi
 
 Token: env KAGGLE_API_TOKEN (KGAT_…). Nama akun tidak pernah dicetak (repo publik)."""
 import argparse, collections, datetime as dt, json, os, re, sys, tempfile, time
@@ -119,36 +119,41 @@ def isi(api, user, jam):
         print(f"  {slug}: {len(teks)} huruf kode, {hasil} berkas hasil · {awal}")
 
 
-def coba(api, user, menit):
-    slug = f"uji-gpu-{time.strftime('%m%d-%H%M', time.gmtime())}"
-    kerja = Path(tempfile.mkdtemp())
-    (kerja / "run.py").write_text("import subprocess\nprint(subprocess.run('nvidia-smi -L; nproc; free -g | sed -n 2p', shell=True, capture_output=True, text=True).stdout)\n")
-    (kerja / "kernel-metadata.json").write_text(json.dumps({
-        "id": f"{user}/{slug}", "title": slug, "code_file": "run.py", "language": "python", "kernel_type": "script",
-        "is_private": True, "enable_gpu": True, "enable_internet": True, "machine_shape": "NvidiaTeslaT4",
-        "dataset_sources": [], "kernel_sources": [], "competition_sources": [], "model_sources": []}))
-    r = api.kernels_push(str(kerja)); err = getattr(r, "error", None)
-    if err:
-        print("ditolak:", re.sub(re.escape(user), "***", str(err), flags=re.I)[:200]); return
-    t0, last = time.time(), None
-    while time.time() - t0 < menit * 60:
-        time.sleep(20); s = status(api, f"{user}/{slug}")
-        if s != last:
-            print(f"  {(time.time() - t0) / 60:.1f} menit: {s}", flush=True); last = s
-        if s in ("complete", "error", "cancelacknowledged", "cancel_acknowledged"):
-            break
-    print(f"hasil uji GPU: {last} setelah {(time.time() - t0) / 60:.1f} menit")
-    try:
-        api.kernels_delete(f"{user}/{slug}", no_confirm=True); print("notebook uji dihapus")
-    except BaseException as e:
-        print("notebook uji tidak terhapus:", type(e).__name__)
+def coba(api, user, menit, ulang):
+    """Satu sesi GPU 1 menit. Masih antre setelah N menit → dihapus dan dikirim lagi, paling banyak `ulang` kali."""
+    for ke in range(1, ulang + 1):
+        slug = f"uji-gpu-{time.strftime('%m%d-%H%M%S', time.gmtime())}"
+        kerja = Path(tempfile.mkdtemp())
+        (kerja / "run.py").write_text("import subprocess\nprint(subprocess.run('nvidia-smi -L; nproc; free -g | sed -n 2p', shell=True, capture_output=True, text=True).stdout)\n")
+        (kerja / "kernel-metadata.json").write_text(json.dumps({
+            "id": f"{user}/{slug}", "title": slug, "code_file": "run.py", "language": "python", "kernel_type": "script",
+            "is_private": True, "enable_gpu": True, "enable_internet": True, "machine_shape": "NvidiaTeslaT4",
+            "dataset_sources": [], "kernel_sources": [], "competition_sources": [], "model_sources": []}))
+        r = api.kernels_push(str(kerja)); err = getattr(r, "error", None)
+        if err:
+            print(f"percobaan {ke}: ditolak:", re.sub(re.escape(user), "***", str(err), flags=re.I)[:200], flush=True)
+            time.sleep(45); continue
+        t0, s = time.time(), "?"
+        while time.time() - t0 < menit * 60 and s not in ("complete", "error", "running"):
+            time.sleep(15); s = status(api, f"{user}/{slug}")
+        print(f"percobaan {ke}: {s} setelah {(time.time() - t0) / 60:.1f} menit", flush=True)
+        if s == "running":
+            while time.time() - t0 < menit * 60 + 240 and s == "running":
+                time.sleep(15); s = status(api, f"{user}/{slug}")
+        try:
+            api.kernels_delete(f"{user}/{slug}", no_confirm=True)
+        except BaseException as e:
+            print("notebook uji tidak terhapus:", type(e).__name__)
+        if s in ("complete", "error", "running"):
+            print(f"hasil uji GPU: {s}"); return
+    print("hasil uji GPU: tidak pernah mulai")
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("tugas", choices=["lihat", "isi", "bersih", "coba"])
     ap.add_argument("--hari", type=int, default=7); ap.add_argument("--jam", type=float, default=3)
-    ap.add_argument("--menit", type=int, default=20); ap.add_argument("--ya", action="store_true")
+    ap.add_argument("--menit", type=float, default=5); ap.add_argument("--ulang", type=int, default=3); ap.add_argument("--ya", action="store_true")
     a = ap.parse_args()
     api, user = masuk()
-    {"lihat": lambda: lihat(api, user, a.hari), "isi": lambda: isi(api, user, a.jam), "bersih": lambda: bersih(api, user, a.jam, a.ya), "coba": lambda: coba(api, user, a.menit)}[a.tugas]()
+    {"lihat": lambda: lihat(api, user, a.hari), "isi": lambda: isi(api, user, a.jam), "bersih": lambda: bersih(api, user, a.jam, a.ya), "coba": lambda: coba(api, user, a.menit, a.ulang)}[a.tugas]()

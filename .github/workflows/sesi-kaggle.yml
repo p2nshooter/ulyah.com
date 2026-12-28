@@ -30,4 +30,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -q 'kaggle>=2.2'
-      - run: python3 sites/_engine/kaggle/sesi.py isi --jam 3
+      - run: python3 sites/_engine/kaggle/sesi.py bersih --jam 3 --ya
+      - run: python3 sites/_engine/kaggle/sesi.py coba --menit 4 --ulang 4
