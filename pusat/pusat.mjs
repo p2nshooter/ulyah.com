@@ -21,6 +21,7 @@ const tulis = (f, isi) => { mkdirSync(dirname(f), { recursive: true }); writeFil
 const JATAH = baca(join(SINI, 'jatah.json'));
 const HARI = new Date().toISOString().slice(0, 10);
 const KEMARIN = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+const wib = (t) => new Date(Date.parse(t) + 7 * 36e5).toISOString().slice(0, 10);   // hari terbit Media Bahari dihitung menurut WIB
 const umurHari = (t) => (Date.now() - Date.parse(t)) / 864e5;
 const RAW = 'https://raw.githubusercontent.com/p2nshooter';
 const PEMILIK = 'p2nshooter';
@@ -72,7 +73,7 @@ async function berita() {
   const buka = (s) => s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, '&').trim();
   return [...(x || '').matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, i]) => {
     const g = (n) => buka(new RegExp(`<${n}>([\\s\\S]*?)</${n}>`).exec(i)?.[1] || '');
-    return { t: g('title'), e: g('description'), u: g('link'), d: new Date(g('pubDate') || 0).toISOString().slice(0, 10) };
+    return { t: g('title'), e: g('description'), u: g('link'), c: g('category'), d: wib(g('pubDate') || 0) };
   });
 }
 const angka = (t, re) => { const m = re.exec(t || ''); return m ? Number(m[1].replace(/[.,\s]/g, '')) : null; };
@@ -158,10 +159,11 @@ async function kerjaFilm(k, tayang, semuaJudul) {
 // ── perintah harian ──────────────────────────────────────────────────────────────────────────────────────────────────
 async function perintah(kerja) {
   const h = await hitung();
+  const BAHARI = { [HARI]: wib(new Date().toISOString()), [KEMARIN]: wib(new Date(Date.now() - 864e5).toISOString()) };
   const riwayat = baca(join(SINI, 'riwayat.json'), {});
-  riwayat[HARI] = { ...h.total, 'bahari:hari': h.bahari.filter((b) => b.d === HARI).length };
+  riwayat[HARI] = { ...h.total, 'bahari:hari': h.bahari.filter((b) => b.d === BAHARI[HARI]).length };
   if (!riwayat[KEMARIN]) riwayat[KEMARIN] = {};
-  riwayat[KEMARIN]['bahari:hari'] = h.bahari.filter((b) => b.d === KEMARIN).length;
+  riwayat[KEMARIN]['bahari:hari'] = h.bahari.filter((b) => b.d === BAHARI[KEMARIN]).length;
   const hariAda = Object.keys(riwayat).sort().slice(-90);
   tulis(join(SINI, 'riwayat.json'), Object.fromEntries(hariAda.map((d) => [d, riwayat[d]])));
 
@@ -170,7 +172,7 @@ async function perintah(kerja) {
     if (jenis.startsWith('film:')) return h.film[jenis.slice(5)].filter((f) => f.d === hari).length;
     if (jenis === 'artikel') return h.artikel.filter((a) => a.d === hari).length;
     if (jenis === 'th') return h.th.filter((a) => a.d === hari).length;
-    if (jenis === 'bahari') return h.bahari.filter((b) => b.d === hari).length;
+    if (jenis === 'bahari') return h.bahari.filter((b) => b.d === BAHARI[hari]).length;
     const kini = riwayat[hari]?.[jenis], lalu = hariAda.filter((d) => d < hari && riwayat[d]?.[jenis] != null).pop();
     return kini != null && lalu ? kini - riwayat[lalu][jenis] : null;
   };
@@ -178,20 +180,21 @@ async function perintah(kerja) {
   const semuaJudul = Object.fromEntries(Object.keys(JATAH.film).map((k) => [k, h.film[k].map((f) => f.t)]));
   const film = [], stok = {};
   for (const k of Object.keys(JATAH.film)) {
+    if (JATAH.film[k].jeda) continue;   // kanal yang sedang berhenti: tidak ada naskah yang ditulis percuma
     try { const x = await kerjaFilm(k, h.film[k], semuaJudul); film.push(...x.kerja); stok[k] = x.stok; } catch (e) { console.log(`film ${k}: ${e.message}`); }
   }
-  // berita: naskah yang sudah tayang atau lebih tua dari 3 hari keluar dari antrean
+  // berita: naskah yang sudah tayang atau lebih tua dari 2 hari keluar dari antrean; stoknya dihitung per menu oleh cari.py
   const db = join(SINI, 'naskah/bahari'), jb = h.bahari.map((b) => kata(b.t));
   const antreB = baca(join(db, 'antrean.json'), { naskah: [] }).naskah.filter((id) => {
     const a = baca(join(db, `${id}.json`));
-    const buang = !a || umurHari(a.ditulis) > 3 || jb.some((j) => mirip(j, kata(a.t), 0.5));
+    const buang = !a || umurHari(a.ditulis) > 2 || jb.some((j) => mirip(j, kata(a.t), 0.5));
     if (buang) rmSync(join(db, `${id}.json`), { force: true });
     return !buang;
   });
   tulis(join(db, 'antrean.json'), { naskah: antreB });
   const beritaPerlu = Math.max(0, Math.min(JATAH.tulis.bahari_per_giliran, JATAH.tulis.bahari_stok - antreB.length));
   tulis(join(kerja, 'film.json'), film);
-  tulis(join(kerja, 'sudah.json'), [...h.bahari, ...antreB.map((id) => baca(join(db, `${id}.json`))).flatMap((a) => a.refs.map((r) => ({ t: a.t, e: a.e, u: r.u })))]);
+  tulis(join(kerja, 'sudah.json'), [...h.bahari, ...antreB.map((id) => baca(join(db, `${id}.json`))).flatMap((a) => a.refs.map((r, i) => ({ t: a.t, e: a.e, u: r.u, ...(i ? {} : { c: a.c, antre: true }) })))]);
   tulis(join(kerja, 'jumlah.json'), { film: film.length, bahari: beritaPerlu });
 
   const keadaan = await Promise.all(JATAH.mesin.map(keadaanMesin));
