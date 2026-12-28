@@ -1,0 +1,47 @@
+{
+ "n": 1003,
+ "series": {
+  "brief": "A gentle narrated cartoon film for children aged 3 to 8 starring Pip and Tala, with a story about a bear cub who learns to thank the people who help him. The narrator tells the story; Pip and Tala sometimes speak in short quotes. End with the kind lesson said in one sentence.",
+  "theme": "patience",
+  "topic": "a family of ducks who take care of their river",
+  "series": {
+   "title": "The River Friends' Patience",
+   "parts": [
+    {
+     "name": "The Muddy Beginning",
+     "summary": "Pip and Tala arrive at the sparkling river, noticing a patch of dull, muddy water. Tala wants to fix it right away, while Pip suggests waiting a little longer. They decide to watch the river, learning that some things take time to clear."
+    },
+    {
+     "name": "The Leafy Puzzle",
+     "summary": "A pile of colorful leaves has snagged near the bank, blocking a small stream flow. Tala rushes to pull them out, but they are stuck together. Pip gently nudges them until they drift free, showing that rushing can make things tighter."
+    },
+    {
+     "name": "The Wobbly Bridge",
+     "summary": "They spot a tiny, wooden bridge over a shallow part of the river that looks shaky. Tala wants to run across immediately, but Pip points out the loose planks. They wait patiently for a gentle current to shift the stones beneath the bridge."
+    },
+    {
+     "name": "The Little Seed's Wait",
+     "summary": "Near the water's edge, a tiny, hopeful seed has fallen, but it hasn't sprouted yet. Tala wonders if it will ever grow, feeling impatient. Pip reminds her that even the smallest seeds need quiet time and gentle care to become strong."
+    },
+    {
+     "name": "The Slow Ripple Dance",
+     "summary": "A gentle breeze begins to blow, creating small, slow ripples across the water's surface. Tala wants big, fast splashes, but Pip observes the peaceful rhythm of the moving water. They learn to enjoy the quiet, steady dance of the river."
+    },
+    {
+     "name": "The Clear Reflection",
+     "summary": "After watching and waiting through the day, the muddy patch begins to lighten, and the leaves drift away naturally. The river water now shows a bright, clear reflection of the sky. They understand that patience helps the river become beautiful again."
+    }
+   ],
+   "part": 3,
+   "recaps": [
+    "Pip and Tala watched the muddy patch for a little while. They learned that some big things need gentle time to become clear and bright.",
+    "Pip and Tala will soon help the river friends build a wobbly bridge to cross the water. They must keep practicing patience to keep the river flowing just right.",
+    "Pip and Tala learned that big things take time, and now they must work together to cross the river. Soon, they will plant a tiny seed and see what happens next!"
+   ]
+  }
+ },
+ "judul": [
+  "The River Friends' Patience"
+ ],
+ "dipakai": {}
+}
