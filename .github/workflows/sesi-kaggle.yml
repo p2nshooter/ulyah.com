@@ -1,0 +1,34 @@
+name: Sesi Kaggle (lihat, lepas yang macet)
+
+# Pemilik, 28 Des 2026: „pastikan semua engine tidak bentrok, manfaat kan CPU dan gpu di kaggle“.
+# Akun Kaggle bersama hanya punya 2 slot GPU; sesi yang antre tanpa pernah mulai menahan slot 12 jam dan menghentikan
+# film serta artikel. Workflow ini melihat keadaan sesi dan melepas yang macet (sites/_engine/kaggle/sesi.py).
+on:
+  workflow_dispatch:
+    inputs:
+      tugas:
+        description: "lihat, bersih, atau coba"
+        default: lihat
+  push:
+    branches: [claude/busy-dirac-rzbiim]
+    paths: ['.github/workflows/sesi-kaggle.yml', 'sites/_engine/kaggle/sesi.py']
+
+permissions:
+  contents: read
+
+jobs:
+  sesi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: sites/_engine/kaggle
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q 'kaggle>=2.2'
+      - run: python3 sites/_engine/kaggle/sesi.py bersih --jam 3 --ya
+      - run: python3 sites/_engine/kaggle/sesi.py coba --menit 4 --ulang 4
