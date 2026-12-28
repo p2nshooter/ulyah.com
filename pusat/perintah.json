@@ -1,0 +1,123 @@
+{
+ "hari": "2026-12-28",
+ "dibuat": "2026-12-28T07:33:22.693Z",
+ "total": {
+  "film": 6,
+  "artikel": 195,
+  "berita": 12,
+  "foto": 300,
+  "karya NFT": 750
+ },
+ "naskah": {
+  "film": 9,
+  "berita": 6,
+  "stok_film": {
+   "aisign": 0,
+   "vdeo": 0,
+   "ulyah": 0
+  },
+  "stok_berita": 0
+ },
+ "mesin": {
+  "ulyah.com": [
+   {
+    "alur": "pusat.yml",
+    "jam": 13,
+    "target": 0,
+    "satuan": "naskah"
+   },
+   {
+    "alur": "film.yml",
+    "jam": 12,
+    "target": 2,
+    "satuan": "film"
+   },
+   {
+    "alur": "mesin-artikel.yml",
+    "jam": 9,
+    "target": 35,
+    "satuan": "artikel"
+   },
+   {
+    "alur": "mesin-artikel-kaggle.yml",
+    "jam": 13,
+    "target": 150,
+    "satuan": "artikel"
+   },
+   {
+    "alur": "foto-artikel-colab.yml",
+    "jam": 26,
+    "target": 300,
+    "satuan": "foto"
+   }
+  ],
+  "aisign": [
+   {
+    "alur": "film.yml",
+    "jam": 10,
+    "target": 2,
+    "satuan": "film"
+   }
+  ],
+  "Vdeo": [
+   {
+    "alur": "film.yml",
+    "jam": 10,
+    "target": 2,
+    "satuan": "film"
+   }
+  ],
+  "axtodev": [
+   {
+    "alur": "mesin-berita.yml",
+    "jam": 13,
+    "target": 12,
+    "satuan": "berita"
+   }
+  ],
+  "th": [
+   {
+    "alur": "artikel.yml",
+    "jam": 9,
+    "target": 10,
+    "satuan": "artikel"
+   },
+   {
+    "alur": "lukis-kaggle.yml",
+    "jam": 15,
+    "target": 700,
+    "satuan": "karya NFT"
+   }
+  ],
+  "axto": [
+   {
+    "alur": "salon.yml",
+    "jam": 10,
+    "target": 0,
+    "satuan": "karya NFT"
+   },
+   {
+    "alur": "axto-statis.yml",
+    "jam": 12,
+    "target": 0,
+    "satuan": ""
+   }
+  ],
+  "Rubiy": [
+   {
+    "alur": "studio.yml",
+    "jam": 10,
+    "target": 50,
+    "satuan": "karya NFT"
+   }
+  ],
+  "alhuda": [
+   {
+    "alur": "pelukis.yml",
+    "jam": 14,
+    "target": 0,
+    "satuan": "gambar"
+   }
+  ]
+ }
+}
