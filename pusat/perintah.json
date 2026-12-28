@@ -1,20 +1,18 @@
 {
  "hari": "2026-12-28",
- "dibuat": "2026-12-28T07:33:22.693Z",
+ "dibuat": "2026-12-28T12:13:08.638Z",
  "total": {
-  "film": 6,
+  "film": 2,
   "artikel": 195,
-  "berita": 12,
+  "berita": 22,
   "foto": 300,
   "karya NFT": 750
  },
  "naskah": {
-  "film": 9,
-  "berita": 6,
+  "film": 3,
+  "berita": 8,
   "stok_film": {
-   "aisign": 0,
-   "vdeo": 0,
-   "ulyah": 0
+   "aisign": 0
   },
   "stok_berita": 0
  },
@@ -29,7 +27,7 @@
    {
     "alur": "film.yml",
     "jam": 12,
-    "target": 2,
+    "target": 0,
     "satuan": "film"
    },
    {
@@ -63,15 +61,15 @@
    {
     "alur": "film.yml",
     "jam": 10,
-    "target": 2,
+    "target": 0,
     "satuan": "film"
    }
   ],
   "axtodev": [
    {
     "alur": "mesin-berita.yml",
-    "jam": 13,
-    "target": 12,
+    "jam": 20,
+    "target": 22,
     "satuan": "berita"
    }
   ],
