@@ -3,12 +3,7 @@ name: Film engine
 # (voice), ffmpeg on the runner (assembly), and uploads them straight to this repository's own YouTube channel.
 # No database: R2 bucket ulyah-film holds only checkpoints and a small job log. A stopped film continues the next run.
 on:
-  schedule:
-    - cron: "15 0 * * *"
-    - cron: "47 5 * * *"
-    - cron: "15 10 * * *"
-    - cron: "15 15 * * *"
-    - cron: "15 20 * * *"
+  # Jadwal otomatis dimatikan 28 Des 2026 (pemilik: semua autopost dipusatkan di repo aisign). Jalankan manual bila perlu.
   workflow_dispatch:
     inputs:
       films:
