@@ -130,7 +130,7 @@ const print = (ctx, a, i, extra = "") => `<article class="lnr-print ${extra}">
     <span class="lnr-print__cat">${ctx.esc(a.cat.name)}</span>
     <h3 class="lnr-print__title">${ctx.esc(a.title)}</h3>
     <p class="lnr-print__sum">${ctx.esc(a.description)}</p>
-    <span class="lnr-print__time">${a.minutes} menit membaca</span>
+    <span class="lnr-print__time">${a.minutes} min read</span>
   </a>
 </article>`;
 
@@ -163,7 +163,7 @@ ${lead ? `<section class="lnr-sheet lnr-sheet--lead" aria-label="Featured notes"
       <span class="lnr-roll__ico">${icon(c.icon)}</span>
       <span class="lnr-roll__name">${esc(c.name)}</span>
       <span class="lnr-roll__desc">${esc(c.description)}</span>
-      <span class="lnr-roll__count">${c.articles.length === 1 ? "note" : "notes"}</span>
+      <span class="lnr-roll__count">${c.articles.length} ${c.articles.length === 1 ? "note" : "notes"}</span>
     </a></li>`).join("\n    ")}
   </ol>
 </section>
@@ -192,7 +192,7 @@ export function category(ctx, c) {
     <p class="lnr-sec__num" aria-hidden="true">${frame(n)}</p>
     <h1>${esc(c.name)}</h1>
     <p class="lnr-sec__desc">${esc(c.description)}</p>
-    <p class="lnr-sec__count">${c.articles.length === 1 ? "note" : "notes"} in this section</p>
+    <p class="lnr-sec__count">${c.articles.length} ${c.articles.length === 1 ? "note" : "notes"} in this section</p>
   </div>
   <span class="lnr-sec__ico">${icon(c.icon)}</span>
 </header>
@@ -223,7 +223,7 @@ export function article(ctx, a) {
       <div><dt>Author</dt><dd>${esc(site.author)}</dd></div>
       <div><dt>Published</dt><dd><time datetime="${a.date}">${a.dateLabel}</time></dd></div>
       ${a.updated !== a.date ? `<div><dt>Updated</dt><dd><time datetime="${a.updated}">${a.updatedLabel}</time></dd></div>` : ""}
-      <div><dt>Reading time</dt><dd>${a.minutes} menit membaca</dd></div>
+      <div><dt>Reading time</dt><dd>${a.minutes} min read</dd></div>
     </dl>
   </header>
   <div class="lnr-read__cols">

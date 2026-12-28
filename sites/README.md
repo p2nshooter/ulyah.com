@@ -46,9 +46,23 @@ situs di folder ini setiap kali ada perubahan di `sites/` yang masuk ke `main`.
 ## Situs yang masih ditulis (`"draft": true`)
 
 Situs yang belum selesai diberi `"draft": true` di `site.json`. Workflow
-deploy melewatinya (tidak dicek, tidak dideploy), jadi situs lain yang sudah
-lulus `check.mjs` bisa langsung online. Hapus baris itu begitu situsnya lulus
+memasangnya juga, tetapi `check.mjs` hanya melaporkan syarat isi yang belum
+terpenuhi. Hapus baris itu begitu situsnya lulus
 `node sites/_engine/check.mjs <domain>`.
+
+Pemilik, 28 Des 2026 (SEO): situs draf terbuka sendiri untuk Google begitu
+punya 12 artikel lengkap; sebelum itu halamannya `noindex`. Topik yang masih
+kosong selalu `noindex`, dan mesin artikel mengisi topik yang paling kosong
+lebih dulu.
+
+## v-deo.my.id
+
+Domainnya ada di akun Cloudflare repo `p2nshooter/Vdeo` (pemilik, 28 Des 2026:
+„kembalikan ke CF semula v-deo.my.id siapa tau worker AI di CF nya bisa ke
+pake“). Naskah, tema dan mesin artikelnya di sini; `deploy-sites.yml` membuat
+salinannya di workers.dev, dan `situs.yml` di repo Vdeo memasang situs itu di
+domainnya setiap ada perubahan. Worker `mitra.v-deo.my.id` memberi mesin
+artikel jatah gratis Workers AI akun itu.
 
 ## Menambah artikel
 

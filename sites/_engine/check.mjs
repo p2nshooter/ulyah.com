@@ -55,7 +55,7 @@ export async function check(domain) {
         return cond;
       }
     : ok;
-  if (site.draft) console.log("  note  draft site: content gates are reported, not enforced; every page is noindex");
+  if (site.draft) console.log("  note  draft site: content gates are reported, not enforced; open to search from 12 full articles");
 
   // Content
   gate(articles.length >= MIN_ARTICLES, `at least ${MIN_ARTICLES} articles (${articles.length})`);

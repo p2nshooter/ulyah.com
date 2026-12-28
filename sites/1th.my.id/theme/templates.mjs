@@ -118,7 +118,7 @@ const T = {
 };
 
 const count = (n) => `${n} ${n === 1 ? "reading" : "readings"}`;
-const mins = (n) => `${n} menit baca`;
+const mins = (n) => `${n} min read`;
 
 function layout(ctx, meta, body, kind = "") {
   const { site, categories, esc } = ctx;

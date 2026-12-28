@@ -48,7 +48,7 @@ jobs:
         # Every site with a site.json is deployed. A site still being written
         # carries "draft": true: it goes online anyway so its domain already
         # serves the AdSense meta tag, loader and ads.txt (owner, 6 Oct 2026),
-        # but every page is noindex and check.mjs enforces only the AdSense
+        # but it stays noindex until it has 12 full articles, and check.mjs enforces only the AdSense
         # gates until the flag is removed.
         run: |
           today=$(date -u +%F)
@@ -62,7 +62,7 @@ jobs:
             # metadata routes /nft/<n>, /gambar/<n>.svg, /kontrak.json and /karya/…; their article sites go live only once
             # those routes are served beside them).
             if [ "$(jq -r '.hold // false' "$f")" = "true" ]; then echo "Held (not deployed): $f" >&2; continue; fi
-            if [ "$(jq -r '.draft // false' "$f")" = "true" ]; then echo "Draft (noindex): $f" >&2; fi
+            if [ "$(jq -r '.draft // false' "$f")" = "true" ]; then echo "Draft: $f" >&2; fi
             echo "$d" | sed 's#^sites/##'
           done | jq -R . | jq -sc .)
           echo "sites=$sites" >> "$GITHUB_OUTPUT"

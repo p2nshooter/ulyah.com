@@ -329,6 +329,8 @@ function sistem(s) {
     ...ATURAN,
   ].join("\n");
 }
+/** Kategori yang paling sedikit isinya: artikel baru mengisinya lebih dulu, supaya tidak ada topik yang kosong (28 Des 2026). */
+const sepi = (s) => (s.site.categories ?? []).map((c, i) => [s.artikel.filter((x) => x.data.category === c.slug).length, i, c]).sort((p, r) => p[0] - r[0] || p[1] - r[1])[0]?.[2];
 /** Penulis naskah induk harian: bahasa Inggris, tema & nada situs. */
 function sistemEn(s) {
   const contoh = (s.site.lang === "en" ? s.artikel : s.en).map((a) => a.body).find((b) => kata(b) > 300)?.slice(0, 900) ?? "";
@@ -341,17 +343,17 @@ function sistemEn(s) {
 
 async function satuArtikel(s, a) {
   const lang = s.site.lang;
-  const kategori = (s.site.categories ?? []).map((c) => `${c.slug}: ${c.name} — ${c.description ?? ""}`).join("\n");
+  const topik = sepi(s);
   const judul = s.artikel.map((x) => `- ${x.data.title}`).slice(-400).join("\n");
   const sys = { role: "system", content: sistem(s) };
   // 1) rencana
-  const r1 = await tanya(a, MODEL, [sys, { role: "user", content: `Plan ONE new long-form article for ${s.site.domain} on a specific, useful topic the site has NOT covered yet. Existing titles (do not repeat or closely paraphrase any; pick a clearly different subject or angle):\n${judul}\n\nCategories:\n${kategori}\n\nReturn ONLY JSON: {"title": "...", "description": "one sentence, 140-160 characters", "category": "<one category slug>", "sections": [{"heading": "...", "notes": "what this section must cover"}]} with exactly 8 sections; the last one is a practical conclusion. Title and headings in ${BAHASA[lang] ?? lang}.` }], 900);
+  const r1 = await tanya(a, MODEL, [sys, { role: "user", content: `Plan ONE new long-form article for ${s.site.domain} on a specific, useful topic the site has NOT covered yet. Existing titles (do not repeat or closely paraphrase any; pick a clearly different subject or angle):\n${judul}\n\nIt must clearly belong to this category of the site:\n${topik?.slug}: ${topik?.name} — ${topik?.description ?? ""}\n\nReturn ONLY JSON: {"title": "...", "description": "one sentence, 140-160 characters", "category": "<one category slug>", "sections": [{"heading": "...", "notes": "what this section must cover"}]} with exactly 8 sections; the last one is a practical conclusion. Title and headings in ${BAHASA[lang] ?? lang}.` }], 900);
   const rencana = jsonDari(r1.teks);
   if (!rencana.title || !Array.isArray(rencana.sections) || rencana.sections.length < 6) throw new Error("rencana tidak lengkap");
   const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   if (s.artikel.some((x) => norm(x.data.title) === norm(rencana.title))) throw new Error(`judul sudah ada: ${rencana.title}`);
   { const k = judulKembar(rencana.title, [...s.artikel, ...(s.en || [])].map((x) => x.data.title)); if (k) throw new Error(`judul kembar dengan "${k}": ${rencana.title}`); }
-  const kat = (s.site.categories ?? []).find((c) => c.slug === rencana.category)?.slug ?? s.site.categories?.[0]?.slug;
+  const kat = topik?.slug;
   const garis = rencana.sections.map((x, i) => `${i + 1}. ${x.heading} — ${x.notes ?? ""}`).join("\n");
   // 2) isi: tiga bagian (pengantar + bagian 1–3, 4–6, 7–8)
   const isi = [];
@@ -545,14 +547,14 @@ async function alihBahasa(s, a, { title, description, body }, dari, ke) {
 /** Naskah induk Inggris ≥ 2.000 kata (Workers AI), lalu edisi bahasa situs bila situs bukan berbahasa Inggris. */
 async function artikelHarian(s, a, af, uji = false, ulang = null) {
   const w0 = Date.now();
-  const kategori = (s.site.categories ?? []).map((c) => `${c.slug}: ${c.name} — ${c.description ?? ""}`).join("\n");
+  const topik = sepi(s);
   const judul = [...s.artikel, ...s.en].map((x) => `- ${x.data.title}`).slice(-500).join("\n");
   const sys = { role: "system", content: sistemEn(s) };
   let r1, rencana;
   for (let coba = 1; ; coba += 1) {
     const tugas = ulang
-      ? `Plan a complete, far better rewrite of an existing article on ${s.site.domain}, titled "${ulang.judul}". Keep the same subject and the same reader question, but make it genuinely useful (at least 2,200 words): concrete steps, examples, common mistakes and what to do instead, nothing generic or padded. A reviewer found these problems, fix every one:\n${ulang.masalah.map((m) => `- ${m}`).join("\n") || "- too generic"}\n\nThe current text, for reference only (do not copy its weak parts):\n<<<\n${ulang.cuplikan}\n>>>\n\nCategories:\n${kategori}\n\nThe title may be improved but must stay on the same subject.`
-      : `Plan ONE new, in-depth, genuinely helpful long-form article (at least 2,200 words) for ${s.site.domain}, squarely on the site's theme, on a specific topic the site has NOT covered yet. Existing titles (do not repeat or closely paraphrase any; pick a clearly different subject or angle):\n${judul}\n\nCategories:\n${kategori}`;
+      ? `Plan a complete, far better rewrite of an existing article on ${s.site.domain}, titled "${ulang.judul}". Keep the same subject and the same reader question, but make it genuinely useful (at least 2,200 words): concrete steps, examples, common mistakes and what to do instead, nothing generic or padded. A reviewer found these problems, fix every one:\n${ulang.masalah.map((m) => `- ${m}`).join("\n") || "- too generic"}\n\nThe current text, for reference only (do not copy its weak parts):\n<<<\n${ulang.cuplikan}\n>>>\n\nThe title may be improved but must stay on the same subject.`
+      : `Plan ONE new, in-depth, genuinely helpful long-form article (at least 2,200 words) for ${s.site.domain}, squarely on the site's theme, on a specific topic the site has NOT covered yet. Existing titles (do not repeat or closely paraphrase any; pick a clearly different subject or angle):\n${judul}\n\nIt must clearly belong to this category of the site:\n${topik?.slug}: ${topik?.name} — ${topik?.description ?? ""}`;
     r1 = await tanya(a, MODEL_HARIAN, [sys, { role: "user", content: `${tugas}\n\nReturn ONLY JSON: {"title": "...", "description": "one sentence, 140-160 characters", "category": "<one category slug>", "sections": [{"heading": "...", "notes": "what this section must cover"}]} with exactly 9 sections; the last one is a practical conclusion. Everything in English.` }], coba === 1 ? 1600 : 3000, { kolam: false });
     try { rencana = jsonDari(r1.teks); break; } catch (e) {
       if (coba >= 2) throw e;
@@ -564,7 +566,7 @@ async function artikelHarian(s, a, af, uji = false, ulang = null) {
   const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   if (!ulang && [...s.artikel, ...s.en].some((x) => norm(x.data.title) === norm(rencana.title))) throw new Error(`judul sudah ada: ${rencana.title}`);
   if (!ulang) { const k = judulKembar(rencana.title, [...s.artikel, ...s.en].map((x) => x.data.title)); if (k) throw new Error(`judul kembar dengan "${k}": ${rencana.title}`); }
-  const kat = (ulang && ulang.x.data.category) || ((s.site.categories ?? []).find((c) => c.slug === rencana.category)?.slug ?? s.site.categories?.[0]?.slug);
+  const kat = (ulang && ulang.x.data.category) || topik?.slug;
   const garis = rencana.sections.map((x, i) => `${i + 1}. ${x.heading} — ${x.notes ?? ""}`).join("\n");
   const isi = [];
   for (const [dari, sampai, pengantar] of [[0, 3, true], [3, 6, false], [6, rencana.sections.length, false]]) {
