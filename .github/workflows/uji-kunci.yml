@@ -1,0 +1,31 @@
+name: Uji semua kunci (Kaggle, Hugging Face, NVIDIA, dll.)
+
+# Pemilik, 28 Des 2026: „mana api kaggle yg dr akun blm di verifikasi dan sudah d verifikasi dan yg sudah expired“.
+# Setiap token diuji bersamaan; laporan hanya memuat nama secret, huruf akun (A, B, C …) dan keadaannya, tanpa kunci.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/busy-dirac-rzbiim]
+    paths: ['scripts/uji_kunci.py']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: uji-kunci
+  cancel-in-progress: false
+
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q 'kaggle>=2.2'
+      - name: Uji semua token bersamaan
+        env:
+          SEMUA: ${{ toJSON(secrets) }}
+        run: python3 scripts/uji_kunci.py
