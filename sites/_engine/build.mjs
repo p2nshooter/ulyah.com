@@ -564,6 +564,11 @@ export async function build(domain, { quiet = false } = {}) {
     files.push(path);
   };
   let theme = null;
+  // Pemilik, 28 Des 2026: 15 domain .my.id didaftarkan di Search Console „untuk SEO“, tetapi semuanya masih noindex karena
+  // "draft". Situs draf kini terbuka sendiri untuk Google begitu isinya cukup: 12 artikel lengkap atau lebih. Topik yang
+  // masih kosong tetap noindex dan tidak masuk sitemap.
+  const siapIndeks = !site0.draft || (primary.articles.length >= 12 && primary.articles.every((a) => a.words >= 1000));
+  const kosong = new Set(editions.flatMap((ed) => ed.categories.filter((c) => !c.articles.length).map((c) => c.url)));
 
   for (const ed of editions) {
     const { site, paths, articles, categories, pages, fmtDate } = ed;
@@ -603,8 +608,8 @@ export async function build(domain, { quiet = false } = {}) {
         alternates(path),
         // A site still being written ("draft": true) is already online so its
         // domain carries the AdSense meta tag, loader and ads.txt, but it stays
-        // out of search results until its library is complete.
-        noindex || site.draft ? `<meta name="robots" content="noindex, follow">` : `<meta name="robots" content="index, follow, max-image-preview:large">`,
+        // out of search results until it has enough to read (siapIndeks above).
+        noindex || !siapIndeks || kosong.has(path) ? `<meta name="robots" content="noindex, follow">` : `<meta name="robots" content="index, follow, max-image-preview:large">`,
         `<meta name="theme-color" content="${esc(site.themeColor || "#000000")}">`,
         `<link rel="icon" href="${favicon}" type="image/svg+xml">`,
         has("favicon.ico") ? `<link rel="icon" href="/favicon.ico" sizes="48x48">` : "",
@@ -765,7 +770,7 @@ export async function build(domain, { quiet = false } = {}) {
   const todayIso = day;
   const urls = editions.flatMap((ed) => [
     { loc: ed.home, lastmod: ed.articles[0]?.updated || todayIso },
-    ...ed.categories.map((c) => ({ loc: c.url, lastmod: c.articles[0]?.updated || todayIso })),
+    ...ed.categories.filter((c) => c.articles.length).map((c) => ({ loc: c.url, lastmod: c.articles[0]?.updated || todayIso })),
     ...ed.articles.map((a) => ({ loc: a.url, lastmod: a.updated })),
     ...ed.pages.map((p) => ({ loc: p.url, lastmod: p.updated || todayIso })),
     // Pages a theme adds itself (an index of every guide, for instance), unless they ask not to be indexed.

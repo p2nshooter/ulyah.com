@@ -1,0 +1,72 @@
+{
+  "domain": "v-deo.my.id",
+  "since": "2026-12-28",
+  "name": "BIOSKARA",
+  "expansion": "Film, Video & the Craft of Moving Pictures",
+  "tagline": "Guides to how films, videos and animations are made, and how to see more when you watch them",
+  "description": "BIOSKARA explains moving pictures: film history, story and script, shooting video, editing, sound and animation, in clear guides for makers and viewers.",
+  "lang": "en",
+  "locale": "en-GB",
+  "ogLocale": "en_GB",
+  "trackId": "v-deo-my-id",
+  "worker": "v-deo-my-id",
+  "themeColor": "#12142a",
+  "email": "salam@ulyah.com",
+  "draft": true,
+  "photoMotion": "drift",
+  "author": "BIOSKARA editorial team",
+  "fonts": "https://fonts.googleapis.com/css2?family=Limelight&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,700;1,400&display=swap",
+  "paths": {
+    "article": "/scenes/",
+    "category": "/reels/"
+  },
+  "categories": [
+    {
+      "slug": "film-history",
+      "name": "Film History",
+      "icon": "projector",
+      "description": "From magic lanterns and silent comedies to sound, colour and digital cinema: the inventions, people and turning points that shaped moving pictures, in Indonesia and the world."
+    },
+    {
+      "slug": "story-and-script",
+      "name": "Story & Script",
+      "icon": "script",
+      "description": "Ideas, characters, structure, dialogue and storyboards: how to turn a thought into scenes that can be filmed, even for a video of only one minute."
+    },
+    {
+      "slug": "shooting-video",
+      "name": "Shooting Video",
+      "icon": "camera",
+      "description": "Framing, movement, light, focus and exposure for phones and cameras: practical ways to record steady, clear pictures that will cut together well later."
+    },
+    {
+      "slug": "editing-and-effects",
+      "name": "Editing & Effects",
+      "icon": "scissors",
+      "description": "Cuts, rhythm, continuity, colour, titles and simple visual effects: what happens between the last take and the finished film, whatever software you use."
+    },
+    {
+      "slug": "sound-on-screen",
+      "name": "Sound on Screen",
+      "icon": "mic",
+      "description": "Clean dialogue, room tone, foley, music and mixing: why viewers forgive a rough picture but rarely a bad soundtrack, and how to get sound right at home."
+    },
+    {
+      "slug": "animation",
+      "name": "Animation",
+      "icon": "flipbook",
+      "description": "Flipbooks, stop motion, drawn and digital animation: timing, spacing, key poses and the small tricks that make still pictures seem alive."
+    }
+  ],
+  "menu": [
+    { "label": "About", "href": "/about/" },
+    { "label": "Editorial Policy", "href": "/editorial-policy/" },
+    { "label": "Contact", "href": "/contact/" }
+  ],
+  "legal": [
+    { "label": "Privacy Policy", "href": "/privacy-policy/" },
+    { "label": "Cookie Policy", "href": "/cookie-policy/" },
+    { "label": "Terms of Use", "href": "/terms/" },
+    { "label": "Disclaimer", "href": "/disclaimer/" }
+  ]
+}

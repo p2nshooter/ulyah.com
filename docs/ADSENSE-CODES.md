@@ -10,6 +10,11 @@ Situs di `sites/` juga punya salinan di `sites/<domain>/ADSENSE.txt`.
 karakter saja dari file itu. Situs lain diperiksa di browser oleh
 `.github/workflows/site-audit.yml`.
 
+> **28 Des 2026 — mediabahari.id MENDAPAT KODE `ca-pub-6560360898389273`.** Pemilik: „Kasih kode ads.txt ini di media bahari
+> google.com, pub-6560360898389273, DIRECT, f08c47fec0942fa0“. Situs berita Media Bahari ada di repo axtodev (`portal-berita/`,
+> kode diatur di portal → Pengaturan, cadangan variabel `ADSENSE`): 1 cuplikan di halaman yang diindeks, 1 tag meta, 1 baris
+> ads.txt. Domain lain tidak berubah.
+
 > **25 Des 2026 — xdaily.xyz dan odaily.xyz beriklan lagi dengan `ca-pub-4906992051458194`** (akun yang sama dengan luaja.com):
 > 1 cuplikan, 1 tag meta, 1 baris ads.txt. Domain lain tidak berubah.
 

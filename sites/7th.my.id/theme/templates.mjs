@@ -129,7 +129,7 @@ const card = (ctx, a, extra = "") => `<article class="nsk-card ${extra}">
     <span class="nsk-card__shelf">${icon(a.cat.icon, "nsk-card__icon")}${ctx.esc(a.cat.name)}</span>
     <h3 class="nsk-card__title">${ctx.esc(a.title)}</h3>
     <p class="nsk-card__sum">${ctx.esc(a.description)}</p>
-    <span class="nsk-card__foot">${a.minutes} menit baca <span aria-hidden="true">→</span></span>
+    <span class="nsk-card__foot">${a.minutes} min read <span aria-hidden="true">→</span></span>
   </a>
 </article>`;
 
@@ -163,7 +163,7 @@ ${first ? `<section class="nsk-picks" aria-label="Editors' picks">
       <span class="nsk-shelf__icon">${icon(c.icon)}</span>
       <span class="nsk-shelf__name">${esc(c.name)}</span>
       <span class="nsk-shelf__desc">${esc(c.description)}</span>
-      <span class="nsk-shelf__count">${c.articles.length === 1 ? "piece" : "pieces"}</span>
+      <span class="nsk-shelf__count">${c.articles.length} ${c.articles.length === 1 ? "piece" : "pieces"}</span>
     </a></li>`).join("\n    ")}
   </ul>
 </section>
@@ -204,7 +204,7 @@ export function category(ctx, c) {
   <span class="nsk-pagehead__icon">${icon(c.icon)}</span>
   <h1>${esc(c.name)}</h1>
   <p class="nsk-pagehead__lead">${esc(c.description)}</p>
-  <p class="nsk-pagehead__count">${c.articles.length === 1 ? "piece" : "pieces"} on this shelf</p>
+  <p class="nsk-pagehead__count">${c.articles.length} ${c.articles.length === 1 ? "piece" : "pieces"} on this shelf</p>
 </header>
 ${c.articles.length ? `<section class="nsk-latest nsk-latest--shelf" aria-label="${esc(c.name)}"><div class="nsk-grid">
   ${c.articles.map((a) => card(ctx, a)).join("\n  ")}
@@ -233,7 +233,7 @@ export function article(ctx, a) {
     <p class="nsk-read__shelf">${icon(a.cat.icon, "nsk-read__icon")}<span>${esc(a.cat.name)}</span></p>
     <h1 class="nsk-read__title">${esc(a.title)}</h1>
     <p class="nsk-read__lead">${esc(a.description)}</p>
-    <p class="nsk-read__meta"><span>By ${esc(site.author)}</span> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Updated <time datetime="${a.updated}">${a.updatedLabel}</time></span>` : ""} · <span>${a.minutes} menit baca</span></p>
+    <p class="nsk-read__meta"><span>By ${esc(site.author)}</span> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Updated <time datetime="${a.updated}">${a.updatedLabel}</time></span>` : ""} · <span>${a.minutes} min read</span></p>
   </header>
   <div class="nsk-read__body">
     ${toc.length > 2 ? `<nav class="nsk-toc" aria-label="Contents"><p class="nsk-toc__title">Contents</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}

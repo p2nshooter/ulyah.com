@@ -6,7 +6,7 @@
  domain yg tercantum … Sisa domain yg lain yg tidak di cantumkan kode adsense nya di bersihkan total
  untuk nunggu di berikan kode baru“.
 
- Domain beriklan : 17 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
+ Domain beriklan : 18 (satu akun, satu cuplikan, satu tag meta, satu baris ads.txt)
  Domain bersih   : 26 (tanpa cuplikan, tanpa tag meta, tanpa ads.txt)
 
 ---------------------------------------------------------------------
@@ -28,7 +28,7 @@
    jenius.es       ← ulyah.com · jenius/src/lib/adsense.ts
    zevok.de        ← ulyah.com
 
-[dawa.im, 1fr.fr, xad.es, tilawa.de, ulyah.com]
+[dawa.im, 1fr.fr, xad.es, tilawa.de, ulyah.com, mediabahari.id]
 
  Ads.txt :
  google.com, pub-6560360898389273, DIRECT, f08c47fec0942fa0
@@ -45,6 +45,7 @@
    xad.es          ← ulyah.com · apps/web (tenant xad) · src/lib/ad-config.ts + repo xad
    tilawa.de       ← ulyah.com · apps/web (tenant tilawa) · src/lib/ad-config.ts
    ulyah.com       ← ulyah.com · apps/web (tenant ulyah) · src/lib/ad-config.ts
+   mediabahari.id  ← axtodev · portal-berita (portal → Pengaturan / variabel ADSENSE)
 
 [luaja.com, xdaily.xyz, odaily.xyz]
 
