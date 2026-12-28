@@ -14,6 +14,7 @@ const F = process.env.FOLDER_SITUS || "sites";
 const [, , tugas, berkas, arg] = process.argv;
 const ambil = (md, k) => new RegExp(`^${k}:\\s*"?(.*?)"?\\s*$`, "m").exec(md.split(/\n---\n/)[0])?.[1] ?? "";
 const q = (s) => `"${String(s).replace(/"/g, "'")}"`;
+const baca = (p) => { try { return readFileSync(p); } catch { return null; } }; // null = berkasnya tidak ada
 const isiFM = (md, k, v) => { const i = md.indexOf("\n---\n", 4); return `${md.slice(0, i).split("\n").filter((l) => !l.startsWith(`${k}: `)).join("\n")}\n${k}: ${v}${md.slice(i)}`; };
 
 if (tugas === "siapkan") {
@@ -48,17 +49,16 @@ if (tugas === "siapkan") {
   const antre = JSON.parse(readFileSync(berkas, "utf8"));
   const satu = async (x) => {
     const foto = join(arg, `${x.n}.webp`), p = join(F, x.d, "content", "articles", x.f);
-    if (!existsSync(foto) || !existsSync(p)) return;
-    const md = readFileSync(p, "utf8");
-    if (ambil(md, "image")) return; // sudah dilukis mesin lain
-    const nama = x.f.replace(/\.md$/, ".webp"), data = readFileSync(foto);
-    if (data.length < 8000) return; // gambar kosong atau hitam
+    const data = baca(foto), md = baca(p)?.toString("utf8");
+    if (!data || !md || data.length < 8000 || ambil(md, "image")) return; // gambar kosong, atau sudah dilukis mesin lain
+    const nama = x.f.replace(/\.md$/, ".webp");
     try {
       await r2Put(kunciGambar(x.d, nama), data, "image/webp");
       const lang = JSON.parse(readFileSync(join(F, x.d, "site.json"), "utf8")).lang;
       for (const [q0, bahasa] of [[p, lang], [join(F, x.d, "content", "en", "articles", x.f), "en"]]) {
-        if (!existsSync(q0)) continue;
-        const t = readFileSync(q0, "utf8"), baru = isiFM(isiFM(t, "image", `/img/${nama}`), "imageAlt", q(ambil(t, "title")));
+        const t = baca(q0)?.toString("utf8");
+        if (!t) continue;
+        const baru = isiFM(isiFM(t, "image", `/img/${nama}`), "imageAlt", q(ambil(t, "title")));
         writeFileSync(q0, baru);
         await r2Put(kunciArtikel(x.d, bahasa, x.f), baru, "text/markdown; charset=utf-8");
       }
