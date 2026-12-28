@@ -99,6 +99,26 @@ def bersih(api, user, jam, ya):
     print(f"{n} sesi macet {'dihapus' if ya else 'ditemukan'}")
 
 
+def isi(api, user, jam):
+    """Isi notebook yang macet sebelum dihapus: baris awal kode, ukuran, dan jumlah berkas hasil."""
+    for slug, w in daftar(api, 4):
+        if not slug.startswith(AWALAN) or umur(w) is None or umur(w) < jam or status(api, f"{user}/{slug}") != "queued":
+            continue
+        t = Path(tempfile.mkdtemp())
+        try:
+            api.kernels_pull(f"{user}/{slug}", str(t), quiet=True)
+            kode = next((x for x in t.iterdir() if x.suffix in (".py", ".ipynb")), None)
+            teks = kode.read_text(errors="replace") if kode else ""
+            awal = next((b for b in teks.splitlines() if b.strip()), "")[:110]
+        except BaseException as e:
+            teks, awal = "", f"tidak terbaca ({type(e).__name__})"
+        try:
+            hasil = len(getattr(api.kernels_list_files(f"{user}/{slug}"), "files", None) or [])
+        except BaseException as e:
+            hasil = f"? {type(e).__name__}"
+        print(f"  {slug}: {len(teks)} huruf kode, {hasil} berkas hasil · {awal}")
+
+
 def coba(api, user, menit):
     slug = f"uji-gpu-{time.strftime('%m%d-%H%M', time.gmtime())}"
     kerja = Path(tempfile.mkdtemp())
@@ -126,9 +146,9 @@ def coba(api, user, menit):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("tugas", choices=["lihat", "bersih", "coba"])
+    ap.add_argument("tugas", choices=["lihat", "isi", "bersih", "coba"])
     ap.add_argument("--hari", type=int, default=7); ap.add_argument("--jam", type=float, default=3)
     ap.add_argument("--menit", type=int, default=20); ap.add_argument("--ya", action="store_true")
     a = ap.parse_args()
     api, user = masuk()
-    {"lihat": lambda: lihat(api, user, a.hari), "bersih": lambda: bersih(api, user, a.jam, a.ya), "coba": lambda: coba(api, user, a.menit)}[a.tugas]()
+    {"lihat": lambda: lihat(api, user, a.hari), "isi": lambda: isi(api, user, a.jam), "bersih": lambda: bersih(api, user, a.jam, a.ya), "coba": lambda: coba(api, user, a.menit)}[a.tugas]()
