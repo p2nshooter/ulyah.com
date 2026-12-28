@@ -4,7 +4,7 @@
   python3 dorong.py <kernel.py> <folder-keluaran> [--nama slug] [--cpu] [--offline] [--model ref]...
 
 Token: env KAGGLE_API_TOKEN (KGAT_…). Nama akun tidak pernah dicetak (repo publik).
-Keluar 0 = notebook selesai · 2 = kuota GPU mingguan habis · 3 = token tidak bisa dipakai · 1 = gagal.
+Keluar 0 = notebook selesai · 2 = kuota GPU habis atau GPU tidak pernah mulai · 3 = token tidak bisa dipakai · 1 = gagal.
 """
 import argparse, json, os, re, sys, tempfile, time
 from pathlib import Path
@@ -17,6 +17,7 @@ ap.add_argument("--offline", action="store_true", help="tanpa internet (akun bel
 ap.add_argument("--model", action="append", default=[], help="Kaggle Model yang dipasang, owner/model/framework/variasi/versi")
 ap.add_argument("--tunggu-slot-menit", type=int, default=90)
 ap.add_argument("--batas-menit", type=int, default=420)
+ap.add_argument("--batas-antre-menit", type=int, default=45, help="sesi yang belum mulai setelah ini dihapus (slotnya dipakai bersama)")
 ap.add_argument("--ekor", type=int, default=60, help="baris akhir log notebook yang ditampilkan")
 a = ap.parse_args()
 keluar = Path(a.keluar); keluar.mkdir(parents=True, exist_ok=True)
@@ -79,6 +80,14 @@ while time.time() - t0 < a.batas_menit * 60:
         print(f"kaggle: {status} setelah {int((time.time() - t0) / 60)} menit", flush=True); terakhir = status
     if status in ("complete", "error", "cancelacknowledged", "cancel_acknowledged"):
         break
+    # Sesi yang antre menahan slot akun 12 jam dan menghentikan mesin lain (26–28 Des 2026); Kaggle tidak punya perintah
+    # batal, jadi notebook yang belum mulai dihapus.
+    if status in ("queued", "unknown") and time.time() - t0 > a.batas_antre_menit * 60:
+        try:
+            api.kernels_delete(ref, no_confirm=True); print(f"kaggle: tidak mulai dalam {a.batas_antre_menit} menit, sesi dilepas", flush=True)
+        except BaseException as e:
+            print("kaggle: sesi macet tidak bisa dilepas:", bersih(e))
+        sys.exit(2)
 try:
     api.kernels_output(ref, str(keluar), quiet=True)
 except BaseException as e:

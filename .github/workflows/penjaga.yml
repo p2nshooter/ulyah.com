@@ -1,0 +1,44 @@
+name: Penjaga mesin
+
+# Pemilik, 28 Des 2026: „full otomatis tanpa pengendali … pastikan tidak pernah mati, jgn sampe hanya jalan selama 7 hari“.
+# Tiap 6 jam mesin yang gagal atau dilewati jadwal GitHub dijalankan lagi (berkas=batas jam sejak jalan terakhir yang
+# berhasil). Yang hanya bisa dikerjakan pemilik ditulis di satu Issue. Isi: .github/penjaga.mjs. Gratis, tanpa layanan lain.
+on:
+  schedule:
+    - cron: '44 3,9,15,21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write # laporan mingguan LAPORAN-MESIN.md
+  actions: write # menjalankan lagi mesin
+  issues: write # satu Issue bila pemilik dibutuhkan
+
+concurrency:
+  group: penjaga
+  cancel-in-progress: false
+
+jobs:
+  jaga:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Lepas sesi Kaggle yang antre tanpa pernah mulai
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: pip install -q 'kaggle>=2.2' && python3 sites/_engine/kaggle/sesi.py bersih --jam 3 --ya || true
+      - name: Jaga mesin
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CABANG: ${{ github.event.repository.default_branch }}
+          MESIN: pusat.yml=13 film.yml=12 mesin-artikel.yml=9 mesin-artikel-kaggle.yml=13 foto-artikel-colab.yml=26 kolam-ai.yml=15
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          COLAB_CLIENT_ID: ${{ secrets.COLAB_CLIENT_ID }}
+          COLAB_CLIENT_SECRET: ${{ secrets.COLAB_CLIENT_SECRET }}
+          COLAB_REFRESH_TOKEN: ${{ secrets.COLAB_REFRESH_TOKEN }}
+        run: node .github/penjaga.mjs

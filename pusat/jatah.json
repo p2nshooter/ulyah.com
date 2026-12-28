@@ -1,0 +1,36 @@
+{
+  "catatan": "Pembagian kerja semua mesin (pemilik, 28 Des 2026). Dibaca pusat.mjs setiap hari; mesin di tiap repo mengikuti pusat/perintah.json. Semua gratis. Tidak ada kunci, nama akun, dompet, atau saldo di berkas ini.",
+  "tulis": { "film_stok": 3, "bahari_per_giliran": 6, "bahari_stok": 14 },
+  "film": {
+    "aisign": { "repo": "aisign", "cabang": "main", "mulai": 1000 },
+    "vdeo": { "repo": "Vdeo", "cabang": "claude/busy-dirac-rzbiim", "mulai": 1000 },
+    "ulyah": { "repo": "ulyah.com", "cabang": "main", "mulai": 0 }
+  },
+  "alat": [
+    { "nama": "GitHub Actions, 2 CPU pusat", "jenis": "CPU", "keadaan": "aktif", "tugas": "perintah harian, mencari berita, menulis naskah film dan berita, memeriksa judul ganda" },
+    { "nama": "Google Colab, akun aisign", "jenis": "GPU T4", "keadaan": "aktif, tanpa batas 7 hari", "tugas": "gambar dan klip film aisign.my.id" },
+    { "nama": "Google Colab, akun Vdeo", "jenis": "GPU T4", "keadaan": "aktif, tanpa batas 7 hari", "tugas": "gambar dan klip film v-deo.my.id" },
+    { "nama": "Google Colab, akun ulyah.com", "jenis": "GPU T4", "keadaan": "aktif, tanpa batas 7 hari", "tugas": "gambar dan klip film ulyah.com, foto artikel 35 situs" },
+    { "nama": "Google Colab, akun axtodev", "jenis": "GPU T4", "keadaan": "aktif, tanpa batas 7 hari", "tugas": "Media Bahari: ilustrasi, dan menulis bila naskah pusat belum ada" },
+    { "nama": "Kaggle akun A (token ulyah.com, dipakai juga Vdeo dan aisign)", "jenis": "CPU", "keadaan": "terverifikasi; GPU tidak mendapat mesin sejak 26 Des, jadi dipakai 5 lajur CPU", "tugas": "artikel 35 situs" },
+    { "nama": "Kaggle akun B (token th)", "jenis": "GPU T4 x2", "keadaan": "terverifikasi", "tugas": "lukisan Paviliun" },
+    { "nama": "Kaggle akun C dan D (token th lama)", "jenis": "CPU tanpa internet", "keadaan": "belum diverifikasi", "tugas": "tidak dipakai: tanpa internet model tidak bisa diunduh" },
+    { "nama": "Workers AI tiap akun Cloudflare", "jenis": "GPU Cloudflare", "keadaan": "aktif, 10.000 neuron per akun per hari", "tugas": "Rubiy, Salon AXTO, alhuda, artikel harian dan foto artikel" }
+  ],
+  "mesin": [
+    { "repo": "ulyah.com", "alur": "pusat.yml", "nama": "Pusat: perintah dan naskah", "alat": "CPU GitHub", "target": 0, "satuan": "naskah", "hitung": "naskah", "jam": 13 },
+    { "repo": "aisign", "alur": "film.yml", "nama": "Film AI SIGN", "alat": "Colab T4 + CPU GitHub", "target": 2, "satuan": "film", "hitung": "film:aisign", "jam": 10 },
+    { "repo": "Vdeo", "alur": "film.yml", "nama": "Film v-deo", "alat": "Colab T4 + CPU GitHub", "target": 2, "satuan": "film", "hitung": "film:vdeo", "jam": 10 },
+    { "repo": "ulyah.com", "alur": "film.yml", "nama": "Film ulyah.com", "alat": "Colab T4 + CPU GitHub", "target": 2, "satuan": "film", "hitung": "film:ulyah", "jam": 12 },
+    { "repo": "axtodev", "alur": "mesin-berita.yml", "nama": "Berita Media Bahari", "alat": "naskah CPU pusat, ilustrasi Colab T4", "target": 12, "satuan": "berita", "hitung": "bahari", "jam": 13 },
+    { "repo": "ulyah.com", "alur": "mesin-artikel.yml", "nama": "Artikel harian 35 situs", "alat": "Workers AI + kunci gratis", "target": 35, "satuan": "artikel", "hitung": "artikel", "jam": 9 },
+    { "repo": "ulyah.com", "alur": "mesin-artikel-kaggle.yml", "nama": "Artikel tambahan 35 situs", "alat": "Kaggle akun A, 5 lajur CPU", "target": 150, "satuan": "artikel", "hitung": "", "jam": 13 },
+    { "repo": "ulyah.com", "alur": "foto-artikel-colab.yml", "nama": "Foto artikel", "alat": "Colab T4", "target": 300, "satuan": "foto", "hitung": "foto", "jam": 26 },
+    { "repo": "th", "alur": "artikel.yml", "nama": "Artikel 5 situs th", "alat": "Workers AI + GitHub Models", "target": 10, "satuan": "artikel", "hitung": "th", "jam": 9 },
+    { "repo": "th", "alur": "lukis-kaggle.yml", "nama": "Lukisan Paviliun", "alat": "Kaggle akun B, GPU T4 x2", "target": 700, "satuan": "karya NFT", "hitung": "axto", "jam": 15 },
+    { "repo": "axto", "alur": "salon.yml", "nama": "Salon AXTO", "alat": "Workers AI", "target": 0, "satuan": "karya NFT", "hitung": "", "jam": 10 },
+    { "repo": "axto", "alur": "axto-statis.yml", "nama": "Bangun ulang situs museum", "alat": "CPU GitHub", "target": 0, "satuan": "", "hitung": "", "jam": 12 },
+    { "repo": "Rubiy", "alur": "studio.yml", "nama": "Studio Rubiy", "alat": "Workers AI", "target": 50, "satuan": "karya NFT", "hitung": "rubiy", "jam": 10 },
+    { "repo": "alhuda", "alur": "pelukis.yml", "nama": "Pelukis alhuda", "alat": "Workers AI", "target": 0, "satuan": "gambar", "hitung": "", "jam": 14 }
+  ]
+}
