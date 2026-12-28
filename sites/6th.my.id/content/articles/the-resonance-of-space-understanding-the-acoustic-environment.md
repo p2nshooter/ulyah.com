@@ -3,6 +3,8 @@ title: "The Resonance of Space: Understanding the Acoustic Environment for Tradi
 description: "Learn how room geometry, surface materials, and spatial arrangement dictate the clarity and depth of traditional Indonesian and world instrument ensembles."
 category: listening-and-understanding
 date: 2026-12-27
+image: /img/the-resonance-of-space-understanding-the-acoustic-environment.webp
+imageAlt: "The Resonance of Space: Understanding the Acoustic Environment for Traditional Ensembles"
 ---
 When you strike a bronze gong or pluck the strings of a sasando, the music does not stop at the physical edge of the instrument. The sound waves immediately begin a journey, colliding with walls, bouncing off ceilings, and interacting with the very air around you. For the student of traditional music, understanding this phenomenon is as vital as mastering the scales themselves. We often focus our attention on the craftsmanship of the wood or the purity of the metal, yet we frequently overlook the invisible partner in every performance: the acoustic environment.
 

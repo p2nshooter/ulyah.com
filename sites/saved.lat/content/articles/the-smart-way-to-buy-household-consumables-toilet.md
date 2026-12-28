@@ -7,6 +7,8 @@ bacaan:
   - Federal Trade Commission: Online shopping | https://consumer.ftc.gov/articles/online-shopping
   - Consumer Financial Protection Bureau: 25 tips to improve your financial well-being | https://www.consumerfinance.gov/archive/blog/get-money-smart-25-tips-improve-your-financial-well-being/
   - Consumer Financial Protection Bureau: How to create a budget and stick with it | https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/
+image: /img/the-smart-way-to-buy-household-consumables-toilet.webp
+imageAlt: "The Smart Way to Buy Household Consumables: Toilet Paper, Soap, and Cleaning Essentials"
 ---
 Running out of hand soap or toilet paper is a minor household crisis that usually happens at the most inconvenient moment. To avoid these panics, most people turn to the nearest shop and grab whatever is available, often choosing the most visible or easiest-to-carry option. While this solves the immediate problem, it is one of the most inefficient ways to manage a household budget.
 

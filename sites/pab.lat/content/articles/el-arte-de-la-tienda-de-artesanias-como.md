@@ -3,6 +3,8 @@ title: "El arte de la tienda de artesanías: cómo comprar recuerdos auténticos
 description: "Aprende a distinguir la artesanía real de la producción industrial, entender su valor cultural y comprar de forma justa en mercados y talleres de la región."
 category: ciudades-y-cultura
 date: 2026-12-26
+image: /img/el-arte-de-la-tienda-de-artesanias-como.webp
+imageAlt: "El arte de la tienda de artesanías: cómo comprar recuerdos auténticos y éticos en América Latina"
 ---
 Entrar en una tienda de artesanías en un mercado de Oaxaca, en una calle de Cusco o en un puesto junto al Amazonas puede ser una experiencia abrumadora. Entre estantes saturados de colores y texturas, es fácil perderse en la marea de objetos que prometen capturar la esencia del lugar. Sin embargo, no todo lo que brilla o parece tradicional tiene una raíz profunda; existe una línea muy clara que separa el objeto producido en serie, diseñado para el consumo rápido, de la pieza que realmente late con la identidad de un pueblo.
 

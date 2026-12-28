@@ -3,6 +3,8 @@ title: "How Muscles Work: Contraction, Fibers, and the Mechanics of Movement"
 description: "Discover the biological machinery behind every movement, from the blink of an eye to a heavy lift, exploring how protein filaments slide to create force."
 category: the-human-body
 date: 2026-12-27
+image: /img/how-muscles-work-contraction-fibers-and-the-mechanics.webp
+imageAlt: "How Muscles Work: Contraction, Fibers, and the Mechanics of Movement"
 ---
 Every movement you make, from the lightning-fast blink of an eye to the steady, rhythmic beat of your heart, is powered by muscle. These tissues are far more than just "meat"; they are sophisticated biological machines capable of incredible precision and strength. While we often think of muscles only when we are exercising at the gym, they are working every second of your life, maintaining your posture, circulating your blood, and even helping you digest your food.
 

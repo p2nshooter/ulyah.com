@@ -3,6 +3,8 @@ title: "The Weight of the Sky: Decoding the Structural Logic of Massive Masonry 
 description: "Learn to read the invisible forces of gravity and compression that allow ancient stone temples and cathedrals to stand against the crushing weight of time."
 category: reading-buildings
 date: 2026-12-26
+image: /img/the-weight-of-the-sky-decoding-the-structural.webp
+imageAlt: "The Weight of the Sky: Decoding the Structural Logic of Massive Masonry and Stone Vaulting"
 ---
 When we gaze upon the soaring stone vaults of a cathedral or the massive, weathered walls of an ancient temple, we are often seduced by the permanence of the material. We see the intricate carvings and the weathered textures, perceiving the structure as an immovable object that has simply existed through the centuries. Yet, to view these monuments as static entities is to misunderstand their very essence. A great stone building is not a finished product of stillness; it is a continuous, active performance of physics, a high-stakes negotiation between the relentless pull of the earth and the structural ingenuity of the builder.
 

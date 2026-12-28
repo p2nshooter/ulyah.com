@@ -7,6 +7,8 @@ bacaan:
   - Verbraucherzentrale: Umweltfreundliche Putzmittel – vier Mittel reichen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
   - Verbraucherzentrale: Putzmittel und Chemikalien im Haushalt – Gefahrenzeichen und UFI-Codes | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/putzmittel-und-chemikalien-im-haushalt-gefahrenzeichen-und-uficodes-7527
+image: /img/spulmaschine-pflegen-so-verhinderst-du-kalk-fettablagerungen-und.webp
+imageAlt: "Spülmaschine pflegen: So verhinderst du Kalk, Fettablagerungen und unangenehme Gerüche"
 ---
 Die Gläser im Schrank sind nicht mehr kristallklar, der Geschirrspüler hinterlässt einen schmierigen Film auf den Tellern oder – noch unangenehmer – es steigt ein muffiger Geruch aus der Maschine auf, sobald du die Tür öffnest. Was zunächst wie ein Problem mit dem Spülmittel wirkt, ist in den meisten Fällen ein Zeichen dafür, dass die Technik im Inneren der Maschine unter der Last der täglichen Arbeit leidet. Eine Spülmaschine ist ein hochkomplexes System, das ständig mit aggressiven Stoffen wie Fett, Proteinen und mineralischem Kalk konfrontiert wird.
 

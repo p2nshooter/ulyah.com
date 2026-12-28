@@ -2,6 +2,8 @@
 slug: the-art-of-brioche-dough-kneading-techniques-fermentation
 title: "The Art of Brioche Dough: Kneading Techniques, Fermentation, and Fat Balance"
 description: "Master enriched dough: learn how to incorporate butter, control temperature, and achieve a luxury loaf bread with a cloud-like texture."
+image: /img/el-arte-de-la-masa-de-brioche-tecnica.webp
+imageAlt: "The Art of Brioche Dough: Kneading Techniques, Fermentation, and Fat Balance"
 ---
 Those who approach the world of baking for the first time often think that the magic lies solely in flour, water, and yeast. However, there is a threshold where bread ceases to be a mere accompaniment and becomes a piece of technical pastry: the territory of brioche. Achieving that melt-in-the-mouth crumb, with its deep buttery aroma and silky texture, requires more than just following a recipe; it demands an understanding of the chemistry of the ingredients that transform a simple dough into a complex and delicate structure.
 

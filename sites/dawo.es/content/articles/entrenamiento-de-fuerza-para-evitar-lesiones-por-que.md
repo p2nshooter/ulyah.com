@@ -7,6 +7,8 @@ bacaan:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/
+image: /img/entrenamiento-de-fuerza-para-evitar-lesiones-por-que.webp
+imageAlt: "Entrenamiento de fuerza para evitar lesiones: por qué no es solo para ganar músculo"
 ---
 Existe una idea errónea muy extendida en el mundo del deporte amateur: la creencia de que levantar pesas es una actividad exclusiva para quienes buscan transformar su físico o ganar volumen muscular. Para el corredor que solo quiere sumar kilómetros, el jugador de pádel que busca mejorar su movilidad o el futbolista que intenta mantener la intensidad, el gimnasio suele percibirse como un mal necesario o, directamente, como algo ajeno a sus objetivos.
 

@@ -7,6 +7,8 @@ bacaan:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Bayerische Gartenakademie: Infoschrift Mischkulturen im Gemüsegarten | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/247859/index.php
   - Umweltbundesamt: Pflanzenschutz im Gemüsegarten | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/pflanzenschutz-im-gemuesegarten
+image: /img/wurzeln-und-rhizome-exotische-schatze-wie-ingwer-und.webp
+imageAlt: "Wurzeln und Rhizome: Exotische Schätze wie Ingwer und Kurkuma im Bio-Garten anbauen"
 ---
 Wer in seinem Bio-Garten über den Tellerrand von Kartoffeln und Zwiebeln hinausblicken möchte, findet in Rhizomen faszinierende Gewürze, die oft als rein exotisch gelten. Diese unterirdischen Speicherorgane sind weit mehr als nur Geschmacksgeber; sie sind kleine Kraftpakete der Natur, die in einem gut gepflegten Garten unter besonderen Bedingungen gedeihen können. Ingwer und Kurkuma bringen nicht nur eine aromatische Vielfalt auf den Teller, sondern bereichern auch die Struktur deines Beetes mit ihrem üppigen, tropisch anmutenden Blattwerk.
 

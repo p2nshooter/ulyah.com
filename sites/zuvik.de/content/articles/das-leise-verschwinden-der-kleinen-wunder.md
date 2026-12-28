@@ -3,6 +3,8 @@ title: "Das leise Verschwinden der kleinen Wunder"
 description: "Wenn Kinder plötzlich aufhören, über kleine Dinge zu staunen, begleiten wir den Übergang von der kindlichen Neugier zur rationalen Welt der Erwachsenen."
 category: zusammenleben-zuhause
 date: 2026-12-27
+image: /img/das-leise-verschwinden-der-kleinen-wunder.webp
+imageAlt: "Das leise Verschwinden der kleinen Wunder"
 ---
 Es war ein goldener Oktobernachmittag, als die Familie im Wald spazieren ging. Leni, gerade einmal vier Jahre alt, war sonst diejenige, die jeden Stein umdrehte und jedes Rascheln im Gebüsch mit einem aufgeregten „Schau mal!“ kommentierte. Ihre Eltern erwarteten wie immer ein Abenteuer, ein kleines Spektakel der Natur, das sie gemeinsam teilen würden.
 

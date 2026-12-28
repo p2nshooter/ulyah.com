@@ -7,6 +7,8 @@ bacaan:
   - Federal Trade Commission: Online shopping | https://consumer.ftc.gov/articles/online-shopping
   - Consumer Financial Protection Bureau: 25 tips to improve your financial well-being | https://www.consumerfinance.gov/archive/blog/get-money-smart-25-tips-improve-your-financial-well-being/
   - Consumer Financial Protection Bureau: How to create a budget and stick with it | https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/
+image: /img/the-smart-way-to-buy-bulk-food-avoiding.webp
+imageAlt: "The Smart Way to Buy Bulk Food: Avoiding the Hidden Costs of Large Packs"
 ---
 Buying in bulk is often presented as the ultimate way to slash your grocery bill. The logic seems sound: larger quantities should mean a better deal, allowing you to stock your pantry and reduce the frequency of your shopping trips. In a household looking to stretch every penny, the prospect of significant savings on staples is incredibly tempting.
 

@@ -2,6 +2,8 @@
 slug: the-art-of-amber-history-types-and-how
 title: "The Art of Amber: History, Types, and How to Identify Authentic Pieces"
 description: "A rigorous guide to amber, from its organic origins to the key methods for distinguishing an authentic piece from a plastic or synthetic imitation."
+image: /img/el-arte-de-la-piedra-de-ambar-historia.webp
+imageAlt: "The Art of Amber: History, Types, and How to Identify Authentic Pieces"
 ---
 For centuries, amber has captivated the imagination of those seeking something in nature that transcends the purely mineral. Unlike diamonds or sapphires, which are born from pressure and heat in the depths of the earth, amber tells a story of life, of ancient forests, and of the slow transformation of organic matter. It is not a stone in the strict geological sense, but rather a fragment of suspended time that has survived entire eras to reach our hands.
 

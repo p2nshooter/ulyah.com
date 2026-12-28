@@ -3,6 +3,8 @@ title: "The Anatomy of Resonance: Understanding the Sympathetic Vibrations of th
 description: "Explore the fascinating acoustic phenomenon of sympathetic resonance and how it shapes the unique, shimmering texture of a traditional Indonesian ensemble."
 category: listening-and-understanding
 date: 2026-12-28
+image: /img/the-anatomy-of-resonance-understanding-the-sympathetic-vibrations.webp
+imageAlt: "The Anatomy of Resonance: Understanding the Sympathetic Vibrations of the Gamelan"
 ---
 To the casual listener, a gamelan ensemble may initially sound like a collection of distinct, percussive strikes—a rhythmic sequence of bronze hitting bronze. Yet, if you sit quietly in the center of a *pendopo*, you will notice something more elusive: a shimmering, breathing quality that seems to hang in the air long after the mallets have lifted. This is not merely the decay of individual notes, but a complex web of acoustic interactions where the instruments appear to communicate with one another through the air itself.
 

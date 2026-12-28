@@ -7,6 +7,8 @@ bacaan:
   - Federal Trade Commission: Online shopping | https://consumer.ftc.gov/articles/online-shopping
   - Consumer Financial Protection Bureau: 25 tips to improve your financial well-being | https://www.consumerfinance.gov/archive/blog/get-money-smart-25-tips-improve-your-financial-well-being/
   - Consumer Financial Protection Bureau: How to create a budget and stick with it | https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/
+image: /img/the-low-cost-home-office-setting-up-a.webp
+imageAlt: "The Low-Cost Home Office: Setting Up a Productive Workspace for Less"
 ---
 Whether you are working from home permanently or just need a dedicated corner for life admin, the pressure to create a "professional" environment can be overwhelming. Marketing campaigns often suggest that productivity is tied to expensive ergonomic chairs, sleek minimalist desks, and the latest tech accessories. This creates a false sense of necessity, making it feel as though a functional workspace requires a significant upfront investment.
 

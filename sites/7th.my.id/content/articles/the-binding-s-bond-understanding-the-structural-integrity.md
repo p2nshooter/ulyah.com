@@ -3,6 +3,8 @@ title: "The Binding's Bond: Understanding the Structural Integrity of Nusantara 
 description: "A deep dive into the traditional methods of binding, sewing, and securing palm leaf and bark paper manuscripts to ensure their long-term physical survival."
 category: book-care
 date: 2026-12-26
+image: /img/the-binding-s-bond-understanding-the-structural-integrity.webp
+imageAlt: "The Binding's Bond: Understanding the Structural Integrity of Nusantara Codices"
 ---
 When a collector or researcher handles an ancient manuscript, the initial impulse is often to focus on the calligraphy—the elegance of the script or the clarity of the ink. Yet, the physical survival of these texts depends entirely on a silent, structural hero: the binding. In the tropical landscapes of the Indonesian archipelago, where humidity and heat act as constant agents of decay, the way a manuscript is held together determines whether it will endure for centuries or crumble into dust within a single generation.
 

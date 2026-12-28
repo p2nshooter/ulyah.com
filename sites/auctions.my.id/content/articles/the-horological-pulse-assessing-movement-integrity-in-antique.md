@@ -3,6 +3,8 @@ title: "The Horological Pulse: Assessing Movement Integrity in Antique Clocks"
 description: "Learn how to evaluate the internal mechanics of antique timepieces, distinguishing between original craftsmanship and modern repairs or replacements."
 category: antiques
 date: 2026-12-27
+image: /img/the-horological-pulse-assessing-movement-integrity-in-antique.webp
+imageAlt: "The Horological Pulse: Assessing Movement Integrity in Antique Clocks"
 ---
 Appreciating an antique clock requires a shift in perspective, moving from the decorative charm of the exterior to the mechanical complexity within. While a fine mahogany case or an ornate ormolu finish may capture the initial attention of a collector, these elements are often the most transient parts of the object. Cases can be swapped, refinished, or even entirely reconstructed, masking the true age and provenance of the piece. The exterior tells you how the clock was meant to be seen, but the movement tells you how it was meant to function.
 

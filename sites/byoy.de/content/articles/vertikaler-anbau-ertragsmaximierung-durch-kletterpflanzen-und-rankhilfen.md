@@ -7,6 +7,8 @@ bacaan:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Bayerische Gartenakademie: Infoschrift Mischkulturen im Gemüsegarten | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/247859/index.php
   - Umweltbundesamt: Pflanzenschutz im Gemüsegarten | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/pflanzenschutz-im-gemuesegarten
+image: /img/vertikaler-anbau-ertragsmaximierung-durch-kletterpflanzen-und-rankhilfen.webp
+imageAlt: "Vertikaler Anbau: Ertragsmaximierung durch Kletterpflanzen und Rankhilfen"
 ---
 Wer auf begrenztem Raum einen produktiven Bio-Garten führen möchte, muss nicht zwangsläufig die Beetfläche vergrößern. Oft liegt das größte Potenzial direkt vor unseren Augen, nur eben nicht auf der horizontalen Ebene. Wenn wir anfangen, in die Höhe zu denken, verwandelt sich ein kleiner Gartenabschnitt plötzlich in eine vielschichtige Erntezone. Das Prinzip ist so einfach wie genial: Wir nutzen den Luftraum zwischen Boden und Himmel, um Pflanzen geschickt übereinander zu stapeln.
 

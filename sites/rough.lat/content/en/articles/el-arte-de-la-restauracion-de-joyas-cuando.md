@@ -2,6 +2,8 @@
 slug: the-art-of-jewelry-restoration-when-to-repair
 title: "The Art of Jewelry Restoration: When to Repair, When to Transform, and When to Let Go"
 description: "An expert guide to restoring vintage pieces: from fixing settings to transforming heirloom jewelry into contemporary statement pieces."
+image: /img/el-arte-de-la-restauracion-de-joyas-cuando.webp
+imageAlt: "The Art of Jewelry Restoration: When to Repair, When to Transform, and When to Let Go"
 ---
 A piece of jewellery is not a static object; it is a living piece that adapts to our rhythm and, inevitably, suffers the passage of time. Constant contact with skin, exposure to chemicals, or a simple accidental bump can transform an impeccable treasure into a piece that causes insecurity. However, the difference between a piece of jewellery that deteriorates and one that acquires character lies in the ability to intervene with judgment and technical knowledge.
 

@@ -2,6 +2,8 @@
 slug: the-art-of-pretzel-dough-salting-techniques-the
 title: "The Art of Pretzel Dough: Salting Techniques, the Alkali Secret, and the Shiny Crust"
 description: "Learn to make homemade pretzels with perfect texture by mastering the baking soda bath to achieve that signature dark, glossy crust."
+image: /img/el-arte-de-la-masa-de-pretzel-tecnica.webp
+imageAlt: "The Art of Pretzel Dough: Salting Techniques, the Alkali Secret, and the Shiny Crust"
 ---
 Anyone who approaches an artisanal bakery and sees those mahogany-colored, shiny, and salty knots knows immediately that they are not looking at just any ordinary bread. The pretzel is one of the most unique pieces of baking in the world, not because of the complexity of its ingredients, which are basic, but because of its sensory architecture. There is an almost violent, yet delicious, contrast between an outer skin that offers firm resistance upon the first bite and a heart that melts in the mouth, light and with a delicately aerated crumb.
 

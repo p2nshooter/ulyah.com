@@ -3,6 +3,8 @@ title: "Katzen und das Thema Geruch: Wie Du Duftquellen und Gerüche im Alltag r
 description: "Erfahre, wie der feine Geruchssinn Deiner Katze funktioniert und wie Du durch gezielte Duftanreicherung oder das Vermeiden von Reizstoffen das Wohlbefinden steigerst."
 category: verhalten
 date: 2026-12-28
+image: /img/katzen-und-das-thema-geruch-wie-du-duftquellen.webp
+imageAlt: "Katzen und das Thema Geruch: Wie Du Duftquellen und Gerüche im Alltag richtig nutzt"
 ---
 Wenn wir Menschen einen Raum betreten, nehmen wir ihn primär über die Augen wahr. Wir sehen die Farben der Wände, die Form der Möbel und die Anordnung der Gegenstände. Für deine Katze sieht die Welt jedoch ganz anders aus. Sie betritt einen Raum und liest ihn wie ein offenes Buch – allerdings nicht mit den Augen, sondern mit der Nase. Düfte sind für sie weit mehr als nur ein angenehmer oder unangenehmer Begleitstoff; sie sind die primäre Informationsquelle über ihre Umwelt.
 

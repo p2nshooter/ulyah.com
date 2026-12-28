@@ -3,6 +3,8 @@ title: "El arte de la gestión del tiempo: cómo entender los ritmos y la puntua
 description: "Una guía para comprender la flexibilidad temporal en Latinoamérica, evitar la frustración y aprender a navegar entre la puntualidad y el ritmo local."
 category: ciudades-y-cultura
 date: 2026-12-26
+image: /img/el-arte-de-la-gestion-del-tiempo-como.webp
+imageAlt: "El arte de la gestión del tiempo: cómo entender los ritmos y la puntualidad en América Latina"
 ---
 Llegar tarde a una cita en Bogotá o esperar media hora a que un autobús en las rutas de los Andes empiece a moverse puede generar una frustración inmediata en el viajero que viene de culturas donde el segundero es ley. Para quien está acostumbrado a la eficiencia de una agenda cuadriculada, el ritmo de América Latina puede parecer, a primera vista, un desorden de imprevistos. Sin embargo, lo que parece falta de organización es, en realidad, una forma distinta de habitar el presente y de priorizar lo que ocurre frente a los ojos.
 

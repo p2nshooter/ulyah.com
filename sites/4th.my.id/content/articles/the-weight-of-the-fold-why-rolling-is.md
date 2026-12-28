@@ -3,6 +3,8 @@ title: "The Weight of the Fold: Why Rolling is Better Than Folding for Heirloom 
 description: "Learn why traditional folding creates permanent damage to fine fibers and how to master the art of rolling to preserve the structural integrity of your cloth."
 category: caring-for-cloth
 date: 2026-12-27
+image: /img/the-weight-of-the-fold-why-rolling-is.webp
+imageAlt: "The Weight of the Fold: Why Rolling is Better Than Folding for Heirloom Textiles"
 ---
 To the collector of fine Indonesian textiles, the act of storage often feels like a final, protective gesture. We tuck away a cherished *kain panjang* or a ceremonial *songket* into a cedar chest or a wooden trunk, believing that by keeping them out of sight, we are keeping them safe. However, the most common way we organize these treasures—neat, rectangular folds—is often the very thing that orchestrates their slow destruction.
 

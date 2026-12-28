@@ -7,6 +7,8 @@ bacaan:
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - GIA 4Cs: Ten tips for buying jewelry | https://4cs.gia.edu/en-us/blog/ten-tips-buying-jewelry/
   - Mayo Clinic: Alergia al níquel, síntomas y causas | https://www.mayoclinic.org/es/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529
+image: /img/el-arte-de-la-limpieza-de-gemas-como.webp
+imageAlt: "El arte de la limpieza de gemas: cómo limpiar cada piedra sin comprometer su integridad"
 ---
 Tener una pieza de joyería que amamos es un compromiso a largo plazo. Con el paso de los días, el contacto constante con la piel, el uso de cremas, el perfume y el polvo ambiental van creando una película invisible que apaga el fuego de la gema. Muchas veces, el brillo que extrañamos no se ha perdido en la piedra, sino que simplemente está oculto bajo una capa de residuos que impide que la luz entre y salga correctamente.
 

@@ -3,6 +3,8 @@ title: "Katzen und das Thema Geräusche: So schützt du deine Katze vor Lärm un
 description: "Lärm kann für Katzen zur Belastung werden. Erfahre, wie du Stress durch Geräusche vermeidest und dein Zuhause zu einem akustisch sicheren Rückzugsort machst."
 category: verhalten
 date: 2026-12-27
+image: /img/katzen-und-das-thema-gerausche-so-schutzt-du.webp
+imageAlt: "Katzen und das Thema Geräusche: So schützt du deine Katze vor Lärm und Stress"
 ---
 Was für uns wie ein gewöhnliches Hintergrundgeräusch klingt, kann für unsere Samtpfoten eine massive Bedrohung darstellen. Katzen leben in einer Welt voller akustischer Details, die unser menschliches Ohr schlichtweg nicht wahrnehmen kann. Während wir beim Fernsehen entspannen, nimmt die Katze vielleicht das hochfrequente Surren eines Netzteils oder das ferne Klopfen eines Nachbarn wahr. Diese ständige akustische Reizüberflutung kann das Nervensystem dauerhaft belasten, ohne dass wir den Zusammenhang sofort erkennen.
 

@@ -7,6 +7,8 @@ bacaan:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
+image: /img/pflanzen-rotation-warum-der-standortwechsel-das-geheimnis-fur.webp
+imageAlt: "Pflanzen-Rotation: Warum der Standortwechsel das Geheimnis für gesundes Wachstum ist"
 ---
 Viele Pflanzenbesitzer behandeln ihre grünen Mitbewohner wie Möbelstücke: Einmal an den passenden Platz gestellt, bleibt die Pflanze dort für die nächsten Monate oder sogar Jahre. Doch Pflanzen sind keine statischen Objekte. Sie sind hochsensible Lebewesen, die permanent auf ihre Umwelt reagieren. Ein Standort ist niemals dauerhaft perfekt, da sich die Sonnenstände im Laufe der Jahreszeiten ändern, die Heizungsluft im Winter trockener wird und die Lichtintensität zwischen einem bewölkten Tag und strahlendem Sonnenschein massiv schwankt.
 

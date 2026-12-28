@@ -3,6 +3,8 @@ title: "How Radar Works: Radio Waves, Reflections and How We See the Invisible"
 description: "Discover the science of radar, from how radio waves bounce off objects to how modern systems track everything from weather patterns to commercial airplanes."
 category: how-things-work
 date: 2026-12-27
+image: /img/how-radar-works-radio-waves-reflections-and-how.webp
+imageAlt: "How Radar Works: Radio Waves, Reflections and How We See the Invisible"
 ---
 Imagine being able to "see" through a thick fog, a heavy rainstorm, or even the pitch-black darkness of night. While our eyes rely on visible light bouncing off surfaces to create an image, there are many environments where light simply fails us. To solve this, we turn to the electromagnetic spectrum, using waves that are invisible to the human eye but possess the power to penetrate obstacles and reveal the world around us.
 

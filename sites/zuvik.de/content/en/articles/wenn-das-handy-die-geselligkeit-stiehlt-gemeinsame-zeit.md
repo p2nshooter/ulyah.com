@@ -2,6 +2,8 @@
 slug: when-smartphones-steal-socializing-shared-time-without-screens
 title: "When Smartphones Steal Socializing: Shared Time Without Screens"
 description: "How to foster real connections in a digital world and experience moments where smartphones are consciously set aside for all family members."
+image: /img/wenn-das-handy-die-geselligkeit-stiehlt-gemeinsame-zeit.webp
+imageAlt: "When Smartphones Steal Socializing: Shared Time Without Screens"
 ---
 It was a perfectly normal Thursday evening. The pasta was still steaming from the pan, and little Leni, her eyes wide with excitement, was telling a story about her new friend at kindergarten. Her father, Marc, listened, nodding and smiling. But then it happened: a short, bright vibration on the tabletop caused the conversation to come to an abrupt halt. Almost reflexively, Marc reached for the smartphone lying next to his plate. The display lit up brightly, a message popped up, and for a moment, the world around him—and Leni's story—was completely forgotten.
 

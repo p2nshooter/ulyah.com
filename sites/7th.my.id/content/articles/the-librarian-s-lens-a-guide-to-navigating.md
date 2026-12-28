@@ -3,6 +3,8 @@ title: "The Librarian's Lens: A Guide to Navigating and Interpreting Colonial-Er
 description: "Learn how to decode the complex organizational systems of colonial-era archives to locate rare manuscripts and historical records in modern collections."
 category: libraries-archives
 date: 2026-12-26
+image: /img/the-librarian-s-lens-a-guide-to-navigating.webp
+imageAlt: "The Librarian's Lens: A Guide to Navigating and Interpreting Colonial-Era Library Catalogues"
 ---
 When a researcher enters a library’s digital portal, the interface offers a seductive promise: instant access to everything. A few keystrokes, and a world of knowledge appears, neatly indexed and ready for consumption. Yet, for those tracing the history of the Indonesian archipelago through colonial-era collections, the search bar is often a deceptive gateway. It provides the "what" but frequently obscures the "how" and the "why" behind a collection's existence.
 

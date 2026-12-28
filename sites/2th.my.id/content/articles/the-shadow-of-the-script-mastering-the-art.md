@@ -3,6 +3,8 @@ title: "The Shadow of the Script: Mastering the Art of Illumination and Gold Lea
 description: "Explore the delicate intersection of khat and tazhib, learning the precise techniques of applying gold leaf and floral motifs to enhance your calligraphy."
 category: illumination-and-ornament
 date: 2026-12-27
+image: /img/the-shadow-of-the-script-mastering-the-art.webp
+imageAlt: "The Shadow of the Script: Mastering the Art of Illumination and Gold Leaf Application"
 ---
 If calligraphy is the soul of the manuscript, then illumination is the light that allows that soul to be seen. Many beginners approach the art of *tazhib* as a decorative afterthought, a way to fill empty spaces with color and brilliance. Yet, to treat illumination as mere embellishment is to misunderstand its fundamental role in the hierarchy of the page. True illumination does not compete with the written word; it prepares the eye for it. It is a silent, visual herald that signals to the reader that they are approaching something of profound significance.
 

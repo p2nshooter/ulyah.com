@@ -3,6 +3,8 @@ title: "La lógica de las instalaciones: dónde esconder y cómo planificar tube
 description: "Aprende a planificar la red de agua, desagües y electricidad para evitar reformas costosas, humedades inesperadas y cables a la vista en tu hogar."
 category: arquitectura-y-casas
 date: 2026-12-26
+image: /img/la-logica-de-las-instalaciones-donde-esconder-y.webp
+imageAlt: "La lógica de las instalaciones: dónde esconder y cómo planificar tuberías y cables"
 ---
 Cuando entramos en una casa nueva, lo primero que nos cautiva es la textura de la madera, la entrada de luz en el salón o la elección de un azulejo artesanal. Sin embargo, la verdadera calidad de un hogar no se ve a simple vista. Se siente en la presión constante de la ducha por la mañana, en la rapidez con la que el agua caliente llega al grifo o en la ausencia de ruidos eléctricos al encender varios electrodomésticos a la vez.
 

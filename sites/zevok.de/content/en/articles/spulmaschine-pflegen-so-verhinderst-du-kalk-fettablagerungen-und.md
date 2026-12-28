@@ -2,6 +2,8 @@
 slug: caring-for-your-dishwasher-how-to-prevent-limescale
 title: "Caring for your dishwasher: How to prevent limescale, grease buildup, and unpleasant odors"
 description: "Learn how to properly clean your dishwasher, filters, and spray arms to guarantee long-lasting shiny dishes and a hygienic machine."
+image: /img/spulmaschine-pflegen-so-verhinderst-du-kalk-fettablagerungen-und.webp
+imageAlt: "Caring for your dishwasher: How to prevent limescale, grease buildup, and unpleasant odors"
 ---
 The glasses in the cupboard are no longer crystal clear, the dishwasher leaves a greasy film on the plates or – even more unpleasant – a musty odor rises from the machine as soon as you open the door. What initially seems like a problem with the detergent is, in most cases, a sign that the technology inside the machine is suffering under the load of daily work. A dishwasher is a highly complex system that is constantly confronted with aggressive substances such as grease, proteins, and mineral limescale.
 

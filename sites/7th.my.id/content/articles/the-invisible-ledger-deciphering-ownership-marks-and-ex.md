@@ -3,6 +3,8 @@ title: "The Invisible Ledger: Deciphering Ownership Marks and Ex Libris in Archi
 description: "Learn how to identify, interpret, and trace the history of ownership through stamps, inscriptions, and bookplates found in Indonesian manuscript collections."
 category: libraries-archives
 date: 2026-12-26
+image: /img/the-invisible-ledger-deciphering-ownership-marks-and-ex.webp
+imageAlt: "The Invisible Ledger: Deciphering Ownership Marks and Ex Libris in Archipelago Collections"
 ---
 When a collector or researcher acquires an ancient manuscript, they often focus on the sanctity of the text itself—the wisdom of the poet or the precision of the law. Yet, a manuscript is more than a vessel for words; it is a physical traveler that has crossed oceans, survived tropical humidity, and passed through countless private libraries. To truly understand a volume, one must look past the ink of the narrative and seek the marks left by those who held it, cherished it, or merely possessed it.
 

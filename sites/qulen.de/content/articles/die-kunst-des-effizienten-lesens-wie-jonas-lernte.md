@@ -3,6 +3,8 @@ title: "Die Kunst des effizienten Lesens: Wie Jonas lernte, Fachliteratur nicht 
 description: "Wie Jonas durch gezielte Lesestrategien den Berg an Studienliteratur bezwang und lernte, Zeit zu sparen, anstatt nur passiv Seiten zu wälzen."
 category: vokabeln-und-lernmethoden
 date: 2026-12-27
+image: /img/die-kunst-des-effizienten-lesens-wie-jonas-lernte.webp
+imageAlt: "Die Kunst des effizienten Lesens: Wie Jonas lernte, Fachliteratur nicht nur zu überfliegen, sondern zu durchdringen"
 ---
 Die Stapel auf Jonas' Schreibtisch schienen mit jedem Tag höher zu werden. Als Soziologiestudent im zweiten Semester war er es gewohnt, dass die Literaturlisten lang waren, doch dieses Semester fühlte es sich anders an. Die Bücher waren dicker, die Sätze verschachtelter und die Begriffe fremder. Jedes Mal, wenn er ein neues Werk aufschlug, überkam ihn das Gefühl, vor einer unbezwingbaren Mauer aus Buchstaben zu stehen. Er wusste, dass er den Stoff verstehen musste, um in der kommenden Klausur nicht nur zu bestehen, sondern die Zusammenhänge wirklich zu begreifen.
 

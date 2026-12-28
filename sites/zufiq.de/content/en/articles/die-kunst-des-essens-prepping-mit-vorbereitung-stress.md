@@ -2,6 +2,8 @@
 slug: the-art-of-meal-prepping-reducing-daily-stress
 title: "The Art of Meal Prepping: Reducing Daily Stress Through Preparation"
 description: "Learn how to save time, reduce food waste, and enjoy relaxing evenings without cooking through smart meal planning and batch cooking techniques."
+image: /img/die-kunst-des-essens-prepping-mit-vorbereitung-stress.webp
+imageAlt: "The Art of Meal Prepping: Reducing Daily Stress Through Preparation"
 ---
 Hunger often strikes exactly when your energy is at its lowest. You come home after a long day, your head is still full of the day's tasks, and the evening's most important question presents itself almost like a burden: What should I eat today? In that moment, it is often not hunger or nutrition that decides, but convenience. The result is quick, often unhealthy meals or the feeling of spending the evening in the kitchen under unnecessary stress instead of winding down.
 

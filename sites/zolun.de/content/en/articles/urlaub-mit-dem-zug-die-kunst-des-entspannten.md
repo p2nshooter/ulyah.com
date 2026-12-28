@@ -2,6 +2,8 @@
 slug: vacation-by-train-the-art-of-relaxed-travel
 title: "Vacation by Train: The Art of Relaxed Travel Despite Delays and Luggage"
 description: "Make train travel a pleasure: Learn how to plan connections, manage heavy luggage, and stay calm and prepared even when facing unexpected delays."
+image: /img/urlaub-mit-dem-zug-die-kunst-des-entspannten.webp
+imageAlt: "Vacation by Train: The Art of Relaxed Travel Despite Delays and Luggage"
 ---
 The gentle rattling of the rails, the view of passing landscapes through the window, and the feeling of already settling into holiday mode: traveling by train promises freedom and relaxation. However, anticipation often quickly gives way to a sinking feeling in the stomach when the first train is delayed or the connecting train collapses like a house of cards within a dense schedule. It is this contrast between the romantic notion of rail travel and the harsh reality of overcrowded carriages and unpredictable disruptions that causes stress levels to rise.
 

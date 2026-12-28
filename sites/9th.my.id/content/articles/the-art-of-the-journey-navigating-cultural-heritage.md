@@ -3,6 +3,8 @@ title: "The Art of the Journey: Navigating Cultural Heritage Through Traditional
 description: "Discover how to introduce children to the rich diversity of Indonesian heritage by exploring the stories, symbols, and techniques behind local craft traditions."
 category: indonesian-arts-for-kids
 date: 2026-12-26
+image: /img/the-art-of-the-journey-navigating-cultural-heritage.webp
+imageAlt: "The Art of the Journey: Navigating Cultural Heritage Through Traditional Indonesian Crafts"
 ---
 When we introduce children to traditional crafts, we are doing much more than showing them beautiful objects; we are handing them a key to a vast, living history. In a rapidly globalizing world, where digital screens often dominate a child's sensory experience, the tactile reality of Indonesian heritage offers a grounding connection to the past. These crafts are not static relics behind glass; they are vibrant expressions of a community's soul, carrying the whispers of ancestors through every intricate line and rhythmic pattern.
 

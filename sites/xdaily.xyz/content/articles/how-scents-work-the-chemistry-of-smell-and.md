@@ -3,6 +3,8 @@ title: "How Scents Work: The Chemistry of Smell and How Your Brain Decodes Odors
 description: "Explore the fascinating journey of scent, from volatile molecules entering your nose to the complex neural signals that create the world of smell."
 category: the-human-body
 date: 2026-12-27
+image: /img/how-scents-work-the-chemistry-of-smell-and.webp
+imageAlt: "How Scents Work: The Chemistry of Smell and How Your Brain Decodes Odors"
 ---
 Every time you walk into a bakery or catch the scent of rain on dry pavement, you are participating in a complex chemical dialogue. While we often think of smell as a fleeting sensation, it is actually a sophisticated biological process that begins with invisible particles drifting through the air. These microscopic messengers bridge the gap between the physical world and your consciousness, turning chemical structures into vivid perceptions.
 

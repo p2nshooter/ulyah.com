@@ -3,6 +3,8 @@ title: "The Art of the Archive: Using Sketchbooks to Document a Child's Creative
 description: "Discover how to guide children in creating personal sketchbooks that act as a living record of their observations, experiments, and evolving artistic identity."
 category: art-at-home
 date: 2026-12-26
+image: /img/the-art-of-the-archive-using-sketchbooks-to.webp
+imageAlt: "The Art of the Archive: Using Sketchbooks to Document a Child's Creative Journey"
 ---
 We often treat a child’s artwork as a series of discrete events—a single drawing pinned to the refrigerator or a clay figure left on the dining table. While these individual pieces are wonderful milestones, they rarely capture the fluid, evolving nature of a child’s thought process. To truly understand how a young mind navigates visual language, we need to look at the connective tissue between those finished works. This is where the sketchbook becomes an invaluable tool, acting as a living timeline of curiosity and experimentation.
 

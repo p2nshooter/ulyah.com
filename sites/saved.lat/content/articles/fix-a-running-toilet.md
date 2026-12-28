@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - U.S. EPA WaterSense: Fix a Leak Week | https://www.epa.gov/watersense/fix-leak-week
   - U.S. EPA WaterSense: Home maintenance | https://www.epa.gov/watersense/home-maintenance
+image: /img/fix-a-running-toilet.webp
+imageAlt: "How to Fix a Running Toilet: Find the Leak, Adjust the Float and Replace Worn Seals"
 ---
 A toilet that keeps running after a flush, refills by itself in the middle of the night or trickles a thin stream into the bowl can waste a surprising amount of water. On a metered water supply, that waste shows up on the bill; even without a meter, it wastes treated water and, in some homes, the energy used to pump it. The good news is that most running toilets are caused by a handful of simple problems inside the cistern, and many can be fixed in less than an hour with basic tools and an inexpensive spare part.
 

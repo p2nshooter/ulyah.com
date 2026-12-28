@@ -2,6 +2,8 @@
 slug: the-art-of-the-pearl-how-to-identify
 title: "The Art of the Pearl: How to Identify Quality, Distinguish Cultured from Natural, and Choose a Piece with Character"
 description: "A rigorous guide to the world of pearls: from the difference between natural and cultured pearls to how to critically evaluate their lustre and shape."
+image: /img/el-arte-de-la-perla-como-identificar-la.webp
+imageAlt: "The Art of the Pearl: How to Identify Quality, Distinguish Cultured from Natural, and Choose a Piece with Character"
 ---
 For a long time, the pearl has been relegated to the imagery of classic, feminine jewelry—a formal accessory that seems to belong to another era. However, in recent years, the use of pearls in masculine style has gained unexpected momentum. This is not about following a passing trend, but about understanding that these gems offer a texture and depth that no faceted stone can replicate. A baroque pearl pendant or mother-of-pearl cufflinks provide an organic sophistication, a form of elegance that does not need to shout to command presence.
 

@@ -2,6 +2,8 @@
 slug: moving-plants-how-to-safely-relocate-your-houseplants
 title: "Moving Plants: How to Safely Relocate Your Houseplants"
 description: "Whether moving house or changing locations indoors: Learn how to relocate your plants stress-free and successfully master the change of environment."
+image: /img/pflanzen-umzug-so-ziehen-sie-zimmerpflanzen-sicher-um.webp
+imageAlt: "Moving Plants: How to Safely Relocate Your Houseplants"
 ---
 For us humans, moving often means chaos, boxes, and stress. For our green roommates, however, a change of residence is much more than just a change of location: it is a fundamental alteration of their entire life support system. While we rejoice over the new light or a prettier windowsill, the plants first have to laboriously adapt to completely new parameters.
 

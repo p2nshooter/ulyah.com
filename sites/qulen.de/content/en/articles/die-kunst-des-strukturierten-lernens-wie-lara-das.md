@@ -2,6 +2,8 @@
 slug: the-art-of-structured-learning-how-lara-discovered
 title: "The Art of Structured Learning: How Lara Discovered the Power of the Feynman Technique"
 description: "Discover how Lara uses the Feynman Technique—explaining complex topics to others—to bridge knowledge gaps and finally achieve a deep understanding of concepts."
+image: /img/die-kunst-des-strukturierten-lernens-wie-lara-das.webp
+imageAlt: "The Art of Structured Learning: How Lara Discovered the Power of the Feynman Technique"
 ---
 The biology textbook lay heavily on Lara's desk, its pages already streaked with yellow highlighter. She had spent the last two hours studying the processes of cellular respiration, every technical term marked and every diagram observed closely. It had actually felt like productive work. The text was logically structured, the sentences made sense, and while reading, everything seemed perfectly clear.
 

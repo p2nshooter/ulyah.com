@@ -3,6 +3,8 @@ title: "The Keeper of the Ink: Mastering the Art and Maintenance of the Likka"
 description: "Discover the essential role of the traditional silk thread inkwell, known as the likka, in controlling ink flow and preserving the longevity of your tools."
 category: tools-and-materials
 date: 2026-12-28
+image: /img/the-keeper-of-the-ink-mastering-the-art.webp
+imageAlt: "The Keeper of the Ink: Mastering the Art and Maintenance of the Likka"
 ---
 We often focus our attention on the sharpness of the reed or the fluidity of the soot-based ink, yet the most critical component of a calligrapher's desk is frequently the most overlooked. A beginner might see an inkwell as a simple vessel of storage, a passive reservoir waiting to be tapped. This perspective, however, is a fundamental misunderstanding of the physics required for disciplined writing. Without a mechanism to mediate the relationship between the liquid and the nib, the art of calligraphy becomes a struggle against chaos.
 

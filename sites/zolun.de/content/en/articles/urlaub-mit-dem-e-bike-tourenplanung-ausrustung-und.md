@@ -2,6 +2,8 @@
 slug: e-biking-holidays-tour-planning-equipment-and-the
 title: "E-Biking Holidays: Tour Planning, Equipment, and the Right Charging Strategy"
 description: "E-bike holidays in Germany: Learn all about suitable routes, proper battery care, local charging options, and how to plan your range with confidence."
+image: /img/urlaub-mit-dem-e-bike-tourenplanung-ausrustung-und.webp
+imageAlt: "E-Biking Holidays: Tour Planning, Equipment, and the Right Charging Strategy"
 ---
 A gentle tailwind, the landscape gliding smoothly past you, and the steep climbs in the Black Forest or the Lüneburg Heath suddenly feeling feather-light: the e-bike has fundamentally revolutionized the way we discover Germany. Where physical exhaustion used to dictate the end of a day's stage, electric assistance now allows for a completely new kind of freedom. You can conquer distances that would be barely manageable for traditional cyclists, enjoying nature instead of merely fighting against your own pulse.
 

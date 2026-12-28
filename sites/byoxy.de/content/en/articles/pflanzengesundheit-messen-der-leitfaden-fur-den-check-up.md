@@ -2,6 +2,8 @@
 slug: measuring-plant-health-the-guide-to-your-plant
 title: "Measuring Plant Health: The Guide to Your Plant Check-up"
 description: "Learn how to objectively assess your plants' condition, recognize early signs of stress, and use simple methods to ensure their long-term vitality."
+image: /img/pflanzengesundheit-messen-der-leitfaden-fur-den-check-up.webp
+imageAlt: "Measuring Plant Health: The Guide to Your Plant Check-up"
 ---
 Those who love their plants often tend to water them according to a fixed schedule. However, the problem with this is: plants are not machines that function according to a rigid rhythm. Every plant reacts individually to light conditions, humidity, and temperature. Those who follow only the calendar often overlook the subtle signals that the greenery sends out even before visible damage occurs.
 

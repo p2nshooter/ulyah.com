@@ -2,6 +2,8 @@
 slug: the-logic-of-furniture-how-to-choose-and
 title: "The Logic of Furniture: How to Choose and Place Pieces for a House That Flows"
 description: "Learn to select furniture based on scale, function, and circulation, avoiding the mistake of buying pieces that stifle spaces and obstruct movement."
+image: /img/la-logica-del-mobiliario-como-elegir-y-ubicar.webp
+imageAlt: "The Logic of Furniture: How to Choose and Place Pieces for a House That Flows"
 ---
 We often make the mistake of thinking that furnishing a house is an exercise in style—a collection of beautiful objects we buy to fill gaps. However, a piece of furniture is not an ornament; it is a smaller-scale architectural element that determines how we inhabit a space. A poor choice can transform a bright living room into a narrow corridor or turn a cozy dining room into an uncomfortable place where no one wants to stay.
 

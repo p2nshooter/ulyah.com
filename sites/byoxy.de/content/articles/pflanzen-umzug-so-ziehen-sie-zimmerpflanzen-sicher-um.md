@@ -7,6 +7,8 @@ bacaan:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
+image: /img/pflanzen-umzug-so-ziehen-sie-zimmerpflanzen-sicher-um.webp
+imageAlt: "Pflanzen-Umzug: So ziehen Sie Zimmerpflanzen sicher um"
 ---
 Ein Umzug bedeutet für uns Menschen oft Chaos, Kisten und Stress. Für unsere grünen Mitbewohner ist ein Wohnungswechsel jedoch weit mehr als nur ein Ortswechsel: Es ist eine fundamentale Veränderung ihrer gesamten Lebensgrundlage. Während wir uns über das neue Licht oder die schönere Fensterbank freuen, müssen sich die Pflanzen erst einmal mühsam an völlig neue Parameter anpassen.
 

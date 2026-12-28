@@ -3,6 +3,8 @@ title: "The Scent of Antiquity: Using Olfactory Cues to Detect Forgeries and Dec
 description: "Learn how to use smell as a sophisticated diagnostic tool to identify organic decay, chemical treatments, and deceptive aging in antique collections."
 category: judging-authenticity
 date: 2026-12-27
+image: /img/the-scent-of-antiquity-using-olfactory-cues-to.webp
+imageAlt: "The Scent of Antiquity: Using Olfactory Cues to Detect Forgeries and Decay"
 ---
 The seasoned collector is often taught to trust their eyes above all else. We are trained to scrutinise the dovetail joints of a chest, the serrations on a stamp, or the intricate engraving of a silver spoon. We hunt for the tell-tale signs of craftsmanship and the subtle irregularities that distinguish a handmade relic from a factory-produced imitation. Yet, sight is a deceptive sense, easily fooled by clever veneers, masterful reproductions, and the deceptive glow of a well-applied polish.
 

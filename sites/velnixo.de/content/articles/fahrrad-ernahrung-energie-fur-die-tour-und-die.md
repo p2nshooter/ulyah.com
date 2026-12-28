@@ -7,6 +7,8 @@ bacaan:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
   - Deutscher Verkehrssicherheitsrat (DVR) | https://www.dvr.de/
+image: /img/fahrrad-ernahrung-energie-fur-die-tour-und-die.webp
+imageAlt: "Fahrrad-Ernährung: Energie für die Tour und die richtige Verpflegung im Alltag"
 ---
 Wer viel Zeit im Sattel verbringt, merkt schnell: Die Leistung hängt nicht nur von der Beinkraft oder der Kondition ab, sondern maßgeblich davon, was im Tank steckt. Ob du nun entspannt zur Arbeit pendelst oder eine anspruchsvolle Tagestour planst – dein Körper benötigt eine konstante Zufuhr von Treibstoff, um die Muskulatur effizient anzusteuern. Eine unpassende Ernährung führt nicht nur zu vorzeitigem Ermüdungsgefühl, sondern kann die gesamte Fahrt ruinieren.
 

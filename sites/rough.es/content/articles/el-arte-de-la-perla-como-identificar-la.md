@@ -3,6 +3,8 @@ title: "El arte de la perla: cómo identificar la calidad, distinguir la cultiva
 description: "Una guía rigurosa sobre el mundo de las perlas: desde la diferencia entre perlas naturales y cultivadas hasta cómo evaluar su lustre y forma con criterio."
 category: piedras-preciosas
 date: 2026-12-28
+image: /img/el-arte-de-la-perla-como-identificar-la.webp
+imageAlt: "El arte de la perla: cómo identificar la calidad, distinguir la cultivada de la natural y elegir una pieza con carácter"
 ---
 Durante mucho tiempo, la perla ha sido relegada al imaginario de la joyería clásica y femenina, un accesorio de protocolo que parece pertenecer a otra época. Sin embargo, en los últimos años, el uso de la perla en el estilo masculino ha ganado una fuerza inesperada. No se trata de seguir una moda pasajera, sino de entender que estas gemas ofrecen una textura y una profundidad que ninguna piedra tallada puede replicar. Un colgante de perla barroca o unos gemelos de nácar aportan una sofisticación orgánica, una forma de elegancia que no necesita gritar para imponer presencia.
 

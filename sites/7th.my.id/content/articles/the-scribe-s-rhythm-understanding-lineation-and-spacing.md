@@ -3,6 +3,8 @@ title: "The Scribe's Rhythm: Understanding Lineation and Spacing in Manuscript L
 description: "A deep dive into how scribes used visual cues, ruling, and spatial margins to organize thought and maintain textual integrity in Nusantara manuscripts."
 category: old-manuscripts
 date: 2026-12-27
+image: /img/the-scribe-s-rhythm-understanding-lineation-and-spacing.webp
+imageAlt: "The Scribe's Rhythm: Understanding Lineation and Spacing in Manuscript Layout"
 ---
 When a researcher encounters an ancient manuscript, the initial impulse is often to dive straight into the semantics—to decode the characters and translate the wisdom held within the ink. Yet, to truly understand a text, one must first observe the architecture of the page itself. Before a single word is inscribed, a silent dialogue begins between the scribe and the physical medium. The way a line curves, the width of a margin, and the rhythmic spacing between characters are not merely aesthetic choices; they are the skeletal structure that supports the weight of the written word.
 

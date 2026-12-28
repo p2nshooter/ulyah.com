@@ -3,6 +3,8 @@ title: "The Spirit in the Stone: Identifying and Caring for Indonesian Volcanic 
 description: "A technical guide to identifying authentic volcanic stone carvings, understanding the geological nuances of Indonesian basalt, and preventing erosion."
 category: ceramics-earthenware
 date: 2026-12-27
+image: /img/the-spirit-in-the-stone-identifying-and-caring.webp
+imageAlt: "The Spirit in the Stone: Identifying and Caring for Indonesian Volcanic Basalt Carvings"
 ---
 To the casual observer, an Indonesian stone carving may appear as a static, heavy object, a mere weight of mineral and earth. Yet, to those who understand the heritage of the archipelago, these pieces are vessels of geological history and spiritual intent. Unlike the fluid, organic movements possible in woodcarving, working with volcanic stone requires a confrontation with a material that was forged in the intense heat of the earth’s mantle. To hold a piece of basalt is to hold a fragment of the volcanic landscape that has shaped Indonesian culture for millennia.
 

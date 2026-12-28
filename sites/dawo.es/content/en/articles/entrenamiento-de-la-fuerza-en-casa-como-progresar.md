@@ -2,6 +2,8 @@
 slug: home-strength-training-how-to-progress-without-a
 title: "Home Strength Training: How to Progress Without a Full Gym"
 description: "Learn how to structure your home strength sessions, selecting effective exercises and managing intensity without the need for heavy gym machinery."
+image: /img/entrenamiento-de-la-fuerza-en-casa-como-progresar.webp
+imageAlt: "Home Strength Training: How to Progress Without a Full Gym"
 ---
 Many believe that to transform their physique, a monthly subscription to a large-scale gym, surrounded by state-of-the-art machines and iron plates, is essential. There is a deep-seated idea that if there isn't a leg press or a power rack in the room, the workout lacks the seriousness required to generate real changes. However, this perception is often the main obstacle preventing people from starting to move effectively.
 

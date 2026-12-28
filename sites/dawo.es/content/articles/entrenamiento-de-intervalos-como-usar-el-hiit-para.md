@@ -7,6 +7,8 @@ bacaan:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/
+image: /img/entrenamiento-de-intervalos-como-usar-el-hiit-para.webp
+imageAlt: "Entrenamiento de intervalos: cómo usar el HIIT para mejorar tu condición física"
 ---
 Seguramente te ha pasado: tienes una hora libre para entrenar, pero sientes que no es suficiente para lograr una mejora real en tu resistencia. La tentación es salir a trotar o pedalear a un ritmo suave y constante, buscando esa sensación de esfuerzo controlado que no te deje exhausto. Sin embargo, el tiempo es un recurso escaso y, a menudo, la clave para progresar no reside en cuánto tiempo pasas moviéndote, sino en la forma en que gestionas la intensidad de ese movimiento.
 

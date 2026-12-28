@@ -3,6 +3,8 @@ title: "The Anatomy of the Error: Identifying and Correcting Scribe Mistakes in 
 description: "A guide for students and philologists on detecting slips of the pen, dittography, and textual corruption when transcribing ancient Nusantara manuscripts."
 category: old-manuscripts
 date: 2026-12-26
+image: /img/the-anatomy-of-the-error-identifying-and-correcting.webp
+imageAlt: "The Anatomy of the Error: Identifying and Correcting Scribe Mistakes in Manuscript Transcription"
 ---
 When a transcriber sits before a weathered palm leaf or a fragile bark-paper codex, there is a natural temptation to see the text as a seamless stream of wisdom. We approach the script with a desire for clarity, hoping to bridge the gap between the ancient scribe’s stylus and our modern digital screens. Yet, the moment we begin the process of transcription, we must confront a humbling reality: the manuscript is not a perfect mirror of an original thought, but a physical record of human labor.
 

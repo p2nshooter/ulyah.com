@@ -2,6 +2,8 @@
 slug: vertical-growing-maximizing-yield-with-climbing-plants-and
 title: "Vertical Growing: Maximizing Yield with Climbing Plants and Supports"
 description: "Utilize the third dimension in your organic garden: learn to plan efficiently with climbers and build vertical structures for higher yields in limited spaces."
+image: /img/vertikaler-anbau-ertragsmaximierung-durch-kletterpflanzen-und-rankhilfen.webp
+imageAlt: "Vertical Growing: Maximizing Yield with Climbing Plants and Supports"
 ---
 If you want to maintain a productive organic garden in a limited space, you don't necessarily have to increase the surface area of your beds. Often, the greatest potential lies right before our eyes, just not on the horizontal plane. When we start thinking vertically, a small garden plot suddenly transforms into a multi-layered harvest zone. The principle is as simple as it is ingenious: we utilize the airspace between the ground and the sky to cleverly stack plants on top of one another.
 

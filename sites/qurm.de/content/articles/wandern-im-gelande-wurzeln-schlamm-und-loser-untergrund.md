@@ -3,6 +3,8 @@ title: "Wandern im Gelände: Wurzeln, Schlamm und loser Untergrund sicher meiste
 description: "Erfahre, wie du auf instabilem Untergrund, steilen Wurzelpfaden und rutschigem Schlamm sicher navigierst und deine Gelenke beim Wandern effektiv schützt."
 category: berge-und-tagestouren
 date: 2026-12-26
+image: /img/wandern-im-gelande-wurzeln-schlamm-und-loser-untergrund.webp
+imageAlt: "Wandern im Gelände: Wurzeln, Schlamm und loser Untergrund sicher meistern"
 ---
 Wer auf Wanderwegen abseits der befestigten Forststraßen unterwegs ist, merkt schnell: Der Boden unter den Füßen ist selten eine homogene Fläche. Während der gepflegte Wanderweg im Mittelgebirge meist eine verlässliche Basis bietet, verändern sich die Anforderungen in den Alpen oder in feuchten Waldgebieten schlagartig. Wurzeln, Schlamm und loses Gestein fordern nicht nur deine Konzentration, sondern verlangen auch eine Anpassung deiner Körpermechanik und deiner Schrittlänge.
 

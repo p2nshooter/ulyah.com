@@ -2,6 +2,8 @@
 slug: the-art-of-stone-carving-understanding-the-difference
 title: "The Art of Stone Carving: Understanding the Difference Between Faceted and Cabochon Cuts"
 description: "A technical and aesthetic guide to understanding how a gemstone's shape transforms its brilliance, character, and use in high-quality men's jewelry."
+image: /img/el-arte-de-la-piedra-tallada-entender-la.webp
+imageAlt: "The Art of Stone Carving: Understanding the Difference Between Faceted and Cabochon Cuts"
 ---
 For a long time, choosing a gemstone has been limited to searching for the most intense color or the most obvious purity. However, there is a determining factor that often goes unnoticed by the untrained eye, but which completely defines a gem's personality: its cut. It is not a mere aesthetic finishing process, but a profound technical intervention that transforms a fragment of mineral into an object of value.
 

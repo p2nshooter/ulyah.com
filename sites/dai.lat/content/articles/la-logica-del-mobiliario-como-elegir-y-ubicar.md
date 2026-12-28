@@ -3,6 +3,8 @@ title: "La lógica del mobiliario: cómo elegir y ubicar muebles para que la cas
 description: "Aprende a seleccionar muebles por escala, función y circulación, evitando el error de comprar piezas que asfixian los espacios y dificultan el paso."
 category: interiores-y-decoracion
 date: 2026-12-27
+image: /img/la-logica-del-mobiliario-como-elegir-y-ubicar.webp
+imageAlt: "La lógica del mobiliario: cómo elegir y ubicar muebles para que la casa fluya"
 ---
 A menudo cometemos el error de pensar que amueblar una casa es un ejercicio de estilo, una colección de objetos bonitos que compramos para llenar huecos. Sin embargo, un mueble no es un adorno; es un elemento arquitectónico de menor escala que determina cómo habitamos el espacio. Una mala elección puede transformar una sala luminosa en un pasillo estrecho o convertir un comedor acogedor en un lugar incómodo donde nadie quiere quedarse.
 

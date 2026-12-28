@@ -3,6 +3,8 @@ title: "The Scent of Age: Managing Olfactory Degradation and Odor in Heirloom Te
 description: "An exploration of how organic materials absorb scents and how to safely neutralize odors in batik and ikat without compromising dye stability or fibers."
 category: caring-for-cloth
 date: 2026-12-27
+image: /img/the-scent-of-age-managing-olfactory-degradation-and.webp
+imageAlt: "The Scent of Age: Managing Olfactory Degradation and Odor in Heirloom Textiles"
 ---
 To the collector, the sensory experience of a textile extends far beyond the visual rhythm of a Parang motif or the luster of a golden songket. There is an intangible dimension to heritage cloth—a scent that carries the weight of time, the memory of the places it has inhabited, and the subtle signals of its physical state. While a faint, earthy aroma can sometimes evoke the nostalgia of an heirloom, an intensifying or sour smell is rarely a sign of character; rather, it is a chemical broadcast of change.
 

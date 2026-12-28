@@ -3,6 +3,8 @@ title: "Wenn das Essen zum Kampfplatz wird: Strategien gegen Essensstreit"
 description: "Ein Leitfaden für Eltern, wie sie den Druck vom Esstisch nehmen und eine gesunde Beziehung zum Essen fördern, wenn die Kinder plötzlich alles verweigern."
 category: zusammenleben-zuhause
 date: 2026-12-26
+image: /img/wenn-das-essen-zum-kampfplatz-wird-strategien-gegen.webp
+imageAlt: "Wenn das Essen zum Kampfplatz wird: Strategien gegen Essensstreit"
 ---
 Es ist 18:15 Uhr an einem ganz gewöhnlichen Dienstag. In der Küche duftet es eigentlich nach frischem Gemüse, doch die Stimmung ist am Siedepunkt. Sarah starrt auf den Teller ihres vierjährigen Sohins Leo, auf dem ein kleiner Berg Nudeln liegt – ohne Sauce, ohne alles. „Nur die Nudeln, Mama. Bitte, keine grünen Dinger!“, fleht Leo, während er die Gabel mit einer Abwehrhaltung wegstößt.
 

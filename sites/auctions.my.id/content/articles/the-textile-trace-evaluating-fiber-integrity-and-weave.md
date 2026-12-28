@@ -3,6 +3,8 @@ title: "The Textile Trace: Evaluating Fiber Integrity and Weave Patterns in Anti
 description: "Learn to assess the structural health, dye stability, and weave authenticity of antique textiles to distinguish genuine heritage pieces from modern replicas."
 category: antiques
 date: 2026-12-27
+image: /img/the-textile-trace-evaluating-fiber-integrity-and-weave.webp
+imageAlt: "The Textile Trace: Evaluating Fiber Integrity and Weave Patterns in Antique Fabrics"
 ---
 Appraising antique textiles requires a sensory discipline that transcends the immediate visual impact of a pattern or the richness of a hue. Unlike stone or metal, fabric is a living record of organic decay, a material that breathes and eventually surrenders to its environment. To the untrained eye, a vibrant tapestry or a lustrous silk shawl may appear as a triumph of preservation, but for the serious collector, such perfection often invites skepticism. The very essence of an antique textile lies in its vulnerability; it is a substance defined by its struggle against time.
 

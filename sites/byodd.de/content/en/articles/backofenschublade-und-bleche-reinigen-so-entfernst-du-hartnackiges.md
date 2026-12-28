@@ -2,6 +2,8 @@
 slug: cleaning-oven-drawers-and-trays-how-to-remove
 title: "Cleaning oven drawers and trays: How to remove stubborn grease and burnt-on residue"
 description: "Don't feel like scrubbing? Learn how to effectively clean oven drawers and trays using household items without damaging the coating."
+image: /img/backofenschublade-und-bleche-reinigen-so-entfernst-du-hartnackiges.webp
+imageAlt: "Cleaning oven drawers and trays: How to remove stubborn grease and burnt-on residue"
 ---
 A sticky film on the baking trays, dark crusts at the bottom of the oven drawer, and a slightly burnt smell the next time the appliance is switched on: anyone who bakes regularly knows the problem. Over time, grease splashes, sugar residues, and food scraps accumulate, being repeatedly exposed to high heat during every baking process. What initially appears to be just a light greasy film transforms into a hard, almost stone-like layer due to constant thermal stress.
 

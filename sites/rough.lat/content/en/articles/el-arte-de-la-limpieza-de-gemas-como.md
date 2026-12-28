@@ -2,6 +2,8 @@
 slug: the-art-of-gemstone-cleaning-how-to-clean
 title: "The Art of Gemstone Cleaning: How to Clean Every Stone Without Compromising Its Integrity"
 description: "A professional guide to cleaning your gems and jewelry at home. Learn which methods to use based on each stone's hardness, porosity, and treatments to avoid damage."
+image: /img/el-arte-de-la-limpieza-de-gemas-como.webp
+imageAlt: "The Art of Gemstone Cleaning: How to Clean Every Stone Without Compromising Its Integrity"
 ---
 Owning a piece of jewelry that we love is a long-term commitment. As the days pass, constant contact with the skin, the use of creams, perfume, and environmental dust create an invisible film that dims the gem's fire. Often, the brilliance we miss hasn't been lost within the stone itself, but is simply hidden under a layer of residue that prevents light from entering and exiting correctly.
 

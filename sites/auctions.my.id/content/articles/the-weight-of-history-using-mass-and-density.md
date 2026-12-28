@@ -3,6 +3,8 @@ title: "The Weight of History: Using Mass and Density to Evaluate Antique Metalw
 description: "Learn how to use weight, density, and tactile feedback to distinguish between solid period metals and modern, hollowed, or plated reproductions in antiques."
 category: judging-authenticity
 date: 2026-12-27
+image: /img/the-weight-of-history-using-mass-and-density.webp
+imageAlt: "The Weight of History: Using Mass and Density to Evaluate Antique Metalwork"
 ---
 The discerning collector knows that the eyes are easily seduced by the luster of a well-polished surface. A bright, golden sheen or a brilliant silvery flash can instantly trigger the impulse to acquire, masking the true nature of what lies beneath. In the world of antiques, visual perfection is often a mask rather than a mark of quality. Surface finishes can be manipulated, restored, or entirely manufactured to mimic the appearance of precious materials, leaving the collector with a beautiful object that lacks the intrinsic value of its stated composition.
 

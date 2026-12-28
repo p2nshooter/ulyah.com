@@ -2,6 +2,8 @@
 slug: digital-filing-for-everyone-how-to-organise-photos
 title: "Digital Filing for Everyone: How to Organise Photos, Documents, and Files Permanently"
 description: "End the chaos on your hard drive and cloud: Learn how to build an ordering system that manages your digital treasures securely and makes them easy to find anytime."
+image: /img/digitale-ablage-fur-alle-so-organisierst-du-fotos.webp
+imageAlt: "Digital Filing for Everyone: How to Organise Photos, Documents, and Files Permanently"
 ---
 We've all been there: the desktop is cluttered with colorful icons, the downloads folder has become a digital dumping ground, and your most important documents are buried somewhere between a screenshot from your last vacation and a forgotten PDF invoice. We live in an era where we can collect information in a matter of seconds. Yet, this very speed is our greatest enemy when it comes to long-term organization.
 

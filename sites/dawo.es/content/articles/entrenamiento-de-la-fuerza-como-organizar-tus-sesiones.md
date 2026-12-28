@@ -7,6 +7,8 @@ bacaan:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/
+image: /img/entrenamiento-de-la-fuerza-como-organizar-tus-sesiones.webp
+imageAlt: "Entrenamiento de la fuerza: cómo organizar tus sesiones para no perder el tiempo"
 ---
 Muchos deportistas amateurs cometen el error de ver las sesiones de gimnasio como un trámite necesario o, en el mejor de los casos, como un complemento para mejorar la estética. Se entra en la sala, se seleccionan un par de máquinas al azar y se sale con la sensación de haber trabajado, aunque la estructura de la sesión sea inexistente. Sin embargo, la falta de un plan lógico suele derivar en dos problemas: o se pierde el tiempo en ejercicios que no aportan un beneficio real, o se llega al final de la rutina con una fatiga que impide trabajar los movimientos que de verdad importan.
 

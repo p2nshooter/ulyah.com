@@ -3,6 +3,8 @@ title: "The Weight of the Moment: Mastering the Art of Street Photography"
 description: "Learn how to observe the world with intention, anticipating candid moments and navigating the ethics of photographing strangers in public spaces."
 category: composition
 date: 2026-12-26
+image: /img/the-weight-of-the-moment-mastering-the-art.webp
+imageAlt: "The Weight of the Moment: Mastering the Art of Street Photography"
 ---
 Street photography is often misunderstood as the act of capturing strangers in motion. In reality, it is the art of witnessing the intersection between human existence and the built environment. While a landscape photographer waits for the light to change and a portrait photographer directs a subject, the street photographer must navigate a world that is constantly in flux. It is a discipline that demands both extreme presence and a certain level of detachment, requiring you to be acutely aware of your surroundings while remaining emotionally unattached to the chaos.
 

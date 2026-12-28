@@ -3,6 +3,8 @@ title: "The Science of Gluten: How It Forms, Why Bread Needs It, and How to Cont
 description: "Understand the protein structure that gives bread its chew and cakes their tenderness, and learn how to manipulate gluten for perfect results every time."
 category: kitchen-science
 date: 2026-12-28
+image: /img/the-science-of-gluten-how-it-forms-why.webp
+imageAlt: "The Science of Gluten: How It Forms, Why Bread Needs It, and How to Control It"
 ---
 Flour is often treated as a single, uniform substance, but its behavior in your mixing bowl depends entirely on its hidden architecture. When you stir flour into a liquid, you aren't just making a paste; you are initiating a complex chemical reaction that dictates whether your final product will be a crusty sourdough, a pillowy brioche, or a crumbly shortbread. At the heart of this transformation is gluten, a structural component that defines the texture, chew, and volume of almost everything we bake.
 

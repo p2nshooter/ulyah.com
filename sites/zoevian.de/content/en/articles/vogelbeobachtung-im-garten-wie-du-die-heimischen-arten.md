@@ -2,6 +2,8 @@
 slug: birdwatching-in-the-garden-how-to-properly-observe
 title: "Birdwatching in the Garden: How to Properly Observe and Understand Native Species"
 description: "Learn how to experience the fascinating world of garden birds up close and undisturbed through proper preparation, patience, and the right equipment."
+image: /img/vogelbeobachtung-im-garten-wie-du-die-heimischen-arten.webp
+imageAlt: "Birdwatching in the Garden: How to Properly Observe and Understand Native Species"
 ---
 A garden is far more than just a patch of greenery between a house and a fence; it is a living, pulsating theatrical performance that unfolds anew every single day. When the first rays of sunlight warm the leaves, a world full of small dramas, courtship rituals, and busy foraging awakens. Yet, those who only glance fleetingly out the window miss the fascinating details that make the lives of birds truly tangible.
 

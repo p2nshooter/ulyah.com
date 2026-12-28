@@ -2,6 +2,8 @@
 slug: the-art-of-micro-carving-how-to-understand
 title: "The Art of Micro-Carving: How to Understand and Value Miniature Work in Jewelry and Gemstones"
 description: "A guide to understanding the precision of micro-carving, from gemstone engraving to miniature jewelry, and how to appreciate this craft of immense patience."
+image: /img/el-arte-de-la-micro-talla-como-entender.webp
+imageAlt: "The Art of Micro-Carving: How to Understand and Value Miniature Work in Jewelry and Gemstones"
 ---
 For a long time, the appreciation of a gemstone has focused on its size, color, or apparent purity. However, there is a level of detail that escapes the casual glance, a universe of shapes and reliefs that only reveals itself when we approach with the right intention and the right instrument. Micro-engraving does not seek the spectacle of volume, but rather the perfection of the infinitesimal, challenging the limits of human perception to turn a single square centimeter into a canvas of infinite complexity.
 

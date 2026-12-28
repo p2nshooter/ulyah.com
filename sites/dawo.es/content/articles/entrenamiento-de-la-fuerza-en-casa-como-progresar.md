@@ -7,6 +7,8 @@ bacaan:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/
+image: /img/entrenamiento-de-la-fuerza-en-casa-como-progresar.webp
+imageAlt: "Entrenamiento de la fuerza en casa: cómo progresar sin un gimnasio completo"
 ---
 Muchos creen que para transformar su físico es imprescindible una suscripción mensual a un gimnasio de grandes dimensiones, rodeados de máquinas de última generación y discos de hierro. Existe la idea arraigada de que, si no hay una prensa de piernas o un rack de potencia en el salón, el entrenamiento carece de la seriedad necesaria para generar cambios reales. Sin embargo, esta percepción suele ser el principal obstáculo que impide a las personas empezar a moverse de forma efectiva.
 

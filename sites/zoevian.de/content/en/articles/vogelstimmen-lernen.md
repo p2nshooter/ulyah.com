@@ -2,6 +2,8 @@
 slug: learning-bird-sounds-start-with-ten-species-mnemonics-apps-and-the
 title: "Learning bird sounds: Start with ten species, mnemonics, apps and the best time"
 description: "This is how you learn bird songs step by step: song and call, the ten most important voices in the garden with mnemonics, the morning concert, using apps correctly and exercise ideas."
+image: /img/vogelstimmen-lernen.webp
+imageAlt: "Learning bird sounds: Start with ten species, mnemonics, apps and the best time"
 ---
 Anyone who opens the window at five in the morning in May will hear a concert of many voices. For most people, it's a beautiful but inscrutable mess. However, if you know a few voices, you will suddenly hear individual singers: the whistling blackbird on the roof ridge, the blaring song of the chaffinch, the tireless "chiff-chap" from the maple tree, the loud trill of the tiny wren. Knowing bird calls is like learning a new language. And like any language, it's best learned step by step.
 

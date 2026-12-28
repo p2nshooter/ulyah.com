@@ -3,6 +3,8 @@ title: "Katzen beim Reisen: Stressfrei durch Auto, Bahn und Flugzeug"
 description: "Ob Autofahrt oder Flugreise: Erfahre, wie du deine Katze optimal vorbereitest, die richtige Transportbox wählst und Reiseangst effektiv vermeidest."
 category: pflege-und-alltag
 date: 2026-12-25
+image: /img/katzen-beim-reisen-stressfrei-durch-auto-bahn-und.webp
+imageAlt: "Katzen beim Reisen: Stressfrei durch Auto, Bahn und Flugzeug"
 ---
 Für viele Katzenbesitzer ist das Reisen mit ihrem Liebling ein großes Thema, das oft mit Sorge und Unsicherheit verbunden ist. Während wir Menschen die Vorfreude auf den Urlaub oder den Umzug genießen, bedeutet jede Veränderung der Umgebung für unsere Katzen erst einmal eine massive Herausforderung. Katzen sind hochgradig an ihre gewohnte Umgebung gebunden; ihr Zuhause ist nicht nur ein Ort zum Schlafen, sondern ein komplexes System aus vertrauten Gerüchen, festen Routinen und sicheren Rückzugsorten.
 

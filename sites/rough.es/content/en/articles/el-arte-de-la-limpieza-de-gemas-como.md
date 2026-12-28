@@ -2,6 +2,8 @@
 slug: the-art-of-gemstone-cleaning-how-to-clean
 title: "The Art of Gemstone Cleaning: How to Clean Your Stones and Minerals Without Damaging Them"
 description: "A practical guide to safely cleaning raw gems and minerals, avoiding dangerous DIY methods that can ruin their luster or chemical structure."
+image: /img/el-arte-de-la-limpieza-de-gemas-como.webp
+imageAlt: "The Art of Gemstone Cleaning: How to Clean Your Stones and Minerals Without Damaging Them"
 ---
 Owning a collection of gemstones or a meaningful piece of jewelry carries a responsibility that goes beyond mere display. Over time, the accumulation of natural skin oils, cream residues, dust, or even simple contact with the air can dull a stone's brilliance, causing it to lose its characteristic vitality. However, the enthusiasm to restore its splendor is often the source of irreversible mistakes that can compromise the gem's integrity.
 

@@ -2,6 +2,8 @@
 slug: bicycle-tools-the-right-equipment-for-your-own
 title: "Bicycle Tools: The Right Equipment for Your Own Workshop"
 description: "Learn which tools you truly need for bicycle maintenance, what is worth investing in, and how to set up your home workshop efficiently and affordably."
+image: /img/fahrrad-werkzeug-die-richtige-ausstattung-fur-die-eigene.webp
+imageAlt: "Bicycle Tools: The Right Equipment for Your Own Workshop"
 ---
 Anyone who wants to maintain their own bicycle doesn't need to immediately set up a full-scale machine room in their basement. Often, just a few targeted purchases are enough to take control of the technology. Having your own small workshop at home means one thing above all: you decide when your bike is ready for the next tour, instead of waiting for an available appointment with a mechanic.
 

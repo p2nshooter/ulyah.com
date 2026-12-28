@@ -2,6 +2,8 @@
 slug: when-the-first-major-disappointment-is-just-around
 title: "When the first major disappointment is just around the corner"
 description: "A guide for parents on how to empathetically support children when wishes are crushed – whether it's a missed birthday or a best friend's rejection."
+image: /img/wenn-die-erste-grosse-enttauschung-vor-der-tur.webp
+imageAlt: "When the first major disappointment is just around the corner"
 ---
 Rain drummed against the nursery window while Leo sat on the rug. Before him lay the broken tower of colorful wooden blocks—the result of weeks of intensive building that had collapsed in an attempt to crown the summit. It wasn't just the wood clattering onto the floor; it was the feeling that everything he had worked for suddenly seemed worthless.
 

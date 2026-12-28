@@ -3,6 +3,8 @@ title: "El arte de la plata de ley: cómo identificarla, cuidarla y distinguir l
 description: "Guía práctica para entender la plata de ley 925, aprender a reconocer piezas auténticas, evitar imitaciones y mantener el brillo de tus objetos para siempre."
 category: talla-y-joyeria
 date: 2026-12-27
+image: /img/el-arte-de-la-plata-de-ley-como.webp
+imageAlt: "El arte de la plata de ley: cómo identificarla, cuidarla y distinguir la calidad real"
 ---
 Durante mucho tiempo, la plata ha sido el metal de elección para quienes buscan un equilibrio entre la elegancia sobria y la durabilidad. No es un material que pase de moda, pero tampoco es un metal exento de complicaciones. A diferencia del oro, que mantiene un brillo más estable, la plata tiene una personalidad propia: reacciona al entorno, cambia de tono y exige un conocimiento básico para que su valor no se pierda en un cajón.
 

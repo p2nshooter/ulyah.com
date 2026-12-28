@@ -2,6 +2,8 @@
 slug: espresso-with-the-portafilter-basic-recipe-dose-tamping-brewing-time
 title: "Espresso with the portafilter: basic recipe, dose, tamping, brewing time and recognizing errors"
 description: "The basics for espresso from the portafilter machine: brewing recipe with dose, yield and time, setting the grinding degree, distributing and tamping, preheating, reading the taste and maintaining…"
+image: /img/siebtraeger-espresso-grundlagen.webp
+imageAlt: "Espresso with the portafilter: basic recipe, dose, tamping, brewing time and recognizing errors"
 ---
 A good espresso is a small art. In around 25 to 30 seconds, the machine presses hot water at high pressure through a solid cake of finely ground coffee. The result is a few milliliters, syrupy, with a hazelnut-brown crema, intensely sweet, with a balance of acidity and pleasant bitterness. Precisely because so little liquid carries so much flavor, espresso is hardly forgiving of mistakes. A gram more or less, a click on the mill or a crooked cake changes the cup noticeably. This guide explains the basics that will help you get reliably good results with a portafilter machine at home.
 

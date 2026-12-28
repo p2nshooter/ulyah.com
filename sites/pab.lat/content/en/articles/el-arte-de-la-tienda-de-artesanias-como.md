@@ -2,6 +2,8 @@
 slug: the-art-of-the-craft-shop-how-to
 title: "The Art of the Craft Shop: How to Buy Authentic and Ethical Souvenirs in Latin America"
 description: "Learn to distinguish real craftsmanship from industrial production, understand its cultural value, and shop fairly in regional markets and workshops."
+image: /img/el-arte-de-la-tienda-de-artesanias-como.webp
+imageAlt: "The Art of the Craft Shop: How to Buy Authentic and Ethical Souvenirs in Latin America"
 ---
 Entering a craft shop in an Oaxacan market, on a street in Cusco, or at a stall by the Amazon can be an overwhelming experience. Amidst shelves saturated with colors and textures, it is easy to get lost in the tide of objects promising to capture the essence of the place. However, not everything that glitters or looks traditional has deep roots; there is a very clear line separating the mass-produced object, designed for quick consumption, from the piece that truly beats with the identity of a people.
 

@@ -7,6 +7,8 @@ bacaan:
   - Umweltbundesamt: Ratgeber Gesund und umweltfreundlich renovieren (PDF) | https://www.umweltbundesamt.de/system/files/medien/479/publikationen/uba_rg_gesund_und_umweltfreundlich_renovieren_bf.pdf
   - Deutscher Mieterbund: Unwirksame Schönheitsreparaturklausel | https://mieterbund.de/aktuelles/meldungen/bgh/unverstaendlich-unwirksame-schoenheitsreparaturklausel-verursacht-mehrkosten-fuer-mieter/
   - Umweltbundesamt: Häufige Fragen bei Schimmelbefall | https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/haeufige-fragen-bei-schimmelbefall
+image: /img/bodenbelage-reinigen-der-richtige-weg-fur-parkett-laminat.webp
+imageAlt: "Bodenbeläge reinigen: Der richtige Weg für Parkett, Laminat, Fliesen und Teppich"
 ---
 Ein glänzender Boden lässt den Raum sofort wohnlich wirken, doch die tägliche Pflege ist oft mit Unsicherheit verbunden. Man möchte Schmutz und Flecken effektiv entfernen, ohne dabei die kostbare Oberfläche zu beschädigen. Doch die gute Absicht allein reicht nicht aus, denn jeder Bodenbelag reagiert völlig unterschiedlich auf Feuchtigkeit, Druck und chemische Wirkstoffe. Was bei Fliesen ein reinigendes Wunder wirkt, kann bei Holz zu irreparablen Schäden führen.
 

@@ -4,6 +4,8 @@ description: "Schritt für Schritt zum vogelfreundlichen Garten: heimische Gehö
 category: nistkaesten-und-lebensraum
 date: 2026-10-27
 order: 5
+image: /img/vogelfreundlicher-garten-anlegen.webp
+imageAlt: "Vogelfreundlichen Garten anlegen: Pflanzen, Strukturen, Wasser und ein Pflegekalender"
 ---
 Futterhaus und Nistkasten sind ein guter Anfang. Den größten Unterschied für Vögel macht aber der Garten selbst. Ein Garten, in dem heimische Sträucher wachsen, Insekten summen, Laub liegen bleibt und Wasser bereitsteht, bietet Vögeln alles, was sie zum Leben brauchen: Nahrung das ganze Jahr, Verstecke, Nistplätze und Material für den Nestbau. Und das Schöne ist: Ein solcher Garten macht oft weniger Arbeit als ein ordentlicher Rasen mit Kirschlorbeerhecke.
 

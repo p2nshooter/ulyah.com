@@ -2,6 +2,8 @@
 slug: cleaning-stainless-steel-sinks-shine-without-scratches-or
 title: "Cleaning Stainless Steel Sinks: Shine Without Scratches or Limescale"
 description: "Learn how to effectively descale, polish, and permanently protect your stainless steel sink from water spots without scratching the surface."
+image: /img/spulbecken-aus-edelstahl-reinigen-glanz-ohne-kratzer-und.webp
+imageAlt: "Cleaning Stainless Steel Sinks: Shine Without Scratches or Limescale"
 ---
 A shiny sink is the centerpiece of an orderly kitchen, yet after only a short time, the fine metal loses its original luster. Where light used to be cleanly reflected, matte spots, white edges, and an uneven shimmer now dominate. At this moment, many homeowners reach for aggressive cleaners or harsh scouring pads, hoping to simply "scrape away" the buildup. However, this instinctive impulse is often the beginning of the end for your sink's aesthetics.
 

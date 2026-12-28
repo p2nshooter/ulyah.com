@@ -2,6 +2,8 @@
 slug: repairing-stair-steps-wood-and-stone-refurbishment-for
 title: "Repairing Stair Steps: Wood and Stone Refurbishment for Increased Safety"
 description: "From wood dents to crumbling steps: Learn how to safely maintain stairs, repair surfaces, and restore slip resistance for a more secure home environment."
+image: /img/treppenstufen-reparieren-ausbesserungen-an-holz-und-stein-fur.webp
+imageAlt: "Repairing Stair Steps: Wood and Stone Refurbishment for Increased Safety"
 ---
 A staircase is far more than just a connecting element between floors; it is a central element of architecture and a critical safety factor in every home. However, over time, everyday use, pets, or heavy furniture leave their mark. Worn edges, deep scratches, or loose components are not just an aesthetic issue, but in the worst case, can become tripping hazards.
 

@@ -2,6 +2,8 @@
 slug: training-in-the-cold-how-to-protect-your
 title: "Training in the cold: how to protect your joints and avoid injuries in winter"
 description: "Discover how to adapt your training to cold weather to protect your muscles and joints without losing motivation or compromising your health."
+image: /img/entrenar-con-frio-como-proteger-tus-articulaciones-y.webp
+imageAlt: "Training in the cold: how to protect your joints and avoid injuries in winter"
 ---
 Going for a run when the thermometer reads sub-zero temperatures or training in a gym with freezing drafts requires a change in mindset. It is not just a matter of enduring the impact of the icy air on your face; it is a physiological challenge that alters how our muscles and joints respond to exertion. In winter, the body must distribute its energy between the movement we wish to perform and the maintenance of internal temperature, which modifies the usual dynamics of any training session.
 

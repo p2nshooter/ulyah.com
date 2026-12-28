@@ -2,6 +2,8 @@
 slug: the-science-of-coffee-cake-the-perfect-ratio
 title: "The Science of Coffee Cake: The Perfect Ratio of Water to Coffee"
 description: "Discover why the mixing ratio is crucial for coffee cake and how proper extraction helps you achieve an aroma that doesn't taste like burnt coffee."
+image: /img/die-wissenschaft-des-kaffeekuchens-das-perfekte-verhaltnis-von.webp
+imageAlt: "The Science of Coffee Cake: The Perfect Ratio of Water to Coffee"
 ---
 Coffee in a cup is an experience of immediacy: the temperature, freshness, and aroma unfold in seconds. But when we move coffee into the oven, we enter entirely new territory. Here, the beverage becomes a complex ingredient that is responsible not only for flavor but also influences the chemical structure of a dough. It is no longer just about "tasting like coffee," but about how the dissolved substances interact with fat, sugar, and egg.
 

@@ -2,6 +2,8 @@
 slug: cleaning-flooring-the-right-way-for-parquet-laminate
 title: "Cleaning Flooring: The Right Way for Parquet, Laminate, Tiles, and Carpet"
 description: "Discover the cleaning agents and techniques needed for parquet, laminate, tiles, or carpet to protect and maintain your surfaces for the long term."
+image: /img/bodenbelage-reinigen-der-richtige-weg-fur-parkett-laminat.webp
+imageAlt: "Cleaning Flooring: The Right Way for Parquet, Laminate, Tiles, and Carpet"
 ---
 A gleaming floor immediately makes a room feel cozy, yet daily maintenance is often accompanied by uncertainty. You want to remove dirt and stains effectively without damaging the precious surface. However, good intentions alone are not enough, as every type of flooring reacts completely differently to moisture, pressure, and chemical agents. What works as a cleaning miracle on tiles can lead to irreparable damage on wood.
 

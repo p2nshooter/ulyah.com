@@ -3,6 +3,8 @@ title: "Vogelschutz im Garten: Fallen, Gefahren und wie du dein Revier sicher ma
 description: "Schütze deine Gartenbesucher vor versteckten Gefahren wie Pestiziden, Giftpflanzen und Raubtieren, um einen sicheren Rückzugsort für Vögel zu schaffen."
 category: nistkaesten-und-lebensraum
 date: 2026-12-27
+image: /img/vogelschutz-im-garten-fallen-gefahren-und-wie-du.webp
+imageAlt: "Vogelschutz im Garten: Fallen, Gefahren und wie du dein Revier sicher machst"
 ---
 Ein Garten, der mit Futterhäusern, Nistkästen und Wasserstellen ausgestattet ist, wirkt auf den ersten Blick wie ein Paradies für die heimische Vogelwelt. Doch wo Nahrung und Wasser konzentriert werden, steigt auch das Risiko für die Bewohner deines Gartens. Was für uns als liebevolle Unterstützung gedacht ist, kann für kleine Singvögel unbeabsichtigt zu einer gefährlichen Falle werden, in der sie sich nicht schnell genug retten können oder Krankheiten ausgesetzt sind.
 

@@ -3,6 +3,8 @@ title: "Katzen und das Wetter: Wie du deine Katze bei Hitze, Kälte und Gewitter
 description: "Erfahre, wie du deine Katze bei extremen Temperaturen und Wetterumschwüngen schützt und ihr ein sicheres, stressfreies Wohlfühlklima in jeder Jahreszeit schaffst."
 category: pflege-und-alltag
 date: 2026-12-27
+image: /img/katzen-und-das-wetter-wie-du-deine-katze.webp
+imageAlt: "Katzen und das Wetter: Wie du deine Katze bei Hitze, Kälte und Gewitter optimal begleitest"
 ---
 Wenn draußen die Sonne brennt, der erste Frost die Fenster beschlägt oder ein schweres Gewitter aufzieht, reagieren wir Menschen oft nur mit dem passenden Mantel oder dem Wunsch nach einer warmen Suppe. Doch für unsere Katzen ist das Wetter weit mehr als nur eine Frage des Komforts. Sie spüren die Veränderungen in der Atmosphäre oft viel intensiver als wir, da ihr gesamtes Wohlbefinden eng mit den äußeren Bedingungen verknüpft ist.
 

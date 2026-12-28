@@ -3,6 +3,8 @@ title: "The Collector's Ledger: Systematic Documentation and Provenance Building
 description: "Learn how to create a professional archive for your collection, using meticulous record-keeping to establish provenance and increase long-term market value."
 category: caring-for-collections
 date: 2026-12-25
+image: /img/the-collector-s-ledger-systematic-documentation-and-provenance.webp
+imageAlt: "The Collector's Ledger: Systematic Documentation and Provenance Building"
 ---
 Transitioning from a casual hobbyist to a serious collector requires more than just the acquisition of beautiful things; it demands the adoption of a rigorous archival mindset. While the initial thrill of a find often centers on the physical object itself, the long-term value and integrity of a collection reside in the invisible layer of information surrounding it. Without a structured approach to record-keeping, a collection is merely a gathering of disparate items, vulnerable to loss of context, misidentification, and diminished resale potential.
 

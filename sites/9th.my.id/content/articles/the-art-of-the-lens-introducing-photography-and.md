@@ -3,6 +3,8 @@ title: "The Art of the Lens: Introducing Photography and Visual Composition to Y
 description: "Discover how to use a camera or smartphone to teach children about framing, light, and perspective, turning everyday moments into intentional art projects."
 category: art-at-home
 date: 2026-12-27
+image: /img/the-art-of-the-lens-introducing-photography-and.webp
+imageAlt: "The Art of the Lens: Introducing Photography and Visual Composition to Young Observers"
 ---
 In the modern age, children are often surrounded by screens and instant imagery, making photography feel like a passive act of consumption. We see them clicking buttons on tablets or snapping quick, blurry photos of pets, often viewing the camera as a mere recording device. However, when we introduce the principles of visual composition, we transform the camera from a toy into a tool for profound observation. Photography becomes a way for a child to pause, deliberate, and decide exactly how they want the world to be seen.
 

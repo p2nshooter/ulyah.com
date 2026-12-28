@@ -2,6 +2,8 @@
 slug: the-quiet-disappearance-of-small-wonders
 title: "The Quiet Disappearance of Small Wonders"
 description: "When children suddenly stop marveling at little things, we accompany the transition from childhood curiosity to the rational world of adults."
+image: /img/das-leise-verschwinden-der-kleinen-wunder.webp
+imageAlt: "The Quiet Disappearance of Small Wonders"
 ---
 It was a golden October afternoon as the family walked through the forest. Leni, just four years old, was usually the one to turn over every stone and comment on every rustle in the bushes with an excited "Look!" Her parents, as always, expected an adventure—a little spectacle of nature that they would share together.
 

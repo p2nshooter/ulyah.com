@@ -3,6 +3,8 @@ title: "The Ear's Compass: Developing Critical Listening Skills for Gamelan Ense
 description: "Learn how to move beyond passive hearing to active listening, identifying the intricate layers of melody, rhythm, and colotomy in a gamelan performance."
 category: listening-and-understanding
 date: 2026-12-27
+image: /img/the-ear-s-compass-developing-critical-listening-skills.webp
+imageAlt: "The Ear's Compass: Developing Critical Listening Skills for Gamelan Ensembles"
 ---
 To the casual listener, a gamelan performance can feel like an overwhelming tidal wave of bronze. The sound is massive, shimmering, and deeply resonant, often blurring the lines between individual instruments into a single, unified texture. It is easy to sit back and let the sonic weight wash over you, but to truly understand this music, you must move beyond passive hearing. You must transition from simply experiencing the atmosphere to actively dissecting the architecture of the sound.
 

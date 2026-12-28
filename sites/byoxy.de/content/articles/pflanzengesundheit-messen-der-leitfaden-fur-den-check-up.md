@@ -7,6 +7,8 @@ bacaan:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
+image: /img/pflanzengesundheit-messen-der-leitfaden-fur-den-check-up.webp
+imageAlt: "Pflanzengesundheit messen: Der Leitfaden für den Check-up deiner Pflanzen"
 ---
 Wer seine Pflanzen liebt, neigt oft dazu, sie nach einem festen Zeitplan zu gießen. Doch das Problem dabei ist: Pflanzen sind keine Maschinen, die nach einem starren Rhythmus funktionieren. Jede Pflanze reagiert individuell auf Lichtverhältnisse, Luftfeuchtigkeit und Temperatur. Wer nur nach dem Kalender geht, übersieht oft die feinen Signale, die das Grün aussendet, noch bevor es zu sichtbaren Schäden kommt.
 

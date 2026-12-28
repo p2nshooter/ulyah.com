@@ -3,6 +3,8 @@ title: "Die Kunst der Vorratskammer: Mit einem klugen System unnötigen Ballast 
 description: "Lerne, wie du deine Vorräte sinnvoll organisierst, Lebensmittelverschwendung reduzierst und durch ein durchdachtes System mehr Ruhe im Küchenalltag findest."
 category: ordnung-und-papierkram
 date: 2026-12-27
+image: /img/die-kunst-der-vorratskammer-mit-einem-klugen-system.webp
+imageAlt: "Die Kunst der Vorratskammer: Mit einem klugen System unnötigen Ballast und Stress beim Einkaufen vermeiden"
 ---
 Der Blick in den Vorratsschrank ist oft kein Moment der Inspiration, sondern einer der Überforderung. Man sucht nach einer Packung Linsen für das geplante Abendessen, findet aber nur halbvolle Tüten, drei fast identische Gläser Nudelsauce und Produkte, deren Verfallsdatum längst in der Vergangenheit liegt. In diesem Chaos verliert man nicht nur den Überblick über das, was man tatsächlich besitzt, sondern verbraucht auch unnötig viel mentale Energie.
 

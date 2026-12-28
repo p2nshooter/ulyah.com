@@ -2,6 +2,8 @@
 slug: cats-and-the-weather-how-to-best-support
 title: "Cats and the Weather: How to Best Support Your Cat During Heat, Cold, and Thunderstorms"
 description: "Learn how to protect your cat from extreme temperatures and weather changes, creating a safe, stress-free, and comfortable environment in every season."
+image: /img/katzen-und-das-wetter-wie-du-deine-katze.webp
+imageAlt: "Cats and the Weather: How to Best Support Your Cat During Heat, Cold, and Thunderstorms"
 ---
 When the sun is blazing outside, the first frost fogs up the windows, or a heavy thunderstorm rolls in, we humans often react simply by grabbing the right coat or craving a warm bowl of soup. But for our cats, the weather is much more than just a matter of comfort. They often sense changes in the atmosphere far more intensely than we do, as their entire well-being is closely linked to external conditions.
 

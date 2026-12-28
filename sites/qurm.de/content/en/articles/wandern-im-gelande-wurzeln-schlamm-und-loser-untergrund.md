@@ -2,6 +2,8 @@
 slug: hiking-off-trail-safely-mastering-roots-mud-and
 title: "Hiking Off-Trail: Safely Mastering Roots, Mud, and Loose Terrain"
 description: "Learn how to navigate unstable ground, steep root paths, and slippery mud safely while effectively protecting your joints during your hiking adventures."
+image: /img/wandern-im-gelande-wurzeln-schlamm-und-loser-untergrund.webp
+imageAlt: "Hiking Off-Trail: Safely Mastering Roots, Mud, and Loose Terrain"
 ---
 Anyone traveling on hiking trails away from paved forest roads will quickly realize: the ground beneath your feet is rarely a homogeneous surface. While a well-maintained hiking trail in low mountain ranges usually provides a reliable base, the requirements change abruptly in the Alps or in damp forest areas. Roots, mud, and loose rock demand not only your concentration but also require an adjustment of your body mechanics and stride length.
 

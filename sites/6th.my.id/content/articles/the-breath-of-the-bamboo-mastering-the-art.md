@@ -3,6 +3,8 @@ title: "The Breath of the Bamboo: Mastering the Art of Angklung Technique"
 description: "A comprehensive guide to the physical mechanics of angklung, from proper wrist movement and hand positioning to the nuance of rhythmic synchronization."
 category: learning-to-play
 date: 2026-12-25
+image: /img/the-breath-of-the-bamboo-mastering-the-art.webp
+imageAlt: "The Breath of the Bamboo: Mastering the Art of Angklung Technique"
 ---
 To the casual observer, the angklung might seem like a simple arrangement of bamboo tubes suspended within a wooden frame, destined to produce a mere rhythmic rattle. Yet, to the discerning musician, it is a precision instrument capable of delicate melodic nuances and profound emotional resonance. The sound is not a byproduct of accidental collision, but a deliberate interaction between organic material and controlled kinetic energy.
 

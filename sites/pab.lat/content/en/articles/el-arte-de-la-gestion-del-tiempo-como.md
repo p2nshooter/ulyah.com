@@ -2,6 +2,8 @@
 slug: the-art-of-time-management-understanding-rhythms-and
 title: "The Art of Time Management: Understanding Rhythms and Punctuality in Latin America"
 description: "A guide to understanding temporal flexibility in Latin America, avoiding frustration, and learning to navigate between punctuality and the local pace of life."
+image: /img/el-arte-de-la-gestion-del-tiempo-como.webp
+imageAlt: "The Art of Time Management: Understanding Rhythms and Punctuality in Latin America"
 ---
 Arriving late to an appointment in Bogotá or waiting half an hour for a bus on an Andean route can trigger immediate frustration in a traveler coming from cultures where the second hand is law. For someone accustomed to the efficiency of a strictly scheduled agenda, the rhythm of Latin America may, at first glance, seem like a chaos of unforeseen events. However, what appears to be a lack of organization is, in reality, a different way of inhabiting the present and of prioritizing what happens right before one's eyes.
 

@@ -2,6 +2,8 @@
 slug: cats-and-aging-how-to-shape-the-golden
 title: "Cats and Aging: How to Shape the Golden Years of Your Feline Friend"
 description: "A guide for senior cats: Learn how to optimally adapt nutrition, comfort, and health in old age to maintain your pet's quality of life."
+image: /img/katzen-und-das-alter-so-gestaltest-du-den.webp
+imageAlt: "Cats and Aging: How to Shape the Golden Years of Your Feline Friend"
 ---
 It is a bittersweet moment when you first notice that your once so playful cat is taking more frequent naps, or that the leaps onto the sofa are no longer quite as feather-light. Aging is a natural process, but for us cat owners, it also signifies a new phase of attentiveness. While young cats often stand out due to their inexhaustible energy, seniors require a more sensitive form of affection and an environment tailored to their changing needs.
 

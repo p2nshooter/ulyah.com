@@ -3,6 +3,8 @@ title: "The Weaver's Rhythm: Distinguishing Hand-Split Pandan from Industrial Ma
 description: "Learn to identify the tactile and structural differences between artisanal hand-split pandan leaves and mass-produced alternatives for lasting quality."
 category: bamboo-fibre-weaving
 date: 2026-12-27
+image: /img/the-weaver-s-rhythm-distinguishing-hand-split-pandan.webp
+imageAlt: "The Weaver's Rhythm: Distinguishing Hand-Split Pandan from Industrial Machine-Cut Strips"
 ---
 To the casual observer, a pandan mat or basket may appear as a simple, uniform expanse of dried greenery. Yet, the difference between a piece that lasts decades and one that cracks within months often resides in a single, decisive moment: the separation of the leaf. While modern manufacturing seeks to streamline production through mechanical slicing, the traditional Indonesian weaver relies on a tactile understanding of botanical structure to ensure the material's longevity.
 

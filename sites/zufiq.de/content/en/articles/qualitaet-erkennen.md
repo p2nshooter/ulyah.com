@@ -2,6 +2,8 @@
 slug: recognizing-quality-how-you-can-recognize-long-lasting-clothing
 title: "Recognizing quality: How you can recognize long-lasting clothing, furniture and appliances before you buy them"
 description: "Recognize quality instead of paying dearly: characteristics of good clothing, shoes, furniture, kitchen utensils and electrical appliances, reliable seals, repairability and an honest price…"
+image: /img/qualitaet-erkennen.webp
+imageAlt: "Recognizing quality: How you can recognize long-lasting clothing, furniture and appliances before you buy them"
 ---
 “If you buy cheap, you buy twice,” says an old saying. It's not always true: an expensive product is not automatically good, and some cheap parts last a surprisingly long time. But at the heart of it is a truth that everyone has experienced: the jeans that go out of shape after three washes, the chair that wobbles after a year, the kettle that gives up shortly after the warranty expires. Those who can recognize quality buy less often, are less annoyed and end up with more for their money.
 

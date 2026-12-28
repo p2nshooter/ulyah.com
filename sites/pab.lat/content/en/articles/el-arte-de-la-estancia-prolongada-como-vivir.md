@@ -2,6 +2,8 @@
 slug: the-art-of-the-long-stay-how-to
 title: "The art of the long stay: how to live in a Latin American city for a month or more"
 description: "A practical guide for travelers looking to stop being tourists and start living in Latin America: rentals, paperwork, local life, and managing your daily routine."
+image: /img/el-arte-de-la-estancia-prolongada-como-vivir.webp
+imageAlt: "The art of the long stay: how to live in a Latin American city for a month or more"
 ---
 There is an abysmal difference between ticking monuments off a list and feeling the pulse of a city. A tourist usually measures the success of their trip by the number of places visited; a temporary resident, on the other hand, measures it by the quality of their routines. Spending a month or more in a Latin American capital allows the noise of novelty to settle and the true essence of the place—the kind that doesn't appear in one-day guides—to begin peeking out from around the corners.
 

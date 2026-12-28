@@ -2,6 +2,8 @@
 slug: dealing-with-a-bad-grade-how-mia-regained-her-courage-after-getting-a
 title: "Dealing with a bad grade: How Mia regained her courage after getting a five in French"
 description: Mia studied for French and still got an F. How to sort through feelings after a bad grade, evaluate your work and plan a fresh start.
+image: /img/schlechte-note-verarbeiten.webp
+imageAlt: "Dealing with a bad grade: How Mia regained her courage after getting a five in French"
 ---
 Mia saw the grade before Ms. Lefèvre had completely given her the work. A red five, circled at the top right. She quickly pushed the paper under her notepad so that her neighbor at the bench wouldn't see it. The rest of the hour flashed past her. She had learned. A whole week long, vocabulary and grammar every evening. And still a five. During break she went to the toilet and cried as quietly as she could.
 

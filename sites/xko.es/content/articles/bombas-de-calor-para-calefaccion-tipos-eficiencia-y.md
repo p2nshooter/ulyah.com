@@ -7,6 +7,8 @@ bacaan:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
   - Código Técnico de la Edificación (CTE) | https://www.codigotecnico.org/
+image: /img/bombas-de-calor-para-calefaccion-tipos-eficiencia-y.webp
+imageAlt: "Bombas de calor para calefacción: tipos, eficiencia y cómo evitar errores de instalación"
 ---
 Cuando llega el frío, la primera idea que suele venir a la mente es encender la calefacción tradicional o buscar alternativas al gas. Sin embargo, las bombas de calor han pasado de ser un lujo estival para refrescar la casa a convertirse en el motor principal de la climatización invernal en muchos hogares. Su capacidad para transformar la energía eléctrica en calor de forma extremadamente eficiente las sitúa como la opción más lógica para quienes buscan reducir el consumo energético sin renunciar al confort.
 

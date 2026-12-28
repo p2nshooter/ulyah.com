@@ -3,6 +3,8 @@ title: "El arte de la tienda de antigüedades y el coleccionismo en América Lat
 description: "Guía para identificar piezas auténticas, entender el valor de la artesanía histórica y adquirir recuerdos con criterio, respeto y sin caer en estafas."
 category: ciudades-y-cultura
 date: 2026-12-26
+image: /img/el-arte-de-la-tienda-de-antiguedades-y.webp
+imageAlt: "El arte de la tienda de antigüedades y el coleccionismo en América Latina: qué buscar y cómo comprar"
 ---
 Entrar en una tienda de antigüedades en una ciudad latinoamericana es abrir una ventana a la memoria táctil del continente. No se trata solo de comprar objetos, sino de rescatar fragmentos de una identidad que se ha ido construyendo entre el choque de culturas, el mestizaje de técnicas y la evolución de los materiales locales. Cada pieza, desde un pequeño relicario hasta un mueble de gran formato, es un testigo silencioso de las épocas que han moldeado la región.
 

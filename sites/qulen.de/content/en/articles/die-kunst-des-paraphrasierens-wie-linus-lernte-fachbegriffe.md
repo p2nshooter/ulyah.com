@@ -2,6 +2,8 @@
 slug: the-art-of-paraphrasing-how-linus-learned-to
 title: "The Art of Paraphrasing: How Linus Learned to Put Technical Terms into His Own Words"
 description: "Linus struggles with rote memorization. He learns how to truly understand complex content through paraphrasing and apply it confidently during exams."
+image: /img/die-kunst-des-paraphrasierens-wie-linus-lernte-fachbegriffe.webp
+imageAlt: "The Art of Paraphrasing: How Linus Learned to Put Technical Terms into His Own Words"
 ---
 The biology textbook lay on Linus's desk like an insurmountable mountain range of technical terms. He stared at the paragraphs on cellular respiration, and as his eyes glided over the lines, something strange happened: he read the words, he recognized them, but they remained superficial. It was as if he were reading a foreign language whose grammar he had memorized, but whose soul he did not understand.
 

@@ -7,6 +7,8 @@ bacaan:
   - Federal Trade Commission: Online shopping | https://consumer.ftc.gov/articles/online-shopping
   - Consumer Financial Protection Bureau: 25 tips to improve your financial well-being | https://www.consumerfinance.gov/archive/blog/get-money-smart-25-tips-improve-your-financial-well-being/
   - Consumer Financial Protection Bureau: How to create a budget and stick with it | https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/
+image: /img/the-smart-way-to-buy-medicines-and-health.webp
+imageAlt: "The Smart Way to Buy Medicines and Health Essentials: Generics, Store Brands and Smarter Supplies"
 ---
 Managing a household budget often feels like a constant battle against rising costs, and the pharmacy aisle is frequently a place where those costs escalate quickly. It is easy to assume that the most expensive box on the shelf is the most effective one, especially when marketing focuses on brand recognition and bright, reassuring packaging. However, paying for a name often means paying for an advertising budget rather than a superior chemical formula.
 

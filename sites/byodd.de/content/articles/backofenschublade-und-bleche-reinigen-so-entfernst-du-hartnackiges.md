@@ -7,6 +7,8 @@ bacaan:
   - Umweltbundesamt: Ratgeber Gesund und umweltfreundlich renovieren (PDF) | https://www.umweltbundesamt.de/system/files/medien/479/publikationen/uba_rg_gesund_und_umweltfreundlich_renovieren_bf.pdf
   - Blauer Engel: Lacke und Lasuren | https://www.blauer-engel.de/de/produktwelt/lacke-und-lasuren
   - Umweltbundesamt: Lösemittelarme Lacke | https://www.umweltbundesamt.de/themen/wirtschaft-konsum/produkte/bauprodukte/studien-zur-messung-bewertung-von-schadstoffen/loesemittelarme-lacke
+image: /img/backofenschublade-und-bleche-reinigen-so-entfernst-du-hartnackiges.webp
+imageAlt: "Backofenschublade und Bleche reinigen: So entfernst du hartnäckiges Fett und eingebrannte Reste"
 ---
 Ein klebriger Film auf den Backblechen, dunkle Verkrustungen am Boden der Backofenschublade und ein leicht verbrannter Geruch beim nächsten Einschalten des Geräts: Wer regelmäßig backt, kennt das Problem. Über die Zeit sammeln sich Fettspritzer, Zuckerreste und Speisereste an, die bei jedem Backvorgang immer wieder der hohen Hitze ausgesetzt werden. Was anfangs nur als leichter Schmierfilm erscheint, verwandelt sich durch die ständige thermische Belastung in eine harte, fast steinartige Schicht.
 

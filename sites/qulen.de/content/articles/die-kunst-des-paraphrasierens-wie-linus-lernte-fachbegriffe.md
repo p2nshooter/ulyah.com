@@ -3,6 +3,8 @@ title: "Die Kunst des Paraphrasierens: Wie Linus lernte, Fachbegriffe in eigene 
 description: "Linus kämpft mit dem bloßen Auswendiglernen. Er lernt, wie er komplexe Inhalte durch Paraphrasieren wirklich versteht und in Prüfungen sicher anwendet."
 category: vokabeln-und-lernmethoden
 date: 2026-12-27
+image: /img/die-kunst-des-paraphrasierens-wie-linus-lernte-fachbegriffe.webp
+imageAlt: "Die Kunst des Paraphrasierens: Wie Linus lernte, Fachbegriffe in eigene Worte zu fassen"
 ---
 Das Biologiebuch lag auf Linus' Schreibtisch wie ein unüberwindbares Gebirge aus Fachbegriffen. Er starrte auf die Absätze über die Zellatmung, und während seine Augen über die Zeilen glitten, passierte etwas Seltsames: Er las die Wörter, er erkannte sie, aber sie blieben oberflächlich. Es war, als würde er eine Fremdsprache lesen, deren Grammatik er zwar auswendig gelernt hatte, deren Seele er aber nicht verstand.
 

@@ -3,6 +3,8 @@ title: "The Art of the Material: Exploring the Relationship Between Texture and 
 description: "Discover how to guide children through the sensory world of art materials, moving from simple tactile exploration to understanding how medium affects meaning."
 category: colour-shape-line
 date: 2026-12-26
+image: /img/the-art-of-the-material-exploring-the-relationship.webp
+imageAlt: "The Art of the Material: Exploring the Relationship Between Texture and Medium"
 ---
 When we look at a painting, our eyes naturally seek out color and form, but the true essence of an artwork often lies in its physical presence. For a child, art is not merely a two-dimensional image to be decoded; it is a three-dimensional experience that engages the entire body. While a digital screen offers a flat, predictable surface, physical art materials provide a landscape of resistance, temperature, and weight. This tactile dimension turns the act of creation into a conversation between the hand and the medium.
 

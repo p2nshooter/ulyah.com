@@ -3,6 +3,8 @@ title: "How to Make a Pan Sauce: Turning the Browned Bits in Your Skillet Into a
 description: "A step-by-step method for quick pan sauces after searing: building the fond, deglazing, reducing, finishing with butter or cream, fixing problems and flavor combinations."
 category: kitchen-basics
 date: 2026-11-01
+image: /img/how-to-make-a-pan-sauce.webp
+imageAlt: "How to Make a Pan Sauce: Turning the Browned Bits in Your Skillet Into a Restaurant-Style Sauce"
 ---
 You have just seared a chicken breast, a pork chop or a piece of salmon. The meat is resting on a plate, and the skillet is left with a glaze of brown, sticky bits and a little fat. Many cooks put that pan straight into the sink. That is a shame, because those browned bits are packed with flavor, and in about five minutes they can become a glossy, savory sauce that turns a simple weeknight dinner into something that tastes like it came from a good restaurant.
 

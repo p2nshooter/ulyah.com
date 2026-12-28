@@ -3,6 +3,8 @@ title: "The Tension of Tradition: A Guide to String Maintenance for Kecapi and S
 description: "Learn the delicate art of adjusting, cleaning, and preserving traditional Indonesian stringed instruments to maintain pitch stability and structural integrity."
 category: learning-to-play
 date: 2026-12-27
+image: /img/the-tension-of-tradition-a-guide-to-string.webp
+imageAlt: "The Tension of Tradition: A Guide to String Maintenance for Kecapi and Sape'"
 ---
 To the novice player, a stringed instrument like the Sundanese *kecapi* or the Dayak *sape’* might seem like a static object, a piece of carved wood waiting to be struck. Yet, these instruments are living systems held in a delicate, precarious equilibrium. The moment a string is stretched across the bridge, a silent battle begins between the pulling force of the tension and the structural integrity of the wooden resonator. To play these instruments is to manage this tension, balancing the need for a clear, resonant voice against the physical limits of the timber.
 

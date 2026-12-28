@@ -3,6 +3,8 @@ title: "How Fermentation Works: The Microscopic Alchemy of Bread, Beer, and Yogu
 description: "Discover the biological process of fermentation, how microbes turn sugar into energy, and the science behind the flavors in our favorite fermented foods."
 category: physics-and-chemistry
 date: 2026-12-28
+image: /img/how-fermentation-works-the-microscopic-alchemy-of-bread.webp
+imageAlt: "How Fermentation Works: The Microscopic Alchemy of Bread, Beer, and Yogurt"
 ---
 Every time you bite into a crusty loaf of sourdough, sip a glass of kombucha, or enjoy a spoonful of creamy yogurt, you are participating in a biological miracle. These foods are not just products of recipes; they are the result of a controlled transformation driven by living organisms. While we provide the ingredients, it is a hidden world of microbes that does the heavy lifting, rearranging molecules to change flavor, texture, and preservation.
 

@@ -3,6 +3,8 @@ title: "The Alchemy of Preservation: Managing Light, Pests, and Acidic Decay in 
 description: "A deep dive into the science of textile degradation, teaching collectors how to combat UV damage, insect infestations, and the silent threat of acidity."
 category: caring-for-cloth
 date: 2026-12-27
+image: /img/the-alchemy-of-preservation-managing-light-pests-and.webp
+imageAlt: "The Alchemy of Preservation: Managing Light, Pests, and Acidic Decay in Textile Storage"
 ---
 To the collector, a textile is often perceived as a static object—a finished expression of culture and craft. However, once a piece of batik or ikat leaves the artisan's hands, it enters a state of slow, inevitable transformation. The very elements that make these fabrics beautiful, from the organic complexity of natural dyes to the delicate protein structure of silk, also render them vulnerable to the environment. Preservation is not merely about cleanliness; it is a continuous negotiation with the laws of chemistry and biology.
 

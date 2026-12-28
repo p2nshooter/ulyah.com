@@ -2,6 +2,8 @@
 slug: the-art-of-learning-together-how-julian-learned
 title: "The Art of Learning Together: How Julian Learned to Lead an Effective Study Group"
 description: "Follow Julian's journey as he learns to transform casual chats into a productive study group that reinforces real knowledge and keeps everyone motivated."
+image: /img/die-kunst-des-lernens-mit-anderen-wie-julian.webp
+imageAlt: "The Art of Learning Together: How Julian Learned to Lead an Effective Study Group"
 ---
 The café was loud, the scent of freshly ground coffee hung in the air, and three thick textbooks lay before Julian, which he actually intended to work through by tomorrow. Lukas and Sarah sat beside him. This was originally their plan: to study together to survive the upcoming midterm in macroeconomics. However, the books remained closed for the first sixty minutes. Instead, they talked about Saturday's party, the new series on Netflix, and the question of why the professor had made the lecture so complicated.
 

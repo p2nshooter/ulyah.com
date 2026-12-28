@@ -3,6 +3,8 @@ title: "Digitale Ablage für alle: So organisierst du Fotos, Dokumente und Datei
 description: "Schluss mit dem Chaos auf Festplatte und Cloud: So baust du ein Ordnungssystem auf, das deine digitalen Schätze sicher und jederzeit auffindbar verwaltet."
 category: digitales-leben
 date: 2026-12-26
+image: /img/digitale-ablage-fur-alle-so-organisierst-du-fotos.webp
+imageAlt: "Digitale Ablage für alle: So organisierst du Fotos, Dokumente und Dateien dauerhaft"
 ---
 Wer kennt es nicht: Der Desktop ist übersät mit bunten Symbolen, der Downloads-Ordner ist zum digitalen Endlager geworden und die wichtigsten Dokumente liegen irgendwo zwischen einem Screenshot vom letzten Urlaub und einer vergessenen PDF-Rechnung. Wir leben in einer Zeit, in der wir Informationen in Sekundenschnelle sammeln können. Doch genau diese Geschwindigkeit ist unser größter Feind, wenn es um die langfristige Ordnung geht.
 

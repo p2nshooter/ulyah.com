@@ -3,6 +3,8 @@ title: "The Resonance of Wood: Understanding the Acoustic Role of the Kendhang"
 description: "A deep dive into the kendhang's role as the rhythmic heartbeat of the ensemble, exploring how its subtle strokes dictate tempo and structural shifts."
 category: gamelan
 date: 2026-12-27
+image: /img/the-resonance-of-wood-understanding-the-acoustic-role.webp
+imageAlt: "The Resonance of Wood: Understanding the Acoustic Role of the Kendhang"
 ---
 In a Western orchestra, the conductor stands before the musicians, a visual anchor directing the ebb and flow of tempo through precise, sweeping gestures. In the world of the Javanese or Balinese gamelan, however, the leadership is not found in a silhouette at the front of the stage, but in the rhythmic pulse emanating from the center of the ensemble. This is the domain of the kendhang, a double-headed drum that serves as the heartbeat and the brain of the musical collective.
 

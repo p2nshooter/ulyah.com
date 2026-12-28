@@ -3,6 +3,8 @@ title: "El arte de la piedra de luna: cómo identificar la adularescencia y eleg
 description: "Guía práctica para reconocer la verdadera piedra de luna, entender su fenómeno óptico y evitar las imitaciones de vidrio o sintéticos en la joyería."
 category: piedras-preciosas
 date: 2026-12-27
+image: /img/el-arte-de-la-piedra-de-luna-como.webp
+imageAlt: "El arte de la piedra de luna: cómo identificar la adularescencia y elegir piezas con carácter"
 ---
 Durante mucho tiempo, la piedra de luna ha sido relegada al terreno de lo puramente decorativo o lo esotérico, perdiendo la oportunidad de ser apreciada por su complejidad mineralógica. Sin embargo, para quien busca piezas con una identidad propia, este feldespato ofrece algo que pocos minerales logran: un juego de luces que parece moverse de forma independiente al objeto que lo contiene. No se trata de un brillo superficial, sino de una danza interna que transforma una piedra de apariencia sencilla en un elemento con una profundidad casi hipnótica.
 

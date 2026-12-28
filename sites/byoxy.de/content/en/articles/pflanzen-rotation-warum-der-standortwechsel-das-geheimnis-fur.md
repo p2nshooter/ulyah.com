@@ -2,6 +2,8 @@
 slug: plant-rotation-why-changing-locations-is-the-secret
 title: "Plant Rotation: Why Changing Locations is the Secret to Healthy Growth"
 description: "Discover why rotating between windowsills, balconies, and dark corners is crucial and how to master location changes without causing plant stress."
+image: /img/pflanzen-rotation-warum-der-standortwechsel-das-geheimnis-fur.webp
+imageAlt: "Plant Rotation: Why Changing Locations is the Secret to Healthy Growth"
 ---
 Many plant owners treat their green roommates like pieces of furniture: once placed in the right spot, the plant stays there for months or even years. But plants are not static objects. They are highly sensitive living beings that are constantly reacting to their environment. A location is never permanently perfect, as the sun's position changes throughout the seasons, heating air becomes drier in winter, and light intensity fluctuates massively between a cloudy day and brilliant sunshine.
 

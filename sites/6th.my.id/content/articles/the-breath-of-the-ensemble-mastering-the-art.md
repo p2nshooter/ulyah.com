@@ -3,6 +3,8 @@ title: "The Breath of the Ensemble: Mastering the Art of Improvised Ornamentatio
 description: "Explore the nuanced world of cengkok and wilet, learning how to weave melodic embellishments into traditional compositions with grace and precision."
 category: learning-to-play
 date: 2026-12-27
+image: /img/the-breath-of-the-ensemble-mastering-the-art.webp
+imageAlt: "The Breath of the Ensemble: Mastering the Art of Improvised Ornamentation"
 ---
 To the casual listener, a gamelan performance may sound like a singular, massive wave of sound, a shimmering wall of bronze and percussion. Yet, beneath this sonic density lies a sophisticated hierarchy of musical layers, functioning much like a living organism. It is not a monolithic block of melody, but a breathing architecture where certain instruments carry the weight of the structure while others provide the intricate, decorative lace that gives the music its character.
 

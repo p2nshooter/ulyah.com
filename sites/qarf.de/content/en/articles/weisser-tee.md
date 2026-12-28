@@ -2,6 +2,8 @@
 slug: white-tea-silver-needle-bai-mu-dan-shou-mei-and-how-to-make-the-most
 title: "White Tea: Silver Needle, Bai Mu Dan, Shou Mei and how to make the most delicate tea"
 description: "White tea explained: hardly processed, just withered and dried. The varieties from Silver Needle to Shou Mei, origin from Fujian, pressed and aged white tea, preparation and storage."
+image: /img/weisser-tee.webp
+imageAlt: "White Tea: Silver Needle, Bai Mu Dan, Shou Mei and how to make the most delicate tea"
 ---
 White tea is the least processed of all teas. The leaves and buds are picked, wilted and dried, nothing more. No rolling, no heating to stop oxidation, no roasting. What sounds so simple requires a lot of experience, because the weather, temperature and humidity determine how the leaf changes as it slowly wilts. The result is a light, delicate tea with notes of hay, honey, melon and flowers that tastes gentle and sweet and is hardly bitter. By the way, the name does not come from the color of the infusion, but from the fine, silvery-white hairs on the young buds.
 

@@ -2,6 +2,8 @@
 slug: hiking-in-the-black-forest-from-feldberg-peaks
 title: "Hiking in the Black Forest: From Feldberg Peaks to Deep Fir Forests"
 description: "Discover the Black Forest's diversity: from high-alpine paths at Feldberg to gentle hikes through the Kinzig Valley region and the Wutach Gorge."
+image: /img/wandern-im-schwarzwald-von-den-feldberggipfeln-bis-zu.webp
+imageAlt: "Hiking in the Black Forest: From Feldberg Peaks to Deep Fir Forests"
 ---
 The Black Forest is far more than just a dark cluster of fir trees. It is a multi-layered low mountain range that ranges from gentle, sun-drenched slopes to high-alpine characteristics. Those who hike here move through a mosaic of deeply incised valleys, mystical misty forests, and vast high plateaus that often radiate a very specific, almost rugged atmosphere.
 

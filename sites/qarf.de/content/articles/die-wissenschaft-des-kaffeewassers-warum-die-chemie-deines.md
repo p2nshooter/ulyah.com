@@ -3,6 +3,8 @@ title: "Die Wissenschaft des Kaffeewassers: Warum die Chemie deines Leitungswass
 description: "Erfahre, wie Kalk, Magnesium und pH-Wert deinen Kaffee beeinflussen und wie du mit Filtern und Wasserhärte das perfekte Extraktionsergebnis zu Hause erzielst."
 category: muehlen-und-wasser
 date: 2026-12-27
+image: /img/die-wissenschaft-des-kaffeewassers-warum-die-chemie-deines.webp
+imageAlt: "Die Wissenschaft des Kaffeewassers: Warum die Chemie deines Leitungswassers über den Geschmack entscheidet"
 ---
 Du hast die teuersten Bohnen gekauft, eine hochwertige Mühle eingestellt und die Brühzeit präzise kontrolliert – und doch schmeckt dein Kaffee flach, bitter oder seltsam stumpf. Oft suchen wir den Fehler in der Bohne oder der Technik, dabei liegt die Ursache meist direkt vor unserer Nase, im Wasserhahn. Wasser ist in der Kaffeezubereitung weit mehr als nur ein passives Medium, das die Aromen verdünnt.
 

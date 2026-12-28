@@ -3,6 +3,8 @@ title: "The Art of the Deglaze: How to Use Liquids to Build Flavor and Save Your
 description: "Learn how to use liquids to lift browned bits from your pan, creating rich sauces and preventing burnt residue through the essential technique of deglazing."
 category: kitchen-basics
 date: 2026-12-27
+image: /img/the-art-of-the-deglaze-how-to-use.webp
+imageAlt: "The Art of the Deglaze: How to Use Liquids to Build Flavor and Save Your Pan"
 ---
 You have likely seen it happen during a weeknight dinner: after searing a chicken breast or sautéing mushrooms, a layer of dark, flavorful bits clings to the bottom of your skillet. To the uninitiated, this looks like a mess that requires immediate scrubbing. To a cook, however, this residue is a goldmine of concentrated flavor that is often the difference between a mediocre meal and a restaurant-quality sauce.
 

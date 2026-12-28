@@ -2,6 +2,8 @@
 slug: the-science-of-extraction-why-coffee-tastes-too
 title: "The Science of Extraction: Why Coffee Tastes Too Sour or Bitter"
 description: "Learn how solubility, contact time, and particle size affect your flavor profile and how to find the perfect balance between acidity and bitterness."
+image: /img/die-wissenschaft-der-extraktion-warum-kaffee-zu-sauer.webp
+imageAlt: "The Science of Extraction: Why Coffee Tastes Too Sour or Bitter"
 ---
 Have you ever wondered why the same coffee tastes perfect one morning and suddenly feels unbearably sour or unpleasantly bitter the next day? It is usually not because of the bean itself, but because of the chemistry taking place in your cup. When hot water meets ground coffee, a highly complex process begins, in which hundreds of different aromatic compounds are dissolved.
 

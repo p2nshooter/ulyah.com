@@ -3,6 +3,8 @@ title: "The Art of the Light: Exploring Shadow and Silhouette in Visual Expressi
 description: "Discover how to use light, shadow, and silhouettes to teach children about contrast, depth, and the dramatic power of what remains unseen in art."
 category: colour-shape-line
 date: 2026-12-26
+image: /img/the-art-of-the-light-exploring-shadow-and.webp
+imageAlt: "The Art of the Light: Exploring Shadow and Silhouette in Visual Expression"
 ---
 When we walk into a gallery, our eyes are naturally drawn to the vibrant hues of a landscape or the intricate details of a portrait. We tend to focus on the "subject"—the person, the tree, or the house—as if they exist independently of their surroundings. Yet, the true magic of a composition often lies in what we cannot see directly: the interplay of light and the presence of shadow. For a child, learning to see shadow is a transformative step in visual literacy. It shifts their perspective from merely identifying objects to understanding how those objects occupy space and interact with the world.
 

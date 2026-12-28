@@ -3,6 +3,8 @@ title: "El arte de la micro-talla: cómo entender y valorar la miniatura en joye
 description: "Una guía para comprender la precisión de la micro-talla, desde el grabado de gemas hasta la joyería de miniatura, y cómo apreciar este oficio de paciencia."
 category: talla-y-joyeria
 date: 2026-12-27
+image: /img/el-arte-de-la-micro-talla-como-entender.webp
+imageAlt: "El arte de la micro-talla: cómo entender y valorar la miniatura en joyería y gemas"
 ---
 Durante mucho tiempo, la apreciación de una piedra preciosa se ha centrado en su tamaño, su color o su pureza a simple vista. Sin embargo, existe un nivel de detalle que escapa a la mirada casual, un universo de formas y relieves que solo se revela cuando nos acercamos con la intención y el instrumento adecuados. La micro-talla no busca la espectacularidad del volumen, sino la perfección de lo ínfimo, desafiando los límites de la percepción humana para convertir un centímetro cuadrado en un lienzo de complejidad infinita.
 

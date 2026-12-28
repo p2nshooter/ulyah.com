@@ -3,6 +3,8 @@ title: "Die Wissenschaft des Kaffeekuchens: Das perfekte Verhältnis von Wasser 
 description: "Warum das Mischverhältnis beim Kaffeekuchen entscheidend ist und wie du durch die richtige Extraktion ein Aroma erhältst, das nicht nach verbranntem Kaffee schmeckt."
 category: kaffee-zubereiten
 date: 2026-12-28
+image: /img/die-wissenschaft-des-kaffeekuchens-das-perfekte-verhaltnis-von.webp
+imageAlt: "Die Wissenschaft des Kaffeekuchens: Das perfekte Verhältnis von Wasser und Kaffee"
 ---
 Kaffee in der Tasse ist ein Erlebnis der Unmittelbarkeit: Die Temperatur, die Frische und das Aroma entfalten sich in Sekunden. Doch wenn wir Kaffee in den Backofen verlagern, betreten wir ein völlig neues Terrain. Hier wird das Getränk zu einer komplexen Zutat, die nicht nur für den Geschmack verantwortlich ist, sondern auch die chemische Struktur eines Teiges beeinflusst. Es geht nicht mehr nur darum, „nach Kaffee zu schmecken“, sondern darum, wie die gelösten Stoffe mit Fett, Zucker und Ei interagieren.
 

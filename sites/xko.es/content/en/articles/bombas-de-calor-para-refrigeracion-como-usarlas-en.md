@@ -2,6 +2,8 @@
 slug: heat-pumps-for-cooling-how-to-use-them
 title: "Heat pumps for cooling: how to use them in summer without skyrocketing your bill"
 description: "A practical guide to using heat pump air conditioning, optimizing its summer efficiency, and avoiding the common mistakes that drive up your electricity bill."
+image: /img/bombas-de-calor-para-refrigeracion-como-usarlas-en.webp
+imageAlt: "Heat pumps for cooling: how to use them in summer without skyrocketing your bill"
 ---
 Intense heat arrives, and with it, the temptation to turn on the heat pump and crank the thermostat down to the minimum in search of immediate relief. However, using this equipment during the summer months is usually the main culprit behind electricity consumption spikes in Spanish households. It is not just about how long we leave them running, but how we manage their operation and the configuration errors we make without realizing it.
 

@@ -2,6 +2,8 @@
 slug: installation-logic-where-to-hide-and-how-to
 title: "Installation Logic: Where to Hide and How to Plan Pipes and Cables"
 description: "Learn to plan water, drainage, and electrical networks to avoid costly renovations, unexpected dampness, and unsightly cables in your home."
+image: /img/la-logica-de-las-instalaciones-donde-esconder-y.webp
+imageAlt: "Installation Logic: Where to Hide and How to Plan Pipes and Cables"
 ---
 When we enter a new home, the first things that captivate us are the texture of the wood, the way light floods into the living room, or the choice of a handcrafted tile. However, the true quality of a home is not visible to the naked eye. It is felt in the constant pressure of the shower in the morning, in the speed at which hot water reaches the tap, or in the absence of electrical noise when turning on several appliances at once.
 

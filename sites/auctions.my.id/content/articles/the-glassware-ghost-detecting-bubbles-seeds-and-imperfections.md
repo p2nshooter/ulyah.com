@@ -3,6 +3,8 @@ title: "The Glassware Ghost: Detecting Bubbles, Seeds, and Imperfections in Anti
 description: "Learn to distinguish between the charming irregularities of hand-blown antique glass and the deceptive flaws of modern mass-produced reproductions."
 category: judging-authenticity
 date: 2026-12-27
+image: /img/the-glassware-ghost-detecting-bubbles-seeds-and-imperfections.webp
+imageAlt: "The Glassware Ghost: Detecting Bubbles, Seeds, and Imperfections in Antique Glass"
 ---
 Appraising antique glassware requires a shift in perspective, moving away from the contemporary standard of optical clarity toward an appreciation of material character. In a modern showroom, glass is defined by its absence of interruption—a perfectly uniform, liquid-smooth surface that permits light to pass through without distortion. However, for the collector of historical pieces, this very perfection often serves as a warning sign. The pursuit of flawlessness is frequently the quickest route to a misidentification, as the absence of tactile or visual "noise" often points toward industrial, machine-made production rather than the artisanal processes of the past.
 

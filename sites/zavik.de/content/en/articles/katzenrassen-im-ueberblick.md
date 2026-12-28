@@ -2,6 +2,8 @@
 slug: cat-breeds-at-a-glance-character-care-and-health-of-popular-breeds
 title: "Cat breeds at a glance: character, care and health of popular breeds"
 description: "British Shorthair, Maine Coon, Persian, Siamese, Ragdoll, Bengal and more: what makes the popular breeds what health issues are important and how you can recognize good breeding."
+image: /img/katzenrassen-im-ueberblick.webp
+imageAlt: "Cat breeds at a glance: character, care and health of popular breeds"
 ---
 Most cats in Germany are domestic cats with no pedigree, and many of them are the best companions you could ask for. There are also dozens of recognized cat breeds that differ significantly in size, fur, temperament and sometimes also in their health risks. If you are interested in a purebred cat, you should not only pay attention to its appearance, but above all to whether its character and needs fit your own life.
 

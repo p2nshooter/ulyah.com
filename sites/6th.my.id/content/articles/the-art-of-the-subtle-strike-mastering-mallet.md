@@ -3,6 +3,8 @@ title: "The Art of the Subtle Strike: Mastering Mallet Technique for Gamelan"
 description: "A masterclass in the physical nuances of striking bronze, from controlling resonance to selecting the right mallet for every melodic and rhythmic role."
 category: learning-to-play
 date: 2026-12-25
+image: /img/the-art-of-the-subtle-strike-mastering-mallet.webp
+imageAlt: "The Art of the Subtle Strike: Mastering Mallet Technique for Gamelan"
 ---
 To the novice percussionist, the act of playing a metallophone might seem as straightforward as striking a bell. You see a mallet, you see a bronze bar, and you swing. However, if you approach a gamelan set with this purely percussive mindset, you will quickly find that the instrument resists you. Instead of the shimmering, resonant textures characteristic of a professional ensemble, you will produce a series of harsh, disconnected thuds that fail to coalesce into a unified musical fabric.
 

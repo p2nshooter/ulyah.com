@@ -7,6 +7,8 @@ bacaan:
   - Verbraucherzentrale: Umweltfreundliche Putzmittel – vier Mittel reichen | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742
   - Umweltbundesamt: Weniger ist mehr – umweltfreundlich reinigen | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt
   - Verbraucherzentrale: Putzmittel und Chemikalien im Haushalt – Gefahrenzeichen und UFI-Codes | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/putzmittel-und-chemikalien-im-haushalt-gefahrenzeichen-und-uficodes-7527
+image: /img/spulbecken-aus-edelstahl-reinigen-glanz-ohne-kratzer-und.webp
+imageAlt: "Spülbecken aus Edelstahl reinigen: Glanz ohne Kratzer und Kalkschleier"
 ---
 Ein glänzendes Spülbecken ist das Herzstück einer ordentlichen Küche, doch schon nach kurzer Zeit verliert das edle Metall seinen ursprünglichen Glanz. Wo früher das Licht sauber reflektiert wurde, dominieren nun matte Flecken, weiße Ränder und ein ungleichmäßiger Schimmer. Viele Hausbesitzer greifen in diesem Moment zu aggressiven Reinigern oder harten Scheuerschwämmen, in der Hoffnung, den Belag einfach „wegzukratzen“. Doch dieser instinktive Impuls ist oft der Anfang vom Ende der Ästhetik deines Spülbeckens.
 

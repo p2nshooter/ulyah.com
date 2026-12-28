@@ -2,6 +2,8 @@
 slug: cats-and-the-subject-of-smell-how-to
 title: "Cats and the Subject of Smell: How to Properly Use Scent Sources and Odors in Everyday Life"
 description: "Learn how your cat's keen sense of smell works and how you can enhance their well-being through targeted scent enrichment or by avoiding irritants."
+image: /img/katzen-und-das-thema-geruch-wie-du-duftquellen.webp
+imageAlt: "Cats and the Subject of Smell: How to Properly Use Scent Sources and Odors in Everyday Life"
 ---
 When we humans enter a room, we perceive it primarily through our eyes. We see the colors of the walls, the shape of the furniture, and the arrangement of objects. For your cat, however, the world looks completely different. They enter a room and read it like an open book—not with their eyes, but with their nose. For them, scents are much more than just a pleasant or unpleasant accompaniment; they are the primary source of information about their environment.
 

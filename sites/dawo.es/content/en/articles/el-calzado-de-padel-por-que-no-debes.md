@@ -2,6 +2,8 @@
 slug: padel-footwear-why-you-shouldn-t-wear-your
 title: "Padel footwear: why you shouldn't wear your running shoes on the court"
 description: "Discover why choosing the right shoe is key to preventing sprains and protecting your joints, ensuring you play padel with maximum safety and stability."
+image: /img/el-calzado-de-padel-por-que-no-debes.webp
+imageAlt: "Padel footwear: why you shouldn't wear your running shoes on the court"
 ---
 It is a common scene in any club: a player who has just started, motivated by the good rhythm of their running or gym workouts, enters the court wearing their usual running shoes. At first glance, they seem like the logical choice; they are comfortable, lightweight, and have cushioning that invites movement. However, what is an advantage on a treadmill or in a park can quickly become a safety and performance issue in a padel court environment.
 

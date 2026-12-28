@@ -3,6 +3,8 @@ title: "El origen de la gema: cómo entender la diferencia entre mineral, roca y
 description: "Una guía técnica para comprender la formación geológica, la composición química y la clasificación real de lo que coleccionamos y llevamos sobre la piel."
 category: gemas-en-bruto
 date: 2026-12-25
+image: /img/el-origen-de-la-gema-como-entender-la.webp
+imageAlt: "El origen de la gema: cómo entender la diferencia entre mineral, roca y piedra preciosa"
 ---
 A menudo, cuando hablamos de gemas, el lenguaje que utilizamos es impreciso. En una conversación casual, solemos llamar «piedra» a cualquier objeto mineralizado que nos atraiga por su brillo o su color, pero esa ambigüedad es el primer obstáculo para quien desea comprender realmente qué tiene entre las manos. No es lo mismo encontrar un fragmento de cuarzo en un río que poseer un cristal de esmeralda tallado; aunque ambos sean materiales de la tierra, su naturaleza y su formación siguen reglas distintas.
 

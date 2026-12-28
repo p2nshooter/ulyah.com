@@ -2,6 +2,8 @@
 slug: the-art-of-setting-how-stones-are-secured
 title: "The Art of Setting: How Stones are Secured to Metal and What to Look for in a Piece of Jewelry"
 description: "Discover various setting types, from classic prongs to bezels, and learn how to identify if a gemstone is securely held or at risk of falling out."
+image: /img/el-arte-de-la-engastadura-como-se-sujeta.webp
+imageAlt: "The Art of Setting: How Stones are Secured to Metal and What to Look for in a Piece of Jewelry"
 ---
 When we buy a gemstone, we usually focus our attention on its color, its purity, or its cut. However, once that gem leaves the laboratory or the lapidary workshop to become a piece of jewelry, its destiny is sealed by the hand of the goldsmith. Setting is that critical meeting point where the nature of the stone and the strength of the metal must negotiate their coexistence. It is not an accessory detail; it is the structure that sustains the value of the piece.
 

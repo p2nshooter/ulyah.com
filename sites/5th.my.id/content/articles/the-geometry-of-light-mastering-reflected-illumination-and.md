@@ -3,6 +3,8 @@ title: "The Geometry of Light: Mastering Reflected Illumination and Simple Modif
 description: "Learn how to manipulate light using reflectors and bounce techniques to transform harsh shadows into professional, balanced, and intentional compositions."
 category: light
 date: 2026-12-26
+image: /img/the-geometry-of-light-mastering-reflected-illumination-and.webp
+imageAlt: "The Geometry of Light: Mastering Reflected Illumination and Simple Modifiers"
 ---
 Light is rarely a single, unidirectional beam traveling from a source to a subject. While we often focus our attention on the sun or a studio lamp, the most transformative elements of a photograph are often the rays that have already bounced off a wall, a floor, or a tabletop. To the untrained eye, shadows are merely dark voids where light has failed to reach. To the photographer, however, shadows are opportunities for controlled redirection.
 

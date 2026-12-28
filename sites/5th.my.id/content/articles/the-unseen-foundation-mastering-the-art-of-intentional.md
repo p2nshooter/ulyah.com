@@ -3,6 +3,8 @@ title: "The Unseen Foundation: Mastering the Art of Intentional Framing"
 description: "Learn how to use natural frames, borders, and internal boundaries to guide the viewer's eye and create a sense of depth and immersion in every photograph."
 category: composition
 date: 2026-12-26
+image: /img/the-unseen-foundation-mastering-the-art-of-intentional.webp
+imageAlt: "The Unseen Foundation: Mastering the Art of Intentional Framing"
 ---
 A photograph is often viewed as a window, but a truly compelling image acts more like a doorway. While most beginners focus on the subject itself, seasoned photographers understand that what surrounds the subject is just as vital to the narrative. Framing is the deliberate act of using elements within the scene to create a border around your focal point, guiding the eye and establishing a sense of place.
 

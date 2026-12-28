@@ -2,6 +2,8 @@
 slug: birds-in-winter-survival-feeding-and-the-importance
 title: "Birds in Winter: Survival, Feeding, and the Importance of Shelter"
 description: "Learn how to help local birds survive the harsh winter, discover which feeding strategies truly work, and how to create vital habitats for the cold season."
+image: /img/vogel-im-winter-uberleben-futterung-und-die-bedeutung.webp
+imageAlt: "Birds in Winter: Survival, Feeding, and the Importance of Shelter"
 ---
 As the days grow shorter and the first frost colors the leaves, life in our gardens undergoes a fundamental change. While we retreat into our warm living rooms, one of the most critical phases of the year begins for our native birds. Temperatures drop, natural food sources dry up, and every single day becomes a race against time and the cold.
 

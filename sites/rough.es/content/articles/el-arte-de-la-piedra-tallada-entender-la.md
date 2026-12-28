@@ -3,6 +3,8 @@ title: "El arte de la piedra tallada: entender la diferencia entre el corte face
 description: "Una guía técnica y estética para comprender cómo la forma de una gema transforma su brillo, su carácter y su uso en la joyería masculina de calidad."
 category: talla-y-joyeria
 date: 2026-12-27
+image: /img/el-arte-de-la-piedra-tallada-entender-la.webp
+imageAlt: "El arte de la piedra tallada: entender la diferencia entre el corte facetado y el cabujón"
 ---
 Durante mucho tiempo, la elección de una piedra preciosa se ha limitado a buscar el color más intenso o la pureza más evidente. Sin embargo, existe un factor determinante que a menudo pasa desapercibido para el ojo no entrenado, pero que define por completo la personalidad de una gema: su talla. No se trata de un mero proceso de acabado estético, sino de una intervención técnica profunda que transforma un fragmento de mineral en un objeto de valor.
 

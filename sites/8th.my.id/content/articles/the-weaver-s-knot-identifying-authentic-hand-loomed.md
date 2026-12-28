@@ -3,6 +3,8 @@ title: "The Weaver’s Knot: Identifying Authentic Hand-Loomed vs. Power-Loomed 
 description: "Learn to distinguish the subtle irregularities of hand-loomed Indonesian textiles from the clinical perfection of industrial machine-made imitations."
 category: care-and-choosing
 date: 2026-12-27
+image: /img/the-weaver-s-knot-identifying-authentic-hand-loomed.webp
+imageAlt: "The Weaver’s Knot: Identifying Authentic Hand-Loomed vs. Power-Loomed Indonesian Textiles"
 ---
 At first glance, the vibrant motifs of a hand-woven songket or the rhythmic repeats of a traditional ikat may seem indistinguishable from their mass-produced counterparts. In an era where digital printing and high-speed power looms can replicate ancient geometries with startling accuracy, the visual surface of a textile can be deceptive. For the collector, the challenge lies in looking past the pattern to find the structural truth of the object. True craftsmanship is not found in the repetition of a motif, but in the physical architecture of the threads themselves.
 

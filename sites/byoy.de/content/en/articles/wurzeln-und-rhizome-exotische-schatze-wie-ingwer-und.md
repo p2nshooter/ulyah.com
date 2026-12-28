@@ -2,6 +2,8 @@
 slug: roots-and-rhizomes-growing-exotic-treasures-like-ginger
 title: "Roots and Rhizomes: Growing Exotic Treasures like Ginger and Turmeric in Your Organic Garden"
 description: "Learn how to successfully cultivate ginger, turmeric, and galangal in your organic garden, prepare the soil, and harvest these valuable rhizomes correctly."
+image: /img/wurzeln-und-rhizome-exotische-schatze-wie-ingwer-und.webp
+imageAlt: "Roots and Rhizomes: Growing Exotic Treasures like Ginger and Turmeric in Your Organic Garden"
 ---
 Anyone looking to expand their organic garden beyond the usual potatoes and onions will find fascinating spices in rhizomes, which are often considered purely exotic. These underground storage organs are much more than just flavor enhancers; they are small powerhouses of nature that can thrive under special conditions in a well-maintained garden. Ginger and turmeric not only bring an aromatic variety to the plate but also enrich the structure of your garden bed with their lush, tropical-looking foliage.
 

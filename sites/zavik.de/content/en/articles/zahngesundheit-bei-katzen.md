@@ -2,6 +2,8 @@
 slug: dental-health-in-cats-tartar-gingivitis-and-forl
 title: "Dental health in cats: tartar, gingivitis and FORL"
 description: "Most adult cats have dental problems that aren't apparent. How to recognize a toothache, how to prevent it and why dental treatments for cats take place under anesthesia."
+image: /img/zahngesundheit-bei-katzen.webp
+imageAlt: "Dental health in cats: tartar, gingivitis and FORL"
 ---
 When cats have a toothache, they still eat. This is why dental disease in cats is so often overlooked. A cat with sore gums or a loose tooth will not whine or refuse the bowl. She may eat a little more slowly, only chew on one side, or swallow the kibble whole. And their humans don't notice.
 

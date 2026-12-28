@@ -3,6 +3,8 @@ title: "The Science of Emulsions: How to Fix Broken Sauces and Bind Ingredients"
 description: "Learn the fundamental science of binding oil and water to create stable sauces, dressings, and creams, plus practical steps to rescue a sauce that has split."
 category: kitchen-science
 date: 2026-12-27
+image: /img/the-science-of-emulsions-how-to-fix-broken.webp
+imageAlt: "The Science of Emulsions: How to Fix Broken Sauces and Bind Ingredients"
 ---
 In the kitchen, certain ingredients seem destined to stay apart. Oil and water, vinegar and juice, fat and stock—no matter how vigorously you stir them, they naturally resist one another, eventually separating into distinct layers. When a sauce "breaks," it is simply the physics of these liquids reclaiming their natural state. This separation can turn a silky hollandaise into a greasy pool or a creamy vinaigrette into an oily mess, often ruining the texture and mouthfeel of a dish.
 

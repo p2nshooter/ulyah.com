@@ -2,6 +2,8 @@
 slug: focusing-on-plant-health-the-guide-to-diagnosing
 title: "Focusing on Plant Health: The Guide to Diagnosing Deficiency Symptoms"
 description: "Learn how to distinguish nutrient deficiencies from diseases and discover targeted measures to restore the vitality of your indoor and balcony plants."
+image: /img/pflanzengesundheit-im-fokus-der-leitfaden-zur-diagnose-von.webp
+imageAlt: "Focusing on Plant Health: The Guide to Diagnosing Deficiency Symptoms"
 ---
 When your houseplant suddenly changes color or loses leaves, it is not merely an annoyance, but a cry for help. Plants cannot run away or call out loudly for assistance; instead, they communicate through their leaves. The color, texture, and shape of the foliage are the only tools they possess to tell you whether the environment is right or if something is missing internally.
 

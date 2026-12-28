@@ -3,6 +3,8 @@ title: "Katzen und Wohnungseinrichtung: So vermeidest du Gefahrenfallen im Haush
 description: "Dein Zuhause ist für Katzen ein Abenteuerspielplatz, birgt aber oft versteckte Gefahren. Erfahre, wie du deine Wohnung sicher und gleichzeitig attraktiv gestaltest."
 category: wohnung-und-freigang
 date: 2026-12-27
+image: /img/katzen-und-wohnungseinrichtung-so-vermeidest-du-gefahrenfallen-im.webp
+imageAlt: "Katzen und Wohnungseinrichtung: So vermeidest du Gefahrenfallen im Haushalt"
 ---
 Unsere Wohnung ist für unsere Katzen ein sicherer Hafen, ein Ort der Geborgenheit und des Spiels. Doch was für uns gemütlich und ordentlich wirkt, kann für die neugierigen Entdecker unter einem Dach oft eine unvorhersehbare Hindernisbahn sein. Katzen erkunden ihre Umgebung mit allen Sinnen: Sie schnuppern an jeder Ecke, klettern auf jede Erhöhung und untersuchen selbst kleinste Details mit Pfoten oder dem Maul. Dabei übersieht man als Mensch leicht Gefahren, die für die sensible Anatomie und den Forscherdrang einer Katze lebensgefährlich werden können.
 

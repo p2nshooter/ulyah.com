@@ -2,6 +2,8 @@
 slug: the-logic-of-windows-dimensions-placement-and-glazing
 title: "The logic of windows: dimensions, placement, and glazing based on your climate"
 description: "It is not enough to just cut a hole in the wall. Learn how to choose the right size, position, and glass type to gain light without turning your home into an oven."
+image: /img/la-logica-de-las-ventanas-dimensiones-ubicacion-y.webp
+imageAlt: "The logic of windows: dimensions, placement, and glazing based on your climate"
 ---
 We tend to think of windows as simple frames for capturing a landscape or as the necessary way for air to enter. However, in the architecture of our region, a window is much more than an aesthetic element or a ventilation accessory. Technically, it is the point of greatest vulnerability in a home's building envelope. No matter how thick your brick or adobe walls may be, heat and cold will always seek the path of least resistance, and that path is usually the glass.
 

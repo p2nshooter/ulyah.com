@@ -2,6 +2,8 @@
 slug: black-tea-varieties-assam-darjeeling-ceylon-keemun-and-the-classic
 title: "Black tea varieties: Assam, Darjeeling, Ceylon, Keemun and the classic blends"
 description: "The most important black teas and their taste: Assam, Darjeeling, Ceylon, Kenya, Keemun and Lapsang Souchong, plus leaf grades, English Breakfast, Earl Gray and the correct preparation."
+image: /img/schwarztee-sorten.webp
+imageAlt: "Black tea varieties: Assam, Darjeeling, Ceylon, Keemun and the classic blends"
 ---
 Black tea is the classic tea in Germany: for breakfast with milk, in the afternoon with rock candy, as Earl Gray with bergamot or as East Frisian tea with cream. But behind the simple word “black tea” lies a great diversity. A malty Assam tastes completely different to a floral Darjeeling from the first picking, a fresh Ceylon different to a smoky Lapsang Souchong. Origin, plant variety, altitude, harvest time and processing characterize every tea. This guide introduces the most important varieties, explains the puzzling letters on the pack and helps you find the right tea.
 

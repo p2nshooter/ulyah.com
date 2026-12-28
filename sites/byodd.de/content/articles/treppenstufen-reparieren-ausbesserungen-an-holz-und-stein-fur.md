@@ -7,6 +7,8 @@ bacaan:
   - U.S. EPA WaterSense: Fix a Leak Week (englisch) | https://www.epa.gov/watersense/fix-leak-week
   - U.S. EPA WaterSense: Home maintenance (englisch) | https://www.epa.gov/watersense/home-maintenance
   - Verbraucherzentrale: Einfache Dämmmaßnahmen | https://www.verbraucherzentrale.de/20-prozent-weniger-heizenergie-nr7-einfache-daemmmassnahmen-82616
+image: /img/treppenstufen-reparieren-ausbesserungen-an-holz-und-stein-fur.webp
+imageAlt: "Treppenstufen reparieren: Ausbesserungen an Holz und Stein für mehr Sicherheit"
 ---
 Eine Treppe ist weit mehr als nur ein Verbindungselement zwischen den Stockwerken; sie ist ein zentrales Element der Architektur und ein kritischer Sicherheitsfaktor in jedem Haus. Doch mit der Zeit hinterlassen Alltag, Haustiere oder schwere Möbel ihre Spuren. Abgenutzte Kanten, tiefe Kratzer oder lockere Bauteile sind nicht nur ein optisches Problem, sondern können im schlimmsten Fall zu Stolperfallen werden.
 

@@ -3,6 +3,8 @@ title: "El arte de la masa de hojaldre: técnica de laminado, temperaturas y el 
 description: "Domina la técnica del laminado para crear un hojaldre casero perfecto, con capas definidas, crujientes y una estructura profesional en tu obrador."
 category: bolleria
 date: 2026-12-26
+image: /img/el-arte-de-la-masa-de-hojaldre-tecnica.webp
+imageAlt: "El arte de la masa de hojaldre: técnica de laminado, temperaturas y el secreto de las capas"
 ---
 Cualquier amante de la pastelería reconocerá ese sonido característico: el crujido seco y aireado de una lámina de hojaldre que se deshace al primer contacto con el paladar. No es una masa común, ni tampoco una masa fermentada. Es el resultado de un proceso físico casi arquitectónico donde la precisión técnica y la paciencia dictan la diferencia entre un bloque de masa aceitoso y una estructura de capas infinitas y ligeras.
 

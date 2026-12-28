@@ -7,6 +7,8 @@ bacaan:
   - U.S. EPA: Preventing wasted food at home | https://www.epa.gov/recycle/preventing-wasted-food-home
   - FoodSafety.gov: Cold food storage chart | https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
   - USDA Food Safety and Inspection Service: Leftovers and food safety | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+image: /img/the-smart-way-to-buy-cookware-pots-pans.webp
+imageAlt: "The Smart Way to Buy Cookware: Pots, Pans, and Bakeware That Last"
 ---
 Kitchenware is one of those household categories where the cheapest option often becomes the most expensive. It is tempting to grab a budget-friendly pan from a supermarket aisle or a discount retailer, especially when you are just starting out or replacing a single item. However, the price tag on the shelf rarely reflects the true cost of ownership over the next few years.
 

@@ -3,6 +3,8 @@ title: "The Sound of the Loom: Distinguishing Hand-Woven Songket from Metallic B
 description: "A technical guide to identifying authentic Indonesian Songket by analyzing supplementary weft techniques, thread tension, and the structural integrity of gold."
 category: care-and-choosing
 date: 2026-12-28
+image: /img/the-sound-of-the-loom-distinguishing-hand-woven.webp
+imageAlt: "The Sound of the Loom: Distinguishing Hand-Woven Songket from Metallic Brocade"
 ---
 To the uninitiated, the shimmering luster of a Songket can be overwhelming, a dazzling display of gold and silver that seems to dance across the surface of the silk. In a marketplace flooded with mass-produced textiles, the glint of a metallic thread is often used as a shorthand for luxury. However, true Songket is not defined by the presence of shine, but by the structural way that shine is birthed from the loom. It is a distinction between a surface decoration and a fundamental architectural feat of weaving.
 

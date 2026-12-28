@@ -2,6 +2,8 @@
 slug: vacationing-with-an-ev-in-germany-charging-strategy
 title: "Vacationing with an EV in Germany: Charging Strategy, Route Planning, and the Reality at the Charging Station"
 description: "Planning a trip with your electric car? Learn everything about effective route planning, charging stops, and how to avoid stress at charging stations in Germany."
+image: /img/urlaub-mit-dem-e-auto-in-deutschland-ladestrategie.webp
+imageAlt: "Vacationing with an EV in Germany: Charging Strategy, Route Planning, and the Reality at the Charging Station"
 ---
 The quiet hum of the electric motor, the smooth acceleration, and the feeling of protecting the environment: traveling in an EV promises a new kind of deceleration. However, while an internal combustion engine driver can simply head to the next gas station spontaneously as soon as the needle drops, driving with electricity requires a different mindset. It is no longer just about reaching your destination, but about shaping the journey so that energy supply merges seamlessly into your break planning.
 

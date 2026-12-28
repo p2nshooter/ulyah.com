@@ -2,6 +2,8 @@
 slug: the-art-of-light-management-how-to-travel
 title: "The Art of Light Management: How to Travel Latin America According to Sun and Shadow"
 description: "A guide to understanding how light transforms landscapes, photography, and the travel experience across the diverse climates and latitudes of Latin America."
+image: /img/el-arte-de-la-gestion-de-la-luz.webp
+imageAlt: "The Art of Light Management: How to Travel Latin America According to Sun and Shadow"
 ---
 Traveling through Latin America usually involves checking the weather forecast: will it rain in the jungle or will it be sunny in the desert? However, looking only at the thermometer or the probability of precipitation is merely scratching the surface. The true visual experience of this continent does not depend solely on whether the sky is clear, but on how light interacts with geography, altitude, and the atmosphere. Paradoxically, a sunny day can be the worst time to photograph a landscape or enjoy a panoramic view if the light is too harsh.
 

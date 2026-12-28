@@ -2,6 +2,8 @@
 slug: when-mealtimes-become-a-battlefield-strategies-against-food
 title: "When Mealtimes Become a Battlefield: Strategies Against Food Battles"
 description: "A guide for parents on how to remove the pressure from the dining table and foster a healthy relationship with food when children suddenly refuse everything."
+image: /img/wenn-das-essen-zum-kampfplatz-wird-strategien-gegen.webp
+imageAlt: "When Mealtimes Become a Battlefield: Strategies Against Food Battles"
 ---
 It is 6:15 PM on an ordinary Tuesday. In the kitchen, the air should smell of fresh vegetables, but the atmosphere is at a boiling point. Sarah stares at the plate of her four-year-old son, Leo, which holds a small mound of pasta—no sauce, no nothing. "Just the noodles, Mama. Please, no green things!" Leo pleads, pushing the fork away with a defensive gesture.
 

@@ -3,6 +3,8 @@ title: "El arte de la música en América Latina: festivales, géneros y cómo d
 description: "Descubre cómo entender los ritmos que mueven el continente, desde el tango y la salsa hasta los festivales locales, con respeto y criterio musical."
 category: ciudades-y-cultura
 date: 2026-12-26
+image: /img/el-arte-de-la-musica-en-america-latina.webp
+imageAlt: "El arte de la música en América Latina: festivales, géneros y cómo disfrutar la cultura sonora"
 ---
 La música en América Latina no es un telón de fondo para una cena romántica ni una banda sonora diseñada para acompañar un trayecto en autobús. Es, en esencia, el pulso que marca el ritmo de la vida cotidiana, un lenguaje que une lo sagrado con lo profano y lo ancestral con lo urbano. En cada esquina, desde un mercado en la selva hasta una plaza en una metrópoli, el sonido actúa como un pegamento social que define quiénes son las personas y cómo se relacionan con su entorno.
 

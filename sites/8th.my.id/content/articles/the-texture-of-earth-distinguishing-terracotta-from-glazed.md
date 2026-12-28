@@ -3,6 +3,8 @@ title: "The Texture of Earth: Distinguishing Terracotta from Glazed Stoneware"
 description: "A guide to understanding the structural and aesthetic differences between porous Indonesian terracotta and vitrified stoneware for collectors and decorators."
 category: ceramics-earthenware
 date: 2026-12-27
+image: /img/the-texture-of-earth-distinguishing-terracotta-from-glazed.webp
+imageAlt: "The Texture of Earth: Distinguishing Terracotta from Glazed Stoneware"
 ---
 To the uninitiated collector, a ceramic vessel is often judged by its silhouette or the vibrancy of its pigment. Yet, the true essence of a piece lies in its structural soul—the way the clay has been transformed by fire. While a terracotta pot and a stoneware jar may occupy the same shelf, they belong to entirely different physical worlds. One is a porous, living material that interacts with its environment, while the other is a dense, glass-like substance engineered for permanence.
 

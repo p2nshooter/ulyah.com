@@ -2,6 +2,8 @@
 slug: distributed-repetition-and-active-recall-how-hannah-retained-her
 title: "Distributed repetition and active recall: How Hannah retained her biological knowledge beyond the exam"
 description: Hannah studies through the night before every biology exam and two weeks later has forgotten almost everything. How retrieval, increasing spacing, and mixed practice consolidated their knowledge.
+image: /img/verteiltes-wiederholen-statt-pauken.webp
+imageAlt: "Distributed repetition and active recall: How Hannah retained her biological knowledge beyond the exam"
 ---
 “What happens during osmosis?” Ms. Wendt leaned against the desk and let her eyes wander through the biology course. Hannah lowered her head a little. She knew that she knew that. Exactly fourteen days ago she had written a whole page about it in the exam, including a sketch. Now she could only think of three words: water, membrane, something with concentration. Luckily, someone else answered.
 

@@ -7,6 +7,8 @@ bacaan:
   - U.S. Department of Energy: Energy Saver guide – tips on saving money and energy at home (PDF) | https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf
   - U.S. Department of Energy: Estimating appliance and home electronic energy use | https://www.energy.gov/energysaver/estimating-appliance-and-home-electronic-energy-use
   - U.S. Department of Energy: Home water efficiency (PDF) | https://www.energy.gov/sites/default/files/2021-08/ES-Home%20Water%20Efficiency_080421.pdf
+image: /img/the-low-cost-laundry-room-reducing-water-energy.webp
+imageAlt: "The Low-Cost Laundry Room: Reducing Water, Energy and Detergent Costs"
 ---
 Laundry is a household task that feels routine, yet it is one of the most significant drivers of monthly utility and grocery bills. We often view it as a single chore, but it is actually a continuous cycle of energy, water, and chemical consumption. When these resources are used inefficiently, the costs accumulate quietly in the background, affecting your electricity, water, and household supply budgets all at once.
 

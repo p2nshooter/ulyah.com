@@ -7,6 +7,8 @@ bacaan:
   - Real Federación Española de Atletismo (RFEA) | https://www.rfea.es/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
+image: /img/el-calzado-de-trail-running-que-buscar-para.webp
+imageAlt: "El calzado de trail running: qué buscar para tus rutas por la montaña"
 ---
 Pasar del asfalto a la montaña puede parecer un cambio sencillo, pero la superficie que pisas lo cambia todo. En la ciudad, el terreno es previsible, plano y constante; en el monte, la superficie es un organismo vivo que cambia con cada paso. Un sendero puede empezar con tierra seca, pasar por una zona de raíces húmedas y terminar en un tramo de piedras sueltas. Esta variabilidad exige que el calzado no solo sea cómodo, sino que actúe como una herramienta de precisión que conecte tu cuerpo con el entorno de forma segura.
 

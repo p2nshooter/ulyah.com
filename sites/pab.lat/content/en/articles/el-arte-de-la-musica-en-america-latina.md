@@ -2,6 +2,8 @@
 slug: the-art-of-music-in-latin-america-festivals
 title: "The Art of Music in Latin America: Festivals, Genres, and How to Enjoy Sonic Culture"
 description: "Discover how to understand the rhythms that move the continent, from tango and salsa to local festivals, with respect and musical insight."
+image: /img/el-arte-de-la-musica-en-america-latina.webp
+imageAlt: "The Art of Music in Latin America: Festivals, Genres, and How to Enjoy Sonic Culture"
 ---
 Music in Latin America is not a backdrop for a romantic dinner nor a soundtrack designed to accompany a bus ride. It is, in essence, the pulse that marks the rhythm of daily life, a language that unites the sacred with the profane and the ancestral with the urban. On every corner, from a market in the jungle to a plaza in a metropolis, sound acts as a social glue that defines who people are and how they relate to their surroundings.
 

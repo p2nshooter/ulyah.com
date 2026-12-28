@@ -7,6 +7,8 @@ bacaan:
   - Umweltbundesamt: Ratgeber Gesund und umweltfreundlich renovieren (PDF) | https://www.umweltbundesamt.de/system/files/medien/479/publikationen/uba_rg_gesund_und_umweltfreundlich_renovieren_bf.pdf
   - Deutscher Mieterbund: Unwirksame Schönheitsreparaturklausel | https://mieterbund.de/aktuelles/meldungen/bgh/unverstaendlich-unwirksame-schoenheitsreparaturklausel-verursacht-mehrkosten-fuer-mieter/
   - Umweltbundesamt: Häufige Fragen bei Schimmelbefall | https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/haeufige-fragen-bei-schimmelbefall
+image: /img/regale-an-der-trockenbauwand-montieren-so-halt-alles.webp
+imageAlt: "Regale an der Trockenbauwand montieren: So hält alles sicher"
 ---
 Ein schönes neues Regal soll die leere Wand in deinem Wohnzimmer füllen, doch beim Blick auf die glatte Oberfläche merkst du: Das ist keine massive Ziegelwand, sondern eine Trockenbauwand. Während man in Beton oder Stein fast alles bedenkenlos verschrauben kann, erfordert Gipskarton eine ganz andere Herangehensweise. Ein falscher Handgriff, und statt eines stabilen Regals hast du nur ein großes Loch in der Wand und eine Schaufel Gips auf dem Boden.
 

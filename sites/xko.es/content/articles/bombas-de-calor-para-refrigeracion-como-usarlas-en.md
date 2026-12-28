@@ -7,6 +7,8 @@ bacaan:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
   - Código Técnico de la Edificación (CTE) | https://www.codigotecnico.org/
+image: /img/bombas-de-calor-para-refrigeracion-como-usarlas-en.webp
+imageAlt: "Bombas de calor para refrigeración: cómo usarlas en verano sin disparar la factura"
 ---
 Llega el calor intenso y, con él, la tentación de encender la bomba de calor y bajar el termostato al mínimo para buscar un alivio inmediato. Sin embargo, el uso de estos equipos durante los meses de estío suele ser el principal responsable de los picos de consumo eléctrico en los hogares españoles. No se trata solo de cuánto tiempo los dejamos encendidos, sino de cómo gestionamos su funcionamiento y qué errores de configuración cometemos sin darnos cuenta.
 

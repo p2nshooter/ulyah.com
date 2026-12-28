@@ -3,6 +3,8 @@ title: "The Scribe's Shadow: Identifying and Reading Undertext and Palimpsests"
 description: "Learn how to identify, analyze, and respect the hidden layers of reused writing surfaces, from scraped parchment to overwritten palm leaves and paper."
 category: old-manuscripts
 date: 2026-12-27
+image: /img/the-scribe-s-shadow-identifying-and-reading-undertext.webp
+imageAlt: "The Scribe's Shadow: Identifying and Reading Undertext and Palimpsests"
 ---
 When a researcher encounters a manuscript that seems to whisper multiple stories at once, they are often peering into the layered reality of a palimpsest. To the untrained eye, the surface may appear as a single, coherent text, perhaps marred by faint shadows or uneven textures. Yet, for the philologist, these shadows are not mere imperfections; they are the echoes of a previous life. A manuscript is rarely a static object; it is a living vessel that has been reused, repurposed, and recycled across centuries.
 

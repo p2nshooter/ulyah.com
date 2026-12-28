@@ -2,6 +2,8 @@
 slug: the-science-of-coffee-water-why-your-tap
 title: "The Science of Coffee Water: Why Your Tap Water Chemistry Dictates Flavor"
 description: "Discover how calcium, magnesium, and pH levels affect your coffee and how to use filters and water hardness to achieve perfect extraction at home."
+image: /img/die-wissenschaft-des-kaffeewassers-warum-die-chemie-deines.webp
+imageAlt: "The Science of Coffee Water: Why Your Tap Water Chemistry Dictates Flavor"
 ---
 You bought the most expensive beans, set up a high-end grinder, and precisely controlled the brewing time—and yet your coffee tastes flat, bitter, or strangely dull. Often, we look for the fault in the bean or the technique, when the cause is usually right under our noses, in the tap. In coffee brewing, water is far more than just a passive medium that dilutes flavors.
 

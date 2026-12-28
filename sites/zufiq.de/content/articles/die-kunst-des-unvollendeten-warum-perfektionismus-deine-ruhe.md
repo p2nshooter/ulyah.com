@@ -3,6 +3,8 @@ title: "Die Kunst des Unvollendeten: Warum Perfektionismus deine Ruhe raubt"
 description: "Lerne, wie du den Druck des Perfektionismus loslässt, Aufgaben bewusst abschließt und durch das Akzeptieren von Unvollkommenheit mehr mentale Freiheit gewinnst."
 category: zeit-energie-und-schlaf
 date: 2026-12-25
+image: /img/die-kunst-des-unvollendeten-warum-perfektionismus-deine-ruhe.webp
+imageAlt: "Die Kunst des Unvollendeten: Warum Perfektionismus deine Ruhe raubt"
 ---
 Wir alle kennen diesen Moment: Ein Projekt ist eigentlich fertig, doch wir suchen noch einmal nach dem einen Satz, korrigieren die letzte Kleinigkeit oder ordnen die Dateien zum dritten Mal, nur um sicherzugehen. Wir glauben, dass dieser letzte Schliff den Unterschied zwischen Gut und Exzellent macht. Doch oft ist es nicht der Weg zur Perfektion, der uns voranbringt, sondern eine unsichtbare Bremse, die uns Energie kostet und den Feierabend hinauszögert.
 

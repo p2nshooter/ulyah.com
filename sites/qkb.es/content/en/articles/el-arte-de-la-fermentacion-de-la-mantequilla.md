@@ -2,6 +2,8 @@
 slug: the-art-of-butter-fermentation-deep-flavor-and
 title: "The Art of Butter Fermentation: Deep Flavor and Homemade Cultures"
 description: "Discover how to transform cream into artisanal butter with a complex aroma through the use of starter cultures and controlled fermentation processes."
+image: /img/el-arte-de-la-fermentacion-de-la-mantequilla.webp
+imageAlt: "The Art of Butter Fermentation: Deep Flavor and Homemade Cultures"
 ---
 Anyone who has tasted high-quality butter in a good artisanal bakery knows that it is not just about fat, but about a complete sensory experience. That aroma reminiscent of the countryside, fresh milk, and a subtle acidity is not a matter of chance, but the result of a living biological process. Most of the butters we find in supermarkets have been produced through accelerated mechanical processes that seek efficiency but sacrifice depth of flavor in favor of uniformity and speed.
 

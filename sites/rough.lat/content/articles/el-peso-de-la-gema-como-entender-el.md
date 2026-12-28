@@ -7,6 +7,8 @@ bacaan:
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - GIA: Gem Encyclopedia | https://www.gia.edu/gem-encyclopedia
   - Servicio Geológico de los Estados Unidos (USGS): Natural gemstones, mineral gemstones | https://pubs.usgs.gov/gip/gemstones/mineral.html
+image: /img/el-peso-de-la-gema-como-entender-el.webp
+imageAlt: "El peso de la gema: cómo entender el quilate, la densidad y el volumen"
 ---
 Cuando contemplamos una piedra preciosa en el escaparate, nuestra primera reacción suele ser juzgar su valor por lo que nuestros ojos perciben: su diámetro, su brillo o el espacio que ocupa en la montura. Sin embargo, en el mundo de la gemología, la vista puede ser una aliada engañosa. Una gema que parece pequeña para su precio puede esconder una densidad extraordinaria, mientras que una pieza de gran volumen puede resultar sorprendentemente ligera y, por ende, menos costosa de lo esperado.
 

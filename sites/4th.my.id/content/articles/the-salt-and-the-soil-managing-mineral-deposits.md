@@ -3,6 +3,8 @@ title: "The Salt and the Soil: Managing Mineral Deposits and Hard Water in Texti
 description: "Learn how mineral buildup from hard water can damage the fibers and colors of your heirloom batik and ikat, and how to safely mitigate these effects."
 category: caring-for-cloth
 date: 2026-12-27
+image: /img/the-salt-and-the-soil-managing-mineral-deposits.webp
+imageAlt: "The Salt and the Soil: Managing Mineral Deposits and Hard Water in Textile Cleaning"
 ---
 For the dedicated collector, the ritual of cleaning a prized ikat or a fine silk batik is often approached with a sense of caution, yet the greatest threat frequently arrives not from a spilled liquid or a harsh scrub, but from the very water used for rinsing. We tend to view water as a neutral solvent, a pure medium intended to carry away impurities. In reality, the chemical composition of your local water supply can turn a routine wash into a slow-motion process of structural decay.
 

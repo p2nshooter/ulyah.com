@@ -2,6 +2,8 @@
 slug: understanding-coffee-aromas-the-secret-behind-taste-and
 title: "Understanding Coffee Aromas: The Secret Behind Taste and Smell"
 description: "Discover how chemical compounds, roasting, and water shape your cup's aroma, and learn how to purposefully identify complex flavor notes."
+image: /img/kaffee-aromen-verstehen-das-geheimnis-hinter-geschmack-und.webp
+imageAlt: "Understanding Coffee Aromas: The Secret Behind Taste and Smell"
 ---
 Have you ever wondered why one sip of coffee can suddenly taste like ripe blueberry, while the next reminds you more of dark chocolate or even roasted grain? It seems almost magical how an infinite palette of nuances can emerge from a simple dark liquid. Yet, behind this experience lies no coincidence, but rather a complex interplay of biology, chemistry, and craftsmanship.
 

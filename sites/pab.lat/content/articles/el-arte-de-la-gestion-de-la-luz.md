@@ -3,6 +3,8 @@ title: "El arte de la gestión de la luz: cómo viajar por Latinoamérica según
 description: "Una guía para entender cómo la luz cambia los paisajes, la fotografía y la experiencia de viaje en los diversos climas y latitudes de América Latina."
 category: planificacion-y-presupuesto
 date: 2026-12-26
+image: /img/el-arte-de-la-gestion-de-la-luz.webp
+imageAlt: "El arte de la gestión de la luz: cómo viajar por Latinoamérica según el sol y la sombra"
 ---
 Viajar por Latinoamérica suele implicar consultar el pronóstico del tiempo: ¿lloverá en la selva o hará sol en el desierto? Sin embargo, mirar solo el termómetro o la probabilidad de precipitaciones es quedarse en la superficie. La verdadera experiencia visual de este continente no depende solo de si el cielo está despejado, sino de cómo la luz interactúa con la geografía, la altitud y la atmósfera. Un día soleado puede ser, paradójicamente, el peor momento para fotografiar un paisaje o disfrutar de una vista panorámica si la luz es demasiado agresiva.
 

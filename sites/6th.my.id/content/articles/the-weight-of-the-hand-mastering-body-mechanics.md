@@ -3,6 +3,8 @@ title: "The Weight of the Hand: Mastering Body Mechanics for Percussive Instrume
 description: "Learn how to optimize posture, grip, and muscle engagement to achieve fluid technique and prevent injury when playing traditional percussion instruments."
 category: learning-to-play
 date: 2026-12-28
+image: /img/the-weight-of-the-hand-mastering-body-mechanics.webp
+imageAlt: "The Weight of the Hand: Mastering Body Mechanics for Percussive Instruments"
 ---
 When you first sit before a set of bronze gongs or a wooden xylophone, the temptation is to focus entirely on the tip of the mallet. You watch the contact point, obsessing over the exact millisecond of impact, believing that musicality is born solely from the strength of the wrist or the speed of the arm. Yet, any seasoned practitioner will tell you that the sound you produce is not merely a result of the strike, but a reflection of your entire physical state. A note that rings with a pure, resonant bloom originates far deeper than the fingertips.
 

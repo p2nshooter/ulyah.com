@@ -3,6 +3,8 @@ title: "El arte de la piedra de ámbar: historia, tipos y cómo identificar piez
 description: "Una guía rigurosa sobre el ámbar, desde su origen orgánico hasta las claves para distinguir una pieza auténtica de una imitación plástica o sintética."
 category: piedras-preciosas
 date: 2026-12-28
+image: /img/el-arte-de-la-piedra-de-ambar-historia.webp
+imageAlt: "El arte de la piedra de ámbar: historia, tipos y cómo identificar piezas auténticas"
 ---
 Durante siglos, el ámbar ha cautivado la imaginación de quienes buscan en la naturaleza algo que trascienda lo puramente mineral. A diferencia del diamante o el zafiro, que nacen de la presión y el calor en las profundidades de la tierra, el ámbar cuenta una historia de vida, de bosques antiguos y de la lenta transformación de la materia orgánica. No es una piedra en el sentido geológico estricto, sino un fragmento de tiempo suspendido que ha sobrevivido a eras enteras para llegar a nuestras manos.
 

@@ -3,6 +3,8 @@ title: "The Joy of Solo Dining: How to Enjoy Eating Out on Your Own"
 description: "A graceful guide to reclaiming the pleasure of dining out alone, from choosing the right setting and seat to feeling confident and truly present at the table."
 category: purpose-and-connection
 date: 2026-12-25
+image: /img/the-joy-of-solo-dining-how-to-enjoy.webp
+imageAlt: "The Joy of Solo Dining: How to Enjoy Eating Out on Your Own"
 ---
 For many of us, dining has always been a communal affair—a way to catch up with a friend, celebrate a milestone, or share a laugh over a long lunch. The idea of sitting at a table for one can initially feel daunting, perhaps even a little lonely. We might worry about looking conspicuous or, worse, appearing as though we are waiting for someone who hasn't arrived.
 

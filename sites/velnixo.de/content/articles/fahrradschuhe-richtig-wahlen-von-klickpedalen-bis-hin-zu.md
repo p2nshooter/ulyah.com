@@ -7,6 +7,8 @@ bacaan:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
   - Deutscher Verkehrssicherheitsrat (DVR) | https://www.dvr.de/
+image: /img/fahrradschuhe-richtig-wahlen-von-klickpedalen-bis-hin-zu.webp
+imageAlt: "Fahrradschuhe richtig wählen: Von Klickpedalen bis hin zu festen Sohlen"
 ---
 Wer viel Zeit im Sattel verbringt, merkt schnell: Die Verbindung zwischen dem Körper und dem Fahrrad ist mehr als nur die Sitzposition. Dein wichtigster Kontaktpunkt zur Kraftübertragung sind die Füße. Ob du morgens zur Arbeit pendelst, eine ausgedehnte Radtour planst oder sportlich auf Asphalt unterwegs bist – die Wahl der Schuhe beeinflusst direkt, wie effizient du trittst und wie ermüdet deine Füße nach ein paar Kilometern sind.
 

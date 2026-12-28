@@ -3,6 +3,8 @@ title: "El arte de la estancia prolongada: cómo vivir un mes o más en una ciud
 description: "Guía práctica para viajeros que buscan dejar de ser turistas y empezar a habitar Latinoamérica: alquileres, trámites, vida local y gestión de la rutina."
 category: planificacion-y-presupuesto
 date: 2026-12-27
+image: /img/el-arte-de-la-estancia-prolongada-como-vivir.webp
+imageAlt: "El arte de la estancia prolongada: cómo vivir un mes o más en una ciudad latinoamericana"
 ---
 Hay una diferencia abismal entre tachar monumentos de una lista y sentir el pulso de una ciudad. El turista suele medir el éxito de su viaje por la cantidad de lugares visitados; el residente temporal, en cambio, lo mide por la calidad de sus rutinas. Pasar un mes o más en una capital latinoamericana permite que el ruido de la novedad se asiente y que la verdadera esencia del lugar —esa que no aparece en las guías de un día— empiece a asomar por las esquinas.
 

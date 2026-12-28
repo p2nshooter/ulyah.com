@@ -3,6 +3,8 @@ title: "Die Wissenschaft der Kaffeemühle: Warum das Mahlwerk über Erfolg oder 
 description: "Erfahre, warum die Qualität deines Mahlwerks entscheidender für den Geschmack ist als die Bohne selbst und wie du die richtige Technik für deine Methode wählst."
 category: muehlen-und-wasser
 date: 2026-12-27
+image: /img/die-wissenschaft-der-kaffeemuhle-warum-das-mahlwerk-uber.webp
+imageAlt: "Die Wissenschaft der Kaffeemühle: Warum das Mahlwerk über Erfolg oder Misserfolg entscheidet"
 ---
 Wer in eine hochwertige Kaffeemaschine investiert, aber weiterhin fertigen Kaffee aus der Packung verwendet, begeht einen klassischen Fehler. Die teuerste Siebträgermaschine und die edelste Handfilter-Methode können die komplexen Aromen einer frisch gerösteten Bohne nicht retten, wenn das Mahlgut nicht stimmt. Die Mühle ist das eigentliche Herzstück deiner Kaffeezubereitung, denn sie entscheidet darüber, wie das Wasser mit dem Kaffee interagiert.
 

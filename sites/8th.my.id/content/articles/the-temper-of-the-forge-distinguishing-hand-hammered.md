@@ -3,6 +3,8 @@ title: "The Temper of the Forge: Distinguishing Hand-Hammered Copper from Indust
 description: "Learn to identify the subtle marks of hand-hammered Indonesian copperware, understanding the rhythmic techniques that define authentic village metalwork."
 category: silver-metalwork
 date: 2026-12-27
+image: /img/the-temper-of-the-forge-distinguishing-hand-hammered.webp
+imageAlt: "The Temper of the Forge: Distinguishing Hand-Hammered Copper from Industrial Castings"
 ---
 To the casual observer, a copper vessel might simply appear as a gleaming object of utility or decor. However, the distinction between a piece born of a high-speed industrial press and one forged by a master artisan is profound. While machine-made copper relies on uniform pressure and chemical consistency, traditional Indonesian metalwork is a dialogue between the smith and the element. It is a process where heat, force, and rhythm converge to transform a flat sheet into a living form.
 

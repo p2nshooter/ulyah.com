@@ -3,6 +3,8 @@ title: "The Gravity of the Thread: Managing Weight and Suspension for Heavy Text
 description: "A guide to preventing structural deformation and fiber breakage in heavy songket and ceremonial cloths through proper hanging and support techniques."
 category: caring-for-cloth
 date: 2026-12-28
+image: /img/the-gravity-of-the-thread-managing-weight-and.webp
+imageAlt: "The Gravity of the Thread: Managing Weight and Suspension for Heavy Textiles"
 ---
 To the dedicated collector, the sheer physical presence of a textile is often its most striking quality. A heavy songket, laden with gold threads, or a thick, double-ikat possesses a tactile density that commands respect. Yet, this very substance carries an inherent risk. While we often focus on the visual threats of fading or moth damage, the most persistent enemy of a heavy textile is often its own mass. Gravity is a constant, silent force that acts upon every fiber, pulling downward with unrelenting consistency.
 

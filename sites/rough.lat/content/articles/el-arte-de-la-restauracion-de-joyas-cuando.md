@@ -7,6 +7,8 @@ bacaan:
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - GIA 4Cs: Ten tips for buying jewelry | https://4cs.gia.edu/en-us/blog/ten-tips-buying-jewelry/
   - Mayo Clinic: Alergia al níquel, síntomas y causas | https://www.mayoclinic.org/es/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529
+image: /img/el-arte-de-la-restauracion-de-joyas-cuando.webp
+imageAlt: "El arte de la restauración de joyas: cuándo reparar, cuándo transformar y cuándo dejarlo ir"
 ---
 Una joya no es un objeto estático; es una pieza que vive, que se adapta a nuestro ritmo y que, inevitablemente, sufre el paso del tiempo. El roce constante con la piel, el contacto con productos químicos o un simple golpe accidental pueden transformar un tesoro impecable en una pieza que genera inseguridad. Sin embargo, la diferencia entre una joya que se deteriora y una que adquiere carácter reside en la capacidad de intervenirla con criterio y conocimiento técnico.
 

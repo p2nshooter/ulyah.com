@@ -7,6 +7,8 @@ bacaan:
   - Federal Trade Commission: Guides for the jewelry, precious metals and pewter industries (16 CFR 23) | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23
   - GIA 4Cs: Ten tips for buying jewelry | https://4cs.gia.edu/en-us/blog/ten-tips-buying-jewelry/
   - Mayo Clinic: Alergia al níquel, síntomas y causas | https://www.mayoclinic.org/es/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529
+image: /img/el-lenguaje-de-los-engastes-como-la-arquitectura.webp
+imageAlt: "El lenguaje de los engastes: cómo la arquitectura de la joya protege y realza tu gema"
 ---
 Cuando elegimos una piedra preciosa, solemos centrar toda nuestra atención en su color, su pureza o su talla. Sin embargo, una gema por sí sola es solo un fragmento de naturaleza; para convertirse en una joya, necesita una estructura que la sostenga, la proteja y, sobre todo, que le permita comunicarse con la luz. El engaste es ese puente invisible entre la materia bruta y la pieza de joyería terminada.
 

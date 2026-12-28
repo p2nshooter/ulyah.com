@@ -3,6 +3,8 @@ title: "The Luminescent Trap: Managing Light Exposure for Fragile Collections"
 description: "Learn how to protect your most delicate treasures from the invisible, cumulative damage caused by UV and visible light in various domestic environments."
 category: caring-for-collections
 date: 2026-12-27
+image: /img/the-luminescent-trap-managing-light-exposure-for-fragile.webp
+imageAlt: "The Luminescent Trap: Managing Light Exposure for Fragile Collections"
 ---
 Preserving a collection is often framed as a battle against the visible: the creeping damp of mould, the voracious appetite of silverfish, or the structural instability of aging timber. Yet, some of the most profound damage occurs in total silence, mediated by a medium we perceive as essential to appreciation: light. To look at a rare manuscript or a delicate textile is to engage with its beauty, but that very act of observation subjects the object to a relentless, microscopic assault.
 

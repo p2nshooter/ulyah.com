@@ -2,6 +2,8 @@
 slug: cats-and-the-concept-of-time-how-to
 title: "Cats and the Concept of Time: How to Shape Your Cat's Daily Routine"
 description: "Learn why routine is vital for cats, how to plan feeding times and play sessions, and how a structured daily schedule can prevent restlessness and anxiety."
+image: /img/katzen-und-das-thema-zeit-wie-du-den.webp
+imageAlt: "Cats and the Concept of Time: How to Shape Your Cat's Daily Routine"
 ---
 As humans, we often structure our days around appointments, working hours, and social obligations. However, a sense of time also plays a central role for our feline companions, albeit in a completely different way. While we orient ourselves by the calendar, cats rely on biological signals and recurring patterns. For an animal that instinctively depends on consistency, an unpredictable daily routine can be an underestimated source of restlessness.
 

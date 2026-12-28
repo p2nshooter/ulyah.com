@@ -7,6 +7,8 @@ bacaan:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Bayerische Gartenakademie: Infoschrift Mischkulturen im Gemüsegarten | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/247859/index.php
   - Umweltbundesamt: Pflanzenschutz im Gemüsegarten | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/pflanzenschutz-im-gemuesegarten
+image: /img/regenwasser-nutzen-nachhaltige-wasserspeicherung-und-bewasserung-im-bio.webp
+imageAlt: "Regenwasser nutzen: Nachhaltige Wasserspeicherung und Bewässerung im Bio-Garten"
 ---
 Ein trockener Sommer kann selbst die kräftigsten Pflanzen in die Knie zwingen. Wer in heißen Monaten nur auf die Leitung setzt, verpasst eine entscheidende Chance für ein gesundes Gartenökosystem. Wasser ist im Bio-Garten weit mehr als nur ein Durstlöscher; es ist ein Transportmittel für Nährstoffe und ein entscheidender Faktor für die Bodenbiologie. Ein kluges Wassermanagement beginnt daher nicht erst beim Gießen, sondern beim Sammeln und Speichern.
 

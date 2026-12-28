@@ -3,6 +3,8 @@ title: "How Mirrors Work: Reflections, Light, and the Physics of Seeing Yourself
 description: "Explore the science of reflection, from how smooth surfaces bounce light to the difference between silvered glass and metal, and why images appear reversed."
 category: physics-and-chemistry
 date: 2026-12-27
+image: /img/how-mirrors-work-reflections-light-and-the-physics.webp
+imageAlt: "How Mirrors Work: Reflections, Light, and the Physics of Seeing Yourself"
 ---
 When you stand before a mirror, you aren't just looking at a piece of glass; you are witnessing a precise interaction between light and matter. Every detail of your face, from the color of your eyes to the texture of your skin, is conveyed to you by photons—tiny particles of light—that travel from a source, bounce off your body, and then strike a reflective surface. This process happens in a fraction of a second, allowing your brain to reconstruct a coherent image of yourself in real time.
 

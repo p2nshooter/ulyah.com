@@ -3,6 +3,8 @@ title: "The Art of the Curated Bedside Table: Creating a Sanctuary for Rest and 
 description: "Transform your bedside area into a functional, beautiful sanctuary that supports restful sleep, evening wind-down rituals, and effortless morning starts."
 category: home-and-garden
 date: 2026-12-27
+image: /img/the-art-of-the-curated-bedside-table-creating.webp
+imageAlt: "The Art of the Curated Bedside Table: Creating a Sanctuary for Rest and Ritual"
 ---
 Our bedrooms are our ultimate sanctuaries, the places where we retreat to process the day and prepare for the next. Yet, we often overlook one of the most influential micro-environments in this space: the bedside table. Frequently, it becomes a landing strip for half-read books, discarded glasses, tangled charging cables, and various small trinkets. While these items may seem harmless during the rush of a busy afternoon, they can contribute to a sense of visual noise that subtly disrupts our ability to unwind.
 

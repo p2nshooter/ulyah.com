@@ -2,6 +2,8 @@
 slug: the-art-of-the-pantry-avoiding-unnecessary-clutter
 title: "The Art of the Pantry: Avoiding Unnecessary Clutter and Shopping Stress with a Smart System"
 description: "Learn how to organize your supplies effectively, reduce food waste, and find more peace in your daily kitchen routine through a well-thought-out system."
+image: /img/die-kunst-der-vorratskammer-mit-einem-klugen-system.webp
+imageAlt: "The Art of the Pantry: Avoiding Unnecessary Clutter and Shopping Stress with a Smart System"
 ---
 A glance into the pantry is often not a moment of inspiration, but one of overwhelm. You search for a packet of lentils for your planned dinner, but only find half-empty bags, three nearly identical jars of pasta sauce, and products whose expiration dates are long in the past. In this chaos, you not only lose track of what you actually possess, but you also consume an unnecessary amount of mental energy.
 

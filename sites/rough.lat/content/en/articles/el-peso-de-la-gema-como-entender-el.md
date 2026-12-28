@@ -2,6 +2,8 @@
 slug: the-weight-of-the-gem-how-to-understand
 title: "The Weight of the Gem: How to Understand Carat, Density, and Volume"
 description: "A practical guide to understanding the difference between visual size and actual weight, and why density is key to evaluating a gemstone's true value."
+image: /img/el-peso-de-la-gema-como-entender-el.webp
+imageAlt: "The Weight of the Gem: How to Understand Carat, Density, and Volume"
 ---
 When we gaze at a gemstone in a display case, our first reaction is usually to judge its value based on what our eyes perceive: its diameter, its brilliance, or the space it occupies in its setting. However, in the world of gemology, sight can be a deceptive ally. A gem that appears small for its price may hide an extraordinary density, while a large-volume piece can turn out to be surprisingly light and, therefore, less costly than expected.
 

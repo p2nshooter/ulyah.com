@@ -7,6 +7,8 @@ bacaan:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/
+image: /img/el-entrenamiento-de-la-fuerza-funcional-que-es.webp
+imageAlt: "El entrenamiento de la fuerza funcional: qué es y cómo aplicarlo a tu deporte"
 ---
 Es muy común entrar en un gimnasio con un objetivo claro: ganar músculo o mejorar la apariencia física. Sin embargo, muchos deportistas experimentan una desconexión frustrante cuando, tras meses de entrenamiento intenso en máquinas, se encuentran con que su rendimiento en la pista, en la montaña o en la cancha no ha mejorado en absoluto. De hecho, a veces se sienten más pesados o menos ágiles que antes.
 

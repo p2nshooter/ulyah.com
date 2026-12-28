@@ -3,6 +3,8 @@ title: "The Weight of Tradition: Mastering the Art of Inkwell Management and Qal
 description: "Learn the subtle mechanics of ink supply, from the depth of the likka to the precise angle of the dip, ensuring consistent flow for every stroke."
 category: tools-and-materials
 date: 2026-12-27
+image: /img/the-weight-of-tradition-mastering-the-art-of.webp
+imageAlt: "The Weight of Tradition: Mastering the Art of Inkwell Management and Qalam Dipping"
 ---
 A calligrapher’s struggle is rarely confined to the movement of the wrist or the sharpness of the reed. More often, the frustration arises from a sudden, uncontrollable deluge of ink that turns a precise *nuqta* into a shapeless blot, or a frustratingly dry stroke that scratches the surface of the paper. We often blame the ink's viscosity or the quality of the *qalam*, yet the culprit frequently lies in the silent intermediary between the reservoir and the hand: the inkwell.
 

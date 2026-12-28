@@ -7,6 +7,8 @@ bacaan:
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Ministerio de Sanidad | https://www.sanidad.gob.es/
+image: /img/entrenar-con-frio-como-proteger-tus-articulaciones-y.webp
+imageAlt: "Entrenar con frío: cómo proteger tus articulaciones y evitar lesiones en invierno"
 ---
 Salir a correr cuando el termómetro marca temperaturas bajo cero o entrenar en un gimnasio con corrientes de aire helado requiere un cambio de mentalidad. No es solo una cuestión de aguantar el impacto del aire gélido en la cara; es un desafío fisiológico que altera la forma en que nuestros músculos y articulaciones responden al esfuerzo. En invierno, el cuerpo debe repartir su energía entre el movimiento que queremos realizar y el mantenimiento de la temperatura interna, lo que modifica la dinámica habitual de cualquier sesión de entrenamiento.
 

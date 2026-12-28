@@ -3,6 +3,8 @@ title: "How Plants Grow: Photosynthesis, Nutrients, and the Energy of Life"
 description: "Discover how plants turn sunlight into food through photosynthesis, how they absorb nutrients from soil, and the vital role they play in our atmosphere."
 category: planet-earth
 date: 2026-12-27
+image: /img/how-plants-grow-photosynthesis-nutrients-and-the-energy.webp
+imageAlt: "How Plants Grow: Photosynthesis, Nutrients, and the Energy of Life"
 ---
 Every living thing on Earth requires energy to survive, but while humans and animals must hunt or forage for food, plants have a much more elegant solution. They are the world's primary producers, capable of building their own physical bodies out of nothing more than light, air, and water. This ability to manufacture life from the inorganic world is what allows complex ecosystems to exist, forming the very foundation of the global food chain.
 

@@ -2,6 +2,8 @@
 slug: selling-or-giving-away-digital-devices-how-to
 title: "Selling or Giving Away Digital Devices: How to Truly Delete Data Securely"
 description: "Selling your old smartphone or laptop? Learn how to irrevocably delete personal data here and effectively protect your privacy."
+image: /img/digitale-gerate-verkaufen-oder-verschenken-so-loschst-du.webp
+imageAlt: "Selling or Giving Away Digital Devices: How to Truly Delete Data Securely"
 ---
 An old smartphone lies in a drawer, a laptop is being replaced by a newer model, or an old gaming console is finally ready to find a new home. It is a wonderful feeling to pass technology on or sell it rather than letting it gather dust unused. But before the device changes hands, a crucial question arises: Are my private data truly gone?
 

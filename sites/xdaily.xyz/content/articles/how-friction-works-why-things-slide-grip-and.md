@@ -3,6 +3,8 @@ title: "How Friction Works: Why Things Slide, Grip, and Heat Up"
 description: "Explore the invisible force of friction, from the microscopic bumps on surfaces to how it enables walking, drives car brakes, and generates essential heat."
 category: physics-and-chemistry
 date: 2026-12-27
+image: /img/how-friction-works-why-things-slide-grip-and.webp
+imageAlt: "How Friction Works: Why Things Slide, Grip, and Heat Up"
 ---
 Every time you take a step, drive a car, or even hold a pen, you are relying on an invisible tug-of-war occurring between surfaces. We often think of movement as a simple matter of applying force, but there is always a silent counter-force working to slow things down or hold them in place. This resistance is what allows us to walk without slipping on a sidewalk, yet it is also the reason why machines wear out and why it feels so heavy to push a crate across a floor.
 

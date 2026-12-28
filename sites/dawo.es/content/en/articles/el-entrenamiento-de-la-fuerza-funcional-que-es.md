@@ -2,6 +2,8 @@
 slug: functional-strength-training-what-it-is-and-how
 title: "Functional strength training: what it is and how to apply it to your sport"
 description: "Discover what functional strength is, how it differs from bodybuilding, and how to integrate it to improve your performance in padel, football, or running."
+image: /img/el-entrenamiento-de-la-fuerza-funcional-que-es.webp
+imageAlt: "Functional strength training: what it is and how to apply it to your sport"
 ---
 It is very common to walk into a gym with a clear goal: to gain muscle or improve physical appearance. However, many athletes experience a frustrating disconnect when, after months of intense machine-based training, they find that their performance on the track, in the mountains, or on the court has not improved at all. In fact, they sometimes feel heavier or less agile than before.
 

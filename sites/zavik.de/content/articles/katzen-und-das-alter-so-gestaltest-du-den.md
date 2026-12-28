@@ -3,6 +3,8 @@ title: "Katzen und das Alter: So gestaltest du den Lebensabend deiner Fellnase"
 description: "Ein Leitfaden für Senior-Katzen: Erfahre, wie du Ernährung, Komfort und Gesundheit im hohen Alter optimal anpasst, um Lebensqualität zu erhalten."
 category: gesundheit
 date: 2026-12-27
+image: /img/katzen-und-das-alter-so-gestaltest-du-den.webp
+imageAlt: "Katzen und das Alter: So gestaltest du den Lebensabend deiner Fellnase"
 ---
 Es ist ein bittersüßer Moment, wenn man das erste Mal bemerkt, dass die einst so verspielte Katze öfter ein Nickerchen macht oder die Sprünge auf das Sofa nicht mehr ganz so federleicht gelingen. Das Älterwerden ist ein natürlicher Prozess, doch für uns Katzenhalterinnen und Katzenhalter bedeutet es auch eine neue Phase der Aufmerksamkeit. Während junge Katzen oft durch ihre unerschöpfliche Energie auffallen, verlangen Senioren nach einer feinfühligeren Art der Zuwendung und einer Umgebung, die auf ihre veränderten Bedürfnisse zugeschnitten ist.
 

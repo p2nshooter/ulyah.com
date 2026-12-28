@@ -2,6 +2,8 @@
 slug: heat-pumps-for-heating-types-efficiency-and-how
 title: "Heat pumps for heating: types, efficiency, and how to avoid installation errors"
 description: "Discover how to choose the right heat pump for your home, the factors that determine its real efficiency, and how to install it correctly to save money."
+image: /img/bombas-de-calor-para-calefaccion-tipos-eficiencia-y.webp
+imageAlt: "Heat pumps for heating: types, efficiency, and how to avoid installation errors"
 ---
 When the cold arrives, the first idea that usually comes to mind is turning on traditional heating or looking for alternatives to gas. However, heat pumps have evolved from being a summer luxury used to cool the house into becoming the primary driver of winter climate control in many homes. Their ability to transform electrical energy into heat with extreme efficiency makes them the most logical option for those looking to reduce energy consumption without sacrificing comfort.
 

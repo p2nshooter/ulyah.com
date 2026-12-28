@@ -2,6 +2,8 @@
 slug: the-art-of-efficient-reading-how-jonas-learned
 title: "The Art of Efficient Reading: How Jonas Learned Not Just to Skim, But to Master Academic Literature"
 description: "How Jonas conquered mountains of study material using targeted reading strategies, learning to save time instead of just passively flipping through pages."
+image: /img/die-kunst-des-effizienten-lesens-wie-jonas-lernte.webp
+imageAlt: "The Art of Efficient Reading: How Jonas Learned Not Just to Skim, But to Master Academic Literature"
 ---
 The stacks on Jonas's desk seemed to grow higher with each passing day. As a sociology student in his second semester, he was used to long reading lists, but this semester felt different. The books were thicker, the sentences more convoluted, and the terminology more foreign. Every time he opened a new work, he was overcome by the feeling of standing before an insurmountable wall of letters. He knew he had to understand the material, not just to pass the upcoming exam, but to truly grasp the underlying connections.
 

@@ -3,6 +3,8 @@ title: "Wenn das Handy die Geselligkeit stiehlt: Gemeinsame Zeit ohne Bildschirm
 description: "Wie Sie in einer digitalen Welt wieder echte Verbindung schaffen und Momente erleben, in denen das Smartphone bewusst für alle Familienmitglieder zur Seite liegt."
 category: zusammenleben-zuhause
 date: 2026-12-26
+image: /img/wenn-das-handy-die-geselligkeit-stiehlt-gemeinsame-zeit.webp
+imageAlt: "Wenn das Handy die Geselligkeit stiehlt: Gemeinsame Zeit ohne Bildschirm"
 ---
 Es war ein ganz normaler Donnerstagabend. Die Nudeln dampften noch von der Pfanne, und die kleine Leni erzählte mit weit aufgerissenen Augen von ihrem neuen Freund im Kindergarten. Ihr Vater Marc hörte zu, nickte und lächelte. Doch dann geschah es: Ein kurzes, helles Vibrieren auf der Tischplatte ließ das Gespräch abrupt verstummen. Marc griff fast reflexartig nach dem Smartphone, das neben seinem Teller lag. Das Display leuchtete hell auf, eine Nachricht poppte auf, und für einen Moment war die Welt um ihn herum – und die Geschichte von Leni – vollkommen vergessen.
 

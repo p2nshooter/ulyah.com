@@ -3,6 +3,8 @@ title: "Die Wissenschaft der Extraktion: Warum Kaffee zu sauer oder bitter schme
 description: "Erfahre, wie Löslichkeit, Kontaktzeit und Partikelgröße deinen Geschmack beeinflussen und wie du die perfekte Balance zwischen Säure und Bitterkeit findest."
 category: muehlen-und-wasser
 date: 2026-12-27
+image: /img/die-wissenschaft-der-extraktion-warum-kaffee-zu-sauer.webp
+imageAlt: "Die Wissenschaft der Extraktion: Warum Kaffee zu sauer oder bitter schmeckt"
 ---
 Hast du dich schon einmal gefragt, warum derselbe Kaffee an einem Morgen perfekt schmeckt und am nächsten Tag plötzlich unerträglich sauer oder unangenehm bitter wirkt? Es liegt meist nicht an der Bohne selbst, sondern an der Chemie, die in deiner Tasse stattfindet. Wenn heißes Wasser auf gemahlenes Kaffeepulver trifft, beginnt ein hochkomplexer Prozess, bei dem sich hunderte von verschiedenen Aromastoffen lösen.
 

@@ -7,6 +7,8 @@ bacaan:
   - Bayerische Gartenakademie: Leitfaden zum Gärtnern im Biogarten (PDF) | https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/biogarten_b3_bf.pdf
   - Bayerische Gartenakademie: Infoschrift Mischkulturen im Gemüsegarten | https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/247859/index.php
   - Bayerische Gartenakademie: Infoschriften | https://www.lwg.bayern.de/gartenakademie-infoschriften
+image: /img/essbare-bluten-so-integrierst-du-blutenpflanzen-als-genuss.webp
+imageAlt: "Essbare Blüten: So integrierst du Blütenpflanzen als Genuss und Helfer in dein Gemüsebeet"
 ---
 Ein buntes Gemüsebeet muss nicht nur funktional sein, sondern darf auch die Sinne verwöhnen. Oft betrachten wir Pflanzen rein nach ihrem Ertrag – die Karotte für das Auge, die Tomate für den Geschmack. Doch wer essbare Blüten gezielt in die Planung integriert, schafft eine Symbiose, die weit über die reine Ästhetik hinausgeht. Es ist die Kunst, kulinarischen Genuss und ökologische Notwendigkeit auf engstem Raum zu vereinen.
 

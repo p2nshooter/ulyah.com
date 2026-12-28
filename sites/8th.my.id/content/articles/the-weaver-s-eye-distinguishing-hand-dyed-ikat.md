@@ -3,6 +3,8 @@ title: "The Weaver's Eye: Distinguishing Hand-Dyed Ikat from Printed Imitations"
 description: "Learn to identify authentic Indonesian ikat by examining the technical tells of resist-dyeing, thread tension, and the subtle blurring of pattern edges."
 category: care-and-choosing
 date: 2026-12-27
+image: /img/the-weaver-s-eye-distinguishing-hand-dyed-ikat.webp
+imageAlt: "The Weaver's Eye: Distinguishing Hand-Dyed Ikat from Printed Imitations"
 ---
 To the casual observer, the rhythmic, geometric motifs of an Indonesian ikat might appear as a mere arrangement of colored shapes upon a fabric. However, to understand ikat is to understand that the pattern does not exist on the cloth, but within the very fibers that compose it. While a printed textile treats the fabric as a canvas for surface decoration, true ikat is a feat of mathematical foresight, where the design is engineered through the precise dyeing of individual threads before a single pass of the shuttle is made.
 

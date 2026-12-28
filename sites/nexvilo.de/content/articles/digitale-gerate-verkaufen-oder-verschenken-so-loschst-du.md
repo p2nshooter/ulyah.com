@@ -3,6 +3,8 @@ title: "Digitale Geräte verkaufen oder verschenken: So löschst du Daten wirkli
 description: "Du verkaufst dein altes Smartphone oder deinen Laptop? Erfahre hier, wie du persönliche Daten unwiderruflich löschst und deine Privatsphäre effektiv schützt."
 category: computer-und-windows
 date: 2026-12-26
+image: /img/digitale-gerate-verkaufen-oder-verschenken-so-loschst-du.webp
+imageAlt: "Digitale Geräte verkaufen oder verschenken: So löschst du Daten wirklich sicher"
 ---
 Ein altes Smartphone liegt in der Schublade, der Laptop wird durch ein neueres Modell ersetzt oder die alte Spielekonsole soll endlich ein neues Zuhause finden. Es ist ein schönes Gefühl, Technik weiterzugeben oder sie zu verkaufen, statt sie ungenutzt verstauben zu lassen. Doch bevor das Gerät den Besitzer wechselt, stellt sich eine entscheidende Frage: Sind meine privaten Daten wirklich weg?
 

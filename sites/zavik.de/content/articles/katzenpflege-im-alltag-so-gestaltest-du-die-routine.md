@@ -3,6 +3,8 @@ title: "Katzenpflege im Alltag: So gestaltest du die Routine für ein gesundes F
 description: "Erfahre, wie du Fellpflege und Körperpflege in den Alltag integrierst, um Hautprobleme frühzeitig zu erkennen und die Bindung zu deiner Katze zu stärken."
 category: pflege-und-alltag
 date: 2026-12-25
+image: /img/katzenpflege-im-alltag-so-gestaltest-du-die-routine.webp
+imageAlt: "Katzenpflege im Alltag: So gestaltest du die Routine für ein gesundes Fell und glückliche Haut"
 ---
 Viele Katzenhalter denken bei der Fellpflege zuerst an die Ästhetik oder das Vermeiden von Haarflusen in der Wohnung. Doch hinter dem regelmäßigen Bürsten steckt weit mehr als nur ein glänzendes Erscheinungsbild. Das Fell ist das wichtigste Organ deiner Katze, wenn es um den Schutz ihrer körperlichen Integrität geht. Es dient als Isolierschicht gegen Hitze und Kälte, schützt die empfindliche Haut vor mechanischen Verletzungen und fungiert als Barriere gegen Umwelteinflüsse.
 

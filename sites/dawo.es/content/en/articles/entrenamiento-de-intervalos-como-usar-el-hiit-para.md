@@ -2,6 +2,8 @@
 slug: interval-training-how-to-use-hiit-to-improve
 title: "Interval Training: How to Use HIIT to Improve Your Fitness"
 description: "Discover what interval training is, how to apply it safely to your routine, and why it is more effective for your health than steady-state cardio."
+image: /img/entrenamiento-de-intervalos-como-usar-el-hiit-para.webp
+imageAlt: "Interval Training: How to Use HIIT to Improve Your Fitness"
 ---
 It has probably happened to you: you have an hour free to train, but you feel it isn't enough to achieve a real improvement in your endurance. The temptation is to go out for a jog or a pedal at a slow, steady pace, seeking that sensation of controlled effort that won't leave you exhausted. However, time is a scarce resource and, often, the key to progressing lies not in how much time you spend moving, but in how you manage the intensity of that movement.
 

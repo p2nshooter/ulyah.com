@@ -3,6 +3,8 @@ title: "The Weight of the Fold: Understanding the Mechanics and Preservation of 
 description: "A deep dive into the structural logic, folding techniques, and specialized preservation needs of accordion-style manuscripts common in Nusantara history."
 category: old-manuscripts
 date: 2026-12-26
+image: /img/the-weight-of-the-fold-understanding-the-mechanics.webp
+imageAlt: "The Weight of the Fold: Understanding the Mechanics and Preservation of Accordion-Style Manuscripts"
 ---
 When a researcher encounters a traditional bound codex, the mind instinctively prepares for a sequential journey—page by page, leaf by leaf. There is a predictable rhythm to the turning of a leaf, a controlled movement that keeps the text contained within a protective cover. Yet, some of the most captivating treasures in our archival collections refuse this linear confinement. Instead, they present themselves as continuous, undulating ribbons of history, designed to be stretched across a table or unfurled like a landscape.
 

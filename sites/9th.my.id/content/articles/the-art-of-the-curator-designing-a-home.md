@@ -3,6 +3,8 @@ title: "The Art of the Curator: Designing a Home Gallery for Young Artists"
 description: "Learn how to transform a child's art from scattered papers into a meaningful home exhibition, fostering pride, organization, and a sense of accomplishment."
 category: art-at-home
 date: 2026-12-27
+image: /img/the-art-of-the-curator-designing-a-home.webp
+imageAlt: "The Art of the Curator: Designing a Home Gallery for Young Artists"
 ---
 For many families, the lifecycle of a child's artwork follows a predictable path: it begins on a desk, moves to a kitchen magnet, and eventually finds its way into a recycling bin. While the refrigerator is a convenient, high-traffic hub, it often treats art as a fleeting byproduct of a busy afternoon rather than a meaningful creative achievement. When a masterpiece is tucked between a grocery list and a takeout menu, the message being sent—perhaps unintentionally—is that the work is temporary, disposable, and secondary to the logistics of daily life.
 

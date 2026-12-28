@@ -2,6 +2,8 @@
 slug: estimates-and-mental-arithmetic-how-lea-learned-to-estimate-results
 title: "Estimates and mental arithmetic: How Lea learned to estimate results in advance and see mistakes immediately"
 description: Lea blindly trusts the calculator and overlooks incorrect results. How to use rough calculations to recognize errors, train mental arithmetic and estimate sizes.
+image: /img/ueberschlag-und-kopfrechnen.webp
+imageAlt: "Estimates and mental arithmetic: How Lea learned to estimate results in advance and see mistakes immediately"
 ---
 Lea typed the numbers into the calculator: 48.5 times 19.8. 9603 appeared on the display. She wrote the result in her notebook, underlined it twice and moved on to the next task. It was only when Mr. Becker compared the homework that it became apparent. “Lea, how much is about 50 times 20?” Lea thought for a moment. "Thousand." “And your result?” Lea looked into her notebook. 9603. Almost ten times as much. She forgot the comma when typing and entered 485 instead of 48.5. And she hadn't noticed.
 

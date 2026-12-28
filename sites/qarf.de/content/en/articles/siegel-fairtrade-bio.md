@@ -2,6 +2,8 @@
 slug: seals-for-coffee-and-tea-organic-fairtrade-rainforest-alliance-and
 title: "Seals for coffee and tea: Organic, Fairtrade, Rainforest Alliance and Direct Trade clearly explained"
 description: "What the seals on coffee and tea mean: EU organic, association organic, Fairtrade, Rainforest Alliance and Direct Trade in comparison, what they guarantee, what their limits are and how you buy…"
+image: /img/siegel-fairtrade-bio.webp
+imageAlt: "Seals for coffee and tea: Organic, Fairtrade, Rainforest Alliance and Direct Trade clearly explained"
 ---
 Coffee and tea grow almost exclusively in countries in the global south, often on small farms and tea gardens whose families depend on fluctuating world market prices. At the same time, cultivation has consequences for soil, water and forests. When purchasing, many people therefore want to pay attention to the conditions under which their coffee and tea were produced. Promise help seal. But there are many logos on the packs, and not all of them mean the same thing. Some concern organic farming, others fair prices and working conditions, others are purely marketing terms. This guide explains the most important seals, what they guarantee and what their limits are.
 

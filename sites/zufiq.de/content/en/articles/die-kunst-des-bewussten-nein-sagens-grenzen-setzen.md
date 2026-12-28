@@ -2,6 +2,8 @@
 slug: the-art-of-conscious-refusal-setting-boundaries-for
 title: "The Art of Conscious Refusal: Setting Boundaries for Better Quality of Life"
 description: "Learn how to set boundaries kindly but firmly to protect your energy, without feeling guilty or jeopardizing your social relationships."
+image: /img/die-kunst-des-bewussten-nein-sagens-grenzen-setzen.webp
+imageAlt: "The Art of Conscious Refusal: Setting Boundaries for Better Quality of Life"
 ---
 Your calendar is full, your inbox is glowing, and you actually only wanted to treat yourself to one hour of peace this evening. But then the message arrives: a request for help, an invitation to an event that would actually just exhaust you, or a colleague's spontaneous task. You say yes, even though your inner self is already screaming "stop." The result is often a feeling of being overwhelmed and the bitter realization that you have sacrificed your own time to meet the expectations of others.
 

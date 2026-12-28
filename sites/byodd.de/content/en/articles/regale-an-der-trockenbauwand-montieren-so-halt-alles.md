@@ -2,6 +2,8 @@
 slug: mounting-shelves-on-drywall-how-to-ensure-everything
 title: "Mounting Shelves on Drywall: How to Ensure Everything Stays Secure"
 description: "Want to attach shelves to a plasterboard wall? We show you the right anchors, tools, and techniques for a secure hold without any cracking."
+image: /img/regale-an-der-trockenbauwand-montieren-so-halt-alles.webp
+imageAlt: "Mounting Shelves on Drywall: How to Ensure Everything Stays Secure"
 ---
 A beautiful new shelf is meant to fill the empty wall in your living room, but looking at the smooth surface, you realize: this isn't a solid brick wall, but a drywall partition. While you can screw almost anything into concrete or stone without a second thought, drywall requires a completely different approach. One wrong move, and instead of a stable shelf, you'll have nothing but a large hole in the wall and a shovel-full of plaster on the floor.
 

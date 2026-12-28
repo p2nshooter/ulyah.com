@@ -3,6 +3,8 @@ title: "The Weaver's Breath: Mastering the Art of Natural Surface Finishes in In
 description: "A deep dive into the traditional oils, waxes, and resins used to finish Indonesian carvings, helping collectors distinguish between organic patinas and synthetics."
 category: woodcarving
 date: 2026-12-28
+image: /img/the-weaver-s-breath-mastering-the-art-of.webp
+imageAlt: "The Weaver's Breath: Mastering the Art of Natural Surface Finishes in Indonesian Woodcarving"
 ---
 To the casual observer, a polished wooden carving might simply appear as a finished object, a static piece of decor. However, in the tradition of Indonesian woodcarving, the surface is never truly "finished" in the industrial sense; it is merely entering a state of dialogue with its environment. While modern manufacturing relies on thick, impermeable coatings to achieve instant luster, the master carver seeks a finish that respects the cellular structure of the timber.
 

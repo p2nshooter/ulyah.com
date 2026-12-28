@@ -3,6 +3,8 @@ title: "El arte de la masa de pretzel: técnica de salado, el secreto del álcal
 description: "Aprende a elaborar pretzels caseros con la textura perfecta, dominando el baño de bicarbonato para lograr esa corteza oscura y brillante tan característica."
 category: bolleria
 date: 2026-12-27
+image: /img/el-arte-de-la-masa-de-pretzel-tecnica.webp
+imageAlt: "El arte de la masa de pretzel: técnica de salado, el secreto del álcali y la corteza brillante"
 ---
 Quien se acerca a una panadería artesana y ve esos nudos de color caoba, brillantes y salados, sabe de inmediato que no está ante un pan cualquiera. El pretzel es una de las piezas más singulares de la panadería mundial, no por la complejidad de sus ingredientes, que son básicos, sino por su arquitectura sensorial. Existe un contraste casi violento, pero delicioso, entre una piel exterior que ofrece una resistencia firme al primer mordisco y un corazón que se deshace en la boca, ligero y con una miga delicadamente alveolada.
 

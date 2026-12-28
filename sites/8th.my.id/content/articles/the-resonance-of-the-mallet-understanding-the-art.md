@@ -3,6 +3,8 @@ title: "The Resonance of the Mallet: Understanding the Art of Indonesian Wood-In
 description: "A deep dive into the technical precision of Indonesian wood inlay, learning to distinguish hand-cut botanical patterns from superficial printed imitations."
 category: woodcarving
 date: 2026-12-28
+image: /img/the-resonance-of-the-mallet-understanding-the-art.webp
+imageAlt: "The Resonance of the Mallet: Understanding the Art of Indonesian Wood-Inlay and Marquetry"
 ---
 To the uninitiated, a pattern of cream against dark timber might seem a mere matter of clever painting or superficial staining. Yet, in the finest Indonesian woodworking, such visual contrasts are not applied to the surface but are born from within the very grain of the object. True inlay is an exercise in subtractive architecture, where the artisan must remove a portion of the host material to make room for an interloper. It is a technique that demands a profound understanding of how different organic substances occupy space.
 

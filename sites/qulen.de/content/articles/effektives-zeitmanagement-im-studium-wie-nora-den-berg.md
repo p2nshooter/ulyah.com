@@ -3,6 +3,8 @@ title: "Effektives Zeitmanagement im Studium: Wie Nora den Berg an Aufgaben bezw
 description: "Wie Nora lernte, ihre Semesterarbeit, Vorlesungen und Nebenjob zu koordinieren, ohne im Chaos der Deadlines zu versinken – ein Leitfaden für Studierende."
 category: lernplan-und-hausaufgaben
 date: 2026-12-25
+image: /img/effektives-zeitmanagement-im-studium-wie-nora-den-berg.webp
+imageAlt: "Effektives Zeitmanagement im Studium: Wie Nora den Berg an Aufgaben bezwang"
 ---
 Die Vorlesungssäle der Universität waren leer, aber in Noras Kopf herrschte Hochbetrieb. Vor ihr auf dem Schreibtisch lag kein ordentlicher Stapel Papier, sondern ein Mahnmal aus unerledigten Pflichten. Eine Hausarbeit, deren Gliederung noch vage war, zwei Seminararbeiten, die im nächsten Monat fällig wurden, und die Vorbereitung auf eine Zwischenprüfung, die sich wie ein dunkler Schatten über ihren Alltag legte. Jedes Mal, wenn sie versuchte, einen Anfang zu finden, schien das gesamte Paket sie zu erdrücken.
 

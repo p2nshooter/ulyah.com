@@ -7,6 +7,8 @@ bacaan:
   - Consejo Superior de Deportes (CSD) | https://www.csd.gob.es/
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
+image: /img/el-calzado-de-padel-por-que-no-debes.webp
+imageAlt: "El calzado de pádel: por qué no debes usar tus zapatillas de running en la pista"
 ---
 Es una escena habitual en cualquier club: un jugador que acaba de empezar, motivado por el buen ritmo de sus entrenamientos de carrera o de gimnasio, entra en la pista con sus zapatillas de running de siempre. A primera vista, parecen la elección lógica; son cómodas, ligeras y tienen una amortiguación que invita a moverse. Sin embargo, lo que en una cinta de correr o en un parque es una ventaja, en el entorno de una pista de pádel puede convertirse rápidamente en un problema de seguridad y rendimiento.
 

@@ -2,6 +2,8 @@
 slug: cats-and-the-issue-of-noise-how-to
 title: "Cats and the Issue of Noise: How to Protect Your Cat from Noise and Stress"
 description: "Noise can become a burden for cats. Learn how to avoid noise-induced stress and turn your home into an acoustically safe sanctuary for your pet."
+image: /img/katzen-und-das-thema-gerausche-so-schutzt-du.webp
+imageAlt: "Cats and the Issue of Noise: How to Protect Your Cat from Noise and Stress"
 ---
 What may sound like ordinary background noise to us can represent a massive threat to our feline companions. Cats live in a world full of acoustic details that the human ear simply cannot perceive. While we are relaxing in front of the TV, a cat might perceive the high-frequency hum of a power adapter or the distant tapping of a neighbor. This constant acoustic overstimulation can place a permanent strain on the nervous system without us immediately recognizing the connection.
 

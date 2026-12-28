@@ -3,6 +3,8 @@ title: "The Anatomy of Error: Decoding and Correcting Common Calligraphic Mistak
 description: "A deep dive into identifying the root causes of inconsistent strokes, improper letter connections, and technical failures in classical Arabic calligraphy."
 category: learning-to-write
 date: 2026-12-27
+image: /img/the-anatomy-of-error-decoding-and-correcting-common.webp
+imageAlt: "The Anatomy of Error: Decoding and Correcting Common Calligraphic Mistakes"
 ---
 We often approach the writing desk with a sense of perfectionism, viewing every stray ink blot or wobbling line as a personal defeat. We treat the manuscript as a courtroom where our inadequacies are judged, rather than a laboratory where our progress is measured. This mindset, while understandable, creates a tension that travels from the mind down through the shoulders and into the very tips of the fingers, making the hand more prone to the very errors we seek to avoid.
 

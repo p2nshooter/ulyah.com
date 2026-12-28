@@ -7,6 +7,8 @@ bacaan:
   - Instituto para la Diversificación y Ahorro de la Energía (IDAE) | https://www.idae.es/
   - Comisión Europea: base de datos de la etiqueta energética (EPREL) | https://eprel.ec.europa.eu/
   - Código Técnico de la Edificación (CTE) | https://www.codigotecnico.org/
+image: /img/calderas-de-gasoil-y-gasoil-de-calefaccion-eficiencia.webp
+imageAlt: "Calderas de gasoil y gasoil de calefacción: eficiencia, costes y alternativas"
 ---
 Durante décadas, el gasóleo de calefacción ha sido el salvavidas térmico de miles de hogares en España. Su presencia es especialmente notable en viviendas unifamiliares de zonas rurales o en edificios antiguos donde la red de gas natural no llega y la electricidad resulta insuficiente para cubrir las demandas de climatización más exigentes. Para muchos propietarios, este sistema representaba la autonomía y la garantía de calor en los inviernos más crudos.
 

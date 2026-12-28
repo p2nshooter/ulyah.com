@@ -2,6 +2,8 @@
 slug: vacation-with-pets-stress-free-travel-with-dogs
 title: "Vacation with Pets: Stress-Free Travel with Dogs in Germany"
 description: "Whether it's hotels, holiday rentals, or trains: learn how to master planning with your dog, from leash requirements to finding the perfect accommodation."
+image: /img/urlaub-mit-dem-haustier-stressfrei-verreisen-mit-hund.webp
+imageAlt: "Vacation with Pets: Stress-Free Travel with Dogs in Germany"
 ---
 A loyal companion on a leash, a nose in the wind, and the shared discovery of new paths: For many dog owners, a holiday without their four-legged friend simply isn't true relaxation. However, the anticipation of the coast or the mountains can quickly turn into stress if the planning ignores the animal's needs. An unfamiliar territory, unusual noises, and the search for the right spot for the next break require thorough preparation to ensure the adventure doesn't turn into a logistical headache.
 

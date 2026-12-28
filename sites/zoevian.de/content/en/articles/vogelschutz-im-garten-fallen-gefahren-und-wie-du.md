@@ -2,6 +2,8 @@
 slug: bird-protection-in-the-garden-traps-dangers-and
 title: "Bird Protection in the Garden: Traps, Dangers, and How to Make Your Territory Safe"
 description: "Protect your garden visitors from hidden dangers like pesticides, poisonous plants, and predators to create a safe sanctuary for birds."
+image: /img/vogelschutz-im-garten-fallen-gefahren-und-wie-du.webp
+imageAlt: "Bird Protection in the Garden: Traps, Dangers, and How to Make Your Territory Safe"
 ---
 At first glance, a garden equipped with bird feeders, nesting boxes, and water stations looks like a paradise for local birdlife. However, where food and water are concentrated, the risk to your garden's inhabitants also increases. What we intend as loving support can unintentionally become a dangerous trap for small songbirds, where they cannot escape quickly enough or are exposed to diseases.
 

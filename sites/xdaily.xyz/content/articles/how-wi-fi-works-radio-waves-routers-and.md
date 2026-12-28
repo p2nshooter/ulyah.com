@@ -3,6 +3,8 @@ title: "How Wi-Fi Works: Radio Waves, Routers, and the Invisible Network in Your
 description: "Discover the science of wireless connectivity, from how routers turn data into radio waves to the frequency bands that allow your devices to talk to each other."
 category: how-things-work
 date: 2026-12-25
+image: /img/how-wi-fi-works-radio-waves-routers-and.webp
+imageAlt: "How Wi-Fi Works: Radio Waves, Routers, and the Invisible Network in Your Home"
 ---
 When you tap a link on your smartphone or stream a video on your laptop, you are interacting with an invisible web of energy that permeates your home. We often think of the internet as something that lives in a "cloud," but it is actually a physical phenomenon traveling through the air around you. This connection is not magic; it is a sophisticated dance of physics, involving electromagnetic waves that move at the speed of light to deliver data to your fingertips.
 

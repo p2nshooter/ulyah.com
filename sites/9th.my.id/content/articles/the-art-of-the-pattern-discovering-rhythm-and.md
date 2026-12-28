@@ -3,6 +3,8 @@ title: "The Art of the Pattern: Discovering Rhythm and Repetition in Traditional
 description: "Explore the world of geometric design and cultural storytelling by introducing children to the rhythmic beauty of patterns found in Batik and global textiles."
 category: indonesian-arts-for-kids
 date: 2026-12-26
+image: /img/the-art-of-the-pattern-discovering-rhythm-and.webp
+imageAlt: "The Art of the Pattern: Discovering Rhythm and Repetition in Traditional Textiles"
 ---
 When a child looks at a patterned fabric, they often see a sea of color or a dizzying array of shapes. It is easy to dismiss these designs as mere decoration—something intended to make a room look "nice" or a garment look "pretty." However, for a young mind, a repeating pattern is actually a rhythmic pulse. It is a visual beat that can be felt as much as it is seen, providing a structured way for children to organize the chaos of the visual world into predictable, comforting sequences.
 

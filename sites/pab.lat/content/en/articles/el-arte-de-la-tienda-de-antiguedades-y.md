@@ -2,6 +2,8 @@
 slug: the-art-of-antique-shopping-and-collecting-in
 title: "The Art of Antique Shopping and Collecting in Latin America: What to Look For and How to Buy"
 description: "A guide to identifying authentic pieces, understanding the value of historical craftsmanship, and acquiring souvenirs with discernment, respect, and without falling for scams."
+image: /img/el-arte-de-la-tienda-de-antiguedades-y.webp
+imageAlt: "The Art of Antique Shopping and Collecting in Latin America: What to Look For and How to Buy"
 ---
 Stepping into an antique shop in a Latin American city is like opening a window into the continent's tactile memory. It is not merely about buying objects, but about rescuing fragments of an identity that has been constructed through the clash of cultures, the blending of techniques, and the evolution of local materials. Every piece, from a small reliquary to a large-scale piece of furniture, is a silent witness to the eras that have shaped the region.
 

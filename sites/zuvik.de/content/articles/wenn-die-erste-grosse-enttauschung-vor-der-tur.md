@@ -3,6 +3,8 @@ title: "Wenn die erste große Enttäuschung vor der Tür steht"
 description: "Ein Leitfaden für Eltern, wie sie Kinder einfühlsam begleiten, wenn Wünsche zerbrechen – ob beim verpassten Geburtstag oder der Absage der besten Freundin."
 category: zusammenleben-zuhause
 date: 2026-12-27
+image: /img/wenn-die-erste-grosse-enttauschung-vor-der-tur.webp
+imageAlt: "Wenn die erste große Enttäuschung vor der Tür steht"
 ---
 Der Regen trommelte gegen das Fenster des Kinderzimmers, während Leo auf dem Teppich saß. Vor ihm lag der zerbrochene Turm aus bunten Holzklötzen, das Ergebnis von Wochen intensiven Bauens, das beim Versuch, die Spitze zu krönen, in sich zusammengestürzt war. Es war nicht nur das Holz, das auf den Boden geklatscht war; es war das Gefühl, dass alles, woran er gearbeitet hatte, plötzlich wertlos schien.
 

@@ -2,6 +2,8 @@
 slug: the-art-of-puff-pastry-lamination-technique-temperatures
 title: "The Art of Puff Pastry: Lamination Technique, Temperatures, and the Secret to Flaky Layers"
 description: "Master lamination techniques to create perfect homemade puff pastry with defined, crispy layers and a professional structure for your bakery."
+image: /img/el-arte-de-la-masa-de-hojaldre-tecnica.webp
+imageAlt: "The Art of Puff Pastry: Lamination Technique, Temperatures, and the Secret to Flaky Layers"
 ---
 Any pastry lover will recognize that characteristic sound: the dry, airy crunch of a puff pastry sheet that shatters upon first contact with the palate. It is not a common dough, nor is it a fermented dough. It is the result of an almost architectural physical process where technical precision and patience dictate the difference between an oily block of dough and a structure of infinite, light layers.
 

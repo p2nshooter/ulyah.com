@@ -2,6 +2,8 @@
 slug: the-art-of-the-unfinished-why-perfectionism-steals
 title: "The Art of the Unfinished: Why Perfectionism Steals Your Peace"
 description: "Learn how to release the pressure of perfectionism, consciously complete tasks, and gain more mental freedom by embracing imperfection."
+image: /img/die-kunst-des-unvollendeten-warum-perfektionismus-deine-ruhe.webp
+imageAlt: "The Art of the Unfinished: Why Perfectionism Steals Your Peace"
 ---
 We all know this moment: A project is essentially finished, yet we search one more time for that one sentence, correct the final minor detail, or organize the files for the third time, just to be sure. We believe that this final touch makes the difference between good and excellent. But often, it is not the path to perfection that moves us forward, but rather an invisible brake that drains our energy and delays the end of the workday.
 

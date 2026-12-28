@@ -4,6 +4,8 @@ description: "So legst du eine Vogeltränke an, die Vögel wirklich nutzen: flac
 category: fuettern-und-traenken
 date: 2026-10-27
 order: 6
+image: /img/vogeltraenke-vogelbad.webp
+imageAlt: "Vogeltränke und Vogelbad: Der richtige Platz, sauberes Wasser und Hilfe bei Hitze und Frost"
 ---
 Futterhäuser gibt es in fast jedem Garten, eine Vogeltränke dagegen viel seltener. Dabei ist Wasser für Vögel mindestens so wichtig wie Futter. Vögel trinken jeden Tag, und sie baden regelmäßig, um ihr Gefieder sauber und funktionsfähig zu halten. In heißen Sommern trocknen Pfützen und Gräben aus, im Winter friert alles zu. Gerade dann wird eine flache Schale mit sauberem Wasser zu einem der wertvollsten Orte im Garten.
 

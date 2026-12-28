@@ -3,6 +3,8 @@ title: "Die Kunst des Lernens mit anderen: Wie Julian lernte, eine effektive Ler
 description: "Erzähle die Geschichte von Julian, der lernt, wie man aus einem lockeren Plausch eine produktive Lerngruppe macht, die echtes Wissen festigt und motiviert."
 category: vokabeln-und-lernmethoden
 date: 2026-12-28
+image: /img/die-kunst-des-lernens-mit-anderen-wie-julian.webp
+imageAlt: "Die Kunst des Lernens mit anderen: Wie Julian lernte, eine effektive Lerngruppe zu führen"
 ---
 Das Café war laut, der Duft von frisch gemahlenem Kaffee lag in der Luft, und vor Julian lagen drei dicke Lehrbücher, die er eigentlich bis morgen durcharbeiten wollte. Neben ihm saßen Lukas und Sarah. Eigentlich war das ihr Plan: Gemeinsam lernen, um die anstehende Zwischenprüfung in Makroökonomie zu überstehen. Doch die Bücher blieben die ersten sechzig Minuten geschlossen. Stattdessen ging es um die Party am Samstag, die neue Serie auf Netflix und die Frage, warum der Professor die Vorlesung so kompliziert gestaltet hatte.
 

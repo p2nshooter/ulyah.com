@@ -3,6 +3,8 @@ title: "The Iron and the Indigo: Managing Metallic Oxidation and Mineral Stains 
 description: "An exploration of how metal threads, iron-based dyes, and mineral impurities cause permanent degradation in Indonesian songket and batik heirlooms."
 category: caring-for-cloth
 date: 2026-12-28
+image: /img/the-iron-and-the-indigo-managing-metallic-oxidation.webp
+imageAlt: "The Iron and the Indigo: Managing Metallic Oxidation and Mineral Stains in Antique Textiles"
 ---
 To the discerning collector, the luster of a songket or the deep, midnight hue of a traditional batik can feel eternal. Yet, beneath the surface of these storied textiles lies a complex chemical landscape where metals—both intentional and accidental—act as silent agents of decay. While we often focus on light or moisture, it is the presence of metallic elements that can fundamentally alter the structural integrity of a fiber, turning a supple heirloom into a brittle relic.
 

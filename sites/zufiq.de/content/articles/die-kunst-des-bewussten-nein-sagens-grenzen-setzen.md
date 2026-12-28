@@ -3,6 +3,8 @@ title: "Die Kunst des bewussten Nein-Sagens: Grenzen setzen für mehr Lebensqual
 description: "Lerne, wie du freundlich aber bestimmt Grenzen setzt, um deine Energie zu schützen, ohne Schuldgefühle zu haben oder soziale Beziehungen zu gefährden."
 category: gewohnheiten-und-routinen
 date: 2026-12-27
+image: /img/die-kunst-des-bewussten-nein-sagens-grenzen-setzen.webp
+imageAlt: "Die Kunst des bewussten Nein-Sagens: Grenzen setzen für mehr Lebensqualität"
 ---
 Dein Terminkalender ist voll, dein Posteingang glüht und eigentlich wolltest du dir heute Abend nur eine Stunde Ruhe gönnen. Doch dann kommt die Nachricht: Eine Bitte um Hilfe, eine Einladung zu einem Event, das dich eigentlich nur anstrengt, oder die spontane Aufgabe eines Kollegen. Du sagst zu, obwohl dein Inneres bereits „Stopp“ schreit. Das Ergebnis ist oft ein Gefühl der Überwältigung und die bittere Erkenntnis, dass du deine eigene Zeit für die Erwartungen anderer geopfert hast.
 

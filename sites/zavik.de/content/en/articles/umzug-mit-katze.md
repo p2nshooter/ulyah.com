@@ -2,6 +2,8 @@
 slug: moving-with-a-cat-preparation-moving-day-and-settling-into-the-new
 title: "Moving with a cat: preparation, moving day and settling into the new home"
 description: "How to move your cat with little stress: planning weeks in advance, a safe cat room on the day of the move, the journey, the first few days and freedom after the move."
+image: /img/umzug-mit-katze.webp
+imageAlt: "Moving with a cat: preparation, moving day and settling into the new home"
 ---
 Moving is stressful for people, but it is often a bit of a catastrophe for cats. Within a few days, its entire territory, every smell, every berth and every path, is packed into boxes, strangers carry furniture out, and in the end the cat ends up in an environment that smells of nothing familiar. It's no wonder that many cats react to a move by hiding, losing their appetite, becoming unclean or calling loudly.
 

@@ -7,6 +7,8 @@ bacaan:
   - Umweltbundesamt: Ratgeber Gesund und umweltfreundlich renovieren (PDF) | https://www.umweltbundesamt.de/system/files/medien/479/publikationen/uba_rg_gesund_und_umweltfreundlich_renovieren_bf.pdf
   - Blauer Engel: Lacke und Lasuren | https://www.blauer-engel.de/de/produktwelt/lacke-und-lasuren
   - Umweltbundesamt: Lösemittelarme Lacke | https://www.umweltbundesamt.de/themen/wirtschaft-konsum/produkte/bauprodukte/studien-zur-messung-bewertung-von-schadstoffen/loesemittelarme-lacke
+image: /img/duschvorhang-montieren-anleitung-fur-die-richtige-stange-befestigung.webp
+imageAlt: "Duschvorhang montieren: Anleitung für die richtige Stange, Befestigung und sauberen Look"
 ---
 Ein nasser Badezimmerboden ist nicht nur unschön, sondern auch ein Sicherheitsrisiko: Wenn der Duschvorhang nicht korrekt montiert ist, spritzt das Wasser unkontrolliert nach außen. Das führt zu Pfützen auf den Fliesen, die Schimmelbildung in den Fugen fördern und die Rutschgefahr erhöhen. Oft liegt das Problem nicht am Vorhang selbst, sondern an einer falsch platzierten oder instabilen Halterung, die unter dem Gewicht des nassen Stoffes nachgibt.
 

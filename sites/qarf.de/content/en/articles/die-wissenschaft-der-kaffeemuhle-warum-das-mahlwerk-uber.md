@@ -2,6 +2,8 @@
 slug: the-science-of-the-coffee-grinder-why-the
 title: "The Science of the Coffee Grinder: Why the Burrs Determine Success or Failure"
 description: "Discover why grinder quality matters more for flavor than the beans themselves and how to choose the right technique for your brewing method."
+image: /img/die-wissenschaft-der-kaffeemuhle-warum-das-mahlwerk-uber.webp
+imageAlt: "The Science of the Coffee Grinder: Why the Burrs Determine Success or Failure"
 ---
 Investing in a high-end coffee machine but continuing to use pre-ground coffee from a bag is a classic mistake. The most expensive portafilter machine and the most sophisticated pour-over method cannot rescue the complex aromas of a freshly roasted bean if the grind is incorrect. The grinder is the true heart of your coffee preparation, as it determines how the water interacts with the coffee.
 

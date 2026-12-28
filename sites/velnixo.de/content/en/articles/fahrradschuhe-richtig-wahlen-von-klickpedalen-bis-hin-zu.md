@@ -2,6 +2,8 @@
 slug: choosing-the-right-cycling-shoes-from-clipless-pedals
 title: "Choosing the Right Cycling Shoes: From Clipless Pedals to Rigid Soles"
 description: "Whether for road, MTB, or commuting: This guide shows you how to find the perfect shoes for your pedals while avoiding blisters and discomfort."
+image: /img/fahrradschuhe-richtig-wahlen-von-klickpedalen-bis-hin-zu.webp
+imageAlt: "Choosing the Right Cycling Shoes: From Clipless Pedals to Rigid Soles"
 ---
 Anyone who spends a lot of time in the saddle quickly realizes: the connection between your body and the bicycle is more than just your seating position. Your most important point of contact for power transfer is your feet. Whether you are commuting to work in the morning, planning an extensive bike tour, or riding sportily on asphalt – the choice of footwear directly influences how efficiently you pedal and how fatigued your feet feel after a few kilometers.
 

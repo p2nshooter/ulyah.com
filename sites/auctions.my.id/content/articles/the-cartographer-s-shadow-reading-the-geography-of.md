@@ -3,6 +3,8 @@ title: "The Cartographer’s Shadow: Reading the Geography of Paper Money and Ba
 description: "A deep dive into the technical artistry of banknotes, teaching collectors to identify security features, paper textures, and printing methods for accuracy."
 category: stamps-coins
 date: 2026-12-28
+image: /img/the-cartographer-s-shadow-reading-the-geography-of.webp
+imageAlt: "The Cartographer’s Shadow: Reading the Geography of Paper Money and Banknotes"
 ---
 To the casual observer, a banknote is merely a medium of exchange, a slip of paper representing a specific, unchangeable value. Yet, for the collector and the historian, a note is a sophisticated marvel of engineering, a battleground where artistry meets the relentless pursuit of security. To hold a rare specimen is to hold a document designed to be both beautiful and impossible to mimic, a paradox that requires a specialized set of senses to truly appreciate.
 

@@ -7,6 +7,8 @@ bacaan:
   - Real Federación Española de Atletismo (RFEA) | https://www.rfea.es/
   - Sociedad Española de Medicina del Deporte (SEMED) | https://www.femede.es/
   - Organización Mundial de la Salud: actividad física | https://www.who.int/
+image: /img/entrenamiento-de-fuerza-para-corredores-por-que-no.webp
+imageAlt: "Entrenamiento de fuerza para corredores: por qué no basta con solo correr"
 ---
 Muchos corredores ven el entrenamiento de fuerza como un mal necesario o, peor aún, como un obstáculo que les alejará de sus objetivos de ritmo. Existe la creencia arraigada de que pasar tiempo en el gimnasio es una pérdida de energía que debería dedicarse exclusivamente a sumar kilómetros. Sin embargo, esta visión ignora una realidad fisiológica fundamental: el cuerpo humano es una estructura mecánica que necesita soporte para moverse con eficiencia.
 

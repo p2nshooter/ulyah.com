@@ -3,6 +3,8 @@ title: "El arte de la gestión del sueño: cómo descansar bien en viajes largos
 description: "Guía para optimizar el descanso en viajes por Latinoamérica: desde dormir en buses y trenes hasta combatir el insomnio por la altitud o el calor tropical."
 category: planificacion-y-presupuesto
 date: 2026-12-27
+image: /img/el-arte-de-la-gestion-del-sueno-como.webp
+imageAlt: "El arte de la gestión del sueño: cómo descansar bien en viajes largos y climas extremos"
 ---
 Viajar por América Latina suele implicar una paradoja: queremos devorar cada paisaje, cada mercado y cada ruta, pero el cuerpo tiene sus propios ritmos. Un viaje que empieza con la energía de un explorador puede terminar rápidamente en una sucesión de frustraciones si no gestionamos el recurso más valioso de cualquier viajero: el descanso. No se trata solo de no tener ojeras, sino de mantener la lucidez necesaria para no perder un tren, para entender la historia que nos cuenta un guía o para no perder la paciencia en una fila interminable bajo el sol.
 

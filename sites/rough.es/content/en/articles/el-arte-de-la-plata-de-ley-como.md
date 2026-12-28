@@ -2,6 +2,8 @@
 slug: the-art-of-sterling-silver-how-to-identify
 title: "The Art of Sterling Silver: How to Identify, Care for, and Distinguish Real Quality"
 description: "A practical guide to understanding 925 sterling silver, learning to recognize authentic pieces, avoiding imitations, and keeping your items shining forever."
+image: /img/el-arte-de-la-plata-de-ley-como.webp
+imageAlt: "The Art of Sterling Silver: How to Identify, Care for, and Distinguish Real Quality"
 ---
 For a long time, silver has been the metal of choice for those seeking a balance between understated elegance and durability. It is not a material that goes out of style, but it is also not a metal free from complications. Unlike gold, which maintains a more stable shine, silver has a personality of its own: it reacts to its environment, changes tone, and requires a basic level of knowledge so that its value isn't lost in a drawer.
 

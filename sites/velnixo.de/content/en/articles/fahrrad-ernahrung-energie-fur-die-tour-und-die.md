@@ -2,6 +2,8 @@
 slug: cycling-nutrition-energy-for-the-ride-and-proper
 title: "Cycling Nutrition: Energy for the Ride and Proper Daily Fueling"
 description: "Learn how to boost endurance with the right nutrition, avoid cravings, and find the perfect fueling strategy for both short commutes and long-distance tours."
+image: /img/fahrrad-ernahrung-energie-fur-die-tour-und-die.webp
+imageAlt: "Cycling Nutrition: Energy for the Ride and Proper Daily Fueling"
 ---
 Anyone who spends a lot of time in the saddle quickly realizes: performance doesn't just depend on leg strength or fitness, but significantly on what is in your tank. Whether you are commuting relaxed to work or planning a demanding day tour – your body requires a constant supply of fuel to efficiently power the muscles. An unsuitable diet doesn't just lead to premature fatigue, but can ruin the entire ride.
 

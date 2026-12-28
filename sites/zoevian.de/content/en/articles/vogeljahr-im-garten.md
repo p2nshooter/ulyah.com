@@ -2,6 +2,8 @@
 slug: the-year-of-birds-in-the-garden-what-happens-from-january-to-december
 title: "The year of birds in the garden: What happens from January to December and what you can do"
 description: "A monthly calendar for bird lovers: when migratory birds come and go, when they breed, when you can clean nest boxes, feed them and trim hedges."
+image: /img/vogeljahr-im-garten.webp
+imageAlt: "The year of birds in the garden: What happens from January to December and what you can do"
 ---
 A garden is not a fixed place for birds, but a calendar. In January, titmice, sparrows and winter visitors from the north share the feeding area. In April the first song of blackcaps can be heard from the hedge, in May the swifts squawk above the roofs, and in September the swallows gather on the pipes. If you know when something is happening, you will observe more carefully and help the birds exactly when they need it.
 

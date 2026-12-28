@@ -3,6 +3,8 @@ title: "Die Kunst des strukturierten Lernens: Wie Lara das Prinzip der Feynman-M
 description: "Erfahre, wie Lara durch das Erklären von komplexen Themen lernt, echte Wissenslücken zu schließen und Konzepte endlich tiefgreifend zu verstehen."
 category: vokabeln-und-lernmethoden
 date: 2026-12-27
+image: /img/die-kunst-des-strukturierten-lernens-wie-lara-das.webp
+imageAlt: "Die Kunst des strukturierten Lernens: Wie Lara das Prinzip der Feynman-Methode für sich entdeckte"
 ---
 Das Biologiebuch lag schwer auf Laras Schreibtisch, die Seiten waren bereits von gelben Textmarkern gezeichnet. Sie hatte die letzten zwei Stunden damit verbracht, die Prozesse der Zellatmung zu studieren, jedes Fachwort markiert und jede Grafik aufmerksam betrachtet. Eigentlich fühlte es sich nach produktiver Arbeit an. Der Text war logisch aufgebaut, die Sätze ergaben Sinn, und beim Lesen schien alles vollkommen klar zu sein.
 

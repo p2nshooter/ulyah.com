@@ -2,6 +2,8 @@
 slug: installing-a-shower-curtain-guide-to-the-right
 title: "Installing a Shower Curtain: Guide to the Right Rod, Fixings, and a Clean Look"
 description: "Learn how to mount a shower rod securely, which brackets are ideal for tiles and walls, and how to perfectly present your curtain for a clean look."
+image: /img/duschvorhang-montieren-anleitung-fur-die-richtige-stange-befestigung.webp
+imageAlt: "Installing a Shower Curtain: Guide to the Right Rod, Fixings, and a Clean Look"
 ---
 A wet bathroom floor is not just unsightly, but also a safety hazard: if the shower curtain is not installed correctly, water splashes uncontrollably outward. This leads to puddles on the tiles, which promote mold growth in the grout and increase the risk of slipping. Often, the problem lies not with the curtain itself, but with a misplaced or unstable bracket that gives way under the weight of the wet fabric.
 

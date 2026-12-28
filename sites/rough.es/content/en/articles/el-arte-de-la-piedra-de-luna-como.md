@@ -2,6 +2,8 @@
 slug: the-art-of-moonstone-how-to-identify-adularescence
 title: "The Art of Moonstone: How to Identify Adularescence and Choose Pieces with Character"
 description: "A practical guide to recognizing genuine moonstone, understanding its optical phenomenon, and avoiding glass or synthetic imitations in fine jewelry."
+image: /img/el-arte-de-la-piedra-de-luna-como.webp
+imageAlt: "The Art of Moonstone: How to Identify Adularescence and Choose Pieces with Character"
 ---
 For a long time, moonstone has been relegated to the realm of the purely decorative or the esoteric, losing the opportunity to be appreciated for its mineralogical complexity. However, for those seeking pieces with an identity of their own, this feldspar offers something few minerals achieve: a play of light that seems to move independently of the object containing it. It is not a superficial shimmer, but rather an internal dance that transforms a stone of simple appearance into an element with an almost hypnotic depth.
 

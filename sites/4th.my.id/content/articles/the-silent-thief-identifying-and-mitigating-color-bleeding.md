@@ -3,6 +3,8 @@ title: "The Silent Thief: Identifying and Mitigating Color Bleeding in Hand-Dyed
 description: "Learn to manage the delicate stability of natural dyes in batik and ikat, preventing permanent color migration during cleaning and long-term storage."
 category: caring-for-cloth
 date: 2026-12-27
+image: /img/the-silent-thief-identifying-and-mitigating-color-bleeding.webp
+imageAlt: "The Silent Thief: Identifying and Mitigating Color Bleeding in Hand-Dyed Textiles"
 ---
 To the collector, the vibrancy of a hand-dyed ikat or a deep indigo batik is its most captivating attribute. Yet, this intensity is often a sign of a living, breathing chemical state. Unlike the standardized, inert stability of mass-produced synthetic fabrics, natural dyes exist in a state of delicate equilibrium with their host fibers. They are not merely coatings applied to a surface; they are integral, yet often precarious, components of the textile's very structure.
 

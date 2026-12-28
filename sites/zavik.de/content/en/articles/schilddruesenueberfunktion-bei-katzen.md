@@ -2,6 +2,8 @@
 slug: hyperthyroidism-in-cats-signs-diagnosis-and-treatment
 title: "Hyperthyroidism in Cats: Signs, Diagnosis and Treatment"
 description: "Cravings and still thin: how hyperthyroidism manifests itself in older cats, how it is diagnosed and what treatments are available, from tablets to radioiodine."
+image: /img/schilddruesenueberfunktion-bei-katzen.webp
+imageAlt: "Hyperthyroidism in Cats: Signs, Diagnosis and Treatment"
 ---
 The cat is fourteen years old, eats more than ever before, constantly begs for food and is still getting thinner. She is restless, calls at night, drinks more than before, and her fur looks shaggy. Many owners are initially happy about their old cat's good appetite and don't think of anything bad. But it is precisely this combination that is a classic picture of hyperthyroidism, the most common hormonal disorder in older cats.
 

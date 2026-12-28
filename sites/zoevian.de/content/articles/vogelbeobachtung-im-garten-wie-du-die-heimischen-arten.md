@@ -3,6 +3,8 @@ title: "Vogelbeobachtung im Garten: Wie du die heimischen Arten richtig beobacht
 description: "Lerne, wie du durch die richtige Vorbereitung, Geduld und das richtige Equipment die faszinierende Welt der Gartenvögel ganz nah und ungestört erleben kannst."
 category: beobachten-und-fotografieren
 date: 2026-12-28
+image: /img/vogelbeobachtung-im-garten-wie-du-die-heimischen-arten.webp
+imageAlt: "Vogelbeobachtung im Garten: Wie du die heimischen Arten richtig beobachtest und verstehst"
 ---
 Ein Garten ist weit mehr als nur eine Grünfläche zwischen Haus und Zaun; er ist ein lebendiges, pulsierendes Theaterstück, das sich jeden Tag aufs Neue abspielt. Wenn die ersten Sonnenstrahlen die Blätter erwärmen, erwacht eine Welt voller kleiner Dramen, Balzrituale und geschäftiger Nahrungssuche. Doch wer nur flüchtig aus dem Fenster blickt, verpasst die faszinierenden Details, die das Leben der Vögel erst wirklich greifbar machen.
 

@@ -2,6 +2,8 @@
 slug: the-art-of-structured-knowledge-building-how-lena
 title: "The Art of Structured Knowledge Building: How Lena Learned to Organize Complex Relationships into Hierarchies"
 description: "Learn how to finally understand complex technical topics by creating knowledge hierarchies and logical structures, instead of merely memorizing isolated facts."
+image: /img/die-kunst-des-strukturierten-wissensaufbaus-wie-lena-lernte.webp
+imageAlt: "The Art of Structured Knowledge Building: How Lena Learned to Organize Complex Relationships into Hierarchies"
 ---
 The anatomy books on Lena's desk were piling up like small mountain ranges. Before her lay hundreds of sketches, Latin technical terms, and complex functional descriptions that she had been painstakingly memorizing for weeks. In the lecture, everything seemed logical, but as soon as she sat alone with her materials, the knowledge felt like a loose puzzle where the pieces simply didn't fit together. She knew the names of the bones and the functions of the muscles, but the big picture remained hidden from her.
 

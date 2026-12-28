@@ -3,6 +3,8 @@ title: "La lógica de las ventanas: dimensiones, ubicación y vidrios según tu 
 description: "No basta con abrir un hueco en el muro. Aprende a elegir el tamaño, la posición y el tipo de vidrio para ganar luz sin convertir tu casa en un horno."
 category: arquitectura-y-casas
 date: 2026-12-26
+image: /img/la-logica-de-las-ventanas-dimensiones-ubicacion-y.webp
+imageAlt: "La lógica de las ventanas: dimensiones, ubicación y vidrios según tu clima"
 ---
 Solemos pensar en las ventanas como simples marcos para enmarcar un paisaje o como la vía necesaria para que entre el aire. Sin embargo, en la arquitectura de nuestra región, una ventana es mucho más que un elemento estético o un accesorio de ventilación. Es, técnicamente, el punto de mayor vulnerabilidad de la envolvente de una casa. Por muy gruesos que sean tus muros de ladrillo o adobe, el calor y el frío siempre buscarán el camino de menor resistencia, y ese camino suele ser el cristal.
 

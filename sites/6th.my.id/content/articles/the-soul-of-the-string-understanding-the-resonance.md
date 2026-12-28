@@ -3,6 +3,8 @@ title: "The Soul of the String: Understanding the Resonance and Technique of the
 description: "A comprehensive guide to the Dayak sape', exploring its unique construction, the physics of its plucked sound, and practical tips for beginning players."
 category: indonesian-instruments
 date: 2026-12-27
+image: /img/the-soul-of-the-string-understanding-the-resonance.webp
+imageAlt: "The Soul of the String: Understanding the Resonance and Technique of the Sape'"
 ---
 To the casual observer, the sape' appears as a striking piece of craftsmanship, a long-necked lute carved from a single block of wood and adorned with intricate, swirling motifs. It is easy to fall into the trap of viewing it merely as an exotic relic of the rainforest, a decorative object meant to evoke a sense of distant mystery. However, to treat the sape' as a mere curiosity is to miss the heartbeat of the instrument. It is not just a tool for melody; it is a vessel for the collective memory of the Dayak people of Borneo.
 

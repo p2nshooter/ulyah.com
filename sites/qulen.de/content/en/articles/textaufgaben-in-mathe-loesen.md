@@ -2,6 +2,8 @@
 slug: solving-word-problems-in-math-how-sara-learned-to-turn-sentences-into
 title: "Solving word problems in math: How Sara learned to turn sentences into calculations"
 description: Sara can do math, but as soon as a task comes as a text, she is faced with a puzzle. What are the five steps you can use to crack word problems, use sketches and check your results.
+image: /img/textaufgaben-in-mathe-loesen.webp
+imageAlt: "Solving word problems in math: How Sara learned to turn sentences into calculations"
 ---
 "A swimming pool is filled with two pumps. The first pump alone would take six hours, the second alone four hours..." Sara didn't read any further. She read the beginning again, then again. The words made sense individually, but together they formed a wall. On the page in front of it were twenty equations, all of which she had solved correctly. But there was no equation here. Just words. Sara closed the book and said out loud to no one, “Why can’t they just write this down normally?”
 

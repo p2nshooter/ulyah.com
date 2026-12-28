@@ -2,6 +2,8 @@
 slug: strength-training-to-prevent-injuries-why-it-s
 title: "Strength Training to Prevent Injuries: Why It’s Not Just About Building Muscle"
 description: "Discover how strength training acts as a protective shield for your joints and tendons, reducing the risk of injuries during sports and physical activity."
+image: /img/entrenamiento-de-fuerza-para-evitar-lesiones-por-que.webp
+imageAlt: "Strength Training to Prevent Injuries: Why It’s Not Just About Building Muscle"
 ---
 There is a widespread misconception in the world of amateur sports: the belief that weightlifting is an activity exclusive to those looking to transform their physique or gain muscle mass. For the runner who just wants to rack up kilometers, the padel player looking to improve mobility, or the footballer trying to maintain intensity, the gym is often perceived as a necessary evil or, quite simply, as something unrelated to their goals.
 

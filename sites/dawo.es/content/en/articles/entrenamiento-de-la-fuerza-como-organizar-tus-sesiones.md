@@ -2,6 +2,8 @@
 slug: strength-training-how-to-organize-your-sessions-to
 title: "Strength Training: How to Organize Your Sessions to Avoid Wasting Time"
 description: "Learn how to structure your strength workouts logically and efficiently, optimizing exercise order to achieve real results."
+image: /img/entrenamiento-de-la-fuerza-como-organizar-tus-sesiones.webp
+imageAlt: "Strength Training: How to Organize Your Sessions to Avoid Wasting Time"
 ---
 Many amateur athletes make the mistake of viewing gym sessions as a necessary chore or, at best, as a supplement to improve aesthetics. They walk into the room, pick a couple of machines at random, and leave with the feeling of having worked out, even though the session lacks any real structure. However, the lack of a logical plan usually leads to two problems: either time is wasted on exercises that provide no real benefit, or you reach the end of the routine with a level of fatigue that prevents you from working on the movements that truly matter.
 

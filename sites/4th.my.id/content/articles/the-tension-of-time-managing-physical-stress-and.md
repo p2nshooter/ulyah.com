@@ -3,6 +3,8 @@ title: "The Tension of Time: Managing Physical Stress and Structural Fatigue in 
 description: "Learn how to identify and mitigate the physical stressors, from improper hanging to uneven weight distribution, that cause permanent damage to heirloom cloth."
 category: caring-for-cloth
 date: 2026-12-27
+image: /img/the-tension-of-time-managing-physical-stress-and.webp
+imageAlt: "The Tension of Time: Managing Physical Stress and Structural Fatigue in Handwoven Textiles"
 ---
 To the dedicated steward, a textile is more than a visual masterpiece; it is a complex mechanical structure held together by the tension of interlaced fibers. While we often focus on the vibrancy of dyes or the precision of a motif, the physical integrity of the cloth is subject to a constant, silent struggle against the forces of nature. A piece of ikat or songket is not a solid sheet, but a web of individual threads that must support their own weight and the weight of the history they carry.
 

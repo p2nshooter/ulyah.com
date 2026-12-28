@@ -3,6 +3,8 @@ title: "Die Kunst des strukturierten Wissensaufbaus: Wie Lena lernte, komplexe Z
 description: "Lerne, wie du durch das Erstellen von Wissenshierarchien und logischen Strukturen komplexe Fachthemen endlich verstehst, statt nur Fakten auswendig zu lernen."
 category: vokabeln-und-lernmethoden
 date: 2026-12-27
+image: /img/die-kunst-des-strukturierten-wissensaufbaus-wie-lena-lernte.webp
+imageAlt: "Die Kunst des strukturierten Wissensaufbaus: Wie Lena lernte, komplexe Zusammenhänge in Hierarchien zu ordnen"
 ---
 Die Anatomie-Bücher auf Lenas Schreibtisch türmten sich wie kleine Gebirge auf. Vor ihr lagen hunderte von Skizzen, lateinischen Fachbegriffen und komplexen Funktionsbeschreibungen, die sie seit Wochen mühsam auswendig lernte. In der Vorlesung schien alles noch logisch, doch sobald sie allein vor ihren Unterlagen saß, fühlte sich das Wissen wie ein loses Puzzle an, bei dem die Teile nicht zusammenpassten. Sie kannte die Namen der Knochen und die Funktionen der Muskeln, aber das große Ganze blieb ihr verborgen.
 

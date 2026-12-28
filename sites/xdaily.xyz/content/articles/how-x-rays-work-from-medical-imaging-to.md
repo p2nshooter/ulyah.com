@@ -3,6 +3,8 @@ title: "How X-Rays Work: From Medical Imaging to Seeing Through the Invisible"
 description: "Discover the physics of high-energy radiation, how X-rays penetrate the body, and the science behind how doctors turn shadows into detailed medical images."
 category: how-things-work
 date: 2026-12-28
+image: /img/how-x-rays-work-from-medical-imaging-to.webp
+imageAlt: "How X-Rays Work: From Medical Imaging to Seeing Through the Invisible"
 ---
 When you step into a doctor's office and feel the cold sensation of an imaging machine, you are interacting with a form of energy that defies the limits of human sight. We are accustomed to a world defined by visible light—the colors of a sunset or the glow of a smartphone—but this narrow band of the spectrum is only a tiny fraction of what is actually happening around us. Beyond what our eyes can perceive lies a realm of much more energetic waves that can slice through the very fabric of our bodies.
 

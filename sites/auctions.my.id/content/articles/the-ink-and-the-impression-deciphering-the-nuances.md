@@ -3,6 +3,8 @@ title: "The Ink and the Impression: Deciphering the Nuances of Antique Printmaki
 description: "Learn to distinguish between original period prints, later reproductions, and modern facsimiles by examining paper texture, ink depth, and plate marks."
 category: judging-authenticity
 date: 2026-12-28
+image: /img/the-ink-and-the-impression-deciphering-the-nuances.webp
+imageAlt: "The Ink and the Impression: Deciphering the Nuances of Antique Printmaking and Lithography"
 ---
 Appreciating a fine print requires more than a mere admiration for the image depicted; it demands a physical engagement with the medium itself. While the subject matter captures the eye, the true character of an antique print resides in the marriage of ink, pressure, and substrate. To the untrained observer, a high-quality reproduction may appear indistinguishable from an original etching or lithograph, yet the distinction is written in the very topography of the page. A print is not merely a picture, but a mechanical event that leaves a permanent, tactile record of its creation.
 

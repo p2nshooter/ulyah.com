@@ -2,6 +2,8 @@
 slug: first-aid-for-cats-emergency-kit-vital-signs-and-what-to-do-in-an
 title: "First aid for cats: emergency kit, vital signs and what to do in an emergency"
 description: What should be in the emergency kit for cats, how to check pulse, breathing and temperature and how to react correctly to wounds, heat, poisoning, falls or seizures.
+image: /img/erste-hilfe-bei-katzen.webp
+imageAlt: "First aid for cats: emergency kit, vital signs and what to do in an emergency"
 ---
 A fall from a balcony, a bleeding paw, a nibbled bouquet of lilies or a seizure in the middle of the night: emergencies for cats usually come without warning. In these moments, the first few minutes often decide how well a cat will survive the situation. If you are prepared, know a few steps and know when to go to the veterinary clinic immediately, you will act calmer and more effectively.
 

@@ -2,6 +2,8 @@
 slug: the-language-of-settings-how-jewelry-architecture-protects
 title: "The language of settings: how jewelry architecture protects and enhances your gem"
 description: "Discover how the choice of setting influences the security, light, and aesthetics of your gemstones to ensure your jewelry lasts a lifetime."
+image: /img/el-lenguaje-de-los-engastes-como-la-arquitectura.webp
+imageAlt: "The language of settings: how jewelry architecture protects and enhances your gem"
 ---
 When we choose a gemstone, we tend to focus all our attention on its colour, its purity, or its cut. However, a gem on its own is merely a fragment of nature; to become a piece of jewellery, it needs a structure to hold it, protect it, and, above all, allow it to communicate with light. Setting is that invisible bridge between raw matter and the finished piece of jewellery.
 

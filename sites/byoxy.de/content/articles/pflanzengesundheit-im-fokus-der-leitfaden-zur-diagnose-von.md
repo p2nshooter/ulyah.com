@@ -7,6 +7,8 @@ bacaan:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
+image: /img/pflanzengesundheit-im-fokus-der-leitfaden-zur-diagnose-von.webp
+imageAlt: "Pflanzengesundheit im Fokus: Der Leitfaden zur Diagnose von Mangelerscheinungen"
 ---
 Wenn deine Zimmerpflanze plötzlich ihre Farbe verändert oder Blätter verliert, ist das kein bloßes Ärgernis, sondern ein Hilferuf. Pflanzen können nicht weglaufen oder laut um Hilfe bitten; sie kommunizieren stattdessen über ihre Blätter. Die Farbe, die Textur und die Form des Laubes sind die einzigen Werkzeuge, die sie besitzen, um dir mitzuteilen, ob die Umgebung stimmt oder ob im Inneren etwas fehlt.
 

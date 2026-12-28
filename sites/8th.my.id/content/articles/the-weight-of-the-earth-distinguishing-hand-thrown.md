@@ -3,6 +3,8 @@ title: "The Weight of the Earth: Distinguishing Hand-Thrown Pottery from Slip-Ca
 description: "Learn to identify the subtle structural signatures of hand-thrown Indonesian ceramics versus mass-produced slip-cast versions to support true artisan makers."
 category: ceramics-earthenware
 date: 2026-12-27
+image: /img/the-weight-of-the-earth-distinguishing-hand-thrown.webp
+imageAlt: "The Weight of the Earth: Distinguishing Hand-Thrown Pottery from Slip-Cast Reproductions"
 ---
 To the casual observer, a ceramic bowl may simply appear as a vessel of shaped clay. However, the distinction between a piece born from the potter’s wheel and one birthed from a plaster mold is fundamental to its soul and its value. While both may share the same glaze or silhouette, they represent two entirely different philosophies of creation: one is an act of kinetic sculpture, the other an act of precision casting. Distinguishing between them requires moving beyond the visual surface to understand the physical forces that shaped the material.
 

@@ -2,6 +2,8 @@
 slug: using-rainwater-sustainable-water-storage-and-irrigation-in
 title: "Using Rainwater: Sustainable Water Storage and Irrigation in the Organic Garden"
 description: "Learn how to efficiently collect rainwater, create storage basins, and optimally supply your plants using organic methods without wasting valuable resources."
+image: /img/regenwasser-nutzen-nachhaltige-wasserspeicherung-und-bewasserung-im-bio.webp
+imageAlt: "Using Rainwater: Sustainable Water Storage and Irrigation in the Organic Garden"
 ---
 A dry summer can bring even the hardiest plants to their knees. Those who rely solely on tap water during hot months miss a crucial opportunity for a healthy garden ecosystem. In an organic garden, water is much more than just a thirst quencher; it is a transport medium for nutrients and a decisive factor for soil biology. Therefore, smart water management does not begin with watering, but with collecting and storing.
 

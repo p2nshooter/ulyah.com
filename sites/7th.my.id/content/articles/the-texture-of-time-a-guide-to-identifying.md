@@ -3,6 +3,8 @@ title: "The Texture of Time: A Guide to Identifying and Handling Paper Degradati
 description: "Learn to recognize the subtle signs of acid decay, foxing, and brittleness in old paper to implement effective preservation strategies for your collection."
 category: book-care
 date: 2026-12-26
+image: /img/the-texture-of-time-a-guide-to-identifying.webp
+imageAlt: "The Texture of Time: A Guide to Identifying and Handling Paper Degradation in Tropical Archives"
 ---
 To the untrained eye, an aging book is often seen through a lens of romantic decay—the yellowed pages and weathered edges suggesting a dignified passage of time. Yet, for those tasked with the stewardship of our archipelago’s written heritage, these visual cues are not merely aesthetic; they are urgent diagnostic signals. In the humid, equatorial climates of Indonesia, the transition from a living document to a crumbling relic can happen with startling speed. Understanding the physical language of deterioration is the first step in preventing an irreversible loss of history.
 

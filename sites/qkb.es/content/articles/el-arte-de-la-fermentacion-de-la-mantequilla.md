@@ -3,6 +3,8 @@ title: "El arte de la fermentación de la mantequilla: sabor profundo y cultivos
 description: "Descubre cómo transformar la nata en una mantequilla artesana con aroma complejo mediante el uso de cultivos iniciadores y fermentación controlada."
 category: tecnica
 date: 2026-12-27
+image: /img/el-arte-de-la-fermentacion-de-la-mantequilla.webp
+imageAlt: "El arte de la fermentación de la mantequilla: sabor profundo y cultivos caseros"
 ---
 Quien ha probado una mantequilla de calidad en una buena panadería artesana sabe que no se trata solo de grasa, sino de una experiencia sensorial completa. Ese aroma que recuerda al campo, a la leche fresca y a una sutil acidez, no es fruto del azar, sino de un proceso biológico vivo. La mayoría de las mantequillas que encontramos en el supermercado han sido elaboradas mediante procesos mecánicos acelerados que buscan la eficiencia, pero que sacrifican la profundidad del sabor en favor de la uniformidad y la rapidez.
 

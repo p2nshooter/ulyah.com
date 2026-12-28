@@ -2,6 +2,8 @@
 slug: plant-protection-in-spring-preparation-and-protection-against
 title: "Plant Protection in Spring: Preparation and Protection Against Spring Frost and Pests"
 description: "Optimally prepare your plants for the growing season: tips on frost protection, spring pruning, and early pest prevention for balconies and indoors."
+image: /img/pflanzenschutz-im-fruhjahr-vorbereitung-und-schutz-gegen-fruhjahrsfrost.webp
+imageAlt: "Plant Protection in Spring: Preparation and Protection Against Spring Frost and Pests"
 ---
 As the days grow longer and the sun casts its first warming rays onto the balcony or windowsill, life awakens within our plants. Following the winter dormancy period, a rapid process begins: the flow of sap in the stems increases, buds swell, and the first green tips break through the soil. This biological awakening is a moment full of energy, but also full of risks.
 

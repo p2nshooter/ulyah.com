@@ -2,6 +2,8 @@
 slug: cats-and-interior-design-how-to-avoid-household
 title: "Cats and Interior Design: How to Avoid Household Hazards"
 description: "Your home is an adventure playground for cats, but often hides secret dangers. Learn how to make your apartment safe while keeping it attractive for your pets."
+image: /img/katzen-und-wohnungseinrichtung-so-vermeidest-du-gefahrenfallen-im.webp
+imageAlt: "Cats and Interior Design: How to Avoid Household Hazards"
 ---
 Our apartment is a safe haven for our cats, a place of security and play. Yet, what appears cozy and orderly to us can often be an unpredictable obstacle course for the curious explorers living under the same roof. Cats explore their surroundings with all their senses: they sniff every corner, climb every elevation, and examine even the smallest details with their paws or mouths. In the process, humans can easily overlook dangers that can become life-threatening to a cat's sensitive anatomy and investigative drive.
 

@@ -3,6 +3,8 @@ title: "The Science of Aromatics: How to Sauté, Bloom, and Layer Flavors"
 description: "Master the art of building deep, complex flavor by understanding how to properly sauté aromatics, bloom spices, and layer ingredients throughout the cooking process."
 category: kitchen-basics
 date: 2026-12-27
+image: /img/the-science-of-aromatics-how-to-saute-bloom.webp
+imageAlt: "The Science of Aromatics: How to Sauté, Bloom, and Layer Flavors"
 ---
 Aromatics are the invisible architecture of a great meal. While salt enhances what is already there and herbs provide bright, high notes, aromatics provide the structural depth that makes a dish feel complete. When you smell the unmistakable scent of onions and garlic hitting a warm pan, you aren't just smelling ingredients; you are witnessing the beginning of a flavor transformation. These vegetables act as a fragrant foundation, weaving through the entire dish to create a cohesive profile rather than a collection of separate tastes.
 

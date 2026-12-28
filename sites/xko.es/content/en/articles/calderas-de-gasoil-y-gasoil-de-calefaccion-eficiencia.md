@@ -2,6 +2,8 @@
 slug: diesel-and-heating-oil-boilers-efficiency-costs-and
 title: "Diesel and heating oil boilers: efficiency, costs, and alternatives"
 description: "Find out if keeping a diesel boiler is still worth it, how much maintenance costs, and how to make an efficient transition to gas or aerothermal systems."
+image: /img/calderas-de-gasoil-y-gasoil-de-calefaccion-eficiencia.webp
+imageAlt: "Diesel and heating oil boilers: efficiency, costs, and alternatives"
 ---
 For decades, heating oil has been the thermal lifeline for thousands of homes in Spain. Its presence is especially notable in single-family homes in rural areas or in old buildings where the natural gas network does not reach and electricity is insufficient to meet the most demanding heating demands. For many homeowners, this system represented autonomy and the guarantee of warmth during the harshest winters.
 

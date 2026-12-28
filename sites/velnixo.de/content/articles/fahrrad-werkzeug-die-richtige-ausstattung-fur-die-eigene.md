@@ -7,6 +7,8 @@ bacaan:
   - Allgemeiner Deutscher Fahrrad-Club (ADFC) | https://www.adfc.de/
   - Stiftung Warentest | https://www.test.de/
   - Umweltbundesamt | https://www.umweltbundesamt.de/
+image: /img/fahrrad-werkzeug-die-richtige-ausstattung-fur-die-eigene.webp
+imageAlt: "Fahrrad-Werkzeug: Die richtige Ausstattung für die eigene Werkstatt"
 ---
 Wer sein Fahrrad selbst warten möchte, muss nicht sofort einen vollwertigen Maschinenraum im Keller einrichten. Oft reichen schon wenige gezielte Anschaffungen, um die Kontrolle über die Technik zu übernehmen. Eine eigene kleine Werkstatt zu Hause bedeutet vor allem eines: Du entscheidest, wann dein Rad bereit für die nächste Tour ist, statt auf einen freien Termin beim Mechaniker zu warten.
 

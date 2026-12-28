@@ -2,6 +2,8 @@
 slug: edible-flowers-how-to-integrate-flowering-plants-as
 title: "Edible Flowers: How to Integrate Flowering Plants as a Delight and Helper in Your Vegetable Bed"
 description: "Discover how to use edible flowers like nasturtium, borage, and marigold as decorative additions and valuable magnets for beneficial insects in your organic garden."
+image: /img/essbare-bluten-so-integrierst-du-blutenpflanzen-als-genuss.webp
+imageAlt: "Edible Flowers: How to Integrate Flowering Plants as a Delight and Helper in Your Vegetable Bed"
 ---
 A colorful vegetable patch shouldn't just be functional; it should also delight the senses. We often view plants purely through the lens of their yield—the carrot for the eyes, the tomato for the taste. However, those who strategically integrate edible flowers into their planning create a symbiosis that goes far beyond mere aesthetics. It is the art of uniting culinary enjoyment and ecological necessity within a small space.
 

@@ -3,6 +3,8 @@ title: "The Art of the Curated Morning Routine: Creating Rituals for Calm and En
 description: "Discover how to design a purposeful morning that supports your changing needs, moving away from rushed checklists toward meaningful, restorative rituals."
 category: purpose-and-connection
 date: 2026-12-28
+image: /img/the-art-of-the-curated-morning-routine-creating.webp
+imageAlt: "The Art of the Curated Morning Routine: Creating Rituals for Calm and Energy"
 ---
 We often treat our mornings as a race to be won, a frantic dash to clear our inboxes or tackle the most pressing chores before the rest of the world demands our attention. We measure success by how much we have accomplished by ten o'clock, often leaving us feeling breathless and behind before the day has truly begun. This approach views the morning as a hurdle to overcome rather than a foundation to build upon.
 

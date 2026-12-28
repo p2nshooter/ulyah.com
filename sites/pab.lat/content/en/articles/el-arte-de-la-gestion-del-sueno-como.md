@@ -2,6 +2,8 @@
 slug: the-art-of-sleep-management-how-to-rest
 title: "The Art of Sleep Management: How to Rest Well During Long Trips and in Extreme Climates"
 description: "A guide to optimizing rest while traveling through Latin America: from sleeping on buses and trains to combating insomnia caused by altitude or tropical heat."
+image: /img/el-arte-de-la-gestion-del-sueno-como.webp
+imageAlt: "The Art of Sleep Management: How to Rest Well During Long Trips and in Extreme Climates"
 ---
 Traveling through Latin America often involves a paradox: we want to devour every landscape, every market, and every route, but the body has its own rhythms. A trip that begins with the energy of an explorer can quickly end in a succession of frustrations if we do not manage a traveler's most valuable resource: rest. It is not just about avoiding dark circles under your eyes; it is about maintaining the lucidity necessary to not miss a train, to understand the history a guide is telling us, or to avoid losing our patience in an endless queue under the sun.
 

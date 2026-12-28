@@ -3,6 +3,8 @@ title: "The Philatelic Microscope: Detecting Paper Integrity and Perforation Acc
 description: "A technical guide for stamp collectors on identifying structural flaws, paper degradation, and fraudulent perforations that compromise philatelic value."
 category: stamps-coins
 date: 2026-12-27
+image: /img/the-philatelic-microscope-detecting-paper-integrity-and-perforation.webp
+imageAlt: "The Philatelic Microscope: Detecting Paper Integrity and Perforation Accuracy"
 ---
 The allure of a rare stamp often lies in the vibrancy of its engraving or the precision of its lithography, yet focusing solely on the printed design is a common trap for the novice collector. While the ink provides the visual identity, the paper serves as the physical foundation, carrying its own silent history of manufacture, storage, and decay. To the trained eye, a stamp is not merely a piece of decorated paper; it is a complex composite of organic fibers and chemical stabilizers that react to the world around them.
 
