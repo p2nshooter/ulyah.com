@@ -6,7 +6,7 @@ name: Mesin artikel Kaggle (gemma4:26b, GPU + CPU)
 on:
   workflow_dispatch:
     inputs:
-      perangkat: { description: "gpu atau cpu", default: gpu }
+      perangkat: { description: "gpu atau cpu", default: cpu }
       menit: { description: "menit kerja notebook (maks. 290); kosong = otomatis", default: "" }
       pecahan: { description: "paksa bagian situs, mis. 1/2 (kosong = otomatis)", default: "" }
       situs: { description: "batasi ke situs (koma), kosong = semua", default: "" }
@@ -82,7 +82,7 @@ jobs:
           cpu=""; [ "$PERANGKAT" = cpu ] && cpu=--cpu
           kode=0
           python3 sites/_engine/kaggle/dorong.py /tmp/artikel.py out --nama "mesin-artikel-$PERANGKAT-${PECAHAN%%/*}" $cpu --tunggu-slot-menit 20 --batas-menit $((MENIT + 30)) --ekor 80 || kode=$?
-          if [ "$kode" = 2 ]; then echo "::notice::kuota GPU Kaggle minggu ini habis — jalur CPU tetap jalan"; exit 0; fi
+          if [ "$kode" = 2 ]; then echo "::notice::GPU Kaggle tidak tersedia hari ini — jalur CPU tetap jalan"; exit 0; fi
           [ -f out/hasil.tar.gz ] || exit "$kode"
       - name: Terapkan, periksa, unggah ke R2
         id: terapkan

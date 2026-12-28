@@ -61,29 +61,39 @@ export default {
   playlist: { title: 'ulyah.com Stories of the Prophets and Companions', description: 'Narrated stories from ulyah.com.' },
   system: 'You are a careful, respectful narrator of Islamic history. You retell ONLY what the provided source text says: never add events, dates, numbers, quotations, hadith or Quran verses that are not in the source, and never put invented words in anyone\'s mouth. Say "peace be upon him" after a prophet\'s name and "may Allah be pleased with him/her" after a companion\'s name the first time. Reverent, clear, suitable for all ages. Output strict JSON only.',
   async source(n, { r2GetJSON }) {
-    let persons = null;
+    // Every story is told once before any story is told again; then the one told longest ago returns with another theme
+    // (the theme list turns every day), so the channel never runs out.
+    let persons = null, again = null;
+    const older = [];
+    const oldest = () => older.sort((a, b) => (a.time < b.time ? -1 : 1))[0]?.slug || null;
     if (!apiDown) try { ({ persons = [] } = await get('/content/kisah-tokoh?lang=en')); } catch (e) { apiDown = true; console.log(`${e.message}: using the stories in the repository's seed files`); }
     if (persons) {
+      for (let round = 0; round < 2; round += 1) { if (round) { again = oldest(); if (!again) break; }
       for (let k = 0; k < persons.length; k += 1) {
         const p = persons[(n + k) % persons.length];
-        if (await r2GetJSON(`used/${p.slug}.json`)) continue;
+        const told = await r2GetJSON(`used/${p.slug}.json`);
+        if (told && !again) { older.push({ slug: p.slug, time: told.time || '' }); continue; }
+        if (again && p.slug !== again) continue;
         const { person, sections = [] } = await get(`/content/kisah-tokoh/${encodeURIComponent(p.slug)}?lang=en`);
         const text = [plain(person.summary_id), ...sections.map((s) => `${plain(s.heading_id)}: ${plain(s.body_id)}`)].join('\n\n').slice(0, 9000);
         if (text.length < 600) continue;
         const refs = [...new Set(sections.flatMap((s) => String(s.quran_refs || '').split(/[,;]\s*/)).filter(Boolean))].slice(0, 12);
         return { ref: p.slug, topic: plain(person.name_id), extra: { refs, url: `https://ulyah.com/kisah/tokoh/${p.slug}` }, text };
-      }
-      return null;
+      } }
+      older.length = 0; again = null;   // no person page is long enough: the story series below
     }
     const list = seedStories();
+    for (let round = 0; round < 2; round += 1) { if (round) { again = oldest(); if (!again) break; }
     for (let k = 0; k < list.length; k += 1) {
       const s = list[(n + k) % list.length];
-      if (await r2GetJSON(`used/${s.key}.json`)) continue;
+      const told = await r2GetJSON(`used/${s.key}.json`);
+      if (told && !again) { older.push({ slug: s.key, time: told.time || '' }); continue; }
+      if (again && s.key !== again) continue;
       const text = s.eps.map((e) => `${e.title}\n${plain(e.body)}`).join('\n\n').slice(0, 9000);
       if (text.length < 600) continue;
       const name = s.key.replace(/^kisah-/, '').split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ');
       return { ref: s.key, topic: name, extra: { refs: [], url: 'https://ulyah.com/kisah' }, text };
-    }
+    } }
     return null;
   },
   brief: (src, scenes) => `Make a narrated documentary film in ${scenes} scenes (about ${Math.round(scenes * 20 / 60)} minutes) about ${src.topic}, using ONLY this source text from ulyah.com (it is in Indonesian; write the film in clear English):\n"""\n${src.text}\n"""\nFollow the order of the source. The title names ${src.topic}.`,
