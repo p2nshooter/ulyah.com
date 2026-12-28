@@ -2,6 +2,8 @@
 slug: build-your-own-nesting-box-construction-instructions-with-dimensions
 title: "Build your own nesting box: construction instructions with dimensions, wood, tools and hole sizes"
 description: "Build a tit nesting box yourself: the right wood, dimensions for cutting, step-by-step instructions, entry hole for each bird species, cleaning flap and typical construction errors."
+image: /img/nistkasten-bauen-anleitung.webp
+imageAlt: "Build your own nesting box: construction instructions with dimensions, wood, tools and hole sizes"
 ---
 A homemade nesting box is one of the most beautiful projects for bird lovers. It costs little, is ready in an afternoon and can provide a home for titmice, nuthatches or sparrows for many years. In order for it to be really accepted and for the brood to be safe in it, a few details are important: the right wood, suitable internal dimensions, an entry hole of the right size and a way to clean it.
 

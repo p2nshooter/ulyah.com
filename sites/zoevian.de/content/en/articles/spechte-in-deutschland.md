@@ -2,6 +2,8 @@
 slug: woodpeckers-in-germany-recognize-great-spotted-medium-sized-lesser
 title: "Woodpeckers in Germany: Recognize great spotted, medium-sized, lesser, green, gray and black woodpeckers"
 description: "All native woodpeckers in portrait: identifying features, drumming and calls, habitat and food, plus tips for preventing woodpecker holes on the facade and for woodpeckers in the garden."
+image: /img/spechte-in-deutschland.webp
+imageAlt: "Woodpeckers in Germany: Recognize great spotted, medium-sized, lesser, green, gray and black woodpeckers"
 ---
 A loud drumming echoes through the forest, or a black and white bird suddenly hangs on the suet ball and hammers on it: woodpeckers are fascinating birds. They climb vertically on tree trunks, carve holes in the wood and play a key role in the forest because their abandoned holes are used by many other animals.
 

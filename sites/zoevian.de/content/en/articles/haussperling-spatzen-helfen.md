@@ -2,6 +2,8 @@
 slug: house-sparrow-why-sparrows-are-becoming-rarer-and-how-you-can
 title: "House Sparrow: Why sparrows are becoming rarer and how you can specifically help them"
 description: Sparrows are part of the house, but in many cities they are missing. Lifestyle of the house sparrow, reasons for the decline and six effective aids for the garden and facade.
+image: /img/haussperling-spatzen-helfen.webp
+imageAlt: "House Sparrow: Why sparrows are becoming rarer and how you can specifically help them"
 ---
 The sparrow is so commonplace that you hardly notice it anymore. He chits in the hedge in front of the café, bathes in the dust next to the bike rack and grabs crumbs from the beer garden table. At the same time, it is a bird that conservationists have been worried about for years: In many major European cities, such as London and Hamburg, populations have declined sharply since the 1970s. In some neighborhoods where hundreds of sparrows used to live, you can hardly hear any anymore.
 

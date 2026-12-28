@@ -3,6 +3,8 @@ title: "Grain Bowls for Weeknights: A Simple Formula for Fast, Filling, Endlessl
 description: "How to build satisfying grain bowls on busy evenings: choosing and cooking grains, proteins, roasted and raw vegetables, sauces that tie it together, crunchy toppings and ideas from around the world."
 category: weeknight-cooking
 date: 2026-11-01
+image: /img/grain-bowls-for-weeknights.webp
+imageAlt: "Grain Bowls for Weeknights: A Simple Formula for Fast, Filling, Endlessly Varied Dinners"
 ---
 On a busy weeknight, the best dinners are the ones that come together quickly, use what you already have and still feel like a proper meal. Grain bowls fit that description perfectly. A base of rice, quinoa, farro or noodles, a protein, a mix of cooked and raw vegetables, a sauce that ties everything together and something crunchy on top: that is the whole idea. Once you understand the formula, you can make a different bowl every night of the week, adapt it to everyone's tastes at the table and turn leftovers into something new.
 

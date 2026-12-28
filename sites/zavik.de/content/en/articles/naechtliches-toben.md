@@ -2,6 +2,8 @@
 slug: nocturnal-romping-and-waking-this-will-make-the-night-quiet-again
 title: "Nocturnal romping and waking: This will make the night quiet again"
 description: Why cats rage at night and wake up early in the morning, how hunting games and evening meals help and when nighttime calling is a health problem in older cats.
+image: /img/naechtliches-toben.webp
+imageAlt: "Nocturnal romping and waking: This will make the night quiet again"
 ---
 It's three o'clock in the morning. Something thunders through the hallway that can't possibly weigh just four kilograms. Then a jump onto the bed, a jump down, the clatter of an object being knocked over in the living room. At five o'clock the cat sits on your chest, taps its paw on your nose or meows next to your ear until you get up and fill the bowl.
 

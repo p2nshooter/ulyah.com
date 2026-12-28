@@ -2,6 +2,8 @@
 slug: organizing-homework-yourself-how-matilda-kept-track-of-things-after
 title: "Organizing homework yourself: How Matilda kept track of things after changing school"
 description: "New school, many subjects, forgotten tasks: How Matilda regained an overview with a school planner, fixed homework time, organized folders and a Friday check."
+image: /img/hausaufgaben-selbst-organisieren.webp
+imageAlt: "Organizing homework yourself: How Matilda kept track of things after changing school"
 ---
 “Matilda, your homework?” Ms. Kramer stood next to the table and waited. Matilda leafed through the English notebook, then the notebook, then the English notebook again. The page was blank. She had been so sure that the exercise wasn't due until Thursday. Ms. Kramer made a small mark in her notebook, not in an angry way, more like the way one notes a rainy day. It was the third sign that month, and Matilda felt her face heat up.
 

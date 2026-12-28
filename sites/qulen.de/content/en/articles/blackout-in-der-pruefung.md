@@ -2,6 +2,8 @@
 slug: blackout-in-the-exam-what-helped-elias-when-everything-suddenly
 title: "Blackout in the exam: What helped Elias when everything suddenly disappeared in the physics exam"
 description: In the middle of the physics exam, Elias suddenly loses everything. What happens in a blackout and how a practiced emergency plan can help you get back to your tasks.
+image: /img/blackout-in-der-pruefung.webp
+imageAlt: "Blackout in the exam: What helped Elias when everything suddenly disappeared in the physics exam"
 ---
 “Task 1: A plate capacitor with circular plates…” Elias read the sentence once, twice, three times. Each word made sense on its own, but together they made nothing. He knew he could do something like that. At the weekend he had expected exactly such tasks. Now there was just a smooth white surface where the formulas were supposed to be. His heart was pounding in his throat and Jonas's pen was already scratching across the paper next to him.
 

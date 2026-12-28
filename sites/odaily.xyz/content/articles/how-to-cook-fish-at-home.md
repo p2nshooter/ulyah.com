@@ -3,6 +3,8 @@ title: "How to Cook Fish at Home: Buying, Pan-Searing, Baking, Poaching and Know
 description: "A confident beginner's guide to cooking fish: fresh or frozen, thawing safely, the best methods for flaky and firm fish, crispy skin, judging doneness and avoiding kitchen smells."
 category: kitchen-basics
 date: 2026-11-01
+image: /img/how-to-cook-fish-at-home.webp
+imageAlt: "How to Cook Fish at Home: Buying, Pan-Searing, Baking, Poaching and Knowing When It Is Done"
 ---
 Fish is quick to cook, full of flavor and fits easily into weeknight meals. Yet many home cooks feel nervous about it. Fish can stick to the pan, fall apart when flipped, turn dry in seconds or leave the kitchen smelling for hours. Restaurants seem to cook it effortlessly, while at home it becomes a source of anxiety. The truth is that fish is one of the simplest proteins to master once you understand a few principles: how to choose it, how to keep it dry before cooking, which method suits which fish and how to tell when it is done.
 

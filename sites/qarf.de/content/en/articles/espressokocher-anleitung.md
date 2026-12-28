@@ -2,6 +2,8 @@
 slug: use-the-espresso-maker-correctly-grinding-level-amount-of-water-heat
 title: "Use the espresso maker correctly: grinding level, amount of water, heat and care of the Bialetti pot"
 description: "This is how you make coffee from an espresso maker: setting up the pot, grinding level, filling without pressing, gentle heat, removing from the stove in good time, cleaning, seals and typical errors."
+image: /img/espressokocher-anleitung.webp
+imageAlt: "Use the espresso maker correctly: grinding level, amount of water, heat and care of the Bialetti pot"
 ---
 The espresso maker is part of the basic kitchen equipment in Germany, Italy and many other countries. The octagonal aluminum jug with the black handle, often simply called “Bialetti” after the best-known manufacturer, costs little, requires no electricity and, if cared for properly, will last for decades. Nevertheless, the coffee often tastes bitter, burnt or metallic. This is almost never due to the pot, but rather to a few actions: ground too finely, pressed too tightly, cooked too hot, removed from the heat too late. With the right steps you can get a strong, sweet and full coffee that is close to an espresso.
 

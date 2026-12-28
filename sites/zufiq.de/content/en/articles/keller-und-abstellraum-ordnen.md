@@ -2,6 +2,8 @@
 slug: organize-the-basement-and-storage-room-from-the-lumber-room-to-the
 title: "Organize the basement and storage room: From the lumber room to the systematic storage room"
 description: "Organize the cellar and storage room in four stages: clear out, sort, divide into zones and keep them permanently organized with shelves, boxes and an inventory list."
+image: /img/keller-und-abstellraum-ordnen.webp
+imageAlt: "Organize the basement and storage room: From the lumber room to the systematic storage room"
 ---
 The basement is often the most honest room in an apartment. Everything you don't want to decide about ends up here: the box from the last move that was never unpacked, the children's bike, the previous tenant's drill, three half-empty paint buckets, Christmas decorations, camping equipment, old electrical appliances "in case the new ones break". With each passing year the door becomes harder to open, literally and figuratively.
 

@@ -2,6 +2,8 @@
 slug: vomiting-and-hairballs-when-it-s-harmless-and-when-it-s-not
 title: "Vomiting and hairballs: When it's harmless and when it's not"
 description: A hairball every now and then is normal, but regular vomiting is not. How to distinguish between causes, what helps against hairballs and when you should go to the vet.
+image: /img/erbrechen-und-haarballen.webp
+imageAlt: "Vomiting and hairballs: When it's harmless and when it's not"
 ---
 All cat owners know the typical noise: a rhythmic retching, often in the middle of the night or shortly after breakfast, and then something is lying on the carpet. A hairball, a puddle of undigested food, or some yellowish foam. Many people consider occasional vomiting in cats to be completely normal. It's not quite that simple.
 

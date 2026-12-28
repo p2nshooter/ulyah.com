@@ -4,6 +4,8 @@ description: "Weather is what happens today; climate is the long-term pattern. H
 category: planet-earth
 date: 2026-10-27
 order: 2
+image: /img/weather-vs-climate.webp
+imageAlt: "Weather vs. Climate: What Is the Difference and Why It Matters for Forecasts and Climate Change"
 ---
 "It snowed last week, so how can the planet be warming?" "The forecast was wrong yesterday, so how can scientists predict the climate decades ahead?" These common questions come from mixing up two related but very different ideas: weather and climate. Weather is what is happening in the atmosphere right now or over the next few days. Climate is the pattern of weather over many years. Understanding the difference helps make sense of daily forecasts, seasonal patterns and the long-term changes scientists are measuring around the world. This explainer describes what weather and climate are, how they are studied and how they are connected.
 

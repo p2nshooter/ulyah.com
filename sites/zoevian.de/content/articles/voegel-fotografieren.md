@@ -4,6 +4,8 @@ description: "Vögel fotografieren ohne zu stören: welche Kamera und welches Ob
 category: beobachten-und-fotografieren
 date: 2026-10-27
 order: 5
+image: /img/voegel-fotografieren.webp
+imageAlt: "Vögel fotografieren: Ausrüstung, Kameraeinstellungen, Bildgestaltung und Regeln zum Schutz"
 ---
 Ein scharfes Foto einer Blaumeise mit leuchtendem Gefieder und einem Lichtpunkt im Auge, ein Eisvogel auf seinem Ansitzast, ein Schwarm Kraniche im Abendlicht: Vogelfotografie verbindet Naturbeobachtung mit Handwerk und Geduld. Sie ist anspruchsvoll, weil Vögel klein, schnell und scheu sind. Gleichzeitig trägt sie eine besondere Verantwortung, denn kein Foto ist es wert, einen Vogel in Stress zu versetzen oder eine Brut zu gefährden.
 

@@ -2,6 +2,8 @@
 slug: divide-the-group-presentation-fairly-how-ahmet-s-group-made-a-joint
 title: "Divide the group presentation fairly: How Ahmet's group made a joint presentation out of four individual parts"
 description: "Ahmet's group divides the presentation into four parts and realizes too late that nothing fits together. How to distribute tasks fairly, find a common thread, resolve conflicts and present them…"
+image: /img/gruppenreferat-fair-aufteilen.webp
+imageAlt: "Divide the group presentation fairly: How Ahmet's group made a joint presentation out of four individual parts"
 ---
 Two days before the presentation, the four met for the first time to put their pieces together. Ahmet had prepared the introduction about climate change, Lena the causes, Jonas the consequences and Elif the solutions. Everyone had made their own slides. As they clicked through them one after the other on Lena's laptop, there was silence. Four different designs, four different font sizes. Lena and Jonas had both explained the melting glaciers. Elif's part lasted fifteen minutes, Jonas' part three. And no one had closure. “This is a disaster,” said Jonas. Nobody objected.
 

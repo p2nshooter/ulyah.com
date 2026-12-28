@@ -2,6 +2,8 @@
 slug: plan-study-breaks-correctly-how-marie-got-more-done-with-study-blocks
 title: "Plan study breaks correctly: How Marie got more done with study blocks in the library"
 description: "Marie sits in the university library for eight hours, hardly takes any breaks and still doesn't get much done. How fixed learning blocks, relaxing breaks and a suitable daily rhythm helped her."
+image: /img/lernpausen-richtig-planen.webp
+imageAlt: "Plan study breaks correctly: How Marie got more done with study blocks in the library"
 ---
 At a quarter past eight, Marie had secured her favorite spot in the reading room, second row, with a view of the trees in the inner courtyard. She set up her laptop, stacked three books next to it and got her exam notes ready. At half past four she packed up again. Eight and a half hours. On the screen was the beginning of her homework, two pages, and there were twenty-three tabs open in the browser. She had read the paragraph about educational aids in the textbook four times during the afternoon. She didn't keep it.
 

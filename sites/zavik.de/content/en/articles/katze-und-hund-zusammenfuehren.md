@@ -2,6 +2,8 @@
 slug: bring-cat-and-dog-together-this-is-how-rivals-become-roommates
 title: "Bring cat and dog together: This is how rivals become roommates"
 description: Dogs and cats can become good friends if the first meeting is well prepared. Which pairs are a good fit, how to proceed step by step and which warning signs you need to take seriously.
+image: /img/katze-und-hund-zusammenfuehren.webp
+imageAlt: "Bring cat and dog together: This is how rivals become roommates"
 ---
 “Like a dog and a cat” is what they say about two people who don’t get along. In many households, dogs and cats live peacefully together, and some even sleep together in a basket. Whether it works depends primarily on three things: the character of both animals, the dog's upbringing and how carefully the first encounters are conducted.
 

@@ -2,6 +2,8 @@
 slug: feeding-birds-correctly-when-with-what-and-where-the-basic-guide-for
 title: "Feeding birds correctly: when, with what and where – the basic guide for the garden"
 description: "Feed birds without mistakes: the right time, suitable food for grain and soft food eaters, feeder, silo or table, the best place and clean hygiene."
+image: /img/voegel-fuettern-grundlagen.webp
+imageAlt: "Feeding birds correctly: when, with what and where – the basic guide for the garden"
 ---
 For many people, feeding birds is the first step into bird watching. As soon as there is a suet ball hanging on the tree, the first guests arrive, and suddenly the view from the kitchen window becomes a little nature experience. There are a few basic rules to ensure that feeding really helps the birds and doesn't harm them. The wrong food, dirty feeders or an unfavorable place can cause more harm than good.
 

@@ -2,6 +2,8 @@
 slug: adopting-a-cat-from-the-animal-shelter-this-is-how-the-adoption
 title: "Adopting a cat from the animal shelter: This is how the adoption process works"
 description: "From the first visit to the protection contract: how adopting a cat from an animal shelter works, what questions you should ask and how to find the right cat."
+image: /img/katze-aus-dem-tierheim-adoptieren.webp
+imageAlt: "Adopting a cat from the animal shelter: This is how the adoption process works"
 ---
 Every year, tens of thousands of cats wait for a new home in German animal shelters and animal welfare associations. Some were given away because their people died, had to move or developed an allergy. Others were brought as found animals, others were born in a colony of feral cats. Anyone who adopts a cat from an animal shelter gives an animal a second chance and in most cases gets a cat that has already been vaccinated, chipped, neutered and veterinary examined.
 

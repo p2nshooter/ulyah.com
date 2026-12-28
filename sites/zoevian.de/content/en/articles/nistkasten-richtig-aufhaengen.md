@@ -2,6 +2,8 @@
 slug: hang-the-nesting-box-correctly-height-direction-distance-timing-and
 title: "Hang the nesting box correctly: height, direction, distance, timing and protection"
 description: "Where and how to hang a nesting box so that it is accepted: the right height, orientation to the east, distances, the best time and protection from cats and martens."
+image: /img/nistkasten-richtig-aufhaengen.webp
+imageAlt: "Hang the nesting box correctly: height, direction, distance, timing and protection"
 ---
 The most beautiful nesting box is of no use if it is hanging in the wrong place. In May, a box in the blazing midday sun becomes an oven, one on the weather side becomes a stalactite cave, and one that a cat can reach from a branch becomes a trap. If you follow a few simple rules, you will significantly increase the chance that birds will move in and raise their young safely.
 

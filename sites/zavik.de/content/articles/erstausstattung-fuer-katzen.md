@@ -3,6 +3,8 @@ title: "Erstausstattung für Katzen: Die Checkliste für den Einzug"
 description: Toilette, Streu, Näpfe, Kratzbaum, Transportbox und Schlafplätze: was deine Katze vom ersten Tag an braucht, worauf du beim Kauf achten solltest und was warten kann.
 category: einzug-und-eingewoehnung
 date: 2026-10-05
+image: /img/erstausstattung-fuer-katzen.webp
+imageAlt: "Erstausstattung für Katzen: Die Checkliste für den Einzug"
 ---
 Bevor eine Katze einzieht, sollte die Wohnung bereit sein. Nicht, weil eine Katze anspruchsvoll wäre, sondern weil die ersten Tage ohnehin aufregend genug sind. Wer am Abholtag noch schnell eine Katzentoilette im Baumarkt kaufen muss, verpasst die Gelegenheit, die neue Mitbewohnerin in Ruhe ankommen zu lassen.
 

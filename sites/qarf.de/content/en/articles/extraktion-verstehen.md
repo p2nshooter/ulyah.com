@@ -2,6 +2,8 @@
 slug: understanding-extraction-why-coffee-tastes-sour-or-bitter-and-how-to
 title: "Understanding extraction: why coffee tastes sour or bitter and how to bring it into balance"
 description: "What happens when brewing coffee: Extraction and strength, under- and over-extraction taste, the six adjusting screws grinding degree, time, temperature, ratio, movement and water, with error compass."
+image: /img/extraktion-verstehen.webp
+imageAlt: "Understanding extraction: why coffee tastes sour or bitter and how to bring it into balance"
 ---
 Why does the same coffee taste sweet and round one day and sour or bitter the next day? The answer lies in a word baristas use all the time: extraction. This refers to the process in which water dissolves soluble substances from the ground coffee. Not all substances dissolve equally quickly, and not all taste good. If you understand the order in which acids, sweetness and bitter substances enter the cup, you can improve almost any coffee in a targeted manner, whether using a hand filter, a portafilter machine or a French press. This guide explains the principle without formulas and shows which adjustment screws you can adjust.
 

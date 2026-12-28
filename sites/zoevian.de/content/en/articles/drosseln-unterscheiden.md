@@ -2,6 +2,8 @@
 slug: distinguish-between-thrushes-blackbird-song-thrush-mistle-thrush
 title: "Distinguish between thrushes: blackbird, song thrush, mistle thrush, fieldfare and redwing"
 description: "Recognize the native thrushes reliably: size, chest spots, head pattern, flight pattern, calls and songs of blackbirds, songbirds, mistletoe, fieldfare, redbirds and ring ouzels in comparison."
+image: /img/drosseln-unterscheiden.webp
+imageAlt: "Distinguish between thrushes: blackbird, song thrush, mistle thrush, fieldfare and redwing"
 ---
 Thrushes are one of the most familiar birds in our gardens and forests, and yet they are constantly confused. A spotted thrush on the lawn could be a song thrush, a mistle thrush or a young blackbird. In winter, fieldfares and redwings appear from the north, often in large groups. However, the species can be easily distinguished with a few clear characteristics.
 

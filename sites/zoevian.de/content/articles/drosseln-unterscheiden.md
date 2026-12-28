@@ -4,6 +4,8 @@ description: "Die heimischen Drosseln sicher erkennen: Größe, Brustflecken, Ko
 category: vogelarten-erkennen
 date: 2026-10-27
 order: 3
+image: /img/drosseln-unterscheiden.webp
+imageAlt: "Drosseln unterscheiden: Amsel, Singdrossel, Misteldrossel, Wacholderdrossel und Rotdrossel"
 ---
 Drosseln gehören zu den bekanntesten Vögeln unserer Gärten und Wälder, und doch werden sie ständig verwechselt. Eine gefleckte Drossel auf dem Rasen kann eine Singdrossel sein, eine Misteldrossel oder eine junge Amsel. Im Winter tauchen dazu Wacholder- und Rotdrosseln aus dem Norden auf, oft in großen Trupps. Mit ein paar klaren Merkmalen lassen sich die Arten aber gut auseinanderhalten.
 

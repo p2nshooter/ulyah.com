@@ -2,6 +2,8 @@
 slug: is-my-cat-sick-interpret-quiet-warning-signs-correctly
 title: Is my cat sick? Interpret quiet warning signs correctly
 description: Cats are great at hiding pain. What subtle changes indicate illness and how you can check your breathing, weight and mucous membranes yourself.
+image: /img/krankheitsanzeichen-erkennen.webp
+imageAlt: "Is my cat sick? Interpret quiet warning signs correctly"
 ---
 “She didn’t show anything.” Veterinarians hear this sentence very often when a cat comes into the practice with an advanced disease. Cats are programmed to hide weakness. In nature, a sick cat is easy prey for predators and an easy opponent for rivals. This is why cats often only show pain and illness when there is no other option.
 

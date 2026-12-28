@@ -2,6 +2,8 @@
 slug: find-a-morning-routine-start-the-day-calmly-without-getting-up-at
 title: "Find a morning routine: start the day calmly without getting up at five o'clock"
 description: "A morning routine that suits your life: getting up time, building blocks, a short and a full version, examples for commuters, parents and home offices as well as help with typical stumbling blocks."
+image: /img/morgenroutine-finden.webp
+imageAlt: "Find a morning routine: start the day calmly without getting up at five o'clock"
 ---
 A lot is written about morning routines, and a lot of it sounds strenuous: get up at five, meditate for an hour, exercise, journal, cold shower, green juice. For most people with work, kids, a commute, or simply a normal need for sleep, this isn't feasible. And it's not necessary. A good morning routine is nothing more than a small, reliable sequence of steps that takes you from waking up to a calm start instead of causing you to stumble into hectic and searching.
 

@@ -2,6 +2,8 @@
 slug: learn-to-identify-birds-shape-plumage-behavior-and-voice-in-five-steps
 title: "Learn to identify birds: shape, plumage, behavior and voice in five steps"
 description: "This is how you learn to identify birds safely: size comparison, shape, plumage characteristics, behavior, habitat and voice, plus an identification book, apps, notes and typical mistakes."
+image: /img/voegel-bestimmen-lernen.webp
+imageAlt: "Learn to identify birds: shape, plumage, behavior and voice in five steps"
 ---
 At first all the little brown birds look the same. A sparrow, a dunnock, a female chaffinch and a skylark blur into an indeterminate “something brown”. Experienced bird watchers, on the other hand, recognize many species in a split second, sometimes just by the way a bird lands or calls. The difference is not talent, but practice and good method.
 

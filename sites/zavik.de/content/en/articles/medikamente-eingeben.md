@@ -2,6 +2,8 @@
 slug: enter-medication-tablets-drops-and-spot-ons-without-a-fight
 title: "Enter medication: tablets, drops and spot-ons without a fight"
 description: "Tablets, liquids, eye and ear drops and spot-ons: step-by-step instructions and tips for cats that resist medication."
+image: /img/medikamente-eingeben.webp
+imageAlt: "Enter medication: tablets, drops and spot-ons without a fight"
 ---
 Sooner or later, almost every cat has to take medication: a dewormer, an antibiotic after a bite wound, painkillers after an operation or long-term medication for a chronic illness. And almost every cat owner knows the scene: the tablet is in its mouth, the cat apparently swallows it, and a minute later it is lying unharmed on the carpet.
 

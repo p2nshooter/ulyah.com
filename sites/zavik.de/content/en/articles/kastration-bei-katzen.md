@@ -2,6 +2,8 @@
 slug: castration-in-cats-when-why-and-what-comes-next
 title: "Castration in cats: when, why and what comes next"
 description: Why castration prevents cat suffering, when is the right time, how the operation and healing work, what changes afterwards and why many communities require it for outdoor cats.
+image: /img/kastration-bei-katzen.webp
+imageAlt: "Castration in cats: when, why and what comes next"
 ---
 A single unneutered female cat can have dozens of kittens over the course of her life, and her offspring can have even more. There are estimated to be hundreds of thousands, and according to some estimates over a million, homeless cats living in Germany, many of them sick, malnourished and plagued by parasites. Almost all of them originally come from domestic cats that were not neutered. Castration is therefore one of the most important measures in animal protection.
 

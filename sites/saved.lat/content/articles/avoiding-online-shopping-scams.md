@@ -9,6 +9,8 @@ sources:
   - Federal Trade Commission: Online shopping | https://consumer.ftc.gov/articles/online-shopping
   - Federal Trade Commission: Gift card scams | https://consumer.ftc.gov/gift-card-scams
   - Federal Trade Commission: Shopping and donating | https://consumer.ftc.gov/shopping-donating
+image: /img/avoiding-online-shopping-scams.webp
+imageAlt: "Avoiding Online Shopping Scams: Fake Shops, Phishing and Payment Traps"
 ---
 Shopping online is convenient and often cheaper than buying in store, but it has also become one of the most common targets for fraud. Fake shops advertise designer goods at impossible prices, phishing messages pretend to be from well-known retailers or delivery companies, and marketplace sellers take payment for items that never existed. Scams are increasingly polished and can fool careful, experienced shoppers.
 

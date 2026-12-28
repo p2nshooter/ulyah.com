@@ -2,6 +2,8 @@
 slug: cat-drinks-too-little-causes-risks-and-12-tricks-that-help
 title: "Cat drinks too little: causes, risks and 12 tricks that help"
 description: Why many cats drink little, how you can recognize a lack of fluids, how to encourage your cat to drink and when drinking too much is a warning sign.
+image: /img/katze-trinkt-zu-wenig.webp
+imageAlt: "Cat drinks too little: causes, risks and 12 tricks that help"
 ---
 Many cat owners worry because they hardly ever see their cat at the water bowl. This worry is often unfounded because cats get a large portion of their fluids through their food. Nevertheless, many domestic cats actually drink too little, especially if they are fed mostly dry food. And this can have long-term consequences for the kidneys and urinary tract.
 

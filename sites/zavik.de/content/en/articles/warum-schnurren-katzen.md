@@ -2,6 +2,8 @@
 slug: why-do-cats-purr-what-s-behind-the-hum
 title: "Why do cats purr? What's behind the hum"
 description: "Purring doesn't always mean contentment. How cats purr, why kittens can do it, what begging purrs are and when it can be a cry for help."
+image: /img/warum-schnurren-katzen.webp
+imageAlt: "Why do cats purr? What's behind the hum"
 ---
 There is hardly a sound that is as calming as a cat's purring. A deep, consistent hum that you not only hear but also feel when the cat is lying on your lap. For most people it is clear: a cat that purrs is happy.
 

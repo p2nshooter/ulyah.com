@@ -2,6 +2,8 @@
 slug: recognizing-obesity-in-cats-and-losing-weight-safely
 title: Recognizing obesity in cats and losing weight safely
 description: "How you can tell if your cat is too fat, what diseases obesity promotes and how to follow a diet without endangering the liver: slowly, measurably and with lots of exercise."
+image: /img/uebergewicht-bei-katzen.webp
+imageAlt: "Recognizing obesity in cats and losing weight safely"
 ---
 A round cat on the sofa looks cozy, and many people even find a few extra pounds on their cat cute. Veterinarians see it differently: Obesity is one of the most common health problems in domestic cats, and it shortens their lives. It is estimated that in many industrialized countries a large proportion of domestic cats are overweight, and indoor cats and neutered animals are particularly common.
 

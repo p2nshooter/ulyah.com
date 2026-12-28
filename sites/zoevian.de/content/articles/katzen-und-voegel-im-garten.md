@@ -4,6 +4,8 @@ description: "Warum Katzen für Gartenvögel ein Problem sind, was Katzenhalter 
 category: nistkaesten-und-lebensraum
 date: 2026-10-27
 order: 8
+image: /img/katzen-und-voegel-im-garten.webp
+imageAlt: "Katzen und Vögel im Garten: Wie Vogelfreunde und Katzenhalter gut zusammenleben"
 ---
 Kaum ein Thema sorgt unter Gartennachbarn für so viel Streit wie Katzen und Vögel. Für die einen ist die eigene Katze ein Familienmitglied, das selbstverständlich draußen herumstreift. Für die anderen ist sie der Grund, warum die Amselbrut in der Hecke jedes Jahr verschwindet. Beide Seiten haben ihre Gründe, und die gute Nachricht ist: Es gibt viele Möglichkeiten, das Risiko für Vögel deutlich zu senken, ohne dass Katzen oder ihre Halter darunter leiden.
 

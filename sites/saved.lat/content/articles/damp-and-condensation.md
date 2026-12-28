@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - Energy Saving Trust: How to get rid of damp | https://energysavingtrust.org.uk/advice/fixing-damp-and-condensation/
   - Energy Saving Trust: How to improve your home's ventilation | https://energysavingtrust.org.uk/advice/ventilation/
+image: /img/damp-and-condensation.webp
+imageAlt: "Damp, Condensation and Mould: Cheap Ways to Keep Your Home Dry and Healthy"
 ---
 Water streaming down the windows on a cold morning, black spots creeping across a bathroom ceiling, a musty smell in a bedroom cupboard: damp is one of the most common problems in homes, and one of the most frustrating. It damages paint, plaster, furniture and clothes, it makes rooms feel colder and harder to heat, and mould can affect the health of the people living there. The good news is that much of the damp in homes comes from condensation, which can usually be reduced with simple, low-cost habits.
 

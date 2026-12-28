@@ -2,6 +2,8 @@
 slug: feeding-birds-all-year-round-arguments-for-and-against-and-how-to-do
 title: "Feeding birds all year round: arguments for and against and how to do it correctly"
 description: Should you feed birds in spring and summer? The arguments from both sides, what studies show, what risks there are and rules for safe summer feeding.
+image: /img/ganzjahresfuetterung-pro-und-contra.webp
+imageAlt: "Feeding birds all year round: arguments for and against and how to do it correctly"
 ---
 Hardly any question is discussed as passionately among bird lovers as this one: Should you only feed birds in winter or all year round? For a long time, the rule in Germany was that the feeding place was closed in spring so that the birds could raise their young on natural food. Some well-known ornithologists and several bird protection organizations abroad now expressly recommend feeding in summer too. Others remain skeptical.
 

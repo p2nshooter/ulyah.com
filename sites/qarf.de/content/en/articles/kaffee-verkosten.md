@@ -2,6 +2,8 @@
 slug: tasting-coffee-like-a-pro-cupping-at-home-aroma-wheel-and-putting-the
 title: "Tasting coffee like a pro: cupping at home, aroma wheel and putting the taste into words"
 description: "Learning to taste coffee consciously: Cupping step by step, assessing scent, acidity, sweetness, body and finish, using the aroma wheel, comparative tastings at home and a simple note sheet."
+image: /img/kaffee-verkosten.webp
+imageAlt: "Tasting coffee like a pro: cupping at home, aroma wheel and putting the taste into words"
 ---
 If you drink a lot of coffee, at some point you will only taste “coffee”. There is an amazing variety in every cup: notes of berries, citrus, chocolate, nuts, caramel, flowers or spices, an acidity that can be fresh or soft, a body that ranges from tea-like to syrupy and an aftertaste that disappears briefly or lingers for a long time. Professionals at roasting companies and importers taste coffee according to a fixed process, the **Cupping**. You don't need any special training for this. With a few cups, a spoon, and a little attention, you'll learn to taste and put differences into words. Not only is this fun, it also helps you find coffees that you really enjoy.
 

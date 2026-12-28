@@ -2,6 +2,8 @@
 slug: worm-treatment-and-flea-protection-prevent-and-treat-parasites-in-cats
 title: "Worm treatment and flea protection: prevent and treat parasites in cats"
 description: "Roundworms, tapeworms, fleas and ticks: how often indoor and outdoor cats should be treated and why dog medications can be life-threatening for cats."
+image: /img/wurmkur-und-flohschutz.webp
+imageAlt: "Worm treatment and flea protection: prevent and treat parasites in cats"
 ---
 Parasites are not a sign of poor care. Even the most well-groomed cat can get worms or fleas, an outdoor cat anyway, but also an indoor cat if flea larvae are carried in on shoes. Most parasites can be easily treated. However, some can also be passed on to humans and can cause serious problems in young, old or sick cats.
 

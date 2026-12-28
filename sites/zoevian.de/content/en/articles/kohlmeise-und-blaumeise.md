@@ -2,6 +2,8 @@
 slug: great-tit-and-blue-tit-differences-lifestyle-breeding-and-how-to-help
 title: "Great tit and blue tit: differences, lifestyle, breeding and how to help both"
 description: Great tit or blue tit? This is how you differentiate between the two most common tits, understand their year from territorial battles to fledging and help them in the garden.
+image: /img/kohlmeise-und-blaumeise.webp
+imageAlt: "Great tit and blue tit: differences, lifestyle, breeding and how to help both"
 ---
 Hardly any other bird is as present at the feeder as the tits. They come quickly, grab a kernel and fly to the nearest bush to chop it up at their leisure. The two most common species, great tit and blue tit, live in almost every garden, park and forest in Germany. At first glance they look similar, but they differ in size, coloring, behavior and nesting requirements.
 

@@ -2,6 +2,8 @@
 slug: change-food-correctly-this-is-how-the-change-works-without-a-stomach
 title: "Change food correctly: This is how the change works without a stomach ache"
 description: Why cats are skeptical about new food, how you can change gradually over seven to ten days, what helps picky cats and why starvation is dangerous.
+image: /img/futter-richtig-umstellen.webp
+imageAlt: "Change food correctly: This is how the change works without a stomach ache"
 ---
 There are many good reasons to change a cat's food: the vet recommends a diet food, the cat is too fat, the favorite type is no longer manufactured, or you want to feed more wet food. But anyone who has ever tried to give a cat a new food overnight knows the result: it sniffs, turns around and leaves. Or she eats and the next day there is diarrhea in the toilet.
 

@@ -4,6 +4,8 @@ description: "Alle heimischen Spechte im Porträt: Erkennungsmerkmale, Trommeln 
 category: vogelarten-erkennen
 date: 2026-10-27
 order: 5
+image: /img/spechte-in-deutschland.webp
+imageAlt: "Spechte in Deutschland: Bunt-, Mittel-, Klein-, Grün-, Grau- und Schwarzspecht erkennen"
 ---
 Ein lautes Trommeln hallt durch den Wald, oder ein schwarz-weißer Vogel hängt plötzlich am Meisenknödel und hämmert darauf ein: Spechte sind faszinierende Vögel. Sie klettern senkrecht an Baumstämmen, meißeln Höhlen ins Holz und spielen eine Schlüsselrolle im Wald, denn ihre verlassenen Höhlen werden von vielen anderen Tieren genutzt.
 

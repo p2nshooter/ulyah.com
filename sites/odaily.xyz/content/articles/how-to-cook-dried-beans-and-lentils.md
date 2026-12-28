@@ -3,6 +3,8 @@ title: "How to Cook Dried Beans and Lentils: Soaking, Simmering, Seasoning and S
 description: "A clear method for cooking dried beans, chickpeas and lentils at home: sorting and soaking, stovetop and pressure cooker timing, when to salt, fixing tough beans and freezing cooked portions."
 category: kitchen-basics
 date: 2026-11-01
+image: /img/how-to-cook-dried-beans-and-lentils.webp
+imageAlt: "How to Cook Dried Beans and Lentils: Soaking, Simmering, Seasoning and Storing"
 ---
 Canned beans are a wonderful convenience, but a pot of beans cooked from dry is one of the small pleasures of home cooking. The texture is creamier, the flavor is deeper, the cooking liquid becomes a savory broth you can use in soups and stews, and the cost per serving is often much lower. Dried lentils are even easier: they need no soaking and cook in less time than it takes to make rice. Yet many cooks avoid dried beans because they seem slow, unpredictable or likely to end up either crunchy or mushy.
 

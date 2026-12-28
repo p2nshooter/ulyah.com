@@ -2,6 +2,8 @@
 slug: stage-fright-before-the-presentation-how-leyla-still-spoke
 title: "Stage fright before the presentation: How Leyla still spoke confidently with shaking hands"
 description: Leyla knows her topic exactly, but her hands and voice are shaking in front of the class. Where stage fright comes from, which exercises help beforehand and what to do if it strikes in the middle…
+image: /img/lampenfieber-vor-dem-referat.webp
+imageAlt: "Stage fright before the presentation: How Leyla still spoke confidently with shaking hands"
 ---
 Leyla had practiced her presentation about bees eleven times. In front of the mirror, in front of her little sister, even in front of the cat, who fell asleep after the third minute. She knew every sentence. But when Ms. Brandt said, “Leyla, it’s your turn,” and she stood up, something strange happened. Her knees felt like pudding. The cue cards in her hand rustled because her fingers were shaking. And when she opened her mouth, her voice came out so thin that someone in the back row shouted “Louder!” shouted.
 

@@ -2,6 +2,8 @@
 slug: cutting-claws-in-cats-when-it-is-necessary-and-how-to-do-it-safely
 title: "Cutting claws in cats: When it is necessary and how to do it safely"
 description: Many cats do not need claw care, seniors and indoor cats often do. How to recognize claws that are too long and how to shorten them safely and stress-free.
+image: /img/krallen-schneiden.webp
+imageAlt: "Cutting claws in cats: When it is necessary and how to do it safely"
 ---
 Cat claws are amazing tools. They are retractable to prevent wear and tear when running, sharp enough to climb and hold onto prey, and grow in layers that peel off when scratched. For most cats, the length of their claws is limited by scratching, climbing and running.
 

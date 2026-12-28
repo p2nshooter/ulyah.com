@@ -2,6 +2,8 @@
 slug: cell-phone-free-times-create-permanent-islands-without-screens-in
 title: "Cell phone-free times: create permanent islands without screens in everyday life"
 description: "Introduce cell phone-free times without sacrificing accessibility: the best moments for this, practical rules for family and relationships and what helps against reaching for your cell phone."
+image: /img/handyfreie-zeiten.webp
+imageAlt: "Cell phone-free times: create permanent islands without screens in everyday life"
 ---
 The smartphone is a great tool. It puts maps, timetables, photos, news, music and the people we love in our pockets. At the same time, it has the ability to slip into every free minute: at the traffic lights, at breakfast, while waiting for the pasta water, in bed, in the middle of a conversation. Many people don't realize how often they use their cell phones until they try not to.
 

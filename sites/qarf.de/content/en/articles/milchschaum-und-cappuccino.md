@@ -2,6 +2,8 @@
 slug: milk-foam-and-cappuccino-froth-milk-properly-with-a-steam-wand
 title: "Milk foam and cappuccino: Froth milk properly with a steam wand, frother or French press"
 description: "Fine-pored milk foam at home: the right temperature, which milk and which plant-based drink foams, technology on the steam lance, alternatives without a machine, cappuccino to flat white."
+image: /img/milchschaum-und-cappuccino.webp
+imageAlt: "Milk foam and cappuccino: Froth milk properly with a steam wand, frother or French press"
 ---
 A good cappuccino depends on the milk foam. Not from the stiff, coarse mountain of foam that stands on the cup like soap foam, but from silky, shiny milk with the finest bubbles that combines with the espresso and tastes sweet, without any sugar. Baristas call them microfoam. The good news: You don't necessarily need an expensive machine for this. With a little practice, you can create fine foam using a steam wand, an electric frother, a stamp jug or even a screw-top jar. This guide explains what happens when foaming, which milk is suitable and how to prepare classic lattes.
 

@@ -2,6 +2,8 @@
 slug: finding-the-right-scratching-post-stability-height-material-and
 title: "Finding the right scratching post: stability, height, material and location"
 description: "How you can recognize a good scratching post: stability, the right dimensions for large cats, proven materials and the location where it will actually be used."
+image: /img/kratzbaum-auswaehlen.webp
+imageAlt: "Finding the right scratching post: stability, height, material and location"
 ---
 For an indoor cat, the scratching post is often the most important piece of furniture in the apartment. It is a scratching place and climbing wall, viewing point and retreat, playground and bedroom. Nevertheless, many households have scratching posts that are rarely used: too wobbly, too small, in the wrong place or with lying areas that cannot accommodate a full-grown cat.
 

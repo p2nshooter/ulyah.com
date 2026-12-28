@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - U.S. Department of Energy: Consumer guide to energy-efficient lighting (PDF) | https://www.energy.gov/sites/default/files/2021-08/ES-EE%20Lighting_080921.pdf
   - U.S. Department of Energy: Energy Saver guide – tips on saving money and energy at home (PDF) | https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf
+image: /img/led-lighting-guide.webp
+imageAlt: "Switching to LED Lighting: Lumens, Colour Temperature and Real Savings"
 ---
 Lighting is one of the easiest places in the home to save energy permanently. LED bulbs use a fraction of the electricity of old incandescent and halogen bulbs for the same amount of light, and they last many times longer. If your home still has older bulbs, replacing them — starting with the lights you use most — is a straightforward improvement that pays for itself.
 

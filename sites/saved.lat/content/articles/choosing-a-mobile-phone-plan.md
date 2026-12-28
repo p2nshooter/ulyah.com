@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - Federal Communications Commission: Bill shock | https://www.fcc.gov/general/bill-shock
   - Federal Communications Commission: Understanding your telephone bill | https://www.fcc.gov/consumers/guides/understanding-your-telephone-bill
+image: /img/choosing-a-mobile-phone-plan.webp
+imageAlt: "Choosing a Mobile Phone Plan: How Much Data You Need, SIM-Only Deals and Contract Traps"
 ---
 For many households, mobile phone plans are one of those monthly payments that quietly grow over time. A contract taken out years ago keeps rolling, the phone was paid off long ago but the bill stayed the same, and nobody has checked whether the data allowance matches how the family actually uses their phones. Because phone plans are complicated, with bundles, extras and different contract lengths, it is easy to pay for far more than you need.
 

@@ -2,6 +2,8 @@
 slug: taking-proper-notes-in-class-how-ole-went-from-copying-to-taking
 title: "Taking proper notes in class: How Ole went from copying to taking notes wisely"
 description: Ole writes down everything in class and still understands little afterwards. How to recognize important things, work with abbreviations and the Cornell method and follow up on your notes.
+image: /img/richtig-mitschreiben.webp
+imageAlt: "Taking proper notes in class: How Ole went from copying to taking notes wisely"
 ---
 Ole's hand hurt. Mr. Neumann spoke quickly and Ole tried to write down every word. “Photosynthesis takes place in the chloroplasts, using light energy…” Ole scribbled as quickly as he could. While he was still writing the word “light energy,” Mr. Neumann was already two sentences further. Ole left out a few words, made dots and hoped to understand later what was meant. At the end of the lesson he had four pages full of writing. And when he read it that evening, he barely understood anything about it.
 

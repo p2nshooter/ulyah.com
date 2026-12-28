@@ -2,6 +2,8 @@
 slug: recognizing-a-sick-pet-bird-warning-signs-emergencies-first-aid-and
 title: "Recognizing a sick pet bird: warning signs, emergencies, first aid and how to get to the bird veterinarian"
 description: "How you can tell that a budgie, cockatiel or canary is sick: behavior, breathing, feces, weight and feathers, typical emergencies such as laying distress, first aid and prevention."
+image: /img/kranken-ziervogel-erkennen.webp
+imageAlt: "Recognizing a sick pet bird: warning signs, emergencies, first aid and how to get to the bird veterinarian"
 ---
 Birds are masters at hiding illness. In nature they are prey animals, and a bird that shows weakness will quickly become prey or be abandoned by the flock. Budgies, cockatiels and canaries have also maintained this strategy in the apartment. If a pet bird shows clear signs of illness, it is often seriously ill. This makes it all the more important to recognize early and subtle changes and to act quickly.
 

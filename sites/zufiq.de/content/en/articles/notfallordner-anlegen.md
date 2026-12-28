@@ -2,6 +2,8 @@
 slug: create-an-emergency-folder-everything-important-in-one-place-in-the
 title: "Create an emergency folder: Everything important in one place in the event of an emergency"
 description: "Create an emergency folder in a weekend: which documents, powers of attorney, contacts and access belong in it and how relatives can quickly find it in an emergency."
+image: /img/notfallordner-anlegen.webp
+imageAlt: "Create an emergency folder: Everything important in one place in the event of an emergency"
 ---
 Nobody likes to think about accidents, serious illnesses or their own death. And yet it is precisely in moments like these that we see how much order is worth. If a person suddenly comes to the hospital, relatives often need to know within a few hours: Is there a living will? Who gets to make decisions? Which health insurance company is the person insured with? Which bills continue to run and where are the keys?
 

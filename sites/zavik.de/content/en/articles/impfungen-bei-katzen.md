@@ -2,6 +2,8 @@
 slug: vaccinations-for-cats-which-ones-are-necessary-and-when
 title: "Vaccinations for cats: which ones are necessary and when?"
 description: "Cat flu, cat disease, rabies and leukosis: which vaccinations indoor cats and outdoor cats need, how the basic immunization for kittens works and how often it is boosted."
+image: /img/impfungen-bei-katzen.webp
+imageAlt: "Vaccinations for cats: which ones are necessary and when?"
 ---
 Vaccinations are among the most effective ways to protect cats from serious infectious diseases. Diseases such as cat disease, which used to kill entire litters, have become rare thanks to vaccinations. At the same time, many owners ask themselves whether their indoor cat needs to be vaccinated at all and how often a booster is really necessary.
 

@@ -2,6 +2,8 @@
 slug: keeping-a-canary-companionship-flight-space-bathing-food-singing-and
 title: "Keeping a canary: companionship, flight space, bathing, food, singing and moulting"
 description: "Keeping canaries appropriate to their species: origin and breeds, why they need companions and flight space, aviary and furnishings, feeding with green and sprouted food, bathing, moulting and health."
+image: /img/kanarienvogel-halten.webp
+imageAlt: "Keeping a canary: companionship, flight space, bathing, food, singing and moulting"
 ---
 Canaries have been faithful companions of humans for centuries. They were brought to Europe from their home on the Canary Islands as early as the 16th century, and their singing has thrilled generations of people. Today there are countless colors and shapes, from the classic yellow canary to red, white and crested breeds. But even though canaries are considered “simple” birds, they have clear needs that are not met in many households.
 

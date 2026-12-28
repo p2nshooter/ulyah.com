@@ -2,6 +2,8 @@
 slug: borrow-share-exchange-own-less-and-still-use-everything
 title: "Borrow, share, exchange: Own less and still use everything"
 description: "Borrow, share, exchange instead of buying: libraries of things, neighborhood portals, exchanges and sharing offers, with tips on insurance, appointments and fairness."
+image: /img/leihen-teilen-tauschen.webp
+imageAlt: "Borrow, share, exchange: Own less and still use everything"
 ---
 It is often said that a drill is only actually used for a few minutes in its lifespan. It's hard to say whether the exact number is correct, but everyone knows the principle from their own experience: the ladder is in the basement for eleven months, the raclette grill is on the table on New Year's Eve, the tent is waiting for the next summer, and the high-pressure cleaner cleans the terrace once a year. We don't need many of the things we own often, we only need their function occasionally.
 

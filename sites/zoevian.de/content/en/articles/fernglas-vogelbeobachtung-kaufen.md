@@ -2,6 +2,8 @@
 slug: buy-binoculars-for-bird-watching-8-42-or-10-42-and-what-really-matters
 title: "Buy binoculars for bird watching: 8×42 or 10×42 and what really matters"
 description: "Find the right binoculars for bird watching: magnification and lens explained, field of view, close focusing distance, light intensity, weight, wearer of glasses, price ranges and spotting scope."
+image: /img/fernglas-vogelbeobachtung-kaufen.webp
+imageAlt: "Buy binoculars for bird watching: 8×42 or 10×42 and what really matters"
 ---
 A good pair of binoculars changes bird watching fundamentally. Suddenly you see the fine lines on the chest of a song thrush, the yellow eye ring of the blackbird and the tiny white wing bars of a chaffinch sitting in a tree thirty meters away. Many bird species cannot be identified with certainty without binoculars. But the choice is large, and the numbers on the cases are more confusing than helpful.
 

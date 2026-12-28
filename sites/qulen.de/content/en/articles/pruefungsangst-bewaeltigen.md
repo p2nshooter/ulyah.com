@@ -2,6 +2,8 @@
 slug: getting-exam-anxiety-under-control-yusuf-s-journey-through-the-final
 title: "Getting exam anxiety under control: Yusuf's journey through the final exams"
 description: Yusuf has trouble sleeping before the final exams and is sure he will forget everything. How he and his guidance counselor reduced his fear week by week.
+image: /img/pruefungsangst-bewaeltigen.webp
+imageAlt: "Getting exam anxiety under control: Yusuf's journey through the final exams"
 ---
 It was just after three in the morning and Yusuf lay awake. He went through the binomial formulas in his head. The first came immediately. He faltered on the second one, and everything else slipped into this little hole: the comma rules, the English tenses, the poetry analysis. “I’m forgetting everything,” he thought. “I’m sitting there and it’s all gone.” There were still six weeks until the first final exam.
 

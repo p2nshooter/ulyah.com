@@ -9,6 +9,8 @@ change: Sources added and the guide checked against them
 sources:
   - U.S. Department of Energy: Energy Saver guide – tips on saving money and energy at home (PDF) | https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf
   - U.S. Department of Energy: Estimating appliance and home electronic energy use | https://www.energy.gov/energysaver/estimating-appliance-and-home-electronic-energy-use
+image: /img/extend-the-life-of-appliances.webp
+imageAlt: "Making Appliances Last: Simple Maintenance for Fridges, Washers and More"
 ---
 Household appliances are some of the most expensive things most families buy, and when one breaks down unexpectedly, the cost of a replacement — plus delivery, installation and disposal of the old one — can upset a carefully planned budget. The good news is that many breakdowns are caused by problems that simple, regular care can prevent: blocked filters, clogged seals, dust-covered coils and overloading.
 

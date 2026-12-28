@@ -2,6 +2,8 @@
 slug: native-shrubs-for-birds-16-bird-food-plants-with-flowers-fruits-and
 title: "Native shrubs for birds: 16 bird food plants with flowers, fruits and location"
 description: "Hawthorn, elderberry, mountain ash, blackthorn and more: the best native shrubs for birds, when they bloom and fruit, which birds use them and how to plant a bird hedge."
+image: /img/heimische-straeucher-fuer-voegel.webp
+imageAlt: "Native shrubs for birds: 16 bird food plants with flowers, fruits and location"
 ---
 If you want to help birds permanently, plant bushes. A single hawthorn provides flowers for insects in spring, nesting sites in its thorny branches in summer, and red fruit for blackbirds, thrushes, and waxwings in fall. Native shrubs are a source of food, nursery and shelter at the same time. Many exotic ornamental trees such as cherry laurel or thuja always look green, but are largely useless for our birds and insects.
 

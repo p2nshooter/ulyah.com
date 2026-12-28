@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - NHTSA: Bike ABC quick check | https://www.nhtsa.gov/document/bike-abc-quick-check
   - NHTSA: Bicycle safety | https://www.nhtsa.gov/road-safety/bicycle-safety
+image: /img/bike-maintenance-basics.webp
+imageAlt: "Basic Bike Maintenance: Keep Your Bicycle Safe, Smooth and Cheap to Run"
 ---
 A bicycle is one of the cheapest ways to get around: no fuel, no parking charges, and exercise built into the journey. But a bike that is neglected soon becomes slow, noisy and unsafe, and the repair bill for worn-out chains, cassettes and brake parts can come as a surprise. Most of that wear is preventable with a few minutes of care each week and some simple skills anyone can learn.
 

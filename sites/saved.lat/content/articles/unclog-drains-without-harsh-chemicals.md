@@ -9,6 +9,8 @@ sources:
   - Poison Control (poison.org): What is in drain cleaner? | https://www.poison.org/articles/whats-in-drain-cleaner
   - Poison Control (poison.org): Cleaning products | https://www.poison.org/poison-prevention-by-substances/cleaning-products
   - U.S. EPA WaterSense: Home maintenance | https://www.epa.gov/watersense/home-maintenance
+image: /img/unclog-drains-without-harsh-chemicals.webp
+imageAlt: "Unblocking Drains Without Harsh Chemicals: Plungers, Traps and Prevention"
 ---
 A slow or blocked drain is one of those problems that always seems to happen at the worst moment: the sink fills with dirty water just before guests arrive, or the shower turns into a paddling pool on a busy morning. The temptation is to pour in a bottle of strong chemical drain cleaner, or to call a plumber straight away. Yet most household blockages are close to the plughole and can be cleared with simple tools, a little patience and no harsh chemicals at all.
 

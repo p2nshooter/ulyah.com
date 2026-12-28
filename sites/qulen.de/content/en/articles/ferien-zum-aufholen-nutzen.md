@@ -2,6 +2,8 @@
 slug: using-vacation-to-catch-up-how-emil-caught-up-on-english-during-the
 title: "Using vacation to catch up: How Emil caught up on English during the summer vacation and still had vacation"
 description: Emil is threatened with a five in English and has six weeks of summer vacation ahead of him. How you can specifically close gaps during the holidays, build an easy plan and still not miss out on…
+image: /img/ferien-zum-aufholen-nutzen.webp
+imageAlt: "Using vacation to catch up: How Emil caught up on English during the summer vacation and still had vacation"
 ---
 The certificate was on the kitchen table and no one said anything. English: poor. Including the sentence that Emil had already feared: “The transfer is at risk if the performance in English does not improve.” Emil's mother read it twice. Then she sighed and said, "Now what? Six weeks of vacation?" Emil stared at the page. He was so looking forward to the holidays. Two weeks of camp with the Boy Scouts, outdoor pool, bike tours. Now it looked like he would be sitting at a desk for six weeks.
 

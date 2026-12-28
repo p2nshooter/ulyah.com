@@ -2,6 +2,8 @@
 slug: designing-presentation-slides-how-kemal-learned-that-less-text-on-the
 title: "Designing presentation slides: How Kemal learned that less text on the slide has more impact"
 description: "Kemal's slides are full of text, and the class reads instead of listening. How good presentation slides are structured and how images, diagrams and presentations work together."
+image: /img/praesentationsfolien-gestalten.webp
+imageAlt: "Designing presentation slides: How Kemal learned that less text on the slide has more impact"
 ---
 Kemal clicked on the next slide. Like all the others, it was full to the brim with text. Twelve bullet points, each almost a whole sentence, in small font so that everything fit. Kemal read the bullet points one by one. After the third slide, he noticed someone in the second row yawning. In the back row, someone was typing on their cell phone under the table. And Ms. Wagner, the teacher, had stopped looking at him and was reading along silently instead. Kemal spoke faster. He just wanted to finish.
 

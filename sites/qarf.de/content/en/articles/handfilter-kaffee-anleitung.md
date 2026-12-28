@@ -2,6 +2,8 @@
 slug: hand-filter-brew-coffee-by-hand-step-by-step
 title: "Hand filter: Brew coffee by hand, step by step"
 description: With a hand filter, paper and kettle, you can brew clear, aromatic coffee. Ratio, grinding degree, temperature, blooming and pouring technique explained simply.
+image: /img/handfilter-kaffee-anleitung.webp
+imageAlt: "Hand filter: Brew coffee by hand, step by step"
 ---
 The hand filter is perhaps the most underrated coffee method of all. A porcelain or plastic cone, a paper filter and hot water, that's all you need. And yet a carefully brewed filter coffee can taste so clear and complex that you can almost taste the origin of the bean. The method has a tradition in Germany: in 1908, Melitta Bentz in Dresden had her coffee filter protected with a paper insert. Today there are many shapes, from the classic Melitta trapezoid to the conical V60 to the flat bottom filter. In this guide, you'll learn how to brew a good cup with each of them.
 
