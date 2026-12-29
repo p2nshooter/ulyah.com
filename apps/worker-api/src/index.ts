@@ -14,6 +14,7 @@ import { analyticsRoute } from "./routes/analytics.js";
 import { geoRoute } from "./routes/geo.js";
 import { grantRoute } from "./routes/grant.js";
 import { pusatRoute } from "./routes/pusat.js";
+import { penulisRoute } from "./routes/penulis.js";
 import { adopsPublicRoute } from "./routes/adops.js";
 import { saleRoute } from "./routes/site-sale.js";
 import { adopsTick } from "./lib/adops/runner.js";
@@ -156,6 +157,7 @@ app.route("/geo", geoRoute);
 app.route("/grant", grantRoute);
 // Penulis naskah pusat komando mesin (pusat/): token bersama, bukan untuk pengunjung.
 app.route("/pusat", pusatRoute);
+app.route("/penulis", penulisRoute);
 
 // WebSocket gateway to the singleton KeyPoolCoordinator (§13.1)
 app.get("/keypool/connect", async (c) => {

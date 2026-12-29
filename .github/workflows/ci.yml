@@ -176,6 +176,11 @@ jobs:
       - name: Check the key pool is in R2 (create-once, compare-and-swap, no D1)
         run: npx tsx scripts/check-keypool-r2.ts
 
+      # Pintu penulis Media Bahari (pemilik, 29 Des 2026: „Manfaatin ini“): hanya mesin p2nshooter/axtodev cabang main, satu
+      # kunci Google milik pemilik yang tetap, kunci sumbangan tidak dipakai, hanya model yang selalu gratis.
+      - name: Check the Media Bahari writer door (OIDC, one key, free model only)
+        run: npx tsx scripts/check-penulis.ts
+
       # The English editions of the German and Spanish article sites (owner, 22 Nov 2026): Markdown survives, masked
       # material comes back byte for byte, a half-translated or shortened document is refused, dawa.im excluded.
       - name: Check the article-site English engine
