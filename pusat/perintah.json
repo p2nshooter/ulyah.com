@@ -1,6 +1,6 @@
 {
- "hari": "2026-12-28",
- "dibuat": "2026-12-28T21:33:42.045Z",
+ "hari": "2026-12-29",
+ "dibuat": "2026-12-29T04:41:21.682Z",
  "total": {
   "film": 2,
   "artikel": 195,
@@ -9,12 +9,12 @@
   "karya NFT": 750
  },
  "naskah": {
-  "film": 0,
+  "film": 2,
   "berita": 8,
   "stok_film": {
-   "aisign": 3
+   "aisign": 1
   },
-  "stok_berita": 0
+  "stok_berita": 6
  },
  "mesin": {
   "ulyah.com": [
