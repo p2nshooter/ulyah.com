@@ -56,6 +56,12 @@ async function main() {
   await simpan(4, "google-ai-studio", "GEMINI_KLIEN", "2026-07-01 08:00:02", 7);
   for (let i = 10; i < 24; i += 1) await simpan(i, "google-ai-studio", `GEMINI_KEY_${i}`, `2026-07-01 08:00:${i}`);
   for (let i = 30; i < 44; i += 1) await simpan(i, "groq", `GROQ_KEY_${i}`, `2026-07-01 08:00:${i - 20}`);
+  // dua kunci terbaru tersimpan dengan sandi lama yang tidak bisa dibuka lagi: dilewati, bukan menggagalkan permintaan
+  for (const i of [23, 22]) {
+    const o = r2.objects.get(`c/ai_key_pool/${i}.json`)!;
+    const lama = await encryptApiKey(`google-ai-studio-kunci-${i}`, Buffer.from(crypto.getRandomValues(new Uint8Array(32))).toString("base64"));
+    o.body = JSON.stringify({ ...JSON.parse(o.body), key_ref: lama.ciphertext, key_iv: lama.iv });
+  }
   forgetPool();
 
   const panggilan: { url: string; kunci: string; isi: Record<string, never> }[] = [];
@@ -82,7 +88,7 @@ async function main() {
   let j = (await r.json()) as Record<string, unknown>;
   assert.equal(r.status, 200);
   assert.deepEqual([j.text, j.tuntas, j.masuk, j.keluar], ["Halo dunia", true, 11, 3], "bagian berpikir tidak ikut");
-  assert.equal(panggilan[0]!.kunci, "google-ai-studio-kunci-10", "kunci pertama dari tempelan pemilik, bukan sumbangan");
+  assert.equal(panggilan[0]!.kunci, "google-ai-studio-kunci-21", "kunci terbaru dari tempelan pemilik yang bisa dibuka, bukan sumbangan");
   assert.match(panggilan[0]!.url, /models\/gemma-4-31b-it:generateContent$/);
   assert.ok(!panggilan[0]!.url.includes("kunci"));
   for (let i = 0; i < 5; i += 1) await minta(t);
@@ -103,15 +109,21 @@ async function main() {
   assert.deepEqual(bacaBatas("PerMinute"), { harian: false, detik: 30 });
   ok("batas gratis habis: berhenti, bukan memutar kunci");
 
-  jawab = () => new Response(JSON.stringify({ error: { code: 400, message: "API key not valid. google-ai-studio-kunci-10", status: "INVALID_ARGUMENT", details: [{ reason: "API_KEY_INVALID" }] } }), { status: 400 });
+  jawab = () => new Response(JSON.stringify({ error: { code: 400, message: "API key not valid. google-ai-studio-kunci-21", status: "INVALID_ARGUMENT", details: [{ reason: "API_KEY_INVALID" }] } }), { status: 400 });
   r = await minta(t);
   const teks = await r.text();
   assert.equal(r.status, 503);
   assert.ok(!teks.includes("google-ai-studio-kunci"), "isi galat Google tidak ikut keluar");
-  assert.equal((await getKeyRow(env, 10))?.status, "pending_verification");
+  assert.equal((await getKeyRow(env, 21))?.status, "pending_verification");
   for (let i = 0; i < 6; i += 1) await minta(t);
   assert.equal(new Set(panggilan.map((x) => x.kunci)).size, 4, "paling banyak tiga penggantian kunci mati per hari");
   ok("kunci mati diganti, paling banyak tiga kali sehari, tanpa membocorkan apa pun");
+
+  const rusak = { ...(env as object), MEDIA_R2: { get: async () => { throw new TypeError("putus di AIzaSyContohKunciYangPanjangSekali1234"); } } } as never;
+  r = await app.request("/penulis/tulis", { method: "POST", headers: { authorization: `Bearer ${t}` }, body: JSON.stringify({ prompt: "x" }) }, rusak);
+  assert.equal(r.status, 500);
+  assert.deepEqual(await r.json(), { error: "galat TypeError: putus di …" });
+  ok("galat tak terduga menyebut sebabnya tanpa kunci");
 
   const baris = (id: number, created_at: string, x = {}) => ({ id, provider: "google-ai-studio", scope: "tts", status: "active", created_at, donor_label: `K${id}`, donated_by_client_id: null, ...x }) as never;
   assert.equal(milikPemilik(Array.from({ length: 11 }, (_, i) => baris(i, `2026-07-01T08:00:${10 + i}Z`))).length, 0, "11 kunci bukan tempelan");
