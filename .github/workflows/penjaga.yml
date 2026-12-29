@@ -34,7 +34,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           CABANG: ${{ github.event.repository.default_branch }}
-          MESIN: pusat.yml=13 film.yml=12 mesin-artikel.yml=9 mesin-artikel-kaggle.yml=13 foto-artikel-colab.yml=26 kolam-ai.yml=15
+          MESIN: pusat.yml=13 film.yml=12 mesin-artikel.yml=12 mesin-artikel-kaggle.yml=26 foto-artikel-colab.yml=40 kolam-ai.yml=15
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}

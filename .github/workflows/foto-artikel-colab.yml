@@ -5,7 +5,6 @@ name: Foto artikel di Colab
 on:
   schedule:
     - cron: "40 3 * * *"
-    - cron: "40 13 * * *"
   workflow_dispatch:
     inputs:
       maks: { description: "paling banyak berapa foto", default: "300" }
