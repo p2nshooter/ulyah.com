@@ -69,26 +69,52 @@ interface Pilihan {
 }
 const hariIni = () => new Date().toISOString().slice(0, 10);
 
-/** Kunci tetap mesin ini; dipilih sekali, lalu disimpan. Diganti hanya bila Google menolaknya sebagai kunci. */
+/** Isi kunci, atau null bila berkasnya tidak ada atau tersimpan dengan sandi lama yang tidak bisa dibuka lagi. */
+async function bukaKunci(env: Env, id: number): Promise<string | null> {
+  const row = await getKeyRow(env, id);
+  if (!row?.key_ref) return null;
+  try {
+    return (await decryptApiKey({ ciphertext: row.key_ref, iv: row.key_iv }, env.KEY_ENCRYPTION_SECRET)).trim() || null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Kunci tetap mesin ini; dipilih sekali, lalu disimpan. Diganti hanya bila Google menolaknya sebagai kunci. Yang dicoba lebih dulu:
+ * kunci yang lulus uji terakhirnya, dari tempelan terbaru. Kunci yang tidak bisa dibuka dilewati dan dicatat supaya tidak dicoba lagi.
+ */
 async function kunciTetap(env: Env): Promise<{ id: number; rawKey: string; p: Pilihan } | null> {
   if (!env.MEDIA_R2) return null;
-  let p = ((await (await env.MEDIA_R2.get(PILIHAN))?.json()) as Pilihan | undefined) ?? null;
-  if (!p?.id) {
-    const mati = p?.mati ?? [];
-    const calon = milikPemilik(await listKeySummaries(env)).find((k) => !mati.includes(k.id) && k.status !== "rejected");
-    if (!calon) return null;
-    p = { id: calon.id, mati, hari: p?.hari ?? hariIni(), ganti: p?.ganti ?? 0 };
-    await env.MEDIA_R2.put(PILIHAN, JSON.stringify(p));
+  const p = ((await (await env.MEDIA_R2.get(PILIHAN))?.json()) as Pilihan | undefined) ?? { id: 0, mati: [], hari: hariIni(), ganti: 0 };
+  if (p.id) {
+    const rawKey = await bukaKunci(env, p.id);
+    if (rawKey) return { id: p.id, rawKey, p };
+    p.mati = [...p.mati, p.id];
   }
-  const row = await getKeyRow(env, p.id);
-  if (!row) return null;
-  return { id: p.id, rawKey: await decryptApiKey({ ciphertext: row.key_ref, iv: row.key_iv }, env.KEY_ENCRYPTION_SECRET), p };
+  const nilai = (k: KeySummary) => (k.last_test_passed ? 2 : 0) + (k.status === "active" ? 1 : 0);
+  const calon = milikPemilik(await listKeySummaries(env))
+    .filter((k) => !p.mati.includes(k.id) && k.status !== "rejected")
+    .reverse()
+    .sort((a, b) => nilai(b) - nilai(a));
+  for (const k of calon.slice(0, 15)) {
+    const rawKey = await bukaKunci(env, k.id);
+    if (!rawKey) {
+      p.mati.push(k.id);
+      continue;
+    }
+    const baru = { ...p, id: k.id, mati: p.mati.slice(-200) };
+    await env.MEDIA_R2.put(PILIHAN, JSON.stringify(baru));
+    return { id: k.id, rawKey, p: baru };
+  }
+  await env.MEDIA_R2.put(PILIHAN, JSON.stringify({ ...p, id: 0, mati: p.mati.slice(-200) }));
+  return null;
 }
 
 async function tandaiMati(env: Env, p: Pilihan): Promise<boolean> {
   const ganti = p.hari === hariIni() ? p.ganti + 1 : 1;
   if (ganti > GANTI_MAKS) return false;
-  await env.MEDIA_R2?.put(PILIHAN, JSON.stringify({ id: 0, mati: [...p.mati, p.id].slice(-50), hari: hariIni(), ganti }));
+  await env.MEDIA_R2?.put(PILIHAN, JSON.stringify({ id: 0, mati: [...p.mati, p.id].slice(-200), hari: hariIni(), ganti }));
   await setKeyState(env, p.id, { status: "pending_verification", passed: false });
   return true;
 }
@@ -110,6 +136,9 @@ penulisRoute.use("*", async (c, next) => {
   c.header("Cache-Control", "no-store");
   c.header("x-no-edge-cache", "1");
 });
+
+/** Galat yang tidak terduga: sebabnya disebut singkat supaya mesin bisa dirawat; apa pun yang mirip kunci disamarkan. */
+penulisRoute.onError((e, c) => c.json({ error: `galat ${e.name}: ${e.message.replace(/[\w-]{20,}/g, "…").slice(0, 90)}` }, 500));
 
 penulisRoute.post("/tulis", async (c) => {
   const b = (await c.req.json().catch(() => null)) as { model?: string; system?: string; prompt?: string; maxTokens?: number; temperature?: number } | null;
