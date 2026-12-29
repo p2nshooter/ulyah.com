@@ -1,20 +1,20 @@
 {
  "hari": "2026-12-29",
- "dibuat": "2026-12-29T04:41:21.682Z",
+ "dibuat": "2026-12-29T13:38:46.459Z",
  "total": {
-  "film": 2,
-  "artikel": 195,
-  "berita": 22,
-  "foto": 300,
+  "film": 1,
+  "artikel": 90,
+  "berita": 100,
+  "foto": 150,
   "karya NFT": 750
  },
  "naskah": {
-  "film": 2,
-  "berita": 8,
+  "film": 0,
+  "berita": 0,
   "stok_film": {
-   "aisign": 1
+   "aisign": 3
   },
-  "stok_berita": 6
+  "stok_berita": 14
  },
  "mesin": {
   "ulyah.com": [
@@ -32,28 +32,28 @@
    },
    {
     "alur": "mesin-artikel.yml",
-    "jam": 9,
-    "target": 35,
+    "jam": 12,
+    "target": 20,
     "satuan": "artikel"
    },
    {
     "alur": "mesin-artikel-kaggle.yml",
-    "jam": 13,
-    "target": 150,
+    "jam": 26,
+    "target": 60,
     "satuan": "artikel"
    },
    {
     "alur": "foto-artikel-colab.yml",
-    "jam": 26,
-    "target": 300,
+    "jam": 40,
+    "target": 150,
     "satuan": "foto"
    }
   ],
   "aisign": [
    {
     "alur": "film.yml",
-    "jam": 10,
-    "target": 2,
+    "jam": 26,
+    "target": 1,
     "satuan": "film"
    }
   ],
@@ -67,9 +67,9 @@
   ],
   "axtodev": [
    {
-    "alur": "mesin-berita.yml",
-    "jam": 20,
-    "target": 22,
+    "alur": "tim-berita.yml",
+    "jam": 5,
+    "target": 100,
     "satuan": "berita"
    }
   ],
