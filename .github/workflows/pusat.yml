@@ -2,7 +2,7 @@ name: Pusat komando mesin
 # Pemilik, 28 Des 2026: satu atau dua CPU sebagai pusat — berjalan lebih dulu, mencari informasi, menulis naskah dan narasi, membagi
 # tugas dan jumlahnya ke semua mesin di semua repo setiap hari, tanpa duplikat dan tanpa berhenti. GPU tinggal menggambar.
 #   perintah  CPU 1: menghitung hasil semua mesin, menulis pusat/perintah.json dan pusat/PERINTAH-HARI-INI.md
-#   tulis     CPU 2: naskah film tiga kanal dan berita Media Bahari (pusat/otak.py: gudang kunci situs → GitHub Models → CPU ini)
+#   tulis     CPU 2: naskah film (pusat/otak.py: gudang kunci situs → GitHub Models → CPU ini)
 #   terima    judul dan isi ganda ditolak, sisanya masuk antrean pusat/naskah/
 # Semuanya gratis: runner repo publik, model gratis. Kunci tidak pernah keluar dari Worker.
 on:
@@ -53,13 +53,13 @@ jobs:
 
   tulis:
     needs: perintah
-    if: inputs.tulis != 'tidak' && (needs.perintah.outputs.film != '0' || needs.perintah.outputs.bahari != '0')
+    if: inputs.tulis != 'tidak' && needs.perintah.outputs.film != '0'
     runs-on: ubuntu-latest
     timeout-minutes: 340
     strategy:
       fail-fast: false
       matrix:
-        bagian: [film, bahari]
+        bagian: [film]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -81,12 +81,6 @@ jobs:
         if: matrix.bagian == 'film' && needs.perintah.outputs.film != '0'
         env: { MENIT: "290" }
         run: python3 pusat/tulis.py film kerja out
-      - name: Cari dan tulis berita Media Bahari
-        if: matrix.bagian == 'bahari' && needs.perintah.outputs.bahari != '0'
-        env: { MENIT: "290" }
-        run: |
-          git clone -q --depth 1 https://github.com/p2nshooter/axtodev "$RUNNER_TEMP/axtodev"
-          python3 pusat/tulis.py bahari kerja out "$RUNNER_TEMP/axtodev/mesin-berita"
       - name: Sumber tulisan yang dipakai
         if: always()
         run: |
