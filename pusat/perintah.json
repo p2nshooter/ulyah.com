@@ -1,6 +1,6 @@
 {
  "hari": "2026-12-30",
- "dibuat": "2026-12-30T03:34:13.595Z",
+ "dibuat": "2026-12-30T12:55:17.968Z",
  "total": {
   "film": 1,
   "artikel": 90,
@@ -14,7 +14,7 @@
   "stok_film": {
    "aisign": 3
   },
-  "stok_berita": 13
+  "stok_berita": 12
  },
  "mesin": {
   "ulyah.com": [
