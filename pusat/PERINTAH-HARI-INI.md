@@ -1,30 +1,30 @@
 # Perintah pusat — 2026-12-31
 
-Dibuat 2026-12-31 03:44 UTC oleh pusat komando (pusat/pusat.mjs). Semua mesin mengikuti pusat/perintah.json.
+Dibuat 2026-12-31 13:13 UTC oleh pusat komando (pusat/pusat.mjs). Semua mesin mengikuti pusat/perintah.json.
 
 ## Target hari ini
 
 - Film: **1** · Artikel: **90** · Berita: **100** · Foto artikel: **150** · Karya NFT: **750**
-- Naskah yang ditulis pusat pada giliran ini: 0 film dan 0 berita. Naskah siap di antrean: film aisign 3; berita 6
+- Naskah yang ditulis pusat pada giliran ini: 0 film dan 0 berita. Naskah siap di antrean: film aisign 3; berita 0
 
 ## Pembagian mesin
 
 | Mesin | Alat | Target per hari | Kemarin | Hari ini sejauh ini | 24 jam terakhir |
 |---|---|---|---|---|---|
-| Pusat: perintah dan naskah | CPU GitHub | - | - | - | 2× berhasil, 0× gagal, sedang jalan (terakhir 2026-12-30 23:14) |
-| Film AI SIGN | Colab T4 + CPU GitHub | 1 film | 1 | 0 | 2× berhasil, 0× gagal (terakhir 2026-12-30 22:03) |
+| Pusat: perintah dan naskah | CPU GitHub | - | - | - | 2× berhasil, 0× gagal, sedang jalan (terakhir 2026-12-31 03:44) |
+| Film AI SIGN | Colab T4 + CPU GitHub | 1 film | 1 | 0 | 1× berhasil, 0× gagal, sedang jalan (terakhir 2026-12-30 22:03) |
 | Film v-deo (berhenti) | Colab T4 + CPU GitHub | - | 0 | 0 | 0× berhasil, 0× gagal (terakhir 2026-12-28 10:37) |
 | Film ulyah.com (berhenti) | Colab T4 + CPU GitHub | - | 0 | 0 | 0× berhasil, 0× gagal (terakhir 2026-12-28 10:44) |
-| Berita Media Bahari, enam bahasa | timnya sendiri: Gemma 4, Workers AI, CPU GitHub | 100 berita | 55 | 25 | 7× berhasil, 0× gagal, sedang jalan (terakhir 2026-12-31 01:24) |
-| Artikel harian 35 situs | Workers AI + kunci gratis | 20 artikel | 20 | 0 | 3× berhasil, 0× gagal (terakhir 2026-12-30 23:58) |
+| Berita Media Bahari, enam bahasa | timnya sendiri: Gemma 4, Workers AI, CPU GitHub | 100 berita | 6 | 74 | 7× berhasil, 2× gagal (terakhir 2026-12-31 09:38) |
+| Artikel harian 35 situs | Workers AI + kunci gratis | 20 artikel | 20 | 25 | 3× berhasil, 0× gagal (terakhir 2026-12-31 08:07) |
 | Artikel tambahan 35 situs | Kaggle akun A, 5 lajur CPU | 60 artikel | - | - | 0× berhasil, 5× gagal (terakhir 2026-12-28 08:44) |
-| Foto artikel | Colab T4 | 150 foto | 20 | 0 | 1× berhasil, 0× gagal (terakhir 2026-12-30 11:14) |
-| Artikel 5 situs th | Workers AI + GitHub Models | 10 artikel | 16 | 9 | 13× berhasil, 0× gagal (terakhir 2026-12-31 01:11) |
-| Lukisan Paviliun | Kaggle akun B, GPU T4 x2 | 700 karya NFT | 10 | 5 | 0× berhasil, 2× gagal (terakhir 2026-12-28 01:42) |
-| Salon AXTO | Workers AI | - | - | - | 4× berhasil, 0× gagal (terakhir 2026-12-31 01:46) |
-| Bangun ulang situs museum | CPU GitHub | - | - | - | 5× berhasil, 0× gagal (terakhir 2026-12-31 01:54) |
-| Studio Rubiy | Workers AI | 50 karya NFT | - | - | 10× berhasil, 0× gagal (terakhir 2026-12-31 00:44) |
-| Pelukis alhuda | Workers AI | - | - | - | 4× berhasil, 0× gagal (terakhir 2026-12-31 02:17) |
+| Foto artikel | Colab T4 | 150 foto | 20 | 25 | 1× berhasil, 0× gagal (terakhir 2026-12-31 11:31) |
+| Artikel 5 situs th | Workers AI + GitHub Models | 10 artikel | 16 | 10 | 13× berhasil, 0× gagal (terakhir 2026-12-31 07:57) |
+| Lukisan Paviliun | Kaggle akun B, GPU T4 x2 | 700 karya NFT | 10 | 10 | 0× berhasil, 2× gagal (terakhir 2026-12-28 01:42) |
+| Salon AXTO | Workers AI | - | - | - | 3× berhasil, 0× gagal (terakhir 2026-12-31 09:26) |
+| Bangun ulang situs museum | CPU GitHub | - | - | - | 5× berhasil, 2× gagal (terakhir 2026-12-31 09:33) |
+| Studio Rubiy | Workers AI | 50 karya NFT | - | - | 8× berhasil, 0× gagal (terakhir 2026-12-31 09:54) |
+| Pelukis alhuda | Workers AI | - | - | - | 4× berhasil, 0× gagal (terakhir 2026-12-31 10:22) |
 
 ## Pembagian GPU dan CPU
 
@@ -43,8 +43,8 @@ Dibuat 2026-12-31 03:44 UTC oleh pusat komando (pusat/pusat.mjs). Semua mesin me
 ## Jumlah seluruhnya
 
 - Film publik: AI SIGN 20, v-deo -, ulyah.com -
-- Artikel 35 situs: 1804 (1804 dengan foto) · artikel th: 87
-- Karya NFT: museum AXTO 2715, Rubiy -
+- Artikel 35 situs: 1829 (1829 dengan foto) · artikel th: 88
+- Karya NFT: museum AXTO 2720, Rubiy -
 
 ## Judul ganda
 
