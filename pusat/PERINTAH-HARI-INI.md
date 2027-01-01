@@ -1,6 +1,6 @@
 # Perintah pusat — 2027-01-01
 
-Dibuat 2027-01-01 03:50 UTC oleh pusat komando (pusat/pusat.mjs). Semua mesin mengikuti pusat/perintah.json.
+Dibuat 2027-01-01 13:45 UTC oleh pusat komando (pusat/pusat.mjs). Semua mesin mengikuti pusat/perintah.json.
 
 ## Target hari ini
 
@@ -11,20 +11,20 @@ Dibuat 2027-01-01 03:50 UTC oleh pusat komando (pusat/pusat.mjs). Semua mesin me
 
 | Mesin | Alat | Target per hari | Kemarin | Hari ini sejauh ini | 24 jam terakhir |
 |---|---|---|---|---|---|
-| Pusat: perintah dan naskah | CPU GitHub | - | - | - | 2× berhasil, 0× gagal, sedang jalan (terakhir 2026-12-31 23:01) |
-| Film AI SIGN | Colab T4 + CPU GitHub | 1 film | 1 | 0 | 2× berhasil, 0× gagal (terakhir 2026-12-31 21:53) |
+| Pusat: perintah dan naskah | CPU GitHub | - | - | - | 2× berhasil, 0× gagal, sedang jalan (terakhir 2027-01-01 03:50) |
+| Film AI SIGN | Colab T4 + CPU GitHub | 1 film | 1 | 0 | 1× berhasil, 0× gagal, sedang jalan (terakhir 2026-12-31 21:53) |
 | Film v-deo (berhenti) | Colab T4 + CPU GitHub | - | 0 | 0 | 0× berhasil, 0× gagal (terakhir 2026-12-28 10:37) |
 | Film ulyah.com (berhenti) | Colab T4 + CPU GitHub | - | 0 | 0 | 0× berhasil, 0× gagal (terakhir 2026-12-28 10:44) |
-| Berita Media Bahari, enam bahasa | timnya sendiri: Gemma 4, Workers AI, CPU GitHub | 100 berita | 74 | 0 | 2× berhasil, 15× gagal (terakhir 2026-12-31 09:38) |
-| Artikel harian 35 situs | Workers AI + kunci gratis | 20 artikel | 25 | 0 | 3× berhasil, 0× gagal (terakhir 2026-12-31 23:52) |
+| Berita Media Bahari, enam bahasa | timnya sendiri: Gemma 4, Workers AI, CPU GitHub | 100 berita | 74 | 0 | 0× berhasil, 22× gagal (terakhir 2026-12-31 09:38) |
+| Artikel harian 35 situs | Workers AI + kunci gratis | 20 artikel | 25 | 17 | 3× berhasil, 0× gagal (terakhir 2027-01-01 08:10) |
 | Artikel tambahan 35 situs | Kaggle akun A, 5 lajur CPU | 60 artikel | - | - | 0× berhasil, 5× gagal (terakhir 2026-12-28 08:44) |
-| Foto artikel | Colab T4 | 150 foto | 25 | 0 | 1× berhasil, 0× gagal (terakhir 2026-12-31 11:31) |
-| Artikel 5 situs th | Workers AI + GitHub Models | 10 artikel | 10 | 3 | 10× berhasil, 0× gagal, sedang jalan (terakhir 2027-01-01 03:49) |
+| Foto artikel | Colab T4 | 150 foto | 25 | 17 | 1× berhasil, 0× gagal (terakhir 2027-01-01 11:48) |
+| Artikel 5 situs th | Workers AI + GitHub Models | 10 artikel | 10 | 17 | 17× berhasil, 0× gagal (terakhir 2027-01-01 12:43) |
 | Lukisan Paviliun | Kaggle akun B, GPU T4 x2 | 700 karya NFT | 10 | 0 | 0× berhasil, 2× gagal (terakhir 2026-12-28 01:42) |
-| Salon AXTO | Workers AI | - | - | - | 3× berhasil, 0× gagal (terakhir 2027-01-01 01:58) |
-| Bangun ulang situs museum | CPU GitHub | - | - | - | 2× berhasil, 4× gagal (terakhir 2026-12-31 09:33) |
-| Studio Rubiy | Workers AI | 50 karya NFT | - | - | 6× berhasil, 0× gagal (terakhir 2027-01-01 01:22) |
-| Pelukis alhuda | Workers AI | - | - | - | 3× berhasil, 0× gagal (terakhir 2027-01-01 02:31) |
+| Salon AXTO | Workers AI | - | - | - | 3× berhasil, 0× gagal (terakhir 2027-01-01 09:47) |
+| Bangun ulang situs museum | CPU GitHub | - | - | - | 0× berhasil, 4× gagal (terakhir 2026-12-31 09:33) |
+| Studio Rubiy | Workers AI | 50 karya NFT | - | - | 20× berhasil, 0× gagal (terakhir 2027-01-01 10:18) |
+| Pelukis alhuda | Workers AI | - | - | - | 3× berhasil, 0× gagal (terakhir 2027-01-01 10:48) |
 
 ## Pembagian GPU dan CPU
 
@@ -43,7 +43,7 @@ Dibuat 2027-01-01 03:50 UTC oleh pusat komando (pusat/pusat.mjs). Semua mesin me
 ## Jumlah seluruhnya
 
 - Film publik: AI SIGN 21, v-deo -, ulyah.com -
-- Artikel 35 situs: 1829 (1829 dengan foto) · artikel th: 91
+- Artikel 35 situs: 1846 (1846 dengan foto) · artikel th: 105
 - Karya NFT: museum AXTO 2720, Rubiy -
 
 ## Judul ganda
