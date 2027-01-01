@@ -1,5 +1,5 @@
 {
- "n": 1007,
+ "n": 1008,
  "series": {
   "brief": "A gentle narrated cartoon film for children aged 3 to 8 starring Pip and Tala, with a story about a gentle giraffe in a snowy village who takes care of a tiny seed. The narrator tells the story; Pip and Tala sometimes speak in short quotes. End with the kind lesson said in one sentence.",
   "theme": "caring for nature",
@@ -32,9 +32,10 @@
      "summary": "The little plant grew slowly, needing gentle care every day. Pip helped Alto track the sunniest spots, and Tala sang soft, quiet songs to encourage its growth. Taking care of something small taught them all how wonderful nurturing can be."
     }
    ],
-   "part": 1,
+   "part": 2,
    "recaps": [
-    "Alto found a tiny seed, and Pip and Tala were curious about it. Now, they must decide the very best place for this little seed to start growing."
+    "Alto found a tiny seed, and Pip and Tala were curious about it. Now, they must decide the very best place for this little seed to start growing.",
+    "Alto's little seed is ready for its new home! Pip and Tala work together to find the warmest, safest spot in the frosty village for the seed to begin growing."
    ]
   }
  },
