@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - American Veterinary Medical Association: Loving your pet, managing the costs | https://avma.org/resources-tools/pet-owners/petcare/money-tips-caring-pet-owners
   - U.S. Food and Drug Administration: Need pet meds? Be website A.W.A.R.E. | https://www.fda.gov/animal-veterinary/animal-health-literacy/need-pet-meds-protect-yourself-and-your-pet-be-website-aware
+image: /img/saving-on-pet-care.webp
+imageAlt: "Saving Money on Pet Care Without Cutting Corners"
 ---
 Pets bring companionship, fun and comfort, but they also bring costs that are easy to underestimate: food, vet visits, vaccinations, parasite treatments, insurance, grooming, toys, bedding, and care when you go away. An unexpected illness or injury can lead to a very large bill. Over an animal's lifetime, the total can be substantial.
 

@@ -7,6 +7,8 @@ bacaan:
   - U.S. EPA: Preventing wasted food at home | https://www.epa.gov/recycle/preventing-wasted-food-home
   - FoodSafety.gov: Cold food storage chart | https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
   - USDA Food Safety and Inspection Service: Leftovers and food safety | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+image: /img/the-smart-way-to-buy-cleaning-supplies-concentrates.webp
+imageAlt: "The Smart Way to Buy Cleaning Supplies: Concentrates, Refills and Avoiding Overpriced Plastic"
 ---
 Walking through the cleaning aisle of a supermarket can feel overwhelming. Rows of brightly coloured bottles promise everything from professional-grade degreasing to delicate surface polishing, often wrapped in heavy plastic packaging. It is easy to fall into the trap of thinking that a different spray for every room is the only way to keep a home hygienic, but this habit quickly drains your household budget and fills your cupboards with clutter.
 

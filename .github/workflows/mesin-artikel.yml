@@ -9,7 +9,7 @@ name: Mesin artikel v3 (harian ≥2000 kata EN per situs, foto, hanya jatah grat
 # … berjalan hanya jika jatah gratis masih tersedia dan stop jika quota gratis habis dan aktif lg jika quota gratis ada lagi“.
 # SATU job berurutan (bukan matriks): satu anggaran neuron, buku pemakaian bersama di R2 (GraphQL terlambat beberapa menit
 # — job paralel 8 Des sempat membaca „0“ bersamaan). Tiap artikel harian langsung dikirim ke main dan deploy situsnya
-# dipicu. Jatah habis → berhenti; cron tiap jam menyala lagi dan bekerja begitu jatah pulih (00.00 UTC).
+# dipicu. Jatah habis → berhenti; cron tiap tiga jam menyala lagi dan bekerja begitu jatah pulih (00.00 UTC).
 on:
   workflow_dispatch:
     inputs:
@@ -41,7 +41,7 @@ on:
     branches: [claude/mesin-artikel-uji]
     paths: ['sites/_engine/mesin-artikel.mjs', 'sites/_engine/r2-gambar.mjs', 'sites/_engine/kolam-ai.mjs', '.github/workflows/mesin-artikel.yml']
   schedule:
-    - cron: '41 * * * *' # tiap jam (gratis; concurrency mencegah tumpang-tindih) — kuota tiap kunci pulih bergiliran
+    - cron: '41 */3 * * *' # tiap tiga jam (pemilik, 29 Des 2026: mesin artikel dikurangi, Media Bahari didahulukan)
 
 permissions:
   contents: write
@@ -66,9 +66,10 @@ jobs:
       # Pelukis Mitra (23 Des 2026): PELUKIS_MITRA = Worker di akun yang menganggur, khusus gambar artikel.
       # Worker mitra yang TERPAKAI oleh mesin ini (pemilik, 23 Des 2026: „tandai terpakai“) — jangan dipakai mesin lain:
       #   - penulis-mitra di akun Cloudflare th   (alamat dari secret PENULIS_MITRA) — teks + gambar
-      #   - penulis-mitra di akun Cloudflare axto.dev, https://mitra.axto.dev (p2nshooter/axtodev) — teks + gambar
-      #   Keduanya hanya jatah GRATIS (berhenti di 9.000 neuron/hari) dan hanya menerima job repo ini lewat token OIDC.
-      PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }} https://mitra.axto.dev
+      #   Jatah akun axto.dev dan v-deo.my.id sejak 29 Des 2026 khusus untuk Media Bahari (pemilik: „untuk engine website artikel
+      #   dan youtube lain di kurangi saja, maximalkan untuk mediabahari“), jadi alamatnya tidak dipakai lagi di sini.
+      #   Semuanya hanya jatah GRATIS (berhenti di 9.000 neuron/hari) dan hanya menerima job repo ini lewat token OIDC.
+      PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }}
       PELUKIS_MITRA: ${{ secrets.PELUKIS_MITRA }}
       AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
@@ -115,7 +116,7 @@ jobs:
       models: read
       id-token: write
     env:
-      PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }} https://mitra.axto.dev
+      PENULIS_MITRA: ${{ secrets.PENULIS_MITRA }}
       PELUKIS_MITRA: ${{ secrets.PELUKIS_MITRA }}
       AI_BARU_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       AI_BARU_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}

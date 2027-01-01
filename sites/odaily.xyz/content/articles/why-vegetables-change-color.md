@@ -3,6 +3,8 @@ title: "Why Vegetables Change Color When Cooked: Bright Greens, Gray Broccoli, B
 description: "The pigments behind vegetable colors and how heat, acid, alkaline water and time change them: keeping greens bright, red cabbage red, cauliflower white and beets vivid, plus browning and cut produce."
 category: kitchen-science
 date: 2026-11-01
+image: /img/why-vegetables-change-color.webp
+imageAlt: "Why Vegetables Change Color When Cooked: Bright Greens, Gray Broccoli, Blue Cabbage and Pink Beets"
 ---
 Drop a handful of green beans into boiling water and, within a minute, they turn a brilliant, almost glowing green. Leave them there too long and they fade to a sad olive gray. Red cabbage can turn blue or green in some cooking water. Purple green beans turn green when cooked. Cauliflower can go slightly yellow, beets stain everything pink, and cut apples and potatoes darken on the board. None of this is random. Each color comes from a particular family of pigments, and each family reacts in its own way to heat, acid, alkaline water and time.
 

@@ -2,6 +2,8 @@
 slug: the-right-litter-box-size-litter-location-and-care
 title: "The right litter box: size, litter, location and care"
 description: "Hood or open, bentonite or plant litter, how many toilets and where: a detailed guide to the litter box so that your cat enjoys using it and you keep an eye on its health."
+image: /img/die-richtige-katzentoilette.webp
+imageAlt: "The right litter box: size, litter, location and care"
 ---
 Hardly any other item in the cat household is given as little thought as the litter box. You buy one from a pet store, fill it with litter, put it in the bathroom and hope it works. Most of the time it works. But if not, things quickly become unpleasant, and uncleanliness is one of the most common reasons why cats lose their homes.
 

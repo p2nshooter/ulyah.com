@@ -2,6 +2,8 @@
 slug: preparation-of-coffee-washed-natural-honey-and-what-they-do-to-the
 title: "Preparation of coffee: washed, natural, honey and what they do to the taste"
 description: "How the coffee cherry becomes the raw bean: wet, dry and honey processing, wet hulling from Indonesia and new fermentations, with their influence on acidity, sweetness, body and fruitiness."
+image: /img/aufbereitung-gewaschen-natural-honey.webp
+imageAlt: "Preparation of coffee: washed, natural, honey and what they do to the taste"
 ---
 On many coffee packages from small roasters, next to the country and region, there is a word that initially seems puzzling: “washed”, “natural” or “honey”. This information describes the processing, i.e. the path from the ripe coffee cherry on the vine to the green raw bean, which is shipped and roasted. The preparation shapes the taste almost as much as the origin. The same variety from the same farm can taste clean and lemony when washed and, when natural, taste like blueberries and red wine. If you know the differences, it will be easier to find the coffees that you like.
 

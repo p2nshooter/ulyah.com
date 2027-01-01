@@ -9,6 +9,8 @@ sources:
   - Energy Saving Trust: Draught proofing | https://energysavingtrust.org.uk/advice/draught-proofing/
   - Energy Saving Trust: Eight quick DIY jobs to save energy | https://energysavingtrust.org.uk/energy-efficient-diy-projects/
   - U.S. Department of Energy: Do-it-yourself home energy assessments | https://www.energy.gov/energysaver/do-it-yourself-home-energy-assessments
+image: /img/draught-proofing-your-home.webp
+imageAlt: "Draught-Proofing Your Home: Doors, Windows and the Gaps You Can't See"
 ---
 A draught is warm air you have paid to heat slipping out of the house, replaced by cold air you now have to heat again. In many older homes, gaps around doors, windows, floorboards and fittings add up to the equivalent of a permanently open window. Sealing them is one of the cheapest home improvements there is: most materials cost little, the work rarely needs special skills, and the result is a warmer home that needs less heating.
 

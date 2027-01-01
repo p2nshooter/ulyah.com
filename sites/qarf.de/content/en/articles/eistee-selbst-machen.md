@@ -2,6 +2,8 @@
 slug: make-your-own-iced-tea-cold-brew-tea-shock-cooling-and-recipes
 title: "Make your own iced tea: cold brew tea, shock cooling and recipes without too much sugar"
 description: "Iced tea made from real tea: pour cold overnight or brew hot and cool on ice, the best varieties, quantities, natural sweetness, recipes with peach, lemon and mint, hygiene."
+image: /img/eistee-selbst-machen.webp
+imageAlt: "Make your own iced tea: cold brew tea, shock cooling and recipes without too much sugar"
 ---
 Store-bought iced tea is often one thing above all: sweet. Many ready-made drinks contain a lot of sugar and little tea. Homemade iced tea, on the other hand, tastes like what it is: like fresh black, green or white tea, like fruits and herbs, as sweet or unsweetened as you like it. It's easy and cheap to prepare, and you can get very different results with two methods. A tea that has been brewed cold overnight becomes soft, sweet and hardly bitter. A hot brewed and quickly cooled tea remains strong and aromatic. This guide shows both ways, the right types of tea and some tried-and-tested combinations.
 

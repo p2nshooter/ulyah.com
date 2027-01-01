@@ -2,6 +2,8 @@
 slug: the-day-before-the-exam-and-the-morning-of-the-exam-elif-s-plan-for
 title: "The day before the exam and the morning of the exam: Elif's plan for the last 24 hours"
 description: The day before the final German exam, Elif wants to go through everything again and the panic grows. Your calm plan for the day before, the morning of the exam and the first ten minutes.
+image: /img/tag-vor-der-pruefung.webp
+imageAlt: "The day before the exam and the morning of the exam: Elif's plan for the last 24 hours"
 ---
 At three o'clock in the afternoon, Elif tipped her bag onto the table in the homework group room. Two folders slipped out, the reading material with countless sticky notes, a stack of worksheets for discussion, a booklet with poem analyzes and three printed sample solutions. “I’m going to go over it all again today,” she said. “Tomorrow is German.” Her voice sounded firmer than she felt. Her stomach clenched as she looked at the pile.
 

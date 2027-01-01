@@ -28,7 +28,7 @@ export async function chatComplete(
   provider: string,
   rawKey: string,
   prompt: string,
-  opts: { model?: string; timeoutMs?: number; maxTokens?: number; baseUrl?: string } = {}
+  opts: { model?: string; timeoutMs?: number; maxTokens?: number; baseUrl?: string; system?: string; temperature?: number } = {}
 ): Promise<ChatCompletionResult> {
   const started = Date.now();
   const controller = new AbortController();
@@ -43,9 +43,10 @@ export async function chatComplete(
           method: "POST",
           headers: { "Content-Type": "application/json", "x-goog-api-key": rawKey },
           body: JSON.stringify({
+            ...(opts.system ? { systemInstruction: { parts: [{ text: opts.system }] } } : {}),
             contents: [{ parts: [{ text: prompt }] }],
             // Allow a full, multi-paragraph answer instead of a clipped reply.
-            generationConfig: { maxOutputTokens: opts.maxTokens ?? 1024, temperature: 0.5 },
+            generationConfig: { maxOutputTokens: opts.maxTokens ?? 1024, temperature: opts.temperature ?? 0.5 },
           }),
           signal: controller.signal,
         }
@@ -71,8 +72,8 @@ export async function chatComplete(
       headers,
       body: JSON.stringify({
         model: opts.model ?? DEFAULT_MODEL[provider] ?? "default",
-        messages: [{ role: "user", content: prompt }],
-        temperature: 0.5,
+        messages: [...(opts.system ? [{ role: "system", content: opts.system }] : []), { role: "user", content: prompt }],
+        temperature: opts.temperature ?? 0.5,
         max_tokens: opts.maxTokens ?? 1024,
       }),
       signal: controller.signal,

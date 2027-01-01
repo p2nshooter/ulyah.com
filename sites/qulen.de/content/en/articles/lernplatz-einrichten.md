@@ -2,6 +2,8 @@
 slug: finding-the-right-place-to-study-how-aylin-was-able-to-study-with
 title: "Finding the right place to study: How Aylin was able to study with concentration despite sharing a room"
 description: Aylin shares her room with two siblings and studies on the bed. How she found a place for concentrated learning with a learning box, a fixed corner and the city library.
+image: /img/lernplatz-einrichten.webp
+imageAlt: "Finding the right place to study: How Aylin was able to study with concentration despite sharing a room"
 ---
 Aylin lay on her stomach, the bio book on the blanket, a pillow under her elbows. She read the paragraph about photosynthesis for the fourth time. Can and Melis built a marble run on the carpet, and every time a marble whizzed down the tube, Aylin raised her head. After an hour, she knew that leaves are green because they contain chlorophyll. She had already known that beforehand.
 

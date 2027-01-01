@@ -2,6 +2,8 @@
 slug: set-priorities-recognize-what-is-important-and-consciously-leave-the
 title: "Set priorities: Recognize what is important and consciously leave the rest behind"
 description: "Set priorities when the list never ends: separate urgent and important, use your own values as a compass, choose one main thing per day and keep a don't-do list."
+image: /img/prioritaeten-setzen.webp
+imageAlt: "Set priorities: Recognize what is important and consciously leave the rest behind"
 ---
 It's half past nine in the evening and you've actually been busy all day. You answered twenty emails, unloaded the dishwasher, took a package to the post office, read three parent group messages, and helped a colleague with her spreadsheet. Nevertheless, a stale feeling remains: the call to the health insurance company, the application, the meeting with the old friend you've been wanting to see for months, all of that has been left behind. A lot done, nothing important accomplished.
 

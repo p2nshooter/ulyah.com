@@ -2,6 +2,8 @@
 slug: keep-documents-which-papers-you-should-keep-and-for-how-long
 title: "Keep documents: Which papers you should keep and for how long"
 description: "Store documents without a mountain of paper: What you keep forever, what can go after a few years and how a simple list of deadlines ensures an overview."
+image: /img/unterlagen-aufbewahren.webp
+imageAlt: "Keep documents: Which papers you should keep and for how long"
 ---
 Hardly anything is as unsettling when tidying up as paper. With an old sweater, you know if you're still wearing it. However, when it comes to a bank statement from 2017, a utility bill or a letter from an insurance company, the silent question remains: What if I need that again? This insecurity gives rise to folders, boxes and drawers full of papers that no one looks at anymore, but that no one dares to throw away.
 

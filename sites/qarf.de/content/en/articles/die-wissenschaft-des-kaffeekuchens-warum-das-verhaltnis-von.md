@@ -2,6 +2,8 @@
 slug: the-science-of-coffee-brewing-why-the-water
 title: "The Science of Coffee Brewing: Why the Water-to-Coffee Ratio Determines Flavor"
 description: "Learn how to precisely control the intensity and balance of your cup by mastering the correct water-to-coffee ratio (brew ratio)."
+image: /img/die-wissenschaft-des-kaffeekuchens-warum-das-verhaltnis-von.webp
+imageAlt: "The Science of Coffee Brewing: Why the Water-to-Coffee Ratio Determines Flavor"
 ---
 Have you ever wondered why your coffee tastes perfect on Monday morning, but suddenly feels either bitter or strangely watery on Tuesday? We often look for the fault in the bean or the temperature, but the cause usually lies in a much simpler factor: the amount. The ratio between the coffee grounds and the water used for brewing is the invisible framework that determines the intensity and balance of your drink.
 

@@ -2,6 +2,8 @@
 slug: buy-a-coffee-grinder-conical-grinder-disc-grinder-or-impact-knife
 title: "Buy a coffee grinder: conical grinder, disc grinder or impact knife?"
 description: The grinder is more important than the coffee machine. How cone and disc grinders work, why impact blade grinders disappoint and what you should pay attention to when buying.
+image: /img/kaffeemuehle-kegel-oder-scheibenmahlwerk.webp
+imageAlt: "Buy a coffee grinder: conical grinder, disc grinder or impact knife?"
 ---
 There is a saying among coffee lovers that is almost always true: Spend your money on the grinder first, then the machine. A good grinder makes more out of every preparation method; a bad grinder ruins even the most expensive espresso machine. The reason is simple: How evenly the coffee is ground determines how evenly the water leaches it. In this guide you will find out how the different grinders work, what advantages and disadvantages they have and what you should pay attention to when buying.
 

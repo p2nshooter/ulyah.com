@@ -2,6 +2,8 @@
 slug: recognize-water-birds-ducks-geese-swans-divers-rails-herons-and
 title: "Recognize water birds: ducks, geese, swans, divers, rails, herons and seagulls at the pond"
 description: "The most common waterfowl on ponds, lakes and rivers are: mallard, tufted duck, coot, moorhen, grebe, gray heron, cormorant, kingfisher, seagulls and geese."
+image: /img/wasservoegel-erkennen.webp
+imageAlt: "Recognize water birds: ducks, geese, swans, divers, rails, herons and seagulls at the pond"
 ---
 A walk by the city pond, quarry pond or river is one of the easiest ways to see lots of birds up close. Waterfowl are usually large, conspicuous and less shy than songbirds in the bushes. Nevertheless, it is often difficult to determine: Is the black chicken with the white spot a coot or a moorhen? Is the black and white duck a tufted duck or a goldeneye duck? And why does the mallard suddenly look so different in summer?
 

@@ -2,6 +2,8 @@
 slug: cat-body-language-understanding-tail-ears-eyes-and-posture
 title: "Cat body language: understanding tail, ears, eyes and posture"
 description: "What the tail, ears, pupils, whiskers and posture reveal, why the belly is not an invitation and how to respond to your cat's slow blinking."
+image: /img/koerpersprache-der-katze.webp
+imageAlt: "Cat body language: understanding tail, ears, eyes and posture"
 ---
 Cats are often seen as enigmatic, aloof or moody. They communicate constantly and very precisely, just differently than humans and differently than dogs. Anyone who learns their language suddenly understands why the cat strikes after being stroked, why it hides from visitors or why it comes into the kitchen in the morning with its tail raised straight up.
 

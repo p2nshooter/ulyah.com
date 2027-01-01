@@ -2,6 +2,8 @@
 slug: make-suet-balls-and-fat-food-yourself-recipe-shapes-storage-and
 title: "Make suet balls and fat food yourself: recipe, shapes, storage and mistakes"
 description: "Make your own fat food for tits, woodpeckers and nuthatches: the right fat, the mixing ratio, food bell, cone and food stem, plus safe hanging without a net."
+image: /img/fettfutter-meisenknoedel-selber-machen.webp
+imageAlt: "Make suet balls and fat food yourself: recipe, shapes, storage and mistakes"
 ---
 Homemade fatty food is one of the best ways to support birds in winter. It's high in energy, you know exactly what's in it, and it doesn't need the plastic nets that birds can get injured in. It's also a wonderful project for a gray November afternoon, even with children.
 

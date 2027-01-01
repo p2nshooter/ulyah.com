@@ -2,6 +2,8 @@
 slug: toxic-foods-for-cats-what-doesn-t-belong-in-the-bowl
 title: "Toxic foods for cats: What doesn't belong in the bowl"
 description: "Onions, garlic, chocolate, grapes, raw pork and milk: which kitchen foods harm cats, why, and what you should do in an emergency."
+image: /img/giftige-lebensmittel-fuer-katzen.webp
+imageAlt: "Toxic foods for cats: What doesn't belong in the bowl"
 ---
 Cats are generally pickier than dogs when it comes to eating. They are less likely to pounce on anything that falls off the table. Nevertheless, food poisoning occurs again and again: because a curious cat licks the leftovers in the pan, because it nibbles on the plate or because people with good intentions give it something that is harmful to it.
 

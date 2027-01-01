@@ -2,6 +2,8 @@
 slug: cat-bites-while-being-petted-why-cuddling-suddenly-turns-into-a-bite
 title: "Cat bites while being petted: Why cuddling suddenly turns into a bite"
 description: "First she purrs, then she bites. What's behind petting aggression, what warning signs you're missing and where cats prefer to be petted."
+image: /img/katze-beisst-beim-streicheln.webp
+imageAlt: "Cat bites while being petted: Why cuddling suddenly turns into a bite"
 ---
 The cat is lying on your lap purring, you stroke its back, everything is peaceful. And then, for no apparent reason, she turns her head, grabs your hand with her teeth, maybe with the claws of her front paws, jumps down and leaves. What remains is a confused person and sometimes a few scratches.
 

@@ -2,6 +2,8 @@
 slug: water-hardness-for-coffee-and-tea-the-underestimated-main-drink
 title: "Water hardness for coffee and tea: the underestimated main drink"
 description: Coffee consists of over 98 percent water. How hardness, carbonate and minerals shape the taste, how you find out your water parameters and what filters bring.
+image: /img/wasserhaerte-fuer-kaffee-und-tee.webp
+imageAlt: "Water hardness for coffee and tea: the underestimated main drink"
 ---
 A cup of filter coffee consists of over 98 percent water, a cup of tea even more than 99 percent. Nevertheless, when making coffee, most people think about the beans, grinder and machine, but hardly about what comes out of the tap. The same bean can taste as different with two different waters as if they were two different coffees. In this guide you will find out what water hardness actually is, why it affects taste and devices, how to find out the values ​​of your tap water and when a filter is worthwhile.
 

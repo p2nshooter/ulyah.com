@@ -9,6 +9,8 @@ sources:
   - Federal Trade Commission: Avoid scams when you travel | https://consumer.ftc.gov/avoid-scams-when-you-travel
   - Federal Communications Commission: Telecommunications travel tips | https://www.fcc.gov/consumers/guides/telecommunications-travel-tips-know-you-go
   - Consumer Financial Protection Bureau: How to create a budget and stick with it | https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/
+image: /img/budget-travel-planning.webp
+imageAlt: "Budget Travel Planning: How to Take a Great Trip for Less"
 ---
 Travel is one of the things people most want to spend money on, and one of the easiest places to overspend. Flights, accommodation, meals out, attractions, transport, travel money fees and souvenirs all add up, and the costs often grow during the trip itself. Yet with some planning, flexibility and a few habits, it is possible to take memorable trips for considerably less.
 

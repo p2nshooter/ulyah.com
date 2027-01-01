@@ -2,6 +2,8 @@
 slug: cat-scratches-on-furniture-understanding-causes-creating-alternatives
 title: "Cat scratches on furniture: Understanding causes, creating alternatives"
 description: "Scratching is a basic need, not a bad habit. Why cats scratch, how to protect your sofa and wallpaper, which scratching furniture is really accepted and why punishments don't help."
+image: /img/katze-kratzt-an-moebeln.webp
+imageAlt: "Cat scratches on furniture: Understanding causes, creating alternatives"
 ---
 The new sofa is three weeks old and the first threads are already hanging out on the siderest. The wallpaper in the hallway has a frayed pattern at cat height, and the carpet in front of the bedroom door looks like someone used a rake on it. Many cat owners know these marks and wonder whether their cat is doing this on purpose.
 

@@ -2,6 +2,8 @@
 slug: weekly-planning-and-weekly-review-30-minutes-on-sunday-for-a-quieter
 title: "Weekly planning and weekly review: 30 minutes on Sunday for a quieter week"
 description: "This is how you plan your week in half an hour: look back, collect appointments, set priorities, plan buffers and distribute tasks. With template, example and tips for full family weeks."
+image: /img/wochenplanung-und-wochenrueckblick.webp
+imageAlt: "Weekly planning and weekly review: 30 minutes on Sunday for a quieter week"
 ---
 Some weeks feel like they're just rolling over you. Monday morning begins with a surprising meeting, Wednesday realizes that her sister's birthday is on Thursday, and Friday evening the tax return that was supposed to be completed this week is still lying untouched on the desk. A short weekly planning can help here. It lasts about half an hour, and it changes one thing above all: you no longer go into the week blindly, but with an overview.
 

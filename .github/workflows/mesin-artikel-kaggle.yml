@@ -2,17 +2,16 @@ name: Mesin artikel Kaggle (gemma4:26b, GPU + CPU)
 
 # Pemilik, 25 Des 2026: „pastiin pembuatan artikel menggunakan kaggle baik gpu/CPU … maximalin“.
 # Satu akun Kaggle (secret KAGGLE_API_TOKEN) dipakai bersama film: menit GPU artikel dihitung dari sisa kuota setelah
-# jatah film (kaggle/jatah.py), ditambah 5 lajur CPU (batas sesi CPU akun) tiap 6 jam. Di Kaggle tidak ada kunci apa pun; hasilnya diperiksa, diunggah ke R2 dan dikirim dari sini.
+# jatah film (kaggle/jatah.py), ditambah 5 lajur CPU (batas sesi CPU akun) dua kali sehari. Di Kaggle tidak ada kunci apa pun; hasilnya diperiksa, diunggah ke R2 dan dikirim dari sini.
 on:
   workflow_dispatch:
     inputs:
-      perangkat: { description: "gpu atau cpu", default: gpu }
+      perangkat: { description: "gpu atau cpu", default: cpu }
       menit: { description: "menit kerja notebook (maks. 290); kosong = otomatis", default: "" }
       pecahan: { description: "paksa bagian situs, mis. 1/2 (kosong = otomatis)", default: "" }
       situs: { description: "batasi ke situs (koma), kosong = semua", default: "" }
   schedule:
-    - cron: '7 0 * * *' # GPU
-    - cron: '7 1,7,13,19 * * *' # CPU
+    - cron: '7 1,13 * * *' # CPU, dua kali sehari (pemilik, 29 Des 2026: mesin artikel dikurangi, Media Bahari didahulukan)
     - cron: '7 12 * * 5' # GPU: sisa kuota minggu ini, sebelum reset Sabtu 00:00 UTC
 
 permissions:
@@ -28,7 +27,7 @@ jobs:
     steps:
       - id: p
         env:
-          P: ${{ inputs.perangkat || ((github.event.schedule == '7 0 * * *' || github.event.schedule == '7 12 * * 5') && 'gpu') || 'cpu' }}
+          P: ${{ inputs.perangkat || (github.event.schedule == '7 12 * * 5' && 'gpu') || 'cpu' }}
           PAKSA: ${{ inputs.pecahan }}
         run: |
           # GPU separuh situs, 5 lajur CPU membagi separuh sisanya; bergantian tiap hari supaya foto naskah CPU
@@ -82,7 +81,7 @@ jobs:
           cpu=""; [ "$PERANGKAT" = cpu ] && cpu=--cpu
           kode=0
           python3 sites/_engine/kaggle/dorong.py /tmp/artikel.py out --nama "mesin-artikel-$PERANGKAT-${PECAHAN%%/*}" $cpu --tunggu-slot-menit 20 --batas-menit $((MENIT + 30)) --ekor 80 || kode=$?
-          if [ "$kode" = 2 ]; then echo "::notice::kuota GPU Kaggle minggu ini habis — jalur CPU tetap jalan"; exit 0; fi
+          if [ "$kode" = 2 ]; then echo "::notice::GPU Kaggle tidak tersedia hari ini — jalur CPU tetap jalan"; exit 0; fi
           [ -f out/hasil.tar.gz ] || exit "$kode"
       - name: Terapkan, periksa, unggah ke R2
         id: terapkan

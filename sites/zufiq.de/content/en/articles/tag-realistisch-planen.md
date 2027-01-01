@@ -2,6 +2,8 @@
 slug: plan-the-day-realistically-daily-plan-with-a-buffer-instead-of-an
 title: "Plan the day realistically: daily plan with a buffer instead of an endless to-do list"
 description: "Why daily plans fail and how to do it better: realistically estimate durations, make free time visible, use the 1-3-5 method or time blocks and plan buffers."
+image: /img/tag-realistisch-planen.webp
+imageAlt: "Plan the day realistically: daily plan with a buffer instead of an endless to-do list"
 ---
 At eight in the morning, the list still looks doable: finish writing the report, go to the dentist, send the package back, get a present for a birthday at the weekend, call the insurance company back, hang up the laundry, put together documents for the tax advisor, cook for guests in the evening. At twelve the report is half finished, the waiting room was full, and the insurance company put you on hold twice. In the evening, more than half are still on the list, and the feeling of having failed comes with it.
 

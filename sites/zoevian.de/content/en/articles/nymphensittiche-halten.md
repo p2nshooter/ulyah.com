@@ -2,6 +2,8 @@
 slug: keeping-cockatiels-partners-space-night-panic-food-and-care-of-the
 title: "Keeping cockatiels: partners, space, night panic, food and care of the little cockatoo"
 description: "Keeping cockatiels appropriate to their species: origin and nature, keeping pairs, aviary and free flight, night light to prevent night panic, powder dunes, food, whistles and health at a glance."
+image: /img/nymphensittiche-halten.webp
+imageAlt: "Keeping cockatiels: partners, space, night panic, food and care of the little cockatoo"
 ---
 With their pop-up feather hoods, orange cheek patches and friendly nature, cockatiels have many fans. They are slightly larger and calmer than budgies, like to learn to whistle melodies and often develop a close bond with their people. However, if you want to keep cockatiels, you should know that they need a lot of space, company and time and can live for twenty years.
 

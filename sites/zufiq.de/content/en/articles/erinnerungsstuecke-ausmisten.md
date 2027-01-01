@@ -2,6 +2,8 @@
 slug: clear-out-memorabilia-let-go-carefully-without-losing-the-past
 title: "Clear out memorabilia: let go carefully without losing the past"
 description: "Clearing out memorabilia is difficult. This is how you proceed carefully: with the right order, a memory box, good questions and ideas for preserving souvenirs."
+image: /img/erinnerungsstuecke-ausmisten.webp
+imageAlt: "Clear out memorabilia: let go carefully without losing the past"
 ---
 When clearing out, there are things that are easy: the sweater that scratches, the third cutting board, the cables from devices that have long since been thrown away. And there are things that suddenly make you stop. The children's drawings. Grandmother's letters. The concert ticket from the first date. The teddy bear that was in the basement for thirty years. Memorabilia carry stories, people and feelings within them, which is why every decision about them feels more difficult than about an everyday object.
 

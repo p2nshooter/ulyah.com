@@ -2,6 +2,8 @@
 slug: robins-in-the-garden-territory-winter-songs-nesting-places-and-proper
 title: "Robins in the garden: territory, winter songs, nesting places and proper food"
 description: Why robins sing in winter, follow you when you dig and defend their territory so vigorously, where they breed and how you help them with food and plants.
+image: /img/rotkehlchen-im-garten.webp
+imageAlt: "Robins in the garden: territory, winter songs, nesting places and proper food"
 ---
 The robin is one of the most popular birds in Germany. It looks friendly with its large dark eyes and bright orange chest, often comes within one meter of people when gardening and even sings on gray winter days. However, behind the gentle appearance there is an amazingly combative character: robins defend their territory with great determination, even against their own reflection.
 

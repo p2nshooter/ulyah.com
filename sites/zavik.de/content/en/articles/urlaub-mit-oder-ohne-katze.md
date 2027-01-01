@@ -2,6 +2,8 @@
 slug: vacation-and-cats-cat-sitter-pet-boarding-or-take-with-you
 title: "Vacation and cats: cat sitter, pet boarding or take with you?"
 description: Cat sitter, pet boarding or take with you? How to find a reliable sitter, recognize a good guesthouse and what applies when traveling abroad with a cat.
+image: /img/urlaub-mit-oder-ohne-katze.webp
+imageAlt: "Vacation and cats: cat sitter, pet boarding or take with you?"
 ---
 The suitcases are packed, the anticipation is great, and then the cat sits on the suitcase and looks at you reproachfully. For many cat owners, vacation planning involves a question that needs to be carefully considered: Who will look after the cat while we are away?
 

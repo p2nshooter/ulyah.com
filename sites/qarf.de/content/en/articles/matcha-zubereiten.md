@@ -2,6 +2,8 @@
 slug: preparing-matcha-usucha-koicha-and-matcha-latte-with-a-whisk-bowl-and
 title: "Preparing Matcha: Usucha, Koicha and Matcha Latte with a whisk, bowl and the right temperature"
 description: "Matcha step by step: what matcha is, recognizing qualities, sieving powder, water temperature, beating with a bamboo whisk, thin and thick tea, matcha latte, storage and typical mistakes."
+image: /img/matcha-zubereiten.webp
+imageAlt: "Preparing Matcha: Usucha, Koicha and Matcha Latte with a whisk, bowl and the right temperature"
 ---
 Matcha is unlike any other tea. Instead of letting the leaves steep in water and then taking them out again, the whole leaf is broken into a fine powder in water and drunk. The result is bright green, with a velvety foam, a deep, sweet-tart flavor and an intense umami note reminiscent of fresh vegetables and the sea. In Japan, matcha has been at the heart of the tea ceremony for centuries. Today it can also be found in lattes, desserts and pastries. Preparation is easy if you know a few basic rules. This guide shows you how to beat a good matcha and how you can recognize good quality.
 

@@ -2,6 +2,8 @@
 slug: the-art-of-exam-simulation-how-ben-learned
 title: "The Art of Exam Simulation: How Ben Learned to Train for the Real Thing in Advance"
 description: "Discover how simulating exams under time pressure and real conditions reduces test anxiety and boosts your confidence through authentic training."
+image: /img/die-kunst-der-prufungssimulation-wie-ben-lernte-den.webp
+imageAlt: "The Art of Exam Simulation: How Ben Learned to Train for the Real Thing in Advance"
 ---
 The clattering of pens in the large lecture hall sounded like a relentless countdown in Ben's ears. Before him lay the sheet containing the macroeconomics questions, and although he had spent almost every evening at his desk for the last three weeks, his head suddenly felt hollow. The formulas he had written down effortlessly just yesterday seemed stuck behind an invisible wall, a mental blockade. He stared at the first task while the seconds on his wristwatch ticked away mercilessly.
 

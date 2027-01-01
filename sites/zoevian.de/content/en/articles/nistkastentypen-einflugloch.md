@@ -2,6 +2,8 @@
 slug: overview-of-nesting-box-types-cave-half-cave-special-boxes-and-the
 title: "Overview of nesting box types: cave, half-cave, special boxes and the correct hole size"
 description: Which nesting box for which bird? Cave box, half cave, colony house, swift, swallow, starling and owl box with hole sizes, internal dimensions and hanging.
+image: /img/nistkastentypen-einflugloch.webp
+imageAlt: "Overview of nesting box types: cave, half-cave, special boxes and the correct hole size"
 ---
 Not all nesting boxes are the same. A blue tit needs something different than a black redstart, and a swift won't be able to handle a tit box. If you want to help specific birds, you should know what types of boxes there are, which hole sizes and internal dimensions which species prefer and where the boxes should hang.
 

@@ -3,6 +3,8 @@ title: "The Silver Thread: Decoding the Art of Indonesian Filigree"
 description: "An expert guide to identifying, appreciating, and preserving the delicate silver filigree traditions of Celuk and beyond through technical mastery."
 category: silver-metalwork
 date: 2026-12-25
+image: /img/the-silver-thread-decoding-the-art-of-indonesian.webp
+imageAlt: "The Silver Thread: Decoding the Art of Indonesian Filigree"
 ---
 To the casual observer, a piece of fine Indonesian silver might appear as a solid, shimmering object of weight and substance. Yet, when viewed through a jeweler’s loupe, the true genius of the artisan reveals itself not in the mass of the metal, but in the empty space between the lines. Filigree is an art of subtraction and precision, where the jeweler does not build with heavy blocks of silver, but weaves with light. It is a medium that demands an almost impossible level of dexterity, transforming a rigid element into something that mimics the fluidity of lace or the organic complexity of a vine.
 

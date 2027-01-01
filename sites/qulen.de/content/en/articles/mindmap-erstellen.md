@@ -2,6 +2,8 @@
 slug: creating-a-mind-map-how-lukas-found-an-overview-of-history-with-mind
 title: "Creating a mind map: How Lukas found an overview of history with mind maps and concept maps"
 description: Luke has pages and pages of notes on the French Revolution, but no overview. How to create a mind map, when a concept map is a better fit and how to use both for learning.
+image: /img/mindmap-erstellen.webp
+imageAlt: "Creating a mind map: How Lukas found an overview of history with mind maps and concept maps"
 ---
 Lukas leafed through his folder. Fourteen pages of notes on the French Revolution, neatly copied, with headings and dates. Estates General, Ballhaus Oath, Storming of the Bastille, Declaration of Human Rights, Reign of Terror, Napoleon. He knew each event individually. But when Mr. Demir asked during the lesson how it all connected, Lukas couldn't utter a single sensible sentence. The exam was in two weeks. And he knew that a question like that would come up in the exam.
 

@@ -2,6 +2,8 @@
 slug: swallows-and-swifts-at-the-house-recognizing-differences-and-creating
 title: "Swallows and swifts at the house: recognizing differences and creating breeding grounds"
 description: Differentiate between barn swallows, house martins and swifts, why they lack breeding places, which nesting aids help, what is legally applicable and how dropping boards and mud puddles work.
+image: /img/schwalben-mauersegler-helfen.webp
+imageAlt: "Swallows and swifts at the house: recognizing differences and creating breeding grounds"
 ---
 Swallows and swifts are as much a part of summer as long evenings and the buzzing of bees. They hunt insects in rapid flight over roofs, meadows and ponds, and their calls accompany us from May to August. But many people can hardly tell the three most common types apart, and even fewer know that all three require help in many regions. Because they breed on and in our buildings, and that is exactly where their breeding grounds disappear.
 

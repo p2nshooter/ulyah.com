@@ -2,6 +2,8 @@
 slug: sapphire-blues-fantasy-colors-treatments-and-keys-to-choosing-well
 title: "Sapphire: blues, fantasy colors, treatments and keys to choosing well"
 description: "The sapphire beyond the blue: what colors it, what padparadscha and fantasy sapphires are, what treatments are common, how to detect synthetics and imitations and what to check when buying."
+image: /img/zafiro.webp
+imageAlt: "Sapphire: blues, fantasy colors, treatments and keys to choosing well"
 ---
 When someone says sapphire, almost everyone thinks of a blue stone. And it is logical: the blue of the sapphire is one of the most recognizable colors in jewelry, present in crowns, famous engagement rings and pieces of high jewelry from all eras. But sapphire is much more than that. There are yellow, pink, orange, violet, green and colorless sapphires, sapphires that change color with light and sapphires with a six-pointed star. They are all the same mineral species, corundum, the same one that makes up ruby.
 

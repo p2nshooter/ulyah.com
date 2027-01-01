@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - U.S. Department of Energy: Estimating appliance and home electronic energy use | https://www.energy.gov/energysaver/estimating-appliance-and-home-electronic-energy-use
   - U.S. Department of Energy: Do-it-yourself home energy assessments | https://www.energy.gov/energysaver/do-it-yourself-home-energy-assessments
+image: /img/reading-your-energy-bill.webp
+imageAlt: "How to Read Your Energy Bill: Units, Standing Charges, Tariffs and Spotting Mistakes"
 ---
 Energy bills are some of the most important documents a household receives, and some of the least read. Many people glance at the total, check that it is roughly what they expected and file it away. Yet the bill contains everything you need to understand your energy use, compare tariffs, spot mistakes and plan savings. Once you know where to look, it takes only a few minutes.
 

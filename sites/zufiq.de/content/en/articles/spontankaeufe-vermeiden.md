@@ -2,6 +2,8 @@
 slug: avoid-impulse-purchases-see-through-buying-impulses-and-decide-calmly
 title: "Avoid impulse purchases: see through buying impulses and decide calmly"
 description: "Why buying impulses are so strong and how you can counteract them: recognizing triggers, waiting time with a wish list, hurdles when shopping online, questions before buying and taking a break…"
+image: /img/spontankaeufe-vermeiden.webp
+imageAlt: "Avoid impulse purchases: see through buying impulses and decide calmly"
 ---
 The package has been lying unopened in the hallway for three weeks. Inside is a jacket that looked irresistible in the online shop at midnight, reduced and only available in your size. In the kitchen cupboard is the milk frother from the promotional item at the discount store, used twice. And in the closet hangs a shirt with a tag, bought on a frustrating Saturday downtown. Each of these things felt right at the moment of purchase. A few days later there's little left of it except a hint of anger.
 

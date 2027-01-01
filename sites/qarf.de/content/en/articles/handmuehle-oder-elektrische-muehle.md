@@ -2,6 +2,8 @@
 slug: hand-grinder-or-electric-coffee-grinder-an-honest-comparison-for
 title: Hand grinder or electric coffee grinder? An honest comparison for everyday life, espresso and travel
 description: "Hand or electric grinder: grind quality, time and power, volume, espresso suitability, dead space, space and travel. With decision support based on cups per day and preparation."
+image: /img/handmuehle-oder-elektrische-muehle.webp
+imageAlt: "Hand grinder or electric coffee grinder? An honest comparison for everyday life, espresso and travel"
 ---
 Anyone who wants to grind freshly will sooner or later be faced with the question: crank or press a button? Hand mills have gotten much better in recent years. Good models grind as evenly as much more expensive electric mills, fit in any drawer and work without electricity. Electric grinders are quick and convenient, especially if several cups are needed in the morning or espresso is on the agenda. Which mill is right for you depends less on the technology than on your everyday life. This comparison will help you decide.
 

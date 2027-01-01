@@ -4,6 +4,8 @@ description: "How to shop with a list, read unit prices, use sales and store bra
 category: meal-prep-and-planning
 date: 2026-10-27
 order: 2
+image: /img/smart-grocery-shopping.webp
+imageAlt: "Smart Grocery Shopping: Lists, Unit Prices and Store Habits That Cut the Bill Without Cutting Quality"
 ---
 Grocery prices have risen noticeably in recent years, and many households feel it every time they stand at the checkout. Yet two families can buy almost identical meals and spend very different amounts. The difference is rarely about clipping hundreds of coupons or driving to five stores. It comes down to a handful of habits: planning before shopping, comparing prices correctly, choosing the right form of each ingredient and recognizing how stores encourage us to spend more. This guide explains these habits so you can lower your grocery bill while still eating well.
 

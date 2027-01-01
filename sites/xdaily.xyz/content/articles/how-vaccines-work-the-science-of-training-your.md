@@ -3,6 +3,8 @@ title: "How Vaccines Work: The Science of Training Your Immune System"
 description: "Discover how vaccines use biology to teach your immune system to recognize pathogens, building a memory that protects you without causing the actual disease."
 category: the-human-body
 date: 2026-12-25
+image: /img/how-vaccines-work-the-science-of-training-your.webp
+imageAlt: "How Vaccines Work: The Science of Training Your Immune System"
 ---
 Every living thing is constantly under siege. From the moment we are born, our bodies are surrounded by a microscopic world of bacteria, viruses, and fungi, most of which are looking for a way to hijack our cells and use our resources to replicate. To survive, we rely on a complex, highly coordinated biological security system: the immune system. This network of cells, tissues, and organs works tirelessly to patrol our bloodstream and tissues, acting as a sophisticated intelligence agency that distinguishes between our own healthy cells and dangerous intruders.
 

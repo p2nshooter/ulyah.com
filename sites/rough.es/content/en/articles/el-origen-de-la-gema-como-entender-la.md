@@ -2,6 +2,8 @@
 slug: the-origin-of-the-gem-how-to-understand
 title: "The origin of the gem: how to understand the difference between mineral, rock, and gemstone"
 description: "A technical guide to understanding the geological formation, chemical composition, and true classification of what we collect and wear on our skin."
+image: /img/el-origen-de-la-gema-como-entender-la.webp
+imageAlt: "The origin of the gem: how to understand the difference between mineral, rock, and gemstone"
 ---
 Often, when we speak of gems, the language we use is imprecise. In casual conversation, we tend to call any mineralized object that attracts us with its shine or color a "stone," but that ambiguity is the first obstacle for anyone who truly wishes to understand what they are holding in their hands. Finding a fragment of quartz in a river is not the same as possessing a cut emerald crystal; although both are materials of the earth, their nature and formation follow different rules.
 

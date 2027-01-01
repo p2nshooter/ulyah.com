@@ -4,6 +4,8 @@ description: "Ein Monatskalender für Vogelfreunde: wann Zugvögel kommen und ge
 category: gartenvoegel
 date: 2026-10-27
 order: 6
+image: /img/vogeljahr-im-garten.webp
+imageAlt: "Das Vogeljahr im Garten: Was von Januar bis Dezember passiert und was du tun kannst"
 ---
 Ein Garten ist für Vögel kein fester Ort, sondern ein Kalender. Im Januar teilen sich Meisen, Spatzen und Wintergäste aus dem Norden die Futterstelle. Im April schallt der erste Gesang der Mönchsgrasmücke aus der Hecke, im Mai kreischen die Mauersegler über den Dächern, und im September sammeln sich die Schwalben auf den Leitungen. Wer weiß, wann was passiert, beobachtet aufmerksamer und hilft den Vögeln genau dann, wenn sie es brauchen.
 

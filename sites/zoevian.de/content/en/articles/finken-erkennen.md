@@ -2,6 +2,8 @@
 slug: recognize-finches-chaffinch-greenfinch-goldfinch-bullfinch-grosbeak
 title: "Recognize finches: chaffinch, greenfinch, goldfinch, bullfinch, grosbeak and their relatives"
 description: "Determine the local finches safely: Characteristics, voices and favorite food of chaffinches, bramblings, greenfinches, goldfinches, bullfinches, grosbeaks, siskins, siskins and linnets."
+image: /img/finken-erkennen.webp
+imageAlt: "Recognize finches: chaffinch, greenfinch, goldfinch, bullfinch, grosbeak and their relatives"
 ---
 Finches are the grain specialists among songbirds. With their powerful, cone-shaped beak they crack seeds, kernels and buds that are inaccessible to other birds. Many of them are among the most colorful birds in our gardens: the red face of the goldfinch, the pink breast of the bullfinch, the bright yellow of the chickadee. And because finches like to come to feeding places, they are particularly easy to observe.
 

@@ -3,6 +3,8 @@ title: "Kaffee-Aromen verstehen: Das Geheimnis hinter Geschmack und Geruch"
 description: "Erfahre, wie chemische Verbindungen, Röstung und Wasser die Aromen in deiner Tasse prägen, und lerne, komplexe Geschmacksnoten gezielt zu identifizieren."
 category: genuss-und-wissen
 date: 2026-12-25
+image: /img/kaffee-aromen-verstehen-das-geheimnis-hinter-geschmack-und.webp
+imageAlt: "Kaffee-Aromen verstehen: Das Geheimnis hinter Geschmack und Geruch"
 ---
 Hast du dich jemals gefragt, warum ein Schluck Kaffee plötzlich nach reifer Blaubeere schmecken kann, während der nächste eher an dunkle Schokolade oder sogar an röstiges Getreide erinnert? Es wirkt fast magisch, wie aus einer einfachen dunklen Flüssigkeit eine unendliche Palette an Nuancen entstehen kann. Doch hinter diesem Erlebnis steckt kein Zufall, sondern ein komplexes Zusammenspiel aus Biologie, Chemie und Handwerk.
 

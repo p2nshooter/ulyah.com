@@ -2,6 +2,8 @@
 slug: habit-tracker-track-progress-without-putting-pressure-on-yourself
 title: "Habit Tracker: Track progress without putting pressure on yourself"
 description: "Use habit trackers calmly: paper or app, measurable minimum versions, three templates to recreate and a relaxed approach to missed days and series."
+image: /img/gewohnheits-tracker.webp
+imageAlt: "Habit Tracker: Track progress without putting pressure on yourself"
 ---
 Everything looks promising on the first of the month. You have a fresh notebook, a clean 31-box grid, and three habits you want to finally tackle. The first two weeks are filled with crosses. Then an evening comes with visitors and there is a gap in the line. A week later, the notebook is lying under a stack of magazines, and the half-empty grid feels like a silent reproach.
 

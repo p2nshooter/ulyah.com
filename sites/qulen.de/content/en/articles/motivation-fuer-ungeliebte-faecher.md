@@ -2,6 +2,8 @@
 slug: motivation-for-unloved-subjects-how-dennis-made-peace-with-chemistry
 title: "Motivation for unloved subjects: How Dennis made peace with chemistry"
 description: Dennis finds chemistry meaningless and only learns under pressure. How to find a personal connection, work with small goals and rewards and learn reliably even without enthusiasm.
+image: /img/motivation-fuer-ungeliebte-faecher.webp
+imageAlt: "Motivation for unloved subjects: How Dennis made peace with chemistry"
 ---
 “Why do I even need this?” Dennis hadn't meant to ask the question out loud, but it had slipped out. Ms. Kühn stood at the front of the board and explained the electron configuration of sodium. Some in the class giggled. Ms. Kühn turned around, looked at him and said calmly: "That's a good question, Dennis. I'll be happy to answer it for you after class." Dennis blushed. He had expected detention, not an offer to talk.
 

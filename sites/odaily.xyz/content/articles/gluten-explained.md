@@ -4,6 +4,8 @@ description: "What gluten is, how flour protein, water and mixing build it, why 
 category: kitchen-science
 date: 2026-10-27
 order: 4
+image: /img/gluten-explained.webp
+imageAlt: "Gluten Explained: How It Forms, Why Bread Needs It, Why Cakes Avoid It and What It Means for Your Baking"
 ---
 Gluten has become one of the most talked-about words in food. Some people avoid it for medical reasons, others for personal preference, and bakers talk about developing it or keeping it in check. But what exactly is gluten, and why does it matter so much in the kitchen? Understanding gluten explains why bread dough is kneaded while muffin batter is barely stirred, why pie crusts turn tough when overworked, why different flours behave so differently and why baking without gluten requires special techniques. This guide explains the science of gluten in plain language and shows how to use that knowledge to improve your baking.
 

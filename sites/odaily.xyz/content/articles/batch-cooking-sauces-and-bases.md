@@ -3,6 +3,8 @@ title: "Batch-Cooking Sauces and Flavor Bases: Freezer Building Blocks for Fast 
 description: "Which sauces and bases are worth batch-cooking, how to cool, portion and freeze them safely, and how to turn tomato sauce, soffritto, curry base, pesto and stock into many dinners."
 category: meal-prep-and-planning
 date: 2026-11-01
+image: /img/batch-cooking-sauces-and-bases.webp
+imageAlt: "Batch-Cooking Sauces and Flavor Bases: Freezer Building Blocks for Fast Weeknight Meals"
 ---
 Cooking a complete meal every night after work can feel exhausting, while cooking a whole week of meals on Sunday can leave you eating the same dish five times. There is a middle way that many experienced home cooks rely on: batch-cooking the building blocks. A big pot of tomato sauce, a tray of slow-cooked onions, a jar of pesto or a few bags of stock in the freezer can become the start of a dozen different dinners. They take the slow, time-consuming part of cooking out of the weeknight, leaving only the quick, fun part.
 

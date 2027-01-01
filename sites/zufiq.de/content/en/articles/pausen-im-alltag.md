@@ -2,6 +2,8 @@
 slug: breaks-in-everyday-life-how-short-interruptions-make-the-day-easier
 title: "Breaks in everyday life: How short interruptions make the day easier"
 description: "Breaks in everyday life that really relax: microbreaks, exercise and lunch breaks, breaks in the home office without a cell phone, fixed memories and less guilty conscience."
+image: /img/pausen-im-alltag.webp
+imageAlt: "Breaks in everyday life: How short interruptions make the day easier"
 ---
 At eight o'clock you sit down at your desk, at half past twelve you eat a sandwich next to the keyboard, and around four you notice that your neck is hard, your eyes are burning and you've been working on the same paragraph for an hour. A break? You do it when you're done. But you're never finished, and in the evening you don't have the energy for everything that's actually important to you.
 

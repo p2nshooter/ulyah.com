@@ -2,6 +2,8 @@
 slug: keep-the-feeding-area-clean-detect-and-prevent-diseases-in-garden
 title: "Keep the feeding area clean: detect and prevent diseases in garden birds"
 description: "Trichomonas, salmonella, bird pox and the like: which diseases occur at feeding places, how you can recognize sick birds and how to properly clean feeders and waterers."
+image: /img/futterstelle-hygiene-krankheiten.webp
+imageAlt: "Keep the feeding area clean: detect and prevent diseases in garden birds"
 ---
 A feeding station is a meeting place for birds. Dozens of tits, finches and sparrows come by every day, eating from the same place and drinking from the same bowl, leaving behind droppings and saliva. This is exactly what makes feeding stations a place where diseases can spread quickly. The good news: This risk can be greatly reduced with simple, regular hygiene.
 

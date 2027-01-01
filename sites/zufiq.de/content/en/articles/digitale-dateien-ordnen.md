@@ -2,6 +2,8 @@
 slug: organize-digital-files-peace-of-mind-on-the-desktop-downloads-and
 title: "Organize digital files: peace of mind on the desktop, downloads and hard drive"
 description: "Organize digital files without perfectionism: a tidy desktop, a downloads folder that empties, a flat folder structure and a routine that stays."
+image: /img/digitale-dateien-ordnen.webp
+imageAlt: "Organize digital files: peace of mind on the desktop, downloads and hard drive"
 ---
 Clutter isn't just a matter of drawers and closets. Things can get tight on the computer too: a desktop full of icons, a downloads folder with two thousand files, three versions of the same presentation with names like “final”, “final2” and “final_really”, photos on the phone, documents in the cloud, a USB stick in the drawer that could have something important on it. Digital clutter is invisible, but it costs time, nerves and sometimes data.
 

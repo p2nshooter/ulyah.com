@@ -2,6 +2,8 @@
 slug: develop-a-household-routine-stay-organized-with-small-daily-steps
 title: "Develop a household routine: Stay organized with small daily steps"
 description: "A household routine that fits everyday life: daily ten-minute tasks, a weekly plan by room, distributing tasks fairly, motivational tricks and a plan for stressful weeks."
+image: /img/haushaltsroutine-entwickeln.webp
+imageAlt: "Develop a household routine: Stay organized with small daily steps"
 ---
 The household is never finished. As soon as the kitchen is clean, there are dishes in the sink again. As soon as the laundry is folded, the laundry basket fills up again. Many people therefore experience household chores as an endless struggle in which they are constantly running behind. At the weekend we tidy up and clean on a large scale, and on Wednesday it looks like it did before.
 

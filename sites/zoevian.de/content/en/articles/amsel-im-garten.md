@@ -2,6 +2,8 @@
 slug: the-blackbird-in-the-garden-songs-nest-food-usutu-virus-and-how-you
 title: "The blackbird in the garden: songs, nest, food, Usutu virus and how you can help"
 description: "Everything about the blackbird in the garden: recognizing males, females and young birds, singing, breeding and nest building, food throughout the year, the Usutu virus and practical help."
+image: /img/amsel-im-garten.webp
+imageAlt: "The blackbird in the garden: songs, nest, food, Usutu virus and how you can help"
 ---
 For many people, the blackbird is the epitome of the garden bird. Her song is as much a part of the spring evening as the scent of lilacs, and when she tilts her head on the lawn to listen for earthworms, you can't help but look. Almost two hundred years ago the blackbird was still a shy forest bird. It was only in the course of the 19th century that it began to breed in parks and gardens, and today it is at home in almost every city in Germany.
 

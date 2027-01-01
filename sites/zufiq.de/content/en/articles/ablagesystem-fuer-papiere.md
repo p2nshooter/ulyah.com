@@ -2,6 +2,8 @@
 slug: paper-filing-system-folders-categories-and-a-routine-for-mail
 title: "Paper filing system: folders, categories and a routine for mail"
 description: "Filing system for papers: With an inbox, eight clear categories, separate permanent and annual filing and a weekly post routine, you can find any document in minutes."
+image: /img/ablagesystem-fuer-papiere.webp
+imageAlt: "Paper filing system: folders, categories and a routine for mail"
 ---
 The property management wants a copy of the rental agreement, the health insurance company asks for a certificate, and the invoice from the tradesman is still missing for the tax return. You know that everything is somewhere. Maybe in a pile on your desk, maybe in a drawer in the hallway or in the box you packed “temporarily” the last time you moved. Half an hour later you found two of three papers and were in a bad mood.
 

@@ -2,6 +2,8 @@
 slug: buying-used-what-to-look-for-when-buying-second-hand-and-when-it-s
 title: "Buying used: What to look for when buying second-hand and when it's worth it"
 description: "Buying used without making a mistake: what is worth it, what is better to buy new, where to find second-hand, how to check the condition and recognize fraud in classified ads."
+image: /img/gebraucht-kaufen.webp
+imageAlt: "Buying used: What to look for when buying second-hand and when it's worth it"
 ---
 The solid wood dining table has been in another apartment for years, has a few scratches and costs only a fraction of what a new one would cost. The winter jacket at the thrift store looks like it's barely been worn. And the smartphone from the refurbished dealer works like new. Buying used can be smart, cheap and conserves resources. Nevertheless, many people hesitate: What if the part is broken? What if the seller doesn't exist?
 

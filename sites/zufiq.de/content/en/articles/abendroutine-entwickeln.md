@@ -2,6 +2,8 @@
 slug: develop-an-evening-routine-this-is-how-you-can-reliably-find-peace-in
 title: "Develop an evening routine: This is how you can reliably find peace in the evening"
 description: An evening routine helps to end the day and fall asleep more peacefully. This is how you build it up step by step, matching your job, family and energy.
+image: /img/abendroutine-entwickeln.webp
+imageAlt: "Develop an evening routine: This is how you can reliably find peace in the evening"
 ---
 Many evenings don't end, they just stop. You scroll a little more, half tidy up the kitchen, think about the email that has to go out tomorrow morning, and then suddenly you're lying in bed without having mentally arrived at it. An evening routine starts right here. It is not a strict program with twelve points, but rather a small, reliable sequence of steps that tells your head and your body: The day is over, now it can be quieter.
 

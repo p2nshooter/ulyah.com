@@ -2,6 +2,8 @@
 slug: tame-notifications-fewer-pings-focus-times-and-a-quieter-phone
 title: "Tame notifications: fewer pings, focus times and a quieter phone"
 description: "Tame notifications: Detect noisy apps, sort each one into tiers immediately, collected or never, set up focus modes with exceptions and friendly mute group chats."
+image: /img/benachrichtigungen-zaehmen.webp
+imageAlt: "Tame notifications: fewer pings, focus times and a quieter phone"
 ---
 You are sitting on a task that actually only needs half an hour of rest. Then the cell phone vibrates: a package notification. Shortly afterwards, a banner flashes on the computer, the household group chat is about the barbecue evening, an app reminds you of a series that you didn't want to watch. Each individual message only lasts seconds. But every time you do it you have to sort yourself out, and at the end of the day you feel like you never really did anything.
 

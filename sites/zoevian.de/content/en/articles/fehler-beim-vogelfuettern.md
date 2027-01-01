@@ -2,6 +2,8 @@
 slug: the-15-most-common-mistakes-when-feeding-birds-and-how-to-avoid-them
 title: The 15 most common mistakes when feeding birds and how to avoid them
 description: "Bread, nets, dirty feeders, the wrong place and too much food: the most common mistakes when feeding garden birds and what you should do instead."
+image: /img/fehler-beim-vogelfuettern.webp
+imageAlt: "The 15 most common mistakes when feeding birds and how to avoid them"
 ---
 Anyone who feeds birds wants to help them. Nevertheless, mistakes still happen that do more harm than good to the animals. Some are obvious, like putting bread in the feeder. Others are less well known, such as a bird feeder three meters from the living room window or the plastic nets around suet balls. The good news: All of these mistakes are easy to avoid.
 

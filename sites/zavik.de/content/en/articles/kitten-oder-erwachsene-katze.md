@@ -2,6 +2,8 @@
 slug: kitten-or-adult-cat-an-honest-decision-making-aid
 title: Kitten or adult cat? An honest decision-making aid
 description: Kittens are cute, adult cats are predictable, seniors are grateful. What each age entails, how much time it takes and which cat suits your everyday life.
+image: /img/kitten-oder-erwachsene-katze.webp
+imageAlt: "Kitten or adult cat? An honest decision-making aid"
 ---
 When you think of a new cat, you often picture a kitten: tiny, fluffy, with clumsy paws and big eyes. It's no wonder that kittens are usually adopted quickest in animal shelters, while adult and older cats often wait for months. A kitten is not the best choice for every household.
 

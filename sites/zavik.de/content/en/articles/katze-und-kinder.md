@@ -2,6 +2,8 @@
 slug: cat-and-children-rules-for-good-coexistence
 title: "Cat and children: rules for good coexistence"
 description: "How children and cats become friends: age-appropriate rules, places of refuge for the cat, hygiene, pregnancy and babies as well as the question of how much responsibility children can take on."
+image: /img/katze-und-kinder.webp
+imageAlt: "Cat and children: rules for good coexistence"
 ---
 Many adults remember a cat from their childhood: one that lay on the notebook while doing homework, that was trusted with secrets, that slept at the foot of the room at night. Cats can be wonderful companions for children. They teach consideration, patience and a sense that another being has their own needs.
 

@@ -2,6 +2,8 @@
 slug: organize-digital-photos-sort-delete-and-back-up-thousands-of-cell
 title: "Organize digital photos: sort, delete and back up thousands of cell phone images"
 description: "Organize digital photos in stages: collect all storage locations, delete screenshots and duplicates, file them by year and event, and back up your images multiple times."
+image: /img/digitale-fotos-ordnen.webp
+imageAlt: "Organize digital photos: sort, delete and back up thousands of cell phone images"
 ---
 The cell phone reports that the memory is almost full. There are thousands of pictures in the gallery: the sunset from last summer in twenty almost identical versions, screenshots of timetables, photos of price tags and parking spaces, greeting pictures from the family chat. There are more photos waiting in the drawer of an old cell phone, even more on the camera's memory card, and somewhere there's a cloud account whose password you don't remember exactly. The most beautiful pictures of your life are somewhere in there, you just can't find them.
 

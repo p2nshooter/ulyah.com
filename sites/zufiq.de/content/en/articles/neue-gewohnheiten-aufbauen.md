@@ -2,6 +2,8 @@
 slug: build-new-habits-start-small-anchor-it-and-stick-with-it
 title: "Build new habits: start small, anchor it and stick with it"
 description: "How new habits really stick: tiny beginnings, fixed triggers, if-then plans, designing the environment, planning for relapses and making progress visible, with examples from everyday life."
+image: /img/neue-gewohnheiten-aufbauen.webp
+imageAlt: "Build new habits: start small, anchor it and stick with it"
 ---
 Everyone knows this: in January, after vacation or on a Monday, you make something happen. Move more, sleep earlier, read every day, spend less time on your cell phone. The first few days go well, then comes a stressful week, an infection or a visitor, and the resolution is gone. This is rarely due to a lack of willpower. Most of the time the plan is too big, too vague or doesn't depend on anything that happens in everyday life anyway. Habits are not formed through determination, but rather through repetition within a stable framework.
 

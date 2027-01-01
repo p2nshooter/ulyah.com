@@ -2,6 +2,8 @@
 slug: individual-technique-exercises-to-improve-ball-control
 title: Individual technique exercises to improve ball control
 description: An exercise routine to work on control, driving, passing and dribbling alone, with little material and in a small space, for amateur soccer players of any age.
+image: /img/tecnica-individual-control-del-balon.webp
+imageAlt: "Individual technique exercises to improve ball control"
 ---
 In amateur football you train little and play a lot. Most adult players limit themselves to the weekly match, and those who have training with their team usually dedicate it to physical preparation or tactical aspects. What almost no one works on after adolescence is individual technique: control, driving, passing and hitting.
 

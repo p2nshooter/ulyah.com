@@ -2,6 +2,8 @@
 slug: learn-to-say-no-set-boundaries-in-a-friendly-manner-without-feelings
 title: "Learn to say no: Set boundaries in a friendly manner, without feelings of guilt and without arguments"
 description: "Learning to say no in everyday life: Why it is so difficult, how to say no in a friendly and clear manner, appropriate wording for your job, family and friends and how to deal with feelings of guilt."
+image: /img/nein-sagen-lernen.webp
+imageAlt: "Learn to say no: Set boundaries in a friendly manner, without feelings of guilt and without arguments"
 ---
 The colleague asks whether you can quickly take over the presentation. The neighbor wants help moving on Saturday. The parent chat is looking for someone to bake the cake for the summer party. And before you've really thought about it, you hear yourself saying: "Sure, I'll do it." Later in the evening you sit at the kitchen table, your own plan has long since been thrown out the window, and you ask yourself why you agreed again.
 

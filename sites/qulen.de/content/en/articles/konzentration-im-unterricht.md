@@ -2,6 +2,8 @@
 slug: concentration-in-class-how-clara-learned-to-stop-letting-her-mind
 title: "Concentration in class: How Clara learned to stop letting her mind wander"
 description: Clara is sitting in class, but her thoughts are everywhere but on the blackboard. How to train attention, think actively, choose your space wisely and deal with daydreams and fatigue.
+image: /img/konzentration-im-unterricht.webp
+imageAlt: "Concentration in class: How Clara learned to stop letting her mind wander"
 ---
 Ms. Dietrich pointed to the board where there was a long calculation of the Pythagorean group of theorems. “Clara, what’s next?” Clara jumped up. She had just looked out the window, where a crow was hopping around on the school roof, and wondered whether crows can actually remember faces. Now she was staring at the board and had no idea what it was talking about. "Uh... times two?" she said. A few classmates giggled. Ms. Dietrich sighed softly and took someone else's turn.
 

@@ -4,6 +4,8 @@ description: "How the heart pumps blood through two circuits, what its four cham
 category: the-human-body
 date: 2026-10-27
 order: 1
+image: /img/how-the-heart-works.webp
+imageAlt: "How the Heart Works: Four Chambers, Valves, the Electrical Beat and the Journey of Blood"
 ---
 Place your hand on your chest and you can feel it: a steady rhythm that began before you were born and continues every moment of your life. The heart is a muscle about the size of a fist, yet it beats roughly 100,000 times a day and pumps about 2,000 gallons (7,500 liters) of blood through a network of vessels long enough to circle Earth more than twice. It delivers oxygen and nutrients to every cell and carries away waste. This explainer describes how the heart is built, how it keeps its rhythm and how blood travels through the body. It is an explanation of how the body works, not medical advice; if you have concerns about your heart, talk to a doctor.
 

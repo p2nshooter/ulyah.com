@@ -3,6 +3,8 @@ title: "Mastering Stock and Broth: How to Build Deep Flavor from Scraps"
 description: "Learn how to transform vegetable peels, meat bones, and herb stems into rich, flavorful stocks that form the foundation of professional-tasting home cooking."
 category: kitchen-basics
 date: 2026-12-25
+image: /img/mastering-stock-and-broth-how-to-build-deep.webp
+imageAlt: "Mastering Stock and Broth: How to Build Deep Flavor from Scraps"
 ---
 Many home cooks view vegetable scraps and leftover bones as kitchen waste, destined for the compost bin. However, these remnants are actually the foundation of some of the most profound flavors in cooking. Transforming these scraps into a homemade stock is one of the most effective ways to upgrade your weeknight meals, moving you away from the thin, overly salty profiles of store-bought cartons toward something rich, nuanced, and deeply satisfying.
 

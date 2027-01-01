@@ -2,6 +2,8 @@
 slug: dress-according-to-the-occasion-morning-suit-tuxedo-dark-suit-and
 title: "Dress according to the occasion: morning suit, tuxedo, dark suit and casual dress, what each code means"
 description: "What to wear on every occasion in Spain: etiquette codes from the morning suit to the informal dress, day and night weddings, funerals, interviews, fairs and dinners, and the details that make the…"
+image: /img/vestir-segun-la-ocasion.webp
+imageAlt: "Dress according to the occasion: morning suit, tuxedo, dark suit and casual dress, what each code means"
 ---
 Few situations raise as many questions as an invitation with a dress code. What exactly does "dark suit" mean? Can you wear a morning suit to an afternoon wedding? Is a tie necessary in an interview for a technology company? What does one wear to go to the Fair? Getting it right is not about looking more elegant than anyone else, but about respecting the occasion and those who organize it, and feeling comfortable knowing that you are appropriately dressed.
 

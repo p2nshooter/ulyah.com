@@ -2,6 +2,8 @@
 slug: clean-out-passwords-and-accounts-fewer-accesses-more-security
 title: "Clean out passwords and accounts: fewer accesses, more security"
 description: "Clean out passwords and accounts: find and delete old customer accounts, set up a password manager, use two-factor login and keep track of everything permanently."
+image: /img/passwoerter-und-konten-ausmisten.webp
+imageAlt: "Clean out passwords and accounts: fewer accesses, more security"
 ---
 How many online accounts do you have? Most people estimate a number around twenty. If you count, you often come up with a hundred or more: the online shop where you ordered printer cartridges eight years ago, the forum for the old garden hose, the fitness app from your January resolution, three different streaming services, the account at the furniture store, the airline customer account, the competition, the library, the letter from the school to parents. Each of these accounts is a small door to your data, and many of these doors have long been open without you even thinking about it.
 

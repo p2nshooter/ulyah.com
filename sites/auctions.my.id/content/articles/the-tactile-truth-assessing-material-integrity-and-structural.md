@@ -3,6 +3,8 @@ title: "The Tactile Truth: Assessing Material Integrity and Structural Soundness
 description: "Learn to identify hidden structural flaws, from hairline cracks in ceramics to woodworm damage, ensuring your next auction acquisition is built to last."
 category: antiques
 date: 2026-12-25
+image: /img/the-tactile-truth-assessing-material-integrity-and-structural.webp
+imageAlt: "The Tactile Truth: Assessing Material Integrity and Structural Soundness"
 ---
 The allure of a beautiful object often lies in its immediate visual impact—the gleam of polished silver, the vibrant glaze of a vase, or the deep luster of aged mahogany. However, for the serious collector, the initial aesthetic encounter is merely the beginning of a much more rigorous interrogation. Relying solely on how an item looks under the bright, flattering lights of an auction room is a common pitfall that can lead to acquiring pieces that are structurally compromised or fundamentally unstable.
 

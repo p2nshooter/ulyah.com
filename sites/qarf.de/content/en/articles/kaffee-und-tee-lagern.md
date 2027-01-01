@@ -2,6 +2,8 @@
 slug: store-coffee-and-tea-correctly-cans-location-shelf-life-and-the-four
 title: "Store coffee and tea correctly: cans, location, shelf life and the four enemies: air, light, heat and moisture"
 description: "This is how coffee and tea stay aromatic for a long time: the enemies of the aroma, suitable doses, the right place in the kitchen, shelf life by type, refrigerator, freezer compartment and common…"
+image: /img/kaffee-und-tee-lagern.webp
+imageAlt: "Store coffee and tea correctly: cans, location, shelf life and the four enemies: air, light, heat and moisture"
 ---
 Good coffee and good tea cost money, and both lose their flavor faster than many people think. An opened coffee package that is closed with a clip next to the stove tastes much flatter after two weeks. Green tea in a glass jar on the sunny windowsill becomes hay-like and dull in a few weeks. Proper storage is not complicated. If you know the four enemies of aroma and have a few suitable containers, you can enjoy your beans and leaves at their peak for much longer. This guide shows how to do it, with special features for coffee, the different types of tea and herbs.
 

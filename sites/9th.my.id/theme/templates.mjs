@@ -117,7 +117,7 @@ const note = (ctx, a, i = 0, extra = "") => `<article class="kry-note kry-note--
     <span class="kry-note__corner">${icon(a.cat.icon, "kry-note__icon")}${ctx.esc(a.cat.name)}</span>
     <h3 class="kry-note__title">${ctx.esc(a.title)}</h3>
     <p class="kry-note__text">${ctx.esc(a.description)}</p>
-    <span class="kry-note__time">${a.minutes} menit dibaca</span>
+    <span class="kry-note__time">${a.minutes} min read</span>
   </a>
 </article>`;
 
@@ -143,7 +143,7 @@ export function home(ctx) {
       <span class="kry-corner__icon">${icon(c.icon)}</span>
       <span class="kry-corner__name">${esc(c.name)}</span>
       <span class="kry-corner__desc">${esc(c.description)}</span>
-      <span class="kry-corner__count">${c.articles.length === 1 ? "story" : "stories"}</span>
+      <span class="kry-corner__count">${c.articles.length} ${c.articles.length === 1 ? "story" : "stories"}</span>
     </a></li>`).join("\n    ")}
   </ul>
 </section>
@@ -189,7 +189,7 @@ export function category(ctx, c) {
     <div>
       <h1>${esc(c.name)}</h1>
       <p class="kry-intro__lead">${esc(c.description)}</p>
-      <p class="kry-intro__count">${c.articles.length === 1 ? "story" : "stories"} in this corner</p>
+      <p class="kry-intro__count">${c.articles.length} ${c.articles.length === 1 ? "story" : "stories"} in this corner</p>
     </div>
   </div>
 </header>
@@ -224,7 +224,7 @@ export function article(ctx, a) {
       <li>By ${esc(site.author)}</li>
       <li><time datetime="${a.date}">${a.dateLabel}</time></li>
       ${a.updated !== a.date ? `<li>Updated <time datetime="${a.updated}">${a.updatedLabel}</time></li>` : ""}
-      <li>${a.minutes} menit dibaca</li>
+      <li>${a.minutes} min read</li>
     </ul>
   </header>
   <div class="kry-story__body">

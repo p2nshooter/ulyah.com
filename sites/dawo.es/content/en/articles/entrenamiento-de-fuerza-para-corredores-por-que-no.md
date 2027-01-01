@@ -2,6 +2,8 @@
 slug: strength-training-for-runners-why-running-alone-isn
 title: "Strength Training for Runners: Why Running Alone Isn't Enough"
 description: "Discover how strength training prevents injuries, improves running economy, and helps you get faster without needing to be an expert."
+image: /img/entrenamiento-de-fuerza-para-corredores-por-que-no.webp
+imageAlt: "Strength Training for Runners: Why Running Alone Isn't Enough"
 ---
 Many runners view strength training as a necessary evil or, even worse, as an obstacle that will pull them away from their pace goals. There is a deep-seated belief that spending time in the gym is a waste of energy that should be dedicated exclusively to adding mileage. However, this view ignores a fundamental physiological reality: the human body is a mechanical structure that needs support to move efficiently.
 

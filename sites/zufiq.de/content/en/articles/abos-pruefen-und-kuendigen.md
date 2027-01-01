@@ -2,6 +2,8 @@
 slug: check-and-cancel-subscriptions-thoroughly-review-current-contracts
 title: "Check and cancel subscriptions: Thoroughly review current contracts and subscriptions"
 description: "Check and cancel subscriptions: This way you can find all current subscriptions, calculate the costs per month and year, evaluate each item and cancel in a verifiable way."
+image: /img/abos-pruefen-und-kuendigen.webp
+imageAlt: "Check and cancel subscriptions: Thoroughly review current contracts and subscriptions"
 ---
 You scroll through your bank statement and see lots of small debits. A streaming service you haven't opened since the last series. An app whose name you can't immediately identify. The cloud storage, the music service, the digital newspaper, the gym you last went to in the spring. Each amount on its own seems harmless. Together they add up to a sum that will surprise you once you calculate it.
 

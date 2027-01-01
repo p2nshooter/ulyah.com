@@ -2,6 +2,8 @@
 slug: chronic-kidney-disease-in-cats-detect-early-provide-good-care
 title: "Chronic kidney disease in cats: Detect early, provide good care"
 description: Chronic kidney disease is very common in older cats. Early signs, diagnosis, kidney diet, fluids and blood pressure explained clearly.
+image: /img/niereninsuffizienz-bei-katzen.webp
+imageAlt: "Chronic kidney disease in cats: Detect early, provide good care"
 ---
 When veterinarians talk about older cats, one term almost always comes up: chronic kidney disease, or CKD for short. It is one of the most common diseases in cats aged around ten and over, and the proportion of animals affected increases with each additional year of life. The disease develops slowly, over months and years, and the first signs are so subtle that they are easily overlooked.
 

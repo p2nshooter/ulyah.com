@@ -2,6 +2,8 @@
 slug: make-your-own-cold-brew-ratio-grind-size-steeping-time-and-safe
 title: "Make your own cold brew: ratio, grind size, steeping time and safe storage"
 description: "Cold brew step by step: concentrate or ready to drink, quantities and grind, 12 to 24 hours brewing time in the refrigerator, filtering, diluting, shelf life, Japanese Iced Coffee and recipe ideas."
+image: /img/cold-brew-anleitung.webp
+imageAlt: "Make your own cold brew: ratio, grind size, steeping time and safe storage"
 ---
 On hot summer days, cold brew is the best way to drink coffee: cool, smooth, with a natural sweetness and hardly any bitterness. Unlike iced coffee, cold brew is not brewed hot and then cooled, but rather the coffee steeps in cold water for many hours. Less acids and bitter substances are released, but a lot of chocolate, nutty and sweet things are released. Preparation is easy and requires hardly any equipment, just time. If you start in the evening, you will have a concentrate the next morning that will last for several days.
 

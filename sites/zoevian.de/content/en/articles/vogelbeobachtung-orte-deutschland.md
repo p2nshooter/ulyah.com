@@ -2,6 +2,8 @@
 slug: bird-watching-in-germany-the-best-places-from-the-wadden-sea-to-the
 title: "Bird watching in Germany: The best places from the Wadden Sea to the Alps"
 description: "Where you can see a particularly large number of birds in Germany: Wadden Sea, Heligoland, crane resting places, Lake Constance, Federsee, Elbe floodplain, sewage fields, Alps and cities, with…"
+image: /img/vogelbeobachtung-orte-deutschland.webp
+imageAlt: "Bird watching in Germany: The best places from the Wadden Sea to the Alps"
 ---
 Germany is a surprisingly rich country for bird watchers. Between the mud flats of the North Sea and the peaks of the Alps lie moors, river floodplains, large lakes, heaths, old beech forests and cultivated landscapes, each of which has its own unique bird communities. Added to this is the location in the middle of important migration routes: every spring and every autumn, millions of birds migrate across the country, rest on coasts and lakes and create natural spectacles that you won't forget.
 

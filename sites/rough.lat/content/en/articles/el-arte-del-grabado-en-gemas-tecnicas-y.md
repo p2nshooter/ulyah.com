@@ -133,4 +133,4 @@ Practice is key. Start with softer stones, such as chalcedony or calcite, which 
 
 Patience and consistent practice are fundamental. Dedicate time regularly to practice, even if it's just a few minutes a day. Over time, you will see your skills improve and be able to tackle harder stones and more complex designs. Don't be discouraged if the initial results are not perfect; gem engraving is an art that is perfected with experience.
 
-**You may also be interested in:** [Types of gem cutting: brilliant, step, mixed, cabochon, and how to choose the right one](url) · [Hand-carved stones: sculptural cuts, concave facets, and free forms](url) · [The art of traditional gem cutting in Latin America](url)
+**You may also be interested in:** [Types of gem cutting: brilliant, step, mixed, cabochon, and how to choose the right one](/es/tipos-de-talla-de-gemas/) · [Hand-carved stones: sculptural cuts, concave facets, and free forms](/es/piedras-talladas-a-mano-tallas-escultoricas-facetas-concavas/) · [The art of traditional gem cutting in Latin America](/es/el-arte-de-la-talla-de-gemas-tradicionales/)

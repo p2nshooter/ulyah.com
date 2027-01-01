@@ -52,6 +52,8 @@ export interface Env {
   // and commit it (= auto-publish via each repo's Cloudflare deploy). OPTIONAL:
   // when unset the bot is a complete no-op, so the worker is always safe.
   GH_CONTENT_TOKEN?: string;
+  /** Token bersama penulis naskah pusat (routes/pusat.ts); dipasang deploy.yml. */
+  PUSAT_TOKEN?: string;
 
   // AdOps (docs/ADMANAGER-BLUEPRINT.md). All OPTIONAL and normally entered in
   // the admin portal (encrypted in admin_settings); these env names are only

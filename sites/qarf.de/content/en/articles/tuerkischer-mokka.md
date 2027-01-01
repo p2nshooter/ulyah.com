@@ -2,6 +2,8 @@
 slug: turkish-mocha-make-coffee-in-the-cezve-with-foam-sugar-and-cardamom
 title: "Turkish Mocha: Make coffee in the cezve, with foam, sugar and cardamom"
 description: "Make your own Turkish coffee: select a fine grind, Cezve, sugar in advance, heat slowly and preserve the foam. Plus variants from the Middle East and the Balkans, serving and mistakes."
+image: /img/tuerkischer-mokka.webp
+imageAlt: "Turkish Mocha: Make coffee in the cezve, with foam, sugar and cardamom"
 ---
 Turkish coffee is one of the oldest ways to make coffee and also one of the simplest. All you need is a small pot with a long handle, very finely ground coffee, water and, if desired, sugar. The coffee is not filtered, but rather slowly heated with the water until a dense foam forms. It is served in small cups, often with a glass of water and something sweet. Turkish coffee culture is recognized by UNESCO as an intangible cultural heritage. And in Greece, the Balkans, Lebanon and many Arab countries, coffee is brewed in a similar way, with its own names and subtleties.
 

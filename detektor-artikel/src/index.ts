@@ -8,7 +8,7 @@ import { Hono } from 'hono';
 import type { Env } from './env.ts';
 import { loadSession, chosenLang, countryLang, isCrawler, type HonoEnv, type Ctx } from './lib/session.ts';
 import type { Lang } from './lib/i18n.ts';
-import { homePage, howPage, accuracyPage, pricingPage, samplePage, policyPage, verifyPage, notFoundPage, guidePage, PATHS, type PageKey, type PublishedAccuracy, type VerifyRecord } from './pages/public.ts';
+import { homePage, howPage, accuracyPage, pricingPage, samplePage, policyPage, verifyPage, isSampleCode, notFoundPage, guidePage, PATHS, type PageKey, type PublishedAccuracy, type VerifyRecord } from './pages/public.ts';
 import { guideValues } from './pages/guide-values.ts';
 import { auth } from './routes/auth.ts';
 import { app as memberApp } from './routes/app.ts';
@@ -148,7 +148,7 @@ async function verify(c: Ctx, raw: string | null) {
   if (raw && !(await limit(c.env, `verify:${c.req.header('cf-connecting-ip') ?? 'local'}`, 120, 3600))) return c.text('Too many requests', 429);
   const code = raw ? raw.toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^(.{4})(.{4}).*$/, '$1-$2') : null;
   const rec = code ? await c.get('store').get<VerifyRecord>(`c/verify/${code}.json`) : null;
-  return c.html(verifyPage(L, c.get('user'), code, rec), code && !rec ? 404 : 200);
+  return c.html(verifyPage(L, c.get('user'), code, rec), code && !rec && !isSampleCode(code) ? 404 : 200);
 }
 app.get('/verifikasi', (c) => verify(c as Ctx, c.req.query('kode') ?? null));
 app.get('/en/verify', (c) => verify(c as Ctx, c.req.query('kode') ?? null));

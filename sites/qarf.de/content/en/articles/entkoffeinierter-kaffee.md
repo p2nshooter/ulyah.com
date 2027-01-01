@@ -2,6 +2,8 @@
 slug: decaffeinated-coffee-how-caffeine-is-removed-how-much-is-left-and-how
 title: "Decaffeinated coffee: how caffeine is removed, how much is left and how it tastes good"
 description: "Decaffeinated coffee explained clearly: CO2, water, ethyl acetate and dichloromethane in comparison, residual caffeine, taste, roasting and preparation and for whom decaf is useful."
+image: /img/entkoffeinierter-kaffee.webp
+imageAlt: "Decaffeinated coffee: how caffeine is removed, how much is left and how it tastes good"
 ---
 Decaffeinated coffee has long had a bad reputation: flat, papery, a stopgap solution for those who can't drink “real” coffee. That has changed. Specialty roasters today offer decaffeinated coffees from good origins that taste of chocolate, caramel and fruit and are often difficult to distinguish from their caffeinated siblings in a blind test. If you want to enjoy an espresso in the evening, want to consume less caffeine during pregnancy or have difficulty tolerating caffeine, you can find real alternatives today. This guide explains how coffee is decaffeinated, what makes the processes different and what to look out for when buying.
 

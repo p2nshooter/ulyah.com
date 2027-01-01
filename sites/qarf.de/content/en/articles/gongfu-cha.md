@@ -2,6 +2,8 @@
 slug: gongfu-cha-chinese-style-tea-with-gaiwan-small-pot-and-many-short
 title: "Gongfu Cha: Chinese-style tea with gaiwan, small pot and many short infusions"
 description: "Gongfu Cha step by step: what makes Chinese tea, gaiwan or Yixing pot, quantities, water temperature and infusion times for oolong, pu-erh, white and green tea."
+image: /img/gongfu-cha.webp
+imageAlt: "Gongfu Cha: Chinese-style tea with gaiwan, small pot and many short infusions"
 ---
 Gongfu Cha roughly means “tea with skill” or “tea with care”. This refers to a method of preparation that originated in southern China and Taiwan: lots of tea in a small vessel, little water and many short infusions, often only lasting a few seconds. Instead of a large pot that brews once, you experience tea in many stages. The first infusion is fragrant and light, the middle infusions are full and sweet, the late infusions are gentle and mineral. Gongfu Cha is not a rigid ceremony, but a method to get to know good tea in depth. You need little equipment and a little attention.
 

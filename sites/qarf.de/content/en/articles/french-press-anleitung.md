@@ -2,6 +2,8 @@
 slug: french-press-this-is-how-you-get-coffee-from-the-stamp-pot
 title: "French Press: this is how you get coffee from the stamp pot"
 description: The French press is simple and delivers full-bodied coffee. The right ratio, coarse grind, four minutes of brewing time and the trick to avoid coffee grounds in the cup.
+image: /img/french-press-anleitung.webp
+imageAlt: "French Press: this is how you get coffee from the stamp pot"
 ---
 The French press, also known as a stamp pot, coffee press or press stamp pot in Germany, is one of the easiest methods to make really good coffee. You don't need a filter, no pouring technology or electricity, just coarsely ground coffee, hot water and four minutes of patience. The result is a full-bodied, strong coffee with a lot of body because the coffee's oils are not retained by paper. In this guide you will learn the basic recipe, a refined method for less grounds in the cup and the most common mistakes.
 

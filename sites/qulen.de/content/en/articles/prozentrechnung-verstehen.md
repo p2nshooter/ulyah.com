@@ -2,6 +2,8 @@
 slug: understanding-percentage-calculation-how-finja-finally-distinguished
 title: "Understanding percentage calculation: How Finja finally distinguished basic value, percentage and percentage value"
 description: Finja constantly mixes up what is being sought in percentage tasks. How to recognize basic value, percentage value and percentage and safely solve discounts, increases and interest.
+image: /img/prozentrechnung-verstehen.webp
+imageAlt: "Understanding percentage calculation: How Finja finally distinguished basic value, percentage and percentage value"
 ---
 "A jacket costs 80 euros. In the sales it is reduced by 25 percent. How much does it cost now?" Finja did the math: 80 times 25 divided by 100 equals 20. She wrote: “The jacket now costs 20 euros.” Her friend Merle looked over her shoulder and laughed. "A quarter less, and then it only costs a quarter? That would be a bargain." Finja blushed. She had calculated the discount, not the new price. Again. It was like magic. With each percentage problem, she didn't know exactly what she was supposed to calculate.
 

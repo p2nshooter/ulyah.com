@@ -2,6 +2,8 @@
 slug: participatory-bird-counts-hour-of-garden-birds-winter-birds-and
 title: "Participatory bird counts: hour of garden birds, winter birds and citizen science"
 description: "This is how you take part in bird counts: winter bird hour in January, garden bird hour in May, reporting platforms and monitoring, counting correctly and what happens to the data."
+image: /img/vogelzaehlung-mitmachen.webp
+imageAlt: "Participatory bird counts: hour of garden birds, winter birds and citizen science"
 ---
 How are the sparrows doing in Germany? Are blackbirds becoming fewer? Are the swifts coming back sooner? Such questions can only be answered if many people observe and count over many years. Experts alone cannot do this. That's why bird lovers all over Germany are invited to take part, from counting once in their own garden to regularly recording fixed routes.
 

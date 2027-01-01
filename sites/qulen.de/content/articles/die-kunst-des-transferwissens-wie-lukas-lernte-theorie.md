@@ -3,6 +3,8 @@ title: "Die Kunst des Transferwissens: Wie Lukas lernte, Theorie in die Praxis z
 description: "Lerne, wie du theoretisches Wissen nicht nur auswendig lernst, sondern es in komplexen Prüfungen erfolgreich auf neue Aufgabenstellungen anwenden kannst."
 category: vokabeln-und-lernmethoden
 date: 2026-12-25
+image: /img/die-kunst-des-transferwissens-wie-lukas-lernte-theorie.webp
+imageAlt: "Die Kunst des Transferwissens: Wie Lukas lernte, Theorie in die Praxis zu übertragen"
 ---
 Lukas saß in der Biologiestunde und starrte auf das Aufgabenblatt, als wäre es in einer fremden Sprache verfasst. Er hatte die letzten drei Abende damit verbracht, die Prozesse der Zellatmung und die Struktur der Mitochondrien auswendig zu lernen. Seine Notizen waren perfekt, die Fachbegriffe saßen wie ein Eins. Doch die Frage auf dem Blatt verlangte nicht nach einer Definition. Sie fragte nach den Auswirkungen einer spezifischen Mutation auf den gesamten Energiestoffwechsel eines Organismus unter veränderten Umweltbedingungen.
 

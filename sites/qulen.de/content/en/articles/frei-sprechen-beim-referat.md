@@ -2,6 +2,8 @@
 slug: speaking-freely-during-the-presentation-how-dominik-switched-from
 title: "Speaking freely during the presentation: How Dominik switched from reading to cue cards"
 description: Dominik reads his geography report word for word from the page, and no one listens. How he learned to speak freely using cue cards, practicing out loud and consciously pausing.
+image: /img/frei-sprechen-beim-referat.webp
+imageAlt: "Speaking freely during the presentation: How Dominik switched from reading to cue cards"
 ---
 Dominik held four pages in his hand, tightly printed, font size eleven. He stood at the front next to the desk, the papers so close to his face that he only saw the class as a colorful border. “Structural change in the Ruhr area,” he read. “In the nineteenth century, the Ruhr area developed into one of the most important industrial areas in Europe thanks to hard coal mining and the steel industry.” This was followed by a sentence that lasted five lines. Then another. When he looked up after eleven minutes, Luis was in the back row staring out the window and two girls in the middle were whispering.
 

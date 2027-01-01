@@ -9,6 +9,8 @@ sources:
   - U.S. EPA: Preventing wasted food at home | https://www.epa.gov/recycle/preventing-wasted-food-home
   - NIST: Unit pricing guide (Special Publication 1181) | https://nvlpubs.nist.gov/nistpubs/SpecialPublications/1181e2025/NIST.SP.1181e2025.html
   - FoodSafety.gov: Cold food storage chart | https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+image: /img/bulk-buying-without-waste.webp
+imageAlt: "Bulk Buying Without the Waste: When Big Packs Really Save Money"
 ---
 Buying in bulk sounds like the obvious way to save money. The bigger the pack, the lower the price per kilogram, so a cupboard full of large bags and multipacks must be the thrifty choice. Often it is. But bulk buying also has a habit of going wrong in ways that are easy to miss: the giant bag of rice that attracts pantry moths, the box of snacks that disappears twice as fast because there is so much of it, the twelve-pack of yoghurts that reaches its date before anyone eats the last four. When that happens, the "saving" quietly turns into a loss.
 

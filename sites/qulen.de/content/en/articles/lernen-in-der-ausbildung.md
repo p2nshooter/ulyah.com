@@ -2,6 +2,8 @@
 slug: learning-during-training-how-tobias-reconciled-business-vocational
 title: "Learning during training: How Tobias reconciled business, vocational school and report books"
 description: Tobias is in his first year of training, tired in the evenings and lagging behind in vocational school. How you can learn meaningfully after work, combine practice and theory, keep your report…
+image: /img/lernen-in-der-ausbildung.webp
+imageAlt: "Learning during training: How Tobias reconciled business, vocational school and report books"
 ---
 At half past four in the afternoon Tobias came home, took off his work shoes and collapsed onto the sofa. He had been at a construction site with his journeyman since seven in the morning, hauling pipes, installing radiators and laying cables. His arms were heavy, his head empty. The vocational school folder was on the coffee table. Tomorrow there was a test in arithmetic. Tobias looked at the folder. The folder looked back. Tobias reached for the remote control.
 

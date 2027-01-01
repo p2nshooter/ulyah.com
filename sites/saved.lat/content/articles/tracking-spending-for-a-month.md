@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - Consumer Financial Protection Bureau: Creating a cash flow budget (PDF) | https://files.consumerfinance.gov/f/documents/cfpb_creating-cash-flow-budget_tool_2021-08.pdf
   - Consumer Financial Protection Bureau: How to create a budget and stick with it | https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/
+image: /img/tracking-spending-for-a-month.webp
+imageAlt: "Track Your Spending for a Month: The Simple Exercise That Changes Everything"
 ---
 Ask most people how much they spend each month on food, transport or entertainment, and the answer is usually a guess — and usually too low. Small purchases, card payments that feel invisible and irregular costs all blur together. Without an accurate picture, it is hard to build a realistic budget or know where to cut back.
 

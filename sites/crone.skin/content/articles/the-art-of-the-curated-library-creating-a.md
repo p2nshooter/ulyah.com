@@ -3,6 +3,8 @@ title: "The Art of the Curated Library: Creating a Reading Nook That Inspires"
 description: "Discover how to design a beautiful, comfortable, and functional reading space that celebrates your love of books and supports your changing needs for light and rest."
 category: home-and-garden
 date: 2026-12-25
+image: /img/the-art-of-the-curated-library-creating-a.webp
+imageAlt: "The Art of the Curated Library: Creating a Reading Nook That Inspires"
 ---
 A well-loved book is more than just a collection of printed pages; it is a gateway to another world, a quiet companion, and a source of lifelong learning. As we move into a stage of life where we may have more time to reflect and explore, our relationship with reading often deepens. We no longer rush through chapters to finish a bestseller; instead, we linger over sentences, savoring the prose and the ideas they provoke.
 

@@ -2,6 +2,8 @@
 slug: descaling-coffee-machines-and-kettles-citric-acid-vinegar-frequency
 title: "Descaling coffee machines and kettles: citric acid, vinegar, frequency and safe instructions"
 description: "When and how to descale kettles, filter machines, portafilters, fully automatic machines and espresso makers: means in comparison, why vinegar is not suitable for every machine, instructions and…"
+image: /img/entkalken-kaffeemaschine-wasserkocher.webp
+imageAlt: "Descaling coffee machines and kettles: citric acid, vinegar, frequency and safe instructions"
 ---
 Limescale is the silent enemy of every coffee machine and every kettle. In many regions of Germany, tap water is hard, and every time it is heated, some of the dissolved minerals precipitate out as a white deposit. It accumulates on the heating element, in pipes, valves and nozzles. The consequences come gradually: the water heats up more slowly, the machine gets louder, the coffee tastes flat and lukewarm, the power requirement increases, and in the worst case, a pipe or valve becomes clogged. Regular descaling prevents this. This guide explains which products are suitable for which device and how to proceed safely.
 

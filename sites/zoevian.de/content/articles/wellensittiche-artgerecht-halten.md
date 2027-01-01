@@ -4,6 +4,8 @@ description: "Was Wellensittiche wirklich brauchen: mindestens zu zweit, täglic
 category: ziervoegel
 date: 2026-10-27
 order: 1
+image: /img/wellensittiche-artgerecht-halten.webp
+imageAlt: "Wellensittiche artgerecht halten: Gesellschaft, Freiflug, Käfig, Licht, Futter und Beschäftigung"
 ---
 Wellensittiche gehören zu den beliebtesten Heimtieren in Deutschland. Sie sind lebhaft, gesellig, neugierig und manchmal erstaunlich gesprächig. Gleichzeitig gehören sie zu den Tieren, die am häufigsten falsch gehalten werden: allein in einem zu kleinen Käfig, ohne Freiflug, mit einem Spiegel als Partnerersatz und nur mit Körnerfutter. Ein Wellensittich, der so lebt, ist kein glücklicher Vogel.
 

@@ -2,6 +2,8 @@
 slug: the-art-of-transfer-learning-how-lukas-learned
 title: "The Art of Transfer Learning: How Lukas Learned to Apply Theory to Practice"
 description: "Learn how to go beyond rote memorization and successfully apply theoretical knowledge to new, complex challenges during demanding examinations."
+image: /img/die-kunst-des-transferwissens-wie-lukas-lernte-theorie.webp
+imageAlt: "The Art of Transfer Learning: How Lukas Learned to Apply Theory to Practice"
 ---
 Lukas sat in biology class, staring at the worksheet as if it were written in a foreign language. He had spent the last three evenings memorizing the processes of cellular respiration and the structure of mitochondria. His notes were perfect; the technical terms were etched into his mind. However, the question on the sheet did not demand a definition. It asked about the effects of a specific mutation on an organism's entire energy metabolism under changing environmental conditions.
 

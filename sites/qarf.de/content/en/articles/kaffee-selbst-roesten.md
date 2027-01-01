@@ -2,6 +2,8 @@
 slug: roast-your-own-coffee-green-coffee-roasting-phases-first-crack-and
 title: "Roast your own coffee: green coffee, roasting phases, first crack and resting time"
 description: "Roasting coffee at home in a pan, oven, popcorn machine or drum roaster: Buying green coffee, roasting phases and first crack, cooling, degassing, safety and typical mistakes."
+image: /img/kaffee-selbst-roesten.webp
+imageAlt: "Roast your own coffee: green coffee, roasting phases, first crack and resting time"
 ---
 Anyone who has ever drunk freshly roasted coffee understands why roasters are so proud of their craft. When roasted, a green, grassy-smelling bean turns into the brown, fragrant coffee bean we know in just a few minutes. Hundreds of aromatic substances are created, and every second, every degree changes the taste. Roasting at home is not rocket science. With some green coffee, a pan or a small roasting device and patience, you can get started with your own roasting. Perfect results like those from a professional roaster are rare in the beginning, but every attempt will teach you more about coffee than any book.
 

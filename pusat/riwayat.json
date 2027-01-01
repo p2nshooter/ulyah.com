@@ -1,0 +1,65 @@
+{
+ "2026-12-27": {
+  "bahari:hari": 28
+ },
+ "2026-12-28": {
+  "film:aisign": 17,
+  "film:vdeo": null,
+  "film:ulyah": null,
+  "artikel": 1746,
+  "foto": 1453,
+  "th": 47,
+  "bahari": null,
+  "axto": 2690,
+  "rubiy": 265,
+  "bahari:hari": 41
+ },
+ "2026-12-29": {
+  "film:aisign": 19,
+  "film:vdeo": null,
+  "film:ulyah": null,
+  "artikel": 1784,
+  "foto": 1784,
+  "th": 62,
+  "bahari": null,
+  "axto": 2700,
+  "rubiy": 265,
+  "bahari:hari": 67
+ },
+ "2026-12-30": {
+  "film:aisign": 20,
+  "film:vdeo": null,
+  "film:ulyah": null,
+  "artikel": 1804,
+  "foto": 1804,
+  "th": 78,
+  "bahari": null,
+  "axto": 2710,
+  "rubiy": null,
+  "bahari:hari": 74
+ },
+ "2026-12-31": {
+  "film:aisign": 21,
+  "film:vdeo": null,
+  "film:ulyah": null,
+  "artikel": 1829,
+  "foto": 1829,
+  "th": 88,
+  "bahari": null,
+  "axto": 2720,
+  "rubiy": null,
+  "bahari:hari": 74
+ },
+ "2027-01-01": {
+  "film:aisign": 21,
+  "film:vdeo": null,
+  "film:ulyah": null,
+  "artikel": 1829,
+  "foto": 1829,
+  "th": 91,
+  "bahari": null,
+  "axto": 2720,
+  "rubiy": null,
+  "bahari:hari": 0
+ }
+}

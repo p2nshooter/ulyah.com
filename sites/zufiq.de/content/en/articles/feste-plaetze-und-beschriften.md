@@ -2,6 +2,8 @@
 slug: fixed-places-and-labels-the-principle-that-keeps-everything-tidy
 title: "Fixed places and labels: The principle that keeps everything tidy"
 description: "Fixed places and labels: This way you can give every item a home according to its use and handle height, so that the order doesn't fall apart again three days after tidying up."
+image: /img/feste-plaetze-und-beschriften.webp
+imageAlt: "Fixed places and labels: The principle that keeps everything tidy"
 ---
 On Saturday you cleaned up, on Wednesday the mail is back on the kitchen table, the scissors have disappeared and the chair in the bedroom has a mountain of clothes on it. This is rarely due to a lack of discipline. Usually something else is missing: a fixed place for every thing. Tidying up means putting things away. Order means that every thing knows where it belongs. Without this home, the mess starts over again every time you clean up.
 

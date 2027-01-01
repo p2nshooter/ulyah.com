@@ -2,6 +2,8 @@
 slug: overcoming-procrastination-how-lasse-finally-got-started-on-learning
 title: "Overcoming procrastination: How Lasse finally got started on learning"
 description: Lasse has two weeks to take his English exam and he only starts the evening before. How he got into learning with tiny first steps, if-then plans and fixed start times.
+image: /img/aufschieben-ueberwinden.webp
+imageAlt: "Overcoming procrastination: How Lasse finally got started on learning"
 ---
 On Sunday afternoon, Lasse's room was tidier than it had been in months. The books were sorted by color on the shelf, the cables under the desk were bundled with Velcro, and the pens were in the drawer, sorted by length. Only the English folder was still exactly where he had left it on Friday: closed on the windowsill. It was twelve days until the exam. “Tomorrow I’ll really get started,” thought Lasse. “With a big block when I have more time.”
 

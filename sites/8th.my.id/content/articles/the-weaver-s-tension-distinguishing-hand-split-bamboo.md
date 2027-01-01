@@ -3,6 +3,8 @@ title: "The Weaver's Tension: Distinguishing Hand-Split Bamboo from Machine-Slic
 description: "Learn to identify the structural and aesthetic differences between hand-split bamboo and industrial strips to ensure your woven pieces last a lifetime."
 category: bamboo-fibre-weaving
 date: 2026-12-25
+image: /img/the-weaver-s-tension-distinguishing-hand-split-bamboo.webp
+imageAlt: "The Weaver's Tension: Distinguishing Hand-Split Bamboo from Machine-Sliced Strips"
 ---
 To the casual observer, a woven bamboo basket may seem like a simple arrangement of pale, uniform slats. However, the difference between a functional heirloom and a disposable commodity lies in the microscopic structural integrity of each individual strip. In the craft centers of Indonesia, where bamboo weaving is a cornerstone of daily life, the distinction is not merely aesthetic; it is a matter of how the material interacts with the humidity, tension, and biological stressors of a tropical environment.
 

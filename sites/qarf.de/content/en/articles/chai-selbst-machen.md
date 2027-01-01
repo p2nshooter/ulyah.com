@@ -2,6 +2,8 @@
 slug: make-chai-yourself-masala-chai-like-in-india-with-spices-milk-and
 title: "Make chai yourself: Masala Chai like in India, with spices, milk and strong black tea"
 description: "Masala Chai step by step: the right black tea, which spices and in what quantity, simmer in the pot, milk and sweetener, chai syrup and spice mix in stock, variants without caffeine and errors."
+image: /img/chai-selbst-machen.webp
+imageAlt: "Make chai yourself: Masala Chai like in India, with spices, milk and strong black tea"
 ---
 In India, chai is simply the word for tea, and tea there almost always means: strong black tea, cooked in a pot with milk, sugar and often spices. It is prepared at train stations, in markets and in every kitchen; every family has its own recipe. What is sold in this country as a “Chai Latte” made from powder or syrup is usually a very sweet approximation. Homemade Masala Chai tastes spicier, fresher and can be tailored exactly to your taste. It takes about ten minutes to prepare and only requires a small pot. This guide shows you a basic recipe and how you can vary it.
 

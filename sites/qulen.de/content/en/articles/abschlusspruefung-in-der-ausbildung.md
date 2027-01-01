@@ -2,6 +2,8 @@
 slug: final-exam-in-training-how-selin-prepared-for-her-exam-as-a
 title: "Final exam in training: How Selin prepared for her exam as a businesswoman"
 description: Selin is about to take the final exam as an office management clerk. How to prepare written and oral parts, use old exams and involve the company.
+image: /img/abschlusspruefung-in-der-ausbildung.webp
+imageAlt: "Final exam in training: How Selin prepared for her exam as a businesswoman"
 ---
 The invitation from the Chamber of Commerce and Industry was on Selin's desk in the office. Exam dates, times, room information, the list of permitted aids. In ten weeks the time had come: the second part of her final exam as an office management clerk. She was less worried about the written exams. But it also said: “Specialized task in the elective qualification, case-related technical discussion.” A conversation with an audit committee. Selin placed the invitation upside down on the table and tried to concentrate on the bills in front of her.
 

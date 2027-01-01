@@ -2,6 +2,8 @@
 slug: arabica-and-robusta-the-two-types-of-coffee-in-comparison
 title: "Arabica and Robusta: the two types of coffee in comparison"
 description: Arabica is considered fine, Robusta is considered strong. What really differentiates the two types of coffee, from cultivation and caffeine to taste, and when a blend makes sense.
+image: /img/arabica-und-robusta.webp
+imageAlt: "Arabica and Robusta: the two types of coffee in comparison"
 ---
 Almost every coffee package says: “100% Arabica”. The sentence sounds like a promise of quality, and Robusta seems like its cheap cousin. It's not quite that simple. Both types have their strengths, both are available in excellent and mediocre quality, and for some preparations a mixture is even the better choice. In this guide you will find out where the two types of coffee come from, how they grow, why they taste so different and what you can pay attention to when buying.
 

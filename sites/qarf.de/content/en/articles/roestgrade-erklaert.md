@@ -2,6 +2,8 @@
 slug: roasting-levels-explained-light-medium-and-dark-in-comparison
 title: "Roasting levels explained: light, medium and dark in comparison"
 description: What happens in the bean when roasting, how light, medium and dark roasts differ in taste, acidity and preparation and which degree of roasting suits you.
+image: /img/roestgrade-erklaert.webp
+imageAlt: "Roasting levels explained: light, medium and dark in comparison"
 ---
 Green coffee is green, smells of hay and peas and, when brewed, tastes more like vegetables than coffee. Only roasting transforms the hard, pale green bean into the fragrant, brown product we know. Well over 800 aroma compounds are created from a few hundred starting materials. The degree of roasting largely determines how the cup tastes in the end. In this guide you will find out what happens during roasting, how light, medium and dark roasts differ and how to find the right roast level for your preparation.
 

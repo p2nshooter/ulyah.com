@@ -2,6 +2,8 @@
 slug: young-bird-found-nestling-or-branchling-when-you-have-to-help-and
 title: "Young bird found: Nestling or branchling, when you have to help and when not"
 description: "A young bird sitting on the ground? This way you can tell whether it's a nestling that doesn't need help or a nestling in need, and what you should do step by step."
+image: /img/jungvogel-gefunden-was-tun.webp
+imageAlt: "Young bird found: Nestling or branchling, when you have to help and when not"
 ---
 Every spring, countless people call wild bird sanctuaries and veterinarians because they have found a young bird. He sits on the grass, on the sidewalk or in the bushes, can't fly properly and beeps. The first impulse is almost always to take him and save him. In most cases, this is exactly what is wrong, because the bird is neither abandoned nor in distress. He is in a completely normal phase of his development and his parents are nearby.
 

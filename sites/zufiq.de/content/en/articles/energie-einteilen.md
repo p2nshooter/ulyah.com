@@ -2,6 +2,8 @@
 slug: divide-your-energy-manage-your-energy-instead-of-trying-to-get
 title: "Divide your energy: manage your energy instead of trying to get through the day"
 description: "Allocate energy instead of just planning time: observe the daily curve, identify energy thieves, schedule difficult tasks during peak periods and consciously plan recovery."
+image: /img/energie-einteilen.webp
+imageAlt: "Divide your energy: manage your energy instead of trying to get through the day"
 ---
 It's just after three in the afternoon. There are four items left on your list, none of them particularly difficult. Still, everyone feels like a mountain. You read the same email for the third time, grab a coffee, come back and don't know what you wanted to do. In the evening you fall on the sofa and ask yourself why you are so exhausted even though you haven't accomplished that much.
 

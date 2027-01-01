@@ -2,6 +2,8 @@
 slug: photographing-birds-equipment-camera-settings-image-composition-and
 title: "Photographing birds: equipment, camera settings, image composition and rules for protection"
 description: "Photograph birds without disturbing: which camera and lens, exposure time, aperture, autofocus, light and background, feeding places, camouflage and ethics of nature photography."
+image: /img/voegel-fotografieren.webp
+imageAlt: "Photographing birds: equipment, camera settings, image composition and rules for protection"
 ---
 A sharp photo of a blue tit with bright plumage and a point of light in its eye, a kingfisher on its perch, a flock of cranes in the evening light: bird photography combines nature observation with craftsmanship and patience. It is demanding because birds are small, fast and shy. At the same time, she has a special responsibility because no photo is worth putting a bird under stress or endangering a brood.
 

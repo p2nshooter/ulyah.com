@@ -2,6 +2,8 @@
 slug: east-frisian-tea-culture-kluntje-cream-clouds-and-three-cups-this-is
 title: "East Frisian tea culture: Kluntje, cream clouds and three cups, this is how tea is drunk on the coast"
 description: "The East Frisian tea ceremony step by step: strong Assam mixture, Kluntje, cream with a spoon, do not stir, tea warmers and dishes, tea times and customs as a guest."
+image: /img/ostfriesische-teekultur.webp
+imageAlt: "East Frisian tea culture: Kluntje, cream clouds and three cups, this is how tea is drunk on the coast"
 ---
 Anyone who visits East Frisia will sooner or later be offered a cup of tea, and with it a little ritual: a piece of rock candy crackles in the cup when the hot tea runs over it, a spoonful of cream sinks down the edge and rises again as a white cloud. There is no stirring. East Frisia is one of the regions with the highest tea consumption per capita in the world, and East Frisian tea culture has been on the nationwide register of intangible cultural heritage since 2016. This guide explains how the ceremony works, what tea is included and how you can recreate it at home.
 

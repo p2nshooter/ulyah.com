@@ -2,6 +2,8 @@
 slug: clean-out-your-wardrobe-step-by-step-to-more-space-and-peace
 title: "Clean out your wardrobe: step by step to more space and peace"
 description: "Clean out your closet without chaos: With these instructions, clear questions and a plan for sharing, you'll keep the clothes you actually wear."
+image: /img/kleiderschrank-ausmisten.webp
+imageAlt: "Clean out your wardrobe: step by step to more space and peace"
 ---
 A full wardrobe and still nothing to wear: Many people know this feeling. In the morning you move the hangers back and forth, then put the same pants back on and the door can only be closed with force. Clearing out your closet is therefore one of the best ways to start a calmer everyday life. You see immediately what has changed and you feel it anew every morning.
 

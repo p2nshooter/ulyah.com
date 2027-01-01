@@ -2,6 +2,8 @@
 slug: poisonous-plants-for-cats-the-most-dangerous-species-and-safe
 title: "Poisonous Plants for Cats: The Most Dangerous Species and Safe Alternatives"
 description: "Lilies, oleander, dieffenbachia and co.: which plants harm cats, how you can recognize poisoning and which house and balcony plants are harmless."
+image: /img/giftige-pflanzen-fuer-katzen.webp
+imageAlt: "Poisonous Plants for Cats: The Most Dangerous Species and Safe Alternatives"
 ---
 Many cats like to nibble on plants. Some do it out of boredom, some out of curiosity, some because they're looking for grass to regurgitate hair and can't find any. In an apartment with houseplants, on a planted balcony or in the garden, this habit can be dangerous because many popular plants contain substances that are toxic to cats.
 

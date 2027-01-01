@@ -2,6 +2,8 @@
 slug: meowing-cooing-chirping-understanding-the-cat-s-spoken-language
 title: "Meowing, cooing, chirping: Understanding the cat's spoken language"
 description: Adult cats meow primarily for people. What meowing, cooing, barking, hissing and growling mean and when changed sounds indicate illness.
+image: /img/miauen-verstehen.webp
+imageAlt: "Meowing, cooing, chirping: Understanding the cat's spoken language"
 ---
 Cats communicate with each other primarily through body language and smells. They use sounds rather sparingly among adult conspecifics: growling, hissing and screeching in conflicts, calls during mating season, cooing between mother and young. The classic “meow,” on the other hand, is surprisingly rarely heard among adult cats.
 

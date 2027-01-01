@@ -2,6 +2,8 @@
 slug: anxiety-and-stress-in-cats-recognizing-the-signs-reducing-triggers
 title: "Anxiety and Stress in Cats: Recognizing the Signs, Reducing Triggers, Getting Through New Year's Eve"
 description: "How you can recognize stress in cats, what triggers are common, how you can cope with New Year's Eve, thunderstorms and visitors in a relaxed manner and when veterinary help is necessary."
+image: /img/angst-und-stress-bei-katzen.webp
+imageAlt: "Anxiety and Stress in Cats: Recognizing the Signs, Reducing Triggers, Getting Through New Year's Eve"
 ---
 Cats are seen as independent and calm, but in reality they are very sensitive animals. A new piece of furniture, an unfamiliar noise, a strange cat in front of the window or a loud visitor can upset them more than we realize. Because cats were originally not only hunters, but also prey of larger animals, they often only show fear and discomfort quietly. Many owners only notice their cat's stress when it becomes unclean, constantly hides or becomes ill.
 

@@ -4,6 +4,8 @@ description: "Kanarienvögel artgerecht halten: Herkunft und Rassen, warum sie A
 category: ziervoegel
 date: 2026-10-27
 order: 3
+image: /img/kanarienvogel-halten.webp
+imageAlt: "Kanarienvogel halten: Gesellschaft, Flugraum, Baden, Futter, Gesang und Mauser"
 ---
 Kanarienvögel sind seit Jahrhunderten treue Begleiter des Menschen. Schon im 16. Jahrhundert wurden sie aus ihrer Heimat auf den Kanarischen Inseln nach Europa gebracht, und ihr Gesang hat Generationen von Menschen begeistert. Heute gibt es zahllose Farben und Formen, vom klassischen gelben Kanarienvogel bis zu roten, weißen und gehaubten Rassen. Doch auch wenn Kanarienvögel als „einfache“ Vögel gelten, haben sie klare Bedürfnisse, die in vielen Haushalten nicht erfüllt werden.
 

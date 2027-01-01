@@ -2,6 +2,8 @@
 slug: mastering-coffee-aromas-how-to-truly-recognize-the
 title: "Mastering Coffee Aromas: How to Truly Recognize the Nuances of Your Beans"
 description: "Learn how to identify complex flavor profiles, from chocolate to citrus, and how to highlight them through proper brewing techniques."
+image: /img/kaffee-aromen-im-griff-wie-du-die-nuancen.webp
+imageAlt: "Mastering Coffee Aromas: How to Truly Recognize the Nuances of Your Beans"
 ---
 Those who drink coffee in the morning just to wake up often experience only a single dimension: the power of caffeine and a certain bitterness. However, those who take the time to truly explore the cup will discover that coffee possesses a complexity that is second to none, much like that of a fine wine. It is a fascinating interplay of chemical compounds released through roasting and the genetic makeup of the plant itself.
 

@@ -2,6 +2,8 @@
 slug: effective-time-management-in-university-how-nora-conquered
 title: "Effective Time Management in University: How Nora Conquered the Mountain of Tasks"
 description: "How Nora learned to coordinate her term paper, lectures, and part-time job without drowning in a chaos of deadlines – a guide for students."
+image: /img/effektives-zeitmanagement-im-studium-wie-nora-den-berg.webp
+imageAlt: "Effective Time Management in University: How Nora Conquered the Mountain of Tasks"
 ---
 The university lecture halls were empty, but Nora's mind was in a state of high activity. On the desk in front of her lay no neat stack of papers, but rather a monument to unfinished obligations. A term paper with a still-vague outline, two seminar papers due next month, and the preparation for an intermediate exam that loomed like a dark shadow over her daily life. Every time she tried to make a start, the entire package seemed to crush her.
 

@@ -2,6 +2,8 @@
 slug: cats-and-birds-in-the-garden-how-bird-lovers-and-cat-owners-live-well
 title: "Cats and birds in the garden: How bird lovers and cat owners live well together"
 description: Why cats are a problem for garden birds, what cat owners can do, how to secure feeding places and nesting boxes and which defense measures really help.
+image: /img/katzen-und-voegel-im-garten.webp
+imageAlt: "Cats and birds in the garden: How bird lovers and cat owners live well together"
 ---
 Hardly any other topic causes as much controversy among garden neighbors as cats and birds. For some, their own cat is a family member that naturally roams around outside. For others, it is the reason why the blackbird brood in the hedge disappears every year. Both sides have their reasons, and the good news is that there are many ways to significantly reduce the risk to birds without cats or their owners suffering.
 

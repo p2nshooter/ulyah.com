@@ -1,0 +1,109 @@
+name: Pusat komando mesin
+# Pemilik, 28 Des 2026: satu atau dua CPU sebagai pusat — berjalan lebih dulu, mencari informasi, menulis naskah dan narasi, membagi
+# tugas dan jumlahnya ke semua mesin di semua repo setiap hari, tanpa duplikat dan tanpa berhenti. GPU tinggal menggambar.
+#   perintah  CPU 1: menghitung hasil semua mesin, menulis pusat/perintah.json dan pusat/PERINTAH-HARI-INI.md
+#   tulis     CPU 2: naskah film (pusat/otak.py: gudang kunci situs → GitHub Models → CPU ini)
+#   terima    judul dan isi ganda ditolak, sisanya masuk antrean pusat/naskah/
+# Semuanya gratis: runner repo publik, model gratis. Kunci tidak pernah keluar dari Worker.
+on:
+  schedule:
+    - cron: "20 5,11,17,23 * * *"   # 17.20 UTC = 00.20 WIB, sebelum mesin lain mulai
+  workflow_dispatch:
+    inputs:
+      tulis:
+        description: "menulis naskah juga (ya) atau hanya perintah (tidak)"
+        default: "ya"
+permissions:
+  contents: write
+  models: read
+concurrency:
+  group: pusat
+  cancel-in-progress: false
+jobs:
+  perintah:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      film: ${{ steps.hitung.outputs.film }}
+      bahari: ${{ steps.hitung.outputs.bahari }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Artikel th untuk dihitung
+        run: git clone -q --depth 1 --filter=blob:none --sparse https://github.com/p2nshooter/th "$RUNNER_TEMP/th" && git -C "$RUNNER_TEMP/th" sparse-checkout set artikel
+        continue-on-error: true
+      - name: Hitung hasil semua mesin dan susun perintah
+        id: hitung
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TH_REPO: ${{ runner.temp }}/th
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+          CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+        run: |
+          node pusat/pusat.mjs perintah kerja
+          jq -r 'to_entries[]|"\(.key)=\(.value)"' kerja/jumlah.json >> "$GITHUB_OUTPUT"
+          cat pusat/PERINTAH-HARI-INI.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Simpan perintah hari ini
+        run: |
+          bash pusat/simpan.sh "Pusat: perintah $(date -u +%F\ %H:%M)"
+      - uses: actions/upload-artifact@v4
+        with: { name: kerja, path: kerja, retention-days: 3 }
+
+  tulis:
+    needs: perintah
+    if: inputs.tulis != 'tidak' && needs.perintah.outputs.film != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        bagian: [film]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: kerja, path: kerja }
+      - name: Nyalakan otak penulis
+        env:
+          KUNCI: ${{ secrets.CF_LAMA_API_KEY || secrets.CLOUDFLARE_API_KEY }}
+          GH_MODELS_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$KUNCI" ]; then
+            PUSAT_TOKEN=$(printf pusat-v1 | openssl dgst -sha256 -hmac "$KUNCI" -r | cut -d" " -f1); echo "::add-mask::$PUSAT_TOKEN"; export PUSAT_TOKEN
+            # jumlah kunci di gudang situs per penyedia dan status (tanpa kunci dan tanpa nama)
+            curl -s -m 40 -H "authorization: Bearer $PUSAT_TOKEN" https://api.ulyah.com/pusat/kunci | jq -c '.kunci // .' || true
+          fi
+          unset KUNCI
+          nohup python3 pusat/otak.py > otak.log 2>&1 &
+          sleep 3; cat otak.log
+      - name: Tulis naskah film
+        if: matrix.bagian == 'film' && needs.perintah.outputs.film != '0'
+        env: { MENIT: "290" }
+        run: python3 pusat/tulis.py film kerja out
+      - name: Sumber tulisan yang dipakai
+        if: always()
+        run: |
+          python3 pusat/otak.py ringkas; tail -40 otak.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "naskah-${{ matrix.bagian }}", path: out, retention-days: 3, if-no-files-found: ignore }
+
+  terima:
+    needs: [perintah, tulis]
+    if: always() && needs.perintah.result == 'success' && needs.tulis.result != 'skipped'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: kerja, path: kerja }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "naskah-*", path: out, merge-multiple: true }
+        continue-on-error: true
+      - run: node pusat/pusat.mjs terima kerja out
+      - run: |
+          bash pusat/simpan.sh "Pusat: naskah siap $(date -u +%F\ %H:%M)"

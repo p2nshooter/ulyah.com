@@ -2,6 +2,8 @@
 slug: cats-at-the-vet-preparation-examination-and-stress
 title: "Cats at the Vet: Preparation, Examination, and Stress Management"
 description: "To prevent a vet visit from becoming a trauma: Learn how to prepare for the trip, accompany the examination, and soothe your cat afterwards."
+image: /img/katzen-beim-tierarzt-vorbereitung-untersuchung-und-stressmanagement.webp
+imageAlt: "Cats at the Vet: Preparation, Examination, and Stress Management"
 ---
 For many cat owners, a trip to the veterinarian is a challenge that is often accompanied by tension in both human and animal. While we usually plan the visit as a necessary appointment, our roommates often perceive the journey to the clinic as a loss of control over their safe environment. The problem with this: cats are masters at masking discomfort. Because they are prey animals in nature, they often only show pain or malaise clearly once the condition is already advanced.
 

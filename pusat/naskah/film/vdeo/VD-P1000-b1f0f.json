@@ -1,0 +1,773 @@
+{
+ "title": "Little Drop's Big Journey: The Mountain Start",
+ "description": "Join Bobo and Mika as they watch a tiny water drop begin its grand adventure! High on a cool mountain, the drop starts its journey, learning that slow and steady is sometimes the best way. A gentle lesson in patience awaits them!",
+ "tags": [
+  "gentle story",
+  "kids adventure",
+  "water cycle",
+  "patience lesson",
+  "picture book",
+  "nature",
+  "toddler story",
+  "learning"
+ ],
+ "style": "Soft watercolor animation with bright, gentle pastels and rounded, friendly shapes.",
+ "recap": "The tiny water drop started its journey high on the cool mountain slopes. Bobo and Mika watched it begin to slide down, learning about the start of its big trip.",
+ "beats": [
+  {
+   "narration": "This tiny drop of water sat at the very top of the great green mountain. It bounced with happy energy, wanting to see what adventures waited below. \"Hurry up!\" it whispered to the cool mountain air. \"I want to go down now!\"",
+   "visual": "A wide shot of a massive, lush green mountain peak at bright morning sunrise. A single, sparkling water droplet is visible on a mossy leaf.",
+   "move": "The morning sun gently illuminates the vast mountain landscape.",
+   "chapter": 0,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop looked down the steep, green slopes. It saw tiny patches of flowers and winding paths below. It felt a big rush of excitement bubbling up inside. \"It must be so much fun down there!\" it thought eagerly.",
+   "visual": "A close-up on the droplet, with the vast, rolling green mountains visible in the blurry background below. The morning sun casts long shadows.",
+   "move": "The droplet reflects the bright morning light as it sits on the leaf.",
+   "chapter": 0,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "A gentle breeze tickled the leaf, making the drop wobble just a little bit. The air felt fresh and cool around the tiny traveler. The drop stopped its hurried bouncing for a moment. \"Perhaps... a little patience first,\" it murmured softly to itself.",
+   "visual": "The droplet is swaying gently on the leaf as a soft, unseen breeze moves through the mountain air. The sunlight catches the water’s surface.",
+   "move": "The droplet gently wobbles as a soft breeze passes over the leaf.",
+   "chapter": 0,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The mountain, big and steady, seemed to watch the small drop patiently. It knew that even the fastest journeys need a gentle start. The drop realized that rushing wouldn't help it reach the world below. Slow and steady felt much better.",
+   "visual": "A view showing the droplet resting calmly on the leaf, framed by the massive, solid trunk of a nearby tree on the mountain. It is bright morning.",
+   "move": "The leaf and droplet remain still, framed by the solid tree trunk.",
+   "chapter": 0,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "So, the little drop decided to wait for the right moment to begin its slide. It learned that even when you are excited, waiting can be part of the fun. Being patient means trusting the journey will unfold just as it should.",
+   "visual": "A peaceful, serene shot of the droplet sitting calmly on the mossy leaf, looking out over the expansive, quiet mountain landscape. The sun is higher now.",
+   "move": "The droplet rests peacefully, gazing out over the quiet mountain expanse.",
+   "chapter": 0,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Just then, two gentle friends arrived near the mossy patch. Bobo, the green turtle, settled down slowly beside Mika, the lilac bunny. Mika whispered, \"Wow, look how high up it is!\" Bobo blinked his big, shiny eyes, admiring the tiny drop.",
+   "visual": "Mountain slope, mid-morning. Bobo the turtle and Mika the bunny are sitting near the mossy leaf where the drop rests, looking up at the droplet.",
+   "move": "Bobo and Mika settle near the mossy leaf.",
+   "chapter": 1,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo nudged a soft bit of moss with his shell. He felt the gentle warmth of the sun on his shell. Mika leaned closer, her floppy ears twitching as she watched the drop. They waited, enjoying the beautiful quiet of the high mountain.",
+   "visual": "Mountain slope, mid-morning. Bobo is gently nudging moss with his shell while Mika observes the drop with curiosity.",
+   "move": "Bobo gently nudges the moss with his shell.",
+   "chapter": 1,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The little drop felt their quiet presence. It wasn't feeling hurried anymore; it felt safe in this peaceful spot. It watched the bunny and the turtle with tiny, thoughtful bubbles. Being observed helped it remember the lesson of slowness.",
+   "visual": "Mountain slope, mid-morning. Close-up on the droplet, reflecting the silhouettes of Bobo and Mika nearby.",
+   "move": "The droplet reflects the silhouettes of the friends.",
+   "chapter": 1,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika pointed a small paw toward the vast world below. \"It must be a long way to go!\" she chirped softly. Bobo smiled a slow, kind smile. They knew that every big journey takes many small, patient steps.",
+   "visual": "Mountain slope, mid-morning. Mika is pointing down the slope with her paw, while Bobo looks thoughtfully in the same direction.",
+   "move": "Mika points her paw toward the slope below.",
+   "chapter": 1,
+   "cam": {
+    "move": "pan_right",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop saw the kindness in their waiting. It understood that friendship, like patience, made the journey feel warmer. It knew that even waiting together was a lovely adventure in itself.",
+   "visual": "Mountain slope, mid-morning. The three figures—drop, Bobo, and Mika—are framed together against the backdrop of the green mountain.",
+   "move": "The three figures are framed against the green mountain backdrop.",
+   "chapter": 1,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The quiet morning was broken by a soft, gray cloud drifting nearby. This cloud was gentle, like a whispered secret, and it floated close to the little drop. With a soft, misty touch, the cloud gave the drop a tiny nudge forward. It was the start of the slow slide.",
+   "visual": "Mountain slope, mid-morning. The little drop is just beginning to move down the mossy patch, with a gentle, soft rain cloud hovering nearby, casting a soft shadow.",
+   "move": "The soft rain cloud gently hovers over the mossy patch.",
+   "chapter": 2,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Bobo and Mika watched the tiny movement with wide, hopeful eyes. They didn't rush to cheer, knowing that even the smallest push needed patience. They simply watched, a warm, quiet understanding shared between the friends. The drop started its slow, steady journey.",
+   "visual": "Mountain slope, mid-morning. Bobo and Mika are looking down intently at the moving little drop, their expressions calm and encouraging.",
+   "move": "Bobo and Mika watch the tiny drop with calm, hopeful expressions.",
+   "chapter": 2,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop felt the soft push, and it began to slide down the mossy slope. It wasn't a fast tumble, but a perfect, gentle roll. It understood that this soft start was exactly what it needed. Slow and steady was proving to be a wonderful way to travel.",
+   "visual": "Mountain slope, mid-morning. The little drop is smoothly rolling down the moss, looking determined but calm. Bobo and Mika watch from a slightly higher, safe spot.",
+   "move": "The little drop smoothly rolls down the velvety moss.",
+   "chapter": 2,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop kept going, one slow, patient roll after another. It realized that the world below was waiting, but it would arrive in its own perfect time. It carried the warmth of the friends' quiet support with it. Patience meant trusting the beautiful rhythm of the slide.",
+   "visual": "Mountain slope, mid-morning. The little drop is visibly lower on the slope, moving steadily. Bobo and Mika are smiling softly in the background.",
+   "move": "The little drop continues its steady, patient roll down the slope.",
+   "chapter": 2,
+   "cam": {
+    "move": "pan_right",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "As the drop rolled, a new feeling tickled its edges—a little wish to hurry! 'Oh, I want to zoom!' the tiny drop thought to itself. It imagined a swift, speedy journey all at once. But the mossy slope curved gently, asking for a softer pace.",
+   "visual": "Mountain slope, mid-morning. The little drop is visibly lower on the slope, starting to wobble slightly with eagerness. Bobo and Mika watch, their expressions thoughtful rather than excited.",
+   "move": "The little drop begins to wobble slightly on the slope.",
+   "chapter": 3,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.3,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Bobo noticed the little drop seemed to be trying to hurry its pace. He offered a slow, reassuring nod, reminding everyone of the soft rhythm. Mika gently tapped her foot, a quiet signal that rushing wasn't the answer. Slow was their shared, kind agreement.",
+   "visual": "Mountain slope, mid-morning. Bobo looks at the drop with his big, kind eyes, giving a gentle nod. Mika stands beside him, pointing a quiet finger towards the winding path.",
+   "move": "Bobo and Mika watch the drop with thoughtful expressions.",
+   "chapter": 3,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The drop heard their calm voices, a soft echo against the mountain air. It realized that pushing too hard made the gentle roll feel bumpy instead of beautiful. It remembered the warmth of their quiet support, which encouraged calm.",
+   "visual": "Mountain slope, mid-morning. The little drop seems to settle back into a steadier, more measured roll. The sunlight catches the orange scarf on Bobo.",
+   "move": "The drop settles back into a more measured roll.",
+   "chapter": 3,
+   "cam": {
+    "move": "tilt_down",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "It took a deep, tiny breath of mountain air, letting the rush drift away like mist. 'Steady,' it whispered to itself, finding comfort in the slow, deliberate movement. Each gentle roll was a small victory in itself.",
+   "visual": "Mountain slope, mid-morning. The little drop continues its steady, gentle roll, its shape perfectly rounded. Bobo and Mika watch with peaceful, knowing smiles.",
+   "move": "The little drop continues its steady, gentle roll down the slope.",
+   "chapter": 3,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop learned that sometimes, the best journey is the one you trust. Patience wasn't just waiting; it was moving perfectly in time with the world around you. Slow and steady made the whole adventure feel warm and right.",
+   "visual": "Mountain slope, mid-morning. The little drop is moving steadily, now seeming perfectly in sync with the slope. Bobo and Mika watch, their postures relaxed and content.",
+   "move": "Bobo and Mika watch the drop with peaceful, content postures.",
+   "chapter": 3,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Bobo blinked his big, shiny eyes, watching the little drop glide smoothly down the mossy slope. He turned his head toward Mika, his voice a soft, steady rumble. \"Sometimes, Mika,\" he murmured kindly, \"the best journeys take their time.\"",
+   "visual": "Mountain slope, mid-morning. Bobo and Mika are sitting near the path, watching the little drop roll perfectly. Bobo is looking thoughtful.",
+   "move": "Bobo slowly turns his head toward Mika.",
+   "chapter": 4,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika tilted her head, her long floppy ears swaying as she listened to Bobo's gentle advice. She understood that rushing only made things feel uneven. The little drop continued its steady, beautiful journey, finding its own perfect rhythm.",
+   "visual": "Mountain slope, mid-morning. Mika is leaning forward slightly, listening to Bobo. The little drop is rolling past them, perfectly balanced.",
+   "move": "Mika's floppy ears sway gently as she listens.",
+   "chapter": 4,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop felt a wave of calm wash over it, matching the peace in Bobo and Mika's watching. It understood that being patient meant trusting the flow of things. The world below was waiting, and it was beautiful just as it was.",
+   "visual": "Mountain slope, mid-morning. Close up on the little drop, which now looks completely relaxed in its roll. Bobo and Mika are in the background, smiling softly.",
+   "move": "The little drop rolls with a smooth, relaxed motion.",
+   "chapter": 4,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo gave a slow, reassuring nod, a silent agreement with the drop's quiet understanding. Mika gave a small, hopeful wave, encouraging the drop to keep trusting the slow, perfect slide. Their shared warmth made the journey feel safe.",
+   "visual": "Mountain slope, mid-morning. Bobo and Mika are looking toward the little drop with warm, encouraging expressions. The sun shines gently through the leaves.",
+   "move": "Sunlight gently filters through the surrounding leaves.",
+   "chapter": 4,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The little drop kept rolling, not fighting the slope, but dancing with it. It learned that patience is a quiet strength, allowing the journey to unfold at its own kind pace. Slow and steady was the warmest way to travel.",
+   "visual": "Mountain slope, mid-morning. The little drop is now a small, steady dot moving down the slope. Bobo and Mika watch from a comfortable distance.",
+   "move": "The little drop continues its steady descent down the slope.",
+   "chapter": 4,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop began its gentle slide down the mossy slope. It bumped softly, a tiny, quiet rhythm against the soft green. Bobo watched the steady movement, feeling a deep sense of calm settle over him. \"See, Mika?\" he rumbled softly, \"slow is wonderful.\"",
+   "visual": "Mountain slope, mid-morning. The little drop is a steady dot gliding over soft green moss. Bobo and Mika are watching from a comfortable distance.",
+   "move": "The little drop glides gently across the soft green moss.",
+   "chapter": 5,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.65
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika watched the drop, her floppy ears barely twitching with excitement. She understood that rushing would make the bumps jar and feel shaky. Instead, the drop moved with a lovely, even grace. It was finding its own sweet, gentle song.",
+   "visual": "Mountain slope, mid-morning. The little drop is visible against the green moss. Mika is leaning forward slightly, watching intently.",
+   "move": "Mika leans forward slightly, watching the drop with focused attention.",
+   "chapter": 5,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.6,
+     0.55
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The drop felt the cool, damp texture of the moss beneath its tiny form. Each little bump was a friend, a quiet part of the journey. It didn't try to speed up or slow down; it just flowed with the slope. Patience felt like a warm hug.",
+   "visual": "Mountain slope, mid-morning. Close-up on the little drop meeting the texture of the moss. Bobo is seen in the background, looking peaceful.",
+   "move": "The drop makes gentle contact with the textured surface of the moss.",
+   "chapter": 5,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Bobo gave a slow, contented sigh, a sound like gentle leaves rustling. \"Trust the way it moves,\" he murmured to the air. The little drop listened to the quiet wisdom of the mountain. It knew that even the smallest movement holds great strength.",
+   "visual": "Mountain slope, mid-morning. Bobo is sitting comfortably, looking toward the path the drop is taking. The drop is a small, focused dot.",
+   "move": "Bobo sits peacefully, gazing toward the path the drop follows.",
+   "chapter": 5,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika smiled, a bright, hopeful glimmer in her eyes. She knew that trusting the flow, just like the drop, brought its own special kind of joy. Slow and steady wasn't just moving; it was enjoying the quiet magic of getting there. The world seemed warm and right.",
+   "visual": "Mountain slope, mid-morning. Mika is standing near the edge of the mossy area, looking down at the drop. The sun casts a soft glow.",
+   "move": "Mika looks down at the drop as the soft sunlight illuminates the scene.",
+   "chapter": 5,
+   "cam": {
+    "move": "tilt_down",
+    "focus": [
+     0.5,
+     0.75
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika smiled brightly, her hope growing warm as she watched the little drop. \"Slow is okay!\" she cheered softly, not wanting the drop to feel rushed at all. The gentle rhythm of the slide seemed to match the quiet beat of her own happy heart. It was a sweet, steady moment on the mossy slope.",
+   "visual": "Mountain slope, mid-morning. Mika is standing near the edge of the mossy area, beaming down at the drop. The sun casts a soft glow. Bobo is watching nearby, content.",
+   "move": "The soft morning light gently illuminates the mountain slope.",
+   "chapter": 6,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo, watching from his spot, gave a slow nod. He understood Mika's gentle encouragement, seeing the peace in the drop's steady slide. \"Patience is a quiet song,\" he rumbled kindly. He felt the mountain's calm energy rising up to meet them both.",
+   "visual": "Mountain slope, mid-morning. Bobo is settled comfortably on the moss, observing the drop. Mika remains watching the drop below, her smile still bright.",
+   "move": "Bobo slowly settles into his comfortable spot on the moss.",
+   "chapter": 6,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The little drop continued its slow, graceful journey, each tiny roll a perfect little note. It wasn't fighting the slope; it was embracing its gentle curve. It learned that sometimes, the best way to move is to simply let the world carry you along with quiet trust.",
+   "visual": "Mountain slope, mid-morning. A close-up view of the drop rolling smoothly over the green moss. Mika and Bobo are visible in the background, watching peacefully.",
+   "move": "The tiny drop rolls smoothly across the vibrant green moss.",
+   "chapter": 6,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika watched how the drop found its own sweet timing, not caring about how fast it went. This teaching felt warm, like sunlight soaking into a cozy blanket. She knew that rushing often meant losing the beautiful details along the way.",
+   "visual": "Mountain slope, mid-morning. Mika is looking intently at the drop, her expression one of deep, peaceful understanding. The sunlight catches the sparkle in her eyes.",
+   "move": "Sunlight catches a gentle sparkle in Mika's thoughtful eyes.",
+   "chapter": 6,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop, in its steady movement, showed them a secret: strong things don't always roar loudly. Sometimes, the deepest strength is found in the quiet, patient flow. Slow and steady was proving to be the warmest, most wonderful way to travel down the mountain.",
+   "visual": "Mountain slope, mid-morning. The drop is a small, steady speck moving down the moss. Mika and Bobo are side-by-side, looking at the drop together, sharing a peaceful moment.",
+   "move": "Mika and Bobo stand together, observing the steady movement of the speck.",
+   "chapter": 6,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop kept rolling, leaving the steep slope behind for gentler, rolling green hills. It was a slow, lovely ride, a soft dance across the mossy ground. Mika watched, a gentle smile on her face. \"Look how soft the hills are!\" she whispered happily.",
+   "visual": "Rolling green hills, mid-morning. The drop is a small, steady speck moving across the soft moss. Mika and Bobo are side-by-side, watching the drop.",
+   "move": "The tiny water drop rolls gently across the mossy ground.",
+   "chapter": 7,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Bobo watched the drop glide, feeling the quiet rhythm of the downhill journey. \"The hills hold the sunlight so softly,\" he rumbled. The drop seemed to soak up the warm morning light as it moved onward. Patience felt like a warm hug on the gentle slopes.",
+   "visual": "Rolling green hills, mid-morning. The drop is moving slowly down the crest of a small hill. Bobo is observing the drop with a calm expression.",
+   "move": "Bobo calmly observes the drop gliding down the gentle slope.",
+   "chapter": 7,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.4,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop didn't hurry; it simply followed the gentle slope's curve. It learned that each small roll was part of a bigger, beautiful story. Mika nodded, understanding that rushing meant missing the quiet beauty all around. Slow travel lets you see the lovely details.",
+   "visual": "Rolling green hills, mid-morning. The drop is nestled in a valley between two gentle hills. Mika is reaching out a finger, almost touching the drop.",
+   "move": "Mika gently extends a finger toward the slow-moving drop.",
+   "chapter": 7,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo pointed a slow, steady claw toward a patch of bright green ferns. \"See how the leaves catch the light?\" he murmured kindly. The drop continued its patient journey, a tiny speck moving through the vibrant green world. There was such peace in simply letting things flow.",
+   "visual": "Rolling green hills, mid-morning. The drop is passing near a cluster of bright green ferns. Bobo is pointing towards the ferns.",
+   "move": "Bobo slowly points his claw toward the cluster of bright green ferns.",
+   "chapter": 7,
+   "cam": {
+    "move": "pan_right",
+    "focus": [
+     0.7,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop moved on, embracing the soft, steady pace of the green hills. It was learning that even when things move slowly, they are always moving forward with grace. Mika breathed in deeply, feeling the calm of the journey. \"Slow and steady is wonderful,\" she sighed contentedly.",
+   "visual": "Rolling green hills, mid-morning. The drop is a tiny speck moving steadily across a wide, sun-dappled green hill. Mika and Bobo are watching it together, peaceful.",
+   "move": "Mika and Bobo peacefully watch the drop continue its steady journey across the wide hill.",
+   "chapter": 7,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The gentle rolling paused near the soft mountain edge. The little drop stopped, feeling the quiet air around it. It understood then that pushing too fast just meant stopping altogether. Slowing down felt like finding the perfect, peaceful spot.",
+   "visual": "Mountain edge, mid-morning. The drop is resting near the edge. Mika and Bobo watch from a safe distance, looking thoughtful.",
+   "move": "The air around the drop seems to settle gently.",
+   "chapter": 8,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika watched the tiny speck pause, a gentle understanding in her eyes. Bobo nodded slowly, remembering how rushing sometimes makes things feel hurried. They saw that rest was not the opposite of moving forward. A pause could be a strong part of the journey.",
+   "visual": "Mountain edge, mid-morning. Mika tilts her head slightly, observing the drop. Bobo rests his chin on his claw, looking thoughtful.",
+   "move": "Mika's thoughtful expression becomes clearer as she observes the drop.",
+   "chapter": 8,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.3,
+     0.4
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The little drop felt the calm settle around it, like a soft blanket. It noticed the sturdy roots holding the earth at the edge. It realized that even standing still, there was strength to be found. Patience meant knowing when to just be.",
+   "visual": "Mountain edge, mid-morning. Close-up on the drop resting near mossy roots. Sunlight filters through the leaves above.",
+   "move": "Sunlight softly filters down onto the mossy roots near the drop.",
+   "chapter": 8,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "“Even stopping lets you feel the strong earth beneath,” he murmured. Mika smiled, recognizing the quiet lesson. The drop felt a gentle pull, ready to continue its slow, beautiful slide again.",
+   "visual": "Mountain edge, mid-morning. The drop begins to subtly move again, a tiny shift. Mika beams softly.",
+   "move": "The tiny drop begins a subtle, gentle shift forward.",
+   "chapter": 8,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The tiny drop continued its gentle slide along the sturdy mountain edge. Bobo watched with quiet patience, his big eyes reflecting the bright morning light. Mika felt a sweet sense of anticipation for the path ahead. They understood that every small step mattered in this big journey.",
+   "visual": "Mountain Edge, mid-morning. The little drop is subtly sliding down the slope. Bobo and Mika are watching it from a safe, nearby spot.",
+   "move": "The tiny drop continues its gentle slide down the mountain edge.",
+   "chapter": 9,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The air grew cooler as the drop moved past a clump of mossy stones. Bobo whispered, \"Look how the moss hugs the rock so tightly.\" The drop was learning that even small things hold onto their place with great strength. It didn't need to rush to hold on.",
+   "visual": "Mountain Edge, mid-morning. The drop is moving near large, green, moss-covered stones. Bobo is leaning in to observe the moss.",
+   "move": "Bobo leans in slightly to observe the texture of the moss on the stones.",
+   "chapter": 9,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika tapped her star backpack thoughtfully as the drop slid onward. \"Patience helps you see all the beautiful details,\" she murmured softly. She noticed how the sunlight caught the tiny curve of the water. Everything was unfolding exactly as it should.",
+   "visual": "Mountain Edge, mid-morning. Mika is sitting calmly, looking at the drop with a gentle smile. The sunlight highlights the drop's curve.",
+   "move": "Mika calmly looks at the drop, the sunlight highlighting its smooth curve.",
+   "chapter": 9,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.6,
+     0.4
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Soon, the gentle slide brought the drop near a cluster of wildflowers. Bobo pointed a slow claw toward the bright colors. He remembered that rushing would make him miss these lovely shades. Pausing allowed them to notice the world's sweet palette.",
+   "visual": "Mountain Edge, mid-morning. The drop is now near a patch of colorful, small wildflowers. Bobo is pointing a claw towards the flowers.",
+   "move": "Bobo slowly points his claw toward the cluster of bright wildflowers.",
+   "chapter": 9,
+   "cam": {
+    "move": "pan_right",
+    "focus": [
+     0.4,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The journey continued, slow and sure, until the drop reached a wider, flatter patch of earth. Bobo smiled, knowing they had reached a gentle resting spot. \"See? Being patient brings us to wonderful new places,\" he whispered. Mika nodded, feeling happy and calm.",
+   "visual": "Mountain Edge, mid-morning. The drop has come to rest on a smooth, flat patch of earth. Bobo and Mika are standing close, looking satisfied.",
+   "move": "Bobo and Mika stand together, looking satisfied at the drop's resting spot.",
+   "chapter": 9,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  }
+ ],
+ "theme": "patience",
+ "series": {
+  "title": "Little Drop's Big Journey",
+  "parts": [
+   {
+    "name": "The Mountain Start",
+    "summary": "A tiny water drop begins its journey high up on a cool mountain. It feels excited but also a little rushed to get somewhere! A gentle rain cloud nudges it forward, starting the slow slide down the green slopes."
+   },
+   {
+    "name": "Through the Forest We Flow",
+    "summary": "The little drop joins a tiny stream winding through a mossy forest. The stream moves slowly past tall, whispering trees, making the drop feel like it’s taking its time. Bobo says, 'Slow and steady!' as the stream guides it onward."
+   },
+   {
+    "name": "The Winding River",
+    "summary": "The stream grows into a wider, babbling river, carrying many other drops along. Sometimes the current rushes fast, making the drop wobble and feel impatient. Mika whispers, 'Just keep going,' reminding the drop to trust the flow."
+   },
+   {
+    "name": "Over the Hills",
+    "summary": "The river climbs over rolling, grassy hills, which takes a long, gentle effort. The drop bumps past colorful wildflowers, noticing how beautifully everything seems to unfold. The journey requires quiet waiting to reach the lower lands."
+   },
+   {
+    "name": "The Wide Meadow Pause",
+    "summary": "The river empties into a wide, sunny meadow where the water pools for a while. The drop rests, feeling the warmth of the sun and watching the gentle breezes drift by. This quiet pause teaches the drop that resting is part of the journey."
+   },
+   {
+    "name": "To the Big Blue Sea",
+    "summary": "Finally, the water flows from the meadow into the vast, shimmering sea. The little drop joins millions of others, feeling wonderfully part of something huge and beautiful. The lesson learned is that even slow journeys lead to wonderful destinations."
+   }
+  ],
+  "part": 0,
+  "recaps": []
+ },
+ "key": "vdeo",
+ "topic": "a water drop's adventure from the mountain to the sea",
+ "ditulis": "2026-12-28T12:12:43.714Z"
+}

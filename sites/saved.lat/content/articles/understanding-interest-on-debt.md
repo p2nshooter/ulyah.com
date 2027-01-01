@@ -9,6 +9,8 @@ sources:
   - Consumer Financial Protection Bureau: What is a credit card interest rate? What does APR mean? | https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-card-interest-rate-what-does-apr-mean-en-44/
   - Consumer Financial Protection Bureau: How is the interest I owe calculated? | https://www.consumerfinance.gov/ask-cfpb/how-does-my-credit-card-company-calculate-the-amount-of-interest-i-owe-en-51/
   - Consumer Financial Protection Bureau: Your Money, Your Goals toolkit | https://www.consumerfinance.gov/consumer-tools/educator-tool/your-money-your-goals/toolkit/
+image: /img/understanding-interest-on-debt.webp
+imageAlt: "Understanding Interest on Debt: APR, Compounding and the True Cost of Borrowing"
 ---
 Interest is the price of borrowing money. Every time you use a credit card, take out a loan, use an overdraft, buy something on finance or take on a mortgage, interest decides how much more you will pay back than you borrowed. Yet the way interest works — percentages, APRs, compounding and minimum payments — is often confusing, and that confusion can make borrowing far more expensive than it first appears.
 

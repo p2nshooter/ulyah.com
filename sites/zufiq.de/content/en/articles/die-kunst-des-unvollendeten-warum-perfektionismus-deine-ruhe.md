@@ -2,6 +2,8 @@
 slug: the-art-of-the-unfinished-why-perfectionism-steals
 title: "The Art of the Unfinished: Why Perfectionism Steals Your Peace"
 description: "Learn how to release the pressure of perfectionism, consciously complete tasks, and gain more mental freedom by embracing imperfection."
+image: /img/die-kunst-des-unvollendeten-warum-perfektionismus-deine-ruhe.webp
+imageAlt: "The Art of the Unfinished: Why Perfectionism Steals Your Peace"
 ---
 We all know this moment: A project is essentially finished, yet we search one more time for that one sentence, correct the final minor detail, or organize the files for the third time, just to be sure. We believe that this final touch makes the difference between good and excellent. But often, it is not the path to perfection that moves us forward, but rather an invisible brake that drains our energy and delays the end of the workday.
 
@@ -65,4 +67,4 @@ To end the day with a sense of satisfaction, a structured closing routine helps.
 
 Furthermore, define three core goals before the day begins that truly matter to you. Once these three points are achieved, you are allowed to count the day as a success—regardless of how many other small things were left undone. Learn to use the "good enough" threshold as a shield for your energy. If you notice that you are getting stuck on a task, ask yourself: "Does this additional effort provide real added value, or is it merely serving my fear of making a mistake?" If the added value is minimal, allow yourself to complete the task with a solid result. In this way, you create the space you need to truly unwind in the evening.
 
-**Related topics:** [Improving sleep habits: Falling asleep easier and waking up more refreshed in everyday life](/ratgeber/schlafgewohnheiten-verbessern/) · [Planning the day realistically: Daily schedules with buffers instead of endless to-do lists](/ratgeber/tag-realistisch-planen/) · [The art of meal prepping: Reducing daily stress through preparation](/ratgeber/die-kunst-des-essens-preppings-mit-vorbereitung-stress/)
+**Related topics:** [Improving sleep habits: Falling asleep easier and waking up more refreshed in everyday life](/ratgeber/schlafgewohnheiten-verbessern/) · [Planning the day realistically: Daily schedules with buffers instead of endless to-do lists](/ratgeber/tag-realistisch-planen/) · [The Art of Meal Prepping: Reducing Daily Stress Through Preparation](/ratgeber/die-kunst-des-essens-prepping-mit-vorbereitung-stress/)

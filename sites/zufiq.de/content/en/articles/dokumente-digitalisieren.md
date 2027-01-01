@@ -2,6 +2,8 @@
 slug: digitize-documents-scan-papers-name-them-and-store-them-securely
 title: "Digitize documents: scan papers, name them and store them securely"
 description: "Digitize documents without data chaos: which device is sufficient, how to name files sensibly, what needs to stay in the original and how backups protect you."
+image: /img/dokumente-digitalisieren.webp
+imageAlt: "Digitize documents: scan papers, name them and store them securely"
 ---
 Paper has one big advantage: you can touch it. But it also has disadvantages. It takes up space, it yellows, thermal paper fades, and if you need a quick invoice or contract on the go, the original is of course in the folder at home. Digitizing documents solves many of these problems. At the same time, it can create new ones: hundreds of files with names like “Scan_0047.pdf”, scattered across cell phones, laptops and the cloud, are hardly better than a box full of loose sheets of paper.
 

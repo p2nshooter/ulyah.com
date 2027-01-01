@@ -3,6 +3,8 @@ title: "How Acids Change Food: Lemon, Vinegar and Yogurt in Marinades, Vegetable
 description: "Why a squeeze of lemon transforms a dish: what acids do to proteins, vegetables, beans, dairy, eggs and baking, how marinades work, ceviche safety and pans to avoid with acid."
 category: kitchen-science
 date: 2026-11-01
+image: /img/how-acids-change-food.webp
+imageAlt: "How Acids Change Food: Lemon, Vinegar and Yogurt in Marinades, Vegetables, Baking and Flavor"
 ---
 Professional cooks often say that a dish which tastes flat, heavy or "missing something" usually needs one of two things: salt or acid. A squeeze of lemon over grilled fish, a splash of vinegar in a pot of lentils, a spoonful of yogurt in a curry or a dash of lime on tacos can make every other flavor sharper and brighter. But acids do much more than season. They change the texture of meat and fish, the color of vegetables, the way beans soften, how milk behaves, how cakes rise and even how long food keeps.
 

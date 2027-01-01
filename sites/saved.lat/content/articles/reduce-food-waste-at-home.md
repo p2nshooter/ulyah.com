@@ -9,6 +9,8 @@ sources:
   - U.S. EPA: Preventing wasted food at home | https://www.epa.gov/recycle/preventing-wasted-food-home
   - FoodSafety.gov: Cold food storage chart | https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
   - USDA Food Safety and Inspection Service: Leftovers and food safety | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+image: /img/reduce-food-waste-at-home.webp
+imageAlt: "Cutting Food Waste at Home: Storage, Leftovers and the 'Use First' Shelf"
 ---
 Every time edible food goes in the bin, the money spent on it goes with it — along with the energy used to grow, transport, store and cook it. Waste-reduction organisations in many countries have found that households are responsible for a large share of all food that is wasted, and that much of what we throw away could have been eaten. The encouraging part is that most household waste comes from a handful of predictable habits, and each of them has a simple fix.
 

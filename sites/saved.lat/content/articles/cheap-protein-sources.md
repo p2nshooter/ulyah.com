@@ -10,6 +10,8 @@ sources:
   - FoodSafety.gov: Cold food storage chart | https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
   - USDA Food Safety and Inspection Service: Steps to keep food safe | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe
   - U.S. EPA: Preventing wasted food at home | https://www.epa.gov/recycle/preventing-wasted-food-home
+image: /img/cheap-protein-sources.webp
+imageAlt: "Affordable Protein: Beans, Lentils, Eggs and Smarter Ways to Buy Meat"
 ---
 Protein is usually the most expensive part of any meal. Meat and fish can take up a large share of a grocery budget, which is why households trying to spend less often feel they must choose between eating well and saving money. They do not. Some of the most nutritious protein foods in the world are also among the cheapest, and even meat-eaters can make their money go much further with a few simple techniques.
 

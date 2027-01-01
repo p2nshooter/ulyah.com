@@ -4,6 +4,8 @@ description: "Wo und wie du einen Nistkasten aufhängst, damit er angenommen wir
 category: nistkaesten-und-lebensraum
 date: 2026-10-27
 order: 2
+image: /img/nistkasten-richtig-aufhaengen.webp
+imageAlt: "Nistkasten richtig aufhängen: Höhe, Himmelsrichtung, Abstand, Zeitpunkt und Schutz"
 ---
 Der schönste Nistkasten nützt nichts, wenn er am falschen Ort hängt. Ein Kasten in praller Mittagssonne wird im Mai zum Backofen, einer auf der Wetterseite zur Tropfsteinhöhle, und einer, an den eine Katze von einem Ast aus heranreicht, zur Falle. Wer ein paar einfache Regeln beachtet, erhöht die Chance deutlich, dass Vögel einziehen und ihre Jungen sicher großziehen.
 

@@ -4,6 +4,8 @@ description: "How rocks are born from magma, built from sediments and reshaped b
 category: planet-earth
 date: 2026-10-27
 order: 8
+image: /img/the-rock-cycle.webp
+imageAlt: "The Rock Cycle: How Igneous, Sedimentary and Metamorphic Rocks Form and Transform Over Millions of Years"
 ---
 Rocks seem like the very definition of permanence. We say "solid as a rock" and build monuments of granite and marble to last forever. Yet on the timescale of Earth's history, rocks are constantly changing. Mountains rise and wear down to sand. Sand is buried and pressed into stone. Stone is heated, squeezed and folded into new forms, or melted and erupted from volcanoes. This endless recycling of Earth's materials is called the **rock cycle**. Understanding it reveals how landscapes form, where resources come from and how geologists read Earth's history in stone.
 

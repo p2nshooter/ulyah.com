@@ -3,6 +3,8 @@ title: "Cooking From What You Have: Planning Meals Around Your Fridge, Freezer a
 description: "How to plan meals from the food you already own: a quick fridge and pantry check, use-it-first lists, flexible dishes for leftovers, substitutions and shopping only for the gaps."
 category: meal-prep-and-planning
 date: 2026-11-01
+image: /img/cooking-from-what-you-have.webp
+imageAlt: "Cooking From What You Have: Planning Meals Around Your Fridge, Freezer and Pantry First"
 ---
 Most meal planning starts with recipes: you choose what you would like to eat, write a shopping list and buy everything you need. That works, but it can leave the refrigerator full of half-used ingredients and the pantry crowded with things bought for one recipe and never used again. A different approach, sometimes called "pantry-first" or "reverse" meal planning, starts with what you already have. You look at the food in your fridge, freezer and cupboards, plan meals that use it, and shop only for the missing pieces.
 

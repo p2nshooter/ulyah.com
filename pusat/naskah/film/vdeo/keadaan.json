@@ -1,0 +1,47 @@
+{
+ "n": 1003,
+ "series": {
+  "brief": "A gentle narrated cartoon film for children aged 3 to 8 starring Bobo and Mika, with a story about a girl who plants a garden on her rooftop in a big city. The narrator tells the story; Bobo and Mika sometimes speak in short quotes. End with the kind lesson said in one sentence.",
+  "theme": "patience",
+  "topic": "a water drop's adventure from the mountain to the sea",
+  "series": {
+   "title": "Little Drop's Big Journey",
+   "parts": [
+    {
+     "name": "The Mountain Start",
+     "summary": "A tiny water drop begins its journey high up on a cool mountain. It feels excited but also a little rushed to get somewhere! A gentle rain cloud nudges it forward, starting the slow slide down the green slopes."
+    },
+    {
+     "name": "Through the Forest We Flow",
+     "summary": "The little drop joins a tiny stream winding through a mossy forest. The stream moves slowly past tall, whispering trees, making the drop feel like it’s taking its time. Bobo says, 'Slow and steady!' as the stream guides it onward."
+    },
+    {
+     "name": "The Winding River",
+     "summary": "The stream grows into a wider, babbling river, carrying many other drops along. Sometimes the current rushes fast, making the drop wobble and feel impatient. Mika whispers, 'Just keep going,' reminding the drop to trust the flow."
+    },
+    {
+     "name": "Over the Hills",
+     "summary": "The river climbs over rolling, grassy hills, which takes a long, gentle effort. The drop bumps past colorful wildflowers, noticing how beautifully everything seems to unfold. The journey requires quiet waiting to reach the lower lands."
+    },
+    {
+     "name": "The Wide Meadow Pause",
+     "summary": "The river empties into a wide, sunny meadow where the water pools for a while. The drop rests, feeling the warmth of the sun and watching the gentle breezes drift by. This quiet pause teaches the drop that resting is part of the journey."
+    },
+    {
+     "name": "To the Big Blue Sea",
+     "summary": "Finally, the water flows from the meadow into the vast, shimmering sea. The little drop joins millions of others, feeling wonderfully part of something huge and beautiful. The lesson learned is that even slow journeys lead to wonderful destinations."
+    }
+   ],
+   "part": 3,
+   "recaps": [
+    "The tiny water drop started its journey high on the cool mountain slopes. Bobo and Mika watched it begin to slide down, learning about the start of its big trip.",
+    "The little water drop has left the mountain slopes and is now gently moving through a quiet, leafy forest. Bobo and Mika watch patiently as the stream guides the drop onward, learning the beauty of taking time.",
+    "Our little drop has moved from the quiet forest and is now part of a wider, flowing river. Next, the river will travel over rolling green hills!"
+   ]
+  }
+ },
+ "judul": [
+  "Little Drop's Big Journey"
+ ],
+ "dipakai": {}
+}

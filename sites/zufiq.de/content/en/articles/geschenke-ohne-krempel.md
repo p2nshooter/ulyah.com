@@ -2,6 +2,8 @@
 slug: gifts-without-clutter-ideas-that-bring-joy-instead-of-filling
 title: "Gifts without clutter: ideas that bring joy instead of filling cupboards"
 description: "Gifts without clutter: experiences, consumables, time and homemade items instead of dust collectors, plus wish lists, children's and company gifts and how to deal with gifts that you don't need."
+image: /img/geschenke-ohne-krempel.webp
+imageAlt: "Gifts without clutter: ideas that bring joy instead of filling cupboards"
 ---
 The birthday is just around the corner, Christmas is approaching, a friend's wedding is next month. And with every occasion comes the same question: What should I give as a gift? The search often ends with something that looks nice, fits somehow and ends up in a drawer. On the other hand, even after every celebration, you find yourself with a small pile of well-intentioned things that you neither need nor really like.
 

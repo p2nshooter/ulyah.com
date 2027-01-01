@@ -4,6 +4,8 @@ description: "Gesundes Futter für Wellensittiche, Nymphensittiche und Kanarien:
 category: ziervoegel
 date: 2026-10-27
 order: 5
+image: /img/ziervoegel-ernaehrung.webp
+imageAlt: "Ziervögel richtig ernähren: Körner, Frischfutter, Keimfutter, Kräuter und was giftig ist"
 ---
 Viele Ziervögel bekommen ihr Leben lang dasselbe: eine Schale mit Körnern, dazu manchmal eine Kolbenhirse. Doch Körner allein machen keinen Vogel gesund. In der Natur fressen Wellensittiche, Nymphensittiche und Kanarienvögel halbreife Samen, frische Gräser, Kräuter, Blätter, Knospen und gelegentlich Insekten. Eine einseitige Ernährung mit trockenen Körnern führt bei Ziervögeln häufig zu Übergewicht, Vitaminmangel, Leberschäden und Gefiederproblemen.
 

@@ -3,6 +3,8 @@ title: "The Patina of Time: Preserving Indonesian Silver and Copper in Humid Cli
 description: "A technical guide to managing oxidation and tarnish on Indonesian metalwork, from Celuk silver to Javanese copper, in high-humidity environments."
 category: care-and-choosing
 date: 2026-12-25
+image: /img/the-patina-of-time-preserving-indonesian-silver-and.webp
+imageAlt: "The Patina of Time: Preserving Indonesian Silver and Copper in Humid Climates"
 ---
 To the uninitiated collector, the sudden darkening of a silver filigree bowl or the emergence of a dusty green crust on a copper vessel might seem like a sign of decay. However, in the context of Indonesian metalwork, these changes are not mere damage but a direct dialogue between the object and its environment. In the tropical archipelago, the air itself acts as a slow-acting reagent, constantly interacting with the surfaces of the treasures we bring home.
 

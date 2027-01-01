@@ -2,6 +2,8 @@
 slug: repair-instead-of-buying-new-when-it-s-worth-repairing-and-where-you
 title: "Repair instead of buying new: When it's worth repairing and where you can find help"
 description: "Repair instead of throwing away: When it is worth repairing clothes, shoes, furniture and electrical appliances, how much it costs, what rights you have and where repair cafés can help."
+image: /img/reparieren-lassen-statt-neu-kaufen.webp
+imageAlt: "Repair instead of buying new: When it's worth repairing and where you can find help"
 ---
 The zipper on your favorite jacket is stuck, the vacuum cleaner only sucks half-heartedly, and one of the legs on the kitchen chair is loose. The first impulse is often: get rid of it, a new one is needed. Buying new is convenient, the selection is huge and the price is sometimes surprisingly low. And yet there is still an uneasy feeling when an almost functional thing ends up in the trash just because a single small part no longer works.
 

@@ -2,6 +2,8 @@
 slug: use-the-filter-coffee-machine-correctly-dosage-grinding-level-filter
 title: "Use the filter coffee machine correctly: dosage, grinding level, filter bag and better taste"
 description: "More taste from the filter coffee machine: the right amount of coffee, the right grind, prepare filter paper, water, warming plate or thermos flask, cleaning and descaling."
+image: /img/filterkaffeemaschine-richtig-nutzen.webp
+imageAlt: "Use the filter coffee machine correctly: dosage, grinding level, filter bag and better taste"
 ---
 The filter coffee machine is still the most common way of making coffee in German households and offices. It is comfortable, makes many cups at once and requires little attention. Their reputation is still rather mediocre: the coffee often tastes thin, bitter or stale. A decent machine can make really good coffee if a few things are right: enough coffee, the right grind, fresh beans, a clean device and not keeping it warm for hours. This guide shows you how to get significantly more out of your existing machine.
 

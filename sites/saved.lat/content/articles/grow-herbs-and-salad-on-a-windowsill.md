@@ -9,6 +9,8 @@ sources:
   - Royal Horticultural Society: Grow microgreens | https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it/microgreens
   - Royal Horticultural Society: How to grow salad leaves | https://www.rhs.org.uk/vegetables/salad-leaves/grow-your-own
   - Royal Horticultural Society: How to grow basil | https://www.rhs.org.uk/herbs/basil/grow-your-own
+image: /img/grow-herbs-and-salad-on-a-windowsill.webp
+imageAlt: "Growing Herbs and Salad Leaves on a Windowsill or Balcony"
 ---
 A small bunch of fresh herbs from the supermarket often costs as much as a bag of potatoes, and half of it tends to wilt before it is used. Growing a few herbs and salad leaves at home fixes both problems. A pot of parsley on a windowsill gives you a few sprigs whenever you need them, for months, and a tray of salad leaves can be cut again and again.
 

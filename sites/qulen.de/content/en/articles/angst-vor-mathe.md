@@ -2,6 +2,8 @@
 slug: fear-of-math-how-pia-learned-that-her-head-is-not-empty-but-full
 title: "Fear of math: How Pia learned that her head is not empty, but full"
 description: Pia gets heart palpitations and an empty head with every math problem. Where math anxiety comes from, how to break the cycle of avoidance and failure and who can help you.
+image: /img/angst-vor-mathe.webp
+imageAlt: "Fear of math: How Pia learned that her head is not empty, but full"
 ---
 When Ms. Lindner handed out the papers, Pia felt it before she had read the first task. First there was a tightening in her stomach, then her hands became cold, and when she looked at the sheet, the numbers became blurry. “A bicycle dealer reduces the price by 15 percent…” Pia read the sentence three times. He didn't make any sense. Lotta was already scribbling down the first bill next to her. Pia heard her own heart and thought only one thought, over and over again: I can't do this. I've never been able to do that.
 

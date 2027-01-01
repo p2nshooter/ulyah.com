@@ -2,6 +2,8 @@
 slug: plan-an-aviary-and-bird-room-size-material-furnishings-security-and
 title: "Plan an aviary and bird room: size, material, furnishings, security and outdoor aviary"
 description: "This is how you plan an indoor aviary, a bird room or an outdoor aviary for budgies, cockatiels and canaries: dimensions, grids, floor, branches, light, hygiene and protection from dangers."
+image: /img/voliere-und-vogelzimmer-planen.webp
+imageAlt: "Plan an aviary and bird room: size, material, furnishings, security and outdoor aviary"
 ---
 A cage is at best a sleeping place and a feeding station for pet birds. Budgies, cockatiels and canaries only lead a species-appropriate life when they can fly, daily and extensively. The best solution for this is a large **indoor aviary**, your own **bird room** or an **outdoor aviary** with a shelter. Planning such a system is an exciting project, but many details are important: the right size, safe materials, well-thought-out furnishings and easy cleaning.
 
