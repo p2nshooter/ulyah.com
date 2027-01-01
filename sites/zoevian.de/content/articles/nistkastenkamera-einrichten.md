@@ -4,6 +4,8 @@ description: "So richtest du eine Nistkastenkamera ein, ohne die Vögel zu stör
 category: beobachten-und-fotografieren
 date: 2026-10-27
 order: 6
+image: /img/nistkastenkamera-einrichten.webp
+imageAlt: "Nistkastenkamera einrichten: Technik, Einbau, Strom, Nachtsicht und Regeln für ungestörte Brut"
 ---
 Einmal live zusehen, wie eine Blaumeise ihr Nest aus Moos baut, wie zehn winzige Eier im Nest liegen, wie nackte Küken mit aufgesperrten Schnäbeln betteln und wie sie drei Wochen später einer nach dem anderen ins Freie springen: Eine Nistkastenkamera macht das möglich, ohne dass du den Kasten jemals öffnen musst. Sie ist für viele Familien ein Highlight des Frühjahrs und ein wunderbarer Weg, Kindern Natur nahezubringen.
 

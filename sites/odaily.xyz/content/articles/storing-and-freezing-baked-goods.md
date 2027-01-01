@@ -3,6 +3,8 @@ title: "Cooling, Storing and Freezing Baked Goods: Keeping Bread, Cakes, Cookies
 description: "How to cool, store and freeze bread, cakes, cookies, muffins and pastry so they stay fresh: why bread goes stale, containers, freezing and thawing, and reviving day-old bakes."
 category: baking
 date: 2026-11-01
+image: /img/storing-and-freezing-baked-goods.webp
+imageAlt: "Cooling, Storing and Freezing Baked Goods: Keeping Bread, Cakes, Cookies and Pastry Fresh"
 ---
 You have spent an afternoon baking: a loaf of bread, a tray of cookies, a cake for the weekend. A day later, the bread is dry, the cookies have gone soft and the cake has lost its moisture. Storing baked goods properly is as important as baking them well, and the right method depends on what you have made. Bread, cakes, cookies and pastry all behave differently, and what keeps one fresh can ruin another.
 

@@ -2,6 +2,8 @@
 slug: pu-erh-tea-sheng-and-shou-pressed-cakes-aging-and-preparation-of
 title: "Pu-erh tea: Sheng and Shou, pressed cakes, aging and preparation of Yunnan tea"
 description: "Pu-erh explained clearly: origin from Yunnan, raw sheng and matured shou, how the secondary fermentation works, opening the cake, washing and pouring it, storage and what you should pay attention…"
+image: /img/pu-erh-tee.webp
+imageAlt: "Pu-erh tea: Sheng and Shou, pressed cakes, aging and preparation of Yunnan tea"
 ---
 Pu-Erh is a tea with a history and its own character. It comes from Yunnan Province in southwest China, is often pressed into solid cakes and can age for years and decades, similar to wine. Young Pu-Erh tastes fresh, tart and fruity, matured soft, sweet and earthy. A second type, Shou Pu-Erh, is made dark and mild through an accelerated process and tastes of forest floor, cocoa and dates. For beginners, Pu-Erh often seems mysterious, with Chinese names, vintages and factories. This guide explains the basics and shows you how to enjoy it.
 

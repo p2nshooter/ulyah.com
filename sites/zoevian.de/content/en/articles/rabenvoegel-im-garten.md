@@ -2,6 +2,8 @@
 slug: corvids-in-the-garden-better-understanding-the-magpie-jay-crow-and
 title: "Corvids in the garden: better understanding the magpie, jay, crow and jackdaw"
 description: Identify magpies, jays, carrion crows, rooks and jackdaws, understand their intelligence and determine whether they really harm songbirds, plus tips for getting along.
+image: /img/rabenvoegel-im-garten.webp
+imageAlt: "Corvids in the garden: better understanding the magpie, jay, crow and jackdaw"
 ---
 Hardly any other family of birds is seen as differently as the corvids. For some, magpies and crows are nest robbers who empty the garden of songbirds. For others, they are among the smartest animals ever, using tools, hiding food and remembering faces for years. Both perspectives have a kernel of truth, but the reality is more complex.
 

@@ -2,6 +2,8 @@
 slug: start-outdoors-safely-preparation-first-trip-and-cat-flap
 title: "Start outdoors safely: preparation, first trip and cat flap"
 description: "Neutering, vaccinations, chip and registration first: how to organize your first release step by step and which cat flap is the right one."
+image: /img/freigang-sicher-beginnen.webp
+imageAlt: "Start outdoors safely: preparation, first trip and cat flap"
 ---
 For many cats, being outdoors is the greatest joy: sun on their fur, mice in the grass, trees to climb, an area full of smells and stories. Outdoor animals move more, are less likely to be bored and can express their natural behavior. At the same time, the world outside is not without danger: traffic, territorial wars, diseases, parasites, poisons and sometimes people who are not kind to cats.
 

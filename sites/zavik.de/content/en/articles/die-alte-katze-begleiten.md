@@ -2,6 +2,8 @@
 slug: accompanying-the-old-cat-everyday-life-osteoarthritis-dementia-and
 title: "Accompanying the old cat: everyday life, osteoarthritis, dementia and farewell"
 description: How to make your apartment suitable for seniors, recognize osteoarthritis pain, deal with nighttime calls and give your old cat a dignified farewell.
+image: /img/die-alte-katze-begleiten.webp
+imageAlt: "Accompanying the old cat: everyday life, osteoarthritis, dementia and farewell"
 ---
 Cats are living longer today than ever before. Fifteen, eighteen, sometimes over twenty years are no longer uncommon. Anyone who accompanies a cat for such a long time will experience how the wild kitten becomes a calm companion who enjoys the sun on the windowsill, sleeps longer and perhaps becomes a little more stubborn.
 

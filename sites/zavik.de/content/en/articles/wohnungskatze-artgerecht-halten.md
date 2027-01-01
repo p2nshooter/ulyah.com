@@ -2,6 +2,8 @@
 slug: keep-your-indoor-cat-species-appropriate-this-is-how-your-home
 title: "Keep your indoor cat species-appropriate: This is how your home becomes your territory"
 description: "Indoor cats can live happily. How to set up height, hiding places, views, hunting games and feeding activities so that your cat doesn't get bored."
+image: /img/wohnungskatze-artgerecht-halten.webp
+imageAlt: "Keep your indoor cat species-appropriate: This is how your home becomes your territory"
 ---
 In cities, many cats live exclusively indoors. Some because the street is too dangerous, others because they shouldn't go outside for health reasons, still others because they've never known any other way. Housing is not automatically worse than freedom. An indoor cat is protected from accidents, territorial fights, infectious diseases and poisoning and, on average, lives longer.
 

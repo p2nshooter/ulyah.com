@@ -3,6 +3,8 @@ title: "El arte de la engastadura: cómo se sujeta la piedra al metal y qué obs
 description: "Descubre los diferentes tipos de engaste, desde el clásico de garras hasta el bisel, y aprende a identificar si una piedra está bien sujeta o en riesgo."
 category: talla-y-joyeria
 date: 2026-12-25
+image: /img/el-arte-de-la-engastadura-como-se-sujeta.webp
+imageAlt: "El arte de la engastadura: cómo se sujeta la piedra al metal y qué observar en una joya"
 ---
 Cuando compramos una piedra preciosa, solemos centrar nuestra atención en su color, su pureza o su talla. Sin embargo, una vez que esa gema abandona el laboratorio o el taller de lapidación para convertirse en una joya, su destino queda sellado por la mano del orfebre. El engaste es ese punto de encuentro crítico donde la naturaleza de la piedra y la resistencia del metal deben negociar su convivencia. No es un detalle accesorio; es la estructura que sostiene el valor de la pieza.
 

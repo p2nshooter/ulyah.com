@@ -2,6 +2,8 @@
 slug: preventing-bird-strikes-on-glass-panes-what-really-helps-and-what
 title: "Preventing bird strikes on glass panes: What really helps and what doesn't"
 description: Why birds fly into windows, which markings are proven to work, why bird of prey stickers hardly help, solutions for winter gardens and balconies and first aid.
+image: /img/vogelschlag-glasscheiben-verhindern.webp
+imageAlt: "Preventing bird strikes on glass panes: What really helps and what doesn't"
 ---
 A dull thud on the window and a bird lies on the terrace. Almost everyone who has large windows or a winter garden knows this situation. Bird strikes on glass are one of the most common human-caused causes of death for birds. Estimates by state bird conservation centers suggest that there are more than 100 million dead birds per year in Germany alone. The good news: With the right measures, the risk on your own windows can be greatly reduced.
 

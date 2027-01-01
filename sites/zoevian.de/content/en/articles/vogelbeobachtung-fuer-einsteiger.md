@@ -2,6 +2,8 @@
 slug: birdwatching-for-beginners-equipment-locations-behavior-and-the-first
 title: "Birdwatching for Beginners: Equipment, Locations, Behavior, and the First Hundred Species"
 description: "Getting started with bird watching: what equipment you need, where and when you see the most, how to move inconspicuously, rules to protect the birds and notes."
+image: /img/vogelbeobachtung-fuer-einsteiger.webp
+imageAlt: "Birdwatching for Beginners: Equipment, Locations, Behavior, and the First Hundred Species"
 ---
 Bird watching is one of the most accessible hobbies out there. You don't need a club, expensive equipment or a long journey. There are birds everywhere: in the garden, in the city park, in the cemetery, at the quarry lake and on the railway embankment. Nevertheless, many beginners feel insecure. Where do I start? What do I have to buy? How do I get close enough without disturbing the birds?
 

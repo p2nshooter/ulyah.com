@@ -4,6 +4,8 @@ description: "So lernst du, Vögel sicher zu bestimmen: Größenvergleich, Gesta
 category: vogelarten-erkennen
 date: 2026-10-27
 order: 1
+image: /img/voegel-bestimmen-lernen.webp
+imageAlt: "Vögel bestimmen lernen: Gestalt, Gefieder, Verhalten und Stimme in fünf Schritten"
 ---
 Am Anfang sehen alle kleinen braunen Vögel gleich aus. Ein Spatz, eine Heckenbraunelle, ein Buchfinkenweibchen und eine Feldlerche verschwimmen zu einem unbestimmten „irgendwas Braunes“. Erfahrene Vogelbeobachter dagegen erkennen viele Arten in Sekundenbruchteilen, manchmal nur an der Art, wie ein Vogel landet oder ruft. Der Unterschied ist kein Talent, sondern Übung und eine gute Methode.
 

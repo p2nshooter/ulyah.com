@@ -3,6 +3,8 @@ title: "Muffins and Quick Breads: The Muffin Method, Tender Crumbs, Domed Tops a
 description: "How to bake tender muffins and quick breads like banana bread: the two-bowl muffin method, why overmixing makes them tough, getting a domed top, adding fruit and nuts, testing doneness and storing."
 category: baking
 date: 2026-11-01
+image: /img/muffins-and-quick-breads.webp
+imageAlt: "Muffins and Quick Breads: The Muffin Method, Tender Crumbs, Domed Tops and Endless Variations"
 ---
 Muffins and quick breads are the friendliest kind of baking. There is no yeast to wake up, no dough to knead and no waiting for anything to rise. Mix two bowls of ingredients together, pour the batter into a tin and, less than an hour later, the kitchen smells of warm banana bread or blueberry muffins. They are perfect for breakfast, lunchboxes and afternoon snacks, and they are an excellent way to use up overripe fruit.
 

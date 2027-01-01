@@ -3,6 +3,8 @@ title: "Flatbreads and Pizza Dough at Home: Yeasted and Quick Doughs, Shaping, B
 description: "How to make pizza dough and flatbreads at home: a basic yeasted dough, a quick yeast-free flatbread, kneading and resting, stretching, baking hot, topping and freezing dough."
 category: baking
 date: 2026-11-01
+image: /img/flatbreads-and-pizza-dough.webp
+imageAlt: "Flatbreads and Pizza Dough at Home: Yeasted and Quick Doughs, Shaping, Baking and Topping"
 ---
 Few things are as satisfying as pulling a homemade pizza from the oven, its crust blistered and golden, or flipping a warm flatbread in a hot pan and watching it puff. Both are far easier than most people expect. A simple dough of flour, water, salt and yeast can become pizza, focaccia, naan-style breads or pita, and a yeast-free dough made with yogurt or baking powder can produce soft flatbreads in under half an hour. Homemade versions are often cheaper than shop-bought, and you control exactly what goes into them.
 

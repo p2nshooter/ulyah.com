@@ -3,6 +3,8 @@ title: "Katzen beim Tierarzt: Vorbereitung, Untersuchung und Stressmanagement"
 description: "Damit der Besuch beim Tierarzt nicht zum Trauma wird: Erfahre, wie du die Fahrt vorbereitest, die Untersuchung begleitest und die Katze danach wieder beruhigst."
 category: pflege-und-alltag
 date: 2026-12-25
+image: /img/katzen-beim-tierarzt-vorbereitung-untersuchung-und-stressmanagement.webp
+imageAlt: "Katzen beim Tierarzt: Vorbereitung, Untersuchung und Stressmanagement"
 ---
 Der Gang zum Tierarzt ist für viele Katzenhalter eine Herausforderung, die oft mit Anspannung bei Mensch und Tier einhergeht. Während wir den Besuch meist als notwendigen Termin planen, empfinden unsere Mitbewohner den Weg in die Praxis oft als einen Kontrollverlust über ihre sichere Umgebung. Das Problem dabei: Katzen sind Meister darin, Unbehagen zu maskieren. Da sie in der Natur zu den Beutetieren gehören, zeigen sie Schmerzen oder Unwohlsein oft erst dann deutlich, wenn der Zustand bereits fortgeschritten ist.
 

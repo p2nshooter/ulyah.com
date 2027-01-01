@@ -3,6 +3,8 @@ title: "Kaffee-Aromen im Griff: Wie du die Nuancen deiner Bohnen wirklich erkenn
 description: "Lerne, wie du komplexe Geschmacksprofile von Schokolade bis Zitrusfrucht identifizierst und durch die richtige Zubereitung gezielt hervorhebst."
 category: genuss-und-wissen
 date: 2026-12-25
+image: /img/kaffee-aromen-im-griff-wie-du-die-nuancen.webp
+imageAlt: "Kaffee-Aromen im Griff: Wie du die Nuancen deiner Bohnen wirklich erkennst"
 ---
 Wer Kaffee morgens trinkt, um wach zu werden, erlebt oft nur eine einzige Dimension: die Kraft des Koffeins und eine gewisse Bitterkeit. Doch wer sich Zeit nimmt, die Tasse wirklich zu erkunden, stellt fest, dass Kaffee eine Komplexität besitzt, die der eines edlen Weins in nichts nachsteht. Es ist ein faszinierendes Zusammenspiel aus chemischen Verbindungen, die durch die Röstung freigesetzt werden, und der genetischen Beschaffenheit der Pflanze selbst.
 

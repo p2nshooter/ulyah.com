@@ -2,6 +2,8 @@
 slug: the-art-of-structured-review-how-malik-learned
 title: "The Art of Structured Review: How Malik Learned Not Just to Understand Material, but to Consolidate It"
 description: "Malik learns how to transfer knowledge from short-term to long-term memory and close learning gaps through targeted post-class review sessions."
+image: /img/die-kunst-des-strukturierten-nacharbeitens-wie-malik-lernte.webp
+imageAlt: "The Art of Structured Review: How Malik Learned Not Just to Understand Material, but to Consolidate It"
 ---
 Malik sat in the back row of biology class, nodding rhythmically. The teacher's explanations regarding cell division seemed logical to him, almost trivial. He diligently took notes, underlined key terms, and felt like an absolute professional after the lesson. The topic was clear; the connections seemed firmly anchored in his mind. He left the classroom with the confident feeling that he already had a decent handle on the subject for the upcoming exam.
 

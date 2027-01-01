@@ -2,6 +2,8 @@
 slug: cat-fur-care-brushing-removing-mats-bathing-properly
 title: "Cat fur care: brushing, removing mats, bathing properly"
 description: How often and with what you brush short- and long-haired cats, how to gently remove tangles, when a bath makes sense and what the fur reveals about their health.
+image: /img/fellpflege-bei-katzen.webp
+imageAlt: "Cat fur care: brushing, removing mats, bathing properly"
 ---
 Cats are famous for their cleanliness. They spend much of their waking hours grooming, and their rough tongue acts like a fine comb. Nevertheless, many cats need support with fur care: long-haired cats whose thick fur quickly becomes matted, cats in the process of shedding, older or overweight cats that can no longer reach certain parts of their body, and sick animals that groom themselves less.
 

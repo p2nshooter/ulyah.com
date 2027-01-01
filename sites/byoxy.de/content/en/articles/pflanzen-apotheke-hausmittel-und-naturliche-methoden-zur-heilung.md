@@ -2,6 +2,8 @@
 slug: plant-pharmacy-home-remedies-and-natural-methods-for
 title: "Plant Pharmacy: Home Remedies and Natural Methods for Healing Houseplants"
 description: "Learn how to combat pests and effectively treat nutrient deficiencies using home remedies such as baking soda, lemon, or neem oil."
+image: /img/pflanzen-apotheke-hausmittel-und-naturliche-methoden-zur-heilung.webp
+imageAlt: "Plant Pharmacy: Home Remedies and Natural Methods for Healing Houseplants"
 ---
 When a plant suddenly develops yellow leaves or is covered in tiny white dots, many people tend to immediately reach for chemical poisons from the hardware store. However, most problems in your indoor jungle can be solved without resorting to aggressive chemical weapons. A small "plant pharmacy" in your own kitchen often provides exactly the gentle help a plant needs to regenerate without burdening the entire ecosystem in your apartment.
 

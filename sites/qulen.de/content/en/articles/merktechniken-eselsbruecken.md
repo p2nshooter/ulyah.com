@@ -2,6 +2,8 @@
 slug: memorization-techniques-and-mnemonics-how-valentina-learned-with
 title: "Memorization techniques and mnemonics: How Valentina learned with pictures and a memory palace"
 description: Valentina forgets dates, technical terms and lists as quickly as she learns them. How mnemonics, images, stories and the memory palace work and what their limits are.
+image: /img/merktechniken-eselsbruecken.webp
+imageAlt: "Memorization techniques and mnemonics: How Valentina learned with pictures and a memory palace"
 ---
 Valentina stared at her list. Twelve components of the cell, each with its function. Mitochondria, ribosomes, Golgi apparatus, endoplasmic reticulum. She had already read the list five times today. She closed her eyes and tried to recite them. Cell nucleus, mitochondria... and then it was over. The rest was gone, as if someone had erased it from her mind. The bio test was tomorrow. Valentina pushed the paper away and sighed so loudly that her grandmother asked from the kitchen if everything was okay.
 

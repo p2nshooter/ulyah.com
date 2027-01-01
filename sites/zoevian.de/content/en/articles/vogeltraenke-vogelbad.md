@@ -2,6 +2,8 @@
 slug: bird-bath-and-bird-bath-the-right-place-clean-water-and-help-in-heat
 title: "Bird bath and bird bath: The right place, clean water and help in heat and frost"
 description: "Here's how to create a bird bath that birds will actually use: shallow bowl, safe space, daily cleaning, help in the heat, ice-free in winter and protection for insects."
+image: /img/vogeltraenke-vogelbad.webp
+imageAlt: "Bird bath and bird bath: The right place, clean water and help in heat and frost"
 ---
 There are bird feeders in almost every garden, but a bird bath is much rarer. Water is at least as important for birds as food. Birds drink every day, and they bathe regularly to keep their feathers clean and functional. In hot summers, puddles and ditches dry out, and in winter everything freezes over. This is precisely when a shallow bowl of clean water becomes one of the most valuable places in the garden.
 

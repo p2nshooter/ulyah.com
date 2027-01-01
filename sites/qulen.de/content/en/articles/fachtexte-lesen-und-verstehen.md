@@ -2,6 +2,8 @@
 slug: reading-and-understanding-specialist-texts-how-ida-cracked-difficult
 title: "Reading and understanding specialist texts: How Ida cracked difficult texts using a reading method"
 description: "Ida reads technical texts three times and still doesn't understand them. How to read with an overview and questions, mark sparingly, clarify technical terms and summarize them in your own words."
+image: /img/fachtexte-lesen-und-verstehen.webp
+imageAlt: "Reading and understanding specialist texts: How Ida cracked difficult texts using a reading method"
 ---
 Ida read the first paragraph for the third time. “The rate of photosynthesis is influenced by limiting factors such as light intensity, carbon dioxide concentration and temperature, with the minimum factor determining the rate.” She understood each word individually. But by the end of the sentence she had forgotten the beginning. And by the end of the paragraph she no longer knew what the first sentence had said. There were six more pages in front of her. Tomorrow she should summarize the text in biology class.
 

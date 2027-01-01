@@ -2,6 +2,8 @@
 slug: rooibos-and-honeybush-the-caffeine-free-teas-from-south-africa
 title: "Rooibos and Honeybush: the caffeine-free teas from South Africa, varieties and preparation"
 description: "Rooibos and honeybush from South Africa: origin, red and green rooibos, taste, preparation with boiling water, lattes, iced tea and blends, storage and frequently asked questions."
+image: /img/rooibos-und-honeybush.webp
+imageAlt: "Rooibos and Honeybush: the caffeine-free teas from South Africa, varieties and preparation"
 ---
 Rooibos has found many friends in Germany: as a warm, sweet evening tea without caffeine, as a base for vanilla and orange mixtures or as a cold thirst quencher in summer. Its close relative honeybush is less well known, but tastes similarly pleasant, with an even more pronounced honey note. Both come from a small region in the southwest of South Africa and do not grow in significant quantities anywhere else. Botanically they have nothing to do with the tea plant, they are legumes. This guide explains where rooibos and honeybush come from, how they are processed and how best to prepare them.
 

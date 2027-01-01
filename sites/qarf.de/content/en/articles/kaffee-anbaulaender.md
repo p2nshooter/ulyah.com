@@ -2,6 +2,8 @@
 slug: coffee-growing-countries-and-their-taste-from-ethiopia-to-colombia-to
 title: "Coffee-growing countries and their taste: from Ethiopia to Colombia to Sumatra"
 description: "An overview of the most important coffee countries: the coffee belt, why altitude matters, typical flavors from Africa, Central and South America and Asia, and how to choose coffee based on origin."
+image: /img/kaffee-anbaulaender.webp
+imageAlt: "Coffee-growing countries and their taste: from Ethiopia to Colombia to Sumatra"
 ---
 Coffee grows in more than fifty countries, all in a broad band around the equator called the coffee belt. And yet a coffee from Kenya tastes completely different than one from Brazil, and one from Ethiopia tastes different from one from Sumatra. Soil, climate, altitude, plant varieties and the type of processing characterize each origin. If you know the typical profiles, you can find your way around the roasting companies' offerings more quickly and search specifically for coffees that suit your own taste. This overview presents the most important growing regions.
 

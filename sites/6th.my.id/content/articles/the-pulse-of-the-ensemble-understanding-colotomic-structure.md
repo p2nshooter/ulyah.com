@@ -3,6 +3,8 @@ title: "The Pulse of the Ensemble: Understanding Colotomic Structure in Gamelan"
 description: "Learn to identify the cyclical rhythmic markers that govern gamelan music, moving beyond melody to grasp the structural heartbeat of the entire ensemble."
 category: listening-and-understanding
 date: 2026-12-25
+image: /img/the-pulse-of-the-ensemble-understanding-colotomic-structure.webp
+imageAlt: "The Pulse of the Ensemble: Understanding Colotomic Structure in Gamelan"
 ---
 When you first sit before a gamelan ensemble, your ears may instinctively search for a steady, driving beat—the kind of metronomic pulse that anchors a Western orchestra or a pop song. You might find yourself waiting for a "downbeat" to signal the start of a phrase or a change in direction. However, in the world of Indonesian traditional music, time does not march forward in a straight, unending line. Instead, it breathes in circles. To understand gamelan is to shift your perspective from the concept of a journey toward a destination to the concept of a revolving orbit.
 

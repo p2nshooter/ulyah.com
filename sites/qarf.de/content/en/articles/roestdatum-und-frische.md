@@ -2,6 +2,8 @@
 slug: roasting-date-and-freshness-when-coffee-tastes-best-and-how-you-can
 title: "Roasting date and freshness: when coffee tastes best and how you can recognize old coffee"
 description: Roasting date or best-before date, degassing and aroma valve, the ideal time window for filters and espresso, why ground coffee loses weight so quickly and how you buy and freeze fresh.
+image: /img/roestdatum-und-frische.webp
+imageAlt: "Roasting date and freshness: when coffee tastes best and how you can recognize old coffee"
 ---
 Coffee is a fresh product, even if it looks like it will last for months in the package. After roasting, a clock starts ticking: the beans release gases, volatile flavors evaporate, and oxygen ages the oils. A coffee that smells of chocolate, cherry and caramel two weeks after roasting tastes flat, woody and like cardboard after three months. At the same time, freshly roasted coffee is not ideal either. This guide explains what is on the package, when coffee tastes best and how to keep your beans fresh for as long as possible.
 

@@ -2,6 +2,8 @@
 slug: herbal-tea-and-fruit-tea-varieties-safe-preparation-own-blends-and
 title: "Herbal tea and fruit tea: varieties, safe preparation, own blends and herbs from the garden"
 description: "Pour herbal and fruit tea correctly: why boiling water and ten minutes are important, popular herbs from peppermint to chamomile, fruit tea and hibiscus, your own blends and drying."
+image: /img/kraeutertee-und-fruechtetee.webp
+imageAlt: "Herbal tea and fruit tea: varieties, safe preparation, own blends and herbs from the garden"
 ---
 Peppermint, chamomile, fennel, rose hip, hibiscus: There are more herbal and fruit teas in German tea cupboards than real teas. Strictly speaking, they are not teas at all because they do not come from the tea plant. Experts therefore speak of tea-like products or infusions. This doesn't matter for everyday life, but it does for preparation: herbs and fruits need different water and different steeping times than green or black tea. This guide explains the most popular varieties, how to infuse them safely and how to put together your own mixtures, including herbs from the garden or balcony.
 

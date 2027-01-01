@@ -3,6 +3,8 @@ title: "The Grain and the Blade: Selecting and Maintaining Indonesian Hardwoods"
 description: "A guide to identifying Indonesian timbers like Teak and Suar, understanding grain direction in carving, and preventing tropical wood rot and cracking."
 category: woodcarving
 date: 2026-12-25
+image: /img/the-grain-and-the-blade-selecting-and-maintaining.webp
+imageAlt: "The Grain and the Blade: Selecting and Maintaining Indonesian Hardwoods"
 ---
 To the uninitiated, a hand-carved Indonesian panel might appear as a static object of beauty, a mere arrangement of shapes and shadows. Yet, the endurance of these pieces depends entirely on a fundamental understanding of the material's biological architecture. The success of a sculpture is decided long before the first chisel stroke, beginning with the selection of a timber that can withstand both the artisan's blade and the passage of time.
 

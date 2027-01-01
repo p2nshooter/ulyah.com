@@ -2,6 +2,8 @@
 slug: prepare-your-presentation-step-by-step-paul-s-first-presentation-from
 title: "Prepare your presentation step by step: Paul's first presentation from the blank page to the structure"
 description: Paul is supposed to give his first presentation about castles and is staring at the blank page. How to narrow down a topic, note down sources, structure them, plan time and write a handout.
+image: /img/referat-vorbereiten.webp
+imageAlt: "Prepare your presentation step by step: Paul's first presentation from the blank page to the structure"
 ---
 The paper had been on Paul's desk for half an hour. At the top, in his most beautiful writing, it said: “History Section: Castles in the Middle Ages.” There was nothing underneath. Paul had screwed the pen on and off three times, straightened the ruler and cut the eraser in half. He was supposed to speak for ten minutes, before the whole 6c, in three weeks. He didn't even know what to start the first sentence with.
 

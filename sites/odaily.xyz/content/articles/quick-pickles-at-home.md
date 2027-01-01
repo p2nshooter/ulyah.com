@@ -3,6 +3,8 @@ title: "Quick Pickles at Home: Simple Refrigerator Pickles, Brines, Flavors and 
 description: "How to make quick refrigerator pickles: a basic vinegar brine, vegetables and flavor combinations, jars and storage, how long they keep, and how they differ from canned pickles."
 category: pantry-and-storage
 date: 2026-11-01
+image: /img/quick-pickles-at-home.webp
+imageAlt: "Quick Pickles at Home: Simple Refrigerator Pickles, Brines, Flavors and Safe Storage"
 ---
 A jar of bright pink pickled onions on the table can transform tacos, salads, grain bowls and sandwiches. Crunchy pickled cucumbers, carrots and radishes add a sharp, refreshing bite to rich dishes and make simple meals feel special. Quick pickles, sometimes called refrigerator pickles, are one of the easiest kitchen projects: no special equipment, no long waiting and no complicated preserving. In ten minutes you can turn a few vegetables into something that lifts meals all week, and use up produce before it spoils.
 

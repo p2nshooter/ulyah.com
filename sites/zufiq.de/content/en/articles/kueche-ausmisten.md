@@ -2,6 +2,8 @@
 slug: clean-out-the-kitchen-sensibly-reduce-utensils-dishes-and-appliances
 title: "Clean out the kitchen: sensibly reduce utensils, dishes and appliances"
 description: "Clean out the kitchen systematically: inventory by category, a two-week cooking test, quantities as an aid to thinking, heirlooms and seasonal appliances and rearranging according to work zones."
+image: /img/kueche-ausmisten.webp
+imageAlt: "Clean out the kitchen: sensibly reduce utensils, dishes and appliances"
 ---
 The drawer next to the stove can only be opened by shaking it because the whisk got caught in the potato masher. There are storage containers stacked up in the cupboard above, but none of them seem to fit the lid that is on top. Three spatulas, two garlic presses and a waffle iron that comes out once a year share space with the dishes you need every day.
 

@@ -2,6 +2,8 @@
 slug: writing-study-notes-and-summaries-how-nele-stopped-copying-the
 title: "Writing study notes and summaries: How Nele stopped copying the history book"
 description: "Nele's summaries are nice and almost as long as the chapter, but she knows little about the work. How she learned to shorten, find her own words and use study sheets for querying."
+image: /img/lernzettel-schreiben.webp
+imageAlt: "Writing study notes and summaries: How Nele stopped copying the history book"
 ---
 Nele's desk looked like a small stationery store. Brush pens in twelve colors, a ruler with a wavy edge, tape with stars. In front of her were six pages of a summary of the history chapter “Germany after 1945”, carefully written in beautiful letters, each heading in a different color gradient. The chapter in the book had eight pages. It had taken her all Sunday afternoon. Her mother glanced at it as she passed. “That looks like it was printed,” she said. Nele smiled. It felt like learning.
 

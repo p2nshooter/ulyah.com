@@ -2,6 +2,8 @@
 slug: improve-oral-participation-how-sofia-dared-to-speak-up-in-class
 title: "Improve oral participation: How Sofia dared to speak up in class"
 description: Sofia often knows the answer but never speaks up. How to dare step by step, prepare contributions, use questions as collaboration and deal with mistakes.
+image: /img/muendliche-mitarbeit-verbessern.webp
+imageAlt: "Improve oral participation: How Sofia dared to speak up in class"
 ---
 Mr. Arslan asked the question: “Why did Romeo kill Tybalt if he wanted to reconcile with him beforehand?” Sofia knew it. She had read the scene the night before and thought about it. Her hand twitched. But then she thought: What if I say something wrong? What if everyone looks at me? What if my voice sounds weird? Her hand remained on the table. Maximilian spoke up and said almost exactly what Sofia had thought. Mr. Arslan praised him. Sofia looked at her notebook and was annoyed.
 

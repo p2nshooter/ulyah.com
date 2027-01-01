@@ -3,6 +3,8 @@ title: "Spices: How to Buy, Store, Toast, Grind and Use Them for the Best Flavor
 description: "A practical guide to spices: whole versus ground, a starter collection, buying fresh without waste, storing to keep flavor, toasting, blooming, grinding, blends and timing."
 category: pantry-and-storage
 date: 2026-11-01
+image: /img/spices-buying-storing-and-using.webp
+imageAlt: "Spices: How to Buy, Store, Toast, Grind and Use Them for the Best Flavor"
 ---
 A spice rack can be one of the most exciting corners of a kitchen, or one of the most neglected. Many households have a cupboard full of jars bought for a single recipe years ago, their contents faded to a dusty, flavorless powder. Yet a small, fresh, well-used collection of spices can transform simple ingredients: a pinch of cumin in a pot of beans, smoked paprika on roasted potatoes, cinnamon in a stew, cardamom in rice. Knowing how to buy, store and cook with spices makes a bigger difference to everyday cooking than almost any gadget.
 

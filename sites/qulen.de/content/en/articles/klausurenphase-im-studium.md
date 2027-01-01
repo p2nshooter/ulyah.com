@@ -2,6 +2,8 @@
 slug: exam-phase-during-your-studies-how-paula-divided-five-exams-into-her
 title: "Exam phase during your studies: How Paula divided five exams into her calendar in three weeks"
 description: Paula has five exams in three weeks in the second semester and no plan. How to prioritize exams, build a backwards plan, use old exams and get through the phase without exhaustion.
+image: /img/klausurenphase-im-studium.webp
+imageAlt: "Exam phase during your studies: How Paula divided five exams into her calendar in three weeks"
 ---
 Paula sat in the cafeteria in front of her calendar and felt like she was going to drown. Five exams. Microeconomics, statistics, accounting, business law and English for economists. All within three weeks, the first in exactly a month. She had somehow managed it in the first semester by studying day and night for the last two weeks. But back then there had only been three exams and she had barely passed statistics. Now there were five, and Statistics II was considered the most difficult subject in the entire bachelor's degree.
 

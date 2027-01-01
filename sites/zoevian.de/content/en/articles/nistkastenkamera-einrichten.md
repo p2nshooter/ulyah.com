@@ -2,6 +2,8 @@
 slug: setting-up-a-nesting-box-camera-technology-installation-electricity
 title: "Setting up a nesting box camera: technology, installation, electricity, night vision and rules for undisturbed breeding"
 description: "How to set up a nest box camera without disturbing the birds: camera types, infrared, suitable box, installation before breeding season, power and WiFi, data protection and what you will see."
+image: /img/nistkastenkamera-einrichten.webp
+imageAlt: "Setting up a nesting box camera: technology, installation, electricity, night vision and rules for undisturbed breeding"
 ---
 Watch live how a blue tit builds its nest out of moss, how ten tiny eggs lie in the nest, how naked chicks beg with open beaks and how they jump out into the open one after the other three weeks later: a nesting box camera makes this possible without you ever having to open the box. It is a highlight of spring for many families and a wonderful way to introduce children to nature.
 

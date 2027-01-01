@@ -2,6 +2,8 @@
 slug: start-clearing-out-a-room-by-room-roadmap-throughout-the-entire
 title: "Start clearing out: A room-by-room roadmap throughout the entire apartment"
 description: "Start clearing out without being overwhelmed: order from easy to difficult, three time models with a 30-day plan, checklists for each room and where to put the things that have been sorted out."
+image: /img/ausmisten-anfangen.webp
+imageAlt: "Start clearing out: A room-by-room roadmap throughout the entire apartment"
 ---
 You're standing in the hallway, looking into the apartment and don't know where to start. There is something everywhere: bags that have never been unpacked, cables without devices, boxes from the last move. Every room feels equally urgent, which is exactly why you don't start anywhere. This feeling is completely normal. A full apartment has grown over the years and cannot be emptied in one afternoon.
 

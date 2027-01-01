@@ -2,6 +2,8 @@
 slug: minimalism-without-dogma-how-to-find-your-own-level-of-enough
 title: "Minimalism without dogma: How to find your own level of “enough”."
 description: "Minimalism without rigid rules: With questions for each area of life, you can find your own level of enough, even when living with your partner, family or shared apartment."
+image: /img/minimalismus-ohne-dogma.webp
+imageAlt: "Minimalism without dogma: How to find your own level of “enough”."
 ---
 Maybe you know the pictures: an almost empty, white apartment, a sofa, a plant, three carefully selected books on the shelf. There are also challenges where someone wants to live with only a hundred items and lists of things that they supposedly don't need. This can be attractive because it promises peace. But it can also be intimidating because your life looks different. You have hobbies, a toolbox, maybe kids or a partner who loves his record collection and don't feel like counting every item.
 

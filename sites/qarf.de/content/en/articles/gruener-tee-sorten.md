@@ -2,6 +2,8 @@
 slug: green-tea-varieties-from-japan-and-china-and-what-they-taste-like
 title: "Green tea: varieties from Japan and China and what they taste like"
 description: "Sencha, Gyokuro, Bancha, Long Jing or Gunpowder: How green tea is made, why Japanese and Chinese green teas taste so different and which variety is right for you."
+image: /img/gruener-tee-sorten.webp
+imageAlt: "Green tea: varieties from Japan and China and what they taste like"
 ---
 Green tea has an ambivalent reputation for many people. Some love it for its freshness, others have once poured it too hot, got a bitter, astringent cup and never tried it again. Green tea is one of the most diverse tea categories of all. A steam-cooked Japanese Sencha tastes of freshly mown grass and sea breeze, a pan-roasted Chinese Long Jing tastes of chestnut and roasted beans. In this guide you will find out how green tea is made, what types there are and how you can recognize a good green tea.
 

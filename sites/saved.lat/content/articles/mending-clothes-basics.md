@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - U.S. EPA: Textiles, material-specific data | https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/textiles-material-specific-data
   - GINETEX: Textile care symbols | https://www.ginetex.net/gb/labelling/care-symbols.asp
+image: /img/mending-clothes-basics.webp
+imageAlt: "Mending Clothes: Buttons, Hems, Seams and Holes Made Simple"
 ---
 A missing button, a fallen hem or a small hole in a favourite jumper is often enough to push a garment to the back of the wardrobe — and eventually into the bin. Yet most of these problems take ten or fifteen minutes to fix with a needle and thread, and no sewing machine is required. Learning a handful of basic mending skills is one of the most practical ways to save money on clothes, and it keeps the pieces you love in use for years longer.
 

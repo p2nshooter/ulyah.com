@@ -3,6 +3,8 @@ title: "The Weight of Gold: Distinguishing Genuine Songket from Synthetic Imitat
 description: "A technical guide for collectors to identify authentic songket through thread composition, weight, weave density, and the luster of precious metal threads."
 category: songket
 date: 2026-12-25
+image: /img/the-weight-of-gold-distinguishing-genuine-songket-from.webp
+imageAlt: "The Weight of Gold: Distinguishing Genuine Songket from Synthetic Imitations"
 ---
 To the casual observer, the shimmer of a songket can be overwhelming, a dazzling display of light that suggests immediate luxury. This brilliance, however, can be deceptive. In a market increasingly flooded with mass-produced alternatives, the visual splendor of a textile no longer guarantees its heritage or its value. A true songket is not merely a fabric that shines; it is a feat of structural engineering where precious metals are integrated into the very foundation of the weave.
 

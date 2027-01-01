@@ -2,6 +2,8 @@
 slug: clean-the-coffee-grinder-disassemble-the-hand-and-electric-grinder
 title: "Clean the coffee grinder: Disassemble the hand and electric grinder, clean the grinder, remove oils"
 description: "How to clean your coffee grinder: why old oils spoil the taste, how often you should clean, instructions for hand and electric grinders, cleaning granules and what you should avoid."
+image: /img/kaffeemuehle-reinigen.webp
+imageAlt: "Clean the coffee grinder: Disassemble the hand and electric grinder, clean the grinder, remove oils"
 ---
 The coffee grinder is the most neglected appliance in many coffee kitchens. The machine is descaled, the pot is washed, but the mill runs for years without anyone looking inside. Fine coffee dust and oils collect in the grinder, in the ejection opening and in the bean container, which become rancid over time. They give the freshly ground coffee a musty, bitter or rancid aftertaste and can even worsen the quality of the grind. Cleaning is not difficult and usually only takes a quarter of an hour. This guide shows you how to do it.
 

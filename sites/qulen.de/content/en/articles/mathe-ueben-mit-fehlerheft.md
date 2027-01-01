@@ -2,6 +2,8 @@
 slug: practicing-math-with-the-error-book-how-fynn-turned-his-mistakes-into
 title: "Practicing math with the error book: How Fynn turned his mistakes into a training program"
 description: "Fynn practices a lot, but keeps making the same mistakes. How an error book works, why you shouldn't look at the solution too early and how to turn errors into points."
+image: /img/mathe-ueben-mit-fehlerheft.webp
+imageAlt: "Practicing math with the error book: How Fynn turned his mistakes into a training program"
 ---
 Fynn was sure he had done everything right. Before working on quadratic equations, he had practiced for three evenings, an hour each, with the solution book next to him. He had calculated over fifty tasks. When work came back there was a four underneath. And as he looked through the mistakes, he felt sick: They were almost exactly the same mistakes he had made while practicing. Sign in the midnight formula. A forgotten plus-minus. An incorrectly resolved binomial formula.
 

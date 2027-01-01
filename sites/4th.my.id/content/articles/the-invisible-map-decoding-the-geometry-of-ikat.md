@@ -3,6 +3,8 @@ title: "The Invisible Map: Decoding the Geometry of Ikat Resist-Dyeing"
 description: "Discover the technical precision behind ikat, where patterns are engineered into the threads before weaving begins, ensuring structural and visual harmony."
 category: weaving-and-ikat
 date: 2026-12-25
+image: /img/the-invisible-map-decoding-the-geometry-of-ikat.webp
+imageAlt: "The Invisible Map: Decoding the Geometry of Ikat Resist-Dyeing"
 ---
 To the casual observer, the motifs of an ikat textile may appear to float upon the surface of the cloth, much like a printed design. Yet, this perception misses the profound technical reality of the medium. Unlike batik, where wax is applied to a finished length of fabric, ikat is a process of premeditated calculation. The pattern is not an afterthought; it is an inherent property of the yarn itself, woven into the very DNA of the textile before the loom is even assembled.
 

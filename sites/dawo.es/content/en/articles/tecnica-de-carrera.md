@@ -2,6 +2,8 @@
 slug: running-technique-explained-cadence-stride-and-posture-to-run-better
 title: "Running technique explained: cadence, stride and posture to run better"
 description: What elements of running technique really matter for an amateur runner, how to improve them little by little and what myths should be forgotten.
+image: /img/tecnica-de-carrera.webp
+imageAlt: "Running technique explained: cadence, stride and posture to run better"
 ---
 Running is a natural gesture. No one taught us how to do it as children, and yet, when an adult starts running regularly, questions arise about technique: whether to heel or toe first, how to move the arms, how many steps to take per minute, or how to breathe. The Internet is full of contradictory answers, and it's easy to become obsessed with details that barely matter.
 

@@ -2,6 +2,8 @@
 slug: recognize-birds-of-prey-identify-buzzards-kestrels-sparrowhawks-hawks
 title: "Recognize birds of prey: identify buzzards, kestrels, sparrowhawks, hawks, kites and co. from their flight photos"
 description: "Reliably identify the most common birds of prey in Germany: flight pattern, wing and tail shape, behavior and calls of common buzzards, kestrels, sparrowhawks, goshawks, red kites and black kites."
+image: /img/greifvoegel-erkennen.webp
+imageAlt: "Recognize birds of prey: identify buzzards, kestrels, sparrowhawks, hawks, kites and co. from their flight photos"
 ---
 A large bird circles over the field, a small hawk appears to stand still in the air, a gray flash shoots through the garden and knocks a tit from the feeder: birds of prey are fascinating. Many people say “an eagle” about any large bird in the sky, but it is usually a common buzzard. With a little practice, the most common birds of prey can be easily distinguished, often by looking at their silhouette.
 

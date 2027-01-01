@@ -2,6 +2,8 @@
 slug: daily-cat-care-creating-a-routine-for-a
 title: "Daily Cat Care: Creating a Routine for a Healthy Coat and Happy Skin"
 description: "Learn how to integrate grooming into your daily routine to detect skin issues early and strengthen the bond with your cat."
+image: /img/katzenpflege-im-alltag-so-gestaltest-du-die-routine.webp
+imageAlt: "Daily Cat Care: Creating a Routine for a Healthy Coat and Happy Skin"
 ---
 Many cat owners first think of aesthetics or avoiding hair lint in the home when it comes to coat care. However, there is much more behind regular brushing than just a shiny appearance. The coat is your cat's most important organ when it comes to protecting its physical integrity. It serves as an insulating layer against heat and cold, protects the sensitive skin from mechanical injuries, and functions as a barrier against environmental influences.
 

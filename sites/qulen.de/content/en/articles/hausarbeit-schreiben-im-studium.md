@@ -2,6 +2,8 @@
 slug: writing-a-term-paper-while-studying-how-jana-planned-her-first-term
 title: "Writing a term paper while studying: How Jana planned her first term paper from topic to submission"
 description: Jana is supposed to write fifteen pages in the first semester. How to find a research question, search for literature, structure it, write it and hand in your homework on time.
+image: /img/hausarbeit-schreiben-im-studium.webp
+imageAlt: "Writing a term paper while studying: How Jana planned her first term paper from topic to submission"
 ---
 Fifteen pages. Jana read the task in the university's learning portal for the third time. “Homework in the introductory seminar introduction to political science, 12 to 15 pages, due six weeks after the end of the lecture.” She was allowed to choose the topic herself, as long as it fit the seminar. At school she had never written more than five pages at a time, and then only for a technical paper in which her teacher had specified every step. Now there was no one to tell her what to do and when. Jana closed the laptop. Six weeks after the end of lectures. That was still a long time coming.
 

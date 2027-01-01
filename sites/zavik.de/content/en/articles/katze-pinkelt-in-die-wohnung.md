@@ -2,6 +2,8 @@
 slug: cat-pees-in-the-apartment-find-the-causes-solve-the-uncleanliness
 title: "Cat pees in the apartment: Find the causes, solve the uncleanliness"
 description: "Uncleanliness is never revenge. How to distinguish medical causes, toilet problems, stress and marking and pave your cat's way back to the toilet."
+image: /img/katze-pinkelt-in-die-wohnung.webp
+imageAlt: "Cat pees in the apartment: Find the causes, solve the uncleanliness"
 ---
 Uncleanliness is one of the most common reasons why cats are surrendered to animal shelters. Hardly anything puts as much strain on living together as a cat that urinates on the bed, sofa or carpet. Many owners are desperate, some are angry, and quite a few believe that their cat wants revenge because it was left alone or because a new partner has moved in.
 

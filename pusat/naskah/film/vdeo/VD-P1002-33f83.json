@@ -1,0 +1,806 @@
+{
+ "title": "Little Drop's Winding River Adventure",
+ "description": "Join Bobo and Mika as our little water drop travels from the quiet forest into a big, babbling river! Learn about patience as the current rushes by. This gentle story teaches us the joy of trusting the journey.",
+ "tags": [
+  "kids story",
+  "gentle animation",
+  "patience lesson",
+  "water cycle",
+  "children's book",
+  "nature adventure",
+  "slow living",
+  "preschool story"
+ ],
+ "style": "Soft watercolor illustration style, warm pastels, gentle movement.",
+ "recap": "Our little drop has moved from the quiet forest and is now part of a wider, flowing river. Next, the river will travel over rolling green hills!",
+ "beats": [
+  {
+   "narration": "Little Drop joined the stream, and soon it turned into a wide, bubbly river. Bobo watched his small journey blend with many others flowing past him. Mika tilted her head, watching the gentle current swirl and rush by. 'Look how big it is now!' she chirped happily.",
+   "visual": "Edge of the Forest/River Mouth, Sunny Morning. Bobo the green turtle watches the widening river. Mika the lilac bunny stands beside him, smiling at the water.",
+   "move": "The wide, bubbly river flows gently past the turtle and bunny.",
+   "chapter": 0,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The river kept moving, carrying Little Drop onward with a steady push. Bobo felt the current tugging gently at his shell. It took time to move from the quiet stream to this big, strong river. He knew that rushing meant a journey was beginning.",
+   "visual": "River Mouth, Sunny Morning. Close-up on Bobo floating gently in the widening, bubbly river. The water flows swiftly around him.",
+   "move": "The water swiftly flows around Bobo's shell as he floats.",
+   "chapter": 0,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika hopped a little closer to the edge, enjoying the sound of the rushing water. It sounded like a thousand tiny happy whispers all singing together. She knew that even big rivers started as something very small and quiet. Little Drop was part of that beginning.",
+   "visual": "River Mouth, Sunny Morning. Mika stands near the bank, listening to the sound of the river. Bobo drifts slightly further downstream.",
+   "move": "Mika tilts her head, listening to the sound of the rushing water.",
+   "chapter": 0,
+   "cam": {
+    "move": "pan_right",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Bobo didn't rush his journey, even though the river was so quick. He simply floated along, letting the river guide him where it needed to go. He understood that big things take time to grow and travel. Patience helped him feel calm in the moving water.",
+   "visual": "River Mouth, Sunny Morning. Bobo floats peacefully in the middle of the current, looking content. The river flows strongly behind him.",
+   "move": "Bobo floats peacefully, carried by the strong current behind him.",
+   "chapter": 0,
+   "cam": {
+    "move": "hold",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika sat down on a smooth, flat stone beside the river's edge. She watched the water carry Bobo and Little Drop further downstream. 'It takes time,' she murmured softly, 'to reach the wide, open places.' She learned that waiting brings beautiful new sights.",
+   "visual": "River Mouth, Sunny Morning. Mika sits on a flat river stone, gazing down the river. Bobo is visible moving further away in the current.",
+   "move": "Mika gazes down the river as Bobo drifts further away in the current.",
+   "chapter": 0,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The wide river curved gently into a shallow bend, and the water slowed its happy rush. Bobo felt the gentle current tugging, but now it felt like a soft, slow hug. 'It feels so smooth here,' he murmured happily, drifting a little nearer to the warm stone. Patience helped him enjoy this calm part of his journey.",
+   "visual": "Shallow River Bend, Sunny Morning. Mika sits on a flat river stone, gazing down the river. Bobo is closer to the bank, moving slowly in the calm water.",
+   "move": "The gentle current softly tugs at Bobo.",
+   "chapter": 1,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.4,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika watched Bobo settle into the calmer water, a smile spreading across her face. She understood that even big journeys have peaceful pauses. The slow current allowed Bobo a moment to breathe and simply be where he was. She thought about how slow things can be when they need to grow big.",
+   "visual": "Shallow River Bend, Sunny Morning. Mika watches Bobo from the riverbank. Bobo is floating peacefully in the slow-moving water.",
+   "move": "Mika's smile gently spreads as she watches Bobo.",
+   "chapter": 1,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Bobo nudged his shell slightly closer to the mossy bank, feeling the smooth, cool water beneath him. He realized that slowing down didn't mean stopping; it meant resting between big stretches of travel. He breathed in the warm, watery air, feeling content and steady. This quiet part was teaching him a gentle lesson.",
+   "visual": "Shallow River Bend, Sunny Morning. Bobo is nestled near the river edge, looking calm. The water around him is very still.",
+   "move": "The water around Bobo remains very still.",
+   "chapter": 1,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika gently tapped the stone beside her, a soft rhythm matching the quiet water. She remembered that seeds, too, need time and stillness to grow strong and tall. She looked at Bobo, who seemed so perfectly at ease in the gentle current. Waiting allowed for quiet strength to build.",
+   "visual": "Shallow River Bend, Sunny Morning. Mika taps the stone near her. Bobo is seen floating calmly nearby.",
+   "move": "Mika gently taps the stone beside her.",
+   "chapter": 1,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The shallow bend offered a perfect moment of calm before the river gathered speed again. Bobo felt ready for the next part, but not in a rushed way. He embraced the slow, smooth float, knowing that every gentle moment helped him travel further onward. Patience was like a warm, steady hug from the river itself.",
+   "visual": "Shallow River Bend, Sunny Morning. Both Mika and Bobo are visible in the scene, peaceful and still. The water reflects the bright morning sun.",
+   "move": "The bright morning sun reflects peacefully on the water.",
+   "chapter": 1,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Suddenly, the gentle rhythm broke! The river narrowed, and the soft hug turned into a quick, bubbly rush. Bobo wobbled, feeling a little flutter of surprise as the current tugged him faster. \"Whoa!\" he murmured, clinging to the flow.",
+   "visual": "Narrow River Section, Sunny Morning. Bobo is bobbing quickly in the fast-moving water, his scarf fluttering. Mika looks startled, holding onto a sturdy reed.",
+   "move": "Bobo's scarf flutters gently in the rushing water.",
+   "chapter": 2,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Mika watched the speed increase, her floppy ears twitching with the sudden change. The water zipped past them, making little splashes against the mossy banks. She remembered how fast new leaves unfurl when the weather is warm.",
+   "visual": "Narrow River Section, Sunny Morning. Mika is bracing against the current, looking intently at Bobo. The water is visibly choppy.",
+   "move": "The choppy water visibly splashes against the mossy banks.",
+   "chapter": 2,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo felt the wildness of the speed, a little wobble shaking his shell. It felt different from the calm; this was a strong, quick push. He remembered Mika’s quiet wisdom about waiting and strength.",
+   "visual": "Narrow River Section, Sunny Morning. Bobo is caught in the middle of a small ripple, looking determined despite the speed. The sun glints brightly off the fast water.",
+   "move": "Sunlight glints brightly off the fast-moving surface of the water.",
+   "chapter": 2,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "\"It's a big push,\" he called out over the roar of the water. Mika smiled gently, even as the river raced by them. She thought about how strong roots grow when the wind blows hard.",
+   "visual": "Narrow River Section, Sunny Morning. Both characters are moving swiftly downstream, framed by rushing, clear water. Mika offers a reassuring look to Bobo.",
+   "move": "Both characters move swiftly downstream, carried by the current.",
+   "chapter": 2,
+   "cam": {
+    "move": "pan_right",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "speed": "medium"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The quick rush taught them that moving fast can be exciting, but it needs balance. Even the fastest river has dips where it slows down again. They held steady, trusting the journey’s rhythm.",
+   "visual": "Narrow River Section, Sunny Morning. Bobo and Mika are navigating the fast section, looking ahead toward a slightly wider patch of water ahead.",
+   "move": "The characters steadily move toward the slightly wider patch of water ahead.",
+   "chapter": 2,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The rapid flow spot seemed to whisper, 'Hurry now, hurry on!' Bobo felt a little flicker of impatience bubble up inside his shell. He watched the water race by in a shimmering blur, eager to see what was around the bend. Mika gently patted his shell, reminding him about the journey's sweet rhythm.",
+   "visual": "Rapid Flow Spot, Sunny Morning. Bobo and Mika are pressed closer together, looking intently at the speeding water ahead.",
+   "move": "The rushing water flows steadily past Bobo and Mika.",
+   "chapter": 3,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo blinked his big shiny eyes, marveling at the sheer speed of the water rushing past. It felt like a big, exciting adventure, but his shell felt a little unsteady in the strong push. He thought about how tiny seeds need time to push through the soil to reach the sun.",
+   "visual": "Rapid Flow Spot, Sunny Morning. Close-up on Bobo's wide, focused eyes as the water rushes very close to him.",
+   "move": "The water rushes very close to Bobo, blurring the edges of the frame.",
+   "chapter": 3,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika whispered, 'Sweet friend, rushing too fast can sometimes make us miss the beautiful things along the way.' She pointed with her tiny paw toward a patch of bright green moss clinging to a rock. Patience lets us notice the small wonders, even in a rush.",
+   "visual": "Rapid Flow Spot, Sunny Morning. Mika points towards a patch of bright green moss on a rock beside the fast-moving water.",
+   "move": "Mika gently points her tiny paw toward the bright green moss.",
+   "chapter": 3,
+   "cam": {
+    "move": "pan_right",
+    "focus": [
+     0.7,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo looked from the moss to the rushing water, and his eagerness softened into thoughtful calm. He realized that even when things move fast, there are always moments of quiet beauty to see. The river was strong, but it was also showing him its many sides.",
+   "visual": "Rapid Flow Spot, Sunny Morning. Bobo is looking thoughtfully at the moss, a small smile forming on his face.",
+   "move": "Bobo's expression softens as he looks thoughtfully at the moss.",
+   "chapter": 3,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Trusting the gentle rhythm underneath the speed, Bobo decided to float along with the current. He remembered that even fast-growing flowers need a steady amount of time to bloom. They let the water carry them onward, together and steady.",
+   "visual": "Rapid Flow Spot, Sunny Morning. Bobo and Mika are side-by-side, looking forward toward the patch of calmer water ahead.",
+   "move": "Bobo and Mika float side-by-side toward the calmer water ahead.",
+   "chapter": 3,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The river continued its lively chatter, a rush of cool, bright sounds all around them. Mika nudged gently close to Bobo, her lilac ears seeming to catch the water's song. She whispered softly, 'Just keep going, sweet friend. Trust the flow as you glide along.'",
+   "visual": "Mid-River Turbulence, Sunny Morning. Bobo and Mika are floating close together, surrounded by swirling, energetic water.",
+   "move": "The energetic water swirls gently around Bobo and Mika.",
+   "chapter": 4,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo felt that gentle word settle right inside his shell, calming the little flickers of haste. He imagined the water taking a deep, quiet breath, easing the powerful push. He knew that even mighty currents needed moments of gentle pause.",
+   "visual": "Mid-River Turbulence, Sunny Morning. Close-up on Bobo's face as he closes his eyes, a look of quiet acceptance on his face.",
+   "move": "Bobo's face shows a quiet, accepting expression.",
+   "chapter": 4,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "This is a little fact about rivers: just like a sleepy animal, rivers need time to change their speed. They rush fast, then they slow down to rest and swirl around stones. It is in these moments of slowing that new shapes are made.",
+   "visual": "Mid-River Turbulence, Sunny Morning. The water shows a swirling pattern around a mossy rock, showing the ebb and flow.",
+   "move": "The water creates a slow, mesmerizing swirling pattern around the mossy rock.",
+   "chapter": 4,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Mika smiled, seeing his calm, steady breathing beneath the surface. 'See, Bobo?' she chirped. 'Even big things need time to move just right.' Patience helps us ride the wave, not fight it.",
+   "visual": "Mid-River Turbulence, Sunny Morning. Mika looks up at Bobo, offering a reassuring, gentle smile.",
+   "move": "Mika offers a gentle, reassuring smile towards Bobo.",
+   "chapter": 4,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.4,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo opened his big shiny eyes again, noticing how the sunlight danced on the moving water. He understood that trusting the journey meant accepting its rhythm, fast or slow. They floated onward, together, in the bright, flowing day.",
+   "visual": "Mid-River Turbulence, Sunny Morning. Both characters are looking forward into the bright, sun-dappled water ahead.",
+   "move": "Sunlight dances and shimmers across the bright, moving water ahead of them.",
+   "chapter": 4,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo felt a little wiggle start in his shell, a gentle invitation from the river's pull. Instead of tensing up to fight the sway, he remembered Mika’s quiet words. He let his little body sink just a tiny bit, trusting the water to support him.",
+   "visual": "Winding River Channel, Sunny Morning. Bobo is beginning to gently tilt side-to-side, Mika is looking at him with a warm, encouraging smile.",
+   "move": "Bobo begins to gently tilt side-to-side in the water.",
+   "chapter": 5,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "He didn't try to be perfectly still, which was impossible on such a lovely, moving river. Instead, Bobo learned to match the water's gentle rocking motion. It felt less like struggling and more like a slow, happy dance.",
+   "visual": "Winding River Channel, Sunny Morning. Bobo is swaying smoothly, his orange scarf rippling softly in the current, Mika is floating close beside him.",
+   "move": "Bobo sways smoothly, causing his orange scarf to ripple softly.",
+   "chapter": 5,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Mika whispered, 'Like this, sweet friend. Let the water hold you for a moment.' Bobo focused on the rhythm, noticing how the gentle sway made his journey feel peaceful. He realized that rushing often causes wobbles, but yielding brings calm.",
+   "visual": "Winding River Channel, Sunny Morning. Close-up on Bobo's face, showing a relaxed expression, Mika is resting a hand gently near his shell.",
+   "move": "Mika gently rests a hand near Bobo's shell.",
+   "chapter": 5,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "This is a little fact about water: when it moves gently, it can create beautiful, soft ripples instead of harsh splashes. Bobo felt the rhythm sink deep inside him, a quiet comfort that washed away his hurry.",
+   "visual": "Winding River Channel, Sunny Morning. The water around Bobo shows delicate, patterned ripples stretching out behind him, Mika watches them with wonder.",
+   "move": "Delicate, patterned ripples stretch out behind Bobo in the water.",
+   "chapter": 5,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo finally understood; patience wasn't just waiting, it was trusting the process of the flow. He swayed with the current, feeling wonderfully connected to the bright, winding river. They floated on, steady and serene.",
+   "visual": "Winding River Channel, Sunny Morning. Both characters are drifting together, looking forward into the sun-dappled water, their bodies completely relaxed in the current.",
+   "move": "Both characters drift together, looking forward into the sun-dappled water.",
+   "chapter": 5,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "As Bobo drifted deeper, the river brought him to a cluster of happy, round bubbles. They bobbed and danced alongside him, sharing the gentle current of the midday stream. Bobo watched them float by, feeling a quiet joy bubble up inside his shell. 'We are all moving,' he murmured to Mika.",
+   "visual": "River Midstream, Sunny Morning. Bobo and Mika are surrounded by large, glistening bubbles floating past them. Both characters look curious and peaceful.",
+   "move": "The large, glistening bubbles gently float past Bobo and Mika.",
+   "chapter": 6,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "Mika giggled, pointing a small finger at the tiny water drops near the bubbles. 'Look how they join up to ride the flow!' she chirped, her floppy ears swaying softly. Every little drop, big or small, seemed to be traveling together in harmony. It was a beautiful, watery parade.",
+   "visual": "River Midstream, Sunny Morning. Close-up on the water, showing many small, individual water droplets moving closely together near the bubbles. Bobo and Mika watch from slightly above.",
+   "move": "Tiny water droplets move closely together near the surface.",
+   "chapter": 6,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.4,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo realized that being part of something bigger made the journey feel lighter and less lonely. He understood that even tiny parts can move with great grace when they trust the rhythm. This is a little fact about water: when drops join together, they can travel much farther and faster than alone.",
+   "visual": "River Midstream, Sunny Morning. Bobo is nestled calmly, surrounded by the mass of moving drops, looking content. Mika rests her hand gently near his shell.",
+   "move": "Bobo remains nestled calmly, content in the moving water.",
+   "chapter": 6,
+   "cam": {
+    "move": "hold",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "They continued to float, now joined by the cheerful bobbing of the bubbles and the company of countless little drops. Bobo let his worries drift away with the gentle bubbles, feeling deeply connected to the world around him. He felt the river's steady heart beating beneath his shell.",
+   "visual": "River Midstream, Sunny Morning. Bobo, Mika, and the bubbles are moving through a section of clear, sun-dappled water. The scene feels warm and buoyant.",
+   "move": "Bobo, Mika, and the bubbles move smoothly through the sun-dappled water.",
+   "chapter": 6,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Patience, Bobo learned, wasn't about waiting alone; it was about joining the beautiful flow of everything. By accepting the rhythm, he found peace among his watery friends. He smiled, feeling wonderfully steady in the bright, winding river day.",
+   "visual": "River Midstream, Sunny Morning. A wider shot showing Bobo and Mika floating serenely, surrounded by the gentle movement of the bubbles and drops.",
+   "move": "The gentle movement of the bubbles and drops surrounds Bobo and Mika as they float serenely.",
+   "chapter": 6,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The river stretched out before them, a long, calm ribbon under the warm sun. Bobo didn't feel the need to hurry at all; the gentle pace felt perfectly right. Mika nodded slowly, watching the water flow by in peaceful waves. 'This is a lovely drift,' she whispered happily.",
+   "visual": "Long, Calm Stretch of River, Sunny Morning. Bobo and Mika floating side-by-side, surrounded by soft, slow-moving water and distant green banks.",
+   "move": "The water gently flows around Bobo and Mika.",
+   "chapter": 7,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo watched the tiny droplets drift past, now moving in a steady, unhurried dance. He realized that rushing wasn't always the best way to enjoy a journey. Sometimes, being still within the movement felt like the sweetest kind of peace. He felt his worries soften like river mist.",
+   "visual": "Long, Calm Stretch of River, Sunny Morning. Close-up on Bobo's shell and the surrounding water, showing gentle ripples and a few suspended drops.",
+   "move": "Tiny water droplets drift slowly past Bobo's shell.",
+   "chapter": 7,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.3,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika pointed to a patch of smooth, glassy water nearby. 'See how calm it is here?' she asked, her voice soft as a breeze. 'It feels like time is just floating by with us.' Bobo agreed, feeling the quiet rhythm settle deep inside his shell. This calm allowed him to truly sense the river’s steady heartbeat.",
+   "visual": "Long, Calm Stretch of River, Sunny Morning. Mika and Bobo positioned near a section of very still, reflective water.",
+   "move": "The surface of the water reflects the soft morning light.",
+   "chapter": 7,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "He understood then that patience wasn't just about waiting for something to change. It was about finding joy in the way things were, in the slow, steady rhythm of the world. He wasn't losing time; he was soaking it in, like a thirsty flower in the sun. The gentle movement was a lesson in trusting the flow.",
+   "visual": "Long, Calm Stretch of River, Sunny Morning. A wide shot showing Bobo and Mika relaxed, looking out over the long expanse of the calm river.",
+   "move": "The wide river expanse stretches peacefully before them.",
+   "chapter": 7,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The little water drops, now part of the vast current, moved together with such quiet certainty. Bobo smiled, feeling wonderfully steady and content in the long, peaceful drift. He learned that steady movement, even slow movement, carries you safely to where you need to go. The river held them gently.",
+   "visual": "Long, Calm Stretch of River, Sunny Morning. Bobo and Mika visible as small, peaceful figures against the wide, calm backdrop of the river.",
+   "move": "The small figures move gently within the vast current.",
+   "chapter": 7,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "As the river continued its gentle journey, it began to curve softly toward the distant hills. A new bend appeared, promising a different view around the corner. Mika tilted her head, a little spark of wonder in her eyes. \"A new path,\" she whispered softly to Bobo.",
+   "visual": "The river curves gracefully toward rolling, green hills; Sunny Morning; Bobo and Mika looking toward the bend.",
+   "move": "The river curves gracefully toward the rolling, green hills.",
+   "chapter": 8,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Bobo felt a gentle stirring of excitement bubble up inside his shell. The steady peace hadn't vanished, but a quiet curiosity joined it now. He looked where the river was heading, imagining what lay beyond the bend. \"What wonders might we see next?\" he thought to himself.",
+   "visual": "Close-up on Bobo's shell, showing a thoughtful expression; Sunny Morning; Bobo looking intently at the river's curve.",
+   "move": "Bobo's shell reflects the soft morning light.",
+   "chapter": 8,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.3,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Mika bounced just a tiny bit on her paws, eager for whatever the next stretch held. The quiet rhythm was still there, but now it felt like an invitation to explore. They moved with a shared, gentle anticipation, ready for the change in scenery. Patience meant being ready for the next lovely thing.",
+   "visual": "Mika looking excited, one paw slightly lifted; Sunny Morning; Bobo and Mika near the riverbank, observing the curve.",
+   "move": "Mika shifts her weight slightly, anticipating the view.",
+   "chapter": 8,
+   "cam": {
+    "move": "pan_right",
+    "focus": [
+     0.6,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The water flowed into the curve with a soft, sighing sound. It was a change, not a rush, and it felt just as comforting as the straight stretch. Bobo realized that journeys are made of beautiful transitions, not just long stretches of one thing. Every turn brought a fresh glimpse of the world.",
+   "visual": "The river fully entering the bend, showing more of the distant hills; Sunny Morning; Bobo and Mika watching the change in the water flow.",
+   "move": "The water gently swirls as it enters the curve.",
+   "chapter": 8,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Trusting the flow meant trusting the turns too. They kept their pace steady, letting the river lead them onward toward the horizon. The journey continued, woven with moments of quiet calm and gentle discovery. Every small curve was a promise of something new.",
+   "visual": "Wide shot showing the river making a noticeable, graceful bend toward a brighter horizon; Sunny Morning; Bobo and Mika positioned to watch the path ahead.",
+   "move": "The river continues its steady, graceful path toward the bright horizon.",
+   "chapter": 8,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The river, now winding past the gentle hills, felt warm beneath the bright morning sun. Bobo felt a deep, happy warmth settle in his shell. Mika watched the path ahead, her little star backpack glowing softly. They were ready for whatever the next adventure might bring.",
+   "visual": "Wide shot showing the river flowing out from under the hills toward a sunlit meadow; Sunny Morning; Bobo and Mika standing at the riverbank.",
+   "move": "The river gently flows past the hills under the bright morning sun.",
+   "chapter": 9,
+   "cam": {
+    "move": "drift",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "The gentle flow of the water seemed to whisper encouragement to them both. Patience had shown them that even slow steps lead to beautiful views. They knew the journey was not over, but it was changing now. A new, exciting climb awaited them just beyond the bank.",
+   "visual": "Medium shot showing Bobo and Mika looking up at a gentle, grassy hill rising just behind the riverbank; Sunny Morning; Bobo and Mika standing ready.",
+   "move": "Bobo and Mika look up at the gentle, grassy hill rising behind them.",
+   "chapter": 9,
+   "cam": {
+    "move": "tilt_up",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "speed": "slow"
+   },
+   "clip": true
+  },
+  {
+   "narration": "The riverbank gave way to soft, sun-drenched earth where the climb began. Mika took a small, careful hop onto the incline. Bobo, steady and strong, moved with slow determination beside her. They moved as one, trusting their gentle pace.",
+   "visual": "Close-up shot of Bobo carefully placing a foot onto the soft, upward slope of the hill; Sunny Morning; Bobo and Mika beginning the ascent.",
+   "move": "Bobo carefully places a foot onto the soft, sun-drenched incline.",
+   "chapter": 9,
+   "cam": {
+    "move": "push_in",
+    "focus": [
+     0.3,
+     0.7
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "Up the hill, the world opened up to a brighter, wider view. The air smelled sweet with wildflowers and sunshine. They remembered how waiting and moving slowly had brought them here. Every gentle step was a reward for their quiet trust.",
+   "visual": "High angle shot looking down at Bobo and Mika as they reach a slight crest on the hill; Sunny Morning; Bobo and Mika pausing to look out over the landscape.",
+   "move": "Bobo and Mika pause at the crest, looking out over the expansive landscape.",
+   "chapter": 9,
+   "cam": {
+    "move": "tilt_down",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  },
+  {
+   "narration": "They reached the top, feeling the warmth of the sun on their faces. The winding river looked like a silver ribbon far below them. They smiled at each other, knowing that patience had led them to this wonderful place. The journey continued, high above the flowing water.",
+   "visual": "Wide shot from the hilltop overlooking the river below, showing the vast, bright landscape; Sunny Morning; Bobo and Mika standing side-by-side at the summit.",
+   "move": "Bobo and Mika stand side-by-side at the hilltop, viewing the vast landscape below.",
+   "chapter": 9,
+   "cam": {
+    "move": "pull_out",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "speed": "slow"
+   },
+   "clip": false
+  }
+ ],
+ "theme": "patience",
+ "series": {
+  "title": "Little Drop's Big Journey",
+  "parts": [
+   {
+    "name": "The Mountain Start",
+    "summary": "A tiny water drop begins its journey high up on a cool mountain. It feels excited but also a little rushed to get somewhere! A gentle rain cloud nudges it forward, starting the slow slide down the green slopes."
+   },
+   {
+    "name": "Through the Forest We Flow",
+    "summary": "The little drop joins a tiny stream winding through a mossy forest. The stream moves slowly past tall, whispering trees, making the drop feel like it’s taking its time. Bobo says, 'Slow and steady!' as the stream guides it onward."
+   },
+   {
+    "name": "The Winding River",
+    "summary": "The stream grows into a wider, babbling river, carrying many other drops along. Sometimes the current rushes fast, making the drop wobble and feel impatient. Mika whispers, 'Just keep going,' reminding the drop to trust the flow."
+   },
+   {
+    "name": "Over the Hills",
+    "summary": "The river climbs over rolling, grassy hills, which takes a long, gentle effort. The drop bumps past colorful wildflowers, noticing how beautifully everything seems to unfold. The journey requires quiet waiting to reach the lower lands."
+   },
+   {
+    "name": "The Wide Meadow Pause",
+    "summary": "The river empties into a wide, sunny meadow where the water pools for a while. The drop rests, feeling the warmth of the sun and watching the gentle breezes drift by. This quiet pause teaches the drop that resting is part of the journey."
+   },
+   {
+    "name": "To the Big Blue Sea",
+    "summary": "Finally, the water flows from the meadow into the vast, shimmering sea. The little drop joins millions of others, feeling wonderfully part of something huge and beautiful. The lesson learned is that even slow journeys lead to wonderful destinations."
+   }
+  ],
+  "part": 2,
+  "recaps": [
+   "The tiny water drop started its journey high on the cool mountain slopes. Bobo and Mika watched it begin to slide down, learning about the start of its big trip.",
+   "The little water drop has left the mountain slopes and is now gently moving through a quiet, leafy forest. Bobo and Mika watch patiently as the stream guides the drop onward, learning the beauty of taking time."
+  ]
+ },
+ "key": "vdeo",
+ "topic": "a water drop's adventure from the mountain to the sea",
+ "ditulis": "2026-12-28T12:12:43.722Z"
+}

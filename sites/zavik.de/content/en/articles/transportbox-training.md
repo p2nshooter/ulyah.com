@@ -2,6 +2,8 @@
 slug: transport-box-training-this-makes-visiting-the-vet-stress-free
 title: "Transport box training: This makes visiting the vet stress-free"
 description: How to make the transport box a familiar place, get your cat into it without a fight, and make car rides and vet visits more relaxing.
+image: /img/transportbox-training.webp
+imageAlt: "Transport box training: This makes visiting the vet stress-free"
 ---
 It's the vaccination date. The transport box is taken out of the basement, and before it even reaches the hallway, the cat has disappeared under the bed. What follows is unpleasant for everyone involved: chases through the apartment, a cat that braces itself against the box entrance with all four paws, scratches on its arms and an animal that arrives at the practice completely distraught.
 

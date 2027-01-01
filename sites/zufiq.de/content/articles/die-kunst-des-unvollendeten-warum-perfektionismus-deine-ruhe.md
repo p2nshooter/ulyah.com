@@ -3,6 +3,8 @@ title: "Die Kunst des Unvollendeten: Warum Perfektionismus deine Ruhe raubt"
 description: "Lerne, wie du den Druck des Perfektionismus loslässt, Aufgaben bewusst abschließt und durch das Akzeptieren von Unvollkommenheit mehr mentale Freiheit gewinnst."
 category: zeit-energie-und-schlaf
 date: 2026-12-25
+image: /img/die-kunst-des-unvollendeten-warum-perfektionismus-deine-ruhe.webp
+imageAlt: "Die Kunst des Unvollendeten: Warum Perfektionismus deine Ruhe raubt"
 ---
 Wir alle kennen diesen Moment: Ein Projekt ist eigentlich fertig, doch wir suchen noch einmal nach dem einen Satz, korrigieren die letzte Kleinigkeit oder ordnen die Dateien zum dritten Mal, nur um sicherzugehen. Wir glauben, dass dieser letzte Schliff den Unterschied zwischen Gut und Exzellent macht. Doch oft ist es nicht der Weg zur Perfektion, der uns voranbringt, sondern eine unsichtbare Bremse, die uns Energie kostet und den Feierabend hinauszögert.
 
@@ -66,4 +68,4 @@ Um den Tag mit einem Gefühl der Zufriedenheit zu beenden, hilft eine strukturie
 
 Definiere zudem vor dem Tag drei Kernziele, die für dich wirklich zählen. Wenn diese drei Punkte erreicht sind, darfst du den Tag als Erfolg verbuchen – egal, wie viele andere Kleinigkeiten liegen geblieben sind. Lerne, die „gut genug“-Grenze als Schutzschild für deine Energie zu nutzen. Wenn du merkst, dass du dich in einer Aufgabe festbeißt, frage dich: „Bringt dieser zusätzliche Aufwand einen echten Mehrwert oder dient er nur meiner Angst vor dem Fehler?“ Wenn der Mehrwert gering ist, erlaube dir, die Aufgabe mit einem soliden Ergebnis abzuschließen. So schaffst du den Raum, den du brauchst, um abends wirklich anzukommen.
 
-**Passend dazu:** [Schlafgewohnheiten verbessern: Besser einschlafen und erholter aufwachen im Alltag](/ratgeber/schlafgewohnheiten-verbessern/) · [Den Tag realistisch planen: Tagesplan mit Puffer statt endloser To-do-Liste](/ratgeber/tag-realistisch-planen/) · [Die Kunst des Essens-Preppings: Mit Vorbereitung Stress im Alltag reduzieren](/ratgeber/die-kunst-des-essens-preppings-mit-vorbereitung-stress/)
+**Passend dazu:** [Schlafgewohnheiten verbessern: Besser einschlafen und erholter aufwachen im Alltag](/ratgeber/schlafgewohnheiten-verbessern/) · [Den Tag realistisch planen: Tagesplan mit Puffer statt endloser To-do-Liste](/ratgeber/tag-realistisch-planen/) · [Die Kunst des Essens-Prepping: Mit Vorbereitung Stress im Alltag reduzieren](/ratgeber/die-kunst-des-essens-prepping-mit-vorbereitung-stress/)

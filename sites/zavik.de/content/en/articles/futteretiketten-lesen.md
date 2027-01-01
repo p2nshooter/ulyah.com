@@ -2,6 +2,8 @@
 slug: read-cat-food-labels-how-to-recognize-good-food
 title: "Read cat food labels: How to recognize good food"
 description: "Complete feed or supplementary food, composition, analytical components and dry matter: how to understand the information on cat food and compare varieties fairly."
+image: /img/futteretiketten-lesen.webp
+imageAlt: "Read cat food labels: How to recognize good food"
 ---
 There are hundreds of types of cat food available in supermarkets, drugstores and pet stores. Juicy pieces of meat are depicted on the packaging and there is talk of “finest ingredients”, “pure nature” and “premium”. But what is actually in the lining is not written on the front, but in small print on the back. Anyone who can read this information will make better decisions and be less impressed by advertising terms.
 

@@ -3,6 +3,8 @@ title: "Vestir según la ocasión: chaqué, esmoquin, traje oscuro y arreglado i
 description: "Qué ponerse en cada ocasión en España: códigos de etiqueta del chaqué al arreglado informal, bodas de día y de noche, funerales, entrevistas, ferias y cenas, y los detalles que marcan la diferencia."
 category: estilo-masculino
 date: 2026-10-12
+image: /img/vestir-segun-la-ocasion.webp
+imageAlt: "Vestir según la ocasión: chaqué, esmoquin, traje oscuro y arreglado informal, qué significa cada código"
 ---
 Pocas situaciones generan tantas dudas como una invitación con un código de vestimenta. ¿Qué significa exactamente «traje oscuro»? ¿Se puede llevar chaqué en una boda de tarde? ¿Hace falta corbata en una entrevista para una empresa tecnológica? ¿Qué se pone uno para ir a la Feria? Acertar no consiste en ir más elegante que nadie, sino en respetar la ocasión y a quienes la organizan, y en sentirse cómodo sabiendo que uno va adecuadamente vestido.
 

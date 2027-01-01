@@ -1,0 +1,30 @@
+name: Kunci AdSense
+
+# Pemilik, 26 Des 2026: „kunci kode AdSense biar jgn pernah kelepas lg, biar ga kesentuh“. Setiap perubahan
+# adsense-stack.json diperiksa: domain yang sudah punya akun tidak boleh hilang atau berganti akun tanpa permintaan
+# pemilik yang disebut di pesan commit/PR (scripts/kunci-adsense.mjs). Gerbang check.mjs sebelum deploy juga menolak
+# situs yang ads.txt, tag meta atau loader-nya tidak sama dengan adsense-stack.json.
+on:
+  pull_request:
+    paths: ['adsense-stack.json', 'scripts/kunci-adsense.mjs']
+  push:
+    branches: [main]
+    paths: ['adsense-stack.json']
+
+permissions:
+  contents: read
+
+jobs:
+  kunci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Kode AdSense yang terpasang tetap utuh
+        env:
+          PESAN: ${{ github.event.pull_request.title }} ${{ github.event.pull_request.body }}
+          LAMA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          [ -n "$PESAN" ] && [ "$PESAN" != " " ] || PESAN=$(git log --format=%B "$LAMA..HEAD")
+          PESAN="$PESAN" node scripts/kunci-adsense.mjs "$LAMA" HEAD

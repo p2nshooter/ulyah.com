@@ -3,6 +3,8 @@ title: "How Starches Thicken Sauces: Flour, Cornstarch, Roux, Slurries and Why G
 description: "How starch thickens sauces, explained simply: swelling granules, roux versus slurry, flour, cornstarch, potato starch, arrowroot and tapioca, avoiding lumps and freezing."
 category: kitchen-science
 date: 2026-11-01
+image: /img/how-starches-thicken-sauces.webp
+imageAlt: "How Starches Thicken Sauces: Flour, Cornstarch, Roux, Slurries and Why Gravies Go Lumpy"
 ---
 A thin, watery gravy becomes velvety. A fruit pie filling sets instead of flooding the plate. A stir-fry sauce turns glossy and clings to every piece of vegetable. Behind all of these small kitchen transformations is the same ingredient: starch. Flour, cornstarch, potato starch, arrowroot and tapioca are among the most useful tools in any kitchen, yet they behave quite differently, and using the wrong one, or using the right one the wrong way, leads to lumps, a pasty taste, a cloudy sauce or a filling that turns runny the next day.
 

@@ -2,6 +2,8 @@
 slug: feed-pet-birds-properly-grains-fresh-food-sprouted-food-herbs-and
 title: "Feed pet birds properly: grains, fresh food, sprouted food, herbs and anything that is poisonous"
 description: "Healthy food for budgies, cockatiels and canaries: the right mixture of grains, vegetables, herbs and fruit, growing your own sprouted food, minerals, changing your diet and a list of poisons."
+image: /img/ziervoegel-ernaehrung.webp
+imageAlt: "Feed pet birds properly: grains, fresh food, sprouted food, herbs and anything that is poisonous"
 ---
 Many pet birds get the same thing throughout their lives: a bowl of grains, sometimes accompanied by millet. But grains alone won't make a bird healthy. In nature, budgies, cockatiels and canaries eat half-ripe seeds, fresh grasses, herbs, leaves, buds and occasionally insects. A one-sided diet with dry grains often leads to obesity, vitamin deficiencies, liver damage and plumage problems in pet birds.
 

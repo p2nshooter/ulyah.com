@@ -2,6 +2,8 @@
 slug: creating-a-bird-friendly-garden-plants-structures-water-and-a-care
 title: "Creating a bird-friendly garden: plants, structures, water and a care calendar"
 description: "Step by step to a bird-friendly garden: native trees, wildflowers, dead wood, water, nesting places, avoidance of poison and an annual calendar for natural care."
+image: /img/vogelfreundlicher-garten-anlegen.webp
+imageAlt: "Creating a bird-friendly garden: plants, structures, water and a care calendar"
 ---
 Bird feeders and nesting boxes are a good start. But the biggest difference for birds is the garden itself. A garden in which native bushes grow, insects buzz, leaves remain and water is available, offers birds everything they need to live: food all year round, hiding places, nesting places and material for building nests. And the nice thing is: a garden like this often takes less work than a proper lawn with a cherry laurel hedge.
 

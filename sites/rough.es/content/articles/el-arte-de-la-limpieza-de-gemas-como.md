@@ -3,6 +3,8 @@ title: "El arte de la limpieza de gemas: cómo limpiar tus piedras y minerales s
 description: "Guía práctica para limpiar gemas y minerales en bruto con seguridad, evitando métodos caseros peligrosos que pueden arruinar el brillo o la estructura química."
 category: piedras-preciosas
 date: 2026-12-25
+image: /img/el-arte-de-la-limpieza-de-gemas-como.webp
+imageAlt: "El arte de la limpieza de gemas: cómo limpiar tus piedras y minerales sin dañarlos"
 ---
 Tener una colección de gemas o una pieza de joyería significativa conlleva una responsabilidad que va más allá de su simple exhibición. Con el paso del tiempo, la acumulación de aceites naturales de la piel, restos de cremas, polvo o incluso el simple contacto con el aire puede opacar el brillo de una piedra, haciendo que pierda la vitalidad que la caracteriza. Sin embargo, el entusiasmo por devolverle su esplendor suele ser el origen de errores irreversibles que pueden comprometer la integridad de la gema.
 

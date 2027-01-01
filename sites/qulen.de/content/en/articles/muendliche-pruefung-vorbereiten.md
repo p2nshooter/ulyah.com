@@ -2,6 +2,8 @@
 slug: preparing-for-an-oral-exam-how-hamid-learned-to-think-out-loud
 title: "Preparing for an oral exam: How Hamid learned to think out loud instead of stagnating in silence"
 description: Hamid knows a lot about geography, but he is at a loss for words in conversation. How to prepare for an oral exam, practice thinking out loud, use the preparation time and deal with questions.
+image: /img/muendliche-pruefung-vorbereiten.webp
+imageAlt: "Preparing for an oral exam: How Hamid learned to think out loud instead of stagnating in silence"
 ---
 “Explain why the monsoon is so important for agriculture in South Asia.” Hamid knew the answer. He had them on his study notes, in his notes, in his head. But when Mr. Fischer looked at him during the practice exam and waited for an answer, nothing came. Hamid opened his mouth, closed it again. Then he said, “Um, about the rain.” And then it was quiet. Mr. Fischer waited friendly. Hamid felt the blood rush to his head. He knew so much more. Why didn't it come out?
 

@@ -2,6 +2,8 @@
 slug: the-art-of-preparing-for-oral-exams-how
 title: "The Art of Preparing for Oral Exams: How Tim Learned to Lead the Conversation"
 description: "Discover how Tim transitioned from memorizing scripts to engaging in confident, spontaneous dialogue during his oral exams while overcoming his nervousness."
+image: /img/die-kunst-der-vorbereitung-auf-mundliche-prufungen-wie.webp
+imageAlt: "The Art of Preparing for Oral Exams: How Tim Learned to Lead the Conversation"
 ---
 The door to the examination room was heavy and made of dark wood. Tim felt his palms growing damp as he waited for his name to be called. In his head, sentences played on an endless loop. He had spent weeks cramming every definition, every date, and every theory verbatim into his mind. He felt secure, almost superior, because he felt as though he carried the entire subject matter within him like a finished product.
 

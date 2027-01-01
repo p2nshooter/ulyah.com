@@ -2,6 +2,8 @@
 slug: set-the-grinding-level-correctly-from-turkish-to-cold-brew-with-a
 title: "Set the grinding level correctly: from Turkish to cold brew, with a table and taste compass"
 description: "Which grinding level for which preparation: espresso, espresso maker, hand filter, filter machine, French press and cold brew. With comparisons, setting tips for the mill and help with readjustment."
+image: /img/mahlgrad-richtig-einstellen.webp
+imageAlt: "Set the grinding level correctly: from Turkish to cold brew, with a table and taste compass"
 ---
 The grinding degree is the setting screw on which most coffee problems depend. A coffee that tastes sour and thin is often ground too coarsely. One that is bitter, dry and scratchy, often too fine. Because each method of preparation brings the water into contact with the coffee for a different amount of time and in a different way, each needs its own grinding level. And because every grinder is scaled differently, a number on the dial alone is of little help. This guide shows which grind goes where, how to find it on your grinder and how to adjust using the taste as a compass.
 

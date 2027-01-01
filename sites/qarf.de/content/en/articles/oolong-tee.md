@@ -2,6 +2,8 @@
 slug: oolong-tea-semi-oxidized-between-green-and-black-varieties-from
 title: "Oolong tea: semi-oxidized between green and black, varieties from Taiwan and China, preparation"
 description: "Oolong explained clearly: partial oxidation and roasting, Tieguanyin, Da Hong Pao, Dancong, Oriental Beauty and highland teas from Taiwan, Western and Gongfu style preparation."
+image: /img/oolong-tee.webp
+imageAlt: "Oolong tea: semi-oxidized between green and black, varieties from Taiwan and China, preparation"
 ---
 Oolong is perhaps the most versatile tea family. Some oolongs taste fresh, floral and creamy, almost like a green tea with a lilac scent. Others are deeply roasted and reminiscent of cocoa, wood, honey and stone fruit. There is an enormous range between these poles, and a good oolong can be infused many times, with the flavor changing from infusion to infusion. In Germany, oolong is less well-known than green and black tea, but it's worth getting started, especially for those who are curious. This guide explains what oolong is all about, introduces the best-known varieties and shows you how to prepare it.
 

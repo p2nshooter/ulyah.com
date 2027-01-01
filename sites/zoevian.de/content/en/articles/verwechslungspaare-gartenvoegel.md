@@ -2,6 +2,8 @@
 slug: confusing-pairs-in-the-garden-ten-species-of-birds-that-are-easily
 title: "Confusing pairs in the garden: Ten species of birds that are easily confused"
 description: "Marsh or willow tit, chiffchaff or fitis, black redstart or redstart, sparrow or dunnock: this is how you can distinguish between the ten most common pairs in the garden."
+image: /img/verwechslungspaare-gartenvoegel.webp
+imageAlt: "Confusing pairs in the garden: Ten species of birds that are easily confused"
 ---
 Some bird species are so similar that even experienced observers have to look twice. For some couples a single feature helps, for others only the voice. Anyone who knows these classic pairs of mix-ups will be safer and experience less frustration when observing them.
 

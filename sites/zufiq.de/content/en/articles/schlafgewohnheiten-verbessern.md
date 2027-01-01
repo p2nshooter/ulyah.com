@@ -2,6 +2,8 @@
 slug: improve-sleeping-habits-fall-asleep-better-and-wake-up-more-refreshed
 title: "Improve sleeping habits: Fall asleep better and wake up more refreshed in everyday life"
 description: "Improve sleeping habits without a miracle cure: fixed times, the right bedroom, light, caffeine, screens and evening rituals, plus a four-week plan and warning signs for a visit to the doctor."
+image: /img/schlafgewohnheiten-verbessern.webp
+imageAlt: "Improve sleeping habits: Fall asleep better and wake up more refreshed in everyday life"
 ---
 You're lying in bed, you're actually tired, but your thoughts are still racing. Or you fall asleep quickly, but wake up several times during the night and struggle to get out of bed in the morning. Poor sleep continues throughout the day: concentration declines, mood is weaker, and reaching for the third cup of coffee becomes a habit.
 

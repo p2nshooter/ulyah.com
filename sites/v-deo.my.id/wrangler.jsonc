@@ -1,0 +1,11 @@
+// v-deo.my.id — static site on Cloudflare Workers Static Assets (no Worker script).
+// Domainnya ada di akun Cloudflare repo p2nshooter/Vdeo; situs.yml di repo itu memasangnya dari folder ini.
+{
+  "name": "v-deo-my-id",
+  "compatibility_date": "2026-09-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

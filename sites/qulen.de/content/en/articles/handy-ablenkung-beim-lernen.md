@@ -2,6 +2,8 @@
 slug: distraction-through-cell-phones-while-studying-how-ben-managed-an
 title: "Distraction through cell phones while studying: How Ben managed an hour in a row again"
 description: Ben reaches for his smartphone every few minutes while studying and ends up not retaining anything. How he bundled notifications, made arrangements in the chat and learned with concentration again.
+image: /img/handy-ablenkung-beim-lernen.webp
+imageAlt: "Distraction through cell phones while studying: How Ben managed an hour in a row again"
 ---
 Ben had sat at his desk from half past four to half past seven. Three hours of biology, nervous system topic, test the next morning. When he closed the book and wondered what exactly a synapse does, the first thing that came to mind was a video of someone throwing a basketball backwards over their shoulder into a basket. Then the discussion in the class chat about who will bring the grill on Friday. The synapse came third, and only roughly.
 

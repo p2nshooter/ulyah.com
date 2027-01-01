@@ -3,6 +3,8 @@ title: "Die Kunst des strukturierten Nacharbeitens: Wie Malik lernte, Stoff nich
 description: "Malik lernt, wie man nach dem Unterricht durch gezielte Nachbereitung das Gelernte vom Kurzzeit- ins Langzeitgedächtnis überträgt und Wissenslücken schließt."
 category: vokabeln-und-lernmethoden
 date: 2026-12-25
+image: /img/die-kunst-des-strukturierten-nacharbeitens-wie-malik-lernte.webp
+imageAlt: "Die Kunst des strukturierten Nacharbeitens: Wie Malik lernte, Stoff nicht nur zu verstehen, sondern zu festigen"
 ---
 Malik saß in der letzten Reihe des Biologieunterrichts und nickte rhythmisch. Die Erklärungen des Lehrers über die Zellteilung erschienen ihm logisch, fast schon trivial. Er machte sich fleißig Notizen, unterstrich wichtige Begriffe und fühlte sich nach der Stunde wie ein absoluter Profi. Das Thema war klar, die Zusammenhänge schienen fest in seinem Kopf verankert. Er verließ das Klassenzimmer mit dem sicheren Gefühl, das Thema für die kommende Klausur bereits halbwegs im Griff zu haben.
 

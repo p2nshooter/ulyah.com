@@ -3,6 +3,8 @@ title: "Die Kunst der Vorbereitung auf mündliche Prüfungen: Wie Tim lernte, da
 description: "Wie Tim den Sprung vom auswendig gelernten Text zum freien, souveränen Gespräch in der mündlichen Prüfung schaffte und dabei seine Nervosität verlor."
 category: pruefungen-und-pruefungsangst
 date: 2026-12-25
+image: /img/die-kunst-der-vorbereitung-auf-mundliche-prufungen-wie.webp
+imageAlt: "Die Kunst der Vorbereitung auf mündliche Prüfungen: Wie Tim lernte, das Gespräch zu führen"
 ---
 Die Tür zum Prüfungszimmer war schwer und aus dunklem Holz. Tim spürte, wie seine Handflächen feucht wurden, während er auf seinen Aufruf wartete. In seinem Kopf liefen die Sätze wie auf einer Endlosschleife ab. Er hatte Wochen damit verbracht, jede Definition, jedes Datum und jede Theorie wortwörtlich in seinen Kopf zu pressen. Er fühlte sich sicher, fast schon überlegen, weil er das Gefühl hatte, den gesamten Stoff wie ein fertiges Produkt in sich zu tragen.
 

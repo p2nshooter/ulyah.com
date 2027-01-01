@@ -2,6 +2,8 @@
 slug: wet-food-or-dry-food-what-cats-really-need
 title: Wet food or dry food? What cats really need
 description: "Water, protein, calories and habit: the advantages and disadvantages of wet and dry food in an honest comparison, and why the mixture is often a good solution."
+image: /img/nassfutter-oder-trockenfutter.webp
+imageAlt: "Wet food or dry food? What cats really need"
 ---
 Hardly any other question is discussed as passionately among cat owners as this one: wet food or dry food? Some people swear by cans and bowls, others swear by a bowl of croquettes that stays full all day. The truth, as so often, is not an either/or. But there are good reasons why many veterinarians recommend giving wet food a permanent place in your diet.
 

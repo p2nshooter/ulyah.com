@@ -2,6 +2,8 @@
 slug: break-bad-habits-recognize-triggers-build-hurdles-and-find
 title: "Break bad habits: recognize triggers, build hurdles and find replacements"
 description: "How to get rid of unwanted habits: understand triggers and rewards, build in hurdles, choose replacement behavior, deal with relapses and know when professional help makes sense."
+image: /img/schlechte-gewohnheiten-ablegen.webp
+imageAlt: "Break bad habits: recognize triggers, build hurdles and find replacements"
 ---
 The cell phone lies next to the plate and is picked up every time there is a break in the conversation. In the evening on the sofa, your hand automatically goes into the bag of chips. The episode is watched “just one more” and then another until it’s past midnight. Almost everyone has habits that they actually want to get rid of. And almost everyone has experienced that simply doing something has little effect. This is not a character flaw. Habits are so powerful precisely because they occur without conscious decision. If you want to change them, you have to understand how they work and start there.
 

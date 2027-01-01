@@ -3,6 +3,8 @@ title: "The Hidden Cost of the Hammer: Decoding Auction Fees and Buyer's Premium
 description: "A comprehensive guide to understanding the complex financial structure of auction houses, from buyer's premiums to taxes and administrative surcharges."
 category: how-auctions-work
 date: 2026-12-25
+image: /img/the-hidden-cost-of-the-hammer-decoding-auction.webp
+imageAlt: "The Hidden Cost of the Hammer: Decoding Auction Fees and Buyer's Premiums"
 ---
 The adrenaline of a live auction often creates a tunnel vision that can obscure the practical realities of the transaction. As the bidding intensifies and the auctioneer’s voice rises, the focus narrows entirely to the number being called out in the room. This psychological momentum is a powerful tool, but for the collector, it can lead to a dangerous disconnect between the perceived value of an item and the actual capital required to secure it.
 

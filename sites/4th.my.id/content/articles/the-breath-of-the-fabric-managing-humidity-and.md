@@ -3,6 +3,8 @@ title: "The Breath of the Fabric: Managing Humidity and Airflow for Heirloom Tex
 description: "Learn how to regulate the microclimate of your textile collection to prevent the devastating effects of tropical humidity, mold, and fiber degradation."
 category: caring-for-cloth
 date: 2026-12-25
+image: /img/the-breath-of-the-fabric-managing-humidity-and.webp
+imageAlt: "The Breath of the Fabric: Managing Humidity and Airflow for Heirloom Textiles"
 ---
 To the novice collector, the greatest threats to a precious heirloom are often seen as external: a spilled drink, a harsh sunlight, or a clumsy hand. Yet, the most insidious forces are those that remain invisible to the eye. In the humid landscapes of Indonesia, the very air that nourishes the weaver’s environment can become a slow-acting corrosive to the finished textile. Preservation is not merely about preventing accidents; it is about managing the atmospheric conditions that dictate the lifespan of every thread.
 

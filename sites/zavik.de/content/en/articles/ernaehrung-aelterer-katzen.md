@@ -2,6 +2,8 @@
 slug: nutrition-for-older-cats-what-changes-from-the-age-of-ten
 title: "Nutrition for older cats: What changes from the age of ten"
 description: "Seniors don't need less, but often different food: more easily digestible protein, lots of fluids, adjusted portions and a keen eye for weight loss, teeth and kidneys."
+image: /img/ernaehrung-aelterer-katzen.webp
+imageAlt: "Nutrition for older cats: What changes from the age of ten"
 ---
 Cats are living longer today than ever before. Fifteen, eighteen, sometimes over twenty years are no longer uncommon. They owe this to better veterinary care, safer housing and higher quality food. But over the years, a cat's body changes, and with it the nutritional requirements.
 

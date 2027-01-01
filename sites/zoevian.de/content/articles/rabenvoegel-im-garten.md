@@ -4,6 +4,8 @@ description: "Elster, Eichelhäher, Rabenkrähe, Saatkrähe und Dohle erkennen, 
 category: gartenvoegel
 date: 2026-10-27
 order: 8
+image: /img/rabenvoegel-im-garten.webp
+imageAlt: "Rabenvögel im Garten: Elster, Eichelhäher, Krähe und Dohle besser verstehen"
 ---
 Kaum eine Vogelfamilie wird so unterschiedlich gesehen wie die Rabenvögel. Für die einen sind Elstern und Krähen Nesträuber, die den Garten von Singvögeln leer fressen. Für die anderen gehören sie zu den klügsten Tieren überhaupt, die Werkzeuge benutzen, Futter verstecken und sich jahrelang an Gesichter erinnern. Beide Sichtweisen haben einen wahren Kern, aber die Wirklichkeit ist vielschichtiger.
 

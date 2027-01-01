@@ -1,0 +1,76 @@
+name: Foto artikel di Colab
+# Pemilik, 28 Des 2026: naskah di CPU, gambar di GPU. Artikel situs di sites/ yang belum punya foto dilukis di GPU T4 gratis Google Colab
+# milik akun Google repo ini sendiri (SDXL-Lightning), diunggah ke R2, lalu situsnya diterbitkan. Tanpa Workers AI, tanpa kunci di Colab.
+# Satu akun Colab dipakai bergantian dengan mesin film, jadi keduanya satu kelompok antrean (concurrency: film).
+on:
+  schedule:
+    - cron: "40 3 * * *"
+  workflow_dispatch:
+    inputs:
+      maks: { description: "paling banyak berapa foto", default: "300" }
+permissions:
+  contents: write
+  actions: write # menerbitkan situs (deploy-sites.yml)
+concurrency:
+  group: film
+  cancel-in-progress: false
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 50 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Artikel yang belum punya foto
+        id: siap
+        env:
+          MAKS: ${{ inputs.maks || '300' }}
+        run: node sites/_engine/foto-colab.mjs siapkan kerja.json "$MAKS"
+      - if: steps.siap.outputs.jumlah != '0'
+        run: python3 -m pip install -q "google-colab-cli==0.8.1"
+      - name: Lukis di Colab
+        id: lukis
+        if: steps.siap.outputs.jumlah != '0'
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          COLAB_CLIENT_ID: ${{ secrets.COLAB_CLIENT_ID }}
+          COLAB_CLIENT_SECRET: ${{ secrets.COLAB_CLIENT_SECRET }}
+          COLAB_REFRESH_TOKEN: ${{ secrets.COLAB_REFRESH_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          COLAB_MINUTES: "100"
+        run: |
+          kode=0; python3 film/colab_run.py foto kerja.json hasil sites/_engine/kaggle/foto_gen.py || kode=$?
+          if [ "$kode" = 2 ]; then echo "::notice::Colab sedang tidak punya GPU gratis — dicoba lagi giliran berikutnya"; exit 0; fi
+          exit "$kode"
+      - name: Tutup runtime Colab bila terhenti di tengah
+        if: always()
+        run: python3 film/colab_run.py close || true
+      - name: Pasang foto
+        id: pasang
+        if: steps.siap.outputs.jumlah != '0' && hashFiles('hasil/out/*.webp') != ''
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          R2_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+          R2_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+        run: |
+          git pull -q --rebase origin main
+          node sites/_engine/foto-colab.mjs terapkan kerja.json hasil/out
+      - name: Kirim ke main + terbitkan
+        if: steps.pasang.outputs.situs != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SITUS: ${{ steps.pasang.outputs.situs }}
+        run: |
+          git config user.name axto-mesin-artikel
+          git config user.email mesin-artikel@users.noreply.github.com
+          for d in ${SITUS//,/ }; do git add "sites/$d/content"; done
+          git diff --cached --quiet && exit 0
+          git commit -qm "Foto artikel (Colab): $SITUS"
+          ok=0
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase origin main && git push -q origin HEAD:main && ok=1 && break; git rebase --abort 2>/dev/null; sleep $((i * 7)); done
+          [ "$ok" = 1 ] || exit 1
+          gh workflow run deploy-sites.yml --ref main -f sites="$SITUS"

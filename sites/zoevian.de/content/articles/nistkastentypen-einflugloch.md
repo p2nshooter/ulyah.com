@@ -4,6 +4,8 @@ description: "Welcher Nistkasten für welchen Vogel? Höhlenkasten, Halbhöhle, 
 category: nistkaesten-und-lebensraum
 date: 2026-10-27
 order: 4
+image: /img/nistkastentypen-einflugloch.webp
+imageAlt: "Nistkastentypen im Überblick: Höhle, Halbhöhle, Spezialkästen und die richtige Lochgröße"
 ---
 Nistkasten ist nicht gleich Nistkasten. Eine Blaumeise braucht etwas anderes als ein Hausrotschwanz, und ein Mauersegler wird mit einem Meisenkasten nichts anfangen können. Wer gezielt bestimmten Vögeln helfen möchte, sollte deshalb wissen, welche Kastentypen es gibt, welche Lochgrößen und Innenmaße welche Arten bevorzugen und wo die Kästen hängen sollten.
 

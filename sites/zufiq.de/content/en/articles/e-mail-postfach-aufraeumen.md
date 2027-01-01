@@ -2,6 +2,8 @@
 slug: clean-up-your-email-inbox-from-an-overflowing-inbox-to-a-quiet-system
 title: "Clean up your email inbox: From an overflowing inbox to a quiet system"
 description: "Clean up your email inbox: put old files in the archive, unsubscribe from the newsletter, three slim folders, filters and fixed email times, plus recognize the basics of phishing emails."
+image: /img/e-mail-postfach-aufraeumen.webp
+imageAlt: "Clean up your email inbox: From an overflowing inbox to a quiet system"
 ---
 There is a four-digit number next to the letter symbol on your phone. Somewhere in this mountain lies the appointment confirmation from the citizen's office, the bill that you still have to pay and the message from a friend that you have been trying to respond to for three weeks. Above and below: newsletters, shipping confirmations, notices from networks you hardly use anymore, and advertising from shops you once ordered something from. Every time you open the mailbox, you close it again with a slight pressure in your stomach.
 

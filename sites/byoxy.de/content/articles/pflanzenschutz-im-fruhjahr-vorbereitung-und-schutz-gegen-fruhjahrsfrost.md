@@ -7,6 +7,8 @@ bacaan:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
   - Umweltbundesamt: Mit torffreier Blumenerde klimafreundlich gärtnern | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/torffreier-blumenerde-klimafreundlich-gaertnern
+image: /img/pflanzenschutz-im-fruhjahr-vorbereitung-und-schutz-gegen-fruhjahrsfrost.webp
+imageAlt: "Pflanzenschutz im Frühjahr: Vorbereitung und Schutz gegen Frühjahrsfrost und Schädlinge"
 ---
 Wenn die Tage länger werden und die Sonne erste wärmende Strahlen auf den Balkon oder die Fensterbank wirft, erwacht das Leben in unseren Pflanzen. Nach der winterlichen Ruhephase beginnt ein rasanter Prozess: Der Saftstrom in den Stängeln nimmt zu, Knospen schwellen an und die ersten grünen Spitzen brechen durch die Erde. Dieser biologische Aufbruch ist ein Moment voller Energie, aber auch voller Risiken.
 

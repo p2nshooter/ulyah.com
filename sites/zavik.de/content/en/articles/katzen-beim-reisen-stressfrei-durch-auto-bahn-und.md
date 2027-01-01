@@ -2,6 +2,8 @@
 slug: traveling-with-cats-stress-free-car-train-and
 title: "Traveling with Cats: Stress-Free Car, Train, and Plane Journeys"
 description: "Whether by car or plane: Learn how to optimally prepare your cat, choose the right carrier, and effectively prevent travel anxiety during your trip."
+image: /img/katzen-beim-reisen-stressfrei-durch-auto-bahn-und.webp
+imageAlt: "Traveling with Cats: Stress-Free Car, Train, and Plane Journeys"
 ---
 For many cat owners, traveling with their beloved pet is a major topic that is often associated with worry and uncertainty. While we humans enjoy the anticipation of a vacation or a move, any change in environment represents a massive challenge for our cats. Cats are highly attached to their familiar surroundings; their home is not just a place to sleep, but a complex system of familiar scents, fixed routines, and safe retreats.
 

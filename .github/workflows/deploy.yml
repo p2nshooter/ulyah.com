@@ -1643,12 +1643,16 @@ jobs:
 
           KEY_ENC=$(resolve_internal "KEY_ENCRYPTION_SECRET" "${KEY_ENCRYPTION_SECRET}" 32)
           SESS=$(resolve_internal "ADMIN_SESSION_SECRET" "${ADMIN_SESSION_SECRET}" 48)
+          # Token penulis naskah pusat (routes/pusat.ts); pusat.yml menghitung yang sama dari secret yang sama.
+          PUSAT=$(printf pusat-v1 | openssl dgst -sha256 -hmac "$CLOUDFLARE_API_KEY" -r | cut -d" " -f1)
+          echo "::add-mask::$PUSAT"
 
           # Build the bulk JSON with only non-empty values so we never
           # overwrite an existing Worker secret with an empty string.
           jq -n \
             --arg KEY_ENCRYPTION_SECRET "$KEY_ENC" \
             --arg ADMIN_SESSION_SECRET "$SESS" \
+            --arg PUSAT_TOKEN "$PUSAT" \
             --arg ADMIN_BOOTSTRAP_EMAIL "$ADMIN_BOOTSTRAP_EMAIL" \
             --arg ADMIN_BOOTSTRAP_PASSWORD "$ADMIN_BOOTSTRAP_PASSWORD" \
             --arg PAYPAL_MODE "$PAYPAL_MODE" \

@@ -3,6 +3,8 @@ title: "Die Wissenschaft des Kaffeekuchens: Warum das Verhältnis von Wasser zu 
 description: "Erfahre, wie du durch das richtige Verhältnis von Wasser zu Kaffeemehl (Brew Ratio) die Intensität und Balance deiner Tasse präzise steuerst."
 category: muehlen-und-wasser
 date: 2026-12-25
+image: /img/die-wissenschaft-des-kaffeekuchens-warum-das-verhaltnis-von.webp
+imageAlt: "Die Wissenschaft des Kaffeekuchens: Warum das Verhältnis von Wasser zu Kaffee über den Geschmack entscheidet"
 ---
 Hast du dich schon einmal gefragt, warum dein Kaffee am Montagmorgen perfekt schmeckt, am Dienstag aber plötzlich entweder bitter oder seltsam wässrig wirkt? Oft suchen wir den Fehler bei der Bohne oder der Temperatur, dabei liegt die Ursache meist in einem viel simpleren Faktor: der Menge. Das Verhältnis zwischen dem Kaffeemehl und dem Wasser, das wir für die Zubereitung nutzen, ist das unsichtbare Gerüst, das über die Intensität und die Balance deines Getränks entscheidet.
 

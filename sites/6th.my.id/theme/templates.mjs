@@ -126,7 +126,7 @@ const card = (ctx, a, i, extra = "") => `<article class="lrs-card ${extra}">
     <span class="lrs-card__top"><span class="lrs-card__num" aria-hidden="true">${cipher(i)}</span>${icon(a.cat.icon, "lrs-card__ico")}<span class="lrs-card__cat">${ctx.esc(a.cat.name)}</span></span>
     <h3 class="lrs-card__title">${ctx.esc(a.title)}</h3>
     <p class="lrs-card__sum">${ctx.esc(a.description)}</p>
-    <span class="lrs-card__time">${a.minutes} menit membaca</span>
+    <span class="lrs-card__time">${a.minutes} min read</span>
   </a>
 </article>`;
 
@@ -160,7 +160,7 @@ ${lead ? `<section class="lrs-feature" aria-label="Featured articles"><div class
       <span class="lrs-tile__ico">${icon(c.icon)}</span>
       <span class="lrs-tile__name">${esc(c.name)}</span>
       <span class="lrs-tile__desc">${esc(c.description)}</span>
-      <span class="lrs-tile__count">${c.articles.length === 1 ? "article" : "articles"}</span>
+      <span class="lrs-tile__count">${c.articles.length} ${c.articles.length === 1 ? "article" : "articles"}</span>
     </a></li>`).join("\n    ")}
   </ol>
 </section>
@@ -189,7 +189,7 @@ export function category(ctx, c) {
     <p class="lrs-band__num" aria-hidden="true">${cipher(n)}</p>
     <h1>${esc(c.name)}</h1>
     <p class="lrs-band__desc">${esc(c.description)}</p>
-    <p class="lrs-band__count">${c.articles.length === 1 ? "article" : "articles"} in this topic</p>
+    <p class="lrs-band__count">${c.articles.length} ${c.articles.length === 1 ? "article" : "articles"} in this topic</p>
   </div>
   <span class="lrs-band__ico">${icon(c.icon)}</span>
 </header>
@@ -220,7 +220,7 @@ export function article(ctx, a) {
       <li><span>Author</span> ${esc(site.author)}</li>
       <li><span>Published</span> <time datetime="${a.date}">${a.dateLabel}</time></li>
       ${a.updated !== a.date ? `<li><span>Updated</span> <time datetime="${a.updated}">${a.updatedLabel}</time></li>` : ""}
-      <li><span>Length</span> ${a.minutes} menit membaca</li>
+      <li><span>Length</span> ${a.minutes} min read</li>
     </ul>
   </header>
   <div class="lrs-art__body">

@@ -3,6 +3,8 @@ title: "Die Kunst der Prüfungssimulation: Wie Ben lernte, den Ernstfall vorab z
 description: "Erfahre, wie Simulation unter Zeitdruck und in realen Bedingungen die Prüfungsangst senkt und dein Selbstvertrauen durch echtes Training stärkt."
 category: pruefungen-und-pruefungsangst
 date: 2026-12-25
+image: /img/die-kunst-der-prufungssimulation-wie-ben-lernte-den.webp
+imageAlt: "Die Kunst der Prüfungssimulation: Wie Ben lernte, den Ernstfall vorab zu trainieren"
 ---
 Das Klappern der Stifte im großen Hörsaal klang in Bens Ohren wie ein unerbittlicher Countdown. Vor ihm lag das Blatt mit den Fragen zur Makroökonomie, und obwohl er die letzten drei Wochen fast jeden Abend am Schreibtisch verbracht hatte, fühlte sich sein Kopf plötzlich hohl an. Die Formeln, die er gestern noch mühelos aufgeschrieben hatte, schienen wie durch eine unsichtbare Wand hinter einer Blockade festzusitzen. Er starrte auf die erste Aufgabe, während die Sekunden auf seiner Armbanduhr unerbittlich vorrückten.
 

@@ -126,7 +126,7 @@ const card = (ctx, a, extra = "") => `<article class="lsi-card lsi-card--${a.cat
     <span class="lsi-card__cat">${icon(a.cat.icon, "lsi-card__ico")}${ctx.esc(a.cat.name)}</span>
     <h3 class="lsi-card__title">${ctx.esc(a.title)}</h3>
     <p class="lsi-card__sum">${ctx.esc(a.description)}</p>
-    <span class="lsi-card__meta">${a.minutes} menit baca</span>
+    <span class="lsi-card__meta">${a.minutes} min read</span>
   </a>
 </article>`;
 
@@ -156,7 +156,7 @@ ${first ? `<section class="lsi-feature" aria-label="Featured guides">${card(ctx,
       <span class="lsi-fold__ico">${icon(c.icon)}</span>
       <span class="lsi-fold__name">${esc(c.name)}</span>
       <span class="lsi-fold__desc">${esc(c.description)}</span>
-      <span class="lsi-fold__count">${c.articles.length === 1 ? "article" : "articles"}</span>
+      <span class="lsi-fold__count">${c.articles.length} ${c.articles.length === 1 ? "article" : "articles"}</span>
     </a></li>`).join("\n    ")}
   </ul>
 </section>
@@ -183,7 +183,7 @@ export function category(ctx, c) {
   <span class="lsi-cathead__ico">${icon(c.icon)}</span>
   <h1>${esc(c.name)}</h1>
   <p>${esc(c.description)}</p>
-  <p class="lsi-cathead__count">${c.articles.length === 1 ? "article" : "articles"} in this topic</p>
+  <p class="lsi-cathead__count">${c.articles.length} ${c.articles.length === 1 ? "article" : "articles"} in this topic</p>
 </header>
 <section class="lsi-latest lsi-latest--cat">${c.articles.length ? `<div class="lsi-grid">${c.articles.map((a) => card(ctx, a)).join("\n  ")}</div>` : empty}</section>`;
   return layout(
@@ -208,7 +208,7 @@ export function article(ctx, a) {
     <nav class="lsi-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="${a.cat.url}">${esc(a.cat.name)}</a></nav>
     <h1 class="lsi-story__title">${esc(a.title)}</h1>
     <p class="lsi-story__lead">${esc(a.description)}</p>
-    <p class="lsi-story__meta"><span>By</span> <span>${esc(site.author)}</span> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Updated</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <span>${a.minutes} menit baca</span></p>
+    <p class="lsi-story__meta"><span>By</span> <span>${esc(site.author)}</span> · <time datetime="${a.date}">${a.dateLabel}</time>${a.updated !== a.date ? ` · <span>Updated</span> <time datetime="${a.updated}">${a.updatedLabel}</time>` : ""} · <span>${a.minutes} min read</span></p>
   </header>
   <div class="lsi-story__body">
     ${toc.length > 2 ? `<nav class="lsi-toc" aria-label="Contents"><p class="lsi-toc__title">Contents</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}

@@ -2,6 +2,8 @@
 slug: learning-vocabulary-with-the-index-box-how-frida-finally-retained-her
 title: "Learning vocabulary with the index box: How Frida finally retained her French vocabulary"
 description: "Frida learns vocabulary the evening before the test and forgets it a week later. This is how Leitner's index box works: good cards, five compartments, ten minutes a day."
+image: /img/vokabeln-lernen-mit-karteikasten.webp
+imageAlt: "Learning vocabulary with the index box: How Frida finally retained her French vocabulary"
 ---
 “The beach,” it said. Frida stared at the two words as if they could tell her the solution on their own. She knew she knew that word. She had learned it three weeks ago for the vocabulary test for Unité 2, and it was correct in the test. Now there was just an empty feeling. “La… la…” She didn’t write anything down.
 

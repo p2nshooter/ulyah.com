@@ -1,0 +1,11 @@
+AdSense rough.lat — 1 akun (adsense-stack.json, docs/ADSENSE-BLUEPRINT.md §23)
+
+Cuplikan adsense (di <head> setiap halaman — satu loader, akun utama)
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5928074389292014"
+     crossorigin="anonymous"></script>
+
+Cuplikan ads.txt (https://rough.lat/ads.txt)
+google.com, pub-5928074389292014, DIRECT, f08c47fec0942fa0
+
+Tag meta (di <head> setiap halaman — satu per akun)
+<meta name="google-adsense-account" content="ca-pub-5928074389292014">

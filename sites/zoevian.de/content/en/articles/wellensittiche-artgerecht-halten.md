@@ -2,6 +2,8 @@
 slug: keeping-budgies-appropriate-for-their-species-company-free-flight
 title: "Keeping budgies appropriate for their species: company, free flight, cage, light, food and activity"
 description: "What budgies really need: at least two people, daily free flight, large cage or aviary, natural branches, UV light, varied food, activity and a bird veterinarian."
+image: /img/wellensittiche-artgerecht-halten.webp
+imageAlt: "Keeping budgies appropriate for their species: company, free flight, cage, light, food and activity"
 ---
 Budgies are among the most popular pets in Germany. They are lively, sociable, curious and sometimes surprisingly talkative. At the same time, they are among the animals that are most often kept incorrectly: alone in a cage that is too small, without free flight, with a mirror as a substitute for a partner and only with grain food. A budgie that lives like this is not a happy bird.
 

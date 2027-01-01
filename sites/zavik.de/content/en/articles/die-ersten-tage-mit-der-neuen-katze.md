@@ -2,6 +2,8 @@
 slug: the-first-days-with-the-new-cat-how-to-get-used-to-it
 title: "The first days with the new cat: How to get used to it"
 description: "Starting room, hiding places, patience and the right distance: how you can make the first days and weeks easier for your new cat and how you can tell when it has arrived."
+image: /img/die-ersten-tage-mit-der-neuen-katze.webp
+imageAlt: "The first days with the new cat: How to get used to it"
 ---
 It's a happy day for you: the cat you've been looking forward to for weeks is finally moving in. For the cat it is one of the most exciting days of its life. She is put in a box, carried into a car, rocked and left in a place that smells strange, sounds strange and where she doesn't know anyone. Cats are territorial animals. For them, a new territory initially means uncertainty.
 

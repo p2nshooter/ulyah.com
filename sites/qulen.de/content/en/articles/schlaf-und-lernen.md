@@ -2,6 +2,8 @@
 slug: sleep-and-study-how-luis-realized-that-the-night-before-the-exam-is
 title: "Sleep and Study: How Luis realized that the night before the exam is part of studying"
 description: "Luis studies late into the night and doesn't know anything in the morning. Why sleep helps with learning, how much teenagers need and how to sleep better before exams."
+image: /img/schlaf-und-lernen.webp
+imageAlt: "Sleep and Study: How Luis realized that the night before the exam is part of studying"
 ---
 It was just after two in the morning when Luis closed the biology book. His eyes were burning, his neck was stiff, and there were two empty cans of energy drink on the desk. Tomorrow at eight there was the organic exam on genetics. Luis felt like he had squeezed everything he could into his head. He went to bed, but no sleep came. His heart was pounding, his thoughts were racing. At four he looked at the clock. The alarm clock rang at half past six.
 

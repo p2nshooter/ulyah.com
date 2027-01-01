@@ -133,7 +133,7 @@ const tag = (ctx, a, extra = "") => `<article class="klk-tag ${extra}">
     <span class="klk-tag__cat">${icon(a.cat.icon, "klk-tag__icon")}${ctx.esc(a.cat.name)}</span>
     <h3 class="klk-tag__title">${ctx.esc(a.title)}</h3>
     <p class="klk-tag__text">${ctx.esc(a.description)}</p>
-    <span class="klk-tag__time">${a.minutes} menit membaca</span>
+    <span class="klk-tag__time">${a.minutes} min read</span>
   </a>
 </article>`;
 
@@ -159,7 +159,7 @@ export function home(ctx) {
       <span class="klk-station__icon">${icon(c.icon)}</span>
       <span class="klk-station__name">${esc(c.name)}</span>
       <span class="klk-station__desc">${esc(c.description)}</span>
-      <span class="klk-station__count">${c.articles.length === 1 ? "review" : "reviews"}</span>
+      <span class="klk-station__count">${c.articles.length} ${c.articles.length === 1 ? "review" : "reviews"}</span>
     </a></li>`).join("\n    ")}
   </ul>
 </section>
@@ -204,7 +204,7 @@ export function category(ctx, c) {
     <div>
       <h1>${esc(c.name)}</h1>
       <p class="klk-bench__lead">${esc(c.description)}</p>
-      <p class="klk-bench__count">${c.articles.length === 1 ? "review" : "reviews"} in this workshop</p>
+      <p class="klk-bench__count">${c.articles.length} ${c.articles.length === 1 ? "review" : "reviews"} in this workshop</p>
     </div>
   </div>
 </header>
@@ -238,7 +238,7 @@ export function article(ctx, a) {
       <li>Written by ${esc(site.author)}</li>
       <li><time datetime="${a.date}">${a.dateLabel}</time></li>
       ${a.updated !== a.date ? `<li>Updated <time datetime="${a.updated}">${a.updatedLabel}</time></li>` : ""}
-      <li>${a.minutes} menit membaca</li>
+      <li>${a.minutes} min read</li>
     </ul>
   </header>
   <div class="klk-piece__wrap">

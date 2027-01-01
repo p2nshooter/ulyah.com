@@ -2,6 +2,8 @@
 slug: clean-the-nesting-box-when-how-often-and-with-what-without-disturbing
 title: "Clean the nesting box: When, how often and with what, without disturbing the lodgers"
 description: "Clean nesting boxes properly: the best time in autumn, what to do with an old nest and parasites, why no chemicals should be used in them and what applies to dormouse and hornets."
+image: /img/nistkasten-reinigen.webp
+imageAlt: "Clean the nesting box: When, how often and with what, without disturbing the lodgers"
 ---
 A nesting box in which titmice have nested usually no longer looks inviting in the fall. A thick cushion of moss, hair and feathers fills the ground, often containing remains of feces, infertile eggs or even dead young birds. Fleas, mites and other parasites also overwinter in this material and can infect the new brood next spring. That's why every nest box should be cleaned once a year.
 

@@ -2,6 +2,8 @@
 slug: tea-accessories-pot-strainer-kettle-and-thermometer-what-you-really
 title: "Tea accessories: pot, strainer, kettle and thermometer, what you really need"
 description: "An honest overview of tea accessories: porcelain, glass, cast iron and clay teapots, strainers and filters, kettle with temperature selection, scales, tea warmer, cleaning and basic equipment."
+image: /img/teezubehoer.webp
+imageAlt: "Tea accessories: pot, strainer, kettle and thermometer, what you really need"
 ---
 You don't need much to make a good cup of tea: water, tea and a container. But if you drink different teas more often, you will quickly notice that the right accessories make a lot of things easier. A sieve in which the leaves have space to unfold, a kettle that switches off to 80 degrees, a small scale for the right amount. At the same time, retailers sell countless tea strainers, tea eggs, pots and gadgets, many of which do more harm than good. This guide shows which accessories are really worth it, what you should pay attention to when it comes to the material and how to care for everything.
 

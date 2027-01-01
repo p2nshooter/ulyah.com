@@ -2,6 +2,8 @@
 slug: caffeine-in-coffee-and-tea-how-much-is-in-which-cup
 title: "Caffeine in coffee and tea: how much is in which cup?"
 description: How much caffeine espresso, filter coffee, black tea and matcha contain, what amounts the EFSA considers safe and how long caffeine works in the body.
+image: /img/koffein-in-kaffee-und-tee.webp
+imageAlt: "Caffeine in coffee and tea: how much is in which cup?"
 ---
 Caffeine is the reason why many people reach for coffee or tea in the morning. At the same time, no other ingredient has as many half-truths circulating around it: espresso has the most caffeine, tea works differently than caffeine, and green tea is practically caffeine-free. In this guide you will find the actual amounts, the assessments of the European Food Safety Authority (EFSA) and the factors that determine how much caffeine ends up in your cup.
 

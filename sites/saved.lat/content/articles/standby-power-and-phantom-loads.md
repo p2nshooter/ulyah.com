@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - U.S. Department of Energy: Estimating appliance and home electronic energy use | https://www.energy.gov/energysaver/estimating-appliance-and-home-electronic-energy-use
   - U.S. Department of Energy: Energy Saver guide – tips on saving money and energy at home (PDF) | https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf
+image: /img/standby-power-and-phantom-loads.webp
+imageAlt: "Standby Power: Finding the Devices That Use Electricity While 'Off'"
 ---
 Walk around most homes at night and you will see small lights glowing everywhere: on the television, the games console, the microwave clock, the router, phone chargers and speakers. Each light is a sign that the device is drawing some electricity even though nobody is using it. This is called **standby power**, and the broader category of electricity used by devices that are switched "off" but still plugged in is often called a **phantom load** or **vampire load**.
 

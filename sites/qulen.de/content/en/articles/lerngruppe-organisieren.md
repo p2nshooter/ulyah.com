@@ -2,6 +2,8 @@
 slug: organize-a-study-group-how-noah-s-study-group-went-from-a-chat-group
 title: "Organize a study group: How Noah's study group went from a chat group to a successful team"
 description: "Noah's study group meets every week, but there is hardly any learning. How to set up a study group, define rules and roles, structure meetings and resolve typical conflicts."
+image: /img/lerngruppe-organisieren.webp
+imageAlt: "Organize a study group: How Noah's study group went from a chat group to a successful team"
 ---
 It was Thursday, 4 p.m., and the study group met at Noah's house like every week. Five people from the tenth grade, chips on the table, physics books open. After ten minutes everyone was talking about the weekend football game. After twenty minutes, Emma showed a video on her phone. After an hour they had calculated a single problem and it was wrong. When the others had left, Noah looked at the mess on the table and thought: This was the third week in a row. And in twelve days we will write the physics paper.
 

@@ -2,6 +2,8 @@
 slug: create-a-learning-plan-for-class-work-how-greta-mastered-a-week-with
 title: "Create a learning plan for class work: How Greta mastered a week with three papers"
 description: "Three class assignments in five days: How Greta learned to plan backwards and how to portion out material, build in buffer days and honestly adjust your learning plan."
+image: /img/lernplan-fuer-klassenarbeiten.webp
+imageAlt: "Create a learning plan for class work: How Greta mastered a week with three papers"
 ---
 Greta discovered the problem on a Wednesday during the big break. She was sitting with her friend Lina on the wall in front of the cafeteria, the homework book on her knees, and wanted to enter the date that Ms. Brandt had just announced in German: class work on Friday in two and a half weeks. There was already something on this week's page. Monday: English. Wednesday: Math. And now Friday: German. Three jobs in five days.
 

@@ -2,6 +2,8 @@
 slug: migratory-birds-and-winter-visitors-who-goes-in-autumn-who-comes-and
 title: "Migratory birds and winter visitors: Who goes in autumn, who comes and how birds find their way"
 description: "Bird migration explained in an understandable way: long-distance and short-distance migrants, partial migrants, resident birds and winter visitors, how birds navigate, what climate change is…"
+image: /img/zugvoegel-und-wintergaeste.webp
+imageAlt: "Migratory birds and winter visitors: Who goes in autumn, who comes and how birds find their way"
 ---
 Every autumn, billions of birds leave Europe for the south, and every spring they return. The swifts above our roofs spend the winter in southern Africa, the cuckoo flies as far as the Congo, and some of the robins in our garden come from Sweden in the winter. Bird migration is one of nature's great wonders, and it happens right above our heads.
 

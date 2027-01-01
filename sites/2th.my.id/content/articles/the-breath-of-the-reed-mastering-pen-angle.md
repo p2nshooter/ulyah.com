@@ -3,6 +3,8 @@ title: "The Breath of the Reed: Mastering Pen Angle and Hand Stability"
 description: "Learn the subtle mechanics of the qalam, from the critical angle of the nib to the physical posture required for consistent, fluid calligraphic strokes."
 category: learning-to-write
 date: 2026-12-25
+image: /img/the-breath-of-the-reed-mastering-pen-angle.webp
+imageAlt: "The Breath of the Reed: Mastering Pen Angle and Hand Stability"
 ---
 To hold a *qalam* is to enter into a silent dialogue between intention and gravity. Many beginners approach the reed pen as if it were a modern ballpoint—a tool to be forced across a surface to leave a mark. However, traditional calligraphy is not an act of imposition, but one of negotiation. The ink does not merely sit upon the paper; it flows according to the delicate balance of pressure, angle, and the inherent texture of the materials used.
 

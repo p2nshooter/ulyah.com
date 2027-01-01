@@ -218,7 +218,7 @@ const lot = (ctx, a, n, extra = "") => `<article class="lot ${extra}">
     <span class="lot__shelf">${icon(a.cat.icon, "lot__icon")}${ctx.esc(a.cat.name)}</span>
     <h3 class="lot__title">${ctx.esc(a.title)}</h3>
     <p class="lot__sum">${ctx.esc(a.description)}</p>
-    <span class="lot__meta"><time datetime="${a.date}">${a.dateLabel}</time> · <span>${a.minutes} menit baca</span></span>
+    <span class="lot__meta"><time datetime="${a.date}">${a.dateLabel}</time> · <span>${a.minutes} min read</span></span>
   </a>
 </article>`;
 
@@ -259,7 +259,7 @@ export function home(ctx) {
       <span class="shelf__icon">${icon(c.icon)}</span>
       <span class="shelf__name">${esc(c.name)}</span>
       <span class="shelf__desc">${esc(c.description)}</span>
-      <span class="shelf__count">${c.articles.length === 1 ? "note" : "notes"}</span>
+      <span class="shelf__count">${c.articles.length} ${c.articles.length === 1 ? "note" : "notes"}</span>
     </a></li>`).join("\n    ")}
   </ol>
 </section>
@@ -294,7 +294,7 @@ export function category(ctx, c) {
   ${crumbs(ctx, [{ name: t("Home"), href: "/" }, { name: c.name }])}
   <div class="vit-shelfhead__row"><span class="vit-shelfhead__icon">${icon(c.icon)}</span><h1>${esc(c.name)}</h1></div>
   <p class="vit-shelfhead__lead">${esc(c.description)}</p>
-  <p class="vit-shelfhead__count">${c.articles.length === 1 ? "note" : "notes"}</p>
+  <p class="vit-shelfhead__count">${c.articles.length} ${c.articles.length === 1 ? "note" : "notes"}</p>
 </header>
 <section class="vit-lots vit-lots--shelf">
   ${c.articles.length ? `<div class="vit-lots__grid">${c.articles.map((a, i) => lot(ctx, a, c.articles.length - i)).join("\n  ")}</div>` : emptyCase(t("This shelf is still empty."), t("Notes on this topic are being written and will be displayed here as soon as they are published."))}
@@ -329,7 +329,7 @@ export function article(ctx, a) {
         <div><dt>${t("Shelf")}</dt><dd><a href="${a.cat.url}">${esc(a.cat.name)}</a></dd></div>
         <div><dt>${t("Published")}</dt><dd><time datetime="${a.date}">${a.dateLabel}</time></dd></div>
         ${a.updated !== a.date ? `<div><dt>${t("Updated")}</dt><dd><time datetime="${a.updated}">${a.updatedLabel}</time></dd></div>` : ""}
-        <div><dt>${t("Reading time")}</dt><dd>${a.minutes} menit</dd></div>
+        <div><dt>${t("Reading time")}</dt><dd>${a.minutes} min</dd></div>
         <div><dt>${t("Author")}</dt><dd>${esc(site.author)}</dd></div>
       </dl>
       ${toc.length > 2 ? `<nav class="vit-toc" aria-label="${t("Contents")}"><p class="vit-card__title">${t("Contents")}</p><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("")}</ol></nav>` : ""}

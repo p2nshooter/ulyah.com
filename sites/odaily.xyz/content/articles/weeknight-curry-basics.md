@@ -3,6 +3,8 @@ title: "Weeknight Curry Basics: A Flexible Method for Fragrant Curries in Under 
 description: "How to make a satisfying curry on a weeknight: onions, garlic, ginger and spices, pastes and coconut milk, choosing proteins and vegetables, balancing heat and what to serve."
 category: weeknight-cooking
 date: 2026-11-01
+image: /img/weeknight-curry-basics.webp
+imageAlt: "Weeknight Curry Basics: A Flexible Method for Fragrant Curries in Under an Hour"
 ---
 A warming curry is one of the most comforting dinners there is, and it does not have to be a weekend project. With a few pantry staples and a reliable method, you can have a fragrant, saucy curry on the table in under an hour on a weeknight, often in less. Curries are also wonderfully flexible: they welcome whatever vegetables are in the refrigerator, work with chicken, fish, tofu, lentils or chickpeas, and taste even better the next day.
 

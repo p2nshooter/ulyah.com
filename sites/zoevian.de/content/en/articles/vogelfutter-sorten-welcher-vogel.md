@@ -2,6 +2,8 @@
 slug: bird-food-at-a-glance-which-variety-for-which-bird-and-how-you-can
 title: "Bird food at a glance: Which variety for which bird and how you can recognize quality"
 description: "Sunflower seeds, peanuts, millet, fatty food, soft food and fruit: which bird food tits, finches, blackbirds and woodpeckers like, how to check and store mixtures."
+image: /img/vogelfutter-sorten-welcher-vogel.webp
+imageAlt: "Bird food at a glance: Which variety for which bird and how you can recognize quality"
 ---
 Anyone standing in front of the bird food shelf in the garden center is spoiled for choice. Scatter food, winter food, tit mixture, wild bird food, peanuts, dumplings, fat blocks, insect mixtures. Some packs cost little, others a lot more. But not everything that is colorfully packaged is good food, and not every bird eats everything.
 

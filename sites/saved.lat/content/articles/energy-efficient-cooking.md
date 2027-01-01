@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - Energy Saving Trust: How to save energy in the kitchen | https://energysavingtrust.org.uk/top-five-tips-save-energy-kitchen/
   - U.S. Department of Energy: Energy Saver guide – tips on saving money and energy at home (PDF) | https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf
+image: /img/energy-efficient-cooking.webp
+imageAlt: "Energy-Efficient Cooking: Hob, Oven, Microwave, Slow Cooker and Air Fryer Compared"
 ---
 Most advice about saving energy at home focuses on heating, lighting and laundry. Cooking gets less attention, yet in many households it accounts for a noticeable share of the electricity or gas bill, especially when the oven is used every day. The good news is that cooking efficiently rarely means eating differently. It usually means choosing the right appliance for the job, using it well and planning a little.
 

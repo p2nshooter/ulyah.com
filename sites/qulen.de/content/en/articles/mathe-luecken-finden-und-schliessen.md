@@ -2,6 +2,8 @@
 slug: finding-and-closing-math-gaps-how-jannik-tracked-down-the-beginning
 title: "Finding and closing math gaps: How Jannik tracked down the beginning of his problems"
 description: Jannik fails at equations, but the cause dates back years. How to follow topic chains backwards, create a list of gaps and catch up in a targeted manner.
+image: /img/mathe-luecken-finden-und-schliessen.webp
+imageAlt: "Finding and closing math gaps: How Jannik tracked down the beginning of his problems"
 ---
 Jannik calculated the problem for the third time. 4(x − 2) − 3 = 2x + 5. Solve the bracket, sort, divide by two: x = 5. At the bottom of the worksheet was the solution for checking, printed upside down: x = 8. He erased until the paper was almost transparent, then he pushed the notebook away so hard that the set square slipped off the desk. “I just don’t check equations,” he wrote to Malik. The answer came after ten seconds: “Welcome to the club.”
 

@@ -4,6 +4,8 @@ description: "How observation, hypotheses, experiments and peer review work, why
 category: big-ideas
 date: 2026-10-27
 order: 1
+image: /img/the-scientific-method.webp
+imageAlt: "The Scientific Method: How Science Asks Questions, Tests Ideas and Knows What It Knows"
 ---
 Science has given us vaccines, electricity, smartphones, space travel and an understanding of everything from the structure of DNA to the age of the universe. But science is not just a collection of facts. It is a way of thinking, a method for asking questions about the world and finding reliable answers. At its heart is a simple but powerful idea: test your ideas against evidence, and be willing to change your mind when the evidence demands it. This explainer describes how the scientific method works, why it is so effective and how you can use its principles to evaluate claims in everyday life.
 

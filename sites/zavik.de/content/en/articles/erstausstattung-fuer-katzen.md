@@ -2,6 +2,8 @@
 slug: initial-equipment-for-cats-the-checklist-for-moving-in
 title: "Initial equipment for cats: The checklist for moving in"
 description: "Toilet, litter, bowls, scratching post, transport box and sleeping places: what your cat needs from day one, what you should pay attention to when buying and what can wait."
+image: /img/erstausstattung-fuer-katzen.webp
+imageAlt: "Initial equipment for cats: The checklist for moving in"
 ---
 Before a cat moves in, the apartment should be ready. Not because a cat is demanding, but because the first few days are exciting enough as it is. If you have to quickly buy a cat toilet at the hardware store on the day of collection, you are missing the opportunity to let your new roommate arrive in peace.
 

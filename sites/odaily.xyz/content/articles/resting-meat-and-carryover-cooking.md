@@ -4,6 +4,8 @@ description: "What carryover cooking is, how much temperature rises in steaks, r
 category: kitchen-science
 date: 2026-10-27
 order: 6
+image: /img/resting-meat-and-carryover-cooking.webp
+imageAlt: "Resting Meat and Carryover Cooking: Why Food Keeps Cooking Off the Heat and How to Time It Right"
 ---
 You cook a beautiful steak to exactly the right temperature, slice it immediately, and watch a pool of juice spread across the cutting board. Or you take a roast out of the oven at the perfect doneness, only to find it overcooked by the time it reaches the table. Both problems come from the same physics: food continues to cook after it leaves the heat, and its juices need time to settle. Understanding carryover cooking and resting will help you serve juicier meat, cooked exactly the way you like it. This guide explains the science and gives you practical guidelines for steaks, roasts, poultry and fish.
 

@@ -2,6 +2,8 @@
 slug: order-in-the-hallway-wardrobe-keys-and-bags-with-a-fixed-place
 title: "Order in the hallway: wardrobe, keys and bags with a fixed place"
 description: "Order in the hallway that lasts in the morning: limit jackets and shoes, fixed places for keys and bags, a post and take-out station and a five-minute routine."
+image: /img/ordnung-im-flur.webp
+imageAlt: "Order in the hallway: wardrobe, keys and bags with a fixed place"
 ---
 It's ten past seven, you have to go. The key is not in the bowl, but probably in yesterday's jacket, which is hanging on the hook under two other jackets. There are six pairs of shoes on the floor, none of them the ones you're looking for. There are piles of letters, advertising, a return and a hat from last winter on the dresser. And as you search, a quiet morning turns into a hectic one.
 

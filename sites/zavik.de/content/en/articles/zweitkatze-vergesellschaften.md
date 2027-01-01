@@ -2,6 +2,8 @@
 slug: socialize-your-second-cat-step-by-step-to-cat-peace
 title: "Socialize your second cat: Step by step to cat peace"
 description: "Separate rooms, exchanging scents, feeding at the door and short encounters: how to gently get a second cat used to your first and avoid mistakes that have a long-lasting effect."
+image: /img/zweitkatze-vergesellschaften.webp
+imageAlt: "Socialize your second cat: Step by step to cat peace"
 ---
 Two cats playing together, grooming each other and sleeping snuggly together: That's the image that many people have in mind when they think about getting a second cat. It can happen like that. But it doesn't come by itself. Cats are territorial animals, and a strange cat is initially an intruder for them. Whether two cats become a couple depends very much on how the first few weeks go.
 

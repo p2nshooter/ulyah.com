@@ -2,6 +2,8 @@
 slug: reduce-screen-time-cell-phone-settings-and-habits-that-really-help
 title: "Reduce screen time: cell phone settings and habits that really help"
 description: "Reduce screen time with a plan: honestly measure usage, recognize triggers, clear out the start screen, use app limits and grayscale and stick to it for four weeks."
+image: /img/bildschirmzeit-reduzieren.webp
+imageAlt: "Reduce screen time: cell phone settings and habits that really help"
 ---
 It's half past ten and you actually just wanted to read the news for a moment. Then there was a video, then another, in between a message in the group chat, and suddenly an hour was gone. At the end of the day, your phone shows a number that scares you and you can hardly tell where the time has gone. This is not a personal failure. Many apps are designed to make it easier to keep going than to stop.
 

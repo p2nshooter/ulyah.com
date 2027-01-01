@@ -379,6 +379,9 @@ export interface VerifyRecord {
   revoked?: boolean;
 }
 
+/** The code printed on the public sample report: its page says so instead of answering 404 (the sample links to it). */
+export const isSampleCode = (code: string | null) => code?.toUpperCase() === SAMPLE_SUMMARY.verifyCode;
+
 export function verifyPage(L: Lang, user: User | null, code: string | null, rec: VerifyRecord | null): string {
   const body = html`<section class="section"><div class="wrap narrow">
   <div class="section-head reveal"><span class="eyebrow">${tr(L, 'Verifikasi', 'Verification')}</span><h1>${tr(L, 'Periksa keaslian laporan cetak', 'Check a printed report is genuine')}</h1><p class="lead">${tr(L, 'Masukkan kode di kaki laporan (mis. 7Q4K-92XD) atau pindai QR-nya.', 'Enter the code in the report footer (e.g. 7Q4K-92XD) or scan its QR.')}</p></div>
@@ -388,6 +391,8 @@ export function verifyPage(L: Lang, user: User | null, code: string | null, rec:
       ? html`<div class="card verify-ok reveal ${rec.revoked ? 'revoked' : ''}"><h2>${rec.revoked ? `⚠ ${tr(L, 'Laporan ini telah dicabut', 'This report has been revoked')}` : `✓ ${tr(L, 'Laporan asli', 'Genuine report')}`}</h2>
         <dl class="kv"><dt>${tr(L, 'Kode', 'Code')}</dt><dd>${rec.code}</dd><dt>${tr(L, 'Tanggal', 'Date')}</dt><dd>${fmtDate(L, rec.createdAt)}</dd><dt>${tr(L, 'Judul', 'Title')}</dt><dd>${rec.title}</dd><dt>${tr(L, 'Kata dianalisis', 'Words analysed')}</dt><dd>${fmtNum(L, rec.words)}</dd><dt>SHA-256</dt><dd class="mono">${rec.hash.slice(0, 16)}…</dd><dt>${tr(L, 'Nilai rubrik', 'Rubric score')}</dt><dd>${rec.total ?? '—'}</dd></dl>
         ${compBar(rec.comp, true)}<p>AI ${rec.comp.ai}% · ${tr(L, 'Campuran', 'Mixed')} ${rec.comp.mix}% · ${tr(L, 'Manusia', 'Human')} ${rec.comp.hum}%</p></div>`
+      : isSampleCode(code)
+      ? html`<div class="card verify-ok reveal"><h2>${tr(L, 'Ini kode laporan contoh', 'This is the code of the sample report')}</h2><p>${tr(L, 'Kode ini milik laporan contoh di situs ini. Datanya rekaan, jadi tidak ada naskah asli di baliknya. Kode dari laporan sungguhan menampilkan tanggal, judul, dan hasilnya di sini.', 'This code belongs to the sample report on this site. Its data is made up, so there is no real text behind it. The code of a real report shows its date, title and result here.')}</p><p><a class="btn btn-primary" href="${PATHS.sample[L === 'en' ? 1 : 0]}">${tr(L, 'Lihat laporan contoh', 'See the sample report')}</a></p></div>`
       : html`<div class="flash err reveal">⚠ ${tr(L, 'Kode tidak ditemukan. Periksa kembali penulisannya (huruf besar/kecil dan angka), atau tanyakan kodenya kepada pemilik laporan.', 'Code not found. Please check how it is written (letters and digits), or ask the report owner for the code.')}</div>`
     : ''}
 </div></section>`;

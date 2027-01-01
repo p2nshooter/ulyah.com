@@ -2,6 +2,8 @@
 slug: make-your-balcony-cat-proof-cat-net-fastening-and-design
 title: "Make your balcony cat-proof: cat net, fastening and design"
 description: Falls from balconies are common and often serious. How you can protect yourself with a cat net without drilling, what tenants should consider and what to do after a fall.
+image: /img/balkon-katzensicher-machen.webp
+imageAlt: "Make your balcony cat-proof: cat net, fastening and design"
 ---
 A balcony is a gift for an indoor cat: fresh air, sun, birdsong, smells from outside. At the same time, it is one of the biggest dangers in the life of a city cat. Veterinary clinics in major cities treat numerous cats that have fallen from balconies or windows every year, especially in the warm months. The injuries range from bruises to broken jaws and legs to serious lung injuries.
 

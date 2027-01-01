@@ -4,6 +4,8 @@ description: "How skin and mucus block germs, how innate immune cells react with
 category: the-human-body
 date: 2026-10-27
 order: 5
+image: /img/how-the-immune-system-works.webp
+imageAlt: "How the Immune System Works: Barriers, White Blood Cells, Antibodies and Immune Memory"
 ---
 Every day, your body encounters countless microorganisms: bacteria on your hands, viruses in the air, fungi on surfaces and parasites in some environments. Most are harmless, and many are even helpful, but some can cause disease. Your immune system is the body's defense network, a remarkable collection of barriers, cells and chemical signals that identifies threats, destroys them and remembers them for the future. It is so sophisticated that it can distinguish between millions of different invaders and the body's own cells. This explainer describes how the immune system works. It explains how the body works and is not medical advice.
 

@@ -2,6 +2,8 @@
 slug: birdwatching-in-the-garden-tips-for-patience-camouflage
 title: "Birdwatching in the Garden: Tips for Patience, Camouflage, and the Right Equipment"
 description: "Learn how to observe birds in their natural behavior without causing stress, and discover which equipment is truly worthwhile for beginners."
+image: /img/vogel-im-garten-beobachten-tipps-fur-geduld-tarnung.webp
+imageAlt: "Birdwatching in the Garden: Tips for Patience, Camouflage, and the Right Equipment"
 ---
 There is hardly any feeling more beautiful than sitting by the window in the early dawn with a cup of tea, watching life awaken in your own garden. A brief flutter of wings, a rustle in the hedge, or the bright chirping of a tit—these small moments of connection with nature allow one to forget the everyday for a moment. However, anyone who wishes to regularly understand the fine nuances of bird behavior will quickly realize: these animals are extremely sensitive observers.
 

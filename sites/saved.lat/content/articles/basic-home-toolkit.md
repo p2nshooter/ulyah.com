@@ -8,6 +8,8 @@ change: Sources added and the guide checked against them
 sources:
   - U.S. EPA: Lead-safe renovations for DIYers | https://www.epa.gov/lead/lead-safe-renovations-diyers
   - U.S. EPA WaterSense: Home maintenance | https://www.epa.gov/watersense/home-maintenance
+image: /img/basic-home-toolkit.webp
+imageAlt: "The Basic Home Toolkit: Twelve Tools That Pay for Themselves"
 ---
 Every home produces a steady stream of small jobs: a wobbly chair, a loose cupboard hinge, a picture to hang, a flat-pack bookcase, a dripping tap, a sticking door. Without tools, each job becomes a choice between living with the problem, paying someone, or buying a replacement. With a modest toolkit, most of them take ten minutes and cost almost nothing.
 

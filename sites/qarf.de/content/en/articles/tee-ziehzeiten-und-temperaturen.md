@@ -2,6 +2,8 @@
 slug: brewing-tea-brewing-times-and-temperatures-for-each-variety
 title: "Brewing tea: brewing times and temperatures for each variety"
 description: "From Gyokuro to peppermint: the right temperatures, steeping times and quantities for each type of tea, why they are so important and how you can get by without a thermometer."
+image: /img/tee-ziehzeiten-und-temperaturen.webp
+imageAlt: "Brewing tea: brewing times and temperatures for each variety"
 ---
 Hardly anything determines whether a tea is successful as temperature and brewing time. The same Sencha can taste sweet and fresh or bitter and scratchy, depending on whether you let it steep for one minute at 70°C or for five minutes with boiling water. With herbal tea it is the other way around: boiling water not only ensures taste, but also safety. In this guide you will find the guideline values ​​for all important types of tea and find out why they are so different.
 

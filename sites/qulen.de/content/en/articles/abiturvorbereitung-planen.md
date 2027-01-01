@@ -2,6 +2,8 @@
 slug: planning-your-high-school-diploma-preparation-how-milan-prepared-his
 title: "Planning your high school diploma preparation: How Milan prepared his high school diploma in three phases"
 description: Milan has four exam subjects and two years of material ahead of her. How to plan your Abitur preparation in three phases, find gaps, use old exams and persevere.
+image: /img/abiturvorbereitung-planen.webp
+imageAlt: "Planning your high school diploma preparation: How Milan prepared his high school diploma in three phases"
 ---
 The Abitur plan has been hanging on the notice board since the first day of school of the semester. Milan stood in front of it and read the dates: German, mathematics, English, history, plus an oral exam. Everything should be over in just under four months. He thought about the folders at home, filled with worksheets from two years of high school, and felt his stomach tighten. Where should he start? His friend Jacob patted him on the shoulder. "Don't panic. I won't start until March anyway." Milan nodded, but the panic didn't go away.
 

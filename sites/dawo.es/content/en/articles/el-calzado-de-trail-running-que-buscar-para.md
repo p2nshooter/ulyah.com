@@ -2,6 +2,8 @@
 slug: trail-running-footwear-what-to-look-for-for
 title: "Trail running footwear: what to look for for your mountain routes"
 description: "Running on trails is different from running on asphalt. Learn how to choose your trail shoes based on the terrain, grip, and protection you need."
+image: /img/el-calzado-de-trail-running-que-buscar-para.webp
+imageAlt: "Trail running footwear: what to look for for your mountain routes"
 ---
 Moving from asphalt to the mountains might seem like a simple change, but the surface beneath your feet changes everything. In the city, the terrain is predictable, flat, and constant; in the mountains, the surface is a living organism that changes with every step. A trail might start with dry earth, pass through an area of damp roots, and end in a stretch of loose stones. This variability demands that your footwear is not just comfortable, but acts as a precision tool that connects your body to the environment safely.
 

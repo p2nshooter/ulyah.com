@@ -27,7 +27,16 @@ export function translator(list = {}) {
   const keys = [...pairs.keys()].sort((a, b) => b.length - a.length);
   const re = keys.length ? new RegExp(`(?<![\\p{L}\\p{N}])(?:${keys.map(reEscape).join("|")})(?![\\p{L}\\p{N}])`, "gu") : null;
   const patterns = (list.patterns || []).map(([p, r]) => [new RegExp(p, "gu"), r]);
+  // The footer line "© 2026 NAME · …" is in the list with the year it was written in. On 1 January 2027 the themes wrote
+  // the new year, no key matched any more and fifteen English editions showed the original footer: the year is taken out
+  // of the comparison and put back afterwards.
+  const YEAR = /©\s*(20\d\d)(?!\d)/, known = keys.map((k) => k.match(YEAR)?.[1]).find(Boolean);
   const tr = (text) => {
+    const now = known && String(text ?? "").match(YEAR)?.[1];
+    if (now && now !== known) return translate(String(text).replace(YEAR, `© ${known}`)).replace(YEAR, `© ${now}`);
+    return translate(text);
+  };
+  const translate = (text) => {
     let t = String(text ?? "");
     if (!t || !/\p{L}/u.test(t)) return t;
     if (re) {

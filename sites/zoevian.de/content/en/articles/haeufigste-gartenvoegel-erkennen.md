@@ -2,6 +2,8 @@
 slug: recognize-the-most-common-garden-birds-in-germany-20-species-with
 title: "Recognize the most common garden birds in Germany: 20 species with characteristics"
 description: "Sparrows, blackbirds, tits, robins and co.: the 20 most common garden birds in Germany, their certain characteristics, voices and typical mix-ups."
+image: /img/haeufigste-gartenvoegel-erkennen.webp
+imageAlt: "Recognize the most common garden birds in Germany: 20 species with characteristics"
 ---
 Anyone who consciously looks into their own garden for the first time is often surprised at how many different birds are there. Tits and sparrows jostle at the feeder, a blackbird looks for worms on the lawn, a robin sings in the hedge, and swifts circle high above the roof in summer. The good news: Most of the birds you see in the garden belong to a manageable group of around twenty species. Anyone who recognizes these with certainty has already understood a large part of the bird world on their doorstep.
 

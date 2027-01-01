@@ -2,6 +2,8 @@
 slug: clear-out-books-a-shelf-with-only-books-that-mean-something-to-you
 title: "Clear out books: A shelf with only books that mean something to you"
 description: "Clearing out books without regrets: Categories, honest questions for each book, a rule for the unread pile and good paths for books that are allowed to go."
+image: /img/buecher-ausmisten.webp
+imageAlt: "Clear out books: A shelf with only books that mean something to you"
 ---
 The shelf has long been filled in two rows. The novels are at the front, behind them are the non-fiction books that you would like to read at some point. A pile grows on the floor and a second one on the bedside table. You've long since sorted out clothes, kitchen stuff and old cables, but you hesitate when it comes to books. Giving away a book feels somehow wrong, almost disrespectful.
 

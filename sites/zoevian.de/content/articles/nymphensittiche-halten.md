@@ -4,6 +4,8 @@ description: "Nymphensittiche artgerecht halten: Herkunft und Wesen, Paarhaltung
 category: ziervoegel
 date: 2026-10-27
 order: 2
+image: /img/nymphensittiche-halten.webp
+imageAlt: "Nymphensittiche halten: Partner, Platz, Nachtpanik, Futter und Pflege des kleinen Kakadus"
 ---
 Mit ihrer aufstellbaren Federhaube, den orangefarbenen Wangenflecken und ihrem freundlichen Wesen haben Nymphensittiche viele Fans. Sie sind etwas größer und ruhiger als Wellensittiche, lernen gern Melodien zu pfeifen und bauen oft eine enge Bindung zu ihren Menschen auf. Wer Nymphensittiche halten möchte, sollte allerdings wissen, dass sie viel Platz, Gesellschaft und Zeit brauchen und zwanzig Jahre alt werden können.
 

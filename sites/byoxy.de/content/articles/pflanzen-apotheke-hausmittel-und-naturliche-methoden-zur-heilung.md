@@ -7,6 +7,8 @@ bacaan:
   - Royal Horticultural Society: How to grow houseplants (englisch) | https://www.rhs.org.uk/plants/types/houseplants/growing-guide
   - Royal Horticultural Society: Biological control in the garden (englisch) | https://www.rhs.org.uk/prevention-protection/biological-control-garden
   - Royal Horticultural Society: Leaf damage on houseplants (englisch) | https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants
+image: /img/pflanzen-apotheke-hausmittel-und-naturliche-methoden-zur-heilung.webp
+imageAlt: "Pflanzen-Apotheke: Hausmittel und natürliche Methoden zur Heilung von Zimmerpflanzen"
 ---
 Wenn eine Pflanze plötzlich gelbe Blätter bekommt oder von winzigen weißen Punkten überzogen ist, neigen viele dazu, sofort zum chemischen Gift aus dem Baumarkt zu greifen. Doch die meisten Probleme im grünen Wohnzimmer lassen sich auch ohne aggressive Keulen lösen. Eine kleine „Pflanzen-Apotheke“ in der eigenen Küche bietet oft genau die sanfte Hilfe, die eine Pflanze benötigt, um sich zu regenerieren, ohne das gesamte Ökosystem in deiner Wohnung zu belasten.
 
