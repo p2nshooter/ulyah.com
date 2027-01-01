@@ -15,7 +15,7 @@ import { useSaleTerms } from "@/components/sale/useSaleTerms";
 import { IS_SALE_SITE, usdShort } from "@/lib/site-sale";
 import { MAKKAH_LIVE_URL, makkahLiveLabel } from "@/lib/makkah-live";
 import { usePageOverrides } from "@/lib/site-pages";
-import { WorldCup2026, WorldCup2026Stripe } from "@/components/WorldCup2026";
+import { HeaderOrnament } from "@/components/HeaderOrnament";
 import { EcoTopLine, UlyahWordmark } from "@/components/EcosystemDecor";
 import { SurahFlipbook, BOOK_TENANTS } from "@/components/SurahFlipbook";
 import { localePath, routePath } from "@/lib/paths";
@@ -90,13 +90,12 @@ export function Header({ locale, dict }: { locale: string; dict: Dictionary }) {
       ref={navRef}
       className="sticky top-0 z-30 border-b border-accent/15 bg-(--color-bg)/85 shadow-(--ul-shadow-sm) backdrop-blur-md"
     >
-      <WorldCup2026Stripe />
       <EcoTopLine />
       {/* Row 1 — the brand and the controls.
           The brand lockup (logo + wordmark) never shrinks and nothing may sit
-          on it. The ornaments beside it (Spain 2026 festoon, surah book) live
+          on it. The ornaments beside it (tenant ornament, surah book) live
           in a container that measures the room it is given and drops them one
-          by one — the festoon first, the Qur'an last — instead of letting them
+          by one — the ornament first, the Qur'an last — instead of letting them
           slide under the wordmark or the menu (owner, 12 Oct 2026: "perbaiki
           logo headernya biar mewah, indah, elegan, bukan tumpang tindih"). */}
       <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-2 sm:px-6">
@@ -140,7 +139,7 @@ export function Header({ locale, dict }: { locale: string; dict: Dictionary }) {
           <div className="flex items-center gap-3">
             <span aria-hidden className={`hdr-rule block ${hasBook ? "@max-[90px]:hidden" : "@max-[120px]:hidden"}`} />
             <span className={`inline-flex shrink-0 ${hasBook ? "@max-[205px]:hidden" : "@max-[120px]:hidden"}`}>
-              <WorldCup2026 />
+              <HeaderOrnament />
             </span>
             {/* Forever-turning open book showing all 114 surah in turn. */}
             {hasBook && (
