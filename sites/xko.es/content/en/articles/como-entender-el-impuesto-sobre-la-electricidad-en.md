@@ -33,7 +33,7 @@ In a standard economic environment, the VAT rate for electricity in Spain follow
 
 Because VAT is applied to the "subtotal" of all other charges, it acts as a tax on taxes. If your energy prices rise, or if your power term is high, the absolute amount of VAT you pay will increase, even if your consumption remains identical. This creates a cascading effect where every increase in the base components of your bill is magnified by the VAT percentage. When auditing your bill, always check the current legal VAT rate, as applying an outdated percentage is a common error in automated billing systems. Understanding this hierarchy allows you to see that reducing your base costs—both consumption and power—is the most effective way to lower the total VAT amount you pay each month.
 
-## Meter rental (Alquiler del contador): A fixed cost you cannot avoid
+## Meter rental: a fixed cost you cannot avoid
 
 When you open your electricity bill, you will notice a line item for *alquiler del contador*. This is a fee charged for the availability and maintenance of the physical device that measures your energy use. It is a common point of confusion for new residents in Spain, who often mistake this charge for a service fee from their electricity retailer. In reality, the retailer is merely the intermediary that collects this money on behalf of the distribution company.
 
@@ -41,7 +41,7 @@ To understand this fee, you must distinguish between the ownership of the meter 
 
 The most important characteristic of the meter rental is that it is a fixed monthly cost. Unlike your energy consumption, which fluctuates based on whether you leave the lights on or run the air conditioning, the rental fee is independent of your usage. Whether you go on holiday for a month and consume zero kilowatt-hours (kWh) or run heavy appliances all day, the rental charge stays the same. Because it is a static expense, it acts as a "base cost" for having an electrical connection, making it a permanent part of your monthly budget regardless of your efficiency efforts.
 
-## The role of the Distribution Fee (Peaje y cargos)
+## The role of the distribution fee
 
 While many consumers focus on the price per kWh, a significant portion of the bill is dedicated to the *peajes y cargos* (tolls and charges). Although these are not technically "taxes" imposed by the government for revenue, they function similarly in your bill: they are regulated costs that the state mandates your supplier must collect to ensure the electrical system functions correctly.
 

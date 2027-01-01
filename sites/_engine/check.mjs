@@ -204,6 +204,8 @@ export async function check(domain) {
     if (/<ins\b[^>]*adsbygoogle|data-ad-slot|adsbygoogle\.push|\(adsbygoogle\s*=/.test(s)) manualUnits.push(rel);
     const pageLang = english && rel.startsWith("/en/") ? "en" : site.lang;
     if (!new RegExp(`<html[^>]*lang="${pageLang}`).test(s)) langWrong.push(rel);
+    // a link without an address, like href="url" left over from a translation (1 Jan 2027, rough.lat)
+    for (const m of s.matchAll(/<a\b[^>]*?\shref="(?!\/|#|[a-z][a-z0-9+.-]*:)([^"]*)"/gi)) brokenLinks.add(`"${m[1]}" (in ${rel})`);
     for (const m of s.matchAll(/href="(\/[^"#?]*)/g)) {
       const target = m[1];
       if (target.startsWith("/assets/")) continue;
