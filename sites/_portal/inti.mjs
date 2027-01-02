@@ -130,30 +130,35 @@ export async function sesi(env, req, situs, jenis) {
   return { akun: decodeURIComponent(akun), versi: +versi, catatan };
 }
 
-/* ── calls handed on from another account (titip.mjs) ── */
-const publik = new Map();
-/** The public key of a site in TITIP, asked at its own domain; `baru` asks again, at most every half minute. */
-async function kunciPublik(env, situs, baru) {
-  const x = publik.get(situs);
-  if (x && (baru ? kini() - x.at < 3e4 : kini() - x.at < 6e5)) return x.k;
-  const r = await (env.ISI_KUNCI ? env.ISI_KUNCI(situs) : fetch(`https://${situs}/portal/api/titip-kunci`, { cf: { cacheTtl: 0 } })).catch(() => null), t = r?.ok ? (await r.json().catch(() => null))?.k : "";
+/* ── signed calls from outside this account: titip.mjs for a site in another account, and the owner's newsroom (pusat.mjs) ── */
+const publik = new Map(), bita = (t) => Uint8Array.from(atob(t.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
+/** The public key shown at `alamat`, on the caller's own domain; `baru` asks again, at most every half minute. */
+async function kunciPublik(env, alamat, baru) {
+  const x = publik.get(alamat);
+  if (x && kini() - x.at < (baru ? 3e4 : 6e5)) return x.k;
+  const r = await (env.AMBIL_KUNCI ? env.AMBIL_KUNCI(alamat) : fetch(alamat, { cf: { cacheTtl: 0 } })).catch(() => null), t = r?.ok ? (await r.json().catch(() => null))?.k : "";
   const k = /^[\w-]{43}$/.test(t || "") ? await crypto.subtle.importKey("raw", bita(t), { name: "Ed25519" }, false, ["verify"]).catch(() => null) : null;
-  publik.set(situs, { at: kini(), k });
+  publik.set(alamat, { at: kini(), k });
   return k;
 }
-const bita = (t) => Uint8Array.from(atob(t.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
-/** {situs, asal, ip} of a call that titip.mjs signed for exactly this address in the last minute, or null. */
-export async function titipan(env, req, url) {
-  const [isi, ttd] = (req.headers.get("x-portal-titip") || "").split(".");
-  let d;
-  try { d = JSON.parse(new TextDecoder().decode(bita(isi))); } catch { return null; }
-  if (!ttd || !(env.TITIP || "").split(",").includes(d.s) || Math.abs(kini() - d.t) > 6e4 || d.m !== req.method || d.p !== url.pathname + url.search || ![`https://${d.s}`, `https://www.${d.s}`].includes(d.o)) return null;
+const isiTanda = (h) => { try { return JSON.parse(new TextDecoder().decode(bita(String(h).split(".")[0]))); } catch { return null; } };
+/** What the header says, if the key at `alamat` signed it in the last minute; else null. */
+export async function terbukti(env, alamat, h) {
+  const [isi, ttd] = String(h || "").split("."), d = isiTanda(h);
+  if (!d || !ttd || !(Math.abs(kini() - d.t) < 6e4)) return null;
   for (const baru of [false, true]) {
-    const k = await kunciPublik(env, d.s, baru);
-    if (k && (await crypto.subtle.verify("Ed25519", k, bita(ttd), enc.encode(isi)).catch(() => false))) return { situs: d.s, asal: d.o, ip: String(d.ip).slice(0, 45) };
+    const k = await kunciPublik(env, alamat, baru);
+    if (k && (await crypto.subtle.verify("Ed25519", k, bita(ttd), enc.encode(isi)).catch(() => false))) return d;
   }
   return null;
 }
+/** {situs, asal, ip} of a call that titip.mjs signed for exactly this address, or null. */
+export async function titipan(env, req, url) {
+  const h = req.headers.get("x-portal-titip"), d = isiTanda(h);
+  if (!d || !(env.TITIP || "").split(",").includes(d.s) || d.m !== req.method || d.p !== url.pathname + url.search || ![`https://${d.s}`, `https://www.${d.s}`].includes(d.o)) return null;
+  return (await terbukti(env, `https://${d.s}/portal/api/titip-kunci`, h)) && { situs: d.s, asal: d.o, ip: String(d.ip).slice(0, 45) };
+}
+export const sha256 = async (t) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", enc.encode(t)))].map((x) => x.toString(16).padStart(2, "0")).join("");
 
 /* ── words ── */
 export const rapi = (t, n) => String(t ?? "").replace(/[\u0000-\u0008\u000b-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g, "").trim().slice(0, n);
