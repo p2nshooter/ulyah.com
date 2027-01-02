@@ -37,9 +37,11 @@ jobs:
         if: github.event_name != 'pull_request'
         run: |
           set -euo pipefail
+          # a push to sites/ also deploys every site at the same moment; Cloudflare then answers 429 for a while
+          curl() { for s in 0 20 40 60 90; do sleep $s; command curl --fail-with-body "$@" && return 0; done; return 1; }
           H=(-H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" -H "Content-Type: application/json")
           A="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets"
-          curl -s "${H[@]}" "$A/artikel-portal" | jq -e '.success' >/dev/null || curl -s -X POST "${H[@]}" "$A" -d '{"name":"artikel-portal"}' | jq -e '.success' >/dev/null
+          command curl -s "${H[@]}" "$A/artikel-portal" | jq -e '.success' >/dev/null || curl -s -X POST "${H[@]}" "$A" -d '{"name":"artikel-portal"}' | jq -e '.success' >/dev/null
           # the counters against mass sign-in attempts are gone after two days, as the privacy policies say
           curl -s -X PUT "${H[@]}" "$A/artikel-portal/lifecycle" -d '{"rules":[{"id":"jaga","enabled":true,"conditions":{"prefix":"jaga/"},"deleteObjectsTransition":{"condition":{"type":"Age","maxAge":172800}}}]}' | jq -e '.success' >/dev/null
           echo "bucket siap"
@@ -54,10 +56,11 @@ jobs:
           # KUNCI is made once, at the first deployment, and lives only in the Worker's own secrets: a new one would make every password unusable.
           c=$(curl -s -o /tmp/rahasia.json -w '%{http_code}' -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts/artikel-portal/secrets")
           case "$c" in 200) ada=$(jq 'any(.result[]; .name == "KUNCI")' /tmp/rahasia.json) ;; 404) ada=false ;; *) echo "::error::daftar rahasia Worker tidak terbaca ($c)"; exit 1 ;; esac
-          if [ "$ada" = true ]; then npx -y wrangler@4 deploy --config sites/_portal/wrangler.json
+          pasang() { for s in 0 45 90 120; do sleep $s; npx -y wrangler@4 deploy --config sites/_portal/wrangler.json "$@" && return 0; done; return 1; }
+          if [ "$ada" = true ]; then pasang
           else
             openssl rand -hex 32 | tr -d '\n' | jq -Rc '{KUNCI:.}' > "$RUNNER_TEMP/r.json"
-            npx -y wrangler@4 deploy --config sites/_portal/wrangler.json --secrets-file "$RUNNER_TEMP/r.json"; rm -f "$RUNNER_TEMP/r.json"
+            pasang --secrets-file "$RUNNER_TEMP/r.json"; rm -f "$RUNNER_TEMP/r.json"
           fi
       - name: Periksa di semua domain
         if: github.event_name != 'pull_request'
