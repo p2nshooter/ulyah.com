@@ -222,6 +222,11 @@ export async function check(domain) {
   ok(langWrong.length === 0, `every page declares its language (lang="${site.lang}"${english ? ', /en/ lang="en"' : ""})`, langWrong.slice(0, 5).join(", "));
   gate(brokenLinks.size === 0, "no internal link points at a missing page", [...brokenLinks].slice(0, 8).join(", "));
 
+  // The owner's on/off switch (owner, 2 Jan 2027: „klo di matikan berarti … tampil sesuai arahan“): once in every page, unless sold.
+  const switches = site.arah === false ? 0 : 1;
+  const noSwitch = html.filter((f) => readFileSync(f, "utf8").split("/assets/engine-arah.js").length - 1 !== switches).map((f) => f.slice(out.length));
+  ok(noSwitch.length === 0, `the owner's on/off switch is in ${switches ? "every page" : "no page"} (${html.length})`, noSwitch.slice(0, 5).join(", "));
+
   // Listen, auto scroll and slides on every article (owner, 8–9 Nov 2026, docs/ADSENSE-BLUEPRINT.md §28–29): the mark
   // the reader bar replaces and the shared script, once each — and the animated picture of the article's subject.
   const allArticles = [...articles, ...(english ? english.articles : [])];
