@@ -8,8 +8,8 @@ import { KUNCI_PETA, Tolak, acak, baca, jatah, jatahOrang, json, kini, kukiKelua
 import { hitung, hapusKomentarOrang, jawab, kumpulan, putuskan } from "./komentar.mjs";
 import { kunci, ringkasan, semuaPembaca } from "./pembaca.mjs";
 
-export const JUAL = "_umum/jual.json"; // written by Media Bahari: {s: {<site>: {m: "demo" | "live" | "", h: price}}}
-const AWAL = "_umum/awal.json"; // written by Media Bahari: {s: {<site>: signature of the stretched password for all sites}, v: when}
+export const JUAL = "_umum/jual.json"; // written by pusat.mjs: {s: {<site>: {m: "demo" | "live" | "", h: price}}}
+export const AWAL = "_umum/awal.json"; // written by pusat.mjs: {s: {<site>: signature of the stretched password for all sites}, v: when}
 /** The password in force and the number every session carries: a new password, set here or for all sites at once, ends older sessions. */
 async function pintu(env, situs, segar = false) {
   const [a, u] = await Promise.all([baca(env, `${situs}/admin.json`), baca(env, AWAL, segar ? 0 : 20)]), semua = u?.s?.[situs] && !(a?.h && (a.t || 0) >= (u.v || 0)) ? u.s[situs] : "";

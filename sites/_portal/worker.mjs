@@ -9,6 +9,7 @@ import { Tolak, baca, json, titipan } from "./inti.mjs";
 import * as pembaca from "./pembaca.mjs";
 import * as komentar from "./komentar.mjs";
 import * as kelola from "./kelola.mjs";
+import { pusat } from "./pusat.mjs";
 
 const BAWAAN = { komentar: true, daftar: true, moderasi: "semua", kata: "", sapa: "" };
 const isiSitus = new Map();
@@ -40,16 +41,17 @@ export default {
         req = new Request(req, { headers: h });
       } else if (!(env.SITUS || "").split(",").includes(situs)) throw new Tolak("tidakAda", 404);
       const jalan = url.pathname.slice(12).replace(/\/$/, "");
-      let b = {};
+      let b = {}, teks = "";
       if (req.method === "POST") {
         // Only this site's own pages may change anything: the browser says where a call comes from, and a form on another site cannot send JSON.
         const asal = req.headers.get("origin"), dari = req.headers.get("sec-fetch-site");
         if ((asal && asal !== rumah) || (dari && dari !== "same-origin") || !/^application\/json\b/.test(req.headers.get("content-type") || "")) throw new Tolak("asal", 403);
-        const t = await req.text();
-        if (t.length > 60000) throw new Tolak("isi", 413);
-        try { b = JSON.parse(t || "{}"); } catch { throw new Tolak("isi"); }
+        teks = await req.text();
+        if (teks.length > 60000) throw new Tolak("isi", 413);
+        try { b = JSON.parse(teks || "{}"); } catch { throw new Tolak("isi"); }
         if (!b || typeof b !== "object" || Array.isArray(b)) throw new Tolak("isi");
       } else if (req.method !== "GET") throw new Tolak("isi", 405);
+      if (jalan === "pusat" && req.method === "POST") return await pusat({ env, req, b, teks });
       const c = {
         env, req, url, host, situs, jalan, b, BAWAAN,
         atur: { ...BAWAAN, ...(await baca(env, `${situs}/atur.json`, 15)) },
