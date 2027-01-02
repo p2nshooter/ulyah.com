@@ -13,6 +13,7 @@ import { build } from "./build.mjs";
 import { auditSite } from "./seo.mjs";
 import { adsenseFor, adsTxt, adsTxtLine, loaderTag, metaTag } from "./adsense.mjs";
 import { leftovers } from "./lib/i18n.mjs";
+import { diPortal } from "./portal.mjs";
 
 const SITES = join(dirname(fileURLToPath(import.meta.url)), "..");
 const MIN_ARTICLES = 40;
@@ -182,7 +183,7 @@ export async function check(domain) {
     for (const ent of readdirSync(d, { withFileTypes: true })) {
       const p = join(d, ent.name);
       if (ent.isDirectory()) walk(p);
-      else if (ent.name.endsWith(".html")) html.push(p);
+      else if (ent.name.endsWith(".html") && !diPortal(p.slice(out.length))) html.push(p); // the account pages: see "The portal" below
     }
   };
   walk(out);
@@ -226,6 +227,25 @@ export async function check(domain) {
   const switches = site.arah === false ? 0 : 1;
   const noSwitch = html.filter((f) => readFileSync(f, "utf8").split("/assets/engine-arah.js").length - 1 !== switches).map((f) => f.slice(out.length));
   ok(noSwitch.length === 0, `the owner's on/off switch is in ${switches ? "every page" : "no page"} (${html.length})`, noSwitch.slice(0, 5).join(", "));
+
+  // The portal (owner, 1 and 2 Jan 2027: „buatkan portal admin & portal pembaca di semua website artikel … dan komentar di setiap
+  // artikel“): the reader's page in every language, the administration, the sign-in link on every page, comments under every article.
+  {
+    const baca = (p) => (existsSync(join(out, p)) ? readFileSync(join(out, p), "utf8") : "");
+    const akun = ["portal/index.html", ...(english ? ["en/portal/index.html"] : [])], kelola = baca("portal/admin/index.html");
+    const buruk = akun.filter((p) => { const s = baca(p); return !/data-engine-portal/.test(s) || !/engine-portal\.js/.test(s) || !/<meta name="robots" content="noindex/.test(s) || /adsbygoogle|google-adsense-account/.test(s) || !/data-privasi="\/[^"]+"/.test(s) || !new RegExp(`<html[^>]*lang="${p.startsWith("en/") ? "en" : site.lang}`).test(s); });
+    ok(buruk.length === 0, `the reader's account page is there in every language, without ads and out of search (${akun.length})`, buruk.join(", "));
+    ok(/id="kelola" data-situs="/.test(kelola) && /noindex/.test(kelola) && !/adsbygoogle|googletagmanager|engine-arah/.test(kelola), "the administration page is there, out of search, and stays open when the site is switched off");
+    const tanpaMasuk = html.filter((f) => !f.endsWith("/404.html") && (readFileSync(f, "utf8").match(/class="engine-masuk" href="(?:\/en)?\/portal\/"/g) || []).length !== 1).map((f) => f.slice(out.length));
+    ok(tanpaMasuk.length === 0, `every page has the sign-in link once (${html.length})`, tanpaMasuk.slice(0, 5).join(", "));
+    const daftar = JSON.parse(baca("artikel.json") || "{}"), semua = [...articles.map((a) => [a, a.slug]), ...(english ? english.articles.map((a) => [a, a.original]) : [])];
+    const tanpa = semua.filter(([a, asli]) => { const s = baca(join(a.url, "index.html")); return s.split(`data-engine-komentar="${asli}"`).length !== 2 || (s.match(/\/assets\/engine-komentar\.js/g) || []).length !== 1; });
+    ok(tanpa.length === 0, `every article can be commented on (${semua.length})`, tanpa.slice(0, 5).map(([a]) => a.url).join(", "));
+    const asli = new Set((daftar.a || []).map((a) => a.s));
+    ok(asli.size === articles.length && semua.every(([, s]) => asli.has(s)) && [...asli].every((s) => /^[\w-]{1,160}$/.test(s)), `artikel.json lists every article once (${asli.size}/${articles.length})`);
+    const hukum = [...pages, ...(english ? english.pages : [])].filter((p) => /<h2 id="(?:konto|cuenta|account)">/.test(p.html));
+    ok(hukum.length >= (english ? 2 : 1), `the privacy policy explains account and comments in every language (${hukum.length})`);
+  }
 
   // Listen, auto scroll and slides on every article (owner, 8–9 Nov 2026, docs/ADSENSE-BLUEPRINT.md §28–29): the mark
   // the reader bar replaces and the shared script, once each — and the animated picture of the article's subject.

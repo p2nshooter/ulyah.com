@@ -31,7 +31,7 @@ export function auditSite(domain) {
   const files = [];
   const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) walk(p); else files.push(p); } };
   walk(out);
-  const html = files.filter((f) => f.endsWith(".html") && !f.endsWith("/404.html"));
+  const html = files.filter((f) => f.endsWith(".html") && !f.endsWith("/404.html") && !f.includes("/portal/")); // the account pages ask not to be indexed
   const urlOf = (f) => { const rel = f.slice(out.length).replace(/index\.html$/, ""); return rel || "/"; };
 
   // The English edition's ecosystem page (content/en/pages/<promo slug>.md, its own English slug), §29.

@@ -1,0 +1,67 @@
+name: Portal situs artikel (akun pembaca, komentar, admin)
+
+# Pemilik, 1 dan 2 Jan 2027: „buatkan portal admin & portal pembaca di semua website artikel … dan komentar di setiap artikel“.
+# Satu Worker kecil (sites/_portal) melayani /portal/api/ di semua domain lewat rute di zona masing-masing; halaman situsnya sendiri
+# tetap berkas statis. Datanya di R2 (bucket artikel-portal). Semua di jatah gratis: tidak ada D1, tidak ada Durable Object.
+on:
+  push:
+    branches: [main]
+    paths: ['sites/_portal/**', '.github/workflows/deploy-portal.yml']
+  pull_request:
+    paths: ['sites/_portal/**', '.github/workflows/deploy-portal.yml']
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-portal-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  portal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Uji
+        run: node --test sites/_portal/portal.test.mjs
+      - name: Bucket R2 dan umur catatan sementara
+        if: github.event_name != 'pull_request'
+        run: |
+          set -euo pipefail
+          H=(-H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" -H "Content-Type: application/json")
+          A="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets"
+          curl -s "${H[@]}" "$A/artikel-portal" | jq -e '.success' >/dev/null || curl -s -X POST "${H[@]}" "$A" -d '{"name":"artikel-portal"}' | jq -e '.success' >/dev/null
+          # the counters against mass sign-in attempts are gone after two days, as the privacy policies say
+          curl -s -X PUT "${H[@]}" "$A/artikel-portal/lifecycle" -d '{"rules":[{"id":"jaga","enabled":true,"conditions":{"prefix":"jaga/"},"deleteObjectsTransition":{"condition":{"type":"Age","maxAge":172800}}}]}' | jq -e '.success' >/dev/null
+          echo "bucket siap"
+      - name: Pasang Worker dan rutenya
+        if: github.event_name != 'pull_request'
+        env:
+          DASAR: ${{ secrets.KEY_ENCRYPTION_SECRET }}
+        run: |
+          set -euo pipefail
+          [ -n "$DASAR" ] || { echo "::error::rahasia dasar kosong"; exit 1; }
+          node sites/_portal/rute.mjs > /tmp/situs.json
+          jq -n --slurpfile s /tmp/situs.json --arg dir "$PWD/sites/_portal" '{name:"artikel-portal", main:($dir+"/worker.mjs"), compatibility_date:"2026-12-01", workers_dev:false, preview_urls:false, observability:{enabled:false},
+            r2_buckets:[{binding:"DATA", bucket_name:"artikel-portal"}], vars:{SITUS:($s[0]|join(",")), TITIP:"v-deo.my.id"},
+            routes:[$s[0][] as $d | ({pattern:($d+"/portal/api/*"), zone_name:$d}, {pattern:("www."+$d+"/portal/api/*"), zone_name:$d})]}' > sites/_portal/wrangler.json
+          printf artikel-portal-v1 | openssl dgst -sha256 -hmac "$DASAR" -r | cut -d' ' -f1 | tr -d '\n' | jq -Rc '{KUNCI:.}' > "$RUNNER_TEMP/r.json"
+          npx -y wrangler@4 deploy --config sites/_portal/wrangler.json --secrets-file "$RUNNER_TEMP/r.json"; rm -f "$RUNNER_TEMP/r.json"
+      - name: Periksa di semua domain
+        if: github.event_name != 'pull_request'
+        run: |
+          sleep 15; buruk=""
+          for d in $(jq -r '.[]' /tmp/situs.json); do
+            for i in 1 2 3 4; do c=$(curl -s -m 15 "https://$d/portal/api/situs" | jq -r 'has("komentar")' 2>/dev/null || true); [ "$c" = true ] && break; sleep 8; done
+            [ "$c" = true ] || buruk="$buruk $d"
+          done
+          [ -z "$buruk" ] && echo "### Portal menjawab di semua $(jq length /tmp/situs.json) domain" | tee -a "$GITHUB_STEP_SUMMARY" || { echo "::error::belum menjawab:$buruk"; exit 1; }
