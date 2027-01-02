@@ -45,17 +45,20 @@ jobs:
           echo "bucket siap"
       - name: Pasang Worker dan rutenya
         if: github.event_name != 'pull_request'
-        env:
-          DASAR: ${{ secrets.KEY_ENCRYPTION_SECRET }}
         run: |
           set -euo pipefail
-          [ -n "$DASAR" ] || { echo "::error::rahasia dasar kosong"; exit 1; }
           node sites/_portal/rute.mjs > /tmp/situs.json
           jq -n --slurpfile s /tmp/situs.json --arg dir "$PWD/sites/_portal" '{name:"artikel-portal", main:($dir+"/worker.mjs"), compatibility_date:"2026-12-01", workers_dev:false, preview_urls:false, observability:{enabled:false},
             r2_buckets:[{binding:"DATA", bucket_name:"artikel-portal"}], vars:{SITUS:($s[0]|join(",")), TITIP:"v-deo.my.id"},
             routes:[$s[0][] as $d | ({pattern:($d+"/portal/api/*"), zone_name:$d}, {pattern:("www."+$d+"/portal/api/*"), zone_name:$d})]}' > sites/_portal/wrangler.json
-          printf artikel-portal-v1 | openssl dgst -sha256 -hmac "$DASAR" -r | cut -d' ' -f1 | tr -d '\n' | jq -Rc '{KUNCI:.}' > "$RUNNER_TEMP/r.json"
-          npx -y wrangler@4 deploy --config sites/_portal/wrangler.json --secrets-file "$RUNNER_TEMP/r.json"; rm -f "$RUNNER_TEMP/r.json"
+          # KUNCI is made once, at the first deployment, and lives only in the Worker's own secrets: a new one would make every password unusable.
+          c=$(curl -s -o /tmp/rahasia.json -w '%{http_code}' -H "X-Auth-Email: ${CLOUDFLARE_EMAIL}" -H "X-Auth-Key: ${CLOUDFLARE_API_KEY}" "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts/artikel-portal/secrets")
+          case "$c" in 200) ada=$(jq 'any(.result[]; .name == "KUNCI")' /tmp/rahasia.json) ;; 404) ada=false ;; *) echo "::error::daftar rahasia Worker tidak terbaca ($c)"; exit 1 ;; esac
+          if [ "$ada" = true ]; then npx -y wrangler@4 deploy --config sites/_portal/wrangler.json
+          else
+            openssl rand -hex 32 | tr -d '\n' | jq -Rc '{KUNCI:.}' > "$RUNNER_TEMP/r.json"
+            npx -y wrangler@4 deploy --config sites/_portal/wrangler.json --secrets-file "$RUNNER_TEMP/r.json"; rm -f "$RUNNER_TEMP/r.json"
+          fi
       - name: Periksa di semua domain
         if: github.event_name != 'pull_request'
         run: |
