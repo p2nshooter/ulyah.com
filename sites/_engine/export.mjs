@@ -62,6 +62,8 @@ Settings → Domains & Routes.
   the meta tag, the loader and ads.txt) and rebuild.
 - Change \`trackId\` or delete the one-line beacon in \`_engine/build.mjs\`
   (\`tail()\`), which counts page views in the previous owner's dashboard.
+- Add \`"arah": false\` to \`site.json\` and rebuild: it removes the previous owner's on/off switch
+  (\`_engine/assets/engine-arah.js\`) from every page.
 - Change the contact address in \`content/pages/contacto.md\` (or contact.md).
 `
 );

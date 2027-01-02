@@ -467,7 +467,7 @@ export async function build(domain, { quiet = false } = {}) {
     assetVersion["palace.en.js"] = createHash("sha256").update(js).digest("hex").slice(0, 10);
   }
   // The engine's own scripts and styles (every site, same code): the article reader bar (§28–29).
-  for (const f of ["engine-reader.js", "engine-tool.js", "engine-eco.js", "engine-luaja.svg"]) {
+  for (const f of ["engine-reader.js", "engine-tool.js", "engine-eco.js", "engine-arah.js", "engine-luaja.svg"]) {
     const src = join(ENGINE, "assets", f);
     mkdirSync(join(out, "assets"), { recursive: true });
     cpSync(src, join(out, "assets", f));
@@ -557,10 +557,12 @@ export async function build(domain, { quiet = false } = {}) {
     `.engine-lang a:hover,.engine-lang a:focus-visible{background:color-mix(in srgb,currentColor 16%,transparent)}@media print{.engine-lang{display:none}}</style>`;
 
   const files = [];
+  // The owner's on/off switch (assets/engine-arah.js), as early as possible in every page; a sold site sets "arah": false.
+  const saklar = (html) => (site0.arah === false ? html : html.replace(/(<meta name="viewport"[^>]*>)/, `$1\n<script src="${asset("engine-arah.js")}" async></script>`));
   const emit = (path, html) => {
     const file = path.endsWith("/") ? join(out, path, "index.html") : join(out, path);
     mkdirSync(dirname(file), { recursive: true });
-    writeFileSync(file, pasangBanner(html, primary.site.lang, domain, path));
+    writeFileSync(file, saklar(pasangBanner(html, primary.site.lang, domain, path)));
     files.push(path);
   };
   let theme = null;
@@ -691,7 +693,7 @@ export async function build(domain, { quiet = false } = {}) {
       }
       emit(p.url, html);
     }
-    if (!ed.en) writeFileSync(join(out, "404.html"), pasangBanner(theme.notFound(ctx), ed.site.lang, domain, "/"));
+    if (!ed.en) writeFileSync(join(out, "404.html"), saklar(pasangBanner(theme.notFound(ctx), ed.site.lang, domain, "/")));
     ed.extras = (theme.extraFiles?.(ctx) ?? []).map((e) => ({ ...e, path: ed.en && !e.path.startsWith("/en/") ? `/en${e.path}` : e.path }));
     for (const extra of ed.extras) emit(extra.path, ed.en && extra.path.endsWith("/") ? finish(extra.path, extra.content) : extra.content);
   }
