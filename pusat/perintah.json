@@ -1,6 +1,6 @@
 {
- "hari": "2027-01-01",
- "dibuat": "2027-01-01T22:47:05.411Z",
+ "hari": "2027-01-02",
+ "dibuat": "2027-01-02T03:31:52.997Z",
  "total": {
   "film": 1,
   "artikel": 90,
@@ -9,10 +9,10 @@
   "karya NFT": 750
  },
  "naskah": {
-  "film": 1,
+  "film": 0,
   "berita": 0,
   "stok_film": {
-   "aisign": 2
+   "aisign": 3
   },
   "stok_berita": 0
  },
