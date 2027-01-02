@@ -25,6 +25,7 @@ import { translateHtml, translateJson, translateScript, translator } from "./lib
 import { pasangBanner } from "./banner-darurat.mjs";
 import { illustration } from "./illustrate.mjs";
 import { ecoBand, withEcoBand } from "./lib/eco.mjs";
+import { ALIH, KEPALA, bagianKomentar, daftarArtikel, diPortal, halamanKelola, halamanPembaca, labelBar, pasangKomentar, tambahanHukum, tautanMasuk } from "./portal.mjs";
 
 const ENGINE = dirname(fileURLToPath(import.meta.url));
 const SITES = resolve(ENGINE, "..");
@@ -309,6 +310,7 @@ export async function build(domain, { quiet = false } = {}) {
             html = `<div class="engine-werkzeug" id="werkzeug" data-tool="${data.tool}" aria-live="polite"></div>\n${html}`;
           }
         }
+        html += tambahanHukum(own, site.lang);
         const url = en ? `/en/${urlSlug}/` : `/${slug}/`;
         return { ...data, tool, file, slug, url, html, headings, words: countWords(body) };
       })
@@ -383,6 +385,7 @@ export async function build(domain, { quiet = false } = {}) {
       pairOf.set(b, p);
     };
     pair("/", "/en/");
+    pair("/portal/", "/en/portal/");
     for (const c of primary.categories) pair(c.url, second.categories.find((x) => x.slug === c.slug)?.url);
     const enArticle = new Map(second.articles.map((a) => [a.file, a]));
     for (const a of primary.articles) pair(a.url, enArticle.get(a.file)?.url);
@@ -467,7 +470,7 @@ export async function build(domain, { quiet = false } = {}) {
     assetVersion["palace.en.js"] = createHash("sha256").update(js).digest("hex").slice(0, 10);
   }
   // The engine's own scripts and styles (every site, same code): the article reader bar (§28–29).
-  for (const f of ["engine-reader.js", "engine-tool.js", "engine-eco.js", "engine-arah.js", "engine-luaja.svg"]) {
+  for (const f of ["engine-reader.js", "engine-tool.js", "engine-eco.js", "engine-arah.js", "engine-akun.css", "engine-komentar.js", "engine-portal.js", "engine-admin.css", "engine-admin.js", "engine-luaja.svg"]) {
     const src = join(ENGINE, "assets", f);
     mkdirSync(join(out, "assets"), { recursive: true });
     cpSync(src, join(out, "assets", f));
@@ -550,7 +553,6 @@ export async function build(domain, { quiet = false } = {}) {
   }
 
   const LANG_NAME = { de: "Deutsch", es: "Español", en: "English", fr: "Français", id: "Bahasa Indonesia" };
-  const LANG_LABEL = { de: "Sprache", es: "Idioma", en: "Language", fr: "Langue", id: "Bahasa" };
   const langStyle =
     `<style>.engine-lang{display:flex;justify-content:flex-end;gap:10px;padding:6px 16px;font:500 14px/1.3 system-ui,sans-serif;position:relative;z-index:5}` +
     `.engine-lang a{color:inherit;text-decoration:none;border:1px solid color-mix(in srgb,currentColor 30%,transparent);border-radius:999px;padding:4px 12px;background:color-mix(in srgb,currentColor 6%,transparent)}` +
@@ -611,7 +613,7 @@ export async function build(domain, { quiet = false } = {}) {
         // A site still being written ("draft": true) is already online so its
         // domain carries the AdSense meta tag, loader and ads.txt, but it stays
         // out of search results until it has enough to read (siapIndeks above).
-        noindex || !siapIndeks || kosong.has(path) ? `<meta name="robots" content="noindex, follow">` : `<meta name="robots" content="index, follow, max-image-preview:large">`,
+        noindex || diPortal(path) || !siapIndeks || kosong.has(path) ? `<meta name="robots" content="noindex, follow">` : `<meta name="robots" content="index, follow, max-image-preview:large">`,
         `<meta name="theme-color" content="${esc(site.themeColor || "#000000")}">`,
         `<link rel="icon" href="${favicon}" type="image/svg+xml">`,
         has("favicon.ico") ? `<link rel="icon" href="/favicon.ico" sizes="48x48">` : "",
@@ -630,12 +632,13 @@ export async function build(domain, { quiet = false } = {}) {
         `<meta name="twitter:card" content="summary_large_image">`,
         // Google AdSense — every account the site authorises gets its meta tag (adsense-stack.json) and, since 27 Nov
         // 2026, its own code snippet (ad.loaders: the primary, site.json "adsense", first). /ads.txt lists the same accounts.
-        ad ? ad.accounts.map((a) => metaTag(esc(a))).join("\n") : "",
-        ad ? ad.loaders.map((a) => loaderTag(esc(a))).join("\n") : "",
+        // The reader's account pages carry no advertising: they hold forms and personal lists, not articles.
+        ad && !diPortal(path) ? ad.accounts.map((a) => metaTag(esc(a))).join("\n") : "",
+        ad && !diPortal(path) ? ad.loaders.map((a) => loaderTag(esc(a))).join("\n") : "",
         site.fonts ? `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="${esc(site.fonts)}">` : "",
         `<link rel="stylesheet" href="${asset("palace.css")}">`,
         site.promo ? promoStyle(site.promo.href) : "",
-        second ? langStyle : "",
+        langStyle,
         `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")}</script>`,
       ]
         .filter(Boolean)
@@ -663,7 +666,7 @@ export async function build(domain, { quiet = false } = {}) {
     const other = ed.en ? site0.lang : "en";
     const switchFor = (path) => {
       const target = pairOf.get(path)?.[other] || (ed.en ? "/" : "/en/");
-      return `<nav class="engine-lang" aria-label="${LANG_LABEL[site.lang] || "Language"}"><a href="${target}" hreflang="${other}" lang="${other}">🌐 ${LANG_NAME[other] || other}</a></nav>`;
+      return `<nav class="engine-lang" aria-label="${labelBar(site.lang)}">${tautanMasuk(site.lang, ed.en)}${second ? `<a href="${target}" hreflang="${other}" lang="${other}">🌐 ${LANG_NAME[other] || other}</a>` : ""}</nav>`;
     };
     const finish = (path, html) => {
       if (ed.en) {
@@ -673,7 +676,7 @@ export async function build(domain, { quiet = false } = {}) {
         const top = html.slice(0, at).replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (m, o, json, c) => o + rewriteAbsolute(json) + c);
         html = top + translateHtml(rewriteLinks(html.slice(at)), tr);
       }
-      if (second) html = html.replace(/(<body\b[^>]*>)/, `$1\n${switchFor(path)}`);
+      html = html.replace(/(<body\b[^>]*>)/, (m) => `${m}\n${switchFor(path)}`);
       // The network's band (axto.io exclusive works + luaja.com), in this edition's language, above the footer.
       return withEcoBand(pasangPenghitung(html, hitungBlok, path === ed.home), ecoBand(ed.en ? "en" : site.lang, asset));
     };
@@ -682,7 +685,10 @@ export async function build(domain, { quiet = false } = {}) {
 
     emit(ed.home, toolsBand(finish(ed.home, theme.home(ctx)), ed));
     for (const c of categories) emit(c.url, finish(c.url, theme.category(ctx, c)));
-    for (const a of articles) emit(a.url, finish(a.url, theme.article(ctx, a)).replace("</body>", `<script src="${asset("engine-reader.js")}" defer></script>\n</body>`));
+    for (const a of articles) {
+      const html = pasangKomentar(theme.article(ctx, a), bagianKomentar(ed.en ? a.original : a.slug, site.lang, ed.en, asset));
+      emit(a.url, finish(a.url, html).replace("</body>", `<script src="${asset("engine-reader.js")}" defer></script>\n<script src="${asset("engine-komentar.js")}" defer></script>\n</body>`));
+    }
     for (const p of pages) {
       let html = finish(p.url, theme.page(ctx, p));
       if (p.tool) {
@@ -693,6 +699,8 @@ export async function build(domain, { quiet = false } = {}) {
       }
       emit(p.url, html);
     }
+    const akun = halamanPembaca(ed, asset);
+    emit(akun.url, finish(akun.url, theme.page(ctx, akun)).replace("</body>", `<script src="${asset("engine-portal.js")}" defer></script>\n</body>`));
     if (!ed.en) writeFileSync(join(out, "404.html"), saklar(pasangBanner(theme.notFound(ctx), ed.site.lang, domain, "/")));
     ed.extras = (theme.extraFiles?.(ctx) ?? []).map((e) => ({ ...e, path: ed.en && !e.path.startsWith("/en/") ? `/en${e.path}` : e.path }));
     for (const extra of ed.extras) emit(extra.path, ed.en && extra.path.endsWith("/") ? finish(extra.path, extra.content) : extra.content);
@@ -703,6 +711,11 @@ export async function build(domain, { quiet = false } = {}) {
   const articles = primary.articles;
   if (ad) writeFileSync(join(out, "ads.txt"), adsTxt(ad.accounts));
   writeFileSync(join(out, "jumlah-artikel.json"), JSON.stringify({ situs: domain, artikel: articles.length, edisi: Object.fromEntries(editions.map((e) => [e.en ? "en" : e.site.lang, e.articles.length])), terbaru: articles.reduce((m, x) => ((x.date || "") > m ? x.date : m), "") }));
+  // The portal (portal.mjs): its list of articles, the administration page and the short addresses people try first.
+  writeFileSync(join(out, "artikel.json"), daftarArtikel(primary, second));
+  mkdirSync(join(out, "portal", "admin"), { recursive: true });
+  writeFileSync(join(out, "portal", "admin", "index.html"), halamanKelola({ site, domain, favicon, asset }));
+  writeFileSync(join(out, "_redirects"), (existsSync(join(out, "_redirects")) ? `${readFileSync(join(out, "_redirects"), "utf8").trimEnd()}\n` : "") + ALIH);
   // The web app manifest: the icons Android, Chrome and search show for the site. A plain
   // "browser" display — these are reading sites, not apps.
   writeFileSync(
@@ -844,6 +857,7 @@ export async function build(domain, { quiet = false } = {}) {
       "  Cache-Control: public, max-age=604800",
       "/apple-touch-icon.png",
       "  Cache-Control: public, max-age=604800",
+      ...KEPALA,
       "",
     ].join("\n")
   );
